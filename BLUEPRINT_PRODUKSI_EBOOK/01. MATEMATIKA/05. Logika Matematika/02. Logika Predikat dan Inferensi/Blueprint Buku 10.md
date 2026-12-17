@@ -1,4349 +1,1270 @@
 <h1>Kuantor Bersarang dan Negasi Kalimat Berkuantor</h1>
-
 <h2>Daftar Bab Buku 10</h2>
-
-<p><strong>Batas Cakupan:</strong> kuantor bersarang, urutan kuantor, dan negasi kalimat berkuantor; kuantor dasar menjadi milik Buku 09, aturan inferensi berkuantor menjadi milik Buku 13, penerapan negasi definisi kalkulus menjadi milik cabang Calculus Buku 03.</p>
-
+<p><strong>Batas Cakupan:</strong> Buku <em>Kuantor Bersarang dan Negasi Kalimat Berkuantor</em> membahas kuantor bersarang ($\forall x\exists y$, $\exists y\forall x$, $\forall x\forall y$, $\exists x\exists y$), pengaruh urutan kuantor terhadap makna, negasi kalimat berkuantor majemuk melalui hukum De Morgan berulang, interaksi kuantor dengan implikasi dan konjungsi, perilaku domain kosong, kuantor pada relasi ekuivalen/urutan, strategi saksi dan penyangkal dalam pembuktian singkat, serta kajian kasus aturan jadwal kelas. Kuantor dasar tunggal berada di Buku 09, aturan inferensi predikat berada di Buku 13, dan penerapan negasi definisi limit $\varepsilon$-$\delta$ berada di cabang Calculus (Buku 03).</p>
+<p><strong>Konvensi Notasi &amp; Sumber Utama:</strong> Predikat menggunakan huruf kapital $P(x), Q(x,y), R(x,y)$; domain dinyatakan secara eksplisit (mis. $\mathbb{N}, \mathbb{Z}, \mathbb{R}$); kuantor universal $\forall$ dan eksistensial $\exists$. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>, <a href="https://daiwz.net/course/logic/books/AMIL2edn.pdf">Enderton (2001)</a>, <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>, dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth &amp; Ryan (2004)</a>.</p>
 <details>
-<summary><h2>Bab 1: Kuantor bersarang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui dua kuantor berturut; Membaca dari luar; Contoh setiap ada; Contoh ada setiap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor bersarang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua kuantor berturut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua kuantor berturut secara tepat dalam rangkaian kuantor bersarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua kuantor berturut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua kuantor berturut dalam kuantor bersarang</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua kuantor berturut dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — dua kuantor berturut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua kuantor berturut bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua kuantor berturut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor bersarang diambil kasus yang memuat dua kuantor berturut, lalu dua kuantor berturut dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua kuantor berturut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua kuantor berturut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor bersarang. Ruang subbab berikutnya ("Membaca dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua kuantor berturut meletakkan bekal bagi seluruh rangkaian kuantor bersarang. Ke depan, hasilnya diteruskan ke "Membaca dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor bersarang dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membaca dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dari luar secara tepat dalam rangkaian kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca dari luar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dari luar dalam kuantor bersarang</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca dari luar, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (membaca dari luar) diurai lebih dulu, sebab kekeliruan pada kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca dari luar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca dari luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor bersarang yang memuat membaca dari luar: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada membaca dari luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca dari luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca dari luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor bersarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua kuantor berturut") dan subbab berikutnya ("Contoh setiap ada") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua kuantor berturut" sebagai bekal masuk; tanpa bekal itu, membaca dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh setiap ada", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca dari luar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh setiap ada</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh setiap ada secara tepat dalam rangkaian kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh setiap ada tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh setiap ada dalam kuantor bersarang</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh setiap ada, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh setiap ada) diurai lebih dulu, sebab kekeliruan pada kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh setiap ada.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh setiap ada, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor bersarang yang memuat contoh setiap ada: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada contoh setiap ada baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh setiap ada diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh setiap ada, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor bersarang. Ruang subbab sebelumnya ("Membaca dari luar") dan subbab berikutnya ("Contoh ada setiap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dari luar" sebagai bekal masuk; tanpa bekal itu, contoh setiap ada kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh ada setiap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh ada setiap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh ada setiap secara tepat dalam rangkaian kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan contoh ada setiap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh ada setiap dalam kuantor bersarang</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh ada setiap sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — contoh ada setiap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh ada setiap diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh ada setiap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh ada setiap dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada contoh ada setiap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh ada setiap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh ada setiap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor bersarang. Ruang subbab sebelumnya ("Contoh setiap ada") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh setiap ada" sebagai bekal masuk; tanpa bekal itu, contoh ada setiap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh ada setiap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh ada setiap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuantor bersarang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian kuantor bersarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menegasikan dari luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam kuantor bersarang</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menegasikan dari luar sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (latihan menegasikan dari luar) diurai lebih dulu, sebab kekeliruan pada kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menegasikan dari luar diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menegasikan dari luar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menegasikan dari luar dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada latihan menegasikan dari luar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menegasikan dari luar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menegasikan dari luar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor bersarang. Ruang subbab sebelumnya ("Contoh ada setiap") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh ada setiap" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menegasikan dari luar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian kuantor bersarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan kuantor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam kuantor bersarang</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa urutan kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor bersarang diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor bersarang. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor bersarang untuk dipakai pada bab berikutnya, "Urutan kuantor mempengaruhi arti". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor bersarang dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Pengenalan kuantor bersarang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pernyataan dengan dua kuantor, cara membaca lingkupnya, dan hubungan kuantor dengan variabel serta domain. Pembahasan dibatasi pada struktur dan penafsiran dasar, bukan pembuktian formal atau negasi kalimat berkuantor; rujukan umum: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Struktur dua kuantor berturut dalam satu pernyataan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan susunan dasar dua kuantor yang diterapkan secara berturut-turut pada satu predikat. Urutan simbol, variabel, dan predikat menentukan cara pernyataan dibaca serta kondisi yang harus dipenuhi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi dua kuantor, variabel yang dikenainya, dan predikat yang menjadi bagian dalam suatu pernyataan.</p>
+<h4>Poin bahasan</h4><ul><li>Bentuk umum pernyataan bersarang, misalnya $\forall x\,\exists y\,P(x,y)$ dan $\exists x\,\forall y\,P(x,y)$.</li><li>Fungsi kuantor universal ($\forall$) dan eksistensial ($\exists$) dalam menyatakan cakupan objek.</li><li>Peran urutan kuantor dan predikat dalam membentuk satu kalimat logika.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan berkuantor bersarang adalah pernyataan yang memuat lebih dari satu kuantor dengan variabel yang terikat pada predikat, seperti $\forall x\exists y\,P(x,y)$. Predikat $P(x,y)$ menyatakan sifat atau hubungan yang dinilai berdasarkan pasangan nilai bagi $x$ dan $y$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengenali strukturnya, tandai kuantor dari kiri ke kanan, catat variabel tepat setelah setiap kuantor, lalu identifikasi predikat yang berada dalam lingkup kuantor tersebut. Sebagai pola, $\forall x\exists y\,P(x,y)$ menyatakan bahwa setiap nilai $x$ harus dapat dipasangkan dengan sedikitnya satu nilai $y$ yang membuat $P(x,y)$ benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain bilangan bulat, $\forall x\exists y\,(y=x+1)$ menyatakan bahwa setiap bilangan bulat memiliki bilangan bulat berikutnya. Latihan: tandai kuantor, variabel, dan predikat dalam $\exists a\forall b\,(a\leq b)$, dengan domain bilangan bulat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan bentuk sintaksis dan makna dasar, tanpa membahas kesetaraan logis atau teknik pembuktian; pembuktian dapat dikembangkan pada bab inferensi predikat.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pengenalan predikat dan kuantor tunggal, sedangkan pemahaman struktur ini menjadi dasar pembacaan lingkup pada subbab berikutnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap dua urutan kuantor sebagai susunan yang dapat dipertukarkan tanpa mengubah makna.</p>
+</details>
+<details>
+<summary><h3>B. Aturan pembacaan lingkup (scope) dari luar ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini melatih pembacaan pernyataan bersarang dengan mengikuti urutan kuantor dari bagian terluar menuju predikat di bagian terdalam. Penentuan lingkup membantu menjelaskan nilai mana yang harus dipilih dan kapan pilihan itu dibuat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguraikan makna pernyataan dua kuantor dengan menyebutkan lingkup dan urutan pembacaannya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor terluar menentukan tuntutan awal terhadap variabel pertamanya.</li><li>Kuantor berikutnya dibaca setelah nilai variabel terluar ditetapkan atau dipertimbangkan.</li><li>Predikat di bagian terdalam dinilai setelah nilai semua variabel terkait tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lingkup kuantor adalah bagian rumus yang dikenai kuantor tersebut; dalam $\forall x(\exists y\,P(x,y))$, lingkup $\forall x$ mencakup seluruh bagian dalam tanda kurung. Kurung dapat memperjelas pengelompokan, sedangkan urutan kuantor tetap menjadi petunjuk penting tentang cara membaca pernyataan (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca $\forall x\exists y\,P(x,y)$ sebagai “untuk setiap $x$, terdapat $y$ sehingga $P(x,y)$,” kemudian periksa predikatnya. Baca $\exists x\forall y\,P(x,y)$ sebagai “terdapat $x$ sehingga untuk setiap $y$, $P(x,y)$”; penetapan $x$ terjadi sebelum tuntutan universal atas $y$ diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\forall x\exists y\,(y&gt;x)$ berarti untuk setiap bilangan bulat $x$ ada bilangan bulat $y$ yang lebih besar, misalnya $y=x+1$. Latihan: tuliskan dengan kata-kata $\exists x\forall y\,(x\geq y)$ pada domain bilangan bulat dan jelaskan urutan lingkupnya.</p>
+<h4>Batas Cakupan</h4><p>Pembacaan di sini menggunakan bentuk standar dengan dua kuantor; variasi tanda kurung yang kompleks dan evaluasi rumus bertingkat lebih panjang dibahas pada materi logika predikat lanjutan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan notasi pada Subbab A dan menyiapkan pembandingan pola universal-lalu-eksistensial serta eksistensial-lalu-universal (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membaca kuantor kedua seolah-olah berdiri sendiri dan mengabaikan nilai variabel yang sudah dikenai kuantor terluar.</p>
+</details>
+<details>
+<summary><h3>C. Contoh awal pola untuk setiap ada (∀x∃y)</h3></summary>
+<p><strong>Brief:</strong> Pola $\forall x\exists y$ menyatakan bahwa setiap objek pada domain memiliki setidaknya satu pasangan yang memenuhi hubungan tertentu. Pilihan pasangan $y$ boleh bergantung pada nilai $x$ yang sedang diperiksa.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan dan menilai satu pernyataan berpola $\forall x\exists y$ dengan menyebutkan peran masing-masing kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Makna “untuk setiap $x$” diikuti “ada $y$”.</li><li>Kemungkinan bahwa pasangan $y$ berbeda untuk nilai $x$ yang berbeda.</li><li>Pengujian pola melalui contoh konkret dan domain yang dinyatakan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\forall x\exists y\,P(x,y)$, setiap nilai $x$ dalam domain harus mempunyai sekurang-kurangnya satu nilai $y$ dalam domain sehingga $P(x,y)$ benar. Kuantor eksistensial berada di dalam lingkup kuantor universal, sehingga saksi $y$ dapat berubah mengikuti $x$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji pola ini, ambil sembarang nilai $x$ dari domain, lalu cari sedikitnya satu $y$ yang membuat predikat benar. Jika satu nilai $x$ tidak memiliki pasangan yang memenuhi predikat, pernyataan universal tersebut salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\forall x\exists y\,(x+y=0)$ benar karena untuk setiap $x$ dapat dipilih $y=-x$. Latihan: tentukan benar atau salah $\forall x\exists y\,(x&lt;y)$ pada domain bilangan asli $\{1,2,3,\ldots\}$ dan berikan pilihan $y$ yang sesuai untuk sembarang $x$.</p>
+<h4>Batas Cakupan</h4><p>Contoh berfokus pada relasi sederhana dan domain yang dinyatakan, bukan pada pembuktian umum dengan teknik formal atau pembahasan himpunan kosong.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan aturan pembacaan pada Subbab B dan menjadi pembanding langsung bagi pola $\exists x\forall y$ pada Subbab D (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menuntut satu nilai $y$ yang sama untuk semua $x$, padahal pola ini hanya mensyaratkan adanya pasangan $y$ bagi setiap $x$.</p>
+</details>
+<details>
+<summary><h3>D. Contoh awal pola ada untuk setiap (∃x∀y)</h3></summary>
+<p><strong>Brief:</strong> Pola $\exists x\forall y$ menyatakan adanya satu objek $x$ yang memenuhi hubungan dengan setiap objek $y$ dalam domain. Berbeda dari pola pada subbab sebelumnya, nilai $x$ harus dipilih sebelum semua nilai $y$ diperiksa.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menafsirkan pernyataan berpola $\exists x\forall y$ dan membedakannya dari pernyataan berpola $\forall x\exists y$.</p>
+<h4>Poin bahasan</h4><ul><li>Makna “ada $x$” yang memenuhi tuntutan untuk seluruh $y$.</li><li>Peran satu saksi tetap bagi kuantor eksistensial terluar.</li><li>Pengaruh domain terhadap kebenaran pernyataan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\exists x\forall y\,P(x,y)$, harus ada satu nilai $x$ dalam domain sehingga $P(x,y)$ benar untuk setiap nilai $y$ dalam domain. Kuantor eksistensial terluar memilih saksi yang sama untuk seluruh pemeriksaan universal (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji pola ini, cari satu kandidat $x$, lalu periksa apakah predikat berlaku bagi setiap $y$; jika setiap kandidat $x$ gagal untuk setidaknya satu $y$, pernyataan salah. Dalam $\exists x\forall y\,P(x,y)$, jangan mengganti saksi $x$ pada setiap langkah pemeriksaan $y$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\exists x\forall y\,(x\leq y)$ salah karena tidak ada bilangan bulat terkecil. Latihan: tentukan benar atau salah $\exists x\forall y\,(x+y=y)$ pada domain bilangan bulat dan jelaskan nilai $x$ yang diuji.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pola dan evaluasi contoh, tanpa membahas kuantor pada domain yang berubah-ubah atau teknik pembuktian formal.</p>
+<h4>Keterkaitan</h4><p>Pemahaman pola $\forall x\exists y$ menjadi pembanding, sedangkan pengamatan variabel dan domain pada subbab ini mendukung pemetaan batas domain di Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah membolehkan saksi $x$ berubah-ubah untuk setiap $y$, sehingga pola tersebut keliru dibaca seperti $\forall y\exists x$.</p>
+</details>
+<details>
+<summary><h3>E. Identifikasi variabel bebas dan terikat pada predikat majemuk</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan variabel yang berada dalam lingkup kuantor dari variabel yang belum diikat oleh kuantor. Pemeriksaan dilakukan pada rumus yang dapat memuat beberapa predikat dan penghubung logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menandai variabel bebas dan variabel terikat pada rumus predikat majemuk dengan menyertakan lingkup kuantor yang mengikatnya.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor mengikat kemunculan variabel yang berada dalam lingkupnya.</li><li>Variabel bebas adalah variabel yang kemunculannya tidak terikat oleh kuantor terkait.</li><li>Rumus majemuk dapat memiliki beberapa lingkup dan kemunculan variabel yang perlu ditelaah secara terpisah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kemunculan variabel disebut terikat jika berada dalam lingkup kuantor yang menggunakan variabel tersebut, misalnya $x$ pada $\forall x\,P(x)$. Variabel disebut bebas jika tidak diikat oleh kuantor dalam rumus, seperti $z$ pada $\forall x\,(P(x)\land Q(z))$ (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengidentifikasi variabel, tandai setiap kuantor beserta lingkupnya, lalu cocokkan nama variabel yang dikuantifikasi dengan setiap kemunculannya di dalam lingkup tersebut. Pada $\forall x\,(P(x,y)\land\exists y\,Q(x,y))$, kemunculan $x$ terikat oleh kuantor universal, sedangkan kemunculan $y$ pada $P(x,y)$ bebas dan kemunculan $y$ pada $Q(x,y)$ terikat oleh kuantor eksistensial lokal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam $\exists a\,(R(a,b)\land\forall b\,S(a,b))$, kemunculan $a$ terikat, kemunculan $b$ pada $R(a,b)$ bebas, dan kemunculan $b$ pada $S(a,b)$ terikat oleh kuantor di dalam kurung. Latihan: tandai semua kemunculan variabel bebas dan terikat pada $\forall x\,(P(x,z)\lor\exists z\,Q(x,z))$.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan ini mencakup identifikasi variabel pada rumus sederhana, bukan aturan penggantian variabel atau transformasi rumus yang memerlukan penghindaran benturan nama.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memanfaatkan pemahaman lingkup dari Subbab B dan mendukung ketelitian dalam membaca predikat serta kuantor bersarang (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan umum ialah menganggap semua kemunculan nama variabel otomatis terikat oleh kuantor terdekat tanpa memeriksa lingkupnya.</p>
+</details>
+<details>
+<summary><h3>F. Pemetaan batas domain untuk masing-masing variabel</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memetakan domain yang menjadi batas nilai bagi setiap variabel dalam pernyataan berkuantor. Domain perlu dinyatakan dengan jelas karena perubahan domain dapat mengubah nilai kebenaran suatu kalimat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mencatat domain bagi setiap variabel dan menggunakannya untuk menafsirkan satu pernyataan dengan kuantor bersarang.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menyediakan himpunan nilai yang dapat diambil oleh variabel.</li><li>Domain dapat dinyatakan secara global atau dirinci bagi variabel yang berbeda.</li><li>Nilai kebenaran kalimat kuantor ditentukan dengan memperhatikan domain dan predikat sekaligus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain suatu variabel adalah himpunan objek yang menjadi cakupan kuantornya; misalnya $\forall x\in\mathbb{Z}$ membatasi $x$ pada bilangan bulat. Jika domain variabel berbeda, penulisannya perlu menegaskan masing-masing batas, seperti $\forall x\in A\,\exists y\in B\,P(x,y)$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai rumus, tuliskan domain untuk setiap variabel, kemudian periksa kuantor dari luar ke dalam dengan hanya menggunakan nilai yang diizinkan. Contohnya, $\forall x\in\mathbb{Z}\,\exists y\in\mathbb{Z}\,(y=x+1)$ benar, sedangkan jika $y$ dibatasi pada himpunan $\{0\}$, kebenarannya tidak otomatis berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk $x\in\{1,2\}$ dan $y\in\{2,3\}$, kalimat $\forall x\exists y\,(x&lt;y)$ benar: bagi $x=1$ dapat dipilih $y=2$, sedangkan bagi $x=2$ dapat dipilih $y=3$. Latihan: untuk domain yang sama, tentukan nilai kebenaran $\exists y\forall x\,(x&lt;y)$ dan tuliskan saksi atau alasan kegagalannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada domain yang ditentukan secara eksplisit, tanpa mengembangkan pembahasan domain kosong atau semantik model secara formal.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum pengaruh urutan kuantor dari Subbab C dan D serta ketelitian variabel dari Subbab E, sebagai dasar untuk mempelajari negasi kalimat berkuantor (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menilai pernyataan hanya dari bentuk predikat tanpa memeriksa apakah nilai saksi yang diperlukan termasuk dalam domain variabelnya.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Urutan kuantor mempengaruhi arti</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui setiap lalu ada; Ada lalu setiap; Contoh bilangan; Membandingkan dua kalimat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan urutan kuantor mempengaruhi arti sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Setiap lalu ada</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setiap lalu ada secara tepat dalam rangkaian urutan kuantor mempengaruhi arti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setiap lalu ada tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setiap lalu ada dalam urutan kuantor mempengaruhi arti</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setiap lalu ada dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — setiap lalu ada — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di urutan kuantor mempengaruhi arti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setiap lalu ada bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setiap lalu ada dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi urutan kuantor mempengaruhi arti diambil kasus yang memuat setiap lalu ada, lalu setiap lalu ada dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setiap lalu ada dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setiap lalu ada harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini urutan kuantor mempengaruhi arti dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Ada lalu setiap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setiap lalu ada meletakkan bekal bagi seluruh rangkaian urutan kuantor mempengaruhi arti. Ke depan, hasilnya diteruskan ke "Ada lalu setiap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan urutan kuantor mempengaruhi arti dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ada lalu setiap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ada lalu setiap secara tepat dalam rangkaian urutan kuantor mempengaruhi arti. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ada lalu setiap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ada lalu setiap dalam urutan kuantor mempengaruhi arti</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ada lalu setiap sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — ada lalu setiap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam urutan kuantor mempengaruhi arti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ada lalu setiap diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ada lalu setiap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ada lalu setiap dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada ada lalu setiap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ada lalu setiap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ada lalu setiap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam urutan kuantor mempengaruhi arti. Ruang subbab sebelumnya ("Setiap lalu ada") dan subbab berikutnya ("Contoh bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setiap lalu ada" sebagai bekal masuk; tanpa bekal itu, ada lalu setiap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ada lalu setiap sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan secara tepat dalam rangkaian urutan kuantor mempengaruhi arti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan dalam urutan kuantor mempengaruhi arti</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh bilangan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (contoh bilangan) diurai lebih dulu, sebab kekeliruan pada urutan kuantor mempengaruhi arti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bilangan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi urutan kuantor mempengaruhi arti diambil kasus yang memuat contoh bilangan, lalu contoh bilangan dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini urutan kuantor mempengaruhi arti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ada lalu setiap") dan subbab berikutnya ("Membandingkan dua kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ada lalu setiap" sebagai bekal masuk; tanpa bekal itu, contoh bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan urutan kuantor mempengaruhi arti dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh bilangan, kekeliruan khas pembaca adalah tertukar antara contoh bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan dua kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua kalimat secara tepat dalam rangkaian urutan kuantor mempengaruhi arti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dua kalimat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dua kalimat dalam urutan kuantor mempengaruhi arti</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dua kalimat dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — membandingkan dua kalimat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam urutan kuantor mempengaruhi arti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dua kalimat bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dua kalimat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi urutan kuantor mempengaruhi arti diambil kasus yang memuat membandingkan dua kalimat, lalu membandingkan dua kalimat dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dua kalimat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dua kalimat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam urutan kuantor mempengaruhi arti. Ruang subbab sebelumnya ("Contoh bilangan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan" sebagai bekal masuk; tanpa bekal itu, membandingkan dua kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan urutan kuantor mempengaruhi arti dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dua kalimat, kekeliruan khas pembaca adalah tertukar antara membandingkan dua kalimat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian urutan kuantor mempengaruhi arti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam urutan kuantor mempengaruhi arti</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa urutan kuantor) diurai lebih dulu, sebab kekeliruan pada urutan kuantor mempengaruhi arti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi urutan kuantor mempengaruhi arti diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini urutan kuantor mempengaruhi arti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan dua kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal urutan kuantor mempengaruhi arti untuk dipakai pada bab berikutnya, "Kuantor universal ganda". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan urutan kuantor mempengaruhi arti dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Pengaruh urutan kuantor terhadap makna</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana pertukaran urutan kuantor mengubah makna, kekuatan pernyataan, dan pola pemilihan saksi. Pembahasan dibatasi pada predikat dua variabel dan contoh dasar; untuk landasan kuantor, lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis makna ∀x∃y P(x,y) dengan ketergantungan saksi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menafsirkan pernyataan berkuantor universal yang diikuti kuantor eksistensial. Fokusnya ialah bahwa saksi untuk $y$ boleh dipilih setelah nilai $x$ diketahui, sehingga saksi dapat berbeda untuk nilai $x$ yang berbeda.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan makna $\forall x\exists y\,P(x,y)$ dan menentukan saksi yang sesuai untuk setiap nilai $x$ dalam suatu domain terbatas.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan pembacaan: untuk setiap $x$ dalam domain, terdapat setidaknya satu $y$ yang memenuhi $P(x,y)$.</li><li>Pilihan $y$ bergantung pada nilai $x$ yang sedang diperiksa; tidak disyaratkan satu nilai $y$ yang berlaku untuk semua $x$.</li><li>Dalam domain terbatas, kebenaran dapat diuji dengan memeriksa setiap $x$ dan mencari paling sedikit satu pasangan yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $D$ untuk kedua variabel, $\forall x\exists y\,P(x,y)$ benar jika untuk setiap $a\in D$ terdapat $b\in D$ sehingga $P(a,b)$ benar. Saksi eksistensial dapat dinyatakan sebagai fungsi pilihan $f$ dengan syarat $P(x,f(x))$ untuk setiap $x\in D$, jika pemilihan tersebut dapat dirumuskan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa pernyataan dalam urutan kuantornya: ambil sembarang $x$, lalu cari nilai $y$ yang membuat $P(x,y)$ benar. Untuk menolak pernyataan, cukup temukan satu $x$ yang tidak memiliki satu pun pasangan $y$ yang memenuhi predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan bulat dan $P(x,y)$ berupa $y=x+1$, pernyataan $\forall x\exists y\,P(x,y)$ benar: bagi setiap $x$, pilih $y=x+1$. Latihan: pada domain $\{1,2,3\}$, tentukan benar atau salahnya $\forall x\exists y\,(x+y=4)$ dan tuliskan saksi $y$ untuk setiap $x$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas keberadaan fungsi pilihan dalam konteks teori himpunan; materi lanjutan dapat dirujuk pada pembahasan kuantor dan fungsi dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan predikat menjadi prasyarat, sedangkan variasi urutan kuantor pada Subbab B dan C menjadi penerapan langsungnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap bahwa satu saksi $y$ harus berlaku bagi semua $x$, padahal tuntutan itu tidak terkandung dalam urutan $\forall x\exists y$.</p>
+</details>
+<details>
+<summary><h3>B. Analisis makna ∃y∀x P(x,y) dengan saksi tunggal seragam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan pernyataan yang terlebih dahulu memilih satu nilai $y$, kemudian menuntut agar nilai itu memenuhi predikat untuk setiap $x$. Saksi eksistensial harus tetap sama sepanjang pemeriksaan universal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan peran saksi pada $\exists y\forall x\,P(x,y)$ dari saksi pada $\forall x\exists y\,P(x,y)$ melalui contoh dan kontra contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pernyataan menyatakan adanya satu $y$ yang memenuhi $P(x,y)$ untuk semua nilai $x$ dalam domain.</li><li>Nilai $y$ dipilih sebelum semua $x$ diperiksa, sehingga tidak boleh berubah ketika $x$ berubah.</li><li>Untuk membuktikan pernyataan, tunjukkan saksi lalu verifikasi predikat untuk seluruh nilai $x$; untuk menyangkalnya, tunjukkan bahwa setiap calon saksi gagal pada suatu $x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists y\forall x\,P(x,y)$ benar pada domain $D$ jika terdapat $b\in D$ sehingga untuk setiap $a\in D$, $P(a,b)$ benar. Nilai $b$ itu merupakan saksi tunggal seragam terhadap seluruh pilihan $x$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun pembuktian dengan memilih calon $b$ terlebih dahulu, kemudian ambil sembarang $x$ dan buktikan $P(x,b)$. Dalam pemeriksaan hingga, cari satu kolom $y$ yang seluruh pasangannya terhadap baris-baris $x$ memenuhi predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan bulat dan $P(x,y)$ berupa $x+y=x$, pernyataan $\exists y\forall x\,P(x,y)$ benar dengan saksi $y=0$. Latihan: pada domain $\{1,2,3\}$, tentukan apakah $\exists y\forall x\,(x+y=4)$ benar; jika salah, tunjukkan mengapa setiap calon $y$ gagal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menelaah kuantor eksistensial dan universal pada predikat dua variabel, bukan kuantor bertingkat yang lebih panjang atau kuantor dalam bahasa formal tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Konsep saksi eksistensial melanjutkan pemahaman tentang pembuktian pernyataan berkuantor dan menjadi dasar perbandingan nilai kebenaran pada Subbab C (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah mengganti saksi $y$ ketika menemukan nilai $x$ yang tidak cocok, padahal $\exists y\forall x$ mensyaratkan satu saksi yang tetap.</p>
+</details>
+<details>
+<summary><h3>C. Perbandingan nilai kebenaran pada persamaan x + y = 0 di ℝ</h3></summary>
+<p><strong>Brief:</strong> Persamaan $x+y=0$ digunakan untuk membandingkan dua urutan kuantor pada domain bilangan real. Contoh ini memperlihatkan bahwa setiap bilangan real memiliki lawan aditif, tetapi tidak ada satu bilangan real yang menjadi lawan aditif bagi semua bilangan real.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran kedua urutan kuantor untuk $x+y=0$ di $\mathbb{R}$ dan memberikan alasan menggunakan saksi atau kontra contoh.</p>
+<h4>Poin bahasan</h4><ul><li>$\forall x\exists y\,(x+y=0)$ benar karena untuk setiap $x\in\mathbb{R}$ dapat dipilih $y=-x$.</li><li>$\exists y\forall x\,(x+y=0)$ salah karena satu nilai $y$ tidak dapat memenuhi persamaan untuk semua $x$.</li><li>Perbedaan terletak pada ketergantungan saksi: pada urutan pertama $y$ berubah mengikuti $x$, sedangkan pada urutan kedua $y$ harus tetap.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Di sini kedua kuantor berkisar pada $\mathbb{R}$ dan predikatnya adalah $P(x,y)\equiv x+y=0$. Negasi kedua bentuknya ialah $\exists x\forall y\,(x+y\ne0)$ dan $\forall y\exists x\,(x+y\ne0)$, sesuai aturan negasi kuantor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk bentuk pertama, ambil sembarang $x$ dan tetapkan $y=-x$, lalu substitusikan sehingga $x+(-x)=0$. Untuk bentuk kedua, calon saksi apa pun $y$ digagalkan dengan memilih $x=1-y$, sebab $x+y=1\ne0$.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika $x=7$, saksi bagi bentuk pertama adalah $y=-7$; jika $x=-2$, saksinya $y=2$. Latihan: tuliskan satu saksi untuk $x=3{,}5$, lalu buktikan bahwa bentuk $\exists y\forall x\,(x+y=0)$ salah dengan memilih $x$ yang bergantung pada calon saksi $y$.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menggunakan sifat dasar penjumlahan bilangan real; pembuktian aksiomatik struktur bilangan real berada di luar cakupan dan dapat dipelajari dalam buku analisis real.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan pola saksi pada Subbab A dan B serta menyiapkan pembahasan kalimat alami yang maknanya peka terhadap urutan kuantor (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering muncul ialah menyimpulkan kedua bentuk sama-sama benar karena untuk setiap $x$ memang dapat ditemukan lawannya, tanpa memeriksa tuntutan saksi tetap pada bentuk kedua.</p>
+</details>
+<details>
+<summary><h3>D. Pasangan kalimat alami yang berubah arti saat kuantor ditukar</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerjemahkan urutan kuantor ke dalam kalimat bahasa Indonesia agar perubahan makna dapat dikenali tanpa bergantung pada simbol semata. Contoh dipilih dengan domain dan relasi yang dinyatakan secara jelas untuk menghindari ambiguitas.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan dua kalimat alami yang menyatakan urutan kuantor berbeda dan menjelaskan perubahan maknanya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Pasangan bentuk umum: “Untuk setiap $x$, ada $y$ yang memenuhi $P(x,y)$” dan “Ada $y$ yang untuk setiap $x$ memenuhi $P(x,y)$”.</li><li>Contoh relasional: pada himpunan orang dan buku, “setiap orang membaca suatu buku” tidak sama dengan “ada satu buku yang dibaca setiap orang”.</li><li>Frasa seperti “suatu buku” dapat menyatakan pilihan yang berbeda bagi tiap orang atau satu buku yang sama; penulisan formal menghilangkan keraguan tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $P(x,y)$ berarti “orang $x$ membaca buku $y$”, maka bentuk pertama ialah $\forall x\exists y\,P(x,y)$ dan bentuk kedua ialah $\exists y\forall x\,P(x,y)$. Domain $x$ adalah orang yang dibahas, sedangkan domain $y$ adalah buku yang dibahas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain kedua variabel dan makna predikat, lalu terjemahkan kuantor dari kiri ke kanan. Uji apakah objek yang diperkenalkan oleh “ada” boleh berubah mengikuti objek universal; jika boleh berubah, gunakan $\forall x\exists y$, dan jika harus tetap sama, gunakan $\exists y\forall x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam sebuah kelas, “setiap siswa meminjam suatu buku” mengizinkan buku berbeda bagi siswa yang berbeda, sedangkan “ada satu buku yang dipinjam setiap siswa” menunjuk buku yang sama untuk seluruh kelas. Latihan: formalkan kedua kalimat tersebut dengan predikat $M(s,b)$, lalu jelaskan perbedaan maknanya dalam dua kalimat.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini mengandaikan domain orang dan buku telah ditentukan serta tidak membahas implikatur atau konteks pragmatik dalam percakapan sehari-hari.</p>
+<h4>Keterkaitan</h4><p>Penerjemahan ini mengandalkan pengenalan kuantor dan predikat, lalu mengantar peserta didik pada hubungan implikasi formal di Subbab E (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membaca “ada suatu buku” pada kedua kalimat sebagai buku yang sama, tanpa memperhatikan posisi kuantor eksistensial.</p>
+</details>
+<details>
+<summary><h3>E. Hubungan implikasi satu arah ∃y∀x P(x,y) → ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membuktikan bahwa pernyataan dengan saksi seragam mengimplikasikan pernyataan yang mengizinkan saksi bergantung pada $x$. Arah sebaliknya tidak berlaku secara umum, sebagaimana ditunjukkan oleh contoh persamaan pada $\mathbb{R}$.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan implikasi $\exists y\forall x\,P(x,y)\to\forall x\exists y\,P(x,y)$ dan memberikan kontra contoh untuk implikasi kebalikannya.</p>
+<h4>Poin bahasan</h4><ul><li>Jika terdapat satu $y_0$ yang memenuhi $P(x,y_0)$ untuk setiap $x$, maka untuk setiap $x$ dapat dipilih $y_0$ sebagai saksinya.</li><li>Implikasi tersebut berlaku ketika kedua bentuk memakai domain dan predikat yang sama.</li><li>Implikasi balik tidak dijamin, sebab saksi yang tersedia untuk satu $x$ mungkin berbeda dari saksi untuk $x$ yang lain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain tak kosong yang sama, $\exists y\forall x\,P(x,y)$ menyatakan adanya saksi seragam, sedangkan $\forall x\exists y\,P(x,y)$ menyatakan tersedianya saksi untuk setiap $x$. Simbol $\to$ menyatakan implikasi material: jika anteseden benar, konsekuen harus benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil saksi $y_0$ dari anteseden $\exists y\forall x\,P(x,y)$; untuk sembarang $x$, berlaku $P(x,y_0)$, sehingga saksi bagi kuantor eksistensial pada konsekuen dapat dipilih sebagai $y_0$. Untuk membantah implikasi balik, cari predikat yang membuat bentuk pertama pada pasangan urutan salah dan bentuk kedua benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk $P(x,y)\equiv x+y=0$ di $\mathbb{R}$, bentuk $\exists y\forall x\,P(x,y)$ salah, sedangkan $\forall x\exists y\,P(x,y)$ benar; karena itu pasangan ini menunjukkan bahwa implikasi kebalikan tidak berlaku umum. Latihan: tuliskan bukti formal implikasi satu arah dengan saksi $y_0$ dan gunakan persamaan tersebut sebagai kontra contoh arah balik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas implikasi antara dua pola kuantor dengan domain yang sama; perubahan domain atau predikat harus dianalisis terpisah.</p>
+<h4>Keterkaitan</h4><p>Pembuktian memakai aturan kuantor dan strategi saksi yang telah dipelajari, lalu dapat dilanjutkan ke pembuktian formal dan negasi pernyataan berkuantor (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menganggap implikasi satu arah sebagai kesetaraan, padahal saksi yang bergantung pada $x$ belum tentu dapat diganti dengan satu saksi seragam.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Kuantor universal ganda</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui untuk setiap x dan y; Contoh sifat komutatif; Memeriksa kebenaran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor universal ganda sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Untuk setiap x dan y</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan untuk setiap x dan y secara tepat dalam rangkaian kuantor universal ganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok untuk setiap x tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok untuk setiap x dalam kuantor universal ganda</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti untuk setiap x dan y sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — untuk setiap x — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor universal ganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur untuk setiap x dan y diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi untuk setiap x dan y pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus untuk setiap x dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada untuk setiap x dan y, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data untuk setiap x yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang untuk setiap x dan y dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor universal ganda. Ruang subbab berikutnya ("Contoh sifat komutatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, untuk setiap x dan y meletakkan bekal bagi seluruh rangkaian kuantor universal ganda. Ke depan, hasilnya diteruskan ke "Contoh sifat komutatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil untuk setiap x dan y sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada untuk setiap x dan y rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuantor universal ganda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sifat komutatif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sifat komutatif secara tepat dalam rangkaian kuantor universal ganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sifat komutatif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sifat komutatif dalam kuantor universal ganda</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sifat komutatif dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — contoh sifat komutatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor universal ganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sifat komutatif bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sifat komutatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor universal ganda diambil kasus yang memuat contoh sifat komutatif, lalu contoh sifat komutatif dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sifat komutatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sifat komutatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor universal ganda. Ruang subbab sebelumnya ("Untuk setiap x dan y") dan subbab berikutnya ("Memeriksa kebenaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Untuk setiap x dan y" sebagai bekal masuk; tanpa bekal itu, contoh sifat komutatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kebenaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor universal ganda dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sifat komutatif, kekeliruan khas pembaca adalah tertukar antara contoh sifat komutatif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kebenaran secara tepat dalam rangkaian kuantor universal ganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kebenaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kebenaran dalam kuantor universal ganda</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kebenaran sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa kebenaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor universal ganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kebenaran diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kebenaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kebenaran dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada memeriksa kebenaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kebenaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kebenaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor universal ganda. Ruang subbab sebelumnya ("Contoh sifat komutatif") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sifat komutatif" sebagai bekal masuk; tanpa bekal itu, memeriksa kebenaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kebenaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kebenaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuantor universal ganda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor universal ganda. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor universal ganda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor universal ganda</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor universal ganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor universal ganda. Ruang subbab sebelumnya ("Memeriksa kebenaran") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kebenaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuantor universal ganda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian kuantor universal ganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan hasil akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam kuantor universal ganda</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan hasil akhir dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan hasil akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor universal ganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan hasil akhir bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan hasil akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor universal ganda diambil kasus yang memuat menuliskan hasil akhir, lalu menuliskan hasil akhir dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan hasil akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan hasil akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor universal ganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor universal ganda untuk dipakai pada bab berikutnya, "Kuantor eksistensial ganda". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor universal ganda dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan hasil akhir, kekeliruan khas pembaca adalah tertukar antara menuliskan hasil akhir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas makna, pemakaian, dan pengujian pernyataan berbentuk kuantor universal ganda pada domain yang dinyatakan dengan jelas. Pembahasan dibatasi pada dua variabel terikat dan tidak mencakup kuantor eksistensial maupun negasi kuantor secara mendalam; landasan formal dapat ditinjau dalam <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Makna dan lingkup ∀x∀y P(x,y) atas domain Cartesian</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan pembacaan kuantor universal ganda sebagai syarat yang harus dipenuhi oleh setiap pasangan terurut dari dua domain. Penekanan diberikan pada lingkup kuantor, pasangan terurut, dan pentingnya menyebutkan domain sebelum menilai kebenaran pernyataan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan makna $\forall x\in A\,\forall y\in B\,P(x,y)$ dan mengidentifikasi himpunan pasangan yang harus diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Simbol $\forall x\in A\,\forall y\in B$ menyatakan bahwa syarat berlaku untuk setiap pilihan $x$ dari $A$ dan setiap pilihan $y$ dari $B$.</li><li>Pasangan yang diuji adalah seluruh unsur produk Kartesius $A\times B=\{(x,y)\mid x\in A\land y\in B\}$; urutan koordinat penting ketika predikat bergantung berbeda pada variabel pertama dan kedua.</li><li>Predikat $P(x,y)$ menjadi kalimat tertutup setelah kedua variabel terikat oleh kuantor; domain menentukan nilai yang boleh dimasukkan ke dalamnya.</li><li>Jika $A$ atau $B$ kosong, pernyataan universal atas produk tersebut benar secara vakum karena tidak ada pasangan yang melanggar predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $A$ dan $B$, $\forall x\in A\,\forall y\in B\,P(x,y)$ berarti setiap $(x,y)\in A\times B$ memenuhi $P(x,y)$. Notasi ringkas $\forall x\forall y\,P(x,y)$ hanya aman digunakan setelah domain kedua variabel diketahui dari konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah pernyataan menjadi “ambil sembarang $x\in A$ dan sembarang $y\in B$; buktikan $P(x,y)$.” Untuk menguji kebenaran pada domain berhingga, susun semua pasangan dari $A\times B$ dan evaluasi predikat pada setiap pasangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika $A=\{1,2\}$, $B=\{0,1\}$, dan $P(x,y)$ berarti $x+y\geq 1$, pasangan yang harus diuji ialah $(1,0),(1,1),(2,0),(2,1)$; semuanya memenuhi predikat. Latihan: tuliskan $A\times B$ untuk $A=\{a,b\}$ dan $B=\{1,2,3\}$, lalu tentukan apakah setiap pasangan memenuhi $x\neq y$ dengan asumsi simbol berasal dari himpunan berbeda.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas perbandingan kuantor universal dengan kuantor eksistensial secara formal; topik tersebut dirujuk ke bab kuantor campuran pada buku logika predikat.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan variabel terikat menjadi prasyarat untuk memformalkan sifat operasi pada Subbab B dan mengikuti penjelasan kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap $\forall x\forall y$ hanya meminta satu pasangan contoh, padahal setiap pasangan dalam produk domain harus memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>B. Formalisasi sifat komutatif dan asosiatif operasi bilangan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menggunakan kuantor universal ganda untuk menyatakan sifat komutatif operasi biner pada domain bilangan. Sifat asosiatif diperkenalkan sebagai perluasan pola yang melibatkan tiga variabel, agar batas penggunaan dua kuantor tetap terlihat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan sifat komutatif dengan dua kuantor universal dan membedakan jumlah variabel yang diperlukan untuk menyatakan sifat asosiatif.</p>
+<h4>Poin bahasan</h4><ul><li>Operasi biner $\star$ pada himpunan $S$ memetakan setiap pasangan unsur $S\times S$ ke suatu hasil, yakni $a\star b\in S$.</li><li>Sifat komutatif menyatakan bahwa pertukaran dua masukan tidak mengubah hasil, sedangkan domain operasi harus disebutkan.</li><li>Sifat asosiatif membandingkan dua pengelompokan tiga masukan, sehingga bentuk umumnya memerlukan kuantor untuk $x,y,z$.</li><li>Sifat suatu operasi tidak otomatis berlaku pada semua operasi atau semua domain; klaim perlu diuji terhadap definisi operasi yang diberikan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Operasi $\star$ komutatif pada $S$ jika $\forall x\in S\,\forall y\in S\;(x\star y=y\star x)$. Operasi itu asosiatif pada $S$ jika $\forall x,y,z\in S\;((x\star y)\star z=x\star(y\star z))$, yang merupakan pernyataan universal tiga variabel.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memformalkan komutativitas, tentukan dahulu $S$ dan aturan $\star$, lalu nyatakan kesamaan hasil bagi sembarang $x,y\in S$. Untuk asosiativitas, gunakan tiga variabel dan bandingkan kedua pengelompokan tanpa menukar urutan unsur.</p>
+<h4>Contoh &amp; latihan</h4><p>Penjumlahan pada bilangan bulat komutatif: untuk setiap $x,y\in\mathbb Z$, berlaku $x+y=y+x$; penjumlahan juga asosiatif, dengan pernyataan memakai $x,y,z\in\mathbb Z$. Latihan: formalkan klaim bahwa perkalian bilangan real komutatif, kemudian tentukan apakah operasi pengurangan pada $\mathbb Z$ memenuhi klaim yang sama dengan menguji satu pasangan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teori struktur aljabar atau pembuktian aksioma operasi; rincian sifat operasi dirujuk ke buku aljabar abstrak.</p>
+<h4>Keterkaitan</h4><p>Notasi produk Kartesius pada Subbab A menjadi dasar, sedangkan keterampilan menguji pasangan dari Subbab C membantu membedakan klaim yang benar dan salah (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menuliskan sifat asosiatif dengan hanya dua variabel atau menganggap pertukaran urutan sama dengan perubahan pengelompokan.</p>
+</details>
+<details>
+<summary><h3>C. Uji kebenaran ∀x∀y dengan memeriksa pasangan kritis</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyusun strategi pemeriksaan pernyataan universal ganda dengan memanfaatkan struktur domain dan predikat. Untuk domain berhingga, semua pasangan dapat diperiksa; untuk domain tak berhingga, pasangan kritis membantu menemukan pola atau calon penyangkal, tetapi tidak menggantikan pembuktian umum.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memilih strategi pengujian yang tepat dan menjelaskan batas kesimpulan dari pemeriksaan pasangan pada domain berhingga maupun tak berhingga.</p>
+<h4>Poin bahasan</h4><ul><li>Pada domain berhingga, kebenaran universal ditentukan dengan memeriksa seluruh pasangan dalam $A\times B$, bukan hanya pasangan yang tampak representatif.</li><li>Pada domain tak berhingga, pasangan khusus dapat menguji klaim dan membantahnya, tetapi beberapa contoh yang berhasil tidak membuktikan klaim untuk semua pasangan.</li><li>Pasangan kritis dipilih berdasarkan bentuk predikat, misalnya nilai batas, unsur nol, unsur negatif, pasangan sama, atau pasangan dengan urutan dibalik.</li><li>Jika predikat berupa ketaksamaan, periksa nilai ekstrem atau kasus kesamaan; jika berupa kesamaan aljabar, sederhanakan kedua sisi untuk sembarang variabel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan kritis adalah pasangan $(x,y)$ yang dipilih untuk menyingkap kemungkinan kegagalan atau pola pada $P(x,y)$; istilah ini merupakan strategi pemeriksaan, bukan pengganti definisi kuantor. Untuk domain tak berhingga, pembuktian $\forall x\forall y\,P(x,y)$ tetap harus mencakup argumen yang berlaku bagi sembarang pasangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain dan bentuk predikat, lalu pilih metode: enumerasi lengkap untuk domain berhingga; pembuktian umum untuk klaim benar pada domain tak berhingga; atau pencarian pasangan yang membuat $P(x,y)$ salah untuk menguji klaim. Catat secara eksplisit apakah hasilnya merupakan bukti, pengujian terbatas, atau sanggahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim $\forall x,y\in\mathbb Z\;(x+y\geq x)$ gagal pada pasangan kritis $(0,-1)$ karena $-1\not\geq 0$; satu kegagalan cukup untuk menolak klaim. Latihan: uji klaim $\forall x,y\in\{1,2,3\}\;(x+y\leq 6)$ dengan enumerasi atau alasan yang mencakup seluruh pasangan, lalu nyatakan jumlah pasangan yang diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas optimasi algoritme untuk pencarian pasangan pada domain besar atau tak berhingga; pembahasan algoritmik dirujuk ke materi komputasi diskret.</p>
+<h4>Keterkaitan</h4><p>Daftar pasangan pada Subbab A dan formulasi sifat pada Subbab B menjadi prasyarat untuk memilih pemeriksaan yang efisien; prinsip pembuktian umum terkait dengan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan utama ialah menyimpulkan bahwa pernyataan universal benar setelah beberapa pasangan contoh berhasil, meskipun domainnya tak berhingga atau belum seluruhnya diperiksa.</p>
+</details>
+<details>
+<summary><h3>D. Hukum pertukaran urutan (∀x∀y P(x,y)) ≡ (∀y∀x P(x,y))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membahas bahwa dua kuantor universal sejenis dapat dipertukarkan urutannya tanpa mengubah makna, selama domain dan lingkup variabel tetap sama. Hukum ini dibedakan dari pertukaran kuantor yang jenisnya berbeda, yang pada umumnya tidak sah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dan menggunakan kesetaraan $\forall x\forall y\,P(x,y)\equiv\forall y\forall x\,P(x,y)$ pada domain yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Kedua urutan menuntut $P(x,y)$ benar untuk setiap pasangan yang diizinkan oleh domainnya.</li><li>Secara semantik, urutan pemeriksaan atas semua pasangan tidak mengubah himpunan pasangan yang harus memenuhi predikat.</li><li>Kesetaraan berlaku jika variabel terikat dan domain tetap terjaga; notasi dengan domain berbeda harus ditulis eksplisit.</li><li>Kesetaraan ini tidak berarti semua urutan kuantor dapat ditukar, khususnya ketika kuantor universal dan eksistensial bercampur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain tetap $A$ dan $B$, $\forall x\in A\,\forall y\in B\,P(x,y)$ setara dengan $\forall y\in B\,\forall x\in A\,P(x,y)$. Keduanya menyatakan bahwa setiap unsur produk $A\times B$ memenuhi $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan arah pertama, ambil sembarang $y\in B$, lalu sembarang $x\in A$; gunakan asumsi universal untuk memperoleh $P(x,y)$. Arah sebaliknya diperoleh dengan urutan pemilihan yang dibalik, tetap memakai pasangan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bilangan bulat, $\forall x\in\mathbb Z\,\forall y\in\mathbb Z\;(x+y=y+x)$ tetap setara ketika urutan kuantornya dibalik, karena kedua bentuk mencakup semua pasangan bilangan bulat. Latihan: tulis kedua urutan kuantor untuk $x\in\{1,2\}$ dan $y\in\{a,b\}$, lalu jelaskan mengapa himpunan pasangan yang tercakup tidak berubah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya membuktikan pertukaran dua kuantor universal dengan domain tetap; pertukaran kuantor campuran dan perubahan lingkup variabel dibahas pada materi negasi serta kuantor campuran.</p>
+<h4>Keterkaitan</h4><p>Konsep domain Cartesian dari Subbab A memberi dasar semantik hukum ini, sedangkan pembedaan lingkup kuantor sejalan dengan pembahasan formal Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menggeneralisasi hukum pertukaran dua kuantor universal menjadi izin untuk menukar sembarang kuantor tanpa memeriksa jenis dan domainnya.</p>
+</details>
+<details>
+<summary><h3>E. Penyangkal tunggal (x₀, y₀) untuk menggugurkan ∀x∀y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa satu pasangan yang memenuhi domain tetapi membuat predikat salah sudah cukup untuk menggugurkan pernyataan universal ganda. Pasangan tersebut berfungsi sebagai saksi kegagalan, bukan sebagai bukti bahwa semua pasangan gagal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membantah pernyataan $\forall x\in A\,\forall y\in B\,P(x,y)$ dengan menyajikan satu pasangan $\,(x_0,y_0)\in A\times B\,$ yang membuat $P(x_0,y_0)$ salah.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi dari klaim universal ganda memiliki bentuk $\exists x\in A\,\exists y\in B\,\neg P(x,y)$.</li><li>Penyangkal harus berasal dari domain yang dinyatakan; pasangan di luar domain tidak membantah klaim tersebut.</li><li>Langkah pemeriksaan meliputi substitusi nilai, evaluasi predikat, dan penjelasan kontradiksi terhadap klaim universal.</li><li>Satu penyangkal menggugurkan klaim, tetapi tidak menentukan apakah predikat salah pada satu, beberapa, atau hampir semua pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan $(x_0,y_0)$ disebut penyangkal bagi $\forall x\in A\,\forall y\in B\,P(x,y)$ jika $x_0\in A$, $y_0\in B$, dan $\neg P(x_0,y_0)$ benar. Secara logis, negasinya ialah $\neg(\forall x\in A\,\forall y\in B\,P(x,y))\equiv\exists x\in A\,\exists y\in B\,\neg P(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis klaim beserta domain, cari nilai yang berpeluang melanggar hubungan dalam $P$, lalu substitusikan pasangan calon tersebut. Verifikasi keanggotaan domain dan tunjukkan bahwa hasil substitusi membuat $P$ salah; jika salah satu syarat itu tidak terpenuhi, pasangan tersebut bukan penyangkal yang sah.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim $\forall x,y\in\mathbb R\;(x^2+y^2&gt;0)$ salah karena $(x_0,y_0)=(0,0)$ berada dalam $\mathbb R^2$ dan menghasilkan $0&gt;0$, yang salah. Latihan: bantah klaim $\forall x,y\in\mathbb Z\;(x-y\geq 0)$ dengan satu pasangan, lalu tuliskan negasi klaim menggunakan kuantor eksistensial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada penyangkal untuk dua kuantor universal dan tidak membahas strategi pembuktian eksistensial selain bentuk negasi yang diperlukan.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain pada Subbab A dan pemeriksaan pasangan kritis pada Subbab C mendukung pencarian penyangkal; kaidah pembuktian dan sanggahan juga dibahas oleh Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah memberikan pasangan yang membuat $P$ benar, atau pasangan di luar domain, lalu menyebutnya sebagai penyangkal bagi klaim universal.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Kuantor eksistensial ganda</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui ada x dan y; Contoh dua bilangan; Memeriksa kebenaran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor eksistensial ganda sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ada x dan y</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ada x dan y secara tepat dalam rangkaian kuantor eksistensial ganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ada x dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ada x dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ada x dan y sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (ada x) diurai lebih dulu, sebab kekeliruan pada kuantor eksistensial ganda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ada x dan y diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ada x dan y pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ada x dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada ada x dan y, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ada x yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ada x dan y dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor eksistensial ganda. Ruang subbab berikutnya ("Contoh dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ada x dan y meletakkan bekal bagi seluruh rangkaian kuantor eksistensial ganda. Ke depan, hasilnya diteruskan ke "Contoh dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ada x dan y sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua bilangan secara tepat dalam rangkaian kuantor eksistensial ganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua bilangan dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua bilangan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — contoh dua bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor eksistensial ganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor eksistensial ganda yang memuat contoh dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada contoh dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor eksistensial ganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ada x dan y") dan subbab berikutnya ("Memeriksa kebenaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ada x dan y" sebagai bekal masuk; tanpa bekal itu, contoh dua bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kebenaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kebenaran secara tepat dalam rangkaian kuantor eksistensial ganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kebenaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kebenaran dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kebenaran dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa kebenaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor eksistensial ganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kebenaran bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kebenaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor eksistensial ganda diambil kasus yang memuat memeriksa kebenaran, lalu memeriksa kebenaran dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kebenaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kebenaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor eksistensial ganda. Ruang subbab sebelumnya ("Contoh dua bilangan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa kebenaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor eksistensial ganda dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor eksistensial ganda. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor eksistensial ganda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor eksistensial ganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor eksistensial ganda diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor eksistensial ganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kebenaran") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kebenaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor eksistensial ganda dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian kuantor eksistensial ganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menegasikan dari luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menegasikan dari luar sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — latihan menegasikan dari luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor eksistensial ganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menegasikan dari luar diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menegasikan dari luar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menegasikan dari luar dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada latihan menegasikan dari luar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menegasikan dari luar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menegasikan dari luar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor eksistensial ganda. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menegasikan dari luar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian kuantor eksistensial ganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam kuantor eksistensial ganda</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa urutan kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor eksistensial ganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor eksistensial ganda diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor eksistensial ganda. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor eksistensial ganda untuk dipakai pada bab berikutnya, "Pola setiap ada". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor eksistensial ganda dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa urutan kuantor, kekeliruan khas pembaca adalah tertukar antara memeriksa urutan kuantor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas makna, pembuktian, dan evaluasi pernyataan dengan dua kuantor eksistensial, termasuk pembatasan domain dan relasi antarkomponen. Pembahasan berfokus pada logika predikat dasar; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> menjadi rujukan utama notasi dan kuantor.</p>
+<details>
+<summary><h3>A. Makna dan lingkup ∃x∃y P(x,y) pada domain gabungan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan cara membaca kuantor eksistensial ganda serta makna domain ketika variabel dapat mengambil nilai dari gabungan beberapa himpunan. Fokusnya adalah menentukan apakah ada setidaknya satu pasangan berurutan yang membuat predikat benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menafsirkan ∃x∃y P(x,y) pada domain gabungan dan menyebutkan syarat kebenarannya dengan tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor eksistensial menyatakan adanya paling sedikit satu nilai yang memenuhi predikat.</li><li>Urutan kuantor dibaca: pilih nilai x terlebih dahulu, lalu cari nilai y yang sesuai untuk nilai x tersebut.</li><li>Jika domainnya D = A ∪ B, setiap variabel dapat mengambil nilai dari seluruh anggota D, kecuali predikat atau notasi domain memberi batas tambahan.</li><li>Pasangan yang dicari adalah pasangan berurutan (x,y); urutan komponen dapat berpengaruh pada P.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan ∃x∃y P(x,y) benar pada domain D jika terdapat x₀ ∈ D dan y₀ ∈ D sehingga P(x₀,y₀) benar. Jika kedua variabel memiliki domain berbeda, batasnya ditulis eksplisit, misalnya ∃x ∈ A ∃y ∈ B P(x,y).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk domain gabungan D = A ∪ B, tafsirkan pernyataan sebagai $(\exists x \in D)(\exists y \in D)\,P(x,y)$. Periksa pasangan dari D × D dan berhenti ketika menemukan satu pasangan yang memenuhi; jika semua pasangan telah diperiksa tanpa hasil, pernyataan itu salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan D = {−1, 0, 2} dan P(x,y) menyatakan x &lt; y. Pasangan (−1,0) membuktikan bahwa ∃x∃y P(x,y) benar. Latihan: untuk D = {−2, 1, 3}, tentukan nilai kebenaran ∃x∃y (x + y = 0) dan tuliskan pasangan saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kuantor dengan domain bertipe kompleks atau kuantifikasi atas himpunan; pembatasan domain formal dapat diperdalam pada bab logika predikat di Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang predikat satu dan dua variabel menjadi prasyarat, sedangkan pembuktian dengan saksi pada subbab C menerapkan makna eksistensi ini; lihat Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap x dan y harus berasal dari bagian domain yang berbeda, padahal pada D = A ∪ B keduanya dapat berasal dari A, dari B, atau dari bagian mana pun dalam D.</p>
+</details>
+<details>
+<summary><h3>B. Contoh keberadaan pasangan bilangan bulat berjumlah tertentu</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menggunakan persamaan jumlah untuk menunjukkan bagaimana klaim eksistensi ganda diterjemahkan menjadi pencarian pasangan bilangan bulat. Contoh menekankan bahwa nilai target dan domain harus dibaca bersama agar klaim dapat dinilai secara benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memeriksa klaim ∃x∃y dalam domain bilangan bulat dengan menemukan pasangan yang jumlahnya sama dengan bilangan target.</p>
+<h4>Poin bahasan</h4><ul><li>Predikat penjumlahan dapat ditulis P(x,y): x + y = n.</li><li>Untuk setiap bilangan bulat n, pasangan (0,n) merupakan calon saksi jika kedua komponennya berada dalam domain.</li><li>Keberadaan saksi membuktikan klaim eksistensial, tetapi tidak menyatakan bahwa pasangan itu satu-satunya.</li><li>Jika domain dibatasi, pasangan yang memenuhi persamaan di luar domain tidak dapat digunakan sebagai saksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain ℤ, pernyataan $(\exists x \in \mathbb{Z})(\exists y \in \mathbb{Z})(x+y=n)$ menyatakan bahwa ada bilangan bulat x dan y yang jumlahnya n. Parameter n dianggap bilangan bulat tetap, bukan variabel yang turut dikuantifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan klaim bagi suatu n ∈ ℤ, pilih x₀ = 0 dan y₀ = n, lalu verifikasi x₀,y₀ ∈ ℤ serta x₀ + y₀ = n. Jika domainnya bukan ℤ, periksa keanggotaan kedua saksi sebelum menyimpulkan klaim benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Di ℤ, untuk n = 7, pasangan (2,5) memenuhi 2 + 5 = 7 sehingga klaim eksistensial benar. Latihan: tentukan satu pasangan bilangan bulat yang jumlahnya −4 dan verifikasi kedua syarat keanggotaannya.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya membahas keberadaan pasangan yang memenuhi persamaan jumlah, bukan banyaknya representasi atau sifat pembagian bilangan; pembahasan teori bilangan berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan tafsir kuantor dan domain, sedangkan subbab C menjelaskan cara menyajikan pasangan yang ditemukan sebagai saksi formal; lihat Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya adalah menyajikan pasangan yang jumlahnya benar tetapi salah satu anggotanya tidak termasuk domain yang ditetapkan.</p>
+</details>
+<details>
+<summary><h3>C. Pembuktian eksistensi ganda dengan menampilkan saksi (x₀, y₀)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyusun pembuktian langsung untuk pernyataan berkuantor eksistensial ganda. Strateginya adalah memberikan dua objek konkret dalam domain, kemudian memeriksa bahwa predikat berlaku untuk pasangan tersebut.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menulis pembuktian ∃x∃y P(x,y) dengan memilih dan memverifikasi saksi x₀ serta y₀.</p>
+<h4>Poin bahasan</h4><ul><li>Bukti eksistensi memerlukan saksi yang benar-benar berada dalam domain yang dinyatakan.</li><li>Predikat harus diperiksa pada pasangan saksi yang sama, yakni P(x₀,y₀).</li><li>Langkah substitusi dan perhitungan perlu ditampilkan agar pemenuhan predikat dapat dinilai.</li><li>Satu pasangan saksi sudah cukup untuk membuktikan pernyataan eksistensial, tanpa perlu mencantumkan semua pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan (x₀,y₀) disebut saksi bagi ∃x∃y P(x,y) jika x₀ dan y₀ berada dalam domain masing-masing serta P(x₀,y₀) benar. Indeks 0 pada x₀ dan y₀ menandai nilai tertentu, bukan operasi atau kuantor tambahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun bukti dengan urutan: nyatakan x₀ dan y₀; pastikan keduanya berada dalam domain; substitusikan ke P; lalu simpulkan ∃x∃y P(x,y). Secara skematis, $x_0 \in D,\ y_0 \in D,\ P(x_0,y_0) \Rightarrow (\exists x \in D)(\exists y \in D)P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain ℤ dan predikat x + y = 10, ambil x₀ = 4 dan y₀ = 6. Keduanya bilangan bulat dan 4 + 6 = 10, sehingga pasangan tersebut menjadi saksi. Latihan: buktikan ∃x∃y (xy = 12) pada ℤ dengan menuliskan saksi dan verifikasi substitusinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembuktian langsung dengan saksi, bukan pembuktian eksistensi melalui kontradiksi atau konstruksi tak hingga yang lebih lanjut.</p>
+<h4>Keterkaitan</h4><p>Contoh persamaan jumlah pada subbab B menyediakan konteks pemilihan saksi, sedangkan Velleman (2019) membahas strategi pembuktian eksistensi dan penyajian alasan secara tertib.</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menyatakan “ada pasangan” tanpa menunjukkan nilai saksi atau tanpa membuktikan bahwa pasangan itu memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>D. Hukum pertukaran urutan (∃x∃y P(x,y)) ≡ (∃y∃x P(x,y))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa dua kuantor eksistensial dengan domain yang sama dapat dipertukarkan urutannya tanpa mengubah nilai kebenaran. Kesetaraan ini bergantung pada konsistensi lingkup predikat dan domain variabel.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dan menggunakan kesetaraan urutan dua kuantor eksistensial pada predikat yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Kedua bentuk menyatakan keberadaan suatu pasangan yang memenuhi P.</li><li>Jika x₀ dan y₀ menjadi saksi bentuk pertama, pasangan yang sama membuktikan bentuk kedua.</li><li>Pertukaran kuantor tidak mengizinkan pertukaran argumen di dalam predikat: P(x,y) tetap berbeda dari P(y,x) secara umum.</li><li>Kesetaraan berlaku ketika domain variabel dan konteks penafsiran dijaga sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain yang sama, $(\exists x)(\exists y)P(x,y) \equiv (\exists y)(\exists x)P(x,y)$. Kedua ruas mengkuantifikasi pasangan nilai yang sama, meskipun urutan pengenalan variabel dalam kalimat berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan arah kiri ke kanan, ambil saksi x₀,y₀ dari ruas kiri dan gunakan y₀,x₀ sebagai nilai yang memenuhi urutan kuantor ruas kanan, dengan predikat tetap P(x₀,y₀). Arah sebaliknya dibuktikan dengan cara yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℤ, pernyataan ∃x∃y (x + y = 3) dan ∃y∃x (x + y = 3) sama-sama benar; saksi x = 1 dan y = 2 memenuhi keduanya. Latihan: jelaskan mengapa dua bentuk tersebut ekuivalen untuk predikat P(x,y) pada domain D yang sama.</p>
+<h4>Batas Cakupan</h4><p>Hukum ini tidak menyatakan bahwa setiap pasangan predikat dapat ditukar argumennya, dan tidak membahas pertukaran kuantor eksistensial dengan kuantor universal.</p>
+<h4>Keterkaitan</h4><p>Pembuktian saksi pada subbab C menjadi dasar argumen kesetaraan ini; Rosen (2019) membahas aturan dasar kuantor dalam logika predikat.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah mengubah ∃x∃y P(x,y) menjadi ∃y∃x P(y,x), padahal perubahan terakhir juga menukar posisi argumen predikat.</p>
+</details>
+<details>
+<summary><h3>E. Perbedaan ∃x∃y dengan syarat keunikan atau ketidaksamaan x ≠ y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan keberadaan dua nilai yang memenuhi predikat dari tuntutan bahwa nilainya berbeda atau bahwa pasangan yang memenuhi bersifat unik. Perbedaan tersebut dinyatakan melalui kondisi tambahan, bukan dianggap otomatis dari dua variabel.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan klaim eksistensi biasa dari klaim eksistensi dengan syarat x ≠ y dan klaim keunikan.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam ∃x∃y P(x,y), nilai x dan y boleh sama jika domain dan predikat mengizinkannya.</li><li>Ketidaksamaan ditulis secara eksplisit, misalnya ∃x∃y (P(x,y) ∧ x ≠ y).</li><li>Keberadaan setidaknya satu pasangan tidak menyatakan bahwa hanya ada satu pasangan.</li><li>Keunikan menyatakan adanya objek atau pasangan yang memenuhi dan bahwa semua yang memenuhi harus sama dengannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $(\exists x)(\exists y)(P(x,y)\land x\ne y)$ menambahkan tuntutan bahwa kedua nilai berbeda. Untuk menyatakan pasangan unik, salah satu bentuknya ialah $\exists x\exists y\,[P(x,y)\land \forall u\forall v(P(u,v)\rightarrow (u=x\land v=y))]$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi terlebih dahulu apakah ada pasangan yang memenuhi P; setelah itu, periksa secara terpisah x ≠ y atau syarat keunikan yang ditambahkan. Untuk keunikan, pastikan ada saksi dan buktikan bahwa setiap pasangan lain yang memenuhi P sama dengan saksi tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℤ, ∃x∃y (x = y) benar dengan x = y = 0, tetapi ∃x∃y (x = y ∧ x ≠ y) salah karena kedua syarat bertentangan. Latihan: tentukan apakah ada pasangan bilangan bulat berbeda yang jumlahnya 5, lalu tuliskan satu saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya memperkenalkan bentuk dasar ketidaksamaan dan keunikan pasangan, bukan teori identitas objek atau analisis keunikan dalam struktur matematika lanjut.</p>
+<h4>Keterkaitan</h4><p>Makna saksi dari subbab C diperlukan untuk klaim keberadaan, sedangkan Velleman (2019) memberi landasan untuk membedakan pembuktian eksistensi dan keunikan.</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap penggunaan huruf x dan y dengan sendirinya memaksa x ≠ y atau menjadikan pasangan yang memenuhi P unik.</p>
+</details>
+<details>
+<summary><h3>F. Evaluasi ∃x∃y pada domain terbatas dan matriks relasi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyajikan cara mekanis mengevaluasi kuantor eksistensial ganda pada domain berhingga dengan mendaftarkan seluruh pasangan atau menggunakan matriks relasi. Metode ini membantu memastikan tidak ada pasangan dalam domain yang terlewat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran ∃x∃y P(x,y) pada domain terbatas dengan daftar pasangan atau matriks relasi.</p>
+<h4>Poin bahasan</h4><ul><li>Jika domain D memiliki n anggota, pasangan yang perlu diperiksa adalah anggota D × D, sebanyak n² pasangan.</li><li>Setiap entri matriks relasi menunjukkan apakah P berlaku untuk pasangan baris dan kolom yang bersesuaian.</li><li>Klaim eksistensial benar jika sedikitnya satu entri bernilai benar; seluruh entri salah berarti klaim salah.</li><li>Untuk domain variabel berbeda, matriks memiliki baris dari domain x dan kolom dari domain y.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk D = {d₁,…,dₙ}, matriks relasi M memiliki entri $M_{ij}=1$ jika P(dᵢ,dⱼ) benar dan $M_{ij}=0$ jika salah. Pernyataan ∃x∃y P(x,y) benar tepat ketika matriks memiliki setidaknya satu entri 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan urutan anggota domain pada baris dan kolom; evaluasi P untuk setiap pasangan; isikan 1 atau 0; lalu periksa apakah terdapat entri 1. Jika ada, laporkan koordinatnya sebagai saksi; jika tidak, simpulkan pernyataan salah pada domain tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil D = {0,1} dan P(x,y): x + y = 1. Dengan urutan baris dan kolom 0,1, matriksnya adalah [[0,1],[1,0]], sehingga pernyataan benar dan (0,1) merupakan saksi. Latihan: buat matriks untuk D = {1,2,3} dan P(x,y): x &lt; y, kemudian tentukan nilai kebenaran kuantor gandanya.</p>
+<h4>Batas Cakupan</h4><p>Metode matriks di sini berlaku untuk domain berhingga; evaluasi domain tak hingga memerlukan argumen matematis lain, bukan pemeriksaan seluruh pasangan satu per satu.</p>
+<h4>Keterkaitan</h4><p>Subbab A menjelaskan domain dan pasangan, sedangkan prosedur matriks memperluas evaluasi menjadi pemeriksaan sistematis; Huth &amp; Ryan (2004) membahas relasi dan interpretasi logika dalam konteks formal.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah membaca entri matriks tanpa menjaga kesesuaian antara indeks baris, indeks kolom, dan urutan argumen P(x,y).</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Pola setiap ada</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui contoh teman sekelas; Memilih saksi bergantung x; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola setiap ada sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh teman sekelas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh teman sekelas secara tepat dalam rangkaian pola setiap ada. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh teman sekelas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh teman sekelas dalam pola setiap ada</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh teman sekelas dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh teman sekelas) diurai lebih dulu, sebab kekeliruan pada pola setiap ada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh teman sekelas bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh teman sekelas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola setiap ada diambil kasus yang memuat contoh teman sekelas, lalu contoh teman sekelas dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh teman sekelas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh teman sekelas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola setiap ada dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilih saksi bergantung x") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh teman sekelas meletakkan bekal bagi seluruh rangkaian pola setiap ada. Ke depan, hasilnya diteruskan ke "Memilih saksi bergantung x", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan pola setiap ada dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih saksi bergantung x</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih saksi bergantung x secara tepat dalam rangkaian pola setiap ada. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih saksi bergantung x — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih saksi bergantung x dalam pola setiap ada</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih saksi bergantung x sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memilih saksi bergantung x) diurai lebih dulu, sebab kekeliruan pada pola setiap ada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih saksi bergantung x diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih saksi bergantung x pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih saksi bergantung x dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada memilih saksi bergantung x, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih saksi bergantung x yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih saksi bergantung x dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola setiap ada. Ruang subbab sebelumnya ("Contoh teman sekelas") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh teman sekelas" sebagai bekal masuk; tanpa bekal itu, memilih saksi bergantung x kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih saksi bergantung x sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih saksi bergantung x rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola setiap ada. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pola setiap ada. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pola setiap ada</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola setiap ada. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola setiap ada diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola setiap ada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih saksi bergantung x") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih saksi bergantung x" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan pola setiap ada dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pola setiap ada. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pola setiap ada</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pola setiap ada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola setiap ada yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola setiap ada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian pola setiap ada. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam pola setiap ada</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa urutan kuantor sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola setiap ada, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa urutan kuantor diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa urutan kuantor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa urutan kuantor dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa urutan kuantor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa urutan kuantor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa urutan kuantor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola setiap ada. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola setiap ada untuk dipakai pada bab berikutnya, "Pola ada setiap". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa urutan kuantor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa urutan kuantor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola setiap ada. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Bab 5: Pola setiap-ada (∀∃)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, membangun, dan memeriksa pernyataan berbentuk “untuk setiap pilihan ada pilihan yang memenuhi”, dengan perhatian pada ketergantungan saksi terhadap pilihan pertama. Pembahasan dibatasi pada kuantor predikat dan contoh elementer; landasan notasi dapat ditinjau pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis pola ∀x∃y pada contoh teman sekelas dan email</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan urutan kuantor pada situasi sosial sederhana. Pembaca berlatih menentukan domain, predikat, serta makna saksi tanpa mengubah pernyataan menjadi klaim yang lebih kuat atau lebih lemah.</p>
+<h4>Tujuan</h4><p>Peserta dapat menerjemahkan satu kalimat tentang teman sekelas dan email ke bentuk $\forall x\exists y\,P(x,y)$ serta menjelaskan arti setiap variabelnya.</p>
+<h4>Poin bahasan</h4><ul><li>Menetapkan domain $x$ sebagai semua siswa dalam satu kelas dan domain $y$ sebagai siswa dalam kelas yang sama.</li><li>Menentukan predikat, misalnya $P(x,y)$ berarti “siswa $x$ pernah mengirim email kepada siswa $y$”.</li><li>Membaca “setiap siswa mengirim email kepada setidaknya satu teman sekelas” sebagai tuntutan saksi $y$ untuk masing-masing $x$.</li><li>Membedakan “setidaknya satu” dari “tepat satu” dan memastikan apakah relasi teman sekelas mengizinkan $y=x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain siswa dalam kelas dan predikat $T(x,y)$ yang menyatakan bahwa $y$ adalah teman sekelas $x$, kalimat tersebut dapat ditulis $\forall x\exists y\,[T(x,y)\land E(x,y)]$, dengan $E(x,y)$ berarti $x$ mengirim email kepada $y$. Penempatan $\exists y$ setelah $\forall x$ berarti siswa yang menerima email boleh berbeda untuk siswa yang berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain, definisikan predikat, lalu uji urutan baca: ambil sembarang siswa $x$ dan cari sedikitnya satu siswa $y$ yang memenuhi predikat. Jika ada syarat “teman sekelas”, masukkan syarat itu ke dalam predikat, bukan menganggapnya otomatis benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: di kelas, Rani mengirim email kepada Dita, sedangkan Bima mengirim email kepada Rani; kedua siswa dapat memiliki saksi penerima berbeda. Latihan: tulis simbolik “setiap siswa memiliki setidaknya satu teman sekelas yang pernah membalas emailnya”, lalu jelaskan arti $x$, $y$, dan predikatnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas privasi, jaringan email, atau kebenaran faktual data; negasi kuantor dibahas pada bab khusus negasi kalimat berkuantor.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan predikat menjadi prasyarat untuk memilih saksi secara terencana pada subbab B, sejalan dengan pembahasan kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah membaca $\forall x\exists y$ seolah-olah satu penerima email yang sama wajib berlaku bagi seluruh siswa.</p>
+</details>
+<details>
+<summary><h3>B. Memilih saksi y yang bergantung pada x (fungsi saksi y = f(x))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menempatkan saksi sebagai pilihan yang dapat berubah mengikuti nilai $x$. Gagasan fungsi saksi membantu menuliskan prosedur yang membuktikan bahwa setiap pilihan awal memiliki pasangan yang memenuhi predikat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menentukan fungsi $f$ yang memenuhi $P(x,f(x))$ untuk setiap $x$ pada domain yang diberikan, atau menunjukkan mengapa kandidat fungsi gagal.</p>
+<h4>Poin bahasan</h4><ul><li>Makna konstruktif dari $\forall x\exists y\,P(x,y)$: setelah $x$ ditentukan, cari satu nilai $y$ yang sesuai.</li><li>Fungsi saksi $f$ sebagai aturan yang memilih saksi, bukan sebagai syarat bahwa semua saksi harus memiliki bentuk fungsi tertentu.</li><li>Pemeriksaan domain dan kodomain agar $f(x)$ selalu merupakan nilai yang diizinkan.</li><li>Perbedaan antara memberi prosedur saksi dan sekadar mengulang bahwa “ada” saksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Fungsi saksi $f:X\to Y$ untuk predikat $P$ memenuhi $\forall x\in X,\ P(x,f(x))$. Jika fungsi seperti itu ditemukan, setiap $x$ memperoleh saksi konkret; untuk domain yang dibahas, pembuktian tetap perlu memeriksa bahwa rumus $f$ terdefinisi dan predikatnya benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil $x$ sembarang, usulkan aturan $y=f(x)$, substitusikan ke $P(x,y)$, lalu sederhanakan sampai kebenarannya terlihat untuk semua $x$ dalam domain. Jika pemeriksaan gagal pada suatu nilai, revisi aturan atau batasi domain sesuai pernyataan yang hendak dibuktikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk $P(x,y): y&gt;x$ pada bilangan real, pilih $f(x)=x+1$; sebab $x+1&gt;x$ berlaku untuk setiap real $x$. Latihan: untuk $P(n,m):m&gt;n$ dengan $n,m$ bilangan bulat, berikan fungsi saksi $f(n)$ dan buktikan ketaksamaan yang dihasilkan.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya adalah predikat elementer dengan saksi yang dapat dituliskan, bukan teori formal tentang pemilihan saksi pada himpunan tanpa aturan eksplisit.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan urutan kuantor dari subbab A dan menyiapkan penggunaan invers sebagai fungsi saksi pada subbab C, sesuai strategi pembuktian dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memilih $y$ berdasarkan $x$ tetapi tidak memeriksa bahwa rumus pilihan tersebut memenuhi predikat untuk setiap nilai dalam domain.</p>
+</details>
+<details>
+<summary><h3>C. Contoh invers aditif dan multiplikatif pada bilangan real</h3></summary>
+<p><strong>Brief:</strong> Invers memberikan contoh jelas tentang saksi yang bergantung pada nilai awal. Syarat domain diperhatikan secara khusus karena setiap real memiliki invers aditif, tetapi tidak setiap real memiliki invers multiplikatif di dalam bilangan real.</p>
+<h4>Tujuan</h4><p>Peserta dapat menuliskan pernyataan kuantor untuk invers aditif dan invers multiplikatif serta menentukan domain yang membuat masing-masing pernyataan benar.</p>
+<h4>Poin bahasan</h4><ul><li>Invers aditif $y=-x$ memenuhi persamaan $x+y=0$ bagi setiap $x\in\mathbb R$.</li><li>Invers multiplikatif $y=1/x$ memenuhi $xy=1$ hanya jika $x\ne0$.</li><li>Perbandingan kuantor: $\forall x\in\mathbb R\,\exists y\in\mathbb R$ untuk penjumlahan dan $\forall x\in\mathbb R\setminus\{0\}\,\exists y\in\mathbb R$ untuk perkalian.</li><li>Peran pengecualian nol sebagai pembatas domain, bukan sebagai pengecualian yang boleh diabaikan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap $x\in\mathbb R$, berlaku $\exists y\in\mathbb R\,(x+y=0)$ dengan saksi $y=-x$. Untuk setiap $x\in\mathbb R\setminus\{0\}$, berlaku $\exists y\in\mathbb R\,(xy=1)$ dengan saksi $y=1/x$; pernyataan kedua tidak berlaku jika domain $x$ memasukkan nol.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk persamaan aditif, isolasi $y$ dari $x+y=0$ sehingga diperoleh $y=-x$, lalu substitusikan kembali. Untuk persamaan multiplikatif, isolasi $y$ dari $xy=1$ dengan membagi oleh $x$ hanya setelah syarat $x\ne0$ dinyatakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $x=-4$, saksi aditifnya $y=4$ dan saksi multiplikatifnya $y=-1/4$; keduanya membuat persamaan masing-masing terpenuhi. Latihan: tulis dua pernyataan berkuantor tersebut, kemudian jelaskan dengan satu substitusi mengapa tidak ada $y\in\mathbb R$ yang memenuhi $0\cdot y=1$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas invers pada struktur aljabar selain bilangan real atau sifat operasi yang lebih lanjut.</p>
+<h4>Keterkaitan</h4><p>Contoh ini menggunakan fungsi saksi pada subbab B dan memperlihatkan pentingnya pemeriksaan domain sebagaimana penalaran predikat dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyatakan $\forall x\in\mathbb R\,\exists y\in\mathbb R\,(xy=1)$ tanpa mengecualikan $x=0$.</p>
+</details>
+<details>
+<summary><h3>D. Strategi verifikasi permainan dua pemain untuk ∀x∃y</h3></summary>
+<p><strong>Brief:</strong> Urutan kuantor dapat divisualisasikan sebagai permainan pilihan: pemain pertama menentukan $x$, kemudian pemain kedua menanggapi dengan $y$. Cara ini menolong pembaca memahami mengapa pilihan kedua harus dapat merespons pilihan pertama.</p>
+<h4>Tujuan</h4><p>Peserta dapat memeriksa pernyataan $\forall x\exists y\,P(x,y)$ dengan menjelaskan pilihan kedua sebagai respons terhadap pilihan pertama dan memverifikasi predikat pada hasilnya.</p>
+<h4>Poin bahasan</h4><ul><li>Aturan giliran: pemain pertama memilih suatu $x$ dari domain, lalu pemain kedua memilih $y$ dari domain yang ditentukan.</li><li>Kondisi menang bagi pemain kedua adalah $P(x,y)$ benar setelah kedua pilihan dibuat.</li><li>Strategi respons dapat dinyatakan sebagai $y=f(x)$, tetapi tidak harus berupa rumus sederhana jika domainnya kecil dan pilihan dapat dijelaskan satu per satu.</li><li>Untuk membantah klaim universal, cari satu pilihan $x$ yang tidak memiliki respons $y$ yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam permainan verifikasi untuk $\forall x\in X\,\exists y\in Y\,P(x,y)$, pemain pertama mengajukan sembarang $x\in X$ dan pemain kedua harus menghasilkan $y\in Y$ sehingga $P(x,y)$ benar. Permainan ini adalah alat penjelas urutan kuantor, bukan pengganti definisi formal atau bukti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan domain dan aturan menang, pilih $x$ tanpa membatasi pilihan pemain pertama, lalu berikan respons $y$ dan uji $P(x,y)$. Agar klaim terbukti, respons harus berhasil untuk setiap $x$; satu kegagalan yang sah cukup untuk menunjukkan klaim tidak benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain real dengan $P(x,y):y&gt;x$, pemain kedua dapat menjawab setiap $x$ dengan $y=x+1$, sehingga syarat menang terpenuhi. Latihan: untuk domain $X=Y=\{0,1\}$ dan $P(x,y):x\ne y$, tulis respons pemain kedua untuk setiap pilihan $x$ dan verifikasi kedua kemungkinan.</p>
+<h4>Batas Cakupan</h4><p>Permainan hanya dipakai sebagai model penalaran untuk satu blok kuantor; tidak dibahas strategi permainan berurutan dengan banyak putaran atau informasi tersembunyi.</p>
+<h4>Keterkaitan</h4><p>Model ini menghubungkan fungsi saksi pada subbab B dengan pemeriksaan kasus terbatas, sejalan dengan penggunaan logika dalam pemodelan yang dibahas Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menguji hanya satu pilihan $x$ lalu menyimpulkan bahwa strategi pemain kedua berhasil untuk seluruh domain.</p>
+</details>
+<details>
+<summary><h3>E. Membedakan keberhasilan saksi bergantung x vs saksi tetap</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan $\forall x\exists y$ dengan $\exists y\forall x$. Perbedaan posisi kuantor menentukan apakah saksi boleh berubah bersama $x$ atau harus satu nilai yang sama untuk semua $x$.</p>
+<h4>Tujuan</h4><p>Peserta dapat membedakan saksi yang bergantung pada $x$ dari saksi tetap dan menguji perbedaan itu melalui contoh serta kontra-contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pada $\forall x\exists y\,P(x,y)$, nilai $y$ boleh dipilih ulang setelah $x$ diketahui.</li><li>Pada $\exists y\forall x\,P(x,y)$, satu nilai $y$ harus bekerja untuk seluruh nilai $x$.</li><li>Implikasi $\exists y\forall x\,P(x,y)\Rightarrow\forall x\exists y\,P(x,y)$ berlaku pada domain yang sama, tetapi arah sebaliknya umumnya tidak berlaku.</li><li>Urutan kuantor harus dipertahankan saat menerjemahkan kalimat dan saat menyusun bukti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam $\forall x\exists y\,P(x,y)$, saksi dapat ditulis sebagai $y=f(x)$ jika tersedia aturan yang sesuai. Dalam $\exists y\forall x\,P(x,y)$, syaratnya adalah terdapat satu konstanta $c$ sehingga $P(x,c)$ benar untuk setiap $x$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji bentuk pertama, tetapkan $x$ sembarang lalu cari saksi yang mungkin bergantung padanya; untuk bentuk kedua, cari satu kandidat $c$ dan buktikan $P(x,c)$ bagi semua $x$. Untuk menunjukkan kedua bentuk tidak setara, berikan predikat dan domain yang membuat bentuk pertama benar tetapi bentuk kedua salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pada domain real: $\forall x\exists y\,(y=x+1)$ benar dengan saksi $y=x+1$, tetapi $\exists y\forall x\,(y=x+1)$ salah karena satu bilangan tetap tidak dapat sama dengan $x+1$ untuk semua real $x$. Latihan: gunakan domain $\{0,1\}$ dan predikat $P(x,y):y=x$ untuk menentukan kebenaran kedua susunan kuantor tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membandingkan dua susunan kuantor eksistensial-universal, tanpa mengulas seluruh hukum ekuivalensi atau negasi kuantor.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini merangkum pola saksi pada subbab A–D dan menjadi landasan membaca urutan kuantor dalam pembuktian, sebagaimana ditekankan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap bahwa kebenaran $\forall x\exists y\,P(x,y)$ otomatis menyediakan satu saksi tetap yang memenuhi $\exists y\forall x\,P(x,y)$.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pola ada setiap</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui contoh satu orang untuk semua; Memeriksa hasil; Membandingkan dengan pola sebelumnya; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola ada setiap sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh satu orang untuk semua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh satu orang untuk semua secara tepat dalam rangkaian pola ada setiap. Pada akhir subbab, pembaca sanggup membedakan contoh satu orang untuk semua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola ada setiap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh satu orang untuk semua dalam pola ada setiap</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh satu orang untuk semua sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh satu orang untuk semua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola ada setiap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh satu orang untuk semua diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh satu orang untuk semua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh satu orang untuk semua dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada contoh satu orang untuk semua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh satu orang untuk semua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh satu orang untuk semua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola ada setiap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh satu orang untuk semua meletakkan bekal bagi seluruh rangkaian pola ada setiap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh satu orang untuk semua sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pola ada setiap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pola ada setiap</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola ada setiap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola ada setiap. Ruang subbab sebelumnya ("Contoh satu orang untuk semua") dan subbab berikutnya ("Membandingkan dengan pola sebelumnya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh satu orang untuk semua" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dengan pola sebelumnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola ada setiap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membandingkan dengan pola sebelumnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan pola sebelumnya secara tepat dalam rangkaian pola ada setiap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dengan pola sebelumnya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dengan pola sebelumnya dalam pola ada setiap</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dengan pola sebelumnya dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dengan pola sebelumnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola ada setiap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dengan pola sebelumnya bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dengan pola sebelumnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola ada setiap diambil kasus yang memuat membandingkan dengan pola sebelumnya, lalu membandingkan dengan pola sebelumnya dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dengan pola sebelumnya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dengan pola sebelumnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola ada setiap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, membandingkan dengan pola sebelumnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan pola ada setiap dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dengan pola sebelumnya, kekeliruan khas pembaca adalah tertukar antara membandingkan dengan pola sebelumnya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pola ada setiap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pola ada setiap</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola ada setiap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola ada setiap yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola ada setiap. Ruang subbab sebelumnya ("Membandingkan dengan pola sebelumnya") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan pola sebelumnya" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian pola ada setiap. Pada akhir subbab, pembaca sanggup membedakan menuliskan hasil akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola ada setiap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam pola ada setiap</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan hasil akhir sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (menuliskan hasil akhir) diurai lebih dulu, sebab kekeliruan pada pola ada setiap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan hasil akhir diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan hasil akhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan hasil akhir dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada menuliskan hasil akhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan hasil akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan hasil akhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola ada setiap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola ada setiap untuk dipakai pada bab berikutnya, "Negasi kuantor bersarang". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan hasil akhir sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 6: Pola ada-setiap (∃∀)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pernyataan yang menyatakan adanya satu objek tetap dengan sifat yang berlaku untuk setiap objek dalam domain. Fokusnya ialah urutan kuantor, ketergantungan saksi, dan pembandingan dengan pola ∀x∃y; pembuktian formal yang lebih luas dibahas dalam materi logika predikat. Rujukan pengantar: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis pola ∃y∀x pada contoh satu mentor untuk semua siswa</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan cara membaca pola ∃y∀x melalui pernyataan tentang mentor dan siswa, dengan memperjelas siapa yang dipilih terlebih dahulu serta sifat yang harus dipenuhi. Bentuk ini menuntut satu orang yang sama menjadi mentor bagi setiap siswa dalam domain, bukan sekadar setiap siswa memiliki mentor masing-masing (Rosen, 2019; Velleman, 2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan kalimat “ada seorang mentor yang membimbing semua siswa” ke dalam notasi predikat dan menjelaskan peran kedua kuantor dengan benar.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan domain bagi variabel x sebagai siswa dan bagi y sebagai orang yang mungkin menjadi mentor.</li><li>Gunakan predikat M(y,x) untuk menyatakan “y adalah mentor bagi x”.</li><li>Bedakan klaim satu mentor bersama dari klaim bahwa tiap siswa mempunyai mentor, termasuk kemungkinan mentornya berbeda-beda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika domain x adalah himpunan siswa dan domain y adalah himpunan calon mentor, kalimat tersebut ditulis $\exists y\,\forall x\,M(y,x)$. Kuantor $\exists y$ memilih satu nilai y, lalu kuantor $\forall x$ menyatakan bahwa nilai y yang sama memenuhi M(y,x) untuk setiap siswa (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menerjemahkan kalimat, tentukan domain dan predikatnya, identifikasi objek yang harus ada, lalu letakkan kuantor eksistensial sebelum kuantor universal: $\exists y\,\forall x\,M(y,x)$. Uji maknanya dengan mempertahankan satu nilai y saat x diganti oleh setiap anggota domain siswa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam kelompok berisi siswa Sari dan Bima, pernyataan menyebutkan bahwa Pak Arif membimbing keduanya dapat ditulis $M(\text{Arif},\text{Sari})\land M(\text{Arif},\text{Bima})$; untuk semua siswa dalam kelompok, bentuk umumnya ialah $\exists y\,\forall x\,M(y,x)$. Latihan: tulis pernyataan “ada satu tutor yang mengajar setiap peserta dalam kelas” memakai predikat T(y,x), lalu jelaskan arti masing-masing kuantor dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menafsirkan pola kuantor dalam konteks sederhana dan tidak membahas cara membuktikan bahwa seorang mentor benar-benar memenuhi syarat; pembuktian predikat lebih lanjut dapat dipelajari melalui Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman domain, predikat, serta kuantor eksistensial dan universal; gagasan saksi tetap diteruskan pada Subbab B dan dibandingkan dengan urutan kuantor lain pada Subbab D (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah mengubah $\exists y\,\forall x\,M(y,x)$ menjadi “setiap siswa mempunyai mentor” tanpa mempertahankan satu mentor y yang sama untuk seluruh siswa.</p>
+</details>
+<details>
+<summary><h3>B. Mengidentifikasi saksi universal tunggal yang tidak bergantung x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memusatkan perhatian pada saksi bagi kuantor eksistensial dalam pola ∃y∀x. Saksi harus dipilih tanpa menunggu nilai x, kemudian harus berhasil untuk seluruh x yang termasuk dalam domain (Enderton, 2001; Velleman, 2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menunjuk kandidat saksi y dan memeriksa bahwa kandidat tersebut tidak berubah ketika x mengambil setiap nilai dalam domain.</p>
+<h4>Poin bahasan</h4><ul><li>Makna saksi eksistensial sebagai satu objek yang memenuhi persyaratan.</li><li>Urutan pemeriksaan: tetapkan y lebih dahulu, kemudian uji seluruh nilai x.</li><li>Perbedaan antara menemukan satu saksi yang seragam dan memilih saksi baru untuk setiap nilai x.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam $\exists y\,\forall x\,P(x,y)$, saksi ialah objek tertentu $c$ dari domain y yang membuat $\forall x\,P(x,c)$ benar. Karena c ditetapkan sebelum x diperiksa, c tidak boleh dipilih ulang sebagai fungsi dari x dalam pembuktian pola ini (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan $\exists y\,\forall x\,P(x,y)$, pilih kandidat c, lalu buktikan $P(x,c)$ untuk x sebarang dalam domain. Untuk menolak pernyataan itu, tunjukkan bahwa setiap kandidat c gagal pada setidaknya satu nilai x, yakni $\forall c\,\exists x\,\neg P(x,c)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, untuk pernyataan $\exists y\,\forall x\,(x+y=x)$, pilih $y=0$; hukum identitas penjumlahan memastikan persamaan berlaku bagi setiap bilangan bulat x. Latihan: untuk $P(x,y)$ yang berarti $x\leq y$ pada bilangan bulat, tentukan apakah $\exists y\,\forall x\,P(x,y)$ benar, lalu berikan saksi atau alasan penyangkal yang berlaku untuk setiap kandidat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi dan pemeriksaan saksi, bukan teknik umum untuk menyelesaikan semua persamaan atau ketaksamaan; metode pembuktian yang lebih beragam dirujuk dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan pola yang dikenalkan pada Subbab A dan menyiapkan pembahasan contoh saksi identitas pada Subbab C serta kegagalan saksi yang berubah pada Subbab E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyatakan saksi c telah ditemukan setelah hanya memeriksa beberapa nilai x, padahal tuntutan $\forall x$ mencakup seluruh domain.</p>
+</details>
+<details>
+<summary><h3>C. Contoh elemen identitas (0 dan 1) dalam aljabar dasar</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menunjukkan bagaimana elemen identitas dapat menjadi saksi tetap untuk pernyataan berpola ∃y∀x. Bilangan nol dan satu memberi contoh yang berbeda karena masing-masing berhubungan dengan operasi penjumlahan dan perkalian (Rosen, 2019; Enderton, 2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan dua pernyataan eksistensial-universal tentang elemen identitas, menyebutkan saksinya, dan menentukan domain serta operasinya.</p>
+<h4>Poin bahasan</h4><ul><li>Nol sebagai identitas penjumlahan pada bilangan bulat, rasional, atau real.</li><li>Satu sebagai identitas perkalian pada bilangan bulat, rasional, atau real.</li><li>Pentingnya menyebutkan himpunan dan operasi agar makna identitas tidak kabur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain bilangan yang memuat 0 dan operasi penjumlahan, identitas aditif memenuhi $\forall x\,(x+0=x)$; hal ini dapat ditulis $\exists y\,\forall x\,(x+y=x)$ dengan saksi $y=0$. Untuk perkalian, identitas multiplikatif memenuhi $\forall x\,(x\cdot1=x)$, sehingga $\exists y\,\forall x\,(x\cdot y=x)$ memiliki saksi $y=1$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan domain D dan operasi yang digunakan, lalu pilih elemen kandidat e dan uji persamaan identitas untuk setiap x dalam D: penjumlahan memakai $x+e=x$, sedangkan perkalian memakai $x\cdot e=x$. Penulisan kuantornya adalah $\exists e\in D\,\forall x\in D\,P(x,e)$, dengan P menyatakan persamaan yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan real, $y=0$ memenuhi $x+y=x$ untuk setiap real x; pada domain yang sama, $y=1$ memenuhi $x\cdot y=x$ untuk setiap real x. Latihan: nyatakan domain bilangan bulat dan predikat yang tepat untuk kedua klaim tersebut, lalu tuliskan satu saksi bagi masing-masing klaim.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menggunakan hukum identitas yang dikenal dalam aljabar dasar dan tidak membahas struktur aljabar abstrak atau pembuktian keunikan identitas; topik tersebut berada di luar cakupan bab ini (Rosen, 2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman operasi dasar dan kuantor; contoh ini menerapkan saksi tetap dari Subbab B dan membantu membandingkan urutan kuantor pada Subbab D (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menghilangkan domain atau mengganti operasi tanpa mengubah identitas yang dipakai, misalnya menganggap 0 sebagai identitas perkalian.</p>
+</details>
+<details>
+<summary><h3>D. Perbandingan kekuatan logis ∃y∀x terhadap ∀x∃y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan dua urutan kuantor yang sering tertukar, yaitu $\exists y\,\forall x$ dan $\forall x\,\exists y$. Pada domain tak kosong, pola pertama mengimplikasikan pola kedua, tetapi arah sebaliknya tidak berlaku secara umum (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan arah implikasi antara kedua pola kuantor dan memberikan contoh yang menunjukkan bahwa kebalikannya tidak selalu benar.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam $\exists y\,\forall x\,P(x,y)$, satu y memenuhi P untuk seluruh x.</li><li>Dalam $\forall x\,\exists y\,P(x,y)$, y boleh dipilih berbeda untuk setiap x.</li><li>Implikasi satu arah serta contoh yang menyangkal implikasi sebaliknya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika domain y tidak kosong, $\exists y\,\forall x\,P(x,y)$ mengakibatkan $\forall x\,\exists y\,P(x,y)$: saksi y yang sama dapat digunakan untuk setiap x. Namun, $\forall x\,\exists y\,P(x,y)$ tidak menjamin adanya satu y yang bekerja untuk seluruh x (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji klaim pembalikan, gunakan predikat $P(x,y)$ yang bergantung pada hubungan antara x dan y. Pada domain berisi paling sedikit dua objek, ambil $P(x,y)$ sebagai $x=y$: untuk setiap x ada y, yaitu y=x, tetapi tidak ada satu y yang sama dengan semua x.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika domainnya $\{a,b\}$ dan $P(x,y)$ berarti $x=y$, maka $\forall x\,\exists y\,P(x,y)$ benar dengan memilih y=a saat x=a dan y=b saat x=b; sedangkan $\exists y\,\forall x\,P(x,y)$ salah. Latihan: buat tabel kebenaran nilai P untuk pasangan dari $\{a,b\}$ pada contoh tersebut, lalu simpulkan mengapa hanya satu urutan kuantor yang benar.</p>
+<h4>Batas Cakupan</h4><p>Pembandingan ini dibatasi pada makna dan implikasi kedua susunan kuantor, tanpa mengulas kuantor pada domain kosong atau semantik formal yang lebih luas; pembahasan lanjutan tersedia dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Subbab ini bertumpu pada pembacaan pola ∃y∀x di Subbab A dan konsep saksi di Subbab B, lalu menjadi dasar untuk mengenali kesalahan pada Subbab E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap pergantian urutan kuantor tidak mengubah makna, padahal $\exists y\,\forall x$ meminta saksi seragam sementara $\forall x\,\exists y$ mengizinkan saksi berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Kegagalan pembuktian ∃y∀x bila saksi ikut berubah bersama x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengidentifikasi kesalahan pembuktian ketika seseorang memilih y setelah mengetahui x, lalu menggunakan pilihan yang berubah-ubah itu untuk menyimpulkan $\exists y\,\forall x$. Langkah tersebut hanya mendukung pola $\forall x\,\exists y$ dan tidak membuktikan adanya satu saksi universal (Velleman, 2019; Enderton, 2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menemukan pergantian saksi yang tidak sah dalam argumen dan menjelaskan pola kuantor yang sebenarnya didukung oleh argumen itu.</p>
+<h4>Poin bahasan</h4><ul><li>Perbedaan antara menetapkan y sebelum x dan memilih y berdasarkan x.</li><li>Contoh saksi yang bergantung pada x, misalnya $y=x$.</li><li>Cara menguji klaim saksi tunggal dengan mencari nilai x yang menggagalkan setiap kandidat y.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pembuktian $\exists y\,\forall x\,P(x,y)$ harus menetapkan satu kandidat c dan membuktikan $\forall x\,P(x,c)$. Jika langkahnya justru memilih $y=x$ untuk setiap x, bentuk yang dibuktikan adalah $\forall x\,\exists y\,P(x,y)$, bukan klaim dengan satu y tetap (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa argumen dengan menandai saat saksi y dipilih: jika pilihan itu bergantung pada x, jangan simpulkan $\exists y\,\forall x$. Untuk menyangkal simpulan tersebut, tunjukkan bahwa setiap calon y memiliki suatu nilai x dengan $\neg P(x,y)$, yakni $\forall y\,\exists x\,\neg P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, untuk $P(x,y)$ yang berarti $x=y$, memilih $y=x$ membuktikan $\forall x\,\exists y\,(x=y)$; pilihan itu tidak membuktikan $\exists y\,\forall x\,(x=y)$, sebab untuk setiap bilangan tetap y ada bilangan x yang berbeda darinya. Latihan: periksa argumen “untuk setiap bilangan bulat x, pilih y=x; jadi ada bilangan y yang sama dengan setiap x”, lalu tunjukkan tepatnya di mana pilihan saksi berubah dan tuliskan bentuk kuantor yang sah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi analisis pada ketergantungan saksi dalam argumen kuantor dan tidak membahas strategi pembuktian fungsi atau konstruksi saksi secara umum; materi pembuktian formal dapat dirujuk ke Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum konsep saksi tetap pada Subbab B dan perbedaan urutan kuantor pada Subbab D, dengan penekanan pada pemeriksaan ketelitian argumen (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang menjadi fokus ialah memakai saksi $y=x$ untuk setiap x, kemudian menyebutnya sebagai satu nilai y yang berlaku untuk semua x.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Negasi kuantor bersarang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui menegasikan dari luar ke dalam; Contoh dua kuantor; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan negasi kuantor bersarang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menegasikan dari luar ke dalam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menegasikan dari luar ke dalam secara tepat dalam rangkaian negasi kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan menegasikan dari luar ke dalam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam negasi kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menegasikan dari luar ke dalam dalam negasi kuantor bersarang</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menegasikan dari luar ke dalam, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — menegasikan dari luar ke dalam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam negasi kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menegasikan dari luar ke dalam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menegasikan dari luar ke dalam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang negasi kuantor bersarang yang memuat menegasikan dari luar ke dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada menegasikan dari luar ke dalam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menegasikan dari luar ke dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menegasikan dari luar ke dalam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini negasi kuantor bersarang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh dua kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menegasikan dari luar ke dalam meletakkan bekal bagi seluruh rangkaian negasi kuantor bersarang. Ke depan, hasilnya diteruskan ke "Contoh dua kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua kuantor secara tepat dalam rangkaian negasi kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan contoh dua kuantor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam negasi kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua kuantor dalam negasi kuantor bersarang</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua kuantor, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — contoh dua kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam negasi kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua kuantor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua kuantor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang negasi kuantor bersarang yang memuat contoh dua kuantor: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada contoh dua kuantor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua kuantor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua kuantor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam negasi kuantor bersarang. Ruang subbab sebelumnya ("Menegasikan dari luar ke dalam") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menegasikan dari luar ke dalam" sebagai bekal masuk; tanpa bekal itu, contoh dua kuantor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian negasi kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam negasi kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam negasi kuantor bersarang</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam negasi kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam negasi kuantor bersarang. Ruang subbab sebelumnya ("Contoh dua kuantor") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua kuantor" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian negasi kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam negasi kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam negasi kuantor bersarang</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di negasi kuantor bersarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam negasi kuantor bersarang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian negasi kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan latihan menegasikan dari luar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam negasi kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam negasi kuantor bersarang</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menegasikan dari luar dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (latihan menegasikan dari luar) diurai lebih dulu, sebab kekeliruan pada negasi kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menegasikan dari luar bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menegasikan dari luar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi negasi kuantor bersarang diambil kasus yang memuat latihan menegasikan dari luar, lalu latihan menegasikan dari luar dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menegasikan dari luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menegasikan dari luar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini negasi kuantor bersarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan negasi kuantor bersarang dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian negasi kuantor bersarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan kuantor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam negasi kuantor bersarang</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan kuantor, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di negasi kuantor bersarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan kuantor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan kuantor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang negasi kuantor bersarang yang memuat memeriksa urutan kuantor: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada memeriksa urutan kuantor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan kuantor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan kuantor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam negasi kuantor bersarang. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal negasi kuantor bersarang untuk dipakai pada bab berikutnya, "Menerjemahkan kalimat kompleks". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara meniadakan kalimat yang memuat beberapa kuantor dengan mempertahankan urutan kuantor dan cakupan predikatnya. Pembahasan berfokus pada logika predikat klasik; penerapan pada domain atau teori matematika tertentu hanya digunakan sebagai ilustrasi. Rujukan umum: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Hukum De Morgan berulang untuk mendorong negasi dari luar ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menata prosedur untuk memindahkan negasi yang berada di depan kalimat berkuantor ke bagian dalam, satu kuantor pada satu langkah. Setiap perpindahan menukar kuantor universal dengan kuantor eksistensial atau sebaliknya, sedangkan negasi tetap diteruskan sampai mencapai predikat. Penerapan berulang diperlukan ketika kuantor bersarang lebih dari satu; urutan kuantor hasilnya tidak boleh diubah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengubah negasi kalimat dengan sedikitnya dua kuantor menjadi bentuk yang negasinya hanya berada pada predikat, dengan urutan kuantor yang benar.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: negasi dari pernyataan universal menjadi pernyataan eksistensial dengan predikat ternegasi, dan sebaliknya.</li><li>Pengulangan hukum dari kuantor terluar menuju kuantor terdalam tanpa melompati bagian kalimat.</li><li>Perbedaan antara mendorong negasi melalui kuantor dan menukar urutan kuantor; kedua operasi tersebut tidak setara.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk predikat $Q(x)$, berlaku $\neg\forall x\,Q(x)\equiv\exists x\,\neg Q(x)$ dan $\neg\exists x\,Q(x)\equiv\forall x\,\neg Q(x)$. Kesetaraan ini berlaku dengan domain pembicaraan yang sama pada kedua sisi; simbol $\equiv$ menyatakan kesetaraan logis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dari negasi terluar, tukar kuantor yang langsung dicakupnya, lalu teruskan negasi ke isi kuantor; ulangi sampai negasi mencapai predikat. Contohnya, $\neg\forall x\exists y\,P(x,y)\equiv\exists x\neg\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi “untuk setiap bilangan bulat $x$ ada bilangan bulat $y$ dengan $x&lt;y$” ialah “ada bilangan bulat $x$ sehingga untuk setiap bilangan bulat $y$, $x\ge y$.” Latihan: negasikan $\exists a\forall b\exists c\,R(a,b,c)$ hingga negasi hanya berada pada predikat, lalu tulis urutan kuantor hasilnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ekuivalensi yang bergantung pada sifat khusus domain, seperti domain kosong; pembahasan lebih lanjut dapat merujuk pada logika predikat dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Hukum dasar negasi kuantor menjadi prasyarat bagi derivasi pada Subbab B dan penerapan berulang pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik yang perlu dihindari ialah menukar kuantor tanpa meneruskan negasi ke bagian dalam, misalnya menulis $\neg\forall x\,Q(x)\equiv\exists x\,Q(x)$.</p>
+</details>
+<details>
+<summary><h3>B. Derivasi ¬∀x∃y P(x,y) ≡ ∃x∀y ¬P(x,y) secara langkah demi langkah</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menurunkan kesetaraan yang menjadi pola penting untuk negasi dua kuantor bersarang. Derivasi ditulis dalam beberapa baris agar cakupan setiap negasi terlihat dan setiap pemakaian hukum dapat diperiksa. Fokusnya bukan sekadar menghafal bentuk akhir, melainkan memahami alasan perubahan kuantor pada tiap tahap.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dua tahap transformasi dari $\neg\forall x\exists y\,P(x,y)$ menjadi $\exists x\forall y\,\neg P(x,y)$ dengan menyebut hukum yang digunakan pada masing-masing tahap.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi awal mencakup seluruh kalimat $\forall x\exists y\,P(x,y)$.</li><li>Tahap pertama menerapkan hukum negasi kuantor pada $\forall x$ dan menghasilkan $\exists x$.</li><li>Tahap kedua menerapkan hukum yang sama pada $\exists y$, sehingga hasilnya memuat $\forall y$ dan predikat ternegasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anggap $P(x,y)$ adalah predikat dengan variabel $x$ dan $y$ terikat oleh kuantor yang ditampilkan, serta kuantor masing-masing mencakup seluruh bagian di sebelah kanannya. Kesetaraan pada subbab ini merupakan kesetaraan logis untuk domain yang ditetapkan, bukan pernyataan bahwa nilai $x$ dan $y$ harus sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Derivasinya ialah $\neg\forall x\exists y\,P(x,y)\equiv\exists x\,\neg\exists y\,P(x,y)$, dengan hukum negasi kuantor universal; kemudian $\exists x\,\neg\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$, dengan hukum negasi kuantor eksistensial. Kuantor $x$ tetap berada di luar karena negasi pada langkah kedua hanya bekerja di dalam cakupan $\exists x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap orang memiliki seseorang yang dipercaya” dinegasikan menjadi “ada seseorang yang tidak mempercayai siapa pun,” apabila predikat $P(x,y)$ berarti “$x$ mempercayai $y$” dan domainnya orang yang dibahas. Latihan: tuliskan derivasi setara untuk $\neg\exists m\forall n\,S(m,n)$ dan beri nama hukum pada setiap baris.</p>
+<h4>Batas Cakupan</h4><p>Derivasi ini tidak menentukan benar atau salahnya predikat $P$ pada suatu model; evaluasi model dan pembuktian formal yang lebih luas dapat dipelajari melalui Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Penguasaan aturan pada Subbab A menjadi prasyarat, sedangkan bentuk dua kuantor ini menjadi pola dasar untuk latihan bertingkat pada Subbab E (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah $\exists y$ menjadi $\forall y$ pada langkah pertama, padahal perubahan itu baru dilakukan setelah negasi mencapai kuantor $y$.</p>
+</details>
+<details>
+<summary><h3>C. Negasi tiga kuantor berturut dengan konjungsi dan disjungsi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan hukum negasi berulang pada kalimat dengan tiga kuantor berturut, lalu menghubungkannya dengan negasi konjungsi dan disjungsi. Contoh-contoh disusun agar peserta didik membedakan perubahan kuantor dari perubahan konektor logika. Hukum De Morgan untuk konektor diterapkan setelah atau sebelum negasi kuantor sesuai dengan struktur kalimat, bukan berdasarkan urutan kata dalam bahasa sehari-hari.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan satu kalimat dengan tiga kuantor dan konjungsi atau disjungsi, kemudian menghasilkan bentuk tanpa negasi di depan kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap kuantor yang dilewati negasi bertukar jenis, sedangkan urutan kuantor tetap.</li><li>Negasi konjungsi memenuhi $\neg(A\land B)\equiv\neg A\lor\neg B$, sedangkan negasi disjungsi memenuhi $\neg(A\lor B)\equiv\neg A\land\neg B$.</li><li>Jika konektor berada di dalam cakupan kuantor, negasi diteruskan melalui kuantor terlebih dahulu atau ditata berdasarkan cakupan yang sama secara konsisten.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $\land$ berarti “dan”, sedangkan $\lor$ berarti “atau” inklusif, yaitu sedikitnya salah satu bagian benar. Dalam $\forall x\exists y\forall z\,(A(x,y)\land B(y,z))$, ketiga kuantor mencakup seluruh konjungsi di dalam tanda kurung.</p>
+<h4>Rumus &amp; prosedur</h4><p>Contoh: $\neg\forall x\exists y\forall z\,(A(x,y)\land B(y,z))\equiv\exists x\forall y\exists z\,\neg(A(x,y)\land B(y,z))\equiv\exists x\forall y\exists z\,(\neg A(x,y)\lor\neg B(y,z))$. Pada tahap pertama, ketiga kuantor bertukar jenis dan urutannya tidak berubah; pada tahap kedua, hukum De Morgan mengubah konjungsi menjadi disjungsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi kalimat “untuk setiap kelas tersedia siswa yang hadir pada setiap kegiatan dan mengumpulkan laporan” menghasilkan “ada kelas sehingga untuk setiap siswa ada kegiatan ketika siswa itu tidak hadir atau tidak mengumpulkan laporan,” dengan predikat disesuaikan pada domain yang dimaksud. Latihan: negasikan $\neg\exists x\forall y\exists z\,(R(x,y)\lor S(y,z))$ hingga tidak ada negasi di depan kuantor, dan ubah konektor sesuai hukum De Morgan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas konversi ke bentuk normal preneks atau penyederhanaan seluruh formula; materi bentuk normal dapat dipelajari pada pembahasan logika simbolik yang lebih lanjut (Huth &amp; Ryan, 2004).</p>
+<h4>Keterkaitan</h4><p>Hukum kuantor pada Subbab A dan hukum De Morgan untuk proposisi merupakan prasyarat bagi latihan gabungan ini (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah membalik urutan kuantor saat menegasikan formula, misalnya mengubah $\forall x\exists y\forall z$ menjadi $\exists z\forall y\exists x$.</p>
+</details>
+<details>
+<summary><h3>D. Menyederhanakan negasi di dalam predikat matematika (≤, =, ≠)</h3></summary>
+<p><strong>Brief:</strong> Setelah negasi berhasil didorong melewati kuantor, hasilnya dapat memuat negasi pada predikat yang menggunakan relasi matematika. Subbab ini mengubah negasi tersebut menjadi relasi yang ekuivalen agar kalimat lebih mudah dibaca, tanpa mengubah makna maupun domain. Kesetaraan yang dipakai, seperti $\neg(a\le b)\equiv a&gt;b$, berlaku pada bilangan dengan urutan biasa dan tidak boleh diterapkan begitu saja pada relasi yang tidak memiliki sifat yang sama.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyederhanakan negasi predikat yang memuat $\le$, $=$, atau $\ne$ serta menyatakan asumsi domain bilangan yang diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk bilangan real, negasi $a\le b$ setara dengan $a&gt;b$, dan negasi $a\ge b$ setara dengan $a&lt;b$.</li><li>Negasi kesamaan $a=b$ setara dengan ketidaksamaan $a\ne b$, sedangkan negasi $a\ne b$ setara dengan $a=b$.</li><li>Kesetaraan predikat harus diterapkan sesudah memperhatikan cakupan variabel dan domainnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $=$ menyatakan kesamaan nilai, $\,\ne$ menyatakan ketidaksamaan, dan $\le$ menyatakan “kurang dari atau sama dengan”. Untuk bilangan real, tepat satu dari $a&lt;b$, $a=b$, atau $a&gt;b$ berlaku, sehingga negasi relasi urutan dapat ditulis kembali dalam bentuk relasi yang baku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg(a\le b)\equiv a&gt;b$, $\neg(a=b)\equiv a\ne b$, dan $\neg(a\ne b)\equiv a=b$. Contohnya, $\neg\forall x\exists y\,(x\le y)\equiv\exists x\forall y\,\neg(x\le y)\equiv\exists x\forall y\,(x&gt;y)$, untuk domain bilangan real.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap bilangan real memiliki bilangan real yang tidak lebih kecil darinya” memiliki negasi “ada bilangan real yang lebih besar daripada setiap bilangan real,” yakni bentuk yang dihasilkan oleh rumus di atas; untuk domain semua bilangan real, kalimat hasil itu salah. Latihan: sederhanakan $\neg\exists a\forall b\,(a=b\lor b\le 0)$ dengan mendorong negasi ke predikat dan menggunakan relasi yang tidak memuat negasi.</p>
+<h4>Batas Cakupan</h4><p>Kesetaraan urutan di sini dibatasi pada bilangan berurutan biasa dan tidak membahas relasi parsial atau aljabar abstrak; sifat domain perlu diperiksa sebelum menyederhanakan predikat (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil transformasi pada Subbab B dan menyiapkan pembacaan makna kalimat pada Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menulis $\neg(a\le b)\equiv a\ge b$, padahal pada bilangan berurutan biasa negasinya adalah $a&gt;b$.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menegasikan kalimat bersarang hingga bebas negasi di depan kuantor</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyediakan latihan terukur untuk melatih urutan kerja: mengenali cakupan, menukar kuantor, menerapkan hukum De Morgan, lalu merapikan negasi predikat. Sasaran bentuk akhir ialah formula yang tidak memiliki negasi tepat sebelum kuantor; negasi pada atom atau predikat masih dapat muncul sebelum kemudian disederhanakan. Jawaban dinilai dari kesetaraan logis dan ketepatan cakupan, bukan dari kemiripan redaksi semata.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyelesaikan sedikitnya empat dari lima latihan dengan urutan kuantor, konektor, dan negasi predikat yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Menandai negasi terluar serta bagian kalimat yang dicakup setiap kuantor.</li><li>Menerapkan hukum negasi kuantor berulang kali tanpa menukar urutan variabel.</li><li>Menyederhanakan relasi dalam predikat hanya setelah negasi mencapai predikat tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>“Bebas negasi di depan kuantor” berarti bentuk akhir tidak memuat pola $\neg\forall x$ atau $\neg\exists x$; negasi atom seperti $\neg P(x)$ masih diperbolehkan. Jika diminta bentuk tanpa simbol negasi sama sekali pada relasi tertentu, gunakan ekuivalensi predikat yang berlaku pada domain soal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan dalam empat tahap: kurungilah cakupan formula, tukar tiap kuantor yang dilewati negasi, dorong negasi melalui konektor dengan hukum De Morgan, lalu sederhanakan predikat bila relasi dan domainnya mengizinkan. Sebagai pola, $\neg\exists x\forall y\,(P(x,y)\land Q(y))\equiv\forall x\exists y\,(\neg P(x,y)\lor\neg Q(y))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $\neg\forall r\exists s\,(r=s\lor r\le s)$ menjadi $\exists r\forall s\,(\neg(r=s)\land\neg(r\le s))$, lalu untuk bilangan real menjadi $\exists r\forall s\,(r\ne s\land r&gt;s)$. Latihan terukur: negasikan masing-masing formula berikut sampai tidak ada negasi di depan kuantor: (1) $\neg\forall u\exists v\,T(u,v)$; (2) $\neg\exists u\forall v\,(T(u,v)\lor W(v))$; (3) $\neg\forall u\exists v\forall w\,(M(u,v)\land N(v,w))$; (4) $\neg\exists u\forall v\exists w\,(u\le v\lor w=u)$; (5) $\neg\forall p\exists q\,(p\ne q\land L(p,q))$. Untuk nomor (4) dan (5), anggap variabel mengambil nilai bilangan real.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyediakan pembahasan algoritme otomatis atau pembuktian kelengkapan sistem formal; latihan pembuktian dan simbolisasi lebih lanjut dapat merujuk pada Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Latihan menggabungkan prosedur Subbab A–D dan menjadi persiapan untuk memeriksa ketepatan makna dalam bahasa Indonesia pada Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah menyederhanakan relasi sebelum memastikan negasi telah melewati seluruh kuantor dan konektor yang berada dalam cakupannya.</p>
+</details>
+<details>
+<summary><h3>F. Verifikasi makna kalimat hasil negasi dalam bahasa Indonesia baku</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memeriksa apakah kalimat bahasa Indonesia yang dibentuk dari hasil negasi benar-benar menyatakan kondisi yang berlawanan dengan kalimat semula. Terjemahan perlu mempertahankan domain, urutan kuantor, dan hubungan antarkondisi. Pemeriksaan dapat dilakukan dengan membaca kuantor satu per satu dan menguji contoh sederhana yang sesuai dengan konteks, bukan dengan mengandalkan perubahan kata “semua” menjadi “ada” saja.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan terjemahan baku bagi satu kalimat bersarang dan negasinya, lalu membuktikan kesesuaian makna dengan menelusuri kuantor serta predikat.</p>
+<h4>Poin bahasan</h4><ul><li>“Untuk setiap” dipadankan dengan kuantor universal dan “ada” atau “terdapat” dengan kuantor eksistensial.</li><li>Negasi pernyataan universal diungkapkan sebagai adanya satu contoh yang gagal memenuhi syarat, sedangkan negasi pernyataan eksistensial menyatakan bahwa semua objek gagal memenuhi syarat.</li><li>Negasi konjungsi dan disjungsi diterjemahkan dengan mempertahankan hubungan “atau” dan “dan” yang sesuai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Terjemahan yang setia mempertahankan siapa atau apa yang dipilih oleh setiap kuantor serta kondisi yang harus dipenuhi oleh objek tersebut. Dalam bahasa Indonesia, “setiap” tidak boleh dihilangkan apabila kuantor universal masih ada; kata “tidak” juga harus ditempatkan pada kondisi yang benar-benar dinegasikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memverifikasi $\neg\forall x\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$, bacalah sisi kiri sebagai “tidak benar bahwa setiap $x$ memiliki suatu $y$ yang memenuhi $P$” dan sisi kanan sebagai “ada $x$ sehingga setiap $y$ tidak memenuhi $P$.” Cocokkan kedua bacaan dengan pola kegagalan: satu objek $x$ menjadi saksi bahwa tidak ada pilihan $y$ yang berhasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $P(x,y)$ berarti “siswa $x$ menyelesaikan soal $y$”, maka $\forall x\exists y\,P(x,y)$ berarti setiap siswa menyelesaikan setidaknya satu soal; negasinya ialah ada seorang siswa yang tidak menyelesaikan satu pun soal. Latihan terukur: terjemahkan $\neg\exists x\forall y\,(R(x,y)\land S(y))$ ke dalam bahasa Indonesia baku, kemudian tulis bentuk ekuivalennya tanpa negasi di depan kuantor dan jelaskan perubahan “dan” menjadi “atau”.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas ketepatan semantik kalimat, bukan analisis gaya bahasa atau penentuan kebenaran faktual suatu pernyataan; evaluasi formal lebih lanjut dapat merujuk pada teori model (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Kemampuan membaca kuantor dan negasi yang dibangun pada Subbab A–E menjadi prasyarat verifikasi, sedangkan penerapan berikutnya dapat mencakup penerjemahan argumen dan pemeriksaan validitas (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menerjemahkan $\exists x\forall y\,\neg P(x,y)$ sebagai “setiap $x$ memiliki suatu $y$ yang tidak memenuhi $P$,” sehingga urutan dan kekuatan kuantornya berubah.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Menerjemahkan kalimat kompleks</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui memecah kalimat panjang; Menandai kuantor; Menuliskan lambang; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menerjemahkan kalimat kompleks sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memecah kalimat panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memecah kalimat panjang secara tepat dalam rangkaian menerjemahkan kalimat kompleks. Pada akhir subbab, pembaca sanggup membedakan memecah kalimat panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerjemahkan kalimat kompleks.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memecah kalimat panjang dalam menerjemahkan kalimat kompleks</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memecah kalimat panjang, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — memecah kalimat panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerjemahkan kalimat kompleks. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memecah kalimat panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memecah kalimat panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerjemahkan kalimat kompleks yang memuat memecah kalimat panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memecah kalimat panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memecah kalimat panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memecah kalimat panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerjemahkan kalimat kompleks. Ruang subbab berikutnya ("Menandai kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memecah kalimat panjang meletakkan bekal bagi seluruh rangkaian menerjemahkan kalimat kompleks. Ke depan, hasilnya diteruskan ke "Menandai kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menandai kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai kuantor secara tepat dalam rangkaian menerjemahkan kalimat kompleks. Pada akhir subbab, pembaca sanggup membedakan menandai kuantor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerjemahkan kalimat kompleks.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai kuantor dalam menerjemahkan kalimat kompleks</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menandai kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerjemahkan kalimat kompleks, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai kuantor bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerjemahkan kalimat kompleks diambil kasus yang memuat menandai kuantor, lalu menandai kuantor dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerjemahkan kalimat kompleks dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memecah kalimat panjang") dan subbab berikutnya ("Menuliskan lambang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memecah kalimat panjang" sebagai bekal masuk; tanpa bekal itu, menandai kuantor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan lambang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menerjemahkan kalimat kompleks dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menuliskan lambang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan lambang secara tepat dalam rangkaian menerjemahkan kalimat kompleks. Pada akhir subbab, pembaca sanggup membedakan menuliskan lambang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerjemahkan kalimat kompleks.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan lambang dalam menerjemahkan kalimat kompleks</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan lambang, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (menuliskan lambang) diurai lebih dulu, sebab kekeliruan pada menerjemahkan kalimat kompleks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan lambang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan lambang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerjemahkan kalimat kompleks yang memuat menuliskan lambang: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menuliskan lambang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan lambang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan lambang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerjemahkan kalimat kompleks. Ruang subbab sebelumnya ("Menandai kuantor") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai kuantor" sebagai bekal masuk; tanpa bekal itu, menuliskan lambang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menuliskan lambang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menerjemahkan kalimat kompleks. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menerjemahkan kalimat kompleks</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerjemahkan kalimat kompleks. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerjemahkan kalimat kompleks yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerjemahkan kalimat kompleks dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan lambang") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan lambang" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian menerjemahkan kalimat kompleks. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan kuantor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam menerjemahkan kalimat kompleks</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan kuantor, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerjemahkan kalimat kompleks, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan kuantor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan kuantor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerjemahkan kalimat kompleks yang memuat memeriksa urutan kuantor: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada memeriksa urutan kuantor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan kuantor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan kuantor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerjemahkan kalimat kompleks dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menerjemahkan kalimat kompleks untuk dipakai pada bab berikutnya, "Kuantor dengan implikasi". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 8: Menerjemahkan kalimat kompleks ke kuantor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah kalimat bahasa Indonesia yang memuat beberapa syarat, relasi, dan petunjuk kuantitas menjadi rumus logika predikat yang lingkupnya jelas. Pembahasan dibatasi pada penerjemahan dan pemeriksaan notasi, bukan pembuktian formal atau analisis tata bahasa secara umum; landasan tentang kuantor dan predikat dapat ditelusuri pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Memecah kalimat majemuk menjadi predikat atomik dan relasi</h3></summary>
+<p><strong>Brief:</strong> Kalimat kompleks sebaiknya tidak langsung diterjemahkan sebagai satu kesatuan. Uraikan terlebih dahulu siapa atau apa yang dibicarakan, sifat yang dinyatakan, hubungan antarbenda, dan penghubung logis di antara bagian-bagiannya. Pemecahan ini menghasilkan komponen yang dapat diuji satu per satu dan mengurangi risiko menyamakan relasi dengan predikat satu tempat.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menguraikan sedikitnya empat kalimat majemuk menjadi daftar predikat atomik, relasi, dan penghubung logis yang sesuai sebelum menuliskan rumus berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan domain pembicaraan dan rujukan setiap variabel sebelum memberi simbol pada kalimat.</li><li>Kenali predikat satu tempat, misalnya $M(x)$ untuk “$x$ adalah mahasiswa”, dan relasi dua tempat, misalnya $L(x,y)$ untuk “$x$ meminjam buku $y$”.</li><li>Pisahkan klausa yang dihubungkan oleh “dan”, “atau”, “jika ... maka ...”, atau “tidak”; penghubung tersebut menjadi operator logis, bukan bagian dari nama predikat.</li><li>Bedakan sifat suatu objek dari hubungan antardua objek: “rajin” dapat menjadi $R(x)$, sedangkan “membantu” dapat menjadi $B(x,y)$.</li><li>Susun kamus simbol singkat yang menyatakan domain dan arti setiap predikat atau relasi, agar simbol tetap konsisten sepanjang penerjemahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Predikat atomik menyatakan sifat objek, sedangkan relasi menyatakan hubungan yang melibatkan satu atau lebih objek. Jika domainnya mahasiswa dan buku, $M(x)$ dapat berarti “$x$ adalah mahasiswa” dan $P(x,b)$ berarti “$x$ membaca buku $b$”; argumen relasi harus ditulis dalam urutan yang telah ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedurnya: tetapkan domain, tandai setiap frasa yang menyatakan sifat atau hubungan, beri simbol dan urutan argumen, lalu tandai penghubung antarklausa. Contohnya, “Setiap mahasiswa yang meminjam buku mengembalikannya” dapat dipecah menjadi $M(x)$, $B(x,y)$, dan $K(x,y)$, sebelum dibentuk sebagai $\forall x\forall y((M(x)\land B(x,y))\to K(x,y))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: untuk domain orang dan buku, “Nina meminjam buku yang dibaca Rudi” memuat dua nama, satu relasi peminjaman, dan satu relasi membaca; bentuk atomiknya ialah $Pinjam(n,b)$ dan $Baca(r,b)$. Latihan: urai “Setiap siswa yang mengikuti klub sains mengenal setidaknya satu peneliti” menjadi kamus simbol dan daftar klausa; hasil dinilai benar bila domain, tiga predikat/relasi, serta hubungan logisnya dicantumkan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mengurai komponen kalimat dan belum menetapkan cakupan kuantor secara rinci; pembahasan kuantor berurutan dirujuk pada Rosen (2019) dan Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Pemahaman predikat, relasi, dan penghubung logis menjadi prasyarat; hasil penguraian dipakai dalam Subbab B untuk memilih kuantor dan dalam Subbab C untuk menata lingkupnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menulis “membantu” sebagai predikat satu tempat, padahal kalimat “A membantu B” menyatakan relasi dengan dua argumen dan urutannya bermakna.</p>
+</details>
+<details>
+<summary><h3>B. Menandai petunjuk linguistik kuantor ('setiap', 'beberapa', 'tidak semua', 'hanya')</h3></summary>
+<p><strong>Brief:</strong> Kata kuantitas dalam kalimat sehari-hari memberi petunjuk tentang kuantor, tetapi bentuk permukaannya tidak selalu sama dengan bentuk rumus yang paling jelas. Penerjemah perlu mengenali makna kata, menentukan kelompok yang dibicarakan, lalu memeriksa apakah hubungan antarkelompok dinyatakan sebagai implikasi, konjungsi, atau negasi.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menerjemahkan kalimat yang mengandung “setiap”, “beberapa”, “tidak semua”, dan “hanya” ke notasi kuantor dengan domain serta pola logis yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>“Setiap” atau “semua” umumnya menyatakan universal: semua objek dalam kelompok sasaran memenuhi syarat tertentu.</li><li>“Beberapa” dalam latihan logika biasanya menyatakan keberadaan sekurang-kurangnya satu objek; kata ini tidak dengan sendirinya berarti “beberapa tetapi tidak semua”.</li><li>“Tidak semua” menyangkal klaim universal dan setara dengan menyatakan adanya objek yang tidak memenuhi sifat tersebut.</li><li>“Hanya A yang B” menegaskan bahwa setiap objek yang B termasuk A; frasa “hanya” menentukan arah implikasi yang perlu diuji.</li><li>Frasa pembatas seperti “setiap siswa yang hadir” dapat menjadi anteseden implikasi atau bagian dari konjungsi di bawah kuantor eksistensial.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk predikat $S(x)$ dan $L(x)$, “setiap $S$ adalah $L$” ditulis $\forall x(S(x)\to L(x))$, sedangkan “beberapa $S$ adalah $L$” ditulis $\exists x(S(x)\land L(x))$. Negasi klaim universal memenuhi $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai kata kuantitas, tetapkan domain, dan identifikasi kelompok sasaran serta klaim tentang kelompok itu; kemudian pilih kuantor dan penghubung. Misalnya, “Tidak semua anggota hadir” menjadi $\neg\forall x(A(x)\to H(x))$, atau bentuk setaranya $\exists x(A(x)\land\neg H(x))$; “Hanya anggota yang hadir mendapat sertifikat” berarti $\forall x(C(x)\to A(x))$, bukan arah sebaliknya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Beberapa siswa membaca setiap buku wajib” dapat ditulis $\exists x(S(x)\land\forall y(W(y)\to B(x,y)))$, dengan $S$ berarti siswa, $W$ buku wajib, dan $B$ relasi membaca. Latihan: tuliskan “Tidak semua peserta mengumpulkan tugas” dan “Hanya peserta terdaftar yang boleh masuk”; gunakan dua predikat yang didefinisikan dan nyatakan arah implikasi pada kalimat kedua.</p>
+<h4>Batas Cakupan</h4><p>Makna “beberapa” di sini mengikuti penggunaan logika standar sebagai “setidaknya satu”; pemakaian percakapan yang mengisyaratkan “tidak semua” tidak dibahas sebagai implikatur bahasa.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil pemecahan predikat pada Subbab A dan menyiapkan penataan cakupan pada Subbab C; perbedaan universal, eksistensial, dan negasinya dibahas dalam Rosen (2019) serta Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik yang perlu dihindari ialah menerjemahkan “hanya siswa yang lulus mendapat sertifikat” sebagai “semua siswa yang mendapat sertifikat lulus” tanpa memeriksa arah implikasi dan kesetaraan maknanya.</p>
+</details>
+<details>
+<summary><h3>C. Aturan penempatan tanda kurung dan lingkup variabel yang aman</h3></summary>
+<p><strong>Brief:</strong> Kuantor tidak hanya menyatakan banyaknya objek, tetapi juga membatasi bagian rumus yang menjadi cakupannya. Tanda kurung memperlihatkan struktur tersebut, sedangkan penggunaan variabel yang terikat dan bebas secara tertib membantu mencegah perubahan makna ketika kuantor dipindahkan atau urutannya diubah.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menambahkan tanda kurung pada rumus berkuantor dan mengidentifikasi variabel terikat serta bebas pada sekurang-kurangnya empat contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor mengikat variabel pada rumus yang berada dalam lingkupnya; batas lingkup harus terlihat jelas pada penulisan.</li><li>Gunakan tanda kurung untuk mengelompokkan bagian yang menjadi isi kuantor, khususnya jika rumus memuat negasi, konjungsi, atau implikasi.</li><li>Variabel terikat muncul di dalam lingkup kuantor yang mengikatnya, sedangkan variabel bebas tidak terikat oleh kuantor mana pun pada rumus tersebut.</li><li>Penggantian nama variabel terikat boleh dilakukan jika tidak menimbulkan benturan dengan variabel lain; penggantian itu tidak mengubah makna.</li><li>Urutan kuantor berbeda jenis umumnya penting: $\forall x\exists y\,R(x,y)$ tidak serta-merta sama dengan $\exists y\forall x\,R(x,y)$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lingkup kuantor adalah bagian rumus tempat kuantor tersebut mengikat variabelnya. Dalam $\forall x(P(x)\to\exists y\,R(x,y))$, $x$ dan $y$ terikat, sedangkan jika rumus memuat $z$ yang tidak dikuantifikasi, $z$ tetap bebas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menulis dengan aman, tentukan terlebih dahulu bagian yang dikuantifikasi, letakkan tanda kurung di sekeliling bagian itu, lalu periksa bahwa setiap kemunculan variabel yang dimaksud berada di dalam lingkup pengikatnya. Contoh: “Setiap pelanggan memilih produk” ditulis $\forall x(C(x)\to\exists y(P(y)\land Pilih(x,y)))$; kuantor $\exists y$ hanya menuntut produk untuk tiap pelanggan, bukan satu produk yang sama bagi semua pelanggan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Setiap teknisi memeriksa suatu mesin” menjadi $\forall x(T(x)\to\exists y(M(y)\land Periksa(x,y)))$. Latihan: tulis dengan tanda kurung eksplisit dua rumus untuk “setiap kelas memiliki seorang ketua”, satu dengan ketua yang boleh berbeda antarkelas dan satu dengan ketua yang sama untuk semua kelas; jelaskan perbedaan lingkup kuantornya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada lingkup dan keterikatan variabel dalam rumus predikat; aturan formal untuk substitusi dan pembuktian tidak dikembangkan di sini.</p>
+<h4>Keterkaitan</h4><p>Penguasaan notasi predikat dari Subbab A dan petunjuk kuantor dari Subbab B menjadi prasyarat; pengaruh urutan kuantor terhadap makna dijelaskan dalam Enderton (2001) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang paling berdampak ialah menukar $\forall x\exists y\,R(x,y)$ dengan $\exists y\forall x\,R(x,y)$, sehingga “masing-masing mempunyai pasangan” berubah menjadi “ada satu pasangan untuk semuanya”.</p>
+</details>
+<details>
+<summary><h3>D. Penanganan frasa pengecualian ('semua kecuali') dan negasi tersembunyi</h3></summary>
+<p><strong>Brief:</strong> Frasa pengecualian sering memuat klaim umum sekaligus satu kelompok yang dikecualikan. Sementara itu, ungkapan seperti “tidak seorang pun”, “bukan setiap”, atau “selain” dapat menyamarkan negasi dan kuantor yang sebenarnya; keduanya perlu diurai sebelum diterjemahkan.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengubah sekurang-kurangnya tiga kalimat pengecualian atau negasi tersembunyi menjadi rumus yang menyatakan cakupan dan pengecualiannya secara eksplisit.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk “semua anggota kecuali anggota tertentu memenuhi sifat”, pisahkan klaim bagi anggota yang bukan pengecualian dari klaim tentang pengecualian.</li><li>Jika kelompok pengecualian dinyatakan sebagai predikat $E(x)$, kelompok yang tetap dikenai aturan dapat ditulis sebagai $A(x)\land\neg E(x)$.</li><li>Pastikan apakah pengecualian berarti objek tertentu tidak memenuhi aturan, tidak termasuk kelompok sasaran, atau hanya dikecualikan dari pernyataan yang sedang dibuat.</li><li>Kenali ungkapan negatif dan terjemahkan kuantor beserta negasinya secara utuh, bukan dengan menempelkan tanda negasi pada predikat yang keliru.</li><li>Bedakan “tidak ada $A$ yang $B$” dari “tidak semua $A$ adalah $B$”; yang pertama menyangkal keberadaan, sedangkan yang kedua menyatakan adanya pengecualian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $A(x)$ berarti “$x$ anggota” dan $E(x)$ berarti “$x$ dikecualikan”, aturan bagi anggota selain pengecualian dapat ditulis $\forall x((A(x)\land\neg E(x))\to R(x))$. “Tidak ada anggota yang hadir” ditulis $\neg\exists x(A(x)\land H(x))$, setara dengan $\forall x(A(x)\to\neg H(x))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi dulu kelompok yang dikenai aturan, nyatakan pengecualian sebagai predikat atau nama objek, lalu tulis klaim utama dengan syarat “bukan pengecualian”; setelah itu terjemahkan kalimat tentang pengecualian secara terpisah jika memang dinyatakan. Contoh: “Semua pengiriman kecuali yang rusak tiba tepat waktu” dapat ditulis $\forall x((K(x)\land\neg R(x))\to T(x))$; kalimat itu sendiri tidak menyatakan apakah pengiriman rusak terlambat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Semua pintu kecuali pintu darurat dikunci” dapat dinyatakan $\forall x((P(x)\land x\ne d)\to K(x))$, dengan $d$ pintu darurat; rumus tersebut tidak menyatakan status kunci pintu darurat. Latihan: terjemahkan “Tidak ada peserta yang tidak membawa kartu” dan “Semua laporan kecuali laporan akhir sudah diperiksa”; tuliskan satu kalimat verbal yang secara eksplisit menjelaskan hal yang belum dipastikan oleh rumus kedua.</p>
+<h4>Batas Cakupan</h4><p>Rumus “semua kecuali” dibatasi pada pengecualian yang dapat dinyatakan dengan predikat atau objek tertentu; pengecualian bertingkat dalam bahasa hukum atau kontrak memerlukan konteks tambahan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memanfaatkan aturan negasi kuantor pada Subbab B dan tanda kurung pada Subbab C; bentuk negasi dan implikasinya sejalan dengan pembahasan logika predikat oleh Rosen (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan bahwa objek yang dikecualikan pasti memiliki sifat kebalikan, padahal kalimat “semua kecuali $d$ memenuhi $R$” hanya membatasi klaim dan tidak menetapkan apakah $d$ memenuhi $\neg R$.</p>
+</details>
+<details>
+<summary><h3>E. Uji balik notasi simbolik ke kalimat verbal untuk mengecek ambiguitas</h3></summary>
+<p><strong>Brief:</strong> Penerjemahan belum selesai ketika rumus sudah ditulis. Rumus perlu dibaca kembali dalam bahasa biasa untuk memastikan bahwa domain, arah relasi, negasi, dan urutan kuantor sesuai dengan maksud awal; pembacaan balik ini juga membantu menemukan bagian kalimat yang masih memiliki lebih dari satu tafsir.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu membaca kembali rumus kuantor menjadi kalimat verbal dan menunjukkan sedikitnya satu sumber ambiguitas atau perbedaan makna pada tiga pasangan contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Jelaskan predikat dan domain sebelum membaca rumus, agar setiap variabel memiliki rujukan yang tegas.</li><li>Baca kuantor dari cakupan terluarnya, kemudian uraikan isi lingkupnya tanpa menghilangkan syarat atau negasi.</li><li>Periksa apakah relasi berurutan, seperti “mengajar” atau “lebih besar dari”, dibaca dengan subjek dan objek yang benar.</li><li>Uji apakah kalimat verbal hasil pembacaan balik menyatakan “setiap”, “ada”, “tidak ada”, atau “tidak semua” secara tepat.</li><li>Jika rumus dapat dibaca dalam lebih dari satu cara, tambahkan tanda kurung atau definisi domain, kemudian bandingkan dengan kalimat sumber.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji balik adalah prosedur membaca rumus simbolik menjadi kalimat verbal berdasarkan kamus predikat, domain, dan tanda kurung yang sudah ditetapkan. Sebagai contoh, $\forall x(S(x)\to\exists y(B(y)\land P(x,y)))$ dibaca: “Setiap siswa membaca setidaknya satu buku.”</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan empat pemeriksaan: sebutkan domain; baca kuantor luar; baca seluruh syarat di dalam lingkupnya; lalu bandingkan kalimat hasilnya dengan maksud awal. Misalnya, $\exists y\forall x(S(x)\to P(x,y))$ berarti ada sebuah buku yang dibaca setiap siswa, berbeda dari “setiap siswa membaca suatu buku”, yaitu $\forall x(S(x)\to\exists y(B(y)\land P(x,y)))$; kedua rumus dapat dibedakan dengan menambahkan $B(y)$ pada rumus pertama bila domainnya tidak hanya buku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: $\forall x(A(x)\to\exists y(B(y)\land L(x,y)))$ berarti setiap anggota memiliki setidaknya satu buku yang dipinjam, tetapi tidak harus buku yang sama. Latihan: terjemahkan dua rumus dengan urutan kuantor yang berbeda pada contoh tersebut ke dalam kalimat verbal, lalu tulis satu skenario sederhana yang membedakan maknanya; jawaban harus menyebutkan cakupan setiap kuantor.</p>
+<h4>Batas Cakupan</h4><p>Uji balik memeriksa kesesuaian makna dan keterbacaan notasi, tetapi tidak membuktikan bahwa klaim dalam rumus benar pada suatu model atau situasi nyata.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan pemecahan klausa, petunjuk kuantor, lingkup, dan negasi dari Subbab A–D; pembacaan formula dan penggunaan simbol secara cermat terkait dengan Velleman (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membaca $\forall x\exists y$ seolah-olah sama dengan $\exists y\forall x$ dan tidak menyebutkan apakah objek yang memenuhi relasi boleh berbeda untuk setiap $x$.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Kuantor dengan implikasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui untuk setiap jika maka; Contoh bilangan asli; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor dengan implikasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Untuk setiap jika maka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan untuk setiap jika maka secara tepat dalam rangkaian kuantor dengan implikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil untuk setiap jika maka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok untuk setiap jika maka dalam kuantor dengan implikasi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah untuk setiap jika maka, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — untuk setiap jika maka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan implikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks untuk setiap jika maka.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada untuk setiap jika maka, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dengan implikasi yang memuat untuk setiap jika maka: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada untuk setiap jika maka baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada untuk setiap jika maka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada untuk setiap jika maka, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dengan implikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh bilangan asli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, untuk setiap jika maka meletakkan bekal bagi seluruh rangkaian kuantor dengan implikasi. Ke depan, hasilnya diteruskan ke "Contoh bilangan asli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh bilangan asli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan asli secara tepat dalam rangkaian kuantor dengan implikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh bilangan asli — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan asli dalam kuantor dengan implikasi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh bilangan asli sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — contoh bilangan asli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan implikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh bilangan asli diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh bilangan asli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh bilangan asli dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada contoh bilangan asli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh bilangan asli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh bilangan asli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dengan implikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Untuk setiap jika maka") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Untuk setiap jika maka" sebagai bekal masuk; tanpa bekal itu, contoh bilangan asli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh bilangan asli sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kuantor dengan implikasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor dengan implikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kuantor dengan implikasi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kuantor dengan implikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dengan implikasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor dengan implikasi. Ruang subbab sebelumnya ("Contoh bilangan asli") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan asli" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor dengan implikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor dengan implikasi</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan implikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor dengan implikasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dengan implikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor dengan implikasi dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian kuantor dengan implikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan hasil akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam kuantor dengan implikasi</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan hasil akhir, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menuliskan hasil akhir) diurai lebih dulu, sebab kekeliruan pada kuantor dengan implikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan hasil akhir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan hasil akhir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dengan implikasi yang memuat menuliskan hasil akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menuliskan hasil akhir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan hasil akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan hasil akhir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor dengan implikasi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor dengan implikasi untuk dipakai pada bab berikutnya, "Kuantor dengan konjungsi". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 9: Kuantor bersarang dengan implikasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menilai, dan menegasikan pernyataan berbentuk kuantor universal dengan implikasi, termasuk kondisi ketika anteseden tidak dipenuhi oleh unsur mana pun. Pembahasan mengasumsikan domain tidak kosong, kecuali saat kekosongan himpunan pemenuh syarat dibahas secara khusus; lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengapa kuantor universal lazim dipasangkan dengan implikasi (∀x(P(x) → Q(x)))</h3></summary>
+<p><strong>Brief:</strong> Bentuk ini menyatakan bahwa setiap objek yang memenuhi syarat P juga memenuhi syarat Q. Implikasi berfungsi membatasi tuntutan universal pada objek yang relevan: objek di luar P tidak harus memenuhi Q. Karena itu, bentuk tersebut lazim dipakai untuk menyatakan sifat semua anggota suatu kelompok tanpa menganggap bahwa setiap anggota domain termasuk ke dalam kelompok itu.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan sedikitnya dua kalimat berpola “setiap P adalah Q” ke dalam simbol kuantor dan implikasi dengan menentukan domain serta predikatnya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Peran domain sebagai kumpulan seluruh objek yang mungkin menjadi nilai x.</li><li>Perbedaan predikat P sebagai syarat keanggotaan dan Q sebagai sifat yang dituntut.</li><li>Makna implikasi material: P(x) → Q(x) bernilai salah hanya ketika P(x) benar dan Q(x) salah.</li><li>Perbedaan “setiap P adalah Q” dari “setiap objek adalah Q”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain D, rumus $\forall x(P(x)\to Q(x))$ berarti bahwa bagi setiap $x\in D$, jika $P(x)$ benar, maka $Q(x)$ benar. Rumus ini setara dengan pernyataan bahwa semua anggota himpunan yang memenuhi P juga memenuhi Q, atau $P\subseteq Q$ jika P dan Q dipandang sebagai himpunan bagian dari D (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu domain, lalu tetapkan P sebagai syarat yang mengikuti kata “yang” atau “jika”, dan Q sebagai sifat yang dinyatakan bagi objek bersyarat itu. Periksa kasus P salah: implikasi tetap benar, sehingga tidak ada tuntutan agar Q benar bagi objek yang tidak memenuhi P.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam domain semua kendaraan, “setiap sepeda memiliki roda” dapat ditulis $\forall x(\operatorname{Sepeda}(x)\to\operatorname{MemilikiRoda}(x))$; kalimat itu tidak menyatakan bahwa setiap kendaraan adalah sepeda. Latihan: tulis “setiap persegi adalah segi empat” dengan domain semua bangun datar, lalu tandai predikat P dan Q.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembacaan kuantor universal tunggal dan tidak mengembangkan aturan inferensi formal; pembuktian dengan kuantor dibahas lebih lanjut dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain, predikat, dan implikasi menjadi prasyarat untuk contoh bilangan pada Subbab B serta negasi pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah membaca $\forall x(P(x)\to Q(x))$ sebagai $\forall xQ(x)$, sehingga syarat P yang membatasi pernyataan hilang.</p>
+</details>
+<details>
+<summary><h3>B. Contoh bilangan asli, prima, dan genap dengan syarat bersarang</h3></summary>
+<p><strong>Brief:</strong> Predikat bilangan memudahkan peserta didik melihat bahwa implikasi menghubungkan syarat awal dan kesimpulan, sedangkan kuantor menentukan cakupan keduanya. Contoh juga menunjukkan pentingnya menyebut domain dan definisi istilah, terutama ketika predikat bertingkat atau satu sifat menjadi syarat bagi sifat berikutnya.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memformalkan dan menguji kebenaran sedikitnya dua pernyataan tentang bilangan asli, bilangan prima, atau bilangan genap menggunakan kuantor universal dan implikasi.</p>
+<h4>Poin bahasan</h4><ul><li>Menetapkan domain bilangan asli, misalnya $\mathbb N=\{1,2,3,\ldots\}$, sebelum menafsirkan kuantor.</li><li>Menggunakan predikat $\operatorname{Prima}(x)$ dan $\operatorname{Genap}(x)$ sebagai syarat atau kesimpulan.</li><li>Membedakan “semua bilangan prima genap” dari “semua bilangan prima yang genap memiliki sifat tertentu”.</li><li>Menguji pernyataan universal dengan mencari satu contoh penyangkal yang memenuhi anteseden tetapi menggagalkan konsekuen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $\mathbb N$, $\forall x(\operatorname{Prima}(x)\to\operatorname{Genap}(x))$ menyatakan bahwa setiap bilangan asli yang prima adalah genap. Sebaliknya, $\forall x((\operatorname{Prima}(x)\land\operatorname{Genap}(x))\to Q(x))$ hanya menuntut Q dari bilangan yang sekaligus prima dan genap (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa $\forall x(P(x)\to Q(x))$, cari x yang memenuhi P lalu periksa Q; cukup satu x dengan P benar dan Q salah untuk membantahnya. Misalnya, 3 adalah bilangan asli dan prima, tetapi bukan genap, sehingga 3 menjadi penyangkal bagi klaim bahwa semua bilangan prima genap.</p>
+<h4>Contoh &amp; latihan</h4><p>“Setiap bilangan asli yang genap lebih besar dari 1 dapat ditulis sebagai bilangan genap” dapat diformalkan sebagai $\forall x((x\in\mathbb N\land x>1\land\operatorname{Genap}(x))\to\operatorname{Genap}(x))$, sebuah pernyataan benar karena kesimpulannya merupakan bagian dari syarat. Latihan: tulis “setiap bilangan asli prima yang lebih besar dari 2 adalah ganjil”, kemudian uji kebenarannya dengan definisi prima dan ganjil.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak membuktikan teorema tentang distribusi bilangan prima; pembuktian sifat bilangan memerlukan materi teori bilangan tersendiri.</p>
+<h4>Keterkaitan</h4><p>Contoh bilangan menyediakan bahan untuk menguji bentuk negasi pada Subbab C dan menerapkan representasi simbolik yang dibahas Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap satu contoh yang memenuhi P dan Q sudah membuktikan pernyataan universal, padahal semua objek yang memenuhi P harus diperiksa atau dibuktikan.</p>
+</details>
+<details>
+<summary><h3>C. Negasi ∀x(P(x) → Q(x)) menjadi ∃x(P(x) ∧ ¬Q(x))</h3></summary>
+<p><strong>Brief:</strong> Negasi pernyataan universal menyatakan adanya sedikitnya satu pengecualian. Untuk bentuk bersyarat, pengecualian itu harus memenuhi syarat P sekaligus gagal memenuhi Q; objek yang tidak memenuhi P bukan contoh penyangkal. Langkah ini menghasilkan bentuk yang berguna untuk membantah klaim “setiap P adalah Q”.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan tiga pernyataan universal berbentuk implikasi dengan mengubah kuantor, menegasikan implikasi, dan menyederhanakan hasil menjadi konjungsi.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: $\neg\forall x\,R(x)\equiv\exists x\,\neg R(x)$.</li><li>Hukum negasi implikasi: $\neg(P\to Q)\equiv P\land\neg Q$.</li><li>Makna saksi atau contoh penyangkal yang harus memenuhi anteseden.</li><li>Perbedaan eksistensi satu penyangkal dari pernyataan bahwa semua objek gagal memenuhi Q.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain yang sama, $\neg\forall x(P(x)\to Q(x))\equiv\exists x\,\neg(P(x)\to Q(x))\equiv\exists x(P(x)\land\neg Q(x))$. Ekuivalensi itu menyatakan bahwa klaim universal salah tepat ketika ada objek yang memenuhi P tetapi tidak memenuhi Q (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Negasikan kuantor universal menjadi kuantor eksistensial, lalu negasikan seluruh implikasi di dalamnya. Gunakan $\neg(A\to B)\equiv A\land\neg B$; jangan menegasikan A, sebab implikasi justru salah ketika A benar dan B salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Negasi “setiap bilangan prima adalah genap” ialah “ada bilangan prima yang tidak genap”, yakni $\exists x(\operatorname{Prima}(x)\land\neg\operatorname{Genap}(x))$ pada domain bilangan asli; bilangan 3 menjadi saksi. Latihan: nyatakan negasi simbolik dan verbal dari “setiap anggota klub yang hadir membawa kartu anggota”.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada negasi kuantor universal dengan implikasi dan tidak membahas transformasi seluruh bentuk logika predikat.</p>
+<h4>Keterkaitan</h4><p>Kemampuan menentukan contoh penyangkal pada Subbab B menjadi prasyarat intuitif bagi aturan negasi ini, yang juga digunakan dalam pembuktian dengan kontraposisi dan kontradiksi (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menulis $\exists x(\neg P(x)\land Q(x))$, padahal bentuk itu tidak menyatakan kegagalan implikasi $P(x)\to Q(x)$.</p>
+</details>
+<details>
+<summary><h3>D. Kesalahan mengganti implikasi dengan konjungsi di bawah ∀x</h3></summary>
+<p><strong>Brief:</strong> Mengganti implikasi dengan konjungsi mengubah makna pernyataan secara mendasar. Pada $\forall x(P(x)\to Q(x))$, objek yang tidak memenuhi P tidak menimbulkan masalah; pada $\forall x(P(x)\land Q(x))$, setiap objek di domain wajib memenuhi kedua predikat. Perbedaan ini penting ketika menerjemahkan kalimat bahasa sehari-hari dan saat memeriksa kebenaran.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan kedua bentuk tersebut dan menunjukkan, melalui satu domain serta satu objek, mengapa keduanya tidak ekuivalen secara umum.</p>
+<h4>Poin bahasan</h4><ul><li>Implikasi sebagai hubungan syarat dan akibat, bukan pernyataan bahwa kedua predikat selalu benar.</li><li>Konjungsi sebagai tuntutan bahwa kedua predikat benar pada objek yang sama.</li><li>Peran objek di luar himpunan pemenuh P dalam menilai kedua bentuk.</li><li>Penggunaan tabel kebenaran atau penugasan nilai predikat untuk membandingkan rumus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>$\forall x(P(x)\to Q(x))$ menyatakan inklusi himpunan pemenuh P ke dalam himpunan pemenuh Q; $\forall x(P(x)\land Q(x))$ menyatakan bahwa semua objek berada dalam irisan kedua himpunan. Karena cakupan tuntutannya berbeda, bentuk kedua umumnya lebih kuat dan tidak dapat menggantikan bentuk pertama (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk dengan mencari objek yang membuat P salah: implikasi tetap benar untuk objek itu, tetapi konjungsi salah. Sebagai pembanding, jika P salah dan Q salah pada suatu objek, $P\to Q$ benar sedangkan $P\land Q$ salah; satu penugasan ini cukup membuktikan bahwa kedua rumus tidak ekuivalen.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam domain semua bilangan asli, klaim “setiap bilangan prima lebih besar dari 1” ditulis $\forall x(\operatorname{Prima}(x)\to x>1)$. Menggantinya dengan $\forall x(\operatorname{Prima}(x)\land x>1)$ keliru karena bilangan 1 bukan prima dan tidak lebih besar dari 1, sehingga konjungsi universal itu salah. Latihan: berikan satu objek dalam domain semua kendaraan yang membedakan “setiap sepeda memiliki roda” dari konjungsinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menelaah kekeliruan substitusi implikasi dan konjungsi, bukan semua kemungkinan ekuivalensi logis antara rumus berkuantor.</p>
+<h4>Keterkaitan</h4><p>Materi tentang makna implikasi pada Subbab A dan negasinya pada Subbab C menjadi bekal untuk mengenali kesalahan ini (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menulis $\forall x(P(x)\land Q(x))$ hanya karena kalimat menyebut dua sifat, tanpa memeriksa apakah Q dituntut dari seluruh domain atau hanya dari objek yang memenuhi P.</p>
+</details>
+<details>
+<summary><h3>E. Aturan pemindahan kuantor nol (null quantification) pada implikasi</h3></summary>
+<p><strong>Brief:</strong> Kuantifikasi nol terjadi ketika variabel yang dikuantifikasi tidak muncul bebas pada salah satu bagian rumus. Pemindahan kuantor dalam kondisi ini memerlukan perhatian pada posisi bagian yang tidak bergantung pada variabel, serta pada asumsi bahwa domain tidak kosong. Secara terpisah, jika tidak ada objek yang memenuhi anteseden, implikasi universal bernilai benar secara vakum.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengenali variabel yang tidak bebas pada salah satu sisi implikasi dan menerapkan ekuivalensi pemindahan kuantor yang sah dengan menyebutkan syarat domainnya.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel bebas dan variabel terikat: kemunculan variabel yang berada dalam cakupan kuantor tidak dihitung sebagai kemunculan bebas.</li><li>Jika x tidak bebas pada A, maka $\forall x(A\to B)$ dapat ditulis ulang sebagai $A\to\forall xB$ pada domain tak kosong.</li><li>Jika x tidak bebas pada B, bentuk yang sesuai ialah $\forall x(A\to B)\equiv(\exists xA)\to B$ pada domain tak kosong.</li><li>Jika tidak ada x yang memenuhi A, maka $\forall x(A\to B)$ benar tanpa memerlukan B benar bagi objek mana pun.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>“Kuantifikasi nol” di sini berarti variabel x tidak muncul bebas dalam bagian rumus yang diperiksa; bukan berarti kuantornya otomatis boleh dihapus tanpa syarat. Dalam logika predikat standar dengan domain tak kosong, $\forall x(A\to B)\equiv A\to\forall xB$ jika x tidak bebas dalam A, sedangkan $\forall x(A\to B)\equiv(\exists xA)\to B$ jika x tidak bebas dalam B (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kemunculan bebas x terlebih dahulu, lalu gunakan ekuivalensi yang cocok dengan sisi yang tidak bergantung pada x; pastikan tidak ada variabel terikat yang ikut tertangkap saat pemindahan. Untuk domain kosong, ekuivalensi yang ditulis di atas tidak berlaku secara umum, sehingga asumsi domain tak kosong harus dipertahankan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan asli, jika A adalah kalimat tetap “hari ini hujan” dan B(x) berarti “x lebih besar dari 0”, maka $\forall x(A\to B(x))\equiv A\to\forall xB(x)$; karena semua bilangan asli positif, kedua sisi benar. Latihan: untuk kalimat tetap C dan predikat R(x), tulis bentuk ekuivalen $\forall x(R(x)\to C)$, lalu jelaskan mengapa kemunculan $\exists xR(x)$ diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Aturan ini dibahas untuk implikasi dalam logika klasik ber-domain tak kosong; pembahasan semantik domain kosong dan sistem logika alternatif berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Materi variabel terikat dan bebas menjadi prasyarat, sedangkan perhatian pada syarat ekuivalensi mendukung pembacaan rumus formal yang lebih lanjut (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah memindahkan $\forall x$ melewati implikasi tanpa memeriksa apakah x bebas pada anteseden atau konsekuen, atau mengabaikan asumsi domain tak kosong.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Kuantor dengan konjungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui ada yang dan; Contoh bilangan prima; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor dengan konjungsi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ada yang dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ada yang dan secara tepat dalam rangkaian kuantor dengan konjungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ada yang dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ada yang dan dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ada yang dan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — ada yang dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor dengan konjungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ada yang dan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ada yang dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor dengan konjungsi diambil kasus yang memuat ada yang dan, lalu ada yang dan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ada yang dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ada yang dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor dengan konjungsi. Ruang subbab berikutnya ("Contoh bilangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ada yang dan meletakkan bekal bagi seluruh rangkaian kuantor dengan konjungsi. Ke depan, hasilnya diteruskan ke "Contoh bilangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor dengan konjungsi dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh bilangan prima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan prima secara tepat dalam rangkaian kuantor dengan konjungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh bilangan prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan prima dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh bilangan prima, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — contoh bilangan prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan konjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh bilangan prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh bilangan prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dengan konjungsi yang memuat contoh bilangan prima: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada contoh bilangan prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh bilangan prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh bilangan prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor dengan konjungsi. Ruang subbab sebelumnya ("Ada yang dan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ada yang dan" sebagai bekal masuk; tanpa bekal itu, contoh bilangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh bilangan prima ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kuantor dengan konjungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan konjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor dengan konjungsi. Ruang subbab sebelumnya ("Contoh bilangan prima") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor dengan konjungsi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor dengan konjungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan konjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dengan konjungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian kuantor dengan konjungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menegasikan dari luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menegasikan dari luar, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — latihan menegasikan dari luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dengan konjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menegasikan dari luar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menegasikan dari luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dengan konjungsi yang memuat latihan menegasikan dari luar: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada latihan menegasikan dari luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menegasikan dari luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menegasikan dari luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dengan konjungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian kuantor dengan konjungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan kuantor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam kuantor dengan konjungsi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor dengan konjungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor dengan konjungsi diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor dengan konjungsi. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor dengan konjungsi untuk dipakai pada bab berikutnya, "Domain kosong dan kebenaran". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor dengan konjungsi dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 10: Kuantor bersarang dengan konjungsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menguji, dan menegasikan pernyataan berbentuk eksistensial dengan konjungsi, serta membandingkannya dengan pola universal-implikasi. Pembahasan dibatasi pada logika predikat dasar dan tidak mencakup pembuktian formal lanjutan. Landasan pembacaan kuantor dan penghubung logis dirujuk pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengapa kuantor eksistensial lazim dipasangkan dengan konjungsi (∃x(P(x) ∧ Q(x)))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan bentuk yang menyatakan keberadaan satu objek yang memenuhi dua syarat sekaligus. Kedua predikat harus benar untuk objek yang sama; menemukan objek yang memenuhi hanya salah satu syarat belum cukup.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan kalimat “ada objek yang memiliki sifat P dan Q” ke bentuk $\exists x(P(x)\land Q(x))$ serta menjelaskan peran konjungsinya.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor $\exists x$ menyatakan bahwa sekurang-kurangnya satu anggota domain menjadi saksi.</li><li>Konjungsi $\land$ mengharuskan $P(x)$ dan $Q(x)$ benar bersamaan pada saksi yang sama.</li><li>Nilai kebenaran kalimat bergantung pada domain pembicaraan dan penafsiran setiap predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $D$, $\exists x(P(x)\land Q(x))$ benar tepat ketika terdapat $a\in D$ sehingga $P(a)$ dan $Q(a)$ keduanya benar. Simbol $x$ terikat oleh kuantor, sedangkan $P$ dan $Q$ menyatakan sifat yang diuji pada objek tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa bentuk ini, tentukan domain, cari kandidat $a$, lalu uji $P(a)$ dan $Q(a)$ secara terpisah; pernyataan benar jika sekurang-kurangnya satu kandidat lolos kedua uji. Rosen (2019) membahas kuantor eksistensial sebagai klaim keberadaan dan konjungsi sebagai pemenuhan dua klaim sekaligus.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan domain bilangan bulat, “ada bilangan yang positif dan genap” ditulis $\exists x(x&gt;0\land 2\mid x)$; bilangan $2$ menjadi saksi. Latihan: tentukan nilai kebenaran $\exists x(x&lt;0\land 3\mid x)$ pada domain bilangan bulat dan berikan satu saksi jika benar.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas satu variabel terikat dan dua predikat, bukan kuantor berurutan dengan domain berbeda atau relasi yang melibatkan beberapa variabel bebas.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang proposisi majemuk menjadi prasyarat, sedangkan subbab B menerapkan pola ini pada bilangan prima dan genap (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap dua objek berbeda boleh masing-masing memenuhi satu predikat, padahal kedua syarat harus dipenuhi oleh saksi yang sama.</p>
+</details>
+<details>
+<summary><h3>B. Contoh bilangan prima dan genap pada pernyataan eksistensial bersarang</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memakai predikat “prima” dan “genap” untuk memperjelas cara menemukan atau menolak saksi bagi konjungsi eksistensial. Contoh juga menekankan bahwa hasil pengujian harus dibaca relatif terhadap domain yang ditetapkan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menilai $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$ pada domain bilangan asli dengan menyebutkan saksi atau alasan bahwa saksi tidak ada.</p>
+<h4>Poin bahasan</h4><ul><li>Bilangan prima adalah bilangan asli lebih dari satu yang memiliki tepat dua pembagi positif.</li><li>Bilangan genap adalah bilangan bulat yang habis dibagi dua.</li><li>Bilangan $2$ memenuhi kedua predikat, sehingga menjadi saksi bagi pernyataan eksistensial tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $\mathbb{N}$, $\operatorname{Prima}(x)$ menyatakan bahwa $x$ prima dan $\operatorname{Genap}(x)$ menyatakan bahwa $2\mid x$. Maka $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$ menyatakan keberadaan bilangan asli yang prima sekaligus genap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kandidat $x=2$: $\operatorname{Prima}(2)$ benar dan $\operatorname{Genap}(2)$ benar, sehingga konjungsi benar dan kuantor eksistensial terpenuhi. Tidak perlu memeriksa semua bilangan setelah satu saksi sah ditemukan; cara membaca saksi ini selaras dengan pembahasan kuantor oleh Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kalimat “ada bilangan asli yang prima dan genap” benar dengan saksi $2$. Latihan: uji $\exists x(\operatorname{Prima}(x)\land x&gt;2)$ pada domain bilangan asli; tuliskan satu nilai yang dapat menjadi saksi dan verifikasi kedua syaratnya.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya menetapkan benar atau salah pada domain bilangan asli dan tidak membuktikan teorema umum tentang sebaran bilangan prima.</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan pola simboliknya, sedangkan subbab C mengubah contoh serupa menjadi bentuk negasi (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa semua bilangan prima genap hanya karena $2$ adalah bilangan prima genap; kuantor eksistensial menyatakan keberadaan, bukan keumuman.</p>
+</details>
+<details>
+<summary><h3>C. Negasi ∃x(P(x) ∧ Q(x)) menjadi ∀x(¬P(x) ∨ ¬Q(x))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menurunkan bentuk negasi pernyataan eksistensial yang memuat konjungsi. Perubahan kuantor dan penghubung harus dilakukan secara serentak agar hasilnya setara dengan penyangkalan kalimat semula.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan $\exists x(P(x)\land Q(x))$ menjadi $\forall x(\neg P(x)\lor\neg Q(x))$ dan menjelaskan makna hasilnya dalam bahasa sehari-hari.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor eksistensial mengubah $\exists$ menjadi $\forall$.</li><li>Hukum De Morgan mengubah negasi konjungsi menjadi disjungsi negasi.</li><li>Hasil negasi menyatakan bahwa setiap objek gagal memenuhi setidaknya satu dari dua syarat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap domain, berlaku $\neg\exists x(P(x)\land Q(x))\equiv\forall x\neg(P(x)\land Q(x))\equiv\forall x(\neg P(x)\lor\neg Q(x))$. Kesetaraan ini menyatakan kondisi yang tepat untuk menyangkal keberadaan saksi yang memenuhi kedua predikat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menempatkan negasi di depan kuantor, tukar $\exists$ menjadi $\forall$, lalu dorong negasi ke dalam kurung memakai hukum De Morgan: $\neg(A\land B)\equiv\neg A\lor\neg B$. Enderton (2001) membahas hubungan kuantor dan negasi sebagai aturan kesetaraan dalam logika predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Negasi “ada bilangan asli yang prima dan genap” ialah “setiap bilangan asli tidak prima atau tidak genap”; karena $2$ memenuhi keduanya, negasi ini salah. Latihan: tuliskan negasi $\exists x(\operatorname{Bulat}(x)\land x&gt;5)$ tanpa memakai simbol negasi di luar predikat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas negasi satu kuantor dengan konjungsi dua predikat, bukan negasi formula yang memuat beberapa kuantor bersarang.</p>
+<h4>Keterkaitan</h4><p>Pemahaman hukum De Morgan menjadi prasyarat, sementara perbandingan kuantor dan penghubung dilanjutkan pada subbab F (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah konjungsi menjadi disjungsi tetapi membiarkan $\exists$ tetap, atau menulis $\neg P(x)\land\neg Q(x)$ yang terlalu kuat.</p>
+</details>
+<details>
+<summary><h3>D. Kesalahan mengganti konjungsi dengan implikasi di bawah ∃x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguji perbedaan antara keberadaan objek yang memenuhi dua sifat sekaligus dan keberadaan objek yang memenuhi sebuah implikasi. Kedua bentuk tampak serupa, tetapi dapat memiliki nilai kebenaran berbeda karena implikasi bernilai benar ketika antesedennya salah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan $\exists x(P(x)\land Q(x))$ dari $\exists x(P(x)\to Q(x))$ melalui penentuan nilai kebenaran pada domain dan predikat yang diberikan.</p>
+<h4>Poin bahasan</h4><ul><li>Konjungsi menuntut $P(a)$ dan $Q(a)$ benar pada saksi yang sama.</li><li>Implikasi $P(a)\to Q(a)$ salah hanya ketika $P(a)$ benar dan $Q(a)$ salah.</li><li>Jika ada objek yang membuat $P(a)$ salah, objek itu dapat membuat implikasi benar tanpa memenuhi kedua sifat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Formula $\exists x(P(x)\land Q(x))$ mencari objek yang benar-benar memiliki kedua sifat. Sebaliknya, $\exists x(P(x)\to Q(x))$ mencari objek yang implikasinya benar, termasuk objek yang tidak memenuhi anteseden $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membandingkannya, buat tabel nilai $P(a)$ dan $Q(a)$ bagi kandidat, lalu hitung $P(a)\land Q(a)$ dan $P(a)\to Q(a)$ secara terpisah. Misalnya, pada domain $\{1,2\}$ dengan $P(x)$ berarti $x=1$ dan $Q(x)$ berarti $x=2$, konjungsi eksistensial salah, tetapi implikasi eksistensial benar karena $x=2$ membuat anteseden salah; perbedaan ini sejalan dengan analisis formula pada Rosen (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tersebut menunjukkan bahwa objek $2$ bukan saksi konjungsi, tetapi merupakan saksi implikasi. Latihan: pada domain $\{a,b\}$, tetapkan $P(a)$ benar, $Q(a)$ salah, $P(b)$ benar, dan $Q(b)$ benar; tentukan nilai kedua formula dan sebutkan saksinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membandingkan konjungsi dan implikasi di bawah kuantor eksistensial tanpa membahas ekuivalensi logis yang lebih kompleks.</p>
+<h4>Keterkaitan</h4><p>Konsep saksi dari subbab A menjadi prasyarat, sedangkan subbab F merangkum kontras pola eksistensial dan universal (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menggunakan $\exists x(P(x)\to Q(x))$ untuk menerjemahkan “ada objek yang memiliki sifat P dan Q”, sebab implikasi dapat benar hanya karena $P(x)$ salah.</p>
+</details>
+<details>
+<summary><h3>E. Menguji kalimat eksistensial dengan dua variabel bersyarat</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengembangkan pengujian saksi ketika syarat melibatkan dua variabel, misalnya satu objek dipilih dan objek lain dinyatakan ada dengan ketentuan tertentu. Urutan kuantor dan cakupan variabel harus dibaca dengan cermat agar hubungan antarkuantitas tidak berubah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji kebenaran formula $\exists x\exists y(P(x)\land R(x,y))$ pada domain hingga dengan memeriksa pasangan berurutan yang memenuhi kedua syarat.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel $x$ dan $y$ dapat merujuk pada objek berbeda atau objek yang sama, sesuai syarat formula.</li><li>Predikat $R(x,y)$ menghubungkan pasangan, sehingga pemeriksaan harus mempertahankan urutan argumen.</li><li>Untuk $\exists x\exists y$, diperlukan setidaknya satu pasangan $(a,b)$ yang memenuhi keseluruhan formula.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Formula $\exists x\exists y(P(x)\land R(x,y))$ berarti ada $a$ dan ada $b$ dalam domain sehingga $P(a)$ dan $R(a,b)$ benar. Jika terdapat ketentuan tambahan pada $y$, seperti $S(y)$, syarat itu dapat ditulis sebagai konjungsi: $\exists x\exists y(P(x)\land S(y)\land R(x,y))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar pasangan $(a,b)$ dalam domain; untuk tiap pasangan, uji semua konjungsi dengan nilai $x=a$ dan $y=b$, lalu berhenti jika ditemukan pasangan yang memenuhi. Sebagai contoh, pada domain $\{1,2,3\}$, formula $\exists x\exists y(x&lt;y\land y=3)$ benar dengan pasangan $(1,3)$; pemeriksaan pasangan konkret sesuai pendekatan evaluasi formula yang dipaparkan Huth &amp; Ryan (2004).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “ada bilangan yang lebih kecil daripada bilangan tiga” dinyatakan $\exists x\exists y(x&lt;y\land y=3)$ pada domain $\{1,2,3\}$. Latihan: pada domain yang sama, tentukan kebenaran $\exists x\exists y(x=2\land x&lt;y\land y=3)$ dan tuliskan pasangan saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memakai domain hingga dan dua variabel eksistensial, tanpa membahas domain tak hingga atau perubahan makna akibat pertukaran kuantor.</p>
+<h4>Keterkaitan</h4><p>Pola konjungsi dari subbab A menjadi prasyarat, sedangkan pembacaan urutan kuantor dapat dilanjutkan melalui materi logika predikat dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menguji $P(a)$ dan $R(c,b)$ dengan nilai variabel yang tidak konsisten seolah-olah keduanya memakai saksi $x$ yang sama.</p>
+</details>
+<details>
+<summary><h3>F. Pembandingan langsung pola ∀-implikasi vs ∃-konjungsi</h3></summary>
+<p><strong>Brief:</strong> Subbab penutup membandingkan dua pola yang lazim dipakai untuk menerjemahkan pernyataan tentang semua objek yang memenuhi syarat dan pernyataan tentang satu objek yang memenuhi dua syarat. Perbedaan kuantor dan penghubung menentukan apakah objek di luar syarat awal diabaikan atau justru dapat menjadi saksi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memilih antara $\forall x(P(x)\to Q(x))$ dan $\exists x(P(x)\land Q(x))$ berdasarkan kalimat bahasa Indonesia serta menjelaskan perbedaan maknanya.</p>
+<h4>Poin bahasan</h4><ul><li>Universal-implikasi menyatakan bahwa setiap objek yang memenuhi $P$ juga memenuhi $Q$.</li><li>Eksistensial-konjungsi menyatakan bahwa ada objek yang memenuhi $P$ dan $Q$ sekaligus.</li><li>Jika tidak ada objek yang memenuhi $P$, universal-implikasi tetap benar, sedangkan eksistensial-konjungsi salah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>$\forall x(P(x)\to Q(x))$ setara dengan menyatakan tidak ada objek yang memenuhi $P(x)\land\neg Q(x)$. Sebaliknya, $\exists x(P(x)\land Q(x))$ menyatakan terdapat satu objek yang memenuhi kedua predikat; kedua formula tidak saling dapat dipertukarkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menerjemahkan kalimat, kenali dahulu apakah subjeknya “semua objek yang P” atau “ada objek yang P”, lalu tentukan apakah Q merupakan akibat dari P atau syarat kedua yang harus dipenuhi. Contoh: “setiap bilangan prima yang lebih besar dari dua adalah ganjil” berbentuk $\forall x((\operatorname{Prima}(x)\land x&gt;2)\to\operatorname{Ganjil}(x))$, sedangkan “ada bilangan prima yang genap” berbentuk $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$; pembedaan terjemahan ini dibahas dalam Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pada bilangan asli: pernyataan universal pertama benar, dan pernyataan eksistensial kedua juga benar dengan saksi $2$, tetapi keduanya menyatakan hal yang berbeda. Latihan: formalkan “setiap siswa yang mengumpulkan tugas memperoleh nilai” dan “ada siswa yang mengumpulkan tugas dan memperoleh nilai”, lalu jelaskan perbedaan syarat kebenarannya.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada pola satu variabel dengan predikat dan domain yang dinyatakan jelas, bukan inferensi dengan banyak premis.</p>
+<h4>Keterkaitan</h4><p>Subbab D menjelaskan risiko implikasi di bawah $\exists$, sedangkan pembahasan kuantor dan terjemahan kalimat dapat diperluas melalui Rosen (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Jangan memilih penghubung hanya berdasarkan kemiripan kata “dan” atau “jika”; tentukan terlebih dahulu apakah kalimat menyatakan keberadaan saksi atau aturan yang berlaku bagi semua objek.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Domain kosong dan kebenaran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui kuantor universal pada domain kosong; Kuantor eksistensial pada domain kosong; Contoh pembahasan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan domain kosong dan kebenaran sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kuantor universal pada domain kosong</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantor universal pada domain kosong secara tepat dalam rangkaian domain kosong dan kebenaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantor universal pada domain kosong — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kuantor universal pada domain kosong dalam domain kosong dan kebenaran</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantor universal pada domain kosong sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (kuantor universal pada domain kosong) diurai lebih dulu, sebab kekeliruan pada domain kosong dan kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantor universal pada domain kosong diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantor universal pada domain kosong pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantor universal pada domain kosong dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada kuantor universal pada domain kosong, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantor universal pada domain kosong yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantor universal pada domain kosong dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam domain kosong dan kebenaran. Ruang subbab berikutnya ("Kuantor eksistensial pada domain kosong") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kuantor universal pada domain kosong meletakkan bekal bagi seluruh rangkaian domain kosong dan kebenaran. Ke depan, hasilnya diteruskan ke "Kuantor eksistensial pada domain kosong", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantor universal pada domain kosong sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuantor universal pada domain kosong rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam domain kosong dan kebenaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kuantor eksistensial pada domain kosong</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantor eksistensial pada domain kosong secara tepat dalam rangkaian domain kosong dan kebenaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kuantor eksistensial pada domain kosong tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kuantor eksistensial pada domain kosong dalam domain kosong dan kebenaran</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantor eksistensial pada domain kosong sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (kuantor eksistensial pada domain kosong) diurai lebih dulu, sebab kekeliruan pada domain kosong dan kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantor eksistensial pada domain kosong diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantor eksistensial pada domain kosong pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantor eksistensial pada domain kosong dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada kuantor eksistensial pada domain kosong, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantor eksistensial pada domain kosong yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantor eksistensial pada domain kosong dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini domain kosong dan kebenaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kuantor universal pada domain kosong") dan subbab berikutnya ("Contoh pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kuantor universal pada domain kosong" sebagai bekal masuk; tanpa bekal itu, kuantor eksistensial pada domain kosong kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantor eksistensial pada domain kosong sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembahasan secara tepat dalam rangkaian domain kosong dan kebenaran. Pada akhir subbab, pembaca sanggup membedakan contoh pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam domain kosong dan kebenaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembahasan dalam domain kosong dan kebenaran</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembahasan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (contoh pembahasan) diurai lebih dulu, sebab kekeliruan pada domain kosong dan kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembahasan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi domain kosong dan kebenaran diambil kasus yang memuat contoh pembahasan, lalu contoh pembahasan dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini domain kosong dan kebenaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kuantor eksistensial pada domain kosong") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kuantor eksistensial pada domain kosong" sebagai bekal masuk; tanpa bekal itu, contoh pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan domain kosong dan kebenaran dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembahasan, kekeliruan khas pembaca adalah tertukar antara contoh pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian domain kosong dan kebenaran. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam domain kosong dan kebenaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam domain kosong dan kebenaran</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada domain kosong dan kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam domain kosong dan kebenaran. Ruang subbab sebelumnya ("Contoh pembahasan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembahasan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian domain kosong dan kebenaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam domain kosong dan kebenaran</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — memeriksa urutan kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam domain kosong dan kebenaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi domain kosong dan kebenaran diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam domain kosong dan kebenaran. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal domain kosong dan kebenaran untuk dipakai pada bab berikutnya, "Kuantor pada relasi ekuivalen". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan domain kosong dan kebenaran dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 11: Domain kosong dan kebenaran hampa</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penilaian kuantor ketika domain variabel tidak memiliki anggota, serta membedakan domain kosong dari predikat yang tidak dipenuhi oleh anggota domain. Pembahasan juga menegaskan perbedaan antara semantik yang mengizinkan domain kosong dan konvensi logika orde pertama klasik yang mensyaratkan domain tak kosong. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Nilai benar hampa (vacuously true) kuantor universal pada domain kosong</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan alasan semantis bahwa pernyataan universal bernilai benar pada domain kosong, bukan karena terdapat objek yang memenuhi predikat, melainkan karena tidak ada anggota domain yang dapat menjadi contoh penyangkal. Pemahaman ini penting agar pembaca tidak menyamakan “semua anggota memenuhi” dengan “ada anggota yang memenuhi”.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan nilai kebenaran $\forall x\in D\,P(x)$ ketika $D=\varnothing$ dan menjelaskan alasannya melalui definisi kuantor universal.</p>
+<h4>Poin bahasan</h4><ul><li>Makna universal sebagai tuntutan bahwa setiap anggota domain memenuhi predikat.</li><li>Hubungan nilai benar universal dengan ketiadaan contoh tandingan.</li><li>Perbedaan antara kebenaran hampa dan keberadaan objek yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $D$, $\forall x\in D\,P(x)$ benar tepat ketika tidak ada $a\in D$ yang membuat $P(a)$ salah. Jika $D=\varnothing$, tidak ada anggota yang dapat menjadi contoh tandingan, sehingga pernyataan universal tersebut bernilai benar secara hampa (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan ekuivalensi $\forall x\in D\,P(x)\equiv\neg\exists x\in D\,\neg P(x)$. Saat $D=\varnothing$, periksa bahwa $\exists x\in D\,\neg P(x)$ salah karena tidak ada saksi; negasinya, yakni pernyataan universal, benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $D$ adalah himpunan siswa yang hadir di ruangan kosong, pernyataan “setiap siswa di $D$ membawa kartu” benar secara hampa; ini tidak menyatakan bahwa ada siswa yang membawa kartu. Latihan: tentukan nilai kebenaran “setiap bilangan dalam $D$ genap” untuk $D=\varnothing$, lalu tuliskan alasan dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kuantor universal pada domain kosong, bukan kuantifikasi atas domain tak kosong atau penentuan apakah domain tertentu layak dalam suatu model.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengertian domain dan kuantor universal; pembahasan ini menjadi dasar untuk membandingkan kuantor eksistensial pada Subbab B (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyimpulkan bahwa pernyataan universal yang benar selalu menjamin adanya anggota domain yang memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>B. Nilai salah kuantor eksistensial pada domain kosong</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa kuantor eksistensial memerlukan saksi di dalam domain. Karena domain kosong tidak menyediakan anggota, tidak ada objek yang dapat membuktikan pernyataan eksistensial, apa pun predikat yang digunakan. Penjelasan ini melengkapi gagasan kebenaran hampa pada kuantor universal.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan nilai kebenaran $\exists x\in D\,P(x)$ untuk $D=\varnothing$ dan mengidentifikasi syarat saksi bagi pernyataan eksistensial.</p>
+<h4>Poin bahasan</h4><ul><li>Makna eksistensial sebagai klaim adanya sekurang-kurangnya satu anggota yang memenuhi predikat.</li><li>Peran saksi dan keharusan saksi berasal dari domain yang ditetapkan.</li><li>Perbedaan antara tidak adanya saksi karena domain kosong dan kegagalan predikat pada domain tak kosong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists x\in D\,P(x)$ benar jika dan hanya jika terdapat sedikitnya satu $a\in D$ sehingga $P(a)$ benar. Jika $D=\varnothing$, tidak ada $a$ yang dapat menjadi saksi, sehingga pernyataan eksistensial bernilai salah (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan kesetaraan $\exists x\in D\,P(x)\equiv\neg\forall x\in D\,\neg P(x)$. Untuk domain kosong, kuantor universal di ruas kanan bernilai benar secara hampa, sehingga negasinya—dan pernyataan eksistensial semula—bernilai salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “ada anggota dalam himpunan kosong yang merupakan bilangan genap” bernilai salah karena himpunan tersebut tidak memiliki anggota yang dapat menjadi saksi. Latihan: untuk $D=\varnothing$, nilai kebenaran $\exists x\in D\,(x&gt;0)$ dan tuliskan syarat yang gagal dipenuhi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pencarian solusi eksistensial pada domain tak kosong atau prosedur komputasi untuk menemukan saksi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah definisi kuantor eksistensial; hasilnya digunakan bersama Subbab A untuk memahami hukum negasi kuantor pada Subbab E (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap predikat yang “tidak terbukti salah” sudah cukup untuk menyatakan ada objek yang memenuhinya.</p>
+</details>
+<details>
+<summary><h3>C. Contoh domain himpunan solusi kosong dalam persamaan real</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan gagasan domain kosong pada himpunan solusi persamaan dalam bilangan real. Himpunan solusi yang kosong dapat muncul ketika persamaan tidak memiliki penyelesaian real; hal ini berbeda dari domain awal $\mathbb{R}$ yang tetap tidak kosong. Kuantifikasi atas himpunan solusi tersebut menghasilkan nilai universal dan eksistensial yang dapat dianalisis dengan definisi pada dua subbab sebelumnya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membuktikan bahwa suatu persamaan real tidak memiliki solusi dan menentukan nilai kebenaran klaim universal serta eksistensial yang domainnya adalah himpunan solusi tersebut.</p>
+<h4>Poin bahasan</h4><ul><li>Perbedaan domain awal bilangan real dengan himpunan solusi persamaan.</li><li>Penentuan himpunan solusi persamaan yang tidak dapat dipenuhi di $\mathbb{R}$.</li><li>Penilaian kuantor setelah domain dibatasi pada himpunan solusi yang kosong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk persamaan $f(x)=g(x)$ dalam $\mathbb{R}$, himpunan solusinya dapat ditulis $S=\{x\in\mathbb{R}:f(x)=g(x)\}$. Jika tidak ada bilangan real yang memenuhi persamaan, maka $S=\varnothing$; kuantor yang dibatasi pada $S$ dinilai berdasarkan anggota $S$, bukan seluruh $\mathbb{R}$ (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk persamaan $x^2+1=0$, setiap $x\in\mathbb{R}$ memenuhi $x^2\geq 0$, sehingga $x^2+1\geq1$ dan tidak mungkin sama dengan nol; jadi $S=\varnothing$. Setelah itu, $\forall x\in S\,P(x)$ benar secara hampa, sedangkan $\exists x\in S\,P(x)$ salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dengan $S=\{x\in\mathbb{R}:x^2+1=0\}$, pernyataan “setiap $x\in S$ memenuhi $x&gt;0$” benar secara hampa, sedangkan “ada $x\in S$ yang memenuhi $x&gt;0$” salah. Latihan: tunjukkan bahwa $T=\{x\in\mathbb{R}:x^2+4=0\}$ kosong dan tentukan nilai kedua bentuk kuantor untuk predikat $P(x):x&lt;0$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menggunakan contoh persamaan real tanpa mengulas metode umum menyelesaikan persamaan polinomial atau bilangan kompleks.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah himpunan solusi dan kuantor terbatas; contoh ini menghubungkan kebenaran hampa pada Subbab A–B dengan pembahasan domain formal pada Subbab D (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menyebut $\mathbb{R}$ sebagai domain kosong hanya karena persamaan yang sedang dikaji tidak memiliki solusi real.</p>
+</details>
+<details>
+<summary><h3>D. Konvensi domain tak kosong pada logika orde pertama klasik</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan semantik yang mengizinkan domain kosong dari konvensi standar logika orde pertama klasik, yang biasanya mensyaratkan domain berisi setidaknya satu objek. Pembatasan tersebut bukan hasil dari definisi kebenaran hampa, melainkan pilihan dalam penetapan semantik. Karena itu, pembaca perlu memeriksa konvensi yang digunakan sebelum menilai formula atau menerapkan teorema.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan perbedaan domain kosong dan domain tak kosong serta menyatakan dampak konvensi domain tak kosong bagi penilaian formula.</p>
+<h4>Poin bahasan</h4><ul><li>Domain sebagai kumpulan objek yang menjadi nilai variabel.</li><li>Konvensi umum domain tak kosong dalam semantik logika orde pertama klasik.</li><li>Perbedaan antara aturan semantik dan konsekuensi formula pada domain tertentu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Struktur atau model memiliki domain $D$ sebagai tempat variabel mengambil nilai. Dalam konvensi standar yang dibahas di sini, disyaratkan $D\neq\varnothing$; semantik yang mengizinkan $D=\varnothing$ merupakan pilihan berbeda yang harus dinyatakan secara eksplisit (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai formula, tetapkan apakah struktur harus memenuhi $D\neq\varnothing$. Jika konvensi tak kosong berlaku, formula yang bergantung pada adanya setidaknya satu objek dapat memperoleh jaminan tambahan; jika domain kosong diizinkan, uji formula langsung berdasarkan definisi kuantor pada domain tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain tak kosong, $\exists x\,(x=x)$ benar karena objek mana pun menjadi saksi; pada domain kosong, formula itu salah karena tidak ada saksi. Latihan: nyatakan nilai formula tersebut pada kedua jenis domain dan sebutkan konvensi mana yang lazim dipakai dalam logika orde pertama klasik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada konvensi semantik dan tidak mengembangkan sistem pembuktian formal atau variasi semantik lain.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman model, domain, dan kuantor; pembedaan ini diperlukan untuk menafsirkan implikasi pada Subbab E (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap bahwa karena domain kosong lazimnya dikecualikan dalam satu konvensi, maka penilaian kuantor pada domain kosong tidak dapat didefinisikan.</p>
+</details>
+<details>
+<summary><h3>E. Dampak domain kosong terhadap hukum negasi dan implikasi ∀x→∃x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memeriksa hukum negasi kuantor dan implikasi dari pernyataan universal menuju pernyataan eksistensial ketika domain kosong diizinkan. Hukum negasi tetap berlaku karena mencerminkan hubungan logis antara kuantor dan negasi; sebaliknya, implikasi dari universal ke eksistensial memerlukan domain tak kosong. Bagian ini membedakan hukum yang berlaku untuk setiap domain dari pernyataan yang bergantung pada keberadaan anggota domain.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan dua hukum negasi kuantor dan menentukan mengapa $\forall x\,P(x)\to\exists x\,P(x)$ gagal pada domain kosong tetapi berlaku pada domain tak kosong.</p>
+<h4>Poin bahasan</h4><ul><li>Kesetaraan $\neg\forall x\,P(x)$ dengan $\exists x\,\neg P(x)$.</li><li>Kesetaraan $\neg\exists x\,P(x)$ dengan $\forall x\,\neg P(x)$.</li><li>Ketergantungan implikasi universal-ke-eksistensial pada adanya sekurang-kurangnya satu anggota domain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain yang sama, berlaku $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$ dan $\neg\exists x\,P(x)\equiv\forall x\,\neg P(x)$. Implikasi $\forall x\,P(x)\to\exists x\,P(x)$ berbeda: pada domain kosong antesedennya benar secara hampa, sedangkan konsekuennya salah (Rosen, 2019; Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji implikasi, periksa kedua sisi secara terpisah: jika $D=\varnothing$, maka $\forall x\in D\,P(x)=\text{benar}$ dan $\exists x\in D\,P(x)=\text{salah}$, sehingga implikasinya salah. Jika $D\neq\varnothing$ dan semua anggota memenuhi $P$, pilih salah satu anggota sebagai saksi; konsekuen eksistensial benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada $D=\varnothing$, “semua anggota $D$ genap” benar, tetapi “ada anggota $D$ yang genap” salah; jadi implikasi antara kedua klaim itu salah. Latihan: verifikasi kedua hukum negasi untuk domain kosong dengan mengambil $P(x):x&gt;0$, lalu tentukan nilai implikasi universal-ke-eksistensial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas generalisasi dengan asumsi keberadaan eksplisit, seperti $(\exists x\,x=x)\to(\forall x\,P(x)\to\exists x\,P(x))$.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah nilai kuantor pada Subbab A–B dan konvensi domain pada Subbab D; topik lanjutan yang relevan ialah hukum ekuivalensi kuantor dan validitas argumen (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap semua hukum kuantor gagal pada domain kosong, padahal hukum negasi tetap berlaku dan yang gagal adalah implikasi yang membutuhkan saksi.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Kuantor pada relasi ekuivalen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui setiap x berelasi dengan x; Contoh kesamaan bilangan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor pada relasi ekuivalen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Setiap x berelasi dengan x</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setiap x berelasi dengan x secara tepat dalam rangkaian kuantor pada relasi ekuivalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setiap x berelasi dengan x tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setiap x berelasi dengan x dalam kuantor pada relasi ekuivalen</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setiap x berelasi dengan x dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (setiap x berelasi dengan x) diurai lebih dulu, sebab kekeliruan pada kuantor pada relasi ekuivalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setiap x berelasi dengan x bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setiap x berelasi dengan x dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor pada relasi ekuivalen diambil kasus yang memuat setiap x berelasi dengan x, lalu setiap x berelasi dengan x dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setiap x berelasi dengan x dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setiap x berelasi dengan x harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor pada relasi ekuivalen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kesamaan bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setiap x berelasi dengan x meletakkan bekal bagi seluruh rangkaian kuantor pada relasi ekuivalen. Ke depan, hasilnya diteruskan ke "Contoh kesamaan bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor pada relasi ekuivalen dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada setiap x berelasi dengan x, kekeliruan khas pembaca adalah tertukar antara setiap x berelasi dengan x dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kesamaan bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kesamaan bilangan secara tepat dalam rangkaian kuantor pada relasi ekuivalen. Pada akhir subbab, pembaca sanggup membedakan contoh kesamaan bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor pada relasi ekuivalen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kesamaan bilangan dalam kuantor pada relasi ekuivalen</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kesamaan bilangan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh kesamaan bilangan) diurai lebih dulu, sebab kekeliruan pada kuantor pada relasi ekuivalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kesamaan bilangan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kesamaan bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor pada relasi ekuivalen diambil kasus yang memuat contoh kesamaan bilangan, lalu contoh kesamaan bilangan dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kesamaan bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kesamaan bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor pada relasi ekuivalen. Ruang subbab sebelumnya ("Setiap x berelasi dengan x") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setiap x berelasi dengan x" sebagai bekal masuk; tanpa bekal itu, contoh kesamaan bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor pada relasi ekuivalen dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kuantor pada relasi ekuivalen. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor pada relasi ekuivalen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kuantor pada relasi ekuivalen</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor pada relasi ekuivalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor pada relasi ekuivalen diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor pada relasi ekuivalen. Ruang subbab sebelumnya ("Contoh kesamaan bilangan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kesamaan bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor pada relasi ekuivalen dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor pada relasi ekuivalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor pada relasi ekuivalen</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor pada relasi ekuivalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor pada relasi ekuivalen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor pada relasi ekuivalen. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor pada relasi ekuivalen dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian kuantor pada relasi ekuivalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan hasil akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam kuantor pada relasi ekuivalen</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan hasil akhir dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan hasil akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor pada relasi ekuivalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan hasil akhir bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan hasil akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor pada relasi ekuivalen diambil kasus yang memuat menuliskan hasil akhir, lalu menuliskan hasil akhir dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan hasil akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan hasil akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kuantor pada relasi ekuivalen. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor pada relasi ekuivalen untuk dipakai pada bab berikutnya, "Membaca pernyataan matematis". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor pada relasi ekuivalen dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 12: Kuantor bersarang pada relasi ekuivalen dan urutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menguji, dan menegasikan sifat refleksif, simetris, antisimetris, serta transitif pada relasi. Pembahasan dibatasi pada definisi dan contoh dasar; pembuktian mendalam tentang kelas ekuivalensi dan struktur urutan dibahas dalam materi lanjutan. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Sifat refleksif ∀x R(x,x) dan contoh kesamaan bilangan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan refleksivitas sebagai sifat yang mengharuskan setiap anggota domain berelasi dengan dirinya sendiri. Fokusnya ialah membaca kuantor universal dan menguji sifat tersebut pada relasi kesamaan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyatakan dan menguji refleksivitas suatu relasi pada domain tertentu menggunakan definisi berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menentukan anggota yang harus diperiksa oleh kuantor universal.</li><li>Relasi refleksif memenuhi pasangan diagonal untuk setiap anggota domain.</li><li>Kesamaan bilangan merupakan contoh relasi refleksif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi biner $R$ pada himpunan $A$ disebut refleksif jika $\forall x\in A,\ R(x,x)$. Notasi $R(x,y)$ berarti bahwa pasangan berurutan $(x,y)$ termasuk dalam relasi $R$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji refleksivitas, tetapkan domain $A$, lalu periksa apakah $R(a,a)$ benar bagi setiap $a\in A$. Jika ditemukan satu $a$ yang membuat $R(a,a)$ salah, relasi itu tidak refleksif; jika tidak, sifat refleksif terpenuhi. Definisi relasi dan kuantor ini sejalan dengan Rosen (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bilangan bulat, relasi kesamaan $R(x,y)\iff x=y$ refleksif karena setiap bilangan bulat memenuhi $x=x$. Latihan: tentukan apakah relasi $R(x,y)\iff x\le y$ pada $\mathbb{Z}$ refleksif, lalu tuliskan alasan berdasarkan definisi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian refleksivitas melalui induksi atau penerapannya pada struktur aljabar.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan kuantor universal menjadi prasyarat untuk menguji simetri dan transitivitas; pembahasan definisi relasi dapat dilanjutkan melalui Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menguji $R(x,x)$ hanya pada beberapa contoh, lalu menyimpulkan sifat universal tanpa alasan untuk seluruh domain.</p>
+</details>
+<details>
+<summary><h3>B. Sifat simetris ∀x∀y(R(x,y) → R(y,x)) dan antisimetris</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan simetri dan antisimetris melalui arah pasangan dalam suatu relasi. Perbedaan kedua sifat tersebut penting karena keduanya tidak sekadar merupakan lawan satu sama lain.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan relasi simetris dan antisimetris serta menguji keduanya dengan definisi berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Simetri menuntut pembalikan setiap pasangan yang berelasi.</li><li>Antisimetris membatasi pasangan dua arah pada keadaan kedua unsur sama.</li><li>Contoh tandingan dapat menunjukkan kegagalan salah satu sifat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $R$ pada $A$ simetris jika $\forall x\in A\,\forall y\in A,\ (R(x,y)\to R(y,x))$. Relasi itu antisimetris jika $\forall x,y\in A,\ ((R(x,y)\land R(y,x))\to x=y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji simetri, ambil pasangan sembarang yang memenuhi $R(x,y)$ dan periksa apakah $R(y,x)$ juga berlaku. Untuk menguji antisimetris, cari apakah dua arah $R(x,y)$ dan $R(y,x)$ dapat berlaku saat $x\ne y$; jika dapat, relasi tidak antisimetris. Pembedaan sifat relasi ini dibahas oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Relasi kesamaan pada bilangan bulat simetris sekaligus antisimetris: kesamaan dapat dibalik, dan jika $x=y$ serta $y=x$, tentu $x=y$. Latihan: pada $\mathbb{Z}$, uji simetri dan antisimetris relasi $x\le y$ dengan masing-masing definisi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan relasi ekuivalensi atau relasi urutan parsial sebagai struktur lengkap.</p>
+<h4>Keterkaitan</h4><p>Penguasaan implikasi dan konjungsi menjadi prasyarat untuk membaca kedua definisi; pembuktian pernyataan berkuantor dapat ditelaah dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menganggap antisimetris berarti “tidak simetris”, padahal kedua sifat dapat berlaku bersamaan, misalnya pada relasi kesamaan.</p>
+</details>
+<details>
+<summary><h3>C. Sifat transitif ∀x∀y∀z((R(x,y) ∧ R(y,z)) → R(x,z))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bagaimana relasi antara dua pasangan yang bertaut menghasilkan relasi antara unsur pertama dan terakhir. Kuantor pada tiga variabel menegaskan bahwa syarat harus berlaku untuk setiap pilihan unsur dalam domain.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji transitivitas relasi dengan menilai pasangan premis dan kesimpulan pada definisi formalnya.</p>
+<h4>Poin bahasan</h4><ul><li>Transitivitas menghubungkan $x$ dengan $z$ melalui unsur perantara $y$.</li><li>Implikasi bernilai salah hanya ketika kedua premis benar dan kesimpulan salah.</li><li>Satu rangkaian pasangan yang melanggar implikasi cukup menjadi penyangkal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $R$ pada $A$ transitif jika $\forall x,y,z\in A,\ ((R(x,y)\land R(y,z))\to R(x,z))$. Unsur $y$ berperan sebagai perantara; variabel itu juga diambil dari domain $A$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah ada $x,y,z$ sehingga $R(x,y)$ dan $R(y,z)$ benar, tetapi $R(x,z)$ salah. Jika rangkaian seperti itu ditemukan, relasi tidak transitif; untuk membuktikan sifat transitif, tunjukkan bahwa premis mengakibatkan kesimpulan bagi unsur sembarang. Pola pembuktian ini selaras dengan Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Relasi $\le$ pada bilangan bulat transitif: jika $x\le y$ dan $y\le z$, maka $x\le z$. Latihan: tentukan apakah relasi $R$ pada bilangan bulat yang didefinisikan oleh $R(x,y)\iff y=x+1$ transitif; jika tidak, berikan satu rangkaian penyangkal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada pengujian definisi, bukan pada transitivitas komposisi relasi atau graf berarah.</p>
+<h4>Keterkaitan</h4><p>Pemahaman implikasi dan kuantor universal mendukung pembuktian sifat ini; relasi dan teknik pembuktiannya dapat diperdalam melalui Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering muncul ialah menyimpulkan transitivitas hanya dari satu rantai yang berhasil, tanpa memeriksa kemungkinan seluruh pilihan $x,y,z$.</p>
+</details>
+<details>
+<summary><h3>D. Negasi sifat refleksif, simetris, dan transitif untuk mencari penyangkal</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengubah pernyataan sifat relasi menjadi bentuk negasinya agar kegagalan sifat dapat diuji secara sistematis. Negasi kuantor universal menghasilkan saksi, yaitu unsur atau rangkaian unsur tertentu yang menyangkal pernyataan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan negasi refleksivitas, simetri, dan transitivitas serta menentukan bentuk penyangkal yang diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor universal mengubah $\forall$ menjadi $\exists$.</li><li>Negasi implikasi berbentuk premis benar dan kesimpulan salah.</li><li>Penyangkal harus memenuhi seluruh syarat dalam bentuk negasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi refleksivitas adalah $\exists x\in A,\ \neg R(x,x)$. Negasi simetri adalah $\exists x,y\in A,\ R(x,y)\land\neg R(y,x)$, sedangkan negasi transitivitas adalah $\exists x,y,z\in A,\ R(x,y)\land R(y,z)\land\neg R(x,z)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mencari penyangkal, ubah setiap kuantor universal menjadi eksistensial, lalu negasikan kesimpulan implikasi sambil mempertahankan premisnya. Contohnya, kegagalan antisimetris dinyatakan oleh $\exists x,y\in A,\ R(x,y)\land R(y,x)\land x\ne y$; teliti apakah unsur yang dipilih memenuhi semua bagian konjungsi. Aturan negasi kuantor dan implikasi ini dibahas oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada $\mathbb{Z}$, relasi $R(x,y)\iff y=x+1$ tidak refleksif: untuk setiap $x$, $R(x,x)$ salah, sehingga satu pilihan seperti $x=0$ menjadi penyangkal. Latihan: tuliskan negasi pernyataan “$R$ transitif” dan tentukan unsur penyangkal untuk relasi $y=x+1$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas strategi pencarian penyangkal melalui komputasi atau pembuktian sifat relasi pada domain tak hingga secara menyeluruh.</p>
+<h4>Keterkaitan</h4><p>Aturan negasi kuantor dan implikasi merupakan prasyarat; penggunaannya dalam pembuktian dapat dilanjutkan dengan Enderton (2001) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menegasikan implikasi dengan menegasikan premis, padahal implikasi salah ketika premis benar dan kesimpulan salah.</p>
+</details>
+<details>
+<summary><h3>E. Contoh uji relasi kongruensi modulo dan ketaksamaan ≤</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan definisi sifat relasi pada kongruensi modulo dan ketaksamaan $\le$. Kedua contoh memperlihatkan bagaimana domain, rumus relasi, serta sifat yang diuji menentukan kesimpulan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji refleksivitas, simetri, antisimetris, dan transitivitas pada kongruensi modulo serta $\le$ dengan menyebutkan definisi atau penyangkal yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Kongruensi modulo $n$ menyatakan bahwa selisih dua bilangan habis dibagi $n$.</li><li>Kongruensi modulo pada bilangan bulat bersifat refleksif, simetris, dan transitif.</li><li>Ketaksamaan $\le$ pada bilangan bulat bersifat refleksif, antisimetris, dan transitif, tetapi tidak simetris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat $n\ge 1$, $a\equiv b\pmod n$ berarti $n\mid(a-b)$. Pada domain $\mathbb{Z}$, $a\le b$ menyatakan bahwa $a$ tidak lebih besar daripada $b$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kongruensi, gunakan fakta bahwa $a-a=0$ habis dibagi $n$, pembalikan selisih mengubah tanda, dan jumlah dua kelipatan $n$ tetap kelipatan $n$. Untuk $\le$, gunakan sifat urutan bilangan bulat; kegagalan simetri ditunjukkan oleh $1\le2$ tetapi $2\le1$ salah. Rosen (2019) membahas sifat relasi yang menjadi dasar pengujian ini.</p>
+<h4>Contoh &amp; latihan</h4><p>Modulo $5$, $12\equiv2\pmod5$ karena $12-2=10$ habis dibagi $5$; hubungan ini dapat dibalik dan dirangkai melalui penjumlahan selisih yang habis dibagi $5$. Latihan: untuk relasi kongruensi modulo $4$ pada $\mathbb{Z}$, uji refleksivitas, simetri, dan transitivitas; kemudian uji antisimetris dengan pasangan berbeda yang kongruen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembentukan kelas sisa, operasi pada gelanggang hasil bagi, atau pembuktian formal seluruh sifat aritmetika yang digunakan.</p>
+<h4>Keterkaitan</h4><p>Pemahaman pembagian dan kelipatan menjadi prasyarat bagi kongruensi; hasil pengujian dapat menjadi pengantar relasi ekuivalen dan urutan dalam Rosen (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyamakan sifat simetris dengan antisimetris atau menganggap kongruensi modulo selalu antisimetris pada bilangan bulat.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Membaca pernyataan matematis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui menandai kuantor luar; Menandai syarat dalam; Memeriksa contoh; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca pernyataan matematis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menandai kuantor luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai kuantor luar secara tepat dalam rangkaian membaca pernyataan matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai kuantor luar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai kuantor luar dalam membaca pernyataan matematis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai kuantor luar, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menandai kuantor luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca pernyataan matematis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai kuantor luar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai kuantor luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pernyataan matematis yang memuat menandai kuantor luar: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada menandai kuantor luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai kuantor luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai kuantor luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca pernyataan matematis. Ruang subbab berikutnya ("Menandai syarat dalam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai kuantor luar meletakkan bekal bagi seluruh rangkaian membaca pernyataan matematis. Ke depan, hasilnya diteruskan ke "Menandai syarat dalam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menandai syarat dalam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai syarat dalam secara tepat dalam rangkaian membaca pernyataan matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai syarat dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai syarat dalam dalam membaca pernyataan matematis</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai syarat dalam dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menandai syarat dalam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca pernyataan matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai syarat dalam bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai syarat dalam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca pernyataan matematis diambil kasus yang memuat menandai syarat dalam, lalu menandai syarat dalam dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai syarat dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai syarat dalam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pernyataan matematis. Ruang subbab sebelumnya ("Menandai kuantor luar") dan subbab berikutnya ("Memeriksa contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai kuantor luar" sebagai bekal masuk; tanpa bekal itu, menandai syarat dalam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membaca pernyataan matematis dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa contoh secara tepat dalam rangkaian membaca pernyataan matematis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa contoh dalam membaca pernyataan matematis</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa contoh dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — memeriksa contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca pernyataan matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa contoh bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca pernyataan matematis diambil kasus yang memuat memeriksa contoh, lalu memeriksa contoh dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pernyataan matematis. Ruang subbab sebelumnya ("Menandai syarat dalam") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai syarat dalam" sebagai bekal masuk; tanpa bekal itu, memeriksa contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membaca pernyataan matematis dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membaca pernyataan matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membaca pernyataan matematis</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca pernyataan matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pernyataan matematis yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca pernyataan matematis. Ruang subbab sebelumnya ("Memeriksa contoh") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa contoh" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian membaca pernyataan matematis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menegasikan dari luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam membaca pernyataan matematis</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menegasikan dari luar, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan menegasikan dari luar) diurai lebih dulu, sebab kekeliruan pada membaca pernyataan matematis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menegasikan dari luar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menegasikan dari luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pernyataan matematis yang memuat latihan menegasikan dari luar: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada latihan menegasikan dari luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menegasikan dari luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menegasikan dari luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pernyataan matematis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian membaca pernyataan matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam membaca pernyataan matematis</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa urutan kuantor sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca pernyataan matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa urutan kuantor diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa urutan kuantor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa urutan kuantor dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa urutan kuantor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa urutan kuantor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa urutan kuantor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pernyataan matematis. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca pernyataan matematis untuk dipakai pada bab berikutnya, "Kesalahan umum kuantor bersarang". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa urutan kuantor sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 13: Membaca pernyataan matematis berkuantor ganda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca mengurai pernyataan dengan dua atau lebih kuantor, termasuk kuantor yang maknanya bergantung pada variabel sebelumnya. Pembahasan berfokus pada pembacaan, translasi, dan evaluasi; rujukan pengantar utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Teknik menandai kuantor luar, tengah, dan syarat dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyajikan cara praktis membaca pernyataan berkuantor dari lingkup terluar menuju bagian terdalam. Penandaan membantu pembaca mengetahui variabel mana yang dipilih lebih dahulu, syarat apa yang membatasi pilihan, dan kesimpulan apa yang harus berlaku.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menandai kuantor luar, kuantor berikutnya, syarat, dan predikat akhir pada sedikitnya empat dari lima pernyataan berkuantor ganda dengan tepat.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Lingkup kuantor ditentukan oleh tanda kurung dan struktur rumus, bukan semata-mata oleh urutan kata dalam kalimat.</li>
+<li>Kuantor luar menetapkan pilihan awal; kuantor di dalam lingkupnya dapat memiliki pilihan yang bergantung pada nilai variabel luar.</li>
+<li>Implikasi sering menyatakan syarat pada anteseden, sedangkan konjungsi sering menggabungkan tuntutan yang harus dipenuhi bersama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\forall x\in A\,\exists y\in B\,R(x,y)$, $x$ dipilih lebih dahulu dan untuk setiap pilihan $x$ harus ada pilihan $y$ yang memenuhi $R$. Kuantor $\exists y$ berada di dalam lingkup $\forall x$, sehingga $y$ boleh berbeda untuk nilai $x$ yang berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi kuantor pertama, beri kotak pada domain setiap variabel, lalu tandai predikat yang berada dalam lingkup kuantor tersebut. Untuk rumus berbentuk $\forall x\in A\,(P(x)\to \exists y\in B\,Q(x,y))$, baca berturut-turut “ambil sembarang $x$”, “jika $P(x)$”, lalu “carilah $y$ sehingga $Q(x,y)$”.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Setiap bilangan bulat memiliki bilangan bulat yang lebih besar” ditulis $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m&gt;n)$; untuk $n$ tertentu, pilihan $m=n+1$ memenuhi tuntutan. Latihan: tandai kuantor, syarat, dan predikat akhir dalam “Untuk setiap bilangan bulat genap $n$, terdapat bilangan bulat $k$ sehingga $n=2k$”; tuliskan empat bagian yang diminta.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembacaan struktur dan lingkup kuantor, bukan pembuktian formal lengkap atau aturan inferensi; pembuktian dapat dipelajari lebih lanjut dalam buku logika predikat.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman predikat, domain, dan kuantor tunggal; keterampilan ini menjadi dasar untuk membaca definisi pada Subbab B dan negasi pada bab berikutnya (Rosen, 2019; Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap pilihan variabel setelah kuantor eksistensial harus sama untuk semua nilai variabel yang telah dipilih sebelumnya.</p>
+</details>
+<details>
+<summary><h3>B. Membaca struktur definisi batas atas terkecil dan fungsi injektif</h3></summary>
+<p><strong>Brief:</strong> Definisi batas atas terkecil dan fungsi injektif memperlihatkan bagaimana kuantor menyatakan syarat yang perlu dipenuhi oleh suatu objek. Subbab ini membedakan kandidat yang sedang diuji dari semua objek pembanding yang menjadi bagian definisi.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengurai definisi batas atas terkecil dan fungsi injektif menjadi kuantor, syarat, serta kesimpulan, lalu menjelaskan ketergantungan variabelnya secara lisan atau tertulis.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Batas atas suatu himpunan harus lebih besar atau sama dengan setiap anggotanya; batas atas terkecil juga tidak lebih besar daripada batas atas lain.</li>
+<li>Definisi supremum memakai kuantor universal atas anggota himpunan dan atas semua kandidat batas atas.</li>
+<li>Fungsi injektif menyatakan bahwa dua masukan yang memiliki keluaran sama harus merupakan masukan yang sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk $S\subseteq\mathbb R$, bilangan $u$ adalah supremum $S$ jika $u$ merupakan batas atas $S$ dan setiap batas atas $v$ memenuhi $u\le v$. Fungsi $f:A\to B$ injektif jika $\forall x_1,x_2\in A\,(f(x_1)=f(x_2)\to x_1=x_2)$ (Enderton, 2001; Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Urai definisi supremum sebagai $\forall s\in S\,(s\le u)$ dan $\forall v\in\mathbb R\,((\forall s\in S\,s\le v)\to u\le v)$. Untuk injektivitas, identifikasi dua variabel masukan, baca kesamaan keluaran sebagai syarat, kemudian baca kesamaan masukan sebagai konsekuensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada $S=(0,1)$, bilangan $1$ adalah batas atas dan tidak lebih besar daripada batas atas lain; karena itu $1$ merupakan supremum $S$. Latihan: tuliskan definisi injektif dengan kuantor eksplisit untuk fungsi $f:A\to B$, lalu jelaskan dalam satu kalimat mengapa arah implikasinya penting.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan bentuk logis definisi, bukan membuktikan keberadaan supremum atau membahas sifat fungsi selain injektivitas; materi analisis real dan teori fungsi dibahas dalam buku khusus.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman implikasi dan kuantor bersarang; pembacaan ini menjadi bekal untuk menerjemahkan definisi lain dan memeriksa negasinya (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Pembaca kerap membalik implikasi dalam definisi injektif, padahal definisi tersebut menyatakan bahwa keluaran sama mengakibatkan masukan sama, bukan sebaliknya sebagai syarat utama.</p>
+</details>
+<details>
+<summary><h3>C. Membaca bentuk pra-normal (prenex normal form) tanpa kebingungan</h3></summary>
+<p><strong>Brief:</strong> Bentuk pra-normal menempatkan semua kuantor di depan, sementara bagian setelahnya hanya memuat penghubung logika dan predikat tanpa kuantor. Mengenali bentuk ini membantu pembaca melihat susunan kuantor, tetapi tidak berarti urutan kuantor dapat diubah sesuka hati.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengenali bentuk pra-normal dan menentukan apakah dua kuantor berurutan boleh dipertukarkan pada rumus yang diberikan, dengan menyebutkan syarat atau alasan penolakannya.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Bentuk pra-normal terdiri atas awalan kuantor dan matriks, yaitu bagian rumus tanpa kuantor.</li>
+<li>Variabel terikat perlu diganti namanya secara aman sebelum kuantor dipindahkan agar tidak terjadi penangkapan variabel.</li>
+<li>Pertukaran kuantor sejenis pada domain yang sama dapat mempertahankan makna, tetapi pertukaran $\forall$ dan $\exists$ umumnya mengubah makna.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Rumus berada dalam bentuk pra-normal jika dapat ditulis $Q_1x_1\,Q_2x_2\cdots Q_nx_n\,\varphi$, dengan setiap $Q_i$ berupa $\forall$ atau $\exists$ dan $\varphi$ tidak mengandung kuantor. Variabel kuantor tidak boleh mengikat kemunculan variabel yang seharusnya bebas (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa bentuknya, pisahkan awalan kuantor dari matriks dan pastikan setiap variabel yang dikuantifikasi memiliki lingkup yang tepat. Sebagai pembanding, $\forall x\exists y\,R(x,y)$ tidak umumnya setara dengan $\exists y\forall x\,R(x,y)$; bentuk pertama mengizinkan $y$ bergantung pada $x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $(\forall x\,P(x))\land(\exists y\,Q(y))$ dapat ditulis dalam bentuk pra-normal $\forall x\exists y\,(P(x)\land Q(y))$ pada domain tak kosong; nilai $y$ tidak memengaruhi $P(x)$. Latihan: tentukan apakah $\forall x\exists y\,(x&lt;y)$ setara dengan $\exists y\forall x\,(x&lt;y)$ pada domain $\mathbb Z$; berikan satu alasan singkat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pengenalan bentuk pra-normal dan kehati-hatian dalam pemindahan kuantor; algoritme konversi lengkap dan pembuktian kesetaraan rumus berada di luar cakupan bab.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman lingkup kuantor dan variabel terikat; materi ini mendukung analisis formal serta transformasi rumus dalam logika matematika (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan penting ialah menukar kuantor universal dan eksistensial tanpa memeriksa perubahan makna atau ketergantungan variabel yang timbul.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun tabel evaluasi kuantor bersarang pada domain hingga</h3></summary>
+<p><strong>Brief:</strong> Pada domain hingga, pernyataan berkuantor dapat dievaluasi dengan memeriksa semua pilihan yang relevan. Tabel membantu menjaga keteraturan pemeriksaan, terutama ketika kuantor kedua berada di dalam kuantor pertama.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menyusun tabel pasangan nilai untuk dua kuantor pada domain hingga dan menentukan nilai benar atau salah pernyataan dengan alasan yang dapat diperiksa.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kuantor universal benar jika predikat benar untuk seluruh anggota domain; satu kegagalan menjadi contoh penyangkal.</li>
+<li>Kuantor eksistensial benar jika terdapat sekurang-kurangnya satu anggota domain yang memenuhi predikat.</li>
+<li>Evaluasi kuantor dalam dilakukan untuk setiap pilihan variabel luar, bukan hanya untuk satu pasangan yang menguntungkan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain hingga $D$, $\forall x\in D\,P(x)$ setara dengan konjungsi nilai $P(x)$ untuk semua $x\in D$, sedangkan $\exists x\in D\,P(x)$ setara dengan disjungsi nilai-nilai tersebut. Untuk dua variabel, tabel dapat mencatat nilai $R(x,y)$ pada setiap pasangan berurutan $(x,y)\in D\times D$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis anggota domain sebagai baris untuk variabel luar dan kolom untuk variabel dalam; isi setiap sel dengan nilai predikat. Untuk $\forall x\exists y\,R(x,y)$, periksa setiap baris: pernyataan benar jika pada setiap baris terdapat sekurang-kurangnya satu nilai benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ambil $D=\{1,2\}$ dan $R(x,y)$ berarti $x\le y$. Baris $x=1$ memiliki nilai benar untuk kedua $y$, sedangkan baris $x=2$ memiliki nilai benar saat $y=2$; maka $\forall x\exists y\,R(x,y)$ benar. Latihan: gunakan domain yang sama untuk menentukan nilai $\exists y\forall x\,(x\le y)$ dan tuliskan nilai pada tiap pasangan sebelum menyimpulkan.</p>
+<h4>Batas Cakupan</h4><p>Metode tabel ini dibatasi pada domain hingga yang dapat diperiksa secara langsung; domain tak hingga memerlukan argumen umum, bukan pemeriksaan sejumlah kasus terbatas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah evaluasi predikat dan kuantor tunggal; tabel menjadi jembatan dari pembacaan simbolik menuju pembuktian umum (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah menyimpulkan $\forall x\exists y\,R(x,y)$ benar hanya karena ada satu pasangan $(x,y)$ yang membuat $R$ benar.</p>
+</details>
+<details>
+<summary><h3>E. Latihan translasi definisi aljabar dasar ke bahasa sehari-hari</h3></summary>
+<p><strong>Brief:</strong> Translasi dua arah antara rumus dan bahasa sehari-hari memperjelas hubungan antara kuantor, syarat, dan sifat aljabar. Kalimat alami harus mempertahankan domain dan urutan kuantor, bukan sekadar memuat kata “semua” atau “ada”.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menerjemahkan sedikitnya empat dari lima definisi aljabar sederhana ke dalam bahasa sehari-hari dan kembali ke notasi kuantor dengan domain yang dinyatakan.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kalimat “setiap” umumnya menandai kuantor universal, sedangkan “terdapat” menandai kuantor eksistensial.</li>
+<li>Frasa “jika ... maka ...” dapat menyatakan syarat yang membatasi objek yang sedang dibahas.</li>
+<li>Definisi seperti sifat genap, sifat komutatif, atau invers aditif menuntut domain dan variabel yang eksplisit.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Bilangan bulat $n$ disebut genap jika $\exists k\in\mathbb Z\,(n=2k)$; kalimat ini menyatakan adanya suatu bilangan bulat yang menjadi saksi. Sifat komutatif penjumlahan bilangan bulat dapat ditulis $\forall a,b\in\mathbb Z\,(a+b=b+a)$ (Rosen, 2019; Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menyebut domain, lalu terjemahkan setiap kuantor sesuai urutannya, dan akhiri dengan hubungan aljabar yang harus berlaku. Saat mengubah kalimat kembali menjadi rumus, tandai apakah suatu klausa merupakan syarat melalui implikasi atau tuntutan bersama melalui konjungsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Untuk setiap bilangan bulat $a$, terdapat bilangan bulat $b$ yang jumlahnya dengan $a$ sama dengan nol” ditulis $\forall a\in\mathbb Z\,\exists b\in\mathbb Z\,(a+b=0)$. Latihan: terjemahkan “Setiap bilangan bulat memiliki kuadrat yang tidak negatif” ke notasi berkuantor, lalu jelaskan domain dan predikatnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada definisi dan sifat aljabar elementer, bukan pada pembuktian seluruh hukum aljabar atau penggunaan kuantor dalam analisis tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan kuantor dan operasi aljabar dasar; translasi ini menyiapkan pembaca untuk memeriksa definisi yang lebih formal dan teks matematika (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Pembaca sering menghilangkan domain sehingga kalimat yang dimaksudkan berlaku bagi bilangan bulat terbaca seolah-olah berlaku bagi semua bilangan.</p>
+</details>
+<details>
+<summary><h3>F. Mengenali kuantor implisit pada buku teks matematika</h3></summary>
+<p><strong>Brief:</strong> Buku teks sering menyatakan kuantor melalui ungkapan seperti “untuk setiap”, “ambil sembarang”, atau kebiasaan penulisan definisi, tanpa menampilkan simbol $\forall$ secara eksplisit. Pembaca perlu mengidentifikasi kuantor tersebut agar tidak keliru menafsirkan klaim sebagai contoh khusus.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menemukan kuantor implisit pada lima kalimat buku teks matematika dan menuliskan sekurang-kurangnya empat kalimat itu dalam bentuk simbolik dengan domain yang sesuai.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kalimat teorema yang menyebut variabel umum biasanya bermaksud menyatakan klaim universal atas domain yang ditentukan.</li>
+<li>Definisi fungsi atau relasi dapat memuat tuntutan yang berlaku untuk semua elemen atau pasangan, meskipun simbol kuantor tidak ditulis.</li>
+<li>Contoh numerik menunjukkan satu kasus, bukan pengganti kuantor universal dalam suatu teorema.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Kuantor implisit adalah kuantor yang maknanya hadir melalui redaksi atau konvensi penulisan meskipun simbolnya tidak ditampilkan. Misalnya, “Jika $a$ dan $b$ bilangan real, maka $a+b=b+a$” lazim dibaca sebagai $\forall a,b\in\mathbb R\,(a+b=b+a)$ (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kata pembuka, domain, dan apakah variabel diperkenalkan sebagai objek sembarang; kemudian sisipkan kuantor yang diperlukan dan tentukan lingkupnya. Bedakan kalimat pernyataan umum dari kalimat eksistensial: “ada suatu $x$” tidak dapat diganti dengan “untuk setiap $x$”.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Misalkan $x$ bilangan real. Maka $x^2\ge0$” menyatakan klaim untuk setiap bilangan real $x$, yaitu $\forall x\in\mathbb R\,(x^2\ge0)$. Latihan: tulis ulang “Untuk bilangan bulat $n$, $n(n+1)$ genap” dengan kuantor eksplisit dan identifikasi domain serta predikatnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas konvensi kuantor dalam paparan matematika dasar; penafsiran teks yang bergantung pada konteks khusus suatu bidang perlu mengikuti definisi dan konvensi bidang tersebut.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membaca kuantor bersarang dan menentukan domain; keterampilan ini melengkapi translasi pada Subbab E serta mendukung pembacaan bukti (Enderton, 2001; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik yang perlu dihindari ialah menganggap variabel yang muncul dalam kalimat teorema hanya merujuk pada satu contoh, padahal konteks menyatakan klaim untuk seluruh domain.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Kesalahan umum kuantor bersarang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui menukar urutan tanpa alasan; Salah menegasikan; Melupakan domain; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum kuantor bersarang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menukar urutan tanpa alasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar urutan tanpa alasan secara tepat dalam rangkaian kesalahan umum kuantor bersarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menukar urutan tanpa alasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menukar urutan tanpa alasan dalam kesalahan umum kuantor bersarang</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menukar urutan tanpa alasan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menukar urutan tanpa alasan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menukar urutan tanpa alasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menukar urutan tanpa alasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kuantor bersarang yang memuat menukar urutan tanpa alasan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menukar urutan tanpa alasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menukar urutan tanpa alasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menukar urutan tanpa alasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum kuantor bersarang. Ruang subbab berikutnya ("Salah menegasikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar urutan tanpa alasan meletakkan bekal bagi seluruh rangkaian kesalahan umum kuantor bersarang. Ke depan, hasilnya diteruskan ke "Salah menegasikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah menegasikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menegasikan secara tepat dalam rangkaian kesalahan umum kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan salah menegasikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menegasikan dalam kesalahan umum kuantor bersarang</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menegasikan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (salah menegasikan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menegasikan bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menegasikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kuantor bersarang diambil kasus yang memuat salah menegasikan, lalu salah menegasikan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menegasikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menegasikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kuantor bersarang. Ruang subbab sebelumnya ("Menukar urutan tanpa alasan") dan subbab berikutnya ("Melupakan domain") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar urutan tanpa alasan" sebagai bekal masuk; tanpa bekal itu, salah menegasikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melupakan domain", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan umum kuantor bersarang dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Melupakan domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melupakan domain secara tepat dalam rangkaian kesalahan umum kuantor bersarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melupakan domain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melupakan domain dalam kesalahan umum kuantor bersarang</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah melupakan domain, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — melupakan domain — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks melupakan domain.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada melupakan domain, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kuantor bersarang yang memuat melupakan domain: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada melupakan domain baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada melupakan domain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada melupakan domain, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kuantor bersarang. Ruang subbab sebelumnya ("Salah menegasikan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menegasikan" sebagai bekal masuk; tanpa bekal itu, melupakan domain kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum kuantor bersarang</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum kuantor bersarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kuantor bersarang yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kuantor bersarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melupakan domain") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melupakan domain" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian kesalahan umum kuantor bersarang. Pada akhir subbab, pembaca sanggup membedakan memeriksa urutan kuantor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum kuantor bersarang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam kesalahan umum kuantor bersarang</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan kuantor, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa urutan kuantor) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan kuantor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan kuantor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kuantor bersarang yang memuat memeriksa urutan kuantor: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa urutan kuantor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan kuantor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan kuantor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kuantor bersarang. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum kuantor bersarang untuk dipakai pada bab berikutnya, "Latihan negasi berkuantor". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan kuantor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan sintaksis dan semantis yang sering muncul ketika kuantor bersarang digunakan, dinegasikan, atau ditafsirkan pada domain tertentu. Pembahasan dibatasi pada pembacaan dan pemeriksaan pernyataan; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> menjadi rujukan utama untuk aturan kuantor dan negasi.</p>
+<details>
+<summary><h3>A. Menukar urutan ∀x∃y dan ∃y∀x tanpa justifikasi logis</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengarahkan pembaca membedakan dua susunan kuantor yang tampak mirip, tetapi menyatakan tuntutan logis yang berbeda. Pembaca berlatih memeriksa ketergantungan pilihan saksi terhadap nilai variabel yang telah ditetapkan, alih-alih menganggap urutan kuantor dapat dipertukarkan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat membedakan makna $\forall x\exists y\,P(x,y)$ dan $\exists y\forall x\,P(x,y)$ serta memberikan satu model yang menunjukkan perbedaannya.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam $\forall x\exists y\,P(x,y)$, untuk setiap nilai $x$ boleh dipilih saksi $y$ yang berbeda.</li><li>Dalam $\exists y\forall x\,P(x,y)$, satu nilai $y$ harus memenuhi $P(x,y)$ untuk seluruh nilai $x$.</li><li>Urutan kuantor dapat dipertukarkan hanya jika kesetaraan telah dibuktikan pada domain dan predikat yang sedang dibahas; kemiripan susunan kata bukan pembuktian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $D$ yang sama bagi kedua variabel, $\forall x\exists y\,P(x,y)$ berarti setiap $x\in D$ memiliki setidaknya satu pasangan $y\in D$ yang memenuhi $P$. Sebaliknya, $\exists y\forall x\,P(x,y)$ menuntut adanya satu $y\in D$ yang memenuhi predikat itu untuk semua $x\in D$ (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji perbedaan, tuliskan arti kedua susunan dalam kalimat, lalu cari nilai saksi yang memenuhi tuntutan masing-masing. Pada domain bilangan bulat dengan $P(x,y)$ berarti $y>x$, pernyataan pertama benar, tetapi pernyataan kedua salah karena tidak ada satu bilangan bulat yang lebih besar daripada semua bilangan bulat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk setiap bilangan bulat $x$, pilih $y=x+1$; maka $y>x$, sehingga $\forall x\exists y\,(y>x)$ benar. Latihan terukur: pada domain bilangan asli, tentukan nilai kebenaran kedua susunan untuk $P(x,y)$ yang berarti $y=x+2$, lalu berikan saksi atau alasan kegagalan bagi setiap susunan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian kesetaraan melalui asumsi tambahan tentang relasi; teknik pembuktian kuantor dibahas lebih lanjut dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Pembaca perlu memahami domain, predikat, dan kuantor tunggal; pembedaan ini menjadi prasyarat untuk menegasikan pernyataan bersarang pada Subbab B (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah memakai satu saksi tetap untuk pernyataan pertama, atau mengizinkan saksi berbeda-beda ketika susunan kedua menuntut satu saksi yang berlaku umum.</p>
+</details>
+<details>
+<summary><h3>B. Melupakan pembalikan kuantor saat mendorong tanda negasi ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memusatkan perhatian pada aturan negasi kuantor bersarang dan urutan penerapannya. Pembaca akan menelusuri negasi dari pernyataan utuh sampai ke predikat, sambil memastikan bahwa setiap kuantor berubah dan predikat di dalam lingkupnya juga dinegasikan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menulis bentuk negasi yang ekuivalen untuk sekurang-kurangnya dua pola kuantor bersarang dan menjelaskan perubahan setiap kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor universal memenuhi $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$.</li><li>Negasi kuantor eksistensial memenuhi $\neg\exists x\,P(x)\equiv\forall x\,\neg P(x)$.</li><li>Pada kuantor bersarang, aturan diterapkan berturut-turut dari kuantor terluar ke dalam; tanda negasi tidak boleh berhenti sebelum mencapai predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi suatu pernyataan harus bernilai benar tepat ketika pernyataan asal bernilai salah. Karena itu, negasi “untuk semua” menyatakan “ada setidaknya satu yang tidak”, sedangkan negasi “ada” menyatakan “untuk semua, tidak” (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menegasikan $\forall x\exists y\,P(x,y)$, balik setiap kuantor dan negasikan predikat: $\neg\forall x\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$. Prosedurnya ialah menulis negasi di depan, mengubah kuantor satu per satu, lalu memindahkan negasi terakhir ke predikat tanpa mengubah variabel atau domain.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi “setiap bilangan bulat memiliki bilangan bulat yang lebih besar darinya” adalah “ada bilangan bulat yang tidak memiliki bilangan bulat lebih besar darinya”, yakni $\exists x\forall y\,(y\le x)$. Latihan terukur: tuliskan negasi dari $\exists x\forall y\,R(x,y)$ tanpa tanda negasi di depan kuantor, dan nyatakan hasilnya dalam bahasa sehari-hari.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penyederhanaan bentuk normal logika atau penggunaan negasi dalam pembuktian dengan kontradiksi; materi tersebut dapat dipelajari melalui Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman lingkup kuantor; hasil negasi dapat dipakai bersama pemeriksaan domain pada Subbab C dan aturan kuantifikasi dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah membalik hanya kuantor terluar, atau membalik kuantor tanpa menegasikan predikat yang berada di dalamnya.</p>
+</details>
+<details>
+<summary><h3>C. Mengabaikan domain pembicaraan sehingga nilai kebenaran bergeser</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menunjukkan bahwa kuantor selalu ditafsirkan relatif terhadap domain pembicaraan. Pembaca diarahkan mencatat domain secara eksplisit, sebab predikat yang sama dapat menghasilkan nilai kebenaran berbeda ketika himpunan nilai yang diperiksa berubah.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menentukan bagaimana perubahan domain memengaruhi nilai kebenaran satu pernyataan berkuantor dengan memberikan contoh yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menentukan nilai apa yang dicakup oleh kata “semua” dan “ada”.</li><li>Pernyataan universal dapat berubah dari benar menjadi salah ketika domain diperluas; pernyataan eksistensial dapat berubah dari salah menjadi benar.</li><li>Domain variabel yang berbeda perlu ditulis atau dijelaskan agar pembaca tidak menyamakan ruang pencarian yang berlainan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain $D$ adalah himpunan objek yang dapat menggantikan variabel dalam kuantor. Dengan predikat tetap, $\forall x\in D\,P(x)$ memeriksa semua anggota $D$, sedangkan $\exists x\in D\,P(x)$ memerlukan setidaknya satu anggota yang memenuhi $P$ (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai pernyataan, nyatakan domain setiap variabel; setelah itu, periksa kasus untuk kuantor universal atau cari saksi untuk kuantor eksistensial. Sebagai contoh, $\exists x\,(x^2=2)$ salah pada domain bilangan bulat, tetapi benar pada domain bilangan real.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kalimat “ada bilangan yang kuadratnya sama dengan dua” bergantung pada domain—bilangan bulat tidak memuat saksi, sedangkan bilangan real memuat $\sqrt{2}$. Latihan terukur: tentukan nilai kebenaran $\forall x\,(x^2\ge 0)$ pada domain bilangan bulat dan bilangan kompleks, lalu jelaskan peran domain dalam jawaban.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengulas teori model atau interpretasi formal struktur; pembahasan dibatasi pada penetapan domain dasar saat membaca pernyataan (Huth &amp; Ryan, 2004).</p>
+<h4>Keterkaitan</h4><p>Pembaca perlu mengenali himpunan bilangan dan notasi keanggotaan; penetapan domain juga menjadi langkah awal dalam memeriksa setiap contoh dan latihan di Subbab A–E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah menyimpulkan pernyataan benar atau salah tanpa menyebutkan domain yang menjadi batas pemeriksaan kuantor.</p>
+</details>
+<details>
+<summary><h3>D. Penggunaan ulang nama variabel yang sama dalam lingkup bertumpuk</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membahas variabel terikat yang namanya dipakai kembali di dalam lingkup kuantor lain. Fokusnya ialah mencegah pembacaan lingkup yang keliru melalui identifikasi variabel terikat dan penggantian nama yang aman tanpa mengubah makna pernyataan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat mengenali variabel terikat yang lingkupnya bertumpuk dan menulis ulang satu rumus dengan nama variabel terikat yang tidak bertabrakan.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel terikat berada dalam lingkup kuantor yang mengikatnya; pemakaian nama yang sama pada kuantor lebih dalam dapat menutupi atau mengaburkan pemakaian sebelumnya.</li><li>Penggantian nama variabel terikat diperbolehkan apabila dilakukan konsisten dan tidak menangkap variabel bebas.</li><li>Variabel bebas yang muncul di luar lingkup pengikatnya tidak boleh dianggap ikut terikat hanya karena namanya dipakai kembali di bagian lain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel terikat adalah variabel yang ditentukan oleh kuantor dalam lingkupnya, sedangkan variabel bebas tidak diikat oleh kuantor terkait. Penggantian nama terikat, misalnya $\forall x\,P(x)$ menjadi $\forall u\,P(u)$, mempertahankan makna selama penggantian tidak mengubah lingkup (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa setiap kuantor dan tandai rentang lingkupnya; jika nama variabel terikat digunakan ulang, ganti salah satu nama beserta semua kemunculannya dalam lingkup yang sesuai. Misalnya, $\forall x\,(P(x)\to\exists x\,Q(x))$ dapat ditulis lebih jelas sebagai $\forall u\,(P(u)\to\exists v\,Q(v))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada rumus tersebut, kuantor $\exists x$ di bagian dalam mengikat kemunculan $x$ dalam $Q(x)$, bukan variabel pada $P(x)$; penulisan ulang dengan $u$ dan $v$ memperjelas bahwa dua lingkup itu berbeda. Latihan terukur: tulis ulang $\exists y\,(R(y)\land\forall y\,S(y))$ dengan nama variabel terikat berbeda, lalu tunjukkan lingkup setiap kuantor.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas penamaan variabel dan lingkup, bukan algoritme konversi rumus ke bentuk preneks atau pembuktian kesetaraan rumus kompleks (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah kemampuan membaca tanda kurung dan lingkup kuantor; keterampilan ini mendukung penulisan negasi yang benar pada Subbab B dan pembuktian formal dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah mengganti satu kemunculan nama variabel saja, sehingga kemunculan lain dalam lingkup yang sama tidak lagi sesuai dengan kuantor pengikatnya.</p>
+</details>
+<details>
+<summary><h3>E. Daftar periksa koreksi cepat kesalahan sintaks dan semantik kuantor</h3></summary>
+<p><strong>Brief:</strong> Subbab ini merangkum pemeriksaan praktis untuk menemukan kesalahan sebelum suatu pernyataan kuantor bersarang digunakan dalam argumen. Daftar periksa memisahkan ketepatan bentuk simbolis dari ketepatan makna, sehingga koreksi tidak berhenti pada rumus yang tampak rapi.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menerapkan sekurang-kurangnya lima pemeriksaan berurutan pada satu rumus kuantor bersarang dan mencatat hasil pemeriksaannya.</p>
+<h4>Poin bahasan</h4><ul><li>Pemeriksaan sintaksis: pastikan setiap kuantor memiliki variabel, lingkup yang jelas, serta tanda kurung yang sesuai.</li><li>Pemeriksaan semantis: nyatakan domain, arti predikat, dan ketergantungan saksi sebelum menyimpulkan nilai kebenaran.</li><li>Pemeriksaan transformasi: saat menukar urutan atau mendorong negasi, tuliskan alasan atau aturan ekuivalensi untuk setiap perubahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemeriksaan sintaksis memastikan rumus terbentuk dengan benar dan lingkup pengikatnya dapat ditentukan; pemeriksaan semantis memastikan rumus menyatakan hal yang dimaksud pada interpretasi tertentu. Keduanya diperlukan karena rumus yang terbentuk secara sah tetap dapat ditafsirkan keliru jika domain atau cakupan variabel diabaikan (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan berikut: (1) tandai domain; (2) tandai lingkup setiap kuantor; (3) bacakan rumus sesuai urutan kuantor; (4) uji klaim universal dengan mencari kemungkinan sangkalan dan klaim eksistensial dengan mencari saksi; (5) verifikasi setiap negasi atau penukaran memakai aturan ekuivalensi. Jika satu langkah tidak dapat dijelaskan, tahan kesimpulan dan perbaiki rumus atau tafsirnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk memeriksa $\neg\forall x\exists y\,P(x,y)$, pastikan domain $x$ dan $y$ diketahui, lingkup tanda negasi mencakup seluruh rumus, dan hasilnya $\exists x\forall y\,\neg P(x,y)$. Latihan terukur: terapkan lima langkah daftar periksa pada $\forall x\exists y\,(x+y=0)$ dengan domain bilangan bulat, lalu tulis satu kalimat yang menjelaskan nilai kebenarannya.</p>
+<h4>Batas Cakupan</h4><p>Daftar periksa ini tidak menggantikan pembuktian formal atau pemeriksaan seluruh kasus dalam sistem logika yang lebih kaya; gunakan metode pembuktian yang sesuai untuk klaim lanjutan (Velleman, 2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan pembedaan urutan kuantor, aturan negasi, dan penetapan domain dari Subbab A–D sebagai bekal untuk membaca serta menyusun pembuktian predikat (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah menganggap rumus yang tanda kurungnya benar otomatis memiliki makna yang tepat, tanpa memeriksa domain, lingkup, dan tuntutan saksi.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan negasi berkuantor</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui soal satu kuantor; Soal dua kuantor; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan negasi berkuantor sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal satu kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu kuantor secara tepat dalam rangkaian latihan negasi berkuantor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal satu kuantor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal satu kuantor dalam latihan negasi berkuantor</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal satu kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — soal satu kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan negasi berkuantor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal satu kuantor bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal satu kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan negasi berkuantor diambil kasus yang memuat soal satu kuantor, lalu soal satu kuantor dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal satu kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal satu kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan negasi berkuantor dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal dua kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu kuantor meletakkan bekal bagi seluruh rangkaian latihan negasi berkuantor. Ke depan, hasilnya diteruskan ke "Soal dua kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan negasi berkuantor dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal dua kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua kuantor secara tepat dalam rangkaian latihan negasi berkuantor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal dua kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua kuantor dalam latihan negasi berkuantor</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — soal dua kuantor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan negasi berkuantor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua kuantor bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan negasi berkuantor diambil kasus yang memuat soal dua kuantor, lalu soal dua kuantor dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan negasi berkuantor. Ruang subbab sebelumnya ("Soal satu kuantor") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu kuantor" sebagai bekal masuk; tanpa bekal itu, soal dua kuantor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan negasi berkuantor dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan negasi berkuantor. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan negasi berkuantor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan negasi berkuantor</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan negasi berkuantor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan negasi berkuantor yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan negasi berkuantor. Ruang subbab sebelumnya ("Soal dua kuantor") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua kuantor" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan negasi berkuantor. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan negasi berkuantor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan negasi berkuantor</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan negasi berkuantor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan negasi berkuantor diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan negasi berkuantor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan negasi berkuantor dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian latihan negasi berkuantor. Pada akhir subbab, pembaca sanggup membedakan menuliskan hasil akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan negasi berkuantor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam latihan negasi berkuantor</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan hasil akhir, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan hasil akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan negasi berkuantor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan hasil akhir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan hasil akhir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan negasi berkuantor yang memuat menuliskan hasil akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menuliskan hasil akhir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan hasil akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan hasil akhir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan negasi berkuantor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan negasi berkuantor untuk dipakai pada bab berikutnya, "Kuantor dan bukti singkat". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 15: Latihan terstruktur negasi kalimat berkuantor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembentukan dan pemeriksaan negasi kalimat berkuantor, mulai dari satu kuantor hingga tiga kuantor. Fokusnya ialah menjaga cakupan kuantor, menegasikan predikat dengan tepat, dan membedakan kalimat asal dari negasinya. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Latihan negasi satu kuantor dengan predikat majemuk</h3></summary>
+<p><strong>Brief:</strong> Bagian ini menyajikan latihan untuk menegasikan kalimat yang memiliki satu kuantor dan predikat berupa gabungan beberapa syarat. Peserta berlatih mengubah kuantor sekaligus menurunkan negasi ke bagian dalam menggunakan hukum De Morgan, bukan sekadar menambahkan simbol negasi di depan seluruh kalimat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menulis negasi yang ekuivalen untuk sekurang-kurangnya empat dari lima kalimat satu kuantor dengan predikat majemuk.</p>
+<h4>Poin bahasan</h4><ul><li>Penentuan semesta pembicaraan dan variabel terikat.</li><li>Aturan $\neg(\forall x\,P(x))\equiv\exists x\,\neg P(x)$ dan $\neg(\exists x\,P(x))\equiv\forall x\,\neg P(x)$.</li><li>Negasi konjungsi dan disjungsi: $\neg(P\land Q)\equiv\neg P\lor\neg Q$ serta $\neg(P\lor Q)\equiv\neg P\land\neg Q$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Predikat majemuk ialah predikat yang dibentuk dari beberapa pernyataan, misalnya $P(x)\land Q(x)$. Semesta pembicaraan harus ditetapkan agar makna kuantor $\forall$ (untuk setiap) dan $\exists$ (ada) tidak berubah selama penalaran; aturan ini sejalan dengan pembahasan kuantor oleh Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis kuantor yang berlawanan, lalu negasikan predikat di dalam cakupannya dan sederhanakan dengan hukum De Morgan. Contohnya, $\neg\forall x(P(x)\land Q(x))\equiv\exists x(\neg P(x)\lor\neg Q(x))$; negasi tidak boleh hanya ditempatkan di depan tanpa mengubah struktur dalam.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada semesta bilangan bulat, “setiap bilangan genap habis dibagi 2 dan tidak negatif” dapat ditulis $\forall n(E(n)\to(D(n)\land N(n)))$; negasinya ialah $\exists n(E(n)\land(\neg D(n)\lor\neg N(n)))$. Latihan: tulis negasi $\exists x(A(x)\lor B(x))$, lalu nyatakan hasilnya dalam kata-kata; kriteria: kuantor, dua negasi, dan penghubung hasil harus tepat.</p>
+<h4>Batas Cakupan</h4><p>Latihan dibatasi pada satu kuantor dan predikat dengan negasi, konjungsi, disjungsi, atau implikasi; pembahasan kuantor bersarang dilanjutkan pada Subbab B dan C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman hukum De Morgan dan implikasi, sedangkan hasilnya menjadi dasar latihan kuantor campuran; lihat Rosen (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah mengganti $\forall$ dengan $\exists$ tetapi membiarkan predikat majemuk tetap positif, sehingga kalimat yang ditulis bukan negasi kalimat asal.</p>
+</details>
+<details>
+<summary><h3>B. Latihan negasi dua kuantor campuran (∀∃ dan ∃∀)</h3></summary>
+<p><strong>Brief:</strong> Bagian ini melatih negasi kalimat dengan dua kuantor berurutan dan membandingkan pola $\forall x\exists y$ dengan $\exists x\forall y$. Urutan kuantor dipertahankan ketika negasi dibentuk, tetapi setiap kuantor berubah menjadi kuantor pasangannya; perbedaan urutan tersebut menentukan makna kalimat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menegasikan kalimat berpola $\forall x\exists y$ dan $\exists x\forall y$ dengan mempertahankan urutan variabel serta menafsirkan hasilnya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor terluar dan kuantor berikutnya secara berurutan.</li><li>Makna “untuk setiap objek terdapat pasangan” dibandingkan dengan “terdapat satu objek yang memenuhi syarat untuk semua pasangan”.</li><li>Peran semesta dan ketergantungan variabel dalam penafsiran kalimat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kalimat $\forall x\exists y\,R(x,y)$ menyatakan bahwa untuk setiap $x$ ada $y$ yang memenuhi relasi, sedangkan $\exists x\forall y\,R(x,y)$ menuntut satu saksi $x$ yang berlaku untuk semua $y$. Negasi bertingkat diperoleh dengan menerapkan aturan kuantor dari luar ke dalam, sebagaimana dibahas Enderton (2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg\forall x\exists y\,R(x,y)\equiv\exists x\forall y\,\neg R(x,y)$ dan $\neg\exists x\forall y\,R(x,y)\equiv\forall x\exists y\,\neg R(x,y)$. Tandai cakupan setiap kuantor, tukar kuantornya satu per satu, lalu negasikan predikat paling dalam tanpa menukar urutan variabel.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap mahasiswa memiliki mata kuliah yang disukai” berbentuk $\forall x\exists y\,S(x,y)$; negasinya menyatakan “ada mahasiswa yang tidak menyukai mata kuliah apa pun”, yaitu $\exists x\forall y\,\neg S(x,y)$. Latihan: negasikan $\exists a\forall b\,L(a,b)$ dan jelaskan siapa yang harus memenuhi kondisi pada hasil negasi; penilaian memeriksa bentuk simbolik dan tafsirannya.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas dua kuantor dengan predikat biner dan tidak mengubah semesta atau urutan variabel; kuantor tiga tingkat dibahas pada Subbab C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah aturan negasi satu kuantor pada Subbab A, dan lanjutannya ialah penanganan predikat majemuk bersarang; rujuk Rosen (2019) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah mengira $\forall x\exists y\,R(x,y)$ sama maknanya dengan $\exists y\forall x\,R(x,y)$, padahal saksi $y$ pada bentuk pertama dapat bergantung pada $x$.</p>
+</details>
+<details>
+<summary><h3>C. Latihan negasi tiga kuantor dengan implikasi dan konjungsi</h3></summary>
+<p><strong>Brief:</strong> Bagian ini memperluas prosedur ke tiga kuantor dengan predikat yang memuat implikasi dan konjungsi. Latihan menuntut pembaca melacak cakupan kuantor dan tanda kurung agar negasi kuantor tidak tertukar dengan negasi terhadap keseluruhan syarat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menegasikan kalimat tiga kuantor yang memuat implikasi dan konjungsi, kemudian menghasilkan bentuk ekuivalen tanpa implikasi pada predikat terdalam.</p>
+<h4>Poin bahasan</h4><ul><li>Perubahan berurutan $\forall\leftrightarrow\exists$ pada setiap tingkat.</li><li>Kesetaraan $\neg(P\to Q)\equiv P\land\neg Q$.</li><li>Penurunan negasi melewati konjungsi dengan hukum De Morgan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam bentuk $\forall x\exists y\forall z\,F(x,y,z)$, setiap kuantor mengikat variabel sesuai cakupannya; tanda kurung membantu memperlihatkan struktur tersebut. Implikasi $P\to Q$ hanya salah ketika $P$ benar dan $Q$ salah, sehingga negasinya menjadi $P\land\neg Q$; Velleman (2019) membahas pentingnya mengurai bentuk logis sebelum menyusun pembuktian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menegasikan $\forall x\exists y\forall z\,[(P(x,y)\land Q(y))\to R(x,z)]$, tukar kuantor berurutan menjadi $\exists x\forall y\exists z$, lalu negasikan predikat: $\neg[(P\land Q)\to R]\equiv(P\land Q)\land\neg R$. Hasil lengkapnya ialah $\exists x\forall y\exists z\,[(P(x,y)\land Q(y))\land\neg R(x,z)]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tersebut dapat dibaca sebagai negasi klaim bahwa setiap $x$ memiliki $y$ yang membuat implikasi berlaku untuk semua $z$: ada $x$ sehingga untuk setiap $y$ ada $z$ yang membuat anteseden benar dan konsekuen salah. Latihan: negasikan $\exists u\forall v\exists w\,[(A(u,v)\land B(v,w))\to C(u,w)]$; kriteria: tiga kuantor berubah, urutannya tetap, dan implikasi dihilangkan dengan benar.</p>
+<h4>Batas Cakupan</h4><p>Latihan dibatasi pada tiga kuantor dan predikat yang dibangun dari implikasi serta konjungsi; pembuktian validitas argumen dengan aturan inferensi tidak menjadi sasaran bagian ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah negasi kuantor campuran pada Subbab B, sedangkan pemeriksaan langkah dan penyederhanaan dibahas pada Subbab D; rujuk Enderton (2001) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah memakai $\neg(P\to Q)\equiv\neg P\to\neg Q$, karena kesetaraan yang benar adalah $P\land\neg Q$.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan langkah demi langkah dan penyederhanaan hasil</h3></summary>
+<p><strong>Brief:</strong> Bagian ini memberi pola kerja untuk menulis negasi secara teratur, memeriksa setiap transformasi, dan menyederhanakan hasil tanpa mengubah makna. Pembaca diminta mencatat aturan yang digunakan pada setiap langkah agar kesalahan cakupan dan kesalahan aljabar logika mudah ditemukan.</p>
+<h4>Tujuan</h4><p>Peserta dapat menunjukkan sekurang-kurangnya tiga langkah transformasi yang sah untuk menegasikan kalimat berkuantor dan menjelaskan kesetaraan setiap pasangan baris.</p>
+<h4>Poin bahasan</h4><ul><li>Menyalin kalimat asal dengan tanda kurung yang memperjelas cakupan.</li><li>Mengubah kuantor satu per satu dan menerapkan negasi pada predikat paling dalam.</li><li>Menggunakan hukum De Morgan serta kesetaraan implikasi untuk memperoleh bentuk yang lebih sederhana.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dua rumus disebut ekuivalen jika mempunyai nilai kebenaran yang sama pada setiap penafsiran yang relevan. Simbol $\equiv$ menyatakan ekuivalensi logis, sedangkan tanda $\neg$ menyatakan negasi; setiap penyederhanaan harus mempertahankan ekuivalensi ini, sebagaimana ditekankan Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan berurutan: beri tanda kurung, tukar kuantor dari luar ke dalam, pindahkan negasi hingga predikat, lalu sederhanakan operator logika. Sebagai contoh, $\neg\forall x\exists y(A(x)\to B(y))\equiv\exists x\forall y\,\neg(A(x)\to B(y))\equiv\exists x\forall y(A(x)\land\neg B(y))$; baris kedua memakai aturan negasi implikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “setiap pelanggan memperoleh nomor antrean yang valid” dapat dimodelkan $\forall x\exists y(C(x)\to V(y))$ jika $C$ menyatakan pelanggan dan $V$ nomor valid; negasinya harus mengikuti model dan semesta yang telah ditetapkan, bukan intuisi bahasa saja. Latihan: tulis dua baris transformasi untuk $\neg\exists x\forall y(P(x)\land(Q(y)\to R(x,y)))$ dan cantumkan aturan di samping tiap baris; kriteria: setiap perubahan beralasan.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan berfokus pada kesetaraan logis untuk negasi, bukan pada pembuktian formal dalam sistem deduksi atau penerapan aturan inferensi.</p>
+<h4>Keterkaitan</h4><p>Bagian ini merangkum teknik Subbab A–C dan menyiapkan pemeriksaan mandiri pada Subbab E; pembaca dapat membandingkan notasi dengan Rosen (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering luput ialah menyederhanakan satu bagian dengan benar tetapi menghilangkan tanda kurung sehingga negasi tampak mencakup predikat yang berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi mandiri kesetaraan kalimat asal dan negasinya</h3></summary>
+<p><strong>Brief:</strong> Evaluasi ini menguji apakah peserta dapat membedakan kalimat asal, negasinya, dan bentuk yang hanya tampak serupa. Pemeriksaan dilakukan melalui transformasi simbolik dan pembacaan makna; hasil negasi yang tepat harus bertentangan dengan kalimat asal, bukan sekadar berbeda susunan katanya.</p>
+<h4>Tujuan</h4><p>Peserta dapat menyelesaikan minimal empat dari lima butir evaluasi dengan negasi yang ekuivalen dan memberi alasan singkat untuk satu transformasi.</p>
+<h4>Poin bahasan</h4><ul><li>Pemeriksaan perubahan setiap kuantor dan cakupannya.</li><li>Pencocokan bentuk simbolik dengan parafrasa bahasa Indonesia.</li><li>Pengujian kesalahan dengan contoh penafsiran atau nilai kebenaran sederhana.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi $\neg S$ benar tepat ketika kalimat asal $S$ salah; karena itu $S$ dan $\neg S$ tidak mungkin sama-sama benar dalam penafsiran yang sama. Kesetaraan bentuk hasil dapat diperiksa dengan aturan kuantor dan hukum ekuivalensi proposisional, sesuai pengantar logika predikat Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap butir, tulis kalimat asal, bentuk negasi tanpa penyederhanaan, bentuk yang disederhanakan, lalu parafrasa. Verifikasi contoh: negasi dari $\forall x(P(x)\to Q(x))$ ialah $\exists x(P(x)\land\neg Q(x))$; seorang saksi harus memenuhi $P$ tetapi gagal memenuhi $Q$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan: kalimat “semua perangkat berfungsi atau sedang diperbaiki” berbentuk $\forall d(F(d)\lor R(d))$; negasinya $\exists d(\neg F(d)\land\neg R(d))$, yakni ada perangkat yang tidak berfungsi dan tidak sedang diperbaiki. Latihan evaluasi: negasikan $\forall x\exists y\,(M(x,y)\land N(y))$, lalu pilih pernyataan yang ekuivalen dari tiga opsi yang memvariasikan kuantor atau penghubung; skor penuh mensyaratkan bentuk simbolik dan tafsiran yang benar.</p>
+<h4>Batas Cakupan</h4><p>Evaluasi hanya memeriksa negasi dan ekuivalensi kalimat berkuantor, bukan kebenaran faktual predikat pada dunia nyata atau penyusunan pembuktian teorema.</p>
+<h4>Keterkaitan</h4><p>Evaluasi menggunakan seluruh prasyarat pada Subbab A–D dan dapat menjadi dasar untuk mempelajari validitas argumen berkuantor; rujukan pengayaan ialah Velleman (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan negasi “tidak semua” dengan “tidak ada”; yang pertama menyatakan ada pengecualian, sedangkan yang kedua menyatakan semua objek gagal memenuhi predikat.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Kuantor dan bukti singkat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui contoh saksi untuk eksistensial; Penyangkal untuk universal; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuantor dan bukti singkat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh saksi untuk eksistensial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh saksi untuk eksistensial secara tepat dalam rangkaian kuantor dan bukti singkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh saksi untuk eksistensial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh saksi untuk eksistensial dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh saksi untuk eksistensial, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh saksi untuk eksistensial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor dan bukti singkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh saksi untuk eksistensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh saksi untuk eksistensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dan bukti singkat yang memuat contoh saksi untuk eksistensial: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada contoh saksi untuk eksistensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh saksi untuk eksistensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh saksi untuk eksistensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dan bukti singkat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penyangkal untuk universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh saksi untuk eksistensial meletakkan bekal bagi seluruh rangkaian kuantor dan bukti singkat. Ke depan, hasilnya diteruskan ke "Penyangkal untuk universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penyangkal untuk universal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyangkal untuk universal secara tepat dalam rangkaian kuantor dan bukti singkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyangkal untuk universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penyangkal untuk universal dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyangkal untuk universal sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — penyangkal untuk universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dan bukti singkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyangkal untuk universal diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyangkal untuk universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyangkal untuk universal dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada penyangkal untuk universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyangkal untuk universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyangkal untuk universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dan bukti singkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh saksi untuk eksistensial") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh saksi untuk eksistensial" sebagai bekal masuk; tanpa bekal itu, penyangkal untuk universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyangkal untuk universal sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kuantor dan bukti singkat. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuantor dan bukti singkat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dan bukti singkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor dan bukti singkat. Ruang subbab sebelumnya ("Penyangkal untuk universal") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyangkal untuk universal" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuantor dan bukti singkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kuantor dan bukti singkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuantor dan bukti singkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuantor dan bukti singkat yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dan bukti singkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menegasikan dari luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menegasikan dari luar secara tepat dalam rangkaian kuantor dan bukti singkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menegasikan dari luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menegasikan dari luar dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menegasikan dari luar dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — latihan menegasikan dari luar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuantor dan bukti singkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menegasikan dari luar bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menegasikan dari luar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor dan bukti singkat diambil kasus yang memuat latihan menegasikan dari luar, lalu latihan menegasikan dari luar dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menegasikan dari luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menegasikan dari luar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuantor dan bukti singkat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menegasikan dari luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor dan bukti singkat dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menegasikan dari luar, kekeliruan khas pembaca adalah tertukar antara latihan menegasikan dari luar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian kuantor dan bukti singkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan kuantor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam kuantor dan bukti singkat</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (memeriksa urutan kuantor) diurai lebih dulu, sebab kekeliruan pada kuantor dan bukti singkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuantor dan bukti singkat diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuantor dan bukti singkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menegasikan dari luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menegasikan dari luar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuantor dan bukti singkat untuk dipakai pada bab berikutnya, "Soal cerita kuantor bersarang". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kuantor dan bukti singkat dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa urutan kuantor, kekeliruan khas pembaca adalah tertukar antara memeriksa urutan kuantor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h2>Bab 16: Kuantor bersarang dalam pembuktian singkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penyusunan bukti dan penyangkal untuk pernyataan dengan dua kuantor, terutama pada domain bilangan bulat. Fokusnya adalah urutan kuantor, pemilihan saksi atau penyangkal, dan keabsahan alasan untuk semua anggota domain; pembahasan tidak mencakup teknik pembuktian lanjutan seperti induksi atau analisis real.</p>
+<p>Landasan tentang kuantor dan negasi dapat dilihat pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; rujukan penulis dan tahun untuk setiap subbab dicantumkan pada bagian terkait.</p>
+<details>
+<summary><h3>A. Teknik memilih saksi y = f(x) untuk membuktikan ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Untuk membuktikan $\forall x\in D\,\exists y\in E\,P(x,y)$, ambil sembarang $x$ dari domain $D$, lalu tentukan nilai $y$ yang boleh bergantung pada $x$. Salah satu cara teratur ialah merancang fungsi saksi $f:D\to E$ dan menunjukkan bahwa $P(x,f(x))$ benar untuk setiap $x\in D$. Fungsi saksi bukan syarat mutlak; ia merupakan cara ringkas untuk menyatakan pilihan saksi yang berlaku seragam. Misalnya, pada bilangan bulat, untuk setiap $x$ terdapat $y$ sehingga $y>x$, dengan pilihan $f(x)=x+1$. Argumen harus memastikan pilihan itu anggota domain $E$ dan memenuhi predikat, bukan sekadar menunjukkan bahwa pilihan tersebut bekerja untuk beberapa nilai.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan satu pernyataan $\forall x\in D\,\exists y\in E\,P(x,y)$ dengan menetapkan saksi yang dinyatakan sebagai fungsi dari $x$.</p>
+<h4>Poin bahasan</h4><ul><li>Mulai dengan mengambil $x$ sembarang, bukan memilih satu nilai khusus.</li><li>Rancang $f(x)$ berdasarkan syarat pada predikat dan periksa bahwa $f(x)\in E$.</li><li>Substitusikan $y=f(x)$, lalu buktikan $P(x,f(x))$ untuk setiap $x$ dalam domain.</li><li>Bedakan saksi yang bergantung pada $x$ dari satu nilai tetap yang harus memenuhi semua kasus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\forall x\in D\,\exists y\in E\,P(x,y)$ berarti bahwa untuk setiap $x$ terdapat setidaknya satu $y$ yang memenuhi $P(x,y)$. Fungsi saksi $f:D\to E$ membuktikannya jika $\forall x\in D\,P(x,f(x))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkahnya: ambil $x\in D$ secara sembarang, tetapkan $y=f(x)$, verifikasi $y\in E$, kemudian turunkan $P(x,f(x))$ dari definisi atau sifat yang diketahui. Akhiri dengan menyatakan bahwa karena $x$ sembarang, kuantor universal terbukti; pola pembuktian kuantor ini dibahas oleh Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: buktikan $\forall x\in\mathbb Z\,\exists y\in\mathbb Z\,(y>x)$ dengan mengambil $y=x+1$; karena $1>0$, diperoleh $x+1>x$, dan $x+1$ tetap bilangan bulat. Latihan: buktikan $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=2n+1)$ dengan menyebutkan saksi, memeriksa domainnya, dan menuliskan alasan dalam paling banyak empat baris.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas keberadaan saksi melalui konstruksi eksplisit, bukan pembuktian bahwa saksi tersebut unik atau penentuan semua fungsi saksi; lihat pembahasan fungsi dan relasi pada bab terkait.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah makna kuantor universal dan eksistensial, sedangkan keterampilan memilih saksi menjadi dasar untuk membandingkan urutan kuantor pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menggunakan satu nilai $y$ untuk semua $x$ tanpa membuktikan bahwa predikat tetap benar.</p>
+</details>
+<details>
+<summary><h3>B. Teknik mencari penyangkal x₀ untuk menggugurkan ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Negasi dari $\forall x\in D\,\exists y\in E\,P(x,y)$ adalah $\exists x\in D\,\forall y\in E\,\neg P(x,y)$. Oleh sebab itu, untuk menggugurkan pernyataan tersebut, cukup temukan satu $x_0$ dalam domain yang membuat predikat gagal untuk setiap pilihan $y$ yang diizinkan. Nilai $x_0$ disebut penyangkal; menemukan satu kegagalan pada satu pasangan $(x_0,y)$ saja belum cukup, sebab kuantor eksistensial pada $y$ mengharuskan pemeriksaan terhadap semua kemungkinan $y$. Strategi yang efisien ialah menerjemahkan syarat $P(x_0,y)$, kemudian menunjukkan bahwa syarat itu mustahil dipenuhi oleh anggota domain $E$. Rosen (2019) dan Enderton (2001) menekankan pentingnya menukar kuantor dengan benar ketika menegasikan kalimat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan pernyataan berkuantor dan memberikan satu penyangkal yang disertai alasan berlaku untuk setiap pilihan saksi.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan negasi dengan mengubah $\forall$ menjadi $\exists$ dan $\exists$ menjadi $\forall$.</li><li>Pertahankan domain setiap variabel saat menegasikan kalimat.</li><li>Pilih $x_0$ yang membuat syarat $P(x_0,y)$ mustahil dipenuhi oleh semua $y\in E$.</li><li>Bedakan bukti penyangkal universal terhadap $y$ dari contoh kegagalan untuk satu nilai $y$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists x_0\in D\,\forall y\in E\,\neg P(x_0,y)$ menyatakan bahwa terdapat satu nilai $x_0$ yang menggagalkan predikat untuk setiap $y$ dalam domainnya. Nilai itu menyangkal klaim $\forall x\in D\,\exists y\in E\,P(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan kesetaraan $\neg(\forall x\in D\,\exists y\in E\,P(x,y))\equiv\exists x\in D\,\forall y\in E\,\neg P(x,y)$. Pilih $x_0$, pastikan $x_0\in D$, lalu buktikan $\neg P(x_0,y)$ dengan mengambil $y\in E$ sembarang dan menurunkan kontradiksi atau ketaksamaan yang mustahil; pola negasi ini dijelaskan oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: klaim $\forall x\in\mathbb Z\,\exists y\in\mathbb Z\,(x=2y+1)$ salah; ambil $x_0=0$. Untuk setiap $y\in\mathbb Z$, bilangan $2y+1$ ganjil sehingga tidak sama dengan $0$. Latihan: sangkal $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=2k)$ menggunakan satu bilangan bulat dan jelaskan mengapa semua nilai $k$ gagal.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya adalah penyangkal dalam domain yang dinyatakan, bukan pencarian algoritmis penyangkal untuk predikat umum; metode pencarian otomatis memerlukan materi logika komputasi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai hukum negasi kuantor sebagai prasyarat dan menjadi pasangan pembuktian bagi Subbab A; rujukan logika predikatnya ialah Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyebut $x_0$ sebagai penyangkal setelah hanya memeriksa satu nilai $y$, padahal harus dibuktikan bahwa setiap $y$ gagal.</p>
+</details>
+<details>
+<summary><h3>C. Membuktikan ∃y∀x P(x,y) dengan konstruksi satu nilai tetap</h3></summary>
+<p><strong>Brief:</strong> Pernyataan $\exists y\in E\,\forall x\in D\,P(x,y)$ menuntut satu nilai $y$ yang sama untuk seluruh nilai $x$ dalam domain. Urutan penalarannya adalah memilih dan menyatakan $y_0$ terlebih dahulu, lalu membuktikan bahwa untuk setiap $x\in D$, predikat $P(x,y_0)$ benar. Berbeda dari $\forall x\exists y\,P(x,y)$, saksi di sini tidak boleh berubah mengikuti $x$. Contoh sederhana ialah $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(y\geq 0)$: saksi $y_0=0$ memenuhi ketaksamaan tersebut tanpa bergantung pada $x$. Penjelasan harus tetap memeriksa seluruh domain $x$, meskipun $y_0$ sudah ditemukan. Velleman (2019) membahas disiplin dalam menyatakan objek yang dipilih sebelum memulai pembuktian universal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan pernyataan $\exists y\in E\,\forall x\in D\,P(x,y)$ dengan satu saksi tetap dan alasan universal yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan kandidat $y_0$ dari syarat yang harus dipenuhi untuk semua $x$.</li><li>Periksa bahwa $y_0$ berada dalam domain $E$.</li><li>Ambil $x\in D$ secara sembarang dan buktikan $P(x,y_0)$ tanpa mengubah saksi.</li><li>Nyatakan secara eksplisit bahwa pilihan $y_0$ tidak bergantung pada $x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kalimat $\exists y\in E\,\forall x\in D\,P(x,y)$ benar jika terdapat satu $y_0\in E$ sehingga $P(x,y_0)$ berlaku untuk setiap $x\in D$. Saksi tetap tersebut dipilih sebelum kuantor universal atas $x$ dibuktikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis “ambil $y_0=\dots$”; verifikasi $y_0\in E$, kemudian ambil $x\in D$ sembarang dan buktikan $P(x,y_0)$. Tutup dengan menyimpulkan $\forall x\in D\,P(x,y_0)$ dan karena itu $\exists y\in E\,\forall x\in D\,P(x,y)$; urutan pembuktian ini sejalan dengan Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk membuktikan $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(y\geq 0)$, pilih $y_0=0$; untuk setiap bilangan bulat $x$, berlaku $0\geq0$. Latihan: buktikan $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(c^2\geq n)$ atau nyatakan bahwa klaim itu salah; berikan bukti atau penyangkal yang tepat, bukan hanya daftar nilai.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menguji keberadaan satu saksi seragam, bukan mencari saksi optimal atau membahas batas atas pada struktur bilangan selain yang disebutkan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembuktian eksistensial dan universal secara terpisah; perbedaan ketergantungan saksi menghubungkannya dengan Subbab A (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan utamanya ialah memilih $y$ baru setelah mengetahui $x$, sehingga yang dibuktikan justru bentuk $\forall x\exists y\,P(x,y)$.</p>
+</details>
+<details>
+<summary><h3>D. Menggugurkan ∃y∀x P(x,y) dengan membuktikan ∀y∃x ¬P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Negasi dari $\exists y\in E\,\forall x\in D\,P(x,y)$ ialah $\forall y\in E\,\exists x\in D\,\neg P(x,y)$. Artinya, untuk menggugurkan klaim tentang satu saksi tetap, harus ditunjukkan bahwa setiap kandidat $y$ dapat dikalahkan oleh setidaknya satu pilihan $x$. Nilai $x$ yang menggagalkan predikat boleh bergantung pada $y$; bentuk ketergantungan ini berbeda dari penyangkal pada Subbab B. Agar bukti tidak hanya mengandalkan intuisi, ambil $y$ sembarang dan konstruksikan $x=x(y)$, kemudian tunjukkan bahwa $P(x,y)$ salah. Sebagai contoh, klaim $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(x\leq y)$ salah: untuk setiap $y$, pilih $x=y+1$ sehingga $x\leq y$ gagal. Rosen (2019) dan Huth &amp; Ryan (2004) menguraikan negasi kuantor dan peran urutan kuantor dalam logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menggugurkan klaim eksistensi saksi tetap dengan membuktikan bahwa setiap kandidat $y$ memiliki suatu penyangkal $x$.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan negasi lengkap dengan urutan $\forall y\exists x$.</li><li>Mulai dari $y\in E$ yang sembarang, bukan dari satu kandidat khusus.</li><li>Konstruksikan $x$ yang mungkin bergantung pada $y$ dan pastikan $x\in D$.</li><li>Tunjukkan secara langsung bahwa $\neg P(x,y)$ benar untuk pilihan tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\forall y\in E\,\exists x\in D\,\neg P(x,y)$ menyatakan bahwa tidak ada satu pun kandidat $y$ yang berhasil memenuhi $P(x,y)$ untuk seluruh $x$. Penyangkal $x$ boleh ditulis sebagai fungsi $x=g(y)$ selama nilai itu berada dalam domain $D$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg(\exists y\in E\,\forall x\in D\,P(x,y))\equiv\forall y\in E\,\exists x\in D\,\neg P(x,y)$. Ambil $y\in E$ sembarang, tetapkan $x=g(y)$, verifikasi $x\in D$, lalu buktikan $\neg P(g(y),y)$; Enderton (2001) menjadi rujukan untuk cakupan logis negasi ini.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk setiap $y\in\mathbb Z$, pilih $x=y+1$; maka $x\in\mathbb Z$ dan $x>y$, sehingga $\neg(x\leq y)$. Dengan demikian tidak ada bilangan bulat $y$ yang menjadi batas atas bagi semua bilangan bulat. Latihan: gugurkan $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$ dengan membangun nilai $n$ dari kandidat $c$ dan menuliskan seluruh kuantornya.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada predikat dan domain yang dapat diperiksa secara langsung, tanpa membahas metode formal untuk semua teori atau struktur matematika.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merupakan pasangan negasi bagi Subbab C dan menerapkan aturan negasi kuantor yang menjadi pokok logika predikat (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memilih satu nilai $x$ yang sama untuk semua $y$ tanpa alasan, padahal negasi hanya menuntut suatu $x$ untuk setiap $y$.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menyusun skema bukti dan penyangkal bilangan bulat</h3></summary>
+<p><strong>Brief:</strong> Latihan ini menyatukan empat pola dasar: membuktikan $\forall x\exists y$, menyangkalnya, membuktikan $\exists y\forall x$, dan menyangkalnya. Bilangan bulat dipilih agar pemeriksaan domain dan sifat ganjil-genap dapat dinyatakan secara eksplisit. Sebelum menghitung, tuliskan bentuk kuantor dan negasinya; setelah itu tentukan siapa yang memilih nilai terlebih dahulu dan siapa yang boleh bergantung pada pilihan sebelumnya. Contoh pembuktian: $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=n+2)$, dengan saksi $m=n+2$. Contoh penyangkalan: $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$ digugurkan dengan memilih $n=c+1$ untuk setiap kandidat $c$. Pola pembuktian dengan saksi dan negasi kuantor dijelaskan dalam Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyusun empat skema bukti atau penyangkal pada bilangan bulat dengan kuantor, domain, dan ketergantungan variabel yang benar.</p>
+<h4>Poin bahasan</h4><ul><li>Kenali kuantor terluar sebagai petunjuk tentang langkah pertama.</li><li>Untuk bukti eksistensial, sebutkan saksi dan buktikan bahwa ia berada di domain yang ditentukan.</li><li>Untuk penyangkalan, tuliskan negasi sebelum memilih nilai penyangkal.</li><li>Gunakan definisi bilangan genap $n=2k$ dan ganjil $n=2k+1$ hanya dengan kuantor serta domain yang tepat.</li><li>Periksa bahwa semua langkah berlaku untuk bilangan bulat, bukan hanya bilangan positif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam latihan, $\mathbb Z$ menyatakan himpunan bilangan bulat dan $P(x,y)$ adalah predikat yang nilainya benar atau salah setelah variabel diisi. Skema bukti adalah urutan tindakan yang mengikuti kuantor, sedangkan penyangkal harus memenuhi domain dan pola kuantor negasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap soal, tulis (1) pernyataan beserta domain, (2) bentuk negasi, (3) pilihan saksi atau penyangkal, dan (4) verifikasi predikat dalam satu argumen umum. Misalnya, untuk $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m>n)$ gunakan $m=n+1$; untuk negasi klaim itu, diperlukan satu $n_0$ yang tidak memiliki bilangan bulat lebih besar, bukan sekadar satu pasangan gagal; Rosen (2019) membahas latihan kuantor sejenis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: buktikan $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=n+2)$ dengan mengambil $n$ sembarang dan menetapkan $m=n+2$. Latihan terukur: (i) buktikan $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=k+1)$; (ii) sangkal $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=2k)$; (iii) putuskan dan buktikan atau sangkal $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$. Untuk setiap butir, tulis negasi formal dan berikan alasan yang tidak lebih dari enam kalimat.</p>
+<h4>Batas Cakupan</h4><p>Latihan hanya menggunakan sifat dasar bilangan bulat dan tidak meminta pembuktian teorema keterbagian yang lebih lanjut; materi tersebut dapat dipelajari pada bab teori bilangan.</p>
+<h4>Keterkaitan</h4><p>Latihan ini mensyaratkan teknik Subbab A–D dan menyiapkan penyusunan bukti formal yang lebih panjang sebagaimana dibahas oleh Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyimpulkan suatu klaim universal salah hanya karena satu pilihan saksi gagal, tanpa memastikan bahwa semua saksi gagal pada penyangkal yang dipilih.</p>
+</details>
+<details>
+<summary><h3>F. Pemisahan tegas antara batas contoh numerik dan bukti umum</h3></summary>
+<p><strong>Brief:</strong> Memeriksa beberapa nilai dapat membantu menemukan pola, menyusun dugaan, atau mendeteksi kesalahan hitung, tetapi tidak dengan sendirinya membuktikan pernyataan untuk semua bilangan bulat. Untuk membuktikan kuantor universal, argumen harus dimulai dari anggota domain sembarang dan menggunakan alasan yang berlaku tanpa bergantung pada nilai tertentu. Sebaliknya, satu contoh yang memenuhi predikat dapat membuktikan klaim eksistensial, tetapi satu contoh yang gagal tidak menggugurkan klaim eksistensial; untuk itu diperlukan penyangkal yang menyingkirkan semua kandidat saksi sesuai bentuk negasinya. Sebagai pembeda, nilai $n=0,1,2$ yang memenuhi sebuah pola tidak membuktikan pola tersebut untuk semua $n$, sedangkan untuk menyangkal $\forall n\,P(n)$ cukup satu $n_0$ yang membuat $P(n_0)$ salah. Penalaran contoh, kontra-contoh, dan pembuktian umum dibahas dalam Velleman (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengklasifikasikan contoh numerik sebagai ilustrasi, bukti eksistensial, atau penyangkal universal, serta menjelaskan kapan generalisasi membutuhkan bukti umum.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan memeriksa kasus tertentu dari mengambil variabel sembarang dalam bukti.</li><li>Gunakan contoh untuk menguji dugaan, bukan untuk menyimpulkan kuantor universal.</li><li>Satu contoh yang memenuhi predikat cukup untuk klaim eksistensial apabila domainnya benar.</li><li>Satu kontra-contoh menggugurkan klaim universal, tetapi tidak selalu menggugurkan klaim eksistensial.</li><li>Tautkan jenis bukti yang diperlukan dengan bentuk kuantor dan negasinya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Contoh numerik adalah evaluasi predikat pada nilai tertentu, seperti $P(0)$ atau $P(1)$. Bukti umum bagi $\forall n\in\mathbb Z\,P(n)$ harus membuktikan $P(n)$ untuk $n$ sembarang, sedangkan kontra-contoh universal cukup berupa $n_0\in\mathbb Z$ dengan $\neg P(n_0)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu bentuk klaim: $\forall n\,P(n)$ memerlukan bukti umum dan dapat digugurkan oleh satu kontra-contoh; $\exists n\,P(n)$ dapat dibuktikan dengan satu saksi, tetapi negasinya memerlukan $\forall n\,\neg P(n)$. Catat fungsi setiap contoh sebelum menjadikannya alasan, sesuai pembedaan metode pembuktian yang dibahas Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pemeriksaan $n=0,1,2$ tidak membuktikan $\forall n\in\mathbb Z\,(n^2\geq0)$; bukti umumnya menyatakan bahwa kuadrat setiap bilangan bulat tidak negatif. Latihan: klasifikasikan pemeriksaan $n=1$ untuk klaim $\exists n\in\mathbb Z\,(n^2=1)$, lalu jelaskan apakah nilai yang sama dapat membuktikan $\forall n\in\mathbb Z\,(n^2=1)$; jawab dengan membedakan fungsi contoh dan kebutuhan bukti umum.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada peran logis contoh dan kontra-contoh, bukan teknik pembuktian umum seperti induksi matematika atau analisis batas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman kuantor dan negasi pada Subbab A–E, sedangkan sikap membedakan ilustrasi dari justifikasi menjadi bekal membaca bukti formal (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan khasnya ialah menganggap banyak contoh numerik sebagai bukti universal tanpa menunjukkan alasan yang mencakup seluruh domain.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Soal cerita kuantor bersarang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui membaca pernyataan; Memilih urutan; Menilai kebenaran; Menuliskan alasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita kuantor bersarang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca pernyataan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca pernyataan secara tepat dalam rangkaian soal cerita kuantor bersarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca pernyataan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca pernyataan dalam soal cerita kuantor bersarang</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca pernyataan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — membaca pernyataan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kuantor bersarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca pernyataan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca pernyataan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kuantor bersarang yang memuat membaca pernyataan: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada membaca pernyataan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca pernyataan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca pernyataan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kuantor bersarang. Ruang subbab berikutnya ("Memilih urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca pernyataan meletakkan bekal bagi seluruh rangkaian soal cerita kuantor bersarang. Ke depan, hasilnya diteruskan ke "Memilih urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca pernyataan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih urutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih urutan secara tepat dalam rangkaian soal cerita kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih urutan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih urutan dalam soal cerita kuantor bersarang</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih urutan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memilih urutan) diurai lebih dulu, sebab kekeliruan pada soal cerita kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih urutan diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih urutan dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memilih urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kuantor bersarang. Ruang subbab sebelumnya ("Membaca pernyataan") dan subbab berikutnya ("Menilai kebenaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca pernyataan" sebagai bekal masuk; tanpa bekal itu, memilih urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai kebenaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih urutan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai kebenaran secara tepat dalam rangkaian soal cerita kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai kebenaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai kebenaran dalam soal cerita kuantor bersarang</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai kebenaran, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — menilai kebenaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kuantor bersarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai kebenaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai kebenaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kuantor bersarang yang memuat menilai kebenaran: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menilai kebenaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai kebenaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai kebenaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kuantor bersarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih urutan") dan subbab berikutnya ("Menuliskan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih urutan" sebagai bekal masuk; tanpa bekal itu, menilai kebenaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menuliskan alasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan secara tepat dalam rangkaian soal cerita kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan alasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan dalam soal cerita kuantor bersarang</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan alasan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menuliskan alasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita kuantor bersarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan alasan bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan alasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita kuantor bersarang diambil kasus yang memuat menuliskan alasan, lalu menuliskan alasan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan alasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan alasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kuantor bersarang. Ruang subbab sebelumnya ("Menilai kebenaran") dan subbab berikutnya ("Memeriksa urutan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai kebenaran" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita kuantor bersarang dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa urutan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuantor secara tepat dalam rangkaian soal cerita kuantor bersarang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuantor dalam soal cerita kuantor bersarang</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa urutan kuantor) diurai lebih dulu, sebab kekeliruan pada soal cerita kuantor bersarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan kuantor bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita kuantor bersarang diambil kasus yang memuat memeriksa urutan kuantor, lalu memeriksa urutan kuantor dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kuantor bersarang. Ruang subbab sebelumnya ("Menuliskan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan alasan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuantor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita kuantor bersarang untuk dipakai pada bab berikutnya, "Kajian kasus jadwal kelas". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita kuantor bersarang dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penerjemahan narasi menjadi pernyataan berkuantor bersarang, pengujian klaim pada struktur terbatas, serta dampak perubahan domain. Pembahasan dibatasi pada logika predikat dasar dan tidak mencakup pembuktian formal tingkat lanjut; landasan notasi dan penalaran dirujuk pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengidentifikasi entitas, domain, dan relasi dari teks narasi</h3></summary>
+<p><strong>Brief:</strong> Narasi soal cerita memuat objek, kelompok objek, dan hubungan yang dapat diterjemahkan menjadi predikat. Sebelum menyusun kuantor, pembaca perlu menetapkan domain setiap variabel dan memastikan bahwa relasi yang dipakai sesuai dengan makna kalimat, bukan sekadar kemiripan kata. Proses ini menahan kekeliruan umum, seperti menganggap “membantu” selalu berarti hubungan timbal balik atau mencampurkan orang dengan organisasi dalam satu domain tanpa aturan yang jelas. Langkah penguraian makna ini sejalan dengan pengenalan bahasa formal dan interpretasi predikat dalam Rosen (2019) serta Enderton (2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi sedikitnya dua jenis entitas, menentukan domain variabelnya, dan menuliskan satu relasi yang tepat dari sebuah narasi pendek.</p>
+<h4>Poin bahasan</h4><ul><li>Tandai kata benda yang merujuk pada entitas, misalnya siswa, guru, buku, atau kelompok.</li><li>Tentukan apakah variabel mengambil nilai dari satu domain umum atau dari domain berbeda, seperti $x \in S$ untuk siswa dan $y \in G$ untuk guru.</li><li>Ubah hubungan naratif menjadi predikat dengan urutan argumen yang tetap, misalnya $M(x,y)$ berarti “siswa $x$ dibimbing oleh guru $y$”.</li><li>Bedakan informasi yang dinyatakan eksplisit dari asumsi tambahan; jangan menyimpulkan bahwa setiap entitas memiliki pasangan hanya karena cerita menyebut beberapa pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain adalah himpunan objek yang boleh menjadi nilai suatu variabel. Predikat $M(x,y)$ menyatakan relasi antara objek pada posisi pertama dan kedua; definisi urutan argumen harus dicatat agar $M(x,y)$ tidak tertukar dengan $M(y,x)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi entitas, beri simbol untuk setiap jenis entitas, lalu nyatakan arti predikat dalam satu kalimat lengkap. Contoh bentuknya ialah $x \in S$, $y \in G$, dan $M(x,y)$; domain yang berbeda dapat ditulis sebagai kuantor terbatas, seperti $\forall x \in S$ atau $\exists y \in G$.</p>
+<h4>Contoh &amp; latihan</h4><p>Narasi: “Setiap siswa yang meminjam buku mencatat nomor buku tersebut.” Tetapkan $S$ sebagai himpunan siswa, $B$ sebagai himpunan buku, $P(x)$ berarti “$x$ meminjam sekurang-kurangnya satu buku”, dan $C(x,b)$ berarti “$x$ mencatat nomor buku $b$”. Latihan: dari narasi “Ada siswa yang meminjam buku dari perpustakaan”, tulis domain untuk siswa dan buku serta definisikan relasi pinjam dengan dua argumen yang urutannya dijelaskan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menetapkan kosakata formal dari narasi dan belum menilai kebenaran pernyataan hasil penerjemahan; pembahasan kuantor bertingkat menjadi fokus Subbab B.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman himpunan dan predikat; hasil identifikasi domain digunakan untuk menyusun kuantor pada Subbab B, sesuai pengantar logika predikat Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menukar urutan argumen relasi tanpa mengubah definisi, sehingga “siswa membimbing guru” terbaca sebagai “guru membimbing siswa”.</p>
+</details>
+<details>
+<summary><h3>B. Menentukan urutan kuantor yang tepat sesuai maksud cerita</h3></summary>
+<p><strong>Brief:</strong> Urutan kuantor bersarang menyatakan siapa atau apa yang dipilih lebih dahulu dan apakah objek berikutnya boleh bergantung pada pilihan sebelumnya. Perbedaan urutan dapat mengubah klaim secara nyata, khususnya pada pasangan kuantor universal dan eksistensial. Karena itu, kalimat seperti “setiap siswa memiliki seorang pembimbing” tidak boleh diterjemahkan hanya dengan menyalin kata-kata tanpa memeriksa ketergantungan objek. Rosen (2019), Enderton (2001), dan Velleman (2019) membahas pentingnya cakupan kuantor dalam membaca serta menyusun pernyataan logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan dua klaim bersarang ke notasi kuantor dan menjelaskan apakah pilihan objek eksistensial bergantung pada objek universal.</p>
+<h4>Poin bahasan</h4><ul><li>“Setiap siswa memiliki seorang pembimbing” dapat berarti pembimbing dipilih untuk masing-masing siswa.</li><li>“Ada seorang pembimbing yang membimbing setiap siswa” menuntut satu pembimbing yang sama untuk seluruh siswa.</li><li>Dalam $\forall x\exists y$, pilihan $y$ dapat bergantung pada $x$; dalam $\exists y\forall x$, satu $y$ harus memenuhi syarat untuk semua $x$.</li><li>Jika semua predikat dan domain tetap, pertukaran dua kuantor sejenis, seperti $\forall x\forall y$, tidak mengubah makna; pertukaran $\forall$ dan $\exists$ pada umumnya mengubah makna.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain siswa $S$ dan pembimbing $G$, misalkan $B(x,y)$ berarti “$y$ membimbing $x$”. Maka “setiap siswa memiliki pembimbing” ditulis $\forall x \in S\,\exists y \in G\,B(x,y)$, sedangkan “ada pembimbing bagi setiap siswa” ditulis $\exists y \in G\,\forall x \in S\,B(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dari frasa kuantifikasi paling luar, catat objek yang dikenai kata “setiap” atau “ada”, lalu susun syarat relasinya. Uji ketergantungan dengan bertanya: bolehkah objek yang diperkenalkan oleh “ada” berbeda untuk setiap objek yang dikenai “setiap”?</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan Ana dan Bima masing-masing memiliki pembimbing berbeda. Klaim $\forall x \in S\,\exists y \in G\,B(x,y)$ dapat benar, sedangkan $\exists y \in G\,\forall x \in S\,B(x,y)$ belum tentu benar. Latihan: tulis dua bentuk formal untuk “setiap kelompok mempunyai seorang ketua” dan “ada seorang ketua yang memimpin setiap kelompok”, lalu tandai bentuk yang menuntut ketua sama.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas dua kuantor bersarang dalam domain yang dinyatakan dan tidak mengulas kuantor bercabang atau kuantifikasi tingkat lebih tinggi; struktur kalimat majemuk dapat dipelajari lebih lanjut melalui Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan domain dan predikat dari Subbab A, lalu menyiapkan pembacaan struktur terbatas pada Subbab C sebagaimana pengantar kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap $\forall x\exists y\,R(x,y)$ setara dengan $\exists y\forall x\,R(x,y)$, padahal yang pertama mengizinkan pilihan $y$ berbeda untuk setiap $x$.</p>
+</details>
+<details>
+<summary><h3>C. Menilai kebenaran pernyataan pada tabel atau graf relasi terbatas</h3></summary>
+<p><strong>Brief:</strong> Jika domain berhingga dan relasi disajikan sebagai tabel pasangan atau graf berarah, kebenaran pernyataan kuantor dapat diuji dengan pemeriksaan sistematis. Kuantor universal mengharuskan seluruh objek yang relevan memenuhi syarat, sedangkan kuantor eksistensial memerlukan setidaknya satu objek yang memenuhi syarat. Pembacaan yang teratur mencegah kesimpulan hanya dari satu baris tabel atau satu sisi graf. Pengujian semantik pada struktur terbatas merupakan penerapan langsung gagasan interpretasi dalam Rosen (2019) dan Enderton (2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran satu pernyataan dengan dua kuantor pada tabel atau graf relasi berhingga serta menunjukkan pasangan yang menjadi dasar kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Daftar simpul atau baris domain secara lengkap sebelum memeriksa klaim.</li><li>Untuk $\forall x\exists y\,R(x,y)$, periksa setiap $x$ dan cari sedikitnya satu $y$ yang berelasi dengannya.</li><li>Untuk $\exists y\forall x\,R(x,y)$, cari satu kolom atau simpul $y$ yang memenuhi relasi terhadap semua $x$.</li><li>Gunakan tabel pasangan terurut sebagai representasi relasi; pasangan yang tidak tercantum dianggap tidak termasuk relasi jika tabel dinyatakan lengkap.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam graf relasi, simpul menyatakan anggota domain dan sisi berarah dari $x$ ke $y$ menyatakan $R(x,y)$. Pada domain berhingga $D$, $\forall x \in D\,P(x)$ benar jika setiap anggota memenuhi $P$, sedangkan $\exists x \in D\,P(x)$ benar jika sekurang-kurangnya satu anggota memenuhi $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengevaluasi $\forall x \in A\,\exists y \in B\,R(x,y)$, telusuri setiap baris $x$ dan tandai apakah terdapat pasangan $(x,y)$; satu baris tanpa pasangan menjadi penyangkal. Untuk $\exists y \in B\,\forall x \in A\,R(x,y)$, cari satu kolom $y$ yang berpasangan dengan semua anggota $A$; jika tidak ada, klaim salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil $A=\{a,b\}$, $B=\{u,v\}$, dan $R=\{(a,u),(b,v)\}$. Pernyataan $\forall x \in A\,\exists y \in B\,R(x,y)$ benar, tetapi $\exists y \in B\,\forall x \in A\,R(x,y)$ salah karena tidak ada satu anggota $B$ yang berelasi dengan $a$ dan $b sekaligus. Latihan: untuk $R'=\{(a,u),(b,u),(b,v)\}$, nilai kedua pernyataan tersebut dan sebutkan pasangan yang mendukung jawaban.</p>
+<h4>Batas Cakupan</h4><p>Penilaian dibatasi pada domain berhingga dan data relasi yang lengkap; persoalan data tidak lengkap atau relasi tak berhingga tidak disimpulkan dari tabel parsial.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan urutan kuantor dari Subbab B pada struktur eksplisit dan menjadi dasar untuk membangun penyangkal pada Subbab D, sesuai pembahasan interpretasi Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menemukan satu pasangan yang mendukung relasi lalu menyatakan klaim universal benar tanpa memeriksa seluruh anggota domain.</p>
+</details>
+<details>
+<summary><h3>D. Menulis negasi dan alasan penyangkal untuk klaim yang salah</h3></summary>
+<p><strong>Brief:</strong> Negasi pernyataan berkuantor diperoleh dengan mengganti kuantor universal menjadi eksistensial, atau sebaliknya, lalu menegasikan predikat di dalam cakupannya. Bentuk negasi ini membantu menemukan objek atau pasangan yang secara langsung menunjukkan klaim semula salah. Dalam soal cerita, penyangkal perlu dijelaskan memakai arti entitas dan relasi, bukan hanya dituliskan sebagai simbol. Aturan negasi kuantor dan penggunaannya dalam pembuktian dibahas dalam Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan negasi yang ekuivalen dari klaim dengan dua kuantor serta memberikan satu penyangkal yang sesuai dengan domain atau data relasinya.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: $\neg\forall x\,P(x)$ ekuivalen dengan $\exists x\,\neg P(x)$, dan $\neg\exists x\,P(x)$ ekuivalen dengan $\forall x\,\neg P(x)$.</li><li>Negasikan kuantor secara berurutan, lalu negasikan predikat atau syarat relasi di bagian dalam.</li><li>Negasi $\forall x\exists y\,R(x,y)$ ialah $\exists x\forall y\,\neg R(x,y)$: ada satu $x$ yang tidak berelasi dengan siapa pun pada domain $y$.</li><li>Bedakan penyangkal untuk klaim universal dari bukti bahwa klaim eksistensial benar; satu contoh yang gagal cukup untuk menggugurkan klaim universal, tetapi tidak menggugurkan klaim eksistensial.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi suatu pernyataan $P$ adalah pernyataan $\neg P$ yang benar tepat ketika $P$ salah. Untuk domain yang dinyatakan, $\neg(\forall x\exists y\,R(x,y))$ setara dengan $\exists x\forall y\,\neg R(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis kembali klaim dengan tanda kurung untuk memperjelas cakupan, tukar setiap kuantor dengan pasangannya sambil bergerak dari luar ke dalam, lalu negasikan kondisi atomik. Terjemahkan hasilnya ke bahasa cerita dan cocokkan dengan satu objek atau baris tabel yang menjadi saksi penyangkal.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim “setiap siswa mempunyai pembimbing” ditulis $\forall x \in S\,\exists y \in G\,B(x,y)$. Negasinya ialah $\exists x \in S\,\forall y \in G\,\neg B(x,y)$, yakni “ada siswa yang tidak dibimbing oleh seorang pun dalam $G$”; siswa tersebut menjadi penyangkal klaim awal. Latihan: negasikan $\exists y \in G\,\forall x \in S\,B(x,y)$ dan jelaskan bentuk penyangkalnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas negasi kuantor dan penyangkal untuk domain yang jelas, bukan teknik pembuktian kontradiksi atau negasi rumus kompleks dengan operator lain secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai evaluasi struktur terbatas dari Subbab C dan menyiapkan analisis perubahan domain pada Subbab E; aturan negasi kuantor dirujuk pada Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menukar kuantor tetapi membiarkan predikat tetap positif, misalnya menulis $\exists x\forall y\,R(x,y)$ sebagai negasi $\forall x\exists y\,R(x,y)$.</p>
+</details>
+<details>
+<summary><h3>E. Menguji sensitivitas jawaban ketika domain cerita diubah</h3></summary>
+<p><strong>Brief:</strong> Nilai kebenaran pernyataan berkuantor dapat berubah ketika domain diperluas atau dipersempit, meskipun rumus dan relasinya tampak sama. Pengujian sensitivitas menuntut penulis menyebutkan domain dengan tegas dan membedakan perubahan jumlah objek dari perubahan fakta relasi. Untuk kuantor universal, perluasan domain dapat menambahkan objek penyangkal; untuk kuantor eksistensial, perluasan domain dapat menambahkan saksi baru. Analisis ini bertumpu pada makna kuantor relatif terhadap struktur atau domain, sebagaimana dibahas Enderton (2001) dan Rosen (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membandingkan nilai kebenaran satu klaim pada dua domain yang berbeda dan menjelaskan perubahan itu dengan objek saksi atau penyangkal yang konkret.</p>
+<h4>Poin bahasan</h4><ul><li>Catat domain awal dan domain baru secara eksplisit, misalnya $S_1 \subseteq S_2$.</li><li>Jika klaim $\forall x \in S\,P(x)$ benar pada domain awal, anggota baru dapat membuatnya salah bila tidak memenuhi $P$.</li><li>Jika klaim $\exists x \in S\,P(x)$ benar pada domain awal, memperluas domain tidak menghapus saksi lama selama predikat dan interpretasinya tetap; mempersempit domain dapat menghapus saksi itu.</li><li>Untuk kuantor bersarang, periksa perubahan pada domain setiap variabel dan pertahankan arti relasi yang sama agar penyebab perubahan dapat diidentifikasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sensitivitas domain adalah perubahan nilai kebenaran suatu rumus akibat perubahan himpunan objek yang dikuantifikasi, dengan interpretasi predikat ditetapkan secara jelas. Notasi $\forall x \in D\,P(x)$ menegaskan bahwa klaim hanya menguji anggota domain $D$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis rumus, domain awal, dan domain baru; evaluasi rumus pada masing-masing domain; kemudian bandingkan hasilnya. Jika nilainya berbeda, tunjukkan objek baru atau objek yang dihapus dan jelaskan apakah objek itu menjadi penyangkal kuantor universal atau menghilangkan saksi kuantor eksistensial.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan klaim “setiap siswa mempunyai kartu anggota” benar untuk $S_1=\{\text{Ari, Bima}\}$. Jika domain diperluas menjadi $S_2=S_1\cup\{\text{Citra}\}$ dan Citra tidak mempunyai kartu, klaim universal menjadi salah; Citra adalah penyangkalnya. Latihan: gunakan relasi $B(x,y)$ pada Subbab C, lalu tambahkan satu anggota $c$ ke domain $A$ tanpa menambahkan pasangan yang melibatkan $c$; tentukan kembali nilai $\forall x \in A\,\exists y \in B\,R(x,y)$ dan jelaskan alasannya.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan mengasumsikan interpretasi predikat tetap dan perubahan domain dinyatakan eksplisit; dampak perubahan makna relasi atau model tidak dianalisis pada bab ini.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan penetapan domain pada Subbab A, pembacaan kuantor pada Subbab B, dan penyangkal pada Subbab D; gagasan domain sebagai bagian dari interpretasi dirujuk pada Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap klaim yang benar untuk domain kecil otomatis benar untuk domain yang diperluas, tanpa menguji objek baru terhadap syarat universal.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus jadwal kelas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuantor Bersarang dan Negasi Kalimat Berkuantor" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui membaca aturan jadwal; Menuliskan kuantor; Menguji kasus; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus jadwal kelas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca aturan jadwal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan jadwal secara tepat dalam rangkaian kajian kasus jadwal kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca aturan jadwal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca aturan jadwal dalam kajian kasus jadwal kelas</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca aturan jadwal, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — membaca aturan jadwal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jadwal kelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca aturan jadwal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca aturan jadwal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus jadwal kelas yang memuat membaca aturan jadwal: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada membaca aturan jadwal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca aturan jadwal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca aturan jadwal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jadwal kelas. Ruang subbab berikutnya ("Menuliskan kuantor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan jadwal meletakkan bekal bagi seluruh rangkaian kajian kasus jadwal kelas. Ke depan, hasilnya diteruskan ke "Menuliskan kuantor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca aturan jadwal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menuliskan kuantor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kuantor secara tepat dalam rangkaian kajian kasus jadwal kelas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan kuantor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kuantor dalam kajian kasus jadwal kelas</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan kuantor dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan kuantor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan kuantor bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan kuantor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jadwal kelas diambil kasus yang memuat menuliskan kuantor, lalu menuliskan kuantor dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan kuantor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan kuantor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus jadwal kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca aturan jadwal") dan subbab berikutnya ("Menguji kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan jadwal" sebagai bekal masuk; tanpa bekal itu, menuliskan kuantor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus jadwal kelas dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menguji kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji kasus secara tepat dalam rangkaian kajian kasus jadwal kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menguji kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menguji kasus dalam kajian kasus jadwal kelas</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji kasus, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menguji kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jadwal kelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus jadwal kelas yang memuat menguji kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada menguji kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus jadwal kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan kuantor") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan kuantor" sebagai bekal masuk; tanpa bekal itu, menguji kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus jadwal kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus jadwal kelas</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jadwal kelas. Ruang subbab sebelumnya ("Menguji kasus") dan subbab berikutnya ("Menuliskan hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji kasus" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan hasil akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil akhir secara tepat dalam rangkaian kajian kasus jadwal kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan hasil akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil akhir dalam kajian kasus jadwal kelas</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan hasil akhir dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menuliskan hasil akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan hasil akhir bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan hasil akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jadwal kelas diambil kasus yang memuat menuliskan hasil akhir, lalu menuliskan hasil akhir dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan hasil akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan hasil akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus jadwal kelas. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan hasil akhir kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Logika Predikat dan Inferensi. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus jadwal kelas dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan hasil akhir, kekeliruan khas pembaca adalah tertukar antara menuliskan hasil akhir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h2>Bab 18: Kajian kasus aturan jadwal kelas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemodelan dan audit bentrok jadwal menggunakan predikat, kuantor bersarang, serta negasi kuantor. Pembahasan dibatasi pada konflik ruang, dosen, dan waktu; persoalan kapasitas, kebutuhan khusus ruang, serta perubahan jadwal lintas semester tidak dianalisis. Rujukan utama untuk kuantor dan logika predikat ialah <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Membaca ketentuan bentrok ruang, dosen, dan jam kuliah</h3></summary>
+<p><strong>Brief:</strong> Bagian ini mengubah bahasa aturan jadwal menjadi kriteria yang dapat diperiksa. Bentrok dipahami sebagai keadaan ketika dua kelas berlangsung pada waktu yang beririsan dan menggunakan sumber daya yang sama, yaitu ruang atau dosen. Aturan kampus dapat memiliki rincian tambahan; karena itu, sebelum menguji jadwal, arti “waktu beririsan” dan identitas sumber daya harus ditetapkan secara konsisten. Pembedaan objek, relasi, dan cakupan kuantor mengikuti pengantar logika predikat Rosen (2019) dan Enderton (2001).</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi dalam suatu aturan jadwal objek kelas, atribut waktu, serta kondisi yang menimbulkan bentrok.</p>
+<h4>Poin bahasan</h4><ul><li>Unit yang diperiksa adalah kelas terjadwal, bukan hanya mata kuliah; satu mata kuliah dapat memiliki beberapa kelas.</li><li>Ruang dan dosen dimodelkan sebagai sumber daya yang dapat dipakai oleh lebih dari satu kelas pada waktu berbeda.</li><li>Rentang waktu kelas dinyatakan dengan waktu mulai dan selesai; dua kelas beririsan bila masing-masing mulai sebelum kelas lain selesai.</li><li>Aturan bentrok perlu menyatakan apakah batas waktu yang sama, misalnya kelas berakhir pukul 10.00 dan kelas lain mulai pukul 10.00, dianggap tidak bentrok.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $K$ adalah himpunan kelas, $R$ himpunan ruang, $D$ himpunan dosen, dan $T$ himpunan slot waktu. Untuk setiap $k\in K$, atributnya adalah $ruang(k)$, $dosen(k)$, serta interval $[mulai(k),selesai(k))$. Tanda kurung kanan terbuka menyatakan bahwa waktu selesai tidak termasuk dalam interval kelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Definisikan $Irisan(k_1,k_2)$ dengan rumus $mulai(k_1)<selesai(k_2)\land mulai(k_2)<selesai(k_1)$. Pasangan kelas memiliki bentrok sumber daya jika $Irisan(k_1,k_2)$ dan, selain itu, $ruang(k_1)=ruang(k_2)$ atau $dosen(k_1)=dosen(k_2)$; periksa dulu bahwa kedua kelas memang berbeda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kelas K101 di R-201 berlangsung pukul 09.00–10.30, sedangkan K202 di R-201 berlangsung pukul 10.00–11.00. Irisan waktunya 30 menit dan ruangnya sama, sehingga keduanya bentrok. Latihan: catat waktu mulai dan selesai tiga kelas pada satu hari, lalu tentukan semua pasangan yang beririsan menggunakan aturan batas waktu di atas.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini menetapkan makna bentrok dasar dan tidak membahas konflik akibat jeda perpindahan antarruang; kebijakan jeda dapat dimodelkan pada bab atau dokumen aturan penjadwalan tersendiri.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang predikat dan himpunan menjadi prasyarat, sedangkan bagian B menyusun aturan ini sebagai kalimat berkuantor; rujukan: Rosen (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menyebut dua kelas bentrok hanya karena jadwalnya pada hari yang sama, tanpa memeriksa irisan waktu dan kesamaan sumber daya.</p>
+</details>
+<details>
+<summary><h3>B. Merumuskan syarat penjadwalan bebas bentrok dengan kuantor bersarang</h3></summary>
+<p><strong>Brief:</strong> Aturan “tidak ada dua kelas yang bentrok” menyatakan bahwa setiap pasangan kelas berbeda harus memenuhi syarat tertentu. Kuantor pertama memilih kelas, sedangkan kuantor kedua memilih kelas pembanding; urutan dan pembatasan variabel memastikan bahwa pasangan yang sama tidak dibandingkan sebagai dua kelas berbeda. Formulasi eksplisit membantu menghindari kekeliruan cakupan kuantor sebagaimana dibahas oleh Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan syarat bebas bentrok dalam bentuk kuantor bersarang dan menjelaskan makna setiap variabel terikat.</p>
+<h4>Poin bahasan</h4><ul><li>Semesta kuantor adalah himpunan kelas terjadwal yang sedang diaudit.</li><li>Pasangan kelas berbeda dinyatakan dengan $k_1\ne k_2$; relasi ini mencegah pemeriksaan sebuah kelas terhadap dirinya sendiri.</li><li>Syarat bebas bentrok mengharuskan setiap pasangan berbeda tidak beririsan dalam ruang maupun dosen yang sama.</li><li>Penggunaan “atau” pada syarat aman perlu dibaca cermat: jika ruang sama, waktu harus tidak beririsan; hal yang sama berlaku bagi dosen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gunakan predikat $Irisan(k_1,k_2)$ dari bagian A. Definisikan $Aman(k_1,k_2)$ sebagai $\neg Irisan(k_1,k_2)\lor ruang(k_1)\ne ruang(k_2)$ dan $\neg Irisan(k_1,k_2)\lor dosen(k_1)\ne dosen(k_2)$, dengan kedua syarat tersebut dihubungkan oleh $\land$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kalimat bebas bentrok adalah $\forall k_1\in K\,\forall k_2\in K\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$. Untuk mengauditnya, pilih setiap pasangan tak berurutan dari $K$, hitung irisan waktu, lalu periksa kesamaan ruang dan dosen hanya jika waktu beririsan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua kelas pada jam yang sama di ruang berbeda dengan dosen berbeda memenuhi $Aman$, karena kedua relasi sumber dayanya berbeda. Latihan: tulis ulang kalimat bebas bentrok tanpa predikat $Aman$, lalu tandai bagian rumus yang melarang bentrok ruang dan bagian yang melarang bentrok dosen.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini mengasumsikan setiap kelas memiliki tepat satu ruang dan satu dosen; kelas gabungan atau pengajar pendamping memerlukan predikat keanggotaan sumber daya yang lebih umum.</p>
+<h4>Keterkaitan</h4><p>Bagian A menyediakan definisi bentrok yang dipakai di sini, sedangkan bagian C menerapkan rumus pada data jadwal; pembacaan kuantor bersarang terkait dengan Rosen (2019) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Menulis $\forall k_1\exists k_2$ mengubah arti aturan menjadi “setiap kelas memiliki setidaknya satu pasangan aman”, bukan “semua pasangan kelas aman”.</p>
+</details>
+<details>
+<summary><h3>C. Menguji skenario jadwal nyata terhadap setiap kalimat berkuantor</h3></summary>
+<p><strong>Brief:</strong> Pengujian dilakukan dengan memeriksa pasangan kelas secara sistematis, bukan dengan memilih beberapa contoh yang tampak mencurigakan. Kalimat universal dinyatakan benar hanya jika setiap pasangan yang memenuhi syarat pembanding lolos; satu pasangan pelanggar sudah cukup untuk menyatakan kalimat itu salah. Cara menguji contoh dan lawan contoh ini selaras dengan metode pembuktian dasar Velleman (2019) serta pembahasan kuantor Rosen (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menguji jadwal berisi empat kelas terhadap formula bebas bentrok dan menyajikan bukti berupa pasangan atau hasil pemeriksaan lengkap.</p>
+<h4>Poin bahasan</h4><ul><li>Susun daftar pasangan tak berurutan agar tidak memeriksa pasangan yang sama dua kali.</li><li>Untuk tiap pasangan, catat irisan waktu, kesamaan ruang, dan kesamaan dosen secara terpisah.</li><li>Jika ditemukan pelanggaran, catat pasangan saksi beserta atribut yang menyebabkan konflik.</li><li>Jika pelanggaran tidak ditemukan, simpulkan bahwa formula berlaku pada data yang diperiksa, bukan pada semua jadwal yang mungkin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $J$ adalah jadwal hingga yang berisi kelas-kelas beratribut lengkap. Uji formula $\forall k_1,k_2\in J\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$ dengan mengevaluasi setiap pasangan berbeda; untuk $n$ kelas, jumlah pasangan tak berurutan adalah $n(n-1)/2$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Contoh jadwal: K1, R1, dosen A, 09.00–10.00; K2, R1, dosen B, 09.30–10.30; K3, R2, dosen A, 10.00–11.00; K4, R3, dosen C, 09.00–10.00. Periksa enam pasangan: K1–K2 melanggar karena ruang dan waktu beririsan; K1–K3 tidak beririsan menurut interval setengah terbuka; K1–K4 berbeda ruang dan dosen; K2–K3 berbeda sumber daya dan tidak beririsan; K2–K4 tidak beririsan; K3–K4 tidak beririsan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hasil di atas: formula universal salah, dengan saksi K1 dan K2. Latihan: ubah waktu K3 menjadi 09.45–10.45, lalu periksa ulang keenam pasangan dan tentukan apakah muncul bentrok dosen dengan K1.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menggunakan jadwal kecil satu hari dan tidak menggantikan pemeriksaan data lengkap, validasi format waktu, atau pengujian aturan administratif kampus.</p>
+<h4>Keterkaitan</h4><p>Bagian B menyediakan formula yang diuji, sedangkan bagian D membalik hasil audit menjadi kondisi pelanggaran; penggunaan saksi untuk membantah pernyataan universal dibahas oleh Velleman (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Menguji satu kelas terhadap dirinya sendiri atau menganggap satu pasangan aman membuktikan seluruh kalimat universal merupakan kesalahan cakupan pemeriksaan.</p>
+</details>
+<details>
+<summary><h3>D. Merumuskan kondisi pelanggaran jadwal melalui negasi kuantor</h3></summary>
+<p><strong>Brief:</strong> Negasi dari pernyataan universal menghasilkan pernyataan eksistensial: ada setidaknya satu pasangan kelas berbeda yang tidak memenuhi syarat aman. Dalam audit, bentuk ini berguna karena menunjukkan apa yang perlu dicari untuk menemukan pelanggaran, sekaligus menyediakan bukti konkret ketika jadwal gagal. Aturan negasi kuantor dan perubahan implikasi mengikuti Rosen (2019), Enderton (2001), serta Huth dan Ryan (2004).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menegasikan formula bebas bentrok dengan benar dan mengidentifikasi saksi pelanggaran pada suatu jadwal.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi $\forall$ menjadi $\exists$; negasi kuantor diterapkan dari luar ke dalam tanpa menghapus syarat pasangan berbeda.</li><li>Negasi implikasi $P\rightarrow Q$ setara dengan $P\land\neg Q$.</li><li>Negasi kondisi aman mengungkapkan irisan waktu bersama ruang yang sama atau irisan waktu bersama dosen yang sama.</li><li>Saksi pelanggaran harus menyebut dua kelas, waktu yang beririsan, dan sumber daya yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $Bebas=\forall k_1\in K\,\forall k_2\in K\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$, maka $\neg Bebas=\exists k_1\in K\,\exists k_2\in K\,((k_1\ne k_2)\land\neg Aman(k_1,k_2))$. Dengan definisi $Aman$, kondisi gagal ialah $Irisan(k_1,k_2)\land((ruang(k_1)=ruang(k_2))\lor(dosen(k_1)=dosen(k_2)))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mencari pelanggaran, pilih pasangan berbeda dan uji rumus kondisi gagal di atas. Apabila benar, pasangan itu menjadi saksi eksistensial; apabila seluruh pasangan telah diperiksa dan tidak ada yang memenuhi rumus tersebut, jadwal memenuhi formula bebas bentrok pada semesta yang ditetapkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: K1 dan K2 pada bagian C memenuhi $Irisan$ dan memiliki ruang R1 yang sama, sehingga pasangan tersebut menyaksikan $\neg Bebas$. Latihan: tulis negasi dari “setiap kelas memiliki ruang berbeda dari setiap kelas yang waktunya beririsan” dengan kuantor dan predikat kesamaan ruang yang eksplisit.</p>
+<h4>Batas Cakupan</h4><p>Negasi ini hanya mengungkap pelanggaran terhadap definisi bentrok yang telah dipilih; jenis pelanggaran lain harus ditambahkan sebagai predikat tersendiri dalam aturan asal.</p>
+<h4>Keterkaitan</h4><p>Bagian B memberikan kalimat yang dinegasikan, bagian C memperlihatkan cara menemukan saksi, dan bagian E merangkum pencatatan hasil; rujukan: Enderton (2001) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Negasi $\forall k_1\forall k_2$ yang keliru mempertahankan kedua kuantor universal akan gagal menyatakan bahwa satu pasangan saja cukup untuk membantah aturan.</p>
+</details>
+<details>
+<summary><h3>E. Ringkasan protokol audit jadwal kampus yang konsisten</h3></summary>
+<p><strong>Brief:</strong> Protokol audit menghubungkan kebijakan tertulis, model logis, data jadwal, dan bukti hasil pemeriksaan. Konsistensi berarti definisi waktu, identitas sumber daya, semesta kelas, serta aturan pengecualian diterapkan dengan cara yang sama pada semua pasangan. Pemisahan asumsi dan kesimpulan merupakan bagian penting dari penyusunan argumen yang dapat diperiksa ulang, sebagaimana ditekankan Velleman (2019) dan Rosen (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun daftar periksa audit yang mencatat asumsi, formula, hasil uji, dan saksi setiap pelanggaran.</p>
+<h4>Poin bahasan</h4><ul><li>Tetapkan semesta kelas dan periode audit, termasuk aturan untuk kelas gabungan atau kelas yang dibatalkan.</li><li>Dokumentasikan arti irisan waktu, zona waktu, batas jam, kode ruang, serta identitas dosen yang dipakai.</li><li>Uji setiap pasangan berbeda dengan formula yang sama dan simpan hasil serta data sumbernya.</li><li>Pisahkan status “lolos pada data yang diperiksa” dari klaim umum bahwa seluruh kebijakan kampus selalu terpenuhi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan audit dapat memuat tupel $(k_1,k_2,Irisan,ruang\_sama,dosen\_sama,status,saksi)$. Status “aman” diberikan jika pasangan memenuhi $Aman$; status “pelanggaran” diberikan jika kondisi negasi pada bagian D terpenuhi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Protokol: (1) bekukan salinan data dan tetapkan semestanya; (2) validasi atribut kelas; (3) hitung semua pasangan berbeda; (4) evaluasi irisan dan sumber daya; (5) simpan saksi untuk setiap pelanggaran; (6) laporkan jumlah pasangan yang diperiksa dan batas cakupan kesimpulan. Pemeriksa lain dapat mengulang proses dari data dan aturan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: laporan untuk jadwal empat kelas mencatat enam pasangan, satu pelanggaran K1–K2, serta penyebab “ruang R1 sama dan waktu beririsan”; laporan tidak menyebut jadwal kampus bebas bentrok secara keseluruhan bila data yang tersedia hanya empat kelas. Latihan: buat templat tabel audit dengan kolom pasangan, irisan waktu, ruang sama, dosen sama, status, dan bukti.</p>
+<h4>Batas Cakupan</h4><p>Protokol ini memeriksa konflik ruang dan dosen berdasarkan waktu, bukan kelayakan akademik, kapasitas ruang, ketersediaan alat, atau kepatuhan terhadap peraturan kampus lainnya.</p>
+<h4>Keterkaitan</h4><p>Bagian A–D menyediakan definisi, formula, pengujian, dan negasi yang diperlukan; pengembangan audit formal dapat dilanjutkan melalui materi pembuktian dan logika terapan, dengan rujukan Huth &amp; Ryan (2004) serta Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesimpulan audit menjadi tidak konsisten jika batas waktu, kode sumber daya, atau semesta kelas diubah di tengah pemeriksaan tanpa dicatat dan tanpa mengulang pengujian.</p>
+</details>
 </details>
