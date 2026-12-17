@@ -2744,7 +2744,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li><strong>Contoh:</strong> Negasikan “jika $t\geq 2$, maka $t^2-4t+3\geq 0$.” Kontraposisinya: jika $t^2-4t+3&lt;0$, maka $t&lt;2$. Karena $t^2-4t+3=(t-1)(t-3)$, ambil $t=\frac32$: ekspresi bernilai $-\frac34$, tetapi $t$ tidak kurang dari $2$. Jadi pernyataan awal tidak benar untuk semua real; negasinya pun tidak boleh dianggap terbukti.</li>
+    <li><strong>Contoh:</strong> Negasikan “jika $t\geq 2$, maka $t^2-4t+3\geq 0$.” Kontraposisinya: jika $t^2-4t+3&lt;0$, maka $t&lt;2$. Karena $t^2-4t+3=(t-1)(t-3)$, ambil $t=\frac52$: ekspresi bernilai $(\frac52-1)(\frac52-3)=(\frac32)(-\frac12)=-\frac34&lt;0$, tetapi $t=\frac52\geq 2$ (tidak kurang dari $2$). Jadi pernyataan awal tidak benar untuk semua real; negasinya pun tidak boleh dianggap terbukti.</li>
     <li><strong>Latihan 1:</strong> Tuliskan negasi $7-2x&gt;1$. <strong>Kunci:</strong> $7-2x\leq 1$.</li>
     <li><strong>Latihan 2:</strong> Tuliskan negasi $y^2+1\geq 5$. <strong>Kunci:</strong> $y^2+1&lt;5$.</li>
   </ul>
@@ -3375,7 +3375,7 @@
   <ul>
     <li><strong>Contoh:</strong> Periksa klaim: jika $x$ bilangan real dan $x^2&lt;1$, maka $x&lt;1$. Kontraposisi yang tepat ialah: jika $x\geq 1$, maka $x^2\geq 1$. Dari $x\geq1$ diperoleh $x^2\geq x\geq1$, sehingga kontraposisi terbukti. Menulis “jika $x&lt;1$, maka $x^2&lt;1$” akan menukar arah dan bahkan salah, misalnya $x=-2$.</li>
     <li><strong>Latihan 1:</strong> Perbaiki argumen untuk “jika $u&gt;0$, maka $u+4&gt;4$”: “Karena $u+4&gt;4$, target benar.” <strong>Kunci:</strong> Mulai dari hipotesis $u&gt;0$. Tambahkan $4$ pada kedua sisi untuk memperoleh $u+4&gt;4$. Argumen revisi tidak mengasumsikan target.</li>
-    <li><strong>Latihan 2:</strong> Bentuk dan buktikan kontraposisi “Jika $z^2$ genap, maka $z$ genap” untuk bilangan bulat $z$. <strong>Kunci:</strong> Kontraposisi: jika $z$ ganjil, maka $z^2$ ganjil. Tulis $z=2k+1$, dengan $k\in\mathbb Z$. Maka $z^2=4k^2+4k+1=2(2k^2+2k)+1$, yang ganjil karena $2k^2+2k\in\mathbb Z$.</li>
+    <li><strong>Latihan 2:</strong> Bentuk dan buktikan kontraposisi “Jika $3n+2$ ganjil, maka $n$ ganjil” untuk bilangan bulat $n$. <strong>Kunci:</strong> Kontraposisi: jika $n$ genap, maka $3n+2$ genap. Tulis $n=2k$, dengan $k\in\mathbb Z$. Maka $3n+2=6k+2=2(3k+1)$, yang genap karena $3k+1\in\mathbb Z$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -3423,7 +3423,7 @@
   <ul>
     <li><strong>Contoh:</strong> Buktikan: jika $n$ bilangan bulat ganjil, maka $n^2$ ganjil. Pembuka: “Andaikan $n$ bilangan bulat ganjil. Maka $n=2k+1$ untuk suatu bilangan bulat $k$.” Selanjutnya, $n^2=(2k+1)^2=2(2k^2+2k)+1$. Karena $2k^2+2k$ bilangan bulat, $n^2$ ganjil.</li>
     <li><strong>Latihan 1:</strong> Tulis pembuka langsung untuk “Jika $x&gt;5$, maka $x&gt;2$.” <strong>Kunci:</strong> “Andaikan $x&gt;5$. Kita akan menunjukkan bahwa $x&gt;2$.”</li>
-    <li><strong>Latihan 2:</strong> Tulis pembuka kontraposisi untuk “Jika $m^2$ genap, maka $m$ genap.” <strong>Kunci:</strong> Kontraposisinya ialah “Jika $m$ ganjil, maka $m^2$ ganjil.” Pembuka yang sesuai: “Kita buktikan kontraposisinya. Andaikan $m$ ganjil, sehingga $m=2k+1$ untuk suatu bilangan bulat $k$.”</li>
+    <li><strong>Latihan 2:</strong> Tulis pembuka kontraposisi untuk “Jika $n^2-1$ genap, maka $n$ ganjil.” <strong>Kunci:</strong> Kontraposisinya ialah “Jika $n$ genap, maka $n^2-1$ ganjil.” Pembuka yang sesuai: “Kita buktikan kontraposisinya. Andaikan $n$ genap, sehingga $n=2k$ untuk suatu bilangan bulat $k$.”</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -3638,9 +3638,9 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li><strong>Contoh:</strong> Sunting paragraf: “Kalau $v$ bilangan real, $v&gt;2$, jadi $v^2&gt;4$ karena dikuadratkan.” Versi rapi: “Andaikan $v\in\mathbb R$ dan $v&gt;2$. Karena $v&gt;2&gt;0$, kedua ruas positif. Mengalikan pertidaksamaan $v&gt;2$ dengan $v&gt;0$ menghasilkan $v^2&gt;2v$, tetapi ini belum langsung memberi $v^2&gt;4$. Cara yang lebih tepat: dari $v&gt;2$ dan $v&gt;0$, perkalian kedua pertidaksamaan positif memberi $v^2&gt;4$.” Penyuntingan memperjelas syarat positif yang membenarkan perkalian.</li>
+    <li><strong>Contoh:</strong> Sunting paragraf: “Kalau $v$ bilangan real, $v&gt;2$, jadi $v^2&gt;4$ karena dikuadratkan.” Versi rapi: “Andaikan $v\in\mathbb R$ dan $v&gt;2$. Karena $v&gt;2&gt;0$, kedua ruas positif. Mengalikan pertidaksamaan $v&gt;2$ dengan $v&gt;0$ menghasilkan $v^2&gt;2v$. Selanjutnya, mengalikan $v&gt;2$ dengan $2&gt;0$ memberi $2v&gt;4$. Dengan sifat transitif, diperoleh $v^2&gt;2v&gt;4$.” Penyuntingan memperjelas syarat positif yang membenarkan perkalian.</li>
     <li><strong>Latihan 1:</strong> Sunting draf untuk klaim “Jika $a&gt;1$, maka $a+3&gt;4$”: “$a$ besar, tambah tiga, jelas.” <strong>Kunci:</strong> “Andaikan $a&gt;1$. Menambahkan 3 pada kedua ruas mempertahankan arah pertidaksamaan, sehingga $a+3&gt;1+3=4$. Jadi $a+3&gt;4$.”</li>
-    <li><strong>Latihan 2:</strong> Sunting draf kontraposisi klaim “Jika $h$ bilangan bulat dan $h^2$ ganjil, maka $h$ ganjil”: “Kalau $h$ genap, kuadratnya genap, selesai.” <strong>Kunci:</strong> Kontraposisinya ialah “Jika $h$ genap, maka $h^2$ genap.” Versi rapi: “Kita buktikan kontraposisinya. Andaikan $h$ genap, sehingga $h=2k$ untuk suatu $k\in\mathbb Z$. Maka $h^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb Z$, $h^2$ genap. Jadi kontraposisi terbukti.”</li>
+    <li><strong>Latihan 2:</strong> Sunting draf kontraposisi klaim “Jika $h$ bilangan bulat dan $5h-1$ genap, maka $h$ ganjil”: “Kalau $h$ genap, $5h-1$ ganjil, selesai.” <strong>Kunci:</strong> Kontraposisinya ialah “Jika $h$ genap, maka $5h-1$ ganjil.” Versi rapi: “Kita buktikan kontraposisinya. Andaikan $h$ genap, sehingga $h=2k$ untuk suatu $k\in\mathbb Z$. Maka $5h-1=10k-1=2(5k-1)+1$. Karena $5k-1\in\mathbb Z$, $5h-1$ ganjil. Jadi kontraposisi terbukti.”</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
