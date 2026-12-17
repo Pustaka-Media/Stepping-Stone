@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas identifikasi, klasifikasi, dan pembantahan falasi logis informal (ad hominem, otoritas palsu, suara terbanyak, generalisasi terburu-buru, dikotomi palsu, pergeseran beban bukti, sebab-akibat keliru, tradisi, ancaman/rayuan, analogi lemah, dan merendahkan alternatif) pada iklan, berita, diskusi publik, serta media sosial. Logika formal berada pada Rumpun 01, pembuktian matematis pada Rumpun 03, dan retorika lanjutan pada Bidang Bahasa.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas identifikasi, klasifikasi, dan pembantahan falasi logis informal (ad hominem, otoritas palsu, suara terbanyak, generalisasi terburu-buru, dikotomi palsu, pergeseran beban bukti, sebab-akibat keliru, tradisi, ancaman/rayuan, analogi lemah, dan merendahkan alternatif; ditambah latihan terapan lereng licin dan orang-orangan sawah pada Bab 15 dan 18) pada iklan, berita, diskusi publik, serta media sosial. Logika formal berada pada Rumpun 01, pembuktian matematis pada Rumpun 03, dan retorika lanjutan pada Bidang Bahasa.</p>
 
 <p><strong>Catatan:</strong> Blueprint Buku 31 terdiri atas 18 bab dan 96 subbab (5–6 subbab per bab) sebagai panduan penulisan naskah buku ajar penalaran dan falasi logis dalam Bahasa Indonesia baku untuk pembaca pemula hingga menengah.</p>
 
@@ -49,7 +49,7 @@
 <li><strong>Latihan 1:</strong> “Suplemen ini aman untuk semua orang karena banyak pembeli memberi ulasan positif.” <strong>Kunci:</strong> Falasi suara terbanyak atau dukungan popularitas; ulasan tidak membuktikan keamanan universal dan bukan pengganti data keselamatan.</li>
 <li><strong>Latihan 2:</strong> “Kelas membaca yang saya ikuti membantu saya memahami cerita, jadi metode itu paling baik untuk semua jenjang.” <strong>Kunci:</strong> Generalisasi tergesa-gesa dari satu pengalaman. Perlu bukti dari kelompok yang lebih luas dan beragam.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pengenalan ini menjadi dasar untuk menilai klaim iklan pada subbab B. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -76,7 +76,7 @@
 <li><strong>Latihan 1:</strong> Iklan balsem menyebut produknya paling efektif karena berlabel “favorit pembeli” di toko daring. <strong>Kunci:</strong> Falasi suara terbanyak; label itu menunjukkan pilihan pembeli dalam konteks tertentu, bukan perbandingan efektivitas klinis.</li>
 <li><strong>Latihan 2:</strong> Promosi serbuk vitamin menyatakan produk aman untuk semua orang karena seorang ahli gizi menyebut kandungannya “menarik”. <strong>Kunci:</strong> Kesimpulan melampaui dukungan. Komentar tentang kandungan bukan penilaian keamanan universal; otoritas tersebut tidak relevan dengan klaim keselamatan itu.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pengenalan falasi pada promosi yang tingkat bahayanya dinilai di subbab D. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -103,7 +103,7 @@
 <li><strong>Latihan 1:</strong> “Saya melihat di beberapa video bahwa teh tertentu meningkatkan daya ingat, jadi klaim itu pasti benar.” <strong>Kunci:</strong> Pengulangan bukan bukti; klaim mengandalkan keakraban, bukan data tentang dampak teh pada daya ingat.</li>
 <li><strong>Latihan 2:</strong> “Buku bergambar membuat keponakan saya suka membaca, maka semua anak akan lebih gemar membaca dengannya.” <strong>Kunci:</strong> Generalisasi tergesa-gesa dari satu pengalaman. Minat anak berbeda; diperlukan bukti yang mewakili kelompok lebih luas.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Memahami pengaruh kesan dan pengalaman membantu pembaca menilai bahaya klaim pada subbab D. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -130,7 +130,7 @@
 <li><strong>Latihan 1:</strong> Poster mengajak pengunjung perpustakaan mencoba sesi puisi sepuluh menit karena peserta sebelumnya merasa senang. <strong>Kunci:</strong> Kesaksian tidak membuktikan semua orang menyukainya, tetapi dampak keputusan biasanya rendah. Catat kelemahan dukungan tanpa membesar-besarkan bahaya.</li>
 <li><strong>Latihan 2:</strong> Pesan grup menyatakan “satu tablet herbal cukup menggantikan konsultasi medis karena tetangga saya merasa lebih sehat.” <strong>Kunci:</strong> Kesaksian tunggal tidak mendukung penggantian konsultasi. Potensi bahaya tinggi karena pemeriksaan dapat tertunda; jangan jadikan pesan dasar keputusan kesehatan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Penilaian risiko memakai pembahasan kesaksian dan bukti pada subbab B untuk menentukan kehati-hatian. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -157,7 +157,7 @@
 <li><strong>Latihan 1:</strong> “Pusat kesehatan itu pasti buruk karena saya pernah menunggu lama di sana.” <strong>Kunci:</strong> Generalisasi tergesa-gesa; satu pengalaman tidak cukup menilai mutu layanan secara keseluruhan. Perlu pengalaman lebih luas dan ukuran mutu yang jelas.</li>
 <li><strong>Latihan 2:</strong> “Jangan percaya usulan menambah jam membaca dari Rani; ia sendiri sering memilih buku komik.” <strong>Kunci:</strong> Serangan pribadi atau ad hominem yang tidak relevan. Pilihan buku Rani tidak membantah alasan tentang manfaat atau kelayakan penambahan jam membaca.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menggabungkan pengenalan pola pada subbab A dengan contoh promosi dan kampanye dari subbab B. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -184,7 +184,7 @@
 <li><strong>Latihan 1:</strong> Kampanye literasi menyatakan membaca berpasangan meningkatkan pemahaman karena kelompok kecil peserta memberi tanggapan positif. <strong>Kunci:</strong> Tanggapan positif mengukur kepuasan, bukan langsung pemahaman. Minta hasil pemahaman terukur dan kelompok yang lebih mewakili sebelum menyimpulkan peningkatan.</li>
 <li><strong>Latihan 2:</strong> “Usulan memakai buku audio tak perlu dibahas karena pengusulnya kurang pandai berbicara.” <strong>Kunci:</strong> Pernyataan itu menyerang pribadi, bukan usulan. Minta alasan mengenai akses, biaya, atau dampak buku audio; kemampuan berbicara pengusul tidak menentukan benar-salahnya usulan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: pengantar dan dampak falasi (Bab 1); jenis falasi spesifik dibahas di Bab 2–12, logika formal di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: pengantar (Bab 1); jenis falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini mengubah identifikasi pola pada subbab E menjadi evaluasi dan bantahan relevan. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -216,7 +216,7 @@
 <li><strong>Latihan 2:</strong> Dalam rapat warga, Nala meminta bukti biaya sebelum menyetujui pemasangan lampu baru. Arman berkata, “Kamu hanya ingin menunda karena rumahmu sudah terang.” <strong>Kunci:</strong> Ini menyerang dugaan motif Nala, bukan menjawab permintaan bukti. Arman perlu menyajikan perkiraan biaya atau alasan relevan lainnya.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: serangan terhadap penutur/ad hominem (Bab 2); variasi tidak relevan lain dibahas di Bab 3–4, bukti formal di Rumpun 03.</p>
+<p>Batas: ad hominem (Bab 2); otoritas/mayoritas di Bab 3–4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk menilai dialog dan bantahan pada subbab B dan E; Sumber: Hurley, P. J. &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.</p>
 <h4>Kesalahan umum</h4>
@@ -244,7 +244,7 @@
 <li><strong>Latihan 2:</strong> Dalam rapat warga, Hasan meminta laporan jumlah keluhan sebelum mengusulkan penjagaan tambahan. Yuni berkata, “Kamu sendiri jarang ikut ronda, jadi pertanyaanmu tidak penting.” <strong>Kunci:</strong> Ini ad hominem yang mengalihkan pembahasan dari kebutuhan data. Kehadiran Hasan mungkin relevan jika ia mengaku berpengalaman ronda, tetapi tidak membatalkan permintaan laporan keluhan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: serangan terhadap penutur/ad hominem (Bab 2); variasi tidak relevan lain dibahas di Bab 3–4, bukti formal di Rumpun 03.</p>
+<p>Batas: ad hominem (Bab 2); otoritas/mayoritas di Bab 3–4.</p>
 <h4>Keterkaitan</h4>
 <p>Dialog ini menerapkan pembedaan klaim dan penutur dari subbab A sebelum alasan diperiksa lebih lanjut pada subbab E; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -272,7 +272,7 @@
 <li><strong>Latihan 2:</strong> Dalam pemilihan ketua OSIS, Bagas mengusulkan pengingat kegiatan melalui akun resmi sekolah. Rina berkata, “Bagas tidak pernah mengelola akun itu, jadi ia tidak boleh mengusulkan apa pun.” <strong>Kunci:</strong> Ini menolak pengusul secara berlebihan. Kurangnya pengalaman dapat menjadi alasan meminta rencana atau pendamping, bukan bukti usulan pasti gagal.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: serangan terhadap penutur/ad hominem (Bab 2); variasi tidak relevan lain dibahas di Bab 3–4, bukti formal di Rumpun 03.</p>
+<p>Batas: ad hominem (Bab 2); otoritas/mayoritas di Bab 3–4.</p>
 <h4>Keterkaitan</h4>
 <p>Kriteria kelayakan membantu membedakan kritik isi dari serangan terhadap penutur pada subbab A; Sumber: Bowell, T. &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -300,7 +300,7 @@
 <li><strong>Latihan 2:</strong> Dalam pemilihan ketua OSIS, Rafi mengusulkan sesi tanya jawab terbuka dengan calon pengurus. Nisa berkata, “Rafi pernah gugup saat presentasi, maka sesi itu tidak berguna.” <strong>Kunci:</strong> Ini ad hominem yang menggantikan evaluasi format. Kegunaan sesi belum terbantah; nilai rancangan pertanyaan, waktu, dan partisipasi siswa.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: serangan terhadap penutur/ad hominem (Bab 2); variasi tidak relevan lain dibahas di Bab 3–4, bukti formal di Rumpun 03.</p>
+<p>Batas: ad hominem (Bab 2); otoritas/mayoritas di Bab 3–4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum analisis dialog pada subbab B dan menyiapkan pemeriksaan bantahan pada subbab E; Sumber: Copi, I. M. &amp; Cohen, C. &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -328,7 +328,7 @@
 <li><strong>Latihan 2:</strong> Dalam rapat warga, Riko mengusulkan penanaman pohon di tepi jalan. Warga lain berkata, “Ia punya usaha bibit, jadi perkiraan biaya dan manfaatnya pasti salah.” <strong>Kunci:</strong> Ini serangan keadaan yang menganggap kepentingan otomatis membatalkan klaim. Ungkap dan periksa kepentingan Riko, tetapi uji perkiraan dengan data pembanding, bukan menolaknya tanpa pemeriksaan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: serangan terhadap penutur/ad hominem (Bab 2); variasi tidak relevan lain dibahas di Bab 3–4, bukti formal di Rumpun 03.</p>
+<p>Batas: ad hominem (Bab 2); otoritas/mayoritas di Bab 3–4.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan ini menerapkan pembedaan relevansi dari subbab C dan membedakan variasi ad hominem; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -359,7 +359,7 @@
 <li><strong>Latihan 1:</strong> Pesulap populer menulis, “Kopi Kedai Purnama menurunkan tekanan darah karena saya meminumnya sebelum tampil.” <strong>Kunci:</strong> Ini falasi otoritas disertai anekdot. Popularitas dan pengalaman pribadi tidak membuktikan efek medis; klaim perlu bukti kesehatan yang dapat diuji.</li>
 <li><strong>Latihan 2:</strong> Aktor dengan banyak pengikut berkata, “Semua orang pasti menyukai mi Warung Lada karena saya menyukainya.” <strong>Kunci:</strong> Argumen mengandalkan ketenaran dan menggeneralisasi selera pribadi. Kesukaan satu orang tidak membuktikan kesukaan semua orang.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: rujukan otoritas tidak sah (Bab 3); tekanan suara mayoritas di Bab 4, generalisasi di Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Batas: otoritas tak sah (Bab 3); mayoritas Bab 4, sampel Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar menilai dukungan tokoh dalam iklan dan ulasan berikutnya; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -386,7 +386,7 @@
 <li><strong>Latihan 1:</strong> Komedian terkenal berkata, “Aplikasi ini selalu melindungi data pembayaran karena saya menggunakannya.” <strong>Kunci:</strong> Ini falasi otoritas jika penggunaan komedian dijadikan bukti keamanan. Keamanan perlu ditunjukkan lewat informasi teknis atau audit relevan, bukan popularitas pengguna.</li>
 <li><strong>Latihan 2:</strong> Perancang sepatu menyatakan sol tertentu lulus uji ketahanan, dengan metode dan hasil yang dipublikasikan; ia juga menyebut dirinya perancang. <strong>Kunci:</strong> Tidak cukup alasan untuk menyebutnya falasi otoritas. Hasil uji dapat dinilai; keahlian memberi konteks, bukan menggantikan bukti.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: rujukan otoritas tidak sah (Bab 3); tekanan suara mayoritas di Bab 4, generalisasi di Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Batas: otoritas tak sah (Bab 3); mayoritas Bab 4, sampel Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan penilaian otoritas pada klaim komersial sebelum menilai kelayakan sumber ulasan; Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -413,7 +413,7 @@
 <li><strong>Latihan 1:</strong> Pengulas anonim memberi Dapur Taman satu bintang dan menulis, “Tempat ini pasti meracuni pelanggan,” tanpa bukti atau keterangan kunjungan. <strong>Kunci:</strong> Klaim tidak didukung memadai. Nilai bintang bukan bukti tuduhan; minta rincian dan bukti relevan sebelum menerima klaim serius.</li>
 <li><strong>Latihan 2:</strong> Chef terkenal merekomendasikan Kafe Sore karena “kopinya enak”, tanpa menjelaskan apakah ia pernah mencicipinya atau dasar penilaian. <strong>Kunci:</strong> Status chef tidak cukup membuktikan penilaian. Keahliannya mungkin relevan terhadap rasa, tetapi pengalaman dan alasannya belum jelas.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: rujukan otoritas tidak sah (Bab 3); tekanan suara mayoritas di Bab 4, generalisasi di Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Batas: otoritas tak sah (Bab 3); mayoritas Bab 4, sampel Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memberi kriteria menilai ulasan sebelum merangkum pola falasi pada subbab D; Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -440,7 +440,7 @@
 <li><strong>Latihan 1:</strong> Pembawa acara terkenal menulis, “Pelayanan Kedai Ranting cepat pada kunjungan Selasa, jadi pasti selalu cepat.” <strong>Kunci:</strong> Ini generalisasi berlebihan dari satu kunjungan; ketenaran tidak menambah bukti untuk hari lain. Kesimpulan tepat: pelayanan terasa cepat pada kunjungan Selasa itu.</li>
 <li><strong>Latihan 2:</strong> Penulis ulasan membandingkan tiga restoran yang dikunjungi, menjelaskan kriteria rasa dan harga, lalu menyebut satu paling sesuai bagi pembaca yang mencari makan siang murah. <strong>Kunci:</strong> Ini tidak otomatis falasi otoritas. Kesimpulan dibatasi kriteria dan perbandingan; kecukupan sampel serta alasannya tetap dapat diperiksa.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: rujukan otoritas tidak sah (Bab 3); tekanan suara mayoritas di Bab 4, generalisasi di Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Batas: otoritas tak sah (Bab 3); mayoritas Bab 4, sampel Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum penilaian otoritas pada rekomendasi dan ulasan sebelum pembaca mencatat nama polanya; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -467,7 +467,7 @@
 <li><strong>Latihan 1:</strong> Influencer perjalanan berkata, “Hotel dekat Restoran Kembang menyajikan makanan paling aman karena saya sering memotretnya.” <strong>Kunci:</strong> Catat sebagai dukungan otoritas tak memadai jika popularitas influencer dipakai untuk membuktikan keamanan. Kebiasaan memotret bukan bukti pemeriksaan pangan.</li>
 <li><strong>Latihan 2:</strong> Ahli keamanan pangan menilai laporan inspeksi resmi restoran dan menyebut temuan spesifik yang mendasari penilaian. <strong>Kunci:</strong> Jangan langsung menyebutnya falasi otoritas. Keahlian relevan dan temuan memberi dasar yang dapat diperiksa; nilai mutu laporan serta batas kesimpulan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: rujukan otoritas tidak sah (Bab 3); tekanan suara mayoritas di Bab 4, generalisasi di Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Batas: otoritas tak sah (Bab 3); mayoritas Bab 4, sampel Bab 5.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menutup bab dengan pencatatan pola untuk menganalisis falasi relevansi lain; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -498,7 +498,7 @@
 <li><strong>Latihan 1:</strong> “Ribuan pengguna mengunduh aplikasi saham itu tiap minggu, maka prediksi harganya pasti akurat.” <strong>Kunci:</strong> Falasi suara terbanyak. Jumlah unduhan tidak membuktikan akurasi; diperlukan data prediksi yang dapat diperiksa.</li>
 <li><strong>Latihan 2:</strong> “Banyak investor di forum memilih obligasi perusahaan itu, jadi perusahaan tersebut pasti mampu membayar utang.” <strong>Kunci:</strong> Falasi suara terbanyak. Pilihan investor tidak membuktikan kemampuan membayar; periksa informasi keuangan dan kewajiban perusahaan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar membedakan popularitas pendapat dari alasan relevan pada subbab C. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -525,7 +525,7 @@
 <li><strong>Latihan 1:</strong> “Sebagian besar siswa memilih rapat hari Jumat. Jadi, berdasarkan pemungutan suara kelas, rapat dijadwalkan Jumat.” <strong>Kunci:</strong> Bukan falasi jika pemungutan suara disepakati sebagai cara menentukan jadwal. Suara relevan untuk memilih waktu yang dikehendaki.</li>
 <li><strong>Latihan 2:</strong> “Dina menang sebagai ketua kelas, jadi rencana anggarannya pasti paling hemat.” <strong>Kunci:</strong> Falasi suara terbanyak. Kemenangan menentukan siapa yang terpilih, bukan kehematan rencana; periksa rincian pemasukan dan pengeluaran.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Pembedaan pilihan prosedural dan klaim faktual membantu menguji relevansi pada subbab C. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -552,7 +552,7 @@
 <li><strong>Latihan 1:</strong> “Banyak warga menandatangani petisi mempertahankan pohon di tepi jalan, maka pohon itu pasti tidak membahayakan pengguna jalan.” <strong>Kunci:</strong> Falasi suara terbanyak. Dukungan warga tidak membuktikan keselamatan pohon; periksa batang dan cabangnya oleh pihak berwenang.</li>
 <li><strong>Latihan 2:</strong> “Empat laboratorium independen mendapat hasil pengukuran sejalan dari sampel air yang sama; hasil itu layak dipertimbangkan sebagai bukti pencemaran.” <strong>Kunci:</strong> Tidak otomatis falasi suara terbanyak. Alasannya berupa hasil pengukuran, bukan popularitas pendapat; metode, mutu sampel, dan independensi tetap perlu diperiksa.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan kelayakan menjadi dasar membantah alasan tidak relevan pada subbab F. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -579,7 +579,7 @@
 <li><strong>Latihan 1:</strong> “Banyak peserta forum menyebut dana investasi digital X sebagai favorit; jadi dana itu favorit di kalangan peserta forum tersebut.” <strong>Kunci:</strong> Kesimpulan sepadan, bukan falasi suara terbanyak, jika laporan akurat. Kesimpulan hanya menyatakan popularitas dalam kelompok itu, bukan keamanan atau keuntungan.</li>
 <li><strong>Latihan 2:</strong> “Mayoritas anggota komunitas investasi memilih aset Y, maka nilainya tidak mungkin turun.” <strong>Kunci:</strong> Falasi suara terbanyak. Pilihan anggota tidak membuktikan pergerakan nilai; klaim “tidak mungkin turun” memerlukan bukti kuat dan tidak didukung jumlah pemilih.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pembedaan popularitas dan kebenaran dari subbab A. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -606,7 +606,7 @@
 <li><strong>Latihan 1:</strong> “Tagar petisi membersihkan pantai dibagikan puluhan ribu kali, jadi pantai itu pasti mengandung bahan beracun.” <strong>Kunci:</strong> Falasi suara terbanyak. Jumlah pembagian menunjukkan jangkauan, bukan kandungan pantai; diperlukan hasil uji sampel.</li>
 <li><strong>Latihan 2:</strong> “Sebagian besar anggota klub memilih formulir petisi yang sama untuk menyampaikan usulan kepada pemerintah kota.” <strong>Kunci:</strong> Belum cukup informasi untuk menyebutnya falasi suara terbanyak. Kalimat itu melaporkan pilihan cara, bukan membuktikan klaim lingkungan. Periksa konteks kesimpulan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menggabungkan pengenalan pola pada subbab A dan pembatasan kesimpulan pada subbab D. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -633,7 +633,7 @@
 <li><strong>Latihan 1:</strong> “Semua orang di grup membeli koin digital Q, jadi harganya pasti naik. Kamu keliru karena anggota grup itu tidak berpendidikan.” <strong>Kunci:</strong> Argumen awal memakai falasi suara terbanyak, tetapi bantahannya menyerang anggota grup. Bantahan lebih baik: “Keputusan banyak anggota tidak menjamin harga naik; periksa kondisi pasar dan risiko, sebab harga tetap dapat turun.”</li>
 <li><strong>Latihan 2:</strong> “Banyak warga menolak turbin angin, jadi lokasi itu pasti tidak layak.” <strong>Kunci:</strong> Argumen awal memakai falasi suara terbanyak: jumlah penolak tidak membuktikan kelayakan. Pendapat warga penting untuk memahami penerimaan sosial, tetapi kelayakan teknis dan lingkungan perlu dinilai dari data angin, dampak, dan kriteria perizinan. Ini belum membuktikan lokasi pasti layak.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: falasi suara terbanyak/ad populum (Bab 4); otoritas di Bab 3, rayuan emosi di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Batas: suara terbanyak (Bab 4); otoritas Bab 3, emosi Bab 10.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi pengujian relevansi pada subbab C dengan bantahan terukur terhadap lompatan inferensial. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -666,7 +666,7 @@
 <li><strong>Latihan 2:</strong> “Dua pagi berturut-turut di Desa Lembah berkabut; berarti desa itu berkabut sepanjang tahun.” <strong>Kunci:</strong> Generalisasi cepat karena pengamatan hanya mencakup dua pagi, bukan waktu dan musim lain.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: generalisasi terburu-buru (Bab 5); sebab-akibat keliru di Bab 8, statistika inferensial di Bidang Statistika.</p>
+<p>Batas: generalisasi cepat (Bab 5); kausal Bab 8, statistika lanjut terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar pemeriksaan keterwakilan sampel pada subbab C; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -695,7 +695,7 @@
 <li><strong>Latihan 2:</strong> “Mira tidak lulus ujian praktik laboratorium, berarti sebagian besar peserta tidak mampu menggunakan alat.” <strong>Kunci:</strong> Generalisasi cepat: kegagalan satu peserta tidak cukup untuk menyimpulkan hasil sebagian besar peserta.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: generalisasi terburu-buru (Bab 5); sebab-akibat keliru di Bab 8, statistika inferensial di Bidang Statistika.</p>
+<p>Batas: generalisasi cepat (Bab 5); kausal Bab 8, statistika lanjut terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan gagasan sampel terbatas pada hasil kelompok dan menyiapkan pemeriksaan kelayakan di subbab C; Sumber: Hurley, P. J. dan Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.3.</p>
 <h4>Kesalahan umum</h4>
@@ -724,7 +724,7 @@
 <li><strong>Latihan 2:</strong> “Tiga siswa bernilai tertinggi menyatakan ujian mudah, jadi ujian itu mudah bagi seluruh kelas.” <strong>Kunci:</strong> Generalisasi cepat dengan sampel bias: siswa bernilai tertinggi tidak mewakili pengalaman seluruh kelas.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: generalisasi terburu-buru (Bab 5); sebab-akibat keliru di Bab 8, statistika inferensial di Bidang Statistika.</p>
+<p>Batas: generalisasi cepat (Bab 5); kausal Bab 8, statistika lanjut terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini membantu menilai bukti cuaca di subbab A dan hasil ujian di subbab B; Sumber: Copi, I. M., Cohen, C., dan Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -753,7 +753,7 @@
 <li><strong>Latihan 2:</strong> “Dari delapan siswa di sesi konsultasi, enam meminta latihan tambahan; seluruh angkatan membutuhkan lebih banyak latihan.” <strong>Kunci:</strong> Generalisasi cepat: peserta sesi mungkin tidak mewakili angkatan. Batasi simpulan pada delapan siswa atau lakukan survei yang lebih mewakili.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: generalisasi terburu-buru (Bab 5); sebab-akibat keliru di Bab 8, statistika inferensial di Bidang Statistika.</p>
+<p>Batas: generalisasi cepat (Bab 5); kausal Bab 8, statistika lanjut terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pemeriksaan kelayakan dari subbab C dengan menyesuaikan kekuatan kalimat kesimpulan; Sumber: Bowell, T. dan Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -782,7 +782,7 @@
 <li><strong>Latihan 2:</strong> “Tiga siswa seusai ujian mengatakan soalnya sulit; berarti seluruh kelas menilainya sulit.” Bantahan: “Saya tidak setuju, menurut saya soalnya mudah.” <strong>Kunci:</strong> Klaim awal berisiko menjadi generalisasi cepat karena sampelnya kecil. Pendapat satu orang juga tidak mengukur penilaian kelas; diperlukan survei lebih mewakili atau data lain.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: generalisasi terburu-buru (Bab 5); sebab-akibat keliru di Bab 8, statistika inferensial di Bidang Statistika.</p>
+<p>Batas: generalisasi cepat (Bab 5); kausal Bab 8, statistika lanjut terpisah.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi subbab D dengan menguji relevansi alasan untuk menolak atau membatasi kesimpulan; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -813,7 +813,7 @@
 <li><strong>Latihan 1:</strong> “Untuk membayar servis sepeda, kita harus menghentikan semua rekreasi keluarga atau tidak akan bisa membayar.” <strong>Kunci:</strong> Dikotomi palsu jika tak ada bukti bahwa hanya dua pilihan itu yang tersedia. Keluarga mungkin dapat mengurangi rekreasi sebagian, memakai tabungan, atau menjadwalkan servis setelah membandingkan biaya dan urgensi.</li>
 <li><strong>Latihan 2:</strong> “Kota harus membangun jalan layang atau menerima kemacetan selamanya.” <strong>Kunci:</strong> Dikotomi palsu karena kebijakan tidak terbatas pada dua opsi tersebut. Perbaikan angkutan umum, pengaturan lampu lalu lintas, atau manajemen permintaan perjalanan juga perlu dinilai.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: dikotomi palsu (Bab 6); pengurangan alternatif dengan ejekan di Bab 12, logika proposisional di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: dikotomi palsu (Bab 6); ejekan alternatif di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk menguji kelayakan pilihan pada Subbab C. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -840,7 +840,7 @@
 <li><strong>Latihan 1:</strong> Bima berkata, “Kita harus berhenti membeli semua makanan siap saji atau tagihan listrik bulan ini tidak terbayar.” <strong>Kunci:</strong> Berpotensi dikotomi palsu karena ia belum menunjukkan bahwa penghematan lain atau pengurangan sebagian pembelian tidak cukup. Tanyakan besar kekurangan anggaran dan opsi penghematan yang sudah dibandingkan.</li>
 <li><strong>Latihan 2:</strong> Seorang anggota dewan berkata, “Kalau bukan menutup halte di pinggir kota, berarti kita tidak peduli pada ketepatan waktu bus.” <strong>Kunci:</strong> Dikotomi palsu: kepedulian pada ketepatan waktu tidak mengharuskan halte ditutup. Penyesuaian jadwal atau waktu perjalanan dapat dinilai dengan data.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: dikotomi palsu (Bab 6); pengurangan alternatif dengan ejekan di Bab 12, logika proposisional di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: dikotomi palsu (Bab 6); ejekan alternatif di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan definisi pada Subbab A dalam dialog dan menyiapkan pemeriksaan alternatif pada Subbab C. Sumber: Bowell, T. &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -867,7 +867,7 @@
 <li><strong>Latihan 1:</strong> “Keluarga harus membatalkan perjalanan akhir pekan atau memakai seluruh dana darurat untuk memperbaiki kulkas.” <strong>Kunci:</strong> Berpotensi dikotomi palsu. Perkiraan biaya servis, pilihan penyedia lain, atau penundaan pengeluaran nonmendesak dapat menjadi alternatif; kelayakannya bergantung pada kondisi kulkas dan anggaran.</li>
 <li><strong>Latihan 2:</strong> “Agar bus tidak terlambat, kota harus menghapus semua halte di jalan utama atau membiarkan jadwal terus kacau.” <strong>Kunci:</strong> Dikotomi palsu jika belum ada bukti bahwa pengaturan lampu lalu lintas atau penataan sebagian halte tidak layak. Nilai alternatif berdasarkan penyebab keterlambatan, bukan dengan menganggapnya pasti berhasil.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: dikotomi palsu (Bab 6); pengurangan alternatif dengan ejekan di Bab 12, logika proposisional di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: dikotomi palsu (Bab 6); ejekan alternatif di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menguji alternatif dari Subbab B sebelum simpulan pada Subbab D. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -894,7 +894,7 @@
 <li><strong>Latihan 1:</strong> Keluarga mendapati biaya servis komputer dapat dibayar dengan mengurangi belanja hiburan selama dua bulan, tanpa memakai dana darurat. Bagaimana menilai klaim, “Kita harus memakai dana darurat atau tidak bisa memperbaiki komputer”? <strong>Kunci:</strong> Dikotomi palsu karena ada alternatif relevan dan layak, yaitu mengurangi belanja hiburan. Temuan ini tidak membuktikan bahwa semua bentuk penghematan lain juga layak.</li>
 <li><strong>Latihan 2:</strong> Kota menyatakan jembatan hanya dapat ditutup sementara atau dibuka dengan batas beban tertentu. Laporan teknis memastikan tidak ada opsi penggunaan lain yang aman sampai perbaikan selesai. Apakah ini dikotomi palsu? <strong>Kunci:</strong> Belum ada dasar untuk menyebutnya dikotomi palsu, sebab laporan mendukung pembatasan pilihan dalam konteks tersebut. Simpulan bergantung pada kelengkapan dan ketepatan laporan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: dikotomi palsu (Bab 6); pengurangan alternatif dengan ejekan di Bab 12, logika proposisional di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: dikotomi palsu (Bab 6); ejekan alternatif di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum pemeriksaan kelayakan pada Subbab C dan mengantar pencatatan pola pada Subbab E. Sumber: Copi, I. M., Cohen, C. &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -921,7 +921,7 @@
 <li><strong>Latihan 1:</strong> “Untuk mengurangi biaya perjalanan kerja bulan ini, saya hanya bisa membatalkan semua perjalanan atau tetap membayar penuh,” kata seorang pegawai yang belum memeriksa kemungkinan berbagi kendaraan. <strong>Kunci:</strong> Berpotensi dikotomi palsu karena berbagi kendaraan merupakan alternatif relevan yang belum diperiksa. Label ini menilai kelengkapan argumen, bukan memastikan opsi itu tersedia setiap hari.</li>
 <li><strong>Latihan 2:</strong> “Untuk menyeberangi sungai saat jembatan diperbaiki, warga harus memakai feri yang tersedia atau menunda perjalanan; tidak ada layanan lain,” kata petugas setelah jadwal feri dan penutupan jembatan dikonfirmasi. <strong>Kunci:</strong> Belum cukup alasan untuk menyebutnya dikotomi palsu. Berdasarkan informasi yang ada, dua opsi itu mungkin mencakup pilihan yang tersedia.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: dikotomi palsu (Bab 6); pengurangan alternatif dengan ejekan di Bab 12, logika proposisional di Rumpun 01.</p>
+<h4>Batas Cakupan</h4><p>Batas: dikotomi palsu (Bab 6); ejekan alternatif di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menamai pola yang dianalisis sejak Subbab A dan membedakannya dari pembatasan pilihan yang beralasan. Sumber: Hurley, P. J. &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -953,7 +953,7 @@
 <li><strong>Latihan 2:</strong> Sari berkata, “Saya belum menemukan penelitian yang memastikan ramuan ini berbahaya, jadi aman diminum semua orang.” <strong>Kunci:</strong> Ketiadaan bukti bahaya yang diketahui tidak membuktikan ramuan aman. Klaim universal itu memerlukan dukungan; tidak adanya temuan bukan bukti ketiadaan risiko.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar menilai dialog dan bantahan pada subbab B dan F. Sumber: Walton, D. (2008), <i>Informal Logic: A Pragmatic Approach</i>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -981,7 +981,7 @@
 <li><strong>Latihan 2:</strong> Mira menduga teh daun Y mungkin membantu sebagian orang merasa lebih nyaman, tetapi mengaku belum punya bukti kuat. Arga meminta pengujian sebelum klaim dijadikan saran umum. <strong>Kunci:</strong> Belum tampak penggeseran beban bukti. Mira membatasi klaim; Arga meminta pengujian, bukan menyatakan klaim salah karena belum terbukti.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pembedaan pengaju klaim dan penanya dari subbab A. Sumber: Walton, D. (2008), <i>Informal Logic: A Pragmatic Approach</i>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1009,7 +1009,7 @@
 <li><strong>Latihan 2:</strong> Galih mengklaim pola makan rendah gula membantunya mengurangi minuman manis, lalu menunjukkan catatan konsumsi sebulan dan membatasi simpulan pada pengalamannya. <strong>Kunci:</strong> Tidak cukup alasan untuk menandai penggeseran beban bukti. Catatannya relevan bagi laporan pribadi, tetapi belum membuktikan manfaat umum.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memperdalam penilaian dialog pada subbab B dengan membandingkan bukti dan cakupan klaim. Sumber: Bowell, T., &amp; Kemp, G. (2015), <i>Critical Thinking: A Concise Guide</i>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1037,7 +1037,7 @@
 <li><strong>Latihan 2:</strong> Yoga berkata, “Saya tidak tahu apakah teh bunga Q mengurangi mual. Saya hanya menemukan bahwa seorang teman merasa lebih nyaman.” <strong>Kunci:</strong> Tidak tampak penggeseran beban bukti. Yoga mengakui ketidakpastian; bukti anekdotal itu belum cukup menetapkan manfaat umum.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum penilaian alasan pada subbab A–C dan menyiapkan latihan pola pada subbab E. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <i>A Concise Introduction to Logic</i>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1065,7 +1065,7 @@
 <li><strong>Latihan 2:</strong> Wulan membaca laporan kecil yang menguji minuman oat pada sekelompok peserta. Hasilnya belum cukup untuk menyatakan manfaat umum, jadi ia bertanya apakah ada penelitian lebih besar. <strong>Kunci:</strong> Tidak tampak penggeseran beban bukti. Wulan membatasi simpulan dan meminta bukti tambahan, bukan memakai ketiadaan bukti lawan untuk menerima klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menerapkan kriteria kelayakan dari subbab C dan menyiapkan pemeriksaan bantahan pada subbab F. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <i>Introduction to Logic</i>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1093,7 +1093,7 @@
 <li><strong>Latihan 2:</strong> Hadi merasa lebih kenyang setelah menambahkan kacang ke sarapan, tetapi tidak tahu apakah efek itu berlaku bagi orang lain. <strong>Kunci:</strong> Tidak tampak penggeseran beban bukti. Hadi membatasi klaim pada pengalamannya dan tidak meminta orang lain membuktikan negasi klaim umum.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: pergeseran beban bukti (Bab 7); falasi otoritas di Bab 3, prinsip pembuktian formal di Rumpun 03.</p>
+<p>Batas: beban bukti (Bab 7); otoritas Bab 3, bukti formal di Rumpun 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi simpulan pada subbab D dengan merumuskan tanggapan relevan terhadap penggeseran beban bukti. Sumber: Walton, D. (2008), <i>Informal Logic: A Pragmatic Approach</i>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1125,7 +1125,7 @@
 <li><strong>Latihan 2:</strong> Pada minggu ketika banyak siswa belajar kelompok, nilai rata-rata kelas naik. Seorang siswa menyatakan belajar kelompok menyebabkannya. <strong>Kunci:</strong> Korelasi belum membuktikan sebab; persiapan guru atau perubahan komposisi peserta bisa menjadi faktor alternatif.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: kesalahan hubungan sebab-akibat/post hoc (Bab 8); generalisasi sampel kecil di Bab 5, korelasi statistik di Statistika.</p>
+<p>Batas: post hoc/kausal (Bab 8); sampel Bab 5, korelasi di Statistika.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk menilai contoh dan penjelasan alternatif berikutnya; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1153,7 +1153,7 @@
 <li><strong>Latihan 2:</strong> Seorang siswa tidur lebih awal selama tiga malam sebelum ujian, lalu merasa lebih segar. Ia menyimpulkan perubahan tidur pasti meningkatkan nilainya. <strong>Kunci:</strong> Urutan itu tidak membuktikan sebab; persiapan materi, kesehatan, dan kesulitan ujian juga perlu dipertimbangkan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: kesalahan hubungan sebab-akibat/post hoc (Bab 8); generalisasi sampel kecil di Bab 5, korelasi statistik di Statistika.</p>
+<p>Batas: post hoc/kausal (Bab 8); sampel Bab 5, korelasi di Statistika.</p>
 <h4>Keterkaitan</h4>
 <p>Contoh trafik menerapkan pembedaan sebab dan urutan waktu dari subbab A; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1181,7 +1181,7 @@
 <li><strong>Latihan 2:</strong> Siswa yang belajar lebih lama mendapat nilai lebih tinggi dalam satu kelas. Peneliti menyimpulkan durasi belajar pasti satu-satunya sebab. <strong>Kunci:</strong> Kesimpulan melampaui korelasi; kemampuan awal, metode belajar, dan kesulitan soal dapat memengaruhi nilai.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: kesalahan hubungan sebab-akibat/post hoc (Bab 8); generalisasi sampel kecil di Bab 5, korelasi statistik di Statistika.</p>
+<p>Batas: post hoc/kausal (Bab 8); sampel Bab 5, korelasi di Statistika.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memberi alat untuk mengevaluasi contoh B dan menyiapkan kesimpulan pada D; Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1209,7 +1209,7 @@
 <li><strong>Latihan 2:</strong> Siswa yang membuat rangkuman mendapat nilai lebih baik dalam satu kelas. Guru menyatakan rangkuman mungkin bermanfaat, tetapi perlu membandingkan kemampuan awal dan kebiasaan belajar lain. <strong>Kunci:</strong> Kesimpulan ini berhati-hati, bukan falasi; klaim dibatasi dan informasi tambahan yang diperlukan disebutkan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: kesalahan hubungan sebab-akibat/post hoc (Bab 8); generalisasi sampel kecil di Bab 5, korelasi statistik di Statistika.</p>
+<p>Batas: post hoc/kausal (Bab 8); sampel Bab 5, korelasi di Statistika.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai pemeriksaan kelayakan dari C untuk menyusun klaim proporsional; Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1237,7 +1237,7 @@
 <li><strong>Latihan 2:</strong> Tim menyatakan trafik naik karena halaman dimuat lebih cepat. Seorang anggota membantah, “Kecepatan tidak mungkin berpengaruh karena perubahan dilakukan sebelum trafik naik.” <strong>Kunci:</strong> Bantahan lemah: perubahan yang mendahului kenaikan konsisten dengan urutan kausal, meski belum membuktikan sebab. Bantahan perlu menguji data atau faktor alternatif, bukan menolak klaim hanya berdasarkan kronologi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: kesalahan hubungan sebab-akibat/post hoc (Bab 8); generalisasi sampel kecil di Bab 5, korelasi statistik di Statistika.</p>
+<p>Batas: post hoc/kausal (Bab 8); sampel Bab 5, korelasi di Statistika.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi kesimpulan D dengan menguji apakah bantahan menyasar dukungan kausal; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1269,7 +1269,7 @@
 <li><strong>Latihan 2:</strong> “Kelompok kerja selalu makan siang bersama pada Jumat sejak dibentuk, jadi anggota yang absen berarti tidak menghargai tim.” <strong>Kunci:</strong> Falasi tradisi, disertai penilaian sikap yang tak didukung. Kebiasaan lama tidak membuktikan bahwa absen berarti kurang menghargai tim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: argumen berbasis tradisi semata (Bab 9); otoritas tokoh di Bab 3, tekanan mayoritas di Bab 4.</p>
+<p>Batas: tradisi (Bab 9); otoritas Bab 3, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini membedakan nilai sejarah kebiasaan dari alasan yang mendukungnya; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1297,7 +1297,7 @@
 <li><strong>Latihan 2:</strong> “Seragam sekolah ini memakai lambang sejak sekolah berdiri, maka lambang itu tidak boleh diperbarui.” <strong>Kunci:</strong> Falasi tradisi: usia lambang tidak membuktikan perubahan dilarang. Pertimbangkan identitas, biaya, dan pandangan warga sekolah.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: argumen berbasis tradisi semata (Bab 9); otoritas tokoh di Bab 3, tekanan mayoritas di Bab 4.</p>
+<p>Batas: tradisi (Bab 9); otoritas Bab 3, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini menerapkan pola Subbab A dan menyiapkan pemeriksaan alasan pada Subbab C; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1325,7 +1325,7 @@
 <li><strong>Latihan 2:</strong> “Tim sebaiknya menghapus ritual laporan lisan selama dua puluh menit. Catatan rapat menunjukkan isinya sudah tersedia tertulis, dan waktu yang dihemat dapat dipakai membahas hambatan proyek.” <strong>Kunci:</strong> Bukan falasi tradisi. Usulan didukung alasan tentang pengulangan informasi dan penggunaan waktu, meski hasil perubahan tetap perlu dievaluasi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: argumen berbasis tradisi semata (Bab 9); otoritas tokoh di Bab 3, tekanan mayoritas di Bab 4.</p>
+<p>Batas: tradisi (Bab 9); otoritas Bab 3, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menguji contoh Subbab B tanpa menganggap tradisi selalu salah; Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1353,7 +1353,7 @@
 <li><strong>Latihan 2:</strong> “Rapat selalu dimulai dengan laporan bergiliran, jadi semua laporan harus tetap disampaikan lisan.” <strong>Kunci:</strong> Falasi tradisi: kebiasaan memulai rapat tidak membuktikan semua laporan lisan diperlukan. Bandingkan kebutuhan informasi dengan opsi tertulis atau ringkasan sebelum menentukan format.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: argumen berbasis tradisi semata (Bab 9); otoritas tokoh di Bab 3, tekanan mayoritas di Bab 4.</p>
+<p>Batas: tradisi (Bab 9); otoritas Bab 3, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pemeriksaan kelayakan Subbab C dan menyiapkan definisi pola pada Subbab E; Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1381,7 +1381,7 @@
 <li><strong>Latihan 2:</strong> “Tim memakai ritual giliran bicara selama bertahun-tahun. Catatan rapat menunjukkan ritual itu mencegah anggota tertentu mendominasi; karena itu, tim sebaiknya mempertahankannya sambil mengevaluasi.” <strong>Kunci:</strong> Tidak cukup alasan untuk menyebutnya falasi tradisi. Kesimpulan juga didukung alasan relevan tentang pemerataan partisipasi, yang tetap dapat diperiksa.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: argumen berbasis tradisi semata (Bab 9); otoritas tokoh di Bab 3, tekanan mayoritas di Bab 4.</p>
+<p>Batas: tradisi (Bab 9); otoritas Bab 3, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum keterampilan mengenali dan menguji pola sejak Subbab A; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1413,7 +1413,7 @@
 <li><strong>Latihan 2:</strong> “Rencana evakuasi perlu ditinjau karena pintu keluar tertutup barang. Siapa pun yang menghalangi peninjauan akan dilaporkan kepada pengawas.” <strong>Kunci:</strong> Alasan pertama relevan, jadi tidak tepat menyebut seluruh argumen falasi ancaman. Ancaman pelaporan bukan bukti bahwa pintu tertutup, tetapi klaimnya punya alasan yang dapat diperiksa.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk memeriksa apakah promosi diskon memakai alasan relevan atau sekadar tekanan, sejalan dengan Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1441,7 +1441,7 @@
 <li><strong>Latihan 2:</strong> Iklan kursus memberi potongan biaya pendaftaran selama dua hari serta daftar materi dan contoh proyek peserta. <strong>Kunci:</strong> Potongan biaya tidak membuktikan mutu, tetapi materi dan contoh proyek dapat menjadi alasan relevan yang perlu diperiksa. Promosi saja tidak membuat seluruh iklan falasi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pembedaan insentif dan bukti dari Subbab A, dengan rujukan Hurley, P. J., dan Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1469,7 +1469,7 @@
 <li><strong>Latihan 2:</strong> “Mesin ini aman, sebab siapa pun yang menolak menjalankannya kehilangan uang makan.” <strong>Kunci:</strong> Ini falasi ancaman atau tekanan melalui kerugian. Uang makan tidak membuktikan keamanan; minta hasil pemeriksaan, prosedur pengamanan, dan bukti pengendalian bahaya.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini membedakan bukti dari tekanan dan menerapkan prinsip relevansi argumen dalam Copi, I. M., Cohen, C., dan Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1497,7 +1497,7 @@
 <li><strong>Latihan 2:</strong> “Jangan memasuki ruang penyimpanan karena sensor terakhir menunjukkan kadar uap melebihi batas.” <strong>Kunci:</strong> Bukan falasi ancaman; pengukuran relevan dengan larangan masuk. Ikuti prosedur keselamatan dan minta petugas berwenang memverifikasi kondisi terkini.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum penilaian alasan sebelum bantahan pada Subbab F, dengan rujukan Bowell, T., dan Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1525,7 +1525,7 @@
 <li><strong>Latihan 2:</strong> “Jangan menyalakan alat las di ruang ini sebelum ventilasi diperbaiki; pemeriksaan menunjukkan aliran udara tidak memenuhi ketentuan.” <strong>Kunci:</strong> Bukan falasi ancaman; hasil pemeriksaan relevan. Pastikan hasil dan ketentuan dapat diperiksa oleh pihak berwenang.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menggabungkan pemeriksaan iklan dan alasan keselamatan dari Subbab B dan C, selaras dengan Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1553,7 +1553,7 @@
 <li><strong>Latihan 2:</strong> Siswa menyebut falasi pada rekomendasi memakai masker di ruang berdebu. Petugas menyertakan pengukuran debu dan standar perlindungan. <strong>Kunci:</strong> Bantahan menghadirkan alasan relevan, bukan ancaman. Periksa akurasi pengukuran dan kecocokan standar.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: falasi ancaman dan rayuan emosional (Bab 10); serangan pribadi di Bab 2, suara terbanyak di Bab 4.</p>
+<p>Batas: ancaman/rayuan (Bab 10); ad hominem Bab 2, mayoritas Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan simpulan Subbab D dengan menilai alasan untuk membela atau menolak argumen, merujuk Copi, I. M., Cohen, C., dan Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1584,7 +1584,7 @@
 <li><strong>Latihan 1:</strong> “Pemain yang berlatih lebih lama biasanya menang; sekolah yang menambah jam belajar pasti meningkatkan hasil ujian.” <strong>Kunci:</strong> Analogi lemah jika dipakai untuk memastikan hasil. Latihan olahraga dan pembelajaran berbeda dalam mutu latihan, kelelahan, materi, serta pengukuran; durasi saja tidak menjamin peningkatan.</li>
 <li><strong>Latihan 2:</strong> “Regu estafet berhasil setelah setiap pelari menerima arahan sama; semua sekolah harus memakai satu metode mengajar agar berhasil.” <strong>Kunci:</strong> Analogi lemah. Keseragaman peran dalam estafet tidak membuktikan bahwa murid dengan kebutuhan, latar, dan kondisi belajar beragam memerlukan metode seragam.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: analogi dan kiasan lemah (Bab 11); dikotomi palsu di Bab 6, merendahkan alternatif di Bab 12.</p>
+<h4>Batas Cakupan</h4><p>Batas: analogi/kiasan lemah (Bab 11); dikotomi Bab 6, alternatif Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar penilaian analogi pada Subbab B; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1611,7 +1611,7 @@
 <li><strong>Latihan 1:</strong> “Sekolah seperti kebun; jika semua tanaman diberi pupuk sama, semua murid harus mendapat tugas sama agar berkembang.” <strong>Kunci:</strong> Analogi lemah. Kemiripan dalam hal tumbuh tidak membuktikan kebutuhan belajar murid seragam; kesiapan dan kebutuhan mereka berbeda.</li>
 <li><strong>Latihan 2:</strong> “Manajer mencatat kemajuan tim setiap pekan; sekolah juga perlu meninjau hasil asesmen berkala.” <strong>Kunci:</strong> Tidak otomatis falasi. Keduanya dapat dibandingkan sebagai pemantauan kemajuan, jika peninjauan dipakai untuk memperbaiki pembelajaran dan tidak menganggap sekolah identik dengan perusahaan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: analogi dan kiasan lemah (Bab 11); dikotomi palsu di Bab 6, merendahkan alternatif di Bab 12.</p>
+<h4>Batas Cakupan</h4><p>Batas: analogi/kiasan lemah (Bab 11); dikotomi Bab 6, alternatif Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan kriteria analogi lemah dari Subbab A pada kalimat debat pendidikan; Sumber: Bowell, T. &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1638,7 +1638,7 @@
 <li><strong>Latihan 1:</strong> “Pemain catur meninjau kesalahan setelah pertandingan; murid sebaiknya meninjau kesalahan setelah ujian.” <strong>Kunci:</strong> Analogi cukup layak untuk menyarankan refleksi karena keduanya melibatkan evaluasi dan peluang memperbaiki strategi. Ini tidak membuktikan semua kesalahan atau cara evaluasinya sama.</li>
 <li><strong>Latihan 2:</strong> “Satu perusahaan menghapus rapat pagi dan produktivitasnya naik; sekolah harus menghapus apel pagi agar prestasi meningkat.” <strong>Kunci:</strong> Analogi lemah. Satu hasil di perusahaan tidak membuktikan dampak kebijakan sekolah; fungsi kegiatan, penyebab, dan ukuran hasil berbeda.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: analogi dan kiasan lemah (Bab 11); dikotomi palsu di Bab 6, merendahkan alternatif di Bab 12.</p>
+<h4>Batas Cakupan</h4><p>Batas: analogi/kiasan lemah (Bab 11); dikotomi Bab 6, alternatif Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memperdalam pengujian kalimat pada Subbab B; Sumber: Hurley, P. J. &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1665,7 +1665,7 @@
 <li><strong>Latihan 1:</strong> “Atlet yang menyusun jadwal latihan lebih mudah menjaga kebiasaan; murid yang membuat jadwal belajar mungkin lebih terbantu mengatur waktu.” <strong>Kunci:</strong> Kesimpulan berhati-hati, bukan dengan sendirinya falasi. “Mungkin” sesuai dengan dukungan terbatas; jadwal tidak menjamin pemahaman atau nilai tinggi.</li>
 <li><strong>Latihan 2:</strong> “Satu sekolah yang memulai pelajaran lebih siang mengalami kenaikan kehadiran; semua sekolah akan menaikkan kehadiran jika jam masuk diubah.” <strong>Kunci:</strong> Analogi lemah dengan generalisasi berlebihan. Satu kasus tidak memastikan hasil di semua sekolah karena jarak, transportasi, kebiasaan, dan kondisi murid berbeda.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: analogi dan kiasan lemah (Bab 11); dikotomi palsu di Bab 6, merendahkan alternatif di Bab 12.</p>
+<h4>Batas Cakupan</h4><p>Batas: analogi/kiasan lemah (Bab 11); dikotomi Bab 6, alternatif Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai penilaian kelayakan Subbab C untuk mengukur kepastian kesimpulan; Sumber: Copi, I. M., Cohen, C. &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1692,7 +1692,7 @@
 <li><strong>Latihan 1:</strong> “Regu dayung maju karena setiap anggota mengikuti tempo sama; semua kelas akan lebih berhasil jika setiap murid belajar dengan kecepatan sama.” <strong>Kunci:</strong> Regu dayung menyelaraskan gerak untuk satu tugas bersama, sedangkan murid dapat memahami materi dengan kecepatan berbeda. Perbedaan relevan ini melemahkan kesimpulan tentang keseragaman belajar.</li>
 <li><strong>Latihan 2:</strong> “Klub olahraga mencatat kehadiran; sekolah dapat mencatat kehadiran murid untuk mengetahui siapa yang sering absen.” <strong>Kunci:</strong> Tidak cukup membantah bahwa klub dan sekolah berbeda. Pencatatan relevan untuk mengetahui ketidakhadiran di kedua konteks. Bantahan perlu menunjukkan masalah terkait, misalnya pencatatan tidak menjelaskan penyebab absensi atau cara menanganinya.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: analogi dan kiasan lemah (Bab 11); dikotomi palsu di Bab 6, merendahkan alternatif di Bab 12.</p>
+<h4>Batas Cakupan</h4><p>Batas: analogi/kiasan lemah (Bab 11); dikotomi Bab 6, alternatif Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi penilaian kesimpulan pada Subbab D dengan menguji alasan penyanggah; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1725,7 +1725,7 @@
 <li><strong>Latihan 2:</strong> “Jangan pilih kelas debat. Itu cuma tempat siswa berisik; kelas jurnalistik lebih bermanfaat.” Apakah kesimpulan didukung alasan cukup? <strong>Kunci:</strong> Ini falasi merendahkan pilihan lain. Kelas debat dihina tanpa ukuran manfaat atau perbandingan relevan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: merendahkan atau mengolok pilihan lain (Bab 12); dikotomi palsu di Bab 6, serangan pribadi di Bab 2.</p>
+<p>Batas: merendahkan pilihan lain (Bab 12); dikotomi Bab 6, ad hominem Bab 2.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk menilai relevansi kritik terhadap alternatif dalam percakapan; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1754,7 +1754,7 @@
 <li><strong>Latihan 2:</strong> Iqbal berkata, “Untuk laporan kelompok, kita bisa memakai tablet bersama.” Mira menjawab, “Mencatat di laptop itu cara kuno. Tablet lebih baik karena baterainya bertahan delapan jam, sedangkan laptop yang kita punya hanya empat jam.” <strong>Kunci:</strong> Belum cukup alasan untuk menyebutnya falasi. Daya baterai relevan dengan kebutuhan kerja dan perbandingannya dapat diperiksa.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: merendahkan atau mengolok pilihan lain (Bab 12); dikotomi palsu di Bab 6, serangan pribadi di Bab 2.</p>
+<p>Batas: merendahkan pilihan lain (Bab 12); dikotomi Bab 6, ad hominem Bab 2.</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini menyiapkan pemeriksaan kriteria kelayakan pada Subbab C; Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1783,7 +1783,7 @@
 <li><strong>Latihan 2:</strong> “Pakai laptop yang tersedia: perangkat itu kompatibel dengan sistem sekolah dan baterainya cukup untuk pelatihan dua jam. Papan tulis digital hanya pajangan.” <strong>Kunci:</strong> Kompatibilitas dan daya baterai relevan jika terverifikasi. “Hanya pajangan” merendahkan alternatif tanpa menilai fungsinya atau kebutuhan pelatihan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: merendahkan atau mengolok pilihan lain (Bab 12); dikotomi palsu di Bab 6, serangan pribadi di Bab 2.</p>
+<p>Batas: merendahkan pilihan lain (Bab 12); dikotomi Bab 6, ad hominem Bab 2.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan pembedaan antara ejekan dan alasan relevan dari Subbab A; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1812,7 +1812,7 @@
 <li><strong>Latihan 2:</strong> “Gunakan papan tulis biasa untuk pelatihan ini. Papan digital perlu listrik, sedangkan ruangan tidak memiliki stopkontak yang berfungsi.” <strong>Kunci:</strong> Ini tidak otomatis falasi merendahkan pilihan lain; ketergantungan pada listrik relevan dengan kondisi ruangan. Batasi kesimpulan pada pelatihan di ruangan itu dan periksa kemungkinan sumber daya lain.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: merendahkan atau mengolok pilihan lain (Bab 12); dikotomi palsu di Bab 6, serangan pribadi di Bab 2.</p>
+<p>Batas: merendahkan pilihan lain (Bab 12); dikotomi Bab 6, ad hominem Bab 2.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menutup pemeriksaan kelayakan dengan menghubungkan kualitas alasan dan cakupan kesimpulan; Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1841,7 +1841,7 @@
 <li><strong>Latihan 2:</strong> “Jangan gunakan perangkat lama untuk mengolah video karena memorinya hanya 4 GB, sedangkan aplikasi wajib memerlukan sedikitnya 8 GB.” Apakah ini pola yang sama? <strong>Kunci:</strong> Bukan falasi merendahkan pilihan lain jika spesifikasi dan kebutuhan aplikasi benar. Kritik itu relevan dan dapat diverifikasi, bukan ejekan pengganti bukti.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: merendahkan atau mengolok pilihan lain (Bab 12); dikotomi palsu di Bab 6, serangan pribadi di Bab 2.</p>
+<p>Batas: merendahkan pilihan lain (Bab 12); dikotomi Bab 6, ad hominem Bab 2.</p>
 <h4>Keterkaitan</h4>
 <p>Penamaan pola ini melengkapi latihan evaluasi argumen dalam penalaran informal; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1863,7 +1863,7 @@
 <li>Judul bukan bukti lengkap. Baca isi berita, sumber data, dan konteks pengukurannya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu Bab 2.A. Dalam judul, tandai apakah sampel yang terbatas dipakai untuk menyimpulkan keadaan kelompok yang jauh lebih luas.</p>
+<p>Mengacu Bab 5.A (generalisasi cepat). Dalam judul, tandai apakah sampel yang terbatas dipakai untuk menyimpulkan keadaan kelompok yang jauh lebih luas.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Garisbawahi klaim utama dan lingkari kata tentang cakupan, waktu, atau kepastian. Periksa apakah berita menyajikan sampel yang cukup dan representatif; jika tidak, batasi kesimpulan pada kelompok yang diteliti.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1873,7 +1873,7 @@
 <li><strong>Latihan 2:</strong> “Satu pasar mencatat antrean panjang, bukti bahwa seluruh kota mengalami kelangkaan beras.” <strong>Kunci:</strong> Generalisasi tergesa-gesa. Satu pasar tidak membuktikan kondisi seluruh kota tanpa data lokasi dan pasokan lain.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan cakupan klaim menjadi dasar untuk menandai pola argumen pada subbab B. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1891,7 +1891,7 @@
 <li>Korelasi antara dua ukuran ekonomi tidak otomatis membuktikan arah sebab yang diklaim.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu Bab 4.A. Saat membaca berita, tandai peristiwa yang disebut sebab dan akibat, lalu periksa apakah alasannya hanya urutan waktu.</p>
+<p>Mengacu Bab 8.A (mengaitkan sebab). Saat membaca berita, tandai peristiwa yang disebut sebab dan akibat, lalu periksa apakah alasannya hanya urutan waktu.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tuliskan dugaan sebab dan akibat, lalu susun garis waktunya. Cari faktor lain, bandingkan kelompok atau periode yang relevan, dan periksa apakah bukti melampaui pernyataan “terjadi setelah”.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1901,7 +1901,7 @@
 <li><strong>Latihan 2:</strong> “Transaksi dompet digital dan jumlah kedai kopi naik bersamaan, maka dompet digital membuat kedai kopi bertambah.” <strong>Kunci:</strong> Kekeliruan sebab-akibat dari korelasi. Faktor lain dapat memengaruhi kedua angka; korelasi tidak menetapkan arah sebab.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Penandaan klaim sebab-akibat melengkapi pemeriksaan judul pada subbab A. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -1919,7 +1919,7 @@
 <li>Angka akurat tidak otomatis membenarkan tafsiran yang terlalu luas.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu Bab 8.A. Dalam laporan, tandai apakah kesimpulan sepadan dengan sampel, ukuran, dan perbandingan yang benar-benar disajikan.</p>
+<p>Mengacu Bab 5.C (kecukupan sampel). Dalam laporan, tandai apakah kesimpulan sepadan dengan sampel, ukuran, dan perbandingan yang benar-benar disajikan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat angka, satuan, penyebut, periode, dan kelompok pembanding. Hitung atau minta tingkat perbandingan yang sepadan, lalu cocokkan kesimpulan dengan hal yang diukur.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1929,7 +1929,7 @@
 <li><strong>Latihan 2:</strong> “Pengaduan tagihan naik dari 80 menjadi 100, jadi mutu layanan turun tajam.” <strong>Kunci:</strong> Tafsiran melampaui angka. Periksa jumlah pelanggan, definisi pengaduan, periode pembanding, dan dasar kata “tajam”.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan penyebut dan kelompok pembanding membantu menguji kesimpulan sebelum dirumuskan pada subbab D. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1957,7 +1957,7 @@
 <li><strong>Latihan 2:</strong> “Tiga bulan data menunjukkan transaksi pasar malam meningkat; ekonomi kota sudah pulih sepenuhnya.” <strong>Kunci:</strong> Satu indikator dan periode pendek tidak membuktikan pemulihan penuh. Diperlukan ukuran lain dan pembanding yang memadai.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menyatukan pemeriksaan statistik dari subbab C sebelum pembaca menanggapi bantahan pada subbab F. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -1975,7 +1975,7 @@
 <li>Satu pengalaman tidak cukup untuk menetapkan keadaan pasar secara umum.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu Bab 2.A. Dalam konteks berita, tandai apakah popularitas klaim dipakai sebagai bukti kebenarannya atau hanya dilaporkan sebagai fakta tentang popularitas.</p>
+<p>Mengacu Bab 4.A (falasi suara terbanyak) dan Bab 5.A (generalisasi cepat). Dalam konteks berita, tandai apakah popularitas klaim dipakai sebagai bukti kebenarannya atau hanya dilaporkan sebagai fakta tentang popularitas.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pisahkan hal yang diamati dari kesimpulan. Uji relevansi dan kecukupan premis; beri label hanya jika cirinya cocok, lalu sebutkan bukti tambahan atau batas kesimpulan yang lebih aman.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1985,7 +1985,7 @@
 <li><strong>Latihan 2:</strong> “Seorang pedagang melaporkan omzet naik setelah mengganti jam buka; semua toko di kawasan itu harus melakukan hal yang sama.” <strong>Kunci:</strong> Generalisasi tergesa-gesa. Satu pengalaman belum mewakili semua toko atau membuktikan pengaruh jam buka.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menerapkan pembatasan kesimpulan dari subbab D pada klaim berita lain. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2013,7 +2013,7 @@
 <li><strong>Latihan 2:</strong> Laporan mencatat pengeluaran rumah tangga naik 6 persen. Bantahan menyebut angka itu tak menggambarkan beban tiap keluarga tanpa median dan rincian kelompok pendapatan. <strong>Kunci:</strong> Bantahan relevan, bukan falasi. Ukuran tersebut belum menggambarkan distribusi beban, tetapi tidak otomatis membuktikan angka 6 persen salah.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: penerapan identifikasi falasi pada berita (Bab 13); definisi dasar tiap pola mengacu Bab 2–12 tanpa diulang.</p>
+<p>Batas: penerapan berita (Bab 13); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan bantahan menguji apakah kritik terhadap kesimpulan pada subbab D benar-benar menyentuh bukti. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -2045,7 +2045,7 @@
 <li><strong>Latihan 1:</strong> Dalam kelompok belajar, Rani berkata, “Dua dari tiga kelompok yang mencoba metode rangkuman mendapat nilai lebih tinggi; kita perlu mengujinya di kelas lain.” Bima menjawab, “Itu generalisasi tergesa-gesa.” <strong>Kunci:</strong> Tuduhan Bima belum terbukti. Rani mengusulkan pengujian lanjutan, bukan menyimpulkan bahwa metode itu pasti berhasil bagi semua siswa.</li>
 <li><strong>Latihan 2:</strong> Sebuah kolom menyatakan, “Satu survei di satu kota menunjukkan dukungan rendah; hasil ini belum cukup untuk menyimpulkan pendapat seluruh negeri.” Pembaca menyebutnya falasi sampel kecil. <strong>Kunci:</strong> Label itu tidak tepat berdasarkan kutipan tersebut. Penulis membatasi kesimpulan dan mengakui keterbatasan sampel, bukan menggeneralisasi hasil ke seluruh negeri.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kesalahan umum saat menganalisis falasi (Bab 14); aturan definisi pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kesalahan analisis (Bab 14); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar untuk membedakan pola mirip pada subbab B; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -2073,7 +2073,7 @@
 <li><strong>Latihan 1:</strong> Seorang penulis kolom menyebut laporan kualitas udara tidak dapat dipercaya semata-mata karena diterbitkan lembaga pemerintah. <strong>Kunci:</strong> Ini falasi genetik jika asal lembaga menjadi satu-satunya alasan penolakan. Identitas penerbit tidak membuktikan data keliru; bantahan perlu memeriksa metode atau datanya.</li>
 <li><strong>Latihan 2:</strong> Dalam kelompok belajar, Naufal berkata, “Usul Mira agar tiap anggota mengerjakan satu soal didukung pembagian tugas tertulis.” Tono menjawab, “Kamu pendiam, jadi usulmu pasti tidak berguna.” <strong>Kunci:</strong> Ini ad hominem, bukan falasi genetik. Tono menyerang sifat pribadi Mira tanpa membantah pembagian tugas yang mendukung usulnya.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kesalahan umum saat menganalisis falasi (Bab 14); aturan definisi pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kesalahan analisis (Bab 14); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pembedaan pola ini membantu pemeriksaan konteks pada subbab C; Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2101,7 +2101,7 @@
 <li><strong>Latihan 1:</strong> Dalam diskusi, Lela berkata, “Pada dua pertemuan terakhir, membaca soal dengan suara pelan membantu kelompok kami menemukan satuan yang terlewat.” Arif menyebutnya klaim bahwa cara itu selalu berhasil untuk semua kelompok. <strong>Kunci:</strong> Arif memperluas klaim dan mengabaikan konteks. Lela membatasi pernyataan pada kelompoknya dan dua pertemuan terakhir, bukan membuat generalisasi universal.</li>
 <li><strong>Latihan 2:</strong> Sebuah kolom menyatakan, “Jika hujan turun saat acara luar ruang akhir pekan ini, panitia sebaiknya memindahkan lokakarya ke aula.” Pembaca menuduh penulis menganggap hujan pasti turun. <strong>Kunci:</strong> Tuduhan itu keliru. Pernyataan tersebut bersyarat: penulis menyarankan tindakan jika hujan, bukan meramalkan hujan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kesalahan umum saat menganalisis falasi (Bab 14); aturan definisi pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kesalahan analisis (Bab 14); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan konteks melengkapi pembedaan pola pada subbab B dan mendukung perbaikan argumen pada subbab D; Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -2129,7 +2129,7 @@
 <li><strong>Latihan 1:</strong> Dalam kolom tertulis, “Satu warga mengeluhkan lampu jalan di Blok C; seluruh sistem penerangan kota gagal dan harus diganti.” <strong>Kunci:</strong> Kesimpulan terlalu luas dibandingkan bukti. Batasi menjadi “keluhan itu menunjukkan perlunya pemeriksaan lampu di Blok C”, lalu kumpulkan data di lokasi lain sebelum menilai sistem seluruh kota.</li>
 <li><strong>Latihan 2:</strong> Dalam diskusi, Fajar berkata, “Kelompok sebelah memilih urutan bab ini, jadi urutan itu pasti paling baik untuk kelompok kita.” <strong>Kunci:</strong> Pilihan kelompok lain bukan bukti bahwa kondisi kedua kelompok sama. Bandingkan prasyarat materi, coba urutan tersebut dalam satu sesi, lalu gunakan hasil pemahaman anggota sebagai dasar penilaian.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kesalahan umum saat menganalisis falasi (Bab 14); aturan definisi pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kesalahan analisis (Bab 14); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Perbaikan ini menerapkan pemeriksaan konteks pada subbab C dan menyiapkan evaluasi bantahan pada subbab E; Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -2157,7 +2157,7 @@
 <li><strong>Latihan 1:</strong> Dalam kelompok belajar, Ina berkata, “Empat anggota yang berlatih soal tambahan minggu lalu menyelesaikan latihan lebih cepat; mari coba latihan serupa pekan ini.” Rudi menjawab, “Mungkin mereka memang sudah lebih mahir sejak awal, jadi perbandingan itu belum membuktikan latihan tambahan sebagai penyebab.” <strong>Kunci:</strong> Bantahan Rudi relevan terhadap hubungan sebab-akibat. Ia menunjukkan kemungkinan faktor lain dan melemahkan kesimpulan kausal, tetapi tidak membuktikan latihan tambahan tak berguna.</li>
 <li><strong>Latihan 2:</strong> Sebuah kolom menyarankan pembaca memeriksa jadwal perpustakaan sebelum berkunjung karena jam buka berubah saat libur. Pembaca membantah, “Saya tidak suka membaca kolom itu.” <strong>Kunci:</strong> Bantahan tidak relevan dengan perubahan jam layanan. Ketidaksukaan pada kolom tidak membuktikan jadwal tidak berubah atau sarannya keliru.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kesalahan umum saat menganalisis falasi (Bab 14); aturan definisi pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kesalahan analisis (Bab 14); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan bantahan menutup rangkaian analisis dari pengenalan pola hingga perbaikan argumen pada subbab D; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -2179,7 +2179,7 @@
 <li>Menguji relevansi dan kecukupan alasan bagi klaim produk.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada definisi dasar Bab 2–12, khususnya Bab 2.A. Dalam konteks iklan, tandai apakah jumlah pengguna dipakai untuk membuktikan popularitas atau justru mutu dan efektivitas produk.</p>
+<p>Mengacu pada Bab 4.A (falasi suara terbanyak), Bab 3.A (otoritas), dan Bab 6.A (dikotomi palsu). Dalam konteks iklan, tandai apakah jumlah pengguna dipakai untuk membuktikan popularitas atau justru mutu dan efektivitas produk.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat klaim dan alasan iklan, lalu uji relevansi serta kecukupannya. Jika popularitas menjadi satu-satunya dukungan bagi klaim mutu, tandai falasi suara terbanyak dan sebutkan bukti tambahan yang dibutuhkan, seperti hasil evaluasi belajar.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2189,9 +2189,9 @@
 <li><strong>Latihan 2:</strong> Iklan KartuCerdas berkata, “Pilih paket premium sekarang atau Anda akan gagal memahami seluruh materi semester.” <strong>Kunci:</strong> Dikotomi palsu disertai akibat yang tidak didukung. Pilihannya bukan hanya membeli paket atau gagal; mahasiswa dapat memakai bahan kuliah, bertanya kepada pengajar, atau memilih sumber lain.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: latihan gabungan iklan, editorial, dan percakapan (Bab 15); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: latihan gabungan (Bab 15); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
-<p>Pengujian relevansi alasan ini juga berguna untuk menilai editorial teknologi. Sumber: Walton, D. (2008), Informal Logic: A Pragmatic Approach, Bab 1.</p>
+<p>Pengujian relevansi alasan ini juga berguna untuk menilai editorial teknologi. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menganggap setiap penyebutan banyak pengguna sebagai falasi: jumlah pengguna relevan untuk klaim popularitas. Cocokkan bukti dengan kesimpulan yang dibuat.</p>
 <p><strong>Catatan:</strong> Bedakan bukti bahwa produk dikenal luas dari bukti bahwa produk meningkatkan hasil belajar.</p>
@@ -2207,7 +2207,7 @@
 <li>Memisahkan kritik terhadap teknologi dari bukti yang mendukungnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada definisi dasar Bab 2–12, khususnya Bab 4.A dan 8.A. Dalam editorial, tandai klaim sebab-akibat dan tahap-tahap prediksi beruntun; periksa apakah hubungan di antaranya didukung bukti.</p>
+<p>Mengacu pada Bab 8.A (sebab-akibat) dan Bab 5.A (generalisasi). Adapun lereng licin (slippery slope) ialah klaim berantai bahwa satu langkah awal pasti memicu dampak ekstrem tanpa bukti tiap tahap. Dalam editorial, tandai setiap tahap prediksi dan periksa bukti penghubungnya.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Garisbawahi pernyataan sebab dan akibat, lalu cari bukti penghubung. Untuk prediksi berantai, urutkan tiap tahap dan tanyakan apa yang membuat tahap berikutnya mungkin atau niscaya. Tandai lompatan jika mekanisme, data, atau kondisi penghubung tidak dijelaskan.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2217,9 +2217,9 @@
 <li><strong>Latihan 2:</strong> Artikel opini menyatakan satu kebocoran data membuktikan semua layanan awan tidak aman. <strong>Kunci:</strong> Generalisasi tergesa-gesa. Satu insiden tidak mewakili semua layanan; periksa sampel insiden, perlindungan, dan konteksnya.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: latihan gabungan iklan, editorial, dan percakapan (Bab 15); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: latihan gabungan (Bab 15); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan kausal melengkapi latihan menilai kecukupan bukti dalam argumen sehari-hari. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), Introduction to Logic, Bab 4.</p>
+<p>Pemeriksaan kausal melengkapi latihan menilai kecukupan bukti dalam argumen sehari-hari. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menyebut setiap prediksi bertahap sebagai lereng licin. Periksa apakah hubungan antartahap memang lemah, bukan sekadar karena akibatnya terdengar mengkhawatirkan.</p>
 <p><strong>Catatan:</strong> Mintalah bukti untuk setiap mata rantai, bukan hanya akibat akhir yang dramatis.</p>
@@ -2235,7 +2235,7 @@
 <li>Menyusun tanggapan terhadap posisi yang sebenarnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada definisi dasar Bab 2–12, khususnya Bab 8.A. Dalam percakapan, bandingkan posisi yang diucapkan dengan versi yang diserang; tandai apakah tanggapan membahas klaim asli atau menggantinya dengan klaim yang lebih ekstrem.</p>
+<p>Orang-orangan sawah (straw man) ialah memelintir atau melebih-lebihkan klaim lawan agar mudah diserang. Dalam percakapan, bandingkan posisi yang diucapkan dengan versi yang diserang; tandai apakah tanggapan membahas klaim asli atau menggantinya dengan versi ekstrem.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumuskan klaim lawan secara netral dan periksa apakah ia akan menerimanya sebagai ringkasan yang adil. Jika tanggapan menyerang klaim yang tidak pernah dibuat, tandai orang-orangan sawah dan arahkan sanggahan pada klaim asli.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2245,9 +2245,9 @@
 <li><strong>Latihan 2:</strong> Lala berkata, “Agar diskusi seminar lebih merata, moderator sebaiknya memberi batas waktu bicara yang sama.” Fikri menjawab, “Usul itu dapat menyulitkan narasumber yang perlu waktu lebih panjang untuk menjelaskan data.” <strong>Kunci:</strong> Belum cukup alasan untuk menuduh falasi. Fikri menanggapi konsekuensi yang mungkin relevan; nilailah bukti tentang batas waktu dan kebutuhan penjelasan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: latihan gabungan iklan, editorial, dan percakapan (Bab 15); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: latihan gabungan (Bab 15); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum posisi lawan secara adil mendukung penilaian dialog argumentatif dalam pendekatan pragmatis. Sumber: Walton, D. (2008), Informal Logic: A Pragmatic Approach, Bab 2.</p>
+<p>Merangkum posisi lawan secara adil mendukung penilaian dialog argumentatif dalam pendekatan pragmatis. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menganggap setiap kritik terhadap usulan sebagai orang-orangan sawah. Pastikan tanggapan mengubah isi usulan, bukan membahas akibat yang relevan.</p>
 <p><strong>Catatan:</strong> Ringkasan yang adil memperjelas sasaran sanggahan.</p>
@@ -2263,7 +2263,7 @@
 <li>Menyatakan batas kepastian saat konteks atau bukti belum lengkap.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada konsep argumen dasar Bab 2–12, khususnya Bab 2.A. Dalam pembahasan, catat klaim, premis, dan hubungan yang diklaim di antara keduanya; nilai juga relevansi, konteks, serta kecukupan bukti.</p>
+<p>Mengacu pada Bab 5.A dan Bab 5.C (generalisasi cepat serta kecukupan sampel). Dalam pembahasan, catat klaim, premis, dan hubungan di antara keduanya; nilai relevansi, konteks, serta keterwakilan sampel.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tulis kesimpulan dan premis, lalu jelaskan hubungan yang diklaim. Beri nama falasi hanya jika cirinya terpenuhi; tunjukkan premis atau mata rantai yang bermasalah dan sebutkan alternatif penjelasan atau bukti yang diperlukan.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2273,9 +2273,9 @@
 <li><strong>Latihan 2:</strong> Seorang mahasiswa berkata, “Portal beasiswa sulit diakses pada tiga waktu sibuk yang kami catat, jadi pengelola perlu memeriksa kapasitas server pada jam tersebut.” <strong>Kunci:</strong> Belum cukup dasar untuk menandai falasi. Kesimpulan terbatas dan sesuai pengamatan; data mendukung penyelidikan, tetapi belum membuktikan penyebab gangguan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: latihan gabungan iklan, editorial, dan percakapan (Bab 15); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: latihan gabungan (Bab 15); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
-<p>Mengurai premis dan kesimpulan menjadi dasar pencatatan pola pada subbab berikutnya. Sumber: Hurley, P. J., &amp; Watson, L. (2018), A Concise Introduction to Logic, Bab 3.1–3.4.</p>
+<p>Mengurai premis dan kesimpulan menjadi dasar pencatatan pola pada subbab berikutnya. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan memberi nama falasi hanya karena kesimpulannya salah. Nilai dukungan premis terhadap kesimpulan: argumen keliru dan kesimpulan keliru bukan hal yang sama.</p>
 <p><strong>Catatan:</strong> Kunci pembahasan perlu menunjukkan letak lompatan penalaran, bukan hanya menyebut label.</p>
@@ -2291,7 +2291,7 @@
 <li>Menggunakan pertanyaan pemeriksaan sebelum menetapkan label.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada definisi pola di Bab 2–12, khususnya Bab 2.A dan 8.A. Saat mencatat, fokuskan perhatian pada ciri yang membedakan pola: apakah popularitas dijadikan bukti mutu, atau sampel tak memadai dijadikan dasar kesimpulan umum.</p>
+<p>Mengacu pada Bab 4.A (popularitas) dan Bab 5.A (sampel tak memadai). Saat mencatat, fokuskan perhatian pada ciri pembeda: apakah popularitas dijadikan bukti mutu, atau sampel kecil dijadikan dasar kesimpulan umum.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Buat tabel dengan kolom “nama pola”, “ciri”, “pertanyaan pemeriksaan”, dan “contoh”. Untuk argumen baru, catat klaim serta alasannya, cocokkan ciri, lalu pastikan pola itu benar-benar ada sebelum memberi label.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2301,9 +2301,9 @@
 <li><strong>Latihan 2:</strong> Catatan berbunyi, “Dua unggahan akun teknologi memuat informasi keliru, maka semua akun teknologi tidak dapat dipercaya.” Tentukan pola dan bantahannya. <strong>Kunci:</strong> Generalisasi tergesa-gesa. Dua unggahan tidak mewakili semua akun; periksa sampel lebih luas dan sumber tiap klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: latihan gabungan iklan, editorial, dan percakapan (Bab 15); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: latihan gabungan (Bab 15); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
-<p>Pencatatan istilah membantu menerapkan klasifikasi argumen secara konsisten. Sumber: Bowell, T., &amp; Kemp, G. (2015), Critical Thinking: A Concise Guide, Bab 5.</p>
+<p>Pencatatan istilah membantu menerapkan klasifikasi argumen secara konsisten. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menghafal nama falasi lalu memaksakan label pada argumen yang hanya kekurangan bukti. Cantumkan ciri dan pertanyaan pemeriksaan agar label mengikuti, bukan menggantikan, analisis.</p>
 <p><strong>Catatan:</strong> Catatan pola yang baik menjelaskan mengapa argumen cocok atau tidak cocok dengan suatu label.</p>
@@ -2333,7 +2333,7 @@
 <li><strong>Latihan 2:</strong> Ketua rapat berkata, “Tim harus mempertahankan vendor karena semua orang menyukainya.” Apa pertanyaan yang relevan? <strong>Kunci:</strong> Tanyakan ukuran kinerja, seperti ketepatan pengiriman dan mutu hasil, serta bagaimana data itu mendukung keputusan. Kesukaan peserta bukan bukti langsung bahwa vendor memenuhi kebutuhan proyek.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Meminta alasan menyiapkan penguraian klaim pada subbab B; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -2361,7 +2361,7 @@
 <li><strong>Latihan 2:</strong> Manajer berkata, “Pemasok mengirim bahan tepat waktu dan harganya rendah, jadi mutunya pasti baik.” Apa yang perlu dipisahkan? <strong>Kunci:</strong> Ketepatan waktu dan harga adalah fakta; mutu adalah klaim tersendiri yang perlu diuji melalui spesifikasi atau hasil pemeriksaan. Mutu tidak mengikuti hanya dari waktu kirim dan harga.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemisahan klaim membantu menguji relevansi alasan sebelum menyusun bantahan pada subbab C; Sumber: Bowell, T. dan Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -2389,7 +2389,7 @@
 <li><strong>Latihan 2:</strong> Manajer berkata, “Peserta yang nilainya rendah tidak serius, jadi materi pelatihan sudah sempurna.” Bantah argumennya, bukan orangnya. <strong>Kunci:</strong> Nilai rendah tidak membuktikan peserta tidak serius ataupun materi sempurna. Periksa materi, metode pengajaran, dan hasil peserta; alasan itu belum menguji kemungkinan kelemahan materi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Bantahan bergantung pada penguraian klaim dan alasan pada subbab B; Sumber: Hurley, P. J. dan Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2417,7 +2417,7 @@
 <li><strong>Latihan 2:</strong> Anggota rapat berkata, “Dua berkas hilang saat migrasi, jadi proses harus dihentikan selamanya.” Apa simpulan yang tepat? <strong>Kunci:</strong> Kehilangan itu menunjukkan risiko yang perlu ditelusuri, tetapi tidak cukup untuk menuntut penghentian selamanya. Periksa penyebab, cakupan, dan pemulihan sebelum menentukan tindakan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan evaluasi merangkum bantahan pada subbab C; Sumber: Copi, I. M., Cohen, C. dan Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -2445,7 +2445,7 @@
 <li><strong>Latihan 2:</strong> Narasumber berkata, “Kita harus memilih antara mendigitalkan seluruh koleksi tahun ini atau membiarkan arsip musnah.” Tandai pola yang mungkin. <strong>Kunci:</strong> Ini dapat menjadi dikotomi palsu karena mungkin ada pilihan lain, seperti digitalisasi bertahap atau penyimpanan tambahan. Tanyakan alternatif dan tingkat risiko.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menerapkan penguraian klaim pada subbab B dan pemeriksaan pola dari bab-bab sebelumnya; Sumber: Hurley, P. J. dan Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2473,7 +2473,7 @@
 <li><strong>Latihan 2:</strong> Tim pemeliharaan jembatan menyatakan satu foto retakan membuktikan seluruh jembatan tidak aman. Anggota lain menjawab, “Saya melewati jembatan itu kemarin dan tidak terjadi apa-apa, jadi laporan tim pasti bohong.” Nilai bantahan tersebut. <strong>Kunci:</strong> Satu kali melintas tidak menyangkal temuan atau membuktikan laporan bohong. Minta pemeriksaan teknis, lokasi dan ukuran retakan, serta penilaian ahli. Foto perlu ditafsirkan bersama pemeriksaan, bukan dianggap pasti benar atau bohong.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: strategi menyusun bantahan terukur (Bab 16); definisi falasi mengacu Bab 2–12, retorika di Bidang Bahasa.</p>
+<p>Batas: strategi bantahan (Bab 16); definisi falasi di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan alasan bantahan melengkapi prosedur pada subbab C; Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -2506,7 +2506,7 @@
 <li><strong>Latihan 2:</strong> Dedi menulis, “Petugas loket menjawab pertanyaan saya dengan jelas, maka pengalaman saya di kantor layanan itu memuaskan.” <strong>Kunci:</strong> Ini belum tentu falasi: alasannya relevan, tetapi hanya mendukung penilaian atas satu aspek. Batasi kesimpulan pada bagian konsultasi atau tambahkan pengalaman lain sebelum menilai seluruh layanan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: bedah paragraf soal cerita argumen keliru (Bab 17); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: soal cerita argumen (Bab 17); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Memisahkan premis dan kesimpulan menjadi dasar penandaan pola pada subbab berikutnya. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -2535,7 +2535,7 @@
 <li><strong>Latihan 2:</strong> Pengurus berkata, “Sejak papan pengumuman dipindahkan, lebih banyak warga menghadiri rapat; jadi pemindahan papan menyebabkan kenaikan kehadiran.” <strong>Kunci:</strong> Urutan waktu saja belum membuktikan sebab. Periksa perubahan lain, seperti topik atau waktu rapat, dan bandingkan data kehadiran sebelum serta sesudah pemindahan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: bedah paragraf soal cerita argumen keliru (Bab 17); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: soal cerita argumen (Bab 17); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Penandaan pola membantu memilih sasaran bantahan yang tepat pada subbab C. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2554,7 +2554,7 @@
 <li>Menanggapi alasan tanpa menyerang pribadi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 2.A dan 4.A, bantahan menyoroti premis yang diragukan, bukti yang kurang, hubungan premis-kesimpulan yang lemah, atau penjelasan lain. Bentuknya: Argumen A: P, maka Q; Bantahan: P belum terbukti atau tidak cukup mendukung Q karena R. Bantahan tak harus membuktikan Q salah; cukup menunjukkan alasan belum memadai.</p>
+<p>Mengacu pada Bab 5 (sampel kecil) dan Bab 8 (sebab-akibat), bantahan menyoroti premis yang diragukan, bukti yang kurang, hubungan premis-kesimpulan yang lemah, atau penjelasan lain. Bentuknya: Argumen A: P, maka Q; Bantahan: P belum terbukti atau tidak cukup mendukung Q karena R. Bantahan tak harus membuktikan Q salah; cukup menunjukkan alasan belum memadai.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan kesimpulan lawan secara adil, pilih premis atau lompatan penalaran yang lemah, lalu ajukan bukti atau pertanyaan relevan. Batasi simpulan, misalnya “data ini belum cukup untuk menyimpulkan”, alih-alih menyatakan kebalikannya pasti benar.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2564,7 +2564,7 @@
 <li><strong>Latihan 2:</strong> Ulasan menyatakan, “Setelah perusahaan mengganti petugas layanan, keluhan meningkat; berarti petugas baru penyebab semua keluhan.” <strong>Kunci:</strong> Urutan waktu belum membuktikan sebab. Periksa jenis keluhan dan perubahan lain, seperti sistem antrean atau gangguan layanan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: bedah paragraf soal cerita argumen keliru (Bab 17); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: soal cerita argumen (Bab 17); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Bantahan langsung menyiapkan simpulan yang proporsional pada subbab D. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -2583,7 +2583,7 @@
 <li>Menggunakan simpulan bersyarat saat informasi penting belum tersedia.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 4.A, kesimpulan evaluatif menyatakan sejauh mana premis mendukung klaim. Jika P adalah bukti dan Q kesimpulan, tanyakan apakah P cukup mendukung Q. Dalam argumen informal, dukungan dapat kuat, lemah, atau belum dapat ditentukan berdasarkan konteks dan bukti.</p>
+<p>Mengacu pada Bab 5 (generalisasi) dan Bab 8 (sebab-akibat), kesimpulan evaluatif menyatakan sejauh mana premis mendukung klaim. Jika P adalah bukti dan Q kesimpulan, tanyakan apakah P cukup mendukung Q. Dalam argumen informal, dukungan dapat kuat, lemah, atau belum dapat ditentukan berdasarkan konteks dan bukti.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rangkum premis utama, sebutkan pola atau celah, lalu nyatakan batas klaim yang dapat diterima. Jika bukti hanya satu pengalaman, misalnya: “Data ini mendukung penilaian atas kunjungan tersebut, tetapi belum cukup untuk menilai seluruh layanan.”</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2593,7 +2593,7 @@
 <li><strong>Latihan 2:</strong> Seorang pelanggan menulis, “Pesanan saya terlambat sekali, jadi semua pengiriman perusahaan itu selalu terlambat.” <strong>Kunci:</strong> Ini generalisasi tergesa-gesa dari satu pengalaman. Bukti hanya mendukung klaim bahwa pesanannya terlambat; penilaian atas seluruh pengiriman memerlukan data lebih luas.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: bedah paragraf soal cerita argumen keliru (Bab 17); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: soal cerita argumen (Bab 17); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Simpulan terukur menjadi dasar memeriksa ulang alasan bantahan pada subbab E. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -2612,7 +2612,7 @@
 <li>Mengganti serangan pribadi dengan pemeriksaan data atau relevansi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 2.A dan 4.A, bantahan juga merupakan argumen: Premis bantahan P, maka klaim R. Periksa apakah P relevan dan cukup untuk R, serta apakah ada informasi pembatas. Kekeliruan dalam bantahan tidak otomatis membenarkan argumen awal.</p>
+<p>Mengacu pada Bab 1.A dan Bab 16.A, bantahan juga merupakan argumen: Premis bantahan P, maka klaim R. Periksa apakah P relevan dan cukup untuk R, serta apakah ada informasi pembatas. Kekeliruan dalam bantahan tidak otomatis membenarkan argumen awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Garisbawahi klaim bantahan dan tandai buktinya, lalu periksa cakupan serta relevansi. Jika bantahan menyerang orang, menggeneralisasi dari sedikit kasus, atau menyimpulkan sebab dari urutan waktu, persempit klaim atau ganti alasannya dengan bukti yang sesuai.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2622,7 +2622,7 @@
 <li><strong>Latihan 2:</strong> Untuk membantah keluhan antrean panjang, seorang pengulas menulis, “Saya datang sekali dan langsung dilayani, jadi tidak ada pelanggan yang pernah menunggu lama.” <strong>Kunci:</strong> Ini generalisasi tergesa-gesa dari satu kunjungan. Pengalaman itu hanya menunjukkan bahwa pengulas tidak menunggu lama saat itu; gunakan data antrean dari beberapa waktu.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: bedah paragraf soal cerita argumen keliru (Bab 17); definisi dasar pola mengacu Bab 2–12.</p>
+<p>Batas: soal cerita argumen (Bab 17); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan bantahan melengkapi rangkaian membaca, menandai pola, membantah, dan menyimpulkan. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -2644,7 +2644,7 @@
 <li>Catat informasi yang belum tersedia, seperti waktu, cakupan, dan sumber klaim.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada definisi argumen di Bab 2.A. Gunakan P1, P2, dan seterusnya untuk menandai premis serta K untuk kesimpulan. Pada tahap ini, notasi hanya memetakan struktur, belum menilai kekuatan dukungan.</p>
+<p>Mengacu pada pengantar argumen di Bab 1.A. Gunakan P1, P2, dan seterusnya untuk menandai premis serta K untuk kesimpulan. Pada tahap ini, notasi hanya memetakan struktur, belum menilai kekuatan dukungan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Temukan pernyataan yang hendak dibuktikan dan alasan yang mendukungnya. Catat siapa menanggapi siapa, susun argumen sebagai P1, P2, dan K, lalu tandai hal yang perlu diverifikasi sebelum menguji penalarannya.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2653,7 +2653,7 @@
 <li><strong>Latihan 1:</strong> “Perpustakaan kelurahan mengumumkan jam layanan diperpanjang sampai pukul 20.00. Unggahan jadwalnya mencantumkan hari kerja. Jadi, pada hari kerja perpustakaan buka sampai pukul 20.00.” <strong>Kunci:</strong> Belum ada falasi yang jelas. Jadwal relevan dengan kesimpulan, tetapi pastikan unggahan autentik dan masih berlaku.</li>
 <li><strong>Latihan 2:</strong> “Moderator menutup komentar pada unggahan tentang penataan pasar. Ia pasti tidak mampu menjawab kritik.” <strong>Kunci:</strong> Mengarah pada ad hominem tidak langsung: tindakan moderator dipakai untuk menyimpulkan ketidakmampuannya tanpa bukti tentang alasan penutupan atau kemampuannya menjawab.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kajian kasus utas diskusi media sosial (Bab 18); definisi dasar pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kajian utas medsos (Bab 18); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pemetaan klaim dan alasan menjadi dasar penandaan pola pada subbab B. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -2671,7 +2671,7 @@
 <li>Straw man mengganti posisi lawan dengan versi lebih lemah atau ekstrem, lalu menyerangnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 4.A dan 8.A; fokuskan penandaan pada konteks utas. Untuk ad hominem, periksa apakah sifat pribadi penutur dipakai menolak klaim tanpa menunjukkan kaitannya dengan alasan. Untuk straw man, bandingkan klaim A dengan versi K′ yang diserang B dan pastikan penyimpangannya nyata.</p>
+<p>Mengacu pada Bab 2.A (ad hominem) dan Bab 15.C (orang-orangan sawah/straw man); fokuskan penandaan pada konteks utas. Untuk ad hominem, periksa apakah sifat pribadi dipakai menolak alasan. Untuk orang-orangan sawah, bandingkan klaim A dengan versi K′ yang diserang B.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Salin klaim asli dan alasannya. Periksa apakah balasan membahas bukti atau mengalihkan topik ke pribadi penutur. Untuk dugaan straw man, bandingkan klaim asli dengan versi yang diserang; gunakan label hanya jika penyimpangan itu nyata dan memengaruhi sanggahan.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2680,7 +2680,7 @@
 <li><strong>Latihan 1:</strong> A berkata, “Kota dapat menguji satu hari bebas kendaraan di pusat kota dan mengevaluasi dampaknya.” B membalas, “A ingin melarang semua orang memakai kendaraan selamanya.” <strong>Kunci:</strong> Straw man. Uji coba sehari diubah menjadi larangan permanen, sehingga sanggahan tidak menjawab usulan sebenarnya.</li>
 <li><strong>Latihan 2:</strong> A menyebut laporan kualitas udara dari laboratorium terakreditasi. B membalas, “Laporan itu tidak cukup untuk menetapkan perubahan tahunan karena alat ukur yang dipakai tidak dikalibrasi pada periode pengambilan sampel.” <strong>Kunci:</strong> Tidak otomatis ad hominem. Kritik menyasar mutu pengukuran dan mungkin relevan; periksa bukti kalibrasi.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kajian kasus utas diskusi media sosial (Bab 18); definisi dasar pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kajian utas medsos (Bab 18); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Penandaan pola memperjelas pemeriksaan argumen yang dipetakan pada subbab A. Sumber: Hurley, P. J., &amp; Watson, L. (2018), <em>A Concise Introduction to Logic</em>, Bab 3.1–3.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2698,7 +2698,7 @@
 <li>Catat sumber, tanggal, dan batas bukti sebelum menyimpulkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 8.A; tandai konteks sampel dan cakupan klaim. Periksa apakah contoh yang dipakai terlalu sedikit, tidak representatif, atau dipilih secara bias untuk mendukung generalisasi.</p>
+<p>Mengacu pada Bab 5.A dan Bab 5.C (generalisasi cepat); tandai konteks sampel dan cakupan klaim. Periksa apakah contoh yang dipakai terlalu sedikit, tidak representatif, atau dipilih secara bias untuk mendukung generalisasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tulis klaim umum sebagai K dan daftar contoh sebagai bukti. Periksa jumlah dan pemilihan contoh, keragaman konteks, serta data pembanding. Batasi kesimpulan agar sebanding dengan cakupan sampel.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2707,7 +2707,7 @@
 <li><strong>Latihan 1:</strong> “Saya memesan makanan dari dua kedai di kawasan pelabuhan dan keduanya mengantar terlambat. Semua kedai di kawasan itu pasti tidak disiplin.” <strong>Kunci:</strong> Generalisasi tergesa-gesa. Dua kedai tidak cukup mewakili semuanya; periksa waktu, kondisi pesanan, dan lebih banyak kedai.</li>
 <li><strong>Latihan 2:</strong> “Dalam survei terbuka di grup warga, 18 dari 20 responden menyukai jadwal kerja bakti hari Minggu. Jadi, hampir semua warga di kelurahan ini memilih hari Minggu.” <strong>Kunci:</strong> Generalisasi tergesa-gesa. Responden satu grup mungkin tidak mewakili warga; batasi simpulan pada responden atau gunakan sampel lebih representatif.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kajian kasus utas diskusi media sosial (Bab 18); definisi dasar pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kajian utas medsos (Bab 18); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Catatan bukti membantu membatasi simpulan pada subbab D. Sumber: Bowell, T., &amp; Kemp, G. (2015), <em>Critical Thinking: A Concise Guide</em>, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -2734,7 +2734,7 @@
 <li><strong>Latihan 1:</strong> “Sejak papan informasi baru dipasang di halte, keluhan tentang bus terlambat menurun. Papan itu pasti membuat bus datang lebih tepat waktu.” <strong>Kunci:</strong> Post hoc jika alasan hanya urutan waktu. Papan mungkin mengubah pemahaman penumpang, bukan waktu kedatangan; perlu catatan kedatangan sebelum dan sesudah serta faktor operasional.</li>
 <li><strong>Latihan 2:</strong> “Penyelenggara mengubah rute lari warga, lalu peserta yang tersesat berkurang. Perbandingan catatan dua acara menunjukkan jumlah peserta dan kondisi cuaca serupa, sedangkan petugas juga menambah penunjuk arah.” <strong>Kunci:</strong> Belum cukup untuk menyimpulkan satu sebab atau langsung menamai post hoc. Ada perubahan rute dan penambahan penunjuk arah; diperlukan data lebih terinci untuk memisahkan pengaruhnya.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kajian kasus utas diskusi media sosial (Bab 18); definisi dasar pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kajian utas medsos (Bab 18); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Penilaian sebab-akibat melengkapi pemeriksaan kecukupan bukti pada subbab C. Sumber: Copi, I. M., Cohen, C., &amp; Rodych, V. (2019), <em>Introduction to Logic</em>, Bab 4.</p>
 <h4>Kesalahan umum</h4>
@@ -2752,7 +2752,7 @@
 <li>Catatan analisis memuat kutipan, pola, alasan, dan batas simpulan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Mengacu pada Bab 2.A, 4.A, dan 8.A; kaitkan label dengan konteks argumen. Gunakan format “kutipan; P1/P2/K; pola; alasan”. Misalnya, ad hominem jika sifat penutur menggantikan sanggahan atas K, atau post hoc jika urutan A lalu B menjadi satu-satunya dukungan bagi klaim kausal.</p>
+<p>Mengacu pada Bab 2.A (ad hominem), Bab 5.A (generalisasi), dan Bab 8.A (post hoc); kaitkan label dengan konteks argumen. Gunakan format “kutipan; P1/P2/K; pola; alasan”. Misalnya, ad hominem jika sifat penutur menggantikan sanggahan atas K, atau post hoc jika urutan A lalu B menjadi satu-satunya dukungan bagi klaim kausal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kutip bagian relevan, tulis premis dan kesimpulan, lalu identifikasi jenis dukungannya. Cocokkan dengan pola yang dipelajari, periksa apakah ada label lebih tepat, dan jelaskan kekeliruannya. Jika bukti belum cukup, tulis “belum dapat ditentukan” alih-alih memaksakan label.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2761,7 +2761,7 @@
 <li><strong>Latihan 1:</strong> “Dua unggahan foto jalur pejalan kaki yang rusak menunjukkan keadaan buruk, jadi seluruh jalur pejalan kaki di kota itu pasti tidak aman.” <strong>Kunci:</strong> Generalisasi tergesa-gesa. Dua foto tidak mewakili seluruh jalur; diperlukan sampel lokasi dan pemeriksaan lebih luas.</li>
 <li><strong>Latihan 2:</strong> “Usulan menambah satu lokakarya literasi digital per bulan langsung ditolak dengan komentar, ‘Pengusul ingin setiap malam dipenuhi acara wajib.’” <strong>Kunci:</strong> Straw man. Satu lokakarya bulanan diubah menjadi acara wajib setiap malam, lalu versi berlebihan itu ditolak.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Fokus: kajian kasus utas diskusi media sosial (Bab 18); definisi dasar pola mengacu Bab 2–12.</p>
+<h4>Batas Cakupan</h4><p>Batas: kajian utas medsos (Bab 18); definisi dasar di Bab 2–12.</p>
 <h4>Keterkaitan</h4>
 <p>Pencatatan label mengikat pemetaan, penandaan, pengujian bukti, dan penyimpulan pada subbab sebelumnya. Sumber: Walton, D. (2008), <em>Informal Logic: A Pragmatic Approach</em>, Bab 2.</p>
 <h4>Kesalahan umum</h4>
