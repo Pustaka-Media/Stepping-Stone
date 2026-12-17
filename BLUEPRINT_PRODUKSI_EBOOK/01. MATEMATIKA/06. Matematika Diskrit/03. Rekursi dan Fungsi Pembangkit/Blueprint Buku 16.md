@@ -1,1354 +1,1357 @@
 <h1>Fungsi Pembangkit untuk Penghitungan</h1>
 
+<p><strong>Bidang:</strong> 01. Matematika<br>
+<strong>Cabang:</strong> 06. Matematika Diskrit<br>
+<strong>Rumpun:</strong> 03. Rekursi dan Fungsi Pembangkit<br>
+<strong>Buku:</strong> Blueprint Buku 16</p>
+
+<p><strong>Batas Cakupan:</strong> fungsi pembangkit biasa — koefisien, operasi dasar, dan penerapan pada perhitungan serta rekursi; fungsi pembangkit momen variabel acak menjadi milik cabang Probabilitas Buku 16, deret tak hingga beserta konvergensinya menjadi milik cabang Calculus Buku 30.</p>
+
 <h2>Daftar Bab Buku 16</h2>
 
-<p><strong>Batas Cakupan:</strong> fungsi pembangkit biasa (OGF) untuk penghitungan diskrit—representasi deret pangkat formal, barisan satu dan konstan, operasi penjumlahan, pengurangan, pergeseran indeks, penyaringan genap-ganjil, perkalian konvolusi Cauchy, pemodelan pemilihan berulang dan berbatas (bawah, atas, paritas, kelipatan), penyelesaian relasi rekursi linear homogen maupun non-homogen lewat OGF, ekstraksi koefisien (pecahan parsial, pembagian polinom, diferensiasi/integrasi formal, pemotongan modulo xⁿ⁺¹), tabel referensi OGF dasar, analisis kesalahan umum, latihan bertahap, soal cerita pembagian objek, taksiran koefisien besar untuk OGF rasional, gabungan rekursi-OGF, serta kajian kasus penukaran uang. Solusi rekursi homogen dengan akar karakteristik menjadi milik Buku 14; solusi rekursi non-homogen dan penerapan kondisi awal secara langsung menjadi milik Buku 15; fungsi pembangkit momen (MGF) variabel acak menjadi milik cabang Probabilitas Buku 16; uji konvergensi analitik deret tak hingga menjadi milik cabang Kalkulus Buku 30.</p>
-
 <details>
-<summary><h2>Bab 1: Gagasan fungsi pembangkit</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka membangun jembatan dari barisan bilangan menuju deret pangkat formal sebagai wadah aljabar yang menyimpan seluruh suku barisan sekaligus.</p>
+<summary><h2>Bab 1: Gagasan Fungsi Pembangkit</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan fungsi pembangkit biasa sebagai deret pangkat formal yang menyandikan barisan bilangan untuk kebutuhan penghitungan diskrit.</p>
   <details>
-  <summary><h3>A. Mengemas barisan bilangan menjadi deret pangkat formal</h3></summary>
-  <p><strong>Catatan:</strong> Barisan (a₀, a₁, a₂, …) diwakili oleh satu objek aljabar tunggal berbentuk ∑ aₙxⁿ.</p>
+  <summary><h3>A. Deret mewakili barisan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan analogi Wilf tentang fungsi pembangkit sebagai tempat menggantung barisan bilangan pada pangkat $x^n$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun fungsi pembangkit biasa (OGF) dari sebuah barisan bilangan hingga maupun tak hingga.</p>
-  <h4>Poin bahasan</h4><p>Transformasi barisan berindeks nol ke deret pangkat formal; peran variabel x sebagai penanda posisi pangkat; pembedaan barisan berhingga (polinom) dan tak hingga (deret formal); pembacaan kembali suku dari koefisien.</p>
-  <h4>Definisi &amp; notasi</h4><p>OGF barisan (aₙ)ₙ≥₀ adalah G(x) = ∑ₙ₌₀^∞ aₙxⁿ dalam gelanggang deret pangkat formal ℝ[[x]]; koefisien xⁿ ditulis dengan operator [xⁿ]G(x) = aₙ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: tulis suku mulai indeks 0; kalikan aₙ dengan xⁿ; jumlahkan semua suku; untuk barisan hingga yang berakhir di indeks m, hentikan penjumlahan di xᵐ dan anggap aₙ = 0 bagi n melebihi m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan (3, 0, 5, 2) menghasilkan polinom G(x) = 3 + 5x² + 2x³, sehingga [x¹]G(x) = 0 dan [x³]G(x) = 2. Latihan: susun OGF barisan (1, −2, 4, −8) dan tentukan [x²] serta [x⁴].</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pengodean aljabar formal tanpa menuntut x disubstitusikan nilai numerik. Uji konvergensi deret pangkat analitik menjadi milik Kalkulus Buku 30.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan notasi barisan rekursif dari Buku 14 dan Buku 15 serta menjadi fondasi seluruh operasi di Bab 2 sampai Bab 18. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan suku bernilai nol saat menghitung posisi indeks sehingga koefisien bergeser satu pangkat ke kiri.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengubah barisan bilangan berhingga maupun tak berhingga menjadi deret pangkat formal $A(x)$.</p>
+  <h4>Poin bahasan</h4><p>Pengkodean elemen $a_n$ ke pangkat $x^n$; perbedaan antara barisan dan fungsi pembangkitnya; perlakuan aljabar formal tanpa menuntut uji konvergensi kalkulus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk barisan $(a_0, a_1, a_2, \dots)$, fungsi pembangkit biasa (OGF) didefinisikan sebagai deret pangkat formal $A(x) = \sum_{n=0}^{\infty} a_n x^n$, dengan $x$ sebagai variabel penanda (<em>placeholder</em>).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan indeks suku pertama dimulai dari $n=0$. 2) Pasangkan setiap $a_n$ dengan $x^n$. 3) Untuk barisan berhingga $(a_0, \dots, a_k)$, anggap $a_n = 0$ bagi semua $n \gt k$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(2, 5, 0, 3, 0, 0, \dots)$ direpresentasikan oleh polinom $A(x) = 2 + 5x + 3x^3$. <strong>Latihan:</strong> Tuliskan fungsi pembangkit biasa untuk barisan $(1, 0, 4, 0, 9, 0, 0, \dots)$. <strong>Kunci:</strong> $A(x) = 1 + 4x^2 + 9x^4$ karena suku $n=1$ dan $n=3$ bernilai $0$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pengkodean barisan bilangan ke deret pangkat formal; konvergensi analitik dibahas di cabang Calculus Buku 30. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Pembuka seluruh Blueprint Buku 16 dan fondasi bagi Bab 2 (Barisan satu).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap fungsi pembangkit harus dievaluasi pada angka $x$ tertentu seperti fungsi kalkulus biasa.</p>
   </details>
   <details>
-  <summary><h3>B. Variabel x sebagai gantungan label pangkat bukan bilangan</h3></summary>
-  <p><strong>Catatan:</strong> Dalam kombinatorika formal, x berfungsi sebagai pemisah tempat (indeterminate) bukan peubah fungsi real.</p>
+  <summary><h3>B. Contoh sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh konkret pengkodean barisan diskrit seperti koefisien binomial dan barisan geometri pendek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan perlakuan deret pangkat formal dari fungsi kalkulus biasa agar pembaca tidak terjebak masalah daerah asal.</p>
-  <h4>Poin bahasan</h4><p>Makna xⁿ sebagai penyimpan informasi urutan ke-n; kesamaan dua OGF ditentukan oleh kesamaan koefisien demi koefisien; alasan mengapa jari-jari konvergensi tidak menghentikan manipulasi kombinatorial.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua deret formal A(x) = ∑ aₙxⁿ dan B(x) = ∑ bₙxⁿ dikatakan sama (A = B) jika dan hanya jika aₙ = bₙ untuk setiap bilangan bulat n ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi kesamaan: samakan koefisien pangkat identik [xⁿ]A(x) = [xⁿ]B(x) secara terpisah untuk n = 0, 1, 2, …, tanpa mensubstitusi x = 1 atau x = 2 ke bentuk tertutup yang belum dijamin konvergen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada barisan deret faktorial (0!, 1!, 2!, 3!, …), OGF ∑ n!xⁿ divergen untuk setiap x ≠ 0 sebagai fungsi real, tetapi tetap sah disimpan dan dijumlahkan sebagai deret formal. Latihan: jelaskan mengapa persamaan [x²](1 + 3x + 5x²) = 5 sah tanpa menyebut nilai x.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ruang Banach, konvergensi seragam, atau deret Taylor kompleks yang dibahas pada cabang Analisis/Kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat kerangka kerja Bab 1A dan mencegah kekeliruan saat menurunkan identitas deret geometri di Bab 2. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan dua deret formal hanya dengan mengecek nilainya pada x = 1 sehingga deret berbeda terdeteksi sama secara keliru.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengenali bentuk tertutup fungsi pembangkit dari beberapa barisan berhingga sederhana.</p>
+  <h4>Poin bahasan</h4><p>Ekspansi $(1+x)^m$ untuk koefisien binomial; barisan berpola nol-satu; pencocokan suku demi suku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema binomial menyatakan $(1+x)^m = \sum_{k=0}^{m} \binom{m}{k} x^k$, sehingga $(1+x)^m$ adalah fungsi pembangkit barisan $\left(\binom{m}{0}, \binom{m}{1}, \dots, \binom{m}{m}, 0, \dots\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi panjang barisan. 2) Tulis deret lengkap dari $x^0$ hingga pangkat tertinggi. 3) Bila memungkinkan, faktorkan atau cocokkan dengan identitas aljabar seperti $(1+x)^m$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(1, 3, 3, 1, 0, \dots)$ memiliki fungsi pembangkit $1 + 3x + 3x^2 + x^3 = (1+x)^3$. <strong>Latihan:</strong> Tentukan barisan $(a_0, a_1, a_2, a_3, a_4)$ yang dibangkitkan oleh $(1+x)^4$. <strong>Kunci:</strong> $(1, 4, 6, 4, 1)$ karena $\binom{4}{0}=1, \binom{4}{1}=4, \binom{4}{2}=6, \binom{4}{3}=4, \binom{4}{4}=1$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas contoh barisan berhingga sederhana; deret tak berhingga dimulai pada Bab 2 dan Bab 3. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1A dengan Bab 1C (Membaca koefisien).</p>
+  <h4>Kesalahan umum</h4><p>Lupa menuliskan nol di posisi pangkat yang sukunya hilang sehingga indeks bergeser.</p>
   </details>
   <details>
-  <summary><h3>C. Membaca masalah cacah sebagai barisan koefisien</h3></summary>
-  <p><strong>Catatan:</strong> Setiap pertanyaan 'berapa banyak cara menyusun n objek?' diterjemahkan menjadi pencarian aₙ.</p>
+  <summary><h3>C. Membaca koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan operator ekstraksi koefisien $[x^n]A(x)$ untuk membaca kembali suku ke-$n$ dari suatu deret.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan skenario penghitungan diskrit ke barisan target sebelum membentuk ekspresi deret.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi parameter ukuran n; penentuan kasus dasar n = 0 (objek kosong); pemeriksaan nilai awal a₀, a₁, a₂, a₃ secara manual sebagai jangkar verifikasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Misal aₙ menyatakan cacah konfigurasi berukuran n; maka OGF masalah tersebut ialah F(x) = ∑ₙ₌₀^∞ aₙxⁿ dengan a₀ menyatakan cacah konfigurasi kosong.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: definisikan makna aₙ dalam satu kalimat tegas; hitung manual n = 0, 1, 2, 3; susun empat suku pertama F(x) = a₀ + a₁x + a₂x² + a₃x³ + … sebagai kontrol awal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk cacah string biner sepanjang n, diperoleh a₀ = 1 (string kosong), a₁ = 2, a₂ = 4, a₃ = 8 sehingga F(x) = 1 + 2x + 4x² + 8x³ + …. Latihan: tulis empat suku pertama OGF untuk cacah subset dari himpunan beranggota n.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada barisan berindeks satu variabel tunggal n; fungsi pembangkit dua peubah (bivariat) tidak menjadi bahasan inti buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan konseptual menuju Bab 6 (perkalian sebagai pemilihan) dan Bab 15 (soal cerita pembagian objek). Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan a₀ = 0 pada masalah kombinatorial yang justru memiliki tepat 1 cara memilih nol objek.</p>
+  <h4>Tujuan</h4><p>Peserta mampu membaca nilai $a_n$ dengan tepat memakai notasi $[x^n]A(x)$ termasuk saat ada suku bernilai nol atau negatif.</p>
+  <h4>Poin bahasan</h4><p>Notasi $[x^n]$; perbedaan koefisien dan seluruh suku; membaca koefisien pada bentuk aljabar sederhana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi $[x^n]A(x)$ menyatakan koefisien di depan $x^n$ dalam ekspansi deret pangkat $A(x) = \sum_{k=0}^{\infty} a_k x^k$, sehingga $[x^n]A(x) = a_n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ekspansi $A(x)$ ke bentuk deret pangkat $x^0, x^1, x^2, \dots$. 2) Cari suku dengan eksponen tepat $n$. 3) Ambil bilangan pengalinya (tanpa menyertakan $x^n$); jika suku tidak ada, hasilnya $0$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $A(x) = 4 - 2x + 7x^3$, diperoleh $[x^0]A(x)=4$, $[x^1]A(x)=-2$, $[x^2]A(x)=0$, dan $[x^3]A(x)=7$. <strong>Latihan:</strong> Hitung $[x^2]A(x)$ dan $[x^4]A(x)$ jika $A(x) = (1 + 2x)^3$. <strong>Kunci:</strong> Ekspansi $1 + 6x + 12x^2 + 8x^3$, sehingga $[x^2]A(x) = 12$ dan $[x^4]A(x) = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pembacaan langsung koefisien polinom dan deret awal; teknik ekstraksi lanjut dibahas pada Bab 10. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Terkait Bab 1A–B dan menjadi prasyarat bagi seluruh bab ekstraksi koefisien (Bab 5–10).</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan $12x^2$ sebagai jawaban $[x^2]A(x)$, padahal operator hanya meminta koefisien $12$.</p>
   </details>
   <details>
-  <summary><h3>D. Bentuk tertutup dibandingkan bentuk ekspansi deret</h3></summary>
-  <p><strong>Catatan:</strong> Keunggulan utama OGF terletak pada kemampuannya memampatkan deret tak hingga menjadi pecahan rasional ringkas.</p>
+  <summary><h3>D. Memeriksa</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kesesuaian antara suatu deret pangkat dan barisan awal yang ingin direpresentasikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan penyajian ekspansi suku-demi-suku dengan bentuk tertutup serta memahami manfaat masing-masing.</p>
-  <h4>Poin bahasan</h4><p>Ciri ekspansi deret (koefisien langsung terlihat); ciri bentuk tertutup (ringkas dan mudah dimanipulasi aljabar); siklus dua arah: masalah → bentuk tertutup → ekspansi → koefisien.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk tertutup OGF ialah ekspresi aljabar berhingga seperti P(x)/Q(x) yang ekspansi deret formalnya di sekitar 0 mereproduksi barisan (aₙ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur kerja pemodelan: (1) terjemahkan aturan cacah ke faktor deret, (2) ringkas tiap faktor ke bentuk tertutup, (3) kalikan/jumlahkan secara aljabar, (4) ekstrak kembali [xⁿ] dari hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ekspansi 1 + 2x + 4x² + 8x³ + … setara secara formal dengan bentuk tertutup 1/(1 − 2x). Latihan: uji bahwa perkalian (1 − 2x)(1 + 2x + 4x² + 8x³) menghasilkan 1 − 16x⁴.</p>
-  <h4>Batas Cakupan</h4><p>Penurunan bentuk tertutup melalui uji rasio atau selang konvergensi kalkulus bukan cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pola pikir utama yang dipakai ulang di Bab 2, Bab 3, Bab 9, dan Bab 10. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bentuk tertutup 1/(1 − x) hanya berarti operasi pembagian aritmetika biasa tanpa kaitan ke deret koefisiennya.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memvalidasi bahwa deret pembangkit yang disusun menghasilkan suku awal $(a_0, a_1, a_2, a_3)$ sesuai target.</p>
+  <h4>Poin bahasan</h4><p>Uji balik substitusi indeks; pemeriksaan tanda positif/negatif; pengecekan derajat polinom pada barisan berhingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua ekspresi $A(x)$ dan $B(x)$ mewakili barisan yang sama jika dan hanya jika $[x^n]A(x) = [x^n]B(x)$ untuk setiap bilangan bulat $n \ge 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Daftar 4 suku pertama barisan target ($a_0$ sampai $a_3$). 2) Ekspansi bentuk pembangkit hingga suku $x^3$. 3) Cocokkan setiap koefisien satu per satu termasuk tanda plus/minus.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Klaim bahwa $A(x) = (1-x)^2$ membangkitkan $(1, 2, 1)$ ditolak karena $[x^1](1-x)^2 = -2 \ne 2$. <strong>Latihan:</strong> Periksa apakah $A(x) = 1 + x + x^3$ tepat untuk barisan $(1, 1, 0, 1, 0, \dots)$ dan sebutkan nilai $[x^2]A(x)$. <strong>Kunci:</strong> Tepat; $[x^0]=1, [x^1]=1, [x^2]=0, [x^3]=1$, dan seluruh pangkat $n \ge 4$ berkoefisien $0$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada audit suku awal barisan; bukti kesamaan bentuk tertutup penuh dibahas pada Bab 2–3 dan Bab 9. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 1A–C sebelum latihan Bab 1E.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek jumlah suku tanpa memeriksa apakah pangkat $x$ pada tiap suku sudah cocok dengan indeksnya.</p>
   </details>
   <details>
-  <summary><h3>E. Notasi ekstraksi koefisien [xⁿ] dan sifat dasarnya</h3></summary>
-  <p><strong>Catatan:</strong> Operator [xⁿ] memungkinkan penulisan langkah ekstraksi secara rapi tanpa kata-kata berulang.</p>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan terarah menerjemahkan deskripsi verbal maupun daftar angka menjadi fungsi pembangkit biasa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai notasi [xⁿ] untuk membaca suku tertentu dari polinom maupun hasil perkalian aljabar.</p>
-  <h4>Poin bahasan</h4><p>Sifat linearitas [xⁿ](cA + dB) = c[xⁿ]A + d[xⁿ]B; sifat pergeseran pangkat [xⁿ](xᵏA) = [xⁿ⁻ᵏ]A untuk n ≥ k dan bernilai 0 jika n kurang dari k.</p>
-  <h4>Definisi &amp; notasi</h4><p>Operator ekstraksi [xⁿ]: ℝ[[x]] → ℝ memetakan setiap deret formal ∑ aᵢxⁱ ke koefisien skalar aₙ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk menghitung [xⁿ](xᵏA(x)): periksa apakah n ≥ k; jika ya, geser indeks dan hitung [xⁿ⁻ᵏ]A(x); jika tidak, langsung hasilkan 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [x⁵](x²(1 + 3x + 4x² + 7x³)) = [x³](1 + 3x + 4x² + 7x³) = 7, sedangkan [x¹](x²(1 + 3x)) = 0. Latihan: tentukan [x⁴](x³/(1 − x) − 2x/(1 − 2x)).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk pangkat bulat non-negatif n ≥ 0; deret Laurent berpangkat negatif tidak dipakai.</p>
-  <h4>Keterkaitan</h4><p>Dipakai secara intensif di Bab 4 (pergeseran indeks), Bab 7 (binomial negatif), dan Bab 10 (ekstraksi koefisien). Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menghasilkan indeks negatif yang tidak nol atau lupa menggeser pangkat dari n menjadi n − k saat menarik xᵏ keluar.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun deret pembangkit biasa untuk tiga tipe barisan berhingga dan satu barisan berpola.</p>
+  <h4>Poin bahasan</h4><p>Barisan dari daftar eksplisit; barisan dari rumus suku ke-$n$; barisan pemilihan sederhana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika barisan ditentukan oleh aturan $a_n$ untuk $n = 0, 1, \dots, k$, maka fungsi pembangkitnya adalah $A(x) = \sum_{n=0}^{k} a_n x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung nilai $a_0, a_1, \dots, a_k$. 2) Susun suku $a_n x^n$ secara berurutan dari pangkat terendah. 3) Hapus suku berkoefisien nol dari tampilan akhir namun catat indeks yang melompat.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $a_n = 2n + 1$ untuk $n=0,1,2,3$ menghasilkan $(1, 3, 5, 7)$ dan deret $1 + 3x + 5x^2 + 7x^3$. <strong>Latihan:</strong> Susun fungsi pembangkit biasa untuk barisan $a_n = n^2$ dengan $n = 0, 1, 2, 3, 4$. <strong>Kunci:</strong> Suku $(0, 1, 4, 9, 16)$ menghasilkan $A(x) = x + 4x^2 + 9x^3 + 16x^4$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk barisan berhingga sederhana; deret tak berhingga satu dan konstan diulas di Bab 2–3. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Penguatan praktis Bab 1A–D dan persiapan menuju Bab 13 (Latihan menyusun deret).</p>
+  <h4>Kesalahan umum</h4><p>Memulai substitusi rumus $a_n$ dari $n=1$ padahal suku pertama harus menempati $x^0$.</p>
   </details>
   <details>
-  <summary><h3>F. Perbedaan fungsi pembangkit biasa dan fungsi pembangkit momen</h3></summary>
-  <p><strong>Catatan:</strong> Nama yang mirip sering membingungkan pembaca yang juga mempelajari statistika dan peluang.</p>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit cepat untuk memastikan koefisien fungsi pembangkit tidak tertukar tanda, indeks, atau kelipatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan tujuan, definisi, dan domain penerapan OGF kombinatorial terhadap MGF dalam teori peluang.</p>
-  <h4>Poin bahasan</h4><p>Struktur OGF (∑ aₙxⁿ, variabel formal, cacah diskrit); struktur MGF (E[e^(tX)], nilai ekspektasi, momen distribusi peluang); daftar periksa cepat memilih notasi yang tepat.</p>
-  <h4>Definisi &amp; notasi</h4><p>OGF: G(x) = ∑ aₙxⁿ dengan aₙ bilangan cacah kombinatorial; MGF: M_X(t) = E[e^(tX)] untuk variabel acak X dengan parameter real t di sekitar 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan OGF bila pertanyaan menanyakan banyak cara/konfigurasi diskrit; beralihlah ke MGF hanya bila diminta rata-rata, varians, atau momen ke-k dari distribusi probabilitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lemparan dua dadu bersisi enam menggunakan OGF (x + x² + x³ + x⁴ + x⁵ + x⁶)² untuk menghitung banyak pasangan jumlah 7 yaitu [x⁷] = 6, tanpa membagi 36 terlebih dahulu. Latihan: pilah lima kasus mana yang memakai OGF dan mana yang memakai MGF.</p>
-  <h4>Batas Cakupan</h4><p>MGF dan fungsi karakteristik variabel acak merupakan cakupan cabang Probabilitas Buku 16, bukan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan batas cakupan terhadap cabang Probabilitas serta menyiapkan pembaca masuk ke Bab 2. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan faktor 1/n! secara tidak sengaja ke OGF padahal masalah menuntut fungsi pembangkit biasa, bukan eksponensial atau MGF.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mendeteksi satu kesalahan koefisien pada ekspansi fungsi pembangkit berhingga.</p>
+  <h4>Poin bahasan</h4><p>Pencocokan pangkat dan nilai $a_n$; uji jumlah koefisien $A(1)$; pemeriksaan koefisien konstanta $A(0) = a_0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk polinom pembangkit $A(x) = \sum_{n=0}^{k} a_n x^n$, berlaku dua identitas pemeriksaan cepat: $A(0) = a_0$ dan $A(1) = \sum_{n=0}^{k} a_n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Uji $A(0)$ dan bandingkan dengan $a_0$. 2) Uji $A(1)$ dan bandingkan dengan jumlah seluruh suku barisan. 3) Jika berbeda, periksa koefisien satu per satu untuk menemukan selisihnya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $(1+x)^3 = 1 + 3x + 3x^2 + x^3$: $A(0)=1=a_0$ dan $A(1)=2^3=8=1+3+3+1$. <strong>Latihan:</strong> Seseorang menuliskan $(1+2x)^2 = 1 + 2x + 4x^2$. Gunakan uji $A(1)$ untuk menemukan kesalahan. <strong>Kunci:</strong> Nilai seharusnya $A(1)=(1+2)^2=9$, tetapi hasil ekspansi memberi $1+2+4=7$ (selisih $2$). Koefisien $x$ seharusnya $4$, bukan $2$.</p>
+  <h4>Batas Cakupan</h4><p>Uji $A(1)$ hanya berlaku untuk fungsi pembangkit berhingga (polinom) dan bukan untuk deret tak berhingga tanpa syarat konvergensi. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan dipakai ulang pada bab pemeriksaan koefisien selanjutnya.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $A(1)$ pada deret geometri tak berhingga $\frac{1}{1-x}$ yang menghasilkan pembagian dengan nol.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Fungsi pembangkit barisan satu</h2></summary>
-<p><strong>Catatan:</strong> Bab kedua membedah barisan paling mendasar (1, 1, 1, …) beserta bentuk tertutup geometri 1/(1 − x) dan variasinya.</p>
+<summary><h2>Bab 2: Fungsi Pembangkit Barisan Satu</h2></summary>
+<p><strong>Catatan:</strong> Membahas deret geometri dasar $\sum_{n=0}^{\infty} x^n = \frac{1}{1-x}$ sebagai fondasi bagi seluruh fungsi pembangkit tak berhingga.</p>
   <details>
-  <summary><h3>A. Penurunan formal identitas 1/(1 − x) = ∑ xⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Pembuktian aljabar dilakukan lewat perkalian langsung tanpa perlu limit parsial kalkulus.</p>
+  <summary><h3>A. Deret semua koefisien satu</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk tertutup deret $1 + x + x^2 + x^3 + \dots$ secara aljabar formal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan secara aljabar bahwa kebalikan perkalian dari (1 − x) di gelanggang deret formal adalah 1 + x + x² + ….</p>
-  <h4>Poin bahasan</h4><p>Teleskop perkalian (1 − x)(1 + x + x² + …); keunikan invers perkalian deret formal yang suku konstannya bernilai 1; syarat a₀ ≠ 0 agar deret dapat dibalik.</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(1 − x) = ∑ₙ₌₀^∞ xⁿ = 1 + x + x² + x³ + … karena (1 − x)∑ₙ₌₀^∞ xⁿ = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis S = 1 + x + x² + x³ + …; hitung xS = x + x² + x³ + …; kurangkan S − xS = 1 sehingga (1 − x)S = 1; simpulkan S = 1/(1 − x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji koefisien n = 0 hingga n = 4 pada (1 − x)(1 + x + x² + x³ + x⁴) = 1 − x⁵, tampak suku tengah saling meniadakan. Latihan: buktikan invers formal (1 + x) adalah ∑ (−1)ⁿxⁿ.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus jumlah tak hingga melalui limit lim_{N→∞} x^{N+1} = 0 karena berada pada ranah analisis real.</p>
-  <h4>Keterkaitan</h4><p>Menjadi balok bangun utama untuk Bab 3 (barisan konstan), Bab 7 (pangkat binomial negatif), dan Bab 11 (tabel referensi). Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap identitas 1/(1 − x) = ∑ xⁿ hanya berlaku untuk |x| kurang dari 1 saat memanipulasi koefisien formal.</p>
+  <h4>Tujuan</h4><p>Peserta mampu membuktikan identitas formal $\sum_{n=0}^{\infty} x^n = \frac{1}{1-x}$ dengan perkalian $(1-x)$.</p>
+  <h4>Poin bahasan</h4><p>Definisi barisan $(1,1,1,\dots)$; trik teleskopik $(1-x)A(x)=1$; makna invers perkalian dalam gelanggang deret pangkat formal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan konstan $(1, 1, 1, \dots)$ memiliki fungsi pembangkit $A(x) = \sum_{n=0}^{\infty} x^n = \frac{1}{1-x}$ sebagai identitas formal karena $(1-x)(1+x+x^2+\dots) = 1$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis $A(x) = 1 + x + x^2 + \dots$. 2) Kalikan kedua ruas dengan $x$: $xA(x) = x + x^2 + x^3 + \dots$. 3) Kurangkan kedua persamaan: $(1-x)A(x) = 1$. 4) Bagi kedua ruas dengan $(1-x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada ekspansi $(1-x)(1+x+x^2+x^3+\dots) = 1 + (x-x) + (x^2-x^2) + \dots = 1$, semua pangkat $x^n$ ($n \ge 1$) saling meniadakan. <strong>Latihan:</strong> Tunjukkan koefisien $x^3$ dalam hasil kali $(1-x)(1+x+x^2+x^3+\dots)$. <strong>Kunci:</strong> Koefisien $x^3$ berasal dari $1 \cdot x^3 + (-x) \cdot x^2 = 1 - 1 = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Bukti dilakukan secara aljabar formal (gelanggang deret pangkat); syarat $|x| \lt 1$ dibahas di Calculus Buku 30. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Membangun di atas Bab 1A dan menjadi dasar langsung bagi Bab 3 (Barisan konstan) dan Bab 7 (Pemilihan berulang).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $\frac{1}{1-x}$ tidak sah ditulis tanpa selalu mengevaluasi limit konvergensi dalam konteks penghitungan formal.</p>
   </details>
   <details>
-  <summary><h3>B. Barisan satu berhingga dan identitas faktorisasi (1 − x^{m+1})/(1 − x)</h3></summary>
-  <p><strong>Catatan:</strong> Banyak kendala pembatasan di kombinatorika memotong barisan satu tepat sampai pangkat ke-m.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan bentuk $\frac{1}{1-x}$ pada varian sederhana seperti pergeseran pangkat dan deret berganti tanda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah jumlah berhingga 1 + x + x² + … + xᵐ menjadi bentuk pecahan ringkas untuk memudahkan perkalian.</p>
-  <h4>Poin bahasan</h4><p>Hubungan antara jumlah hingga m+1 suku dengan selisih dua deret tak hingga; makna batas maksimum m pada objek yang boleh dipilih.</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₖ₌₀^m xᵏ = 1 + x + … + xᵐ = (1 − x^{m+1})/(1 − x) untuk bilangan bulat m ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi pangkat tertinggi m; naikkan menjadi m + 1 pada pembilang; bentuk (1 − x^{m+1})/(1 − x); periksa banyak suku = m + 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pilihan mengambil 0 sampai 4 koin identik memiliki OGF 1 + x + x² + x³ + x⁴ = (1 − x⁵)/(1 − x). Latihan: ubah 1 + x + x² + … + x⁹ ke bentuk tertutup dan hitung jumlah sukunya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas deret geometri tak hingga bernilai numerik untuk r rasional selain peran koefisien formal.</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung di Bab 8 (pembatasan jumlah objek) dan Bab 18 (penukaran uang dengan stok koin terbatas). Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menulis (1 − xᵐ)/(1 − x) padahal suku tertinggi adalah xᵐ sehingga pangkat xᵐ ikut terbuang.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memperoleh fungsi pembangkit barisan $(0,0,1,1,1,\dots)$ dan $(1,-1,1,-1,\dots)$ dari $\frac{1}{1-x}$.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $x^k$ sebagai penggeser kanan; substitusi $x \to -x$ untuk tanda berganti; substitusi $x \to x^2$ untuk barisan selang-seling nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Substitusi formal pada $\frac{1}{1-x}$ menghasilkan: $\frac{x^k}{1-x} = \sum_{n=k}^{\infty} x^n$, $\frac{1}{1+x} = \sum_{n=0}^{\infty} (-1)^n x^n$, dan $\frac{1}{1-x^2} = \sum_{m=0}^{\infty} x^{2m}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari $\frac{1}{1-x} = \sum x^n$. 2) Jika suku awal bernilai nol sebanyak $k$ kali, kalikan dengan $x^k$. 3) Jika tanda berganti, ganti $x$ dengan $-x$. 4) Jika hanya pangkat genap muncul, ganti $x$ dengan $x^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(1, 0, 1, 0, 1, \dots)$ dibangkitkan oleh $\frac{1}{1-x^2} = 1 + x^2 + x^4 + \dots$. <strong>Latihan:</strong> Tentukan barisan 5 suku pertama untuk $A(x) = \frac{x^2}{1+x}$. <strong>Kunci:</strong> $x^2(1 - x + x^2 - \dots) = x^2 - x^3 + x^4 - \dots$, sehingga barisannya $(0, 0, 1, -1, 1)$.</p>
+  <h4>Batas Cakupan</h4><p>Membahas transformasi dasar satu langkah dari $\frac{1}{1-x}$; deret dengan koefisien $c r^n$ umum dibahas pada Bab 3. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2A dengan Bab 2C (Pemeriksaan) dan Bab 11 (Tabel dasar).</p>
+  <h4>Kesalahan umum</h4><p>Menggeser barisan $(1,1,1,\dots)$ ke kanan dengan membagi $x$ alih-alih mengalikan $x^k$.</p>
   </details>
   <details>
-  <summary><h3>C. Variasi tanda berselang 1/(1 + x) = ∑ (−1)ⁿxⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Mengganti x dengan −x membalik tanda setiap suku berindeks ganjil secara otomatis.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi bentuk tertutup pecahan rasional melalui pembagian panjang polinom maupun perkalian silang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk dan membaca koefisien barisan tanda berselang (1, −1, 1, −1, …) melalui substitusi formal −x.</p>
-  <h4>Poin bahasan</h4><p>Substitusi x → −x pada 1/(1 − x); efek pangkat genap dan ganjil pada tanda koefisien; penggunaan dalam penyaringan paritas.</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(1 + x) = ∑ₙ₌₀^∞ (−1)ⁿxⁿ = 1 − x + x² − x³ + x⁴ − … dengan [xⁿ](1/(1 + x)) = (−1)ⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ganti setiap x di 1/(1 − x) menjadi (−x); rapikan 1 − (−x) = 1 + x; nyatakan koefisien n sebagai 1 jika n genap dan −1 jika n ganjil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [x⁷](1/(1 + x)) = (−1)⁷ = −1 dan [x¹²](1/(1 + x)) = 1. Latihan: tentukan [x⁶](1/(1 + x) + 1/(1 − x)).</p>
-  <h4>Batas Cakupan</h4><p>Hanya substitusi formal −x; transformasi fungsi genap-ganjil pada integral tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan alami 1/(1 − x) untuk menyaring indeks genap dan ganjil pada Bab 2D dan Bab 4. Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan [xⁿ](1/(1 + x)) = −1 untuk semua n tanpa memeriksa paritas pangkat.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memeriksa apakah bentuk $\frac{P(x)}{1-x}$ atau $\frac{1}{1-x^m}$ benar-benar menghasilkan barisan target.</p>
+  <h4>Poin bahasan</h4><p>Uji perkalian $(1-x^m)A(x) = P(x)$; pengecekan 5 suku pertama; deteksi pergeseran indeks.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk rasional $\frac{P(x)}{Q(x)}$ sah sebagai fungsi pembangkit bagi $A(x)$ jika dan hanya jika $Q(x)A(x) = P(x)$ pada koefisien pangkat awal yang diuji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Kalikan bentuk deret target dengan penyebut $Q(x)$. 2) Sederhanakan suku sejenis hingga $x^4$. 3) Pastikan hasilnya sama persis dengan pembilang $P(x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk menguji $(1, 0, 0, 1, 0, 0, \dots) \leftrightarrow \frac{1}{1-x^3}$, kalikan $(1-x^3)(1+x^3+x^6+\dots) = 1$. <strong>Latihan:</strong> Uji apakah $\frac{1+x}{1-x}$ membangkitkan barisan $(1, 2, 2, 2, \dots)$. <strong>Kunci:</strong> $(1-x)(1+2x+2x^2+2x^3+\dots) = 1 + (2-1)x + (2-2)x^2 + (2-2)x^3 + \dots = 1 + x$. Sesuai.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian difokuskan pada identitas aljabar formal untuk penyebut sederhana $1 - x^m$ dan $1 + x$. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 2B sebelum merangkum pola pada Bab 2D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mencocokkan suku ke-0 dan ke-1 lalu menganggap seluruh sisa barisan sudah benar.</p>
   </details>
   <details>
-  <summary><h3>D. Barisan indikator genap dan ganjil dari 1/(1 − x²)</h3></summary>
-  <p><strong>Catatan:</strong> Meloncat dua langkah per suku menghasilkan deret yang hanya menyisakan pangkat genap atau pangkat ganjil.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum aturan perubahan pola barisan nol-satu terhadap manipulasi sederhana pada $\frac{1}{1-x}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun fungsi pembangkit untuk memilih objek dalam jumlah genap saja atau ganjil saja.</p>
-  <h4>Poin bahasan</h4><p>Substitusi x → x² pada 1/(1 − x); penyusunan indikator genap (1, 0, 1, 0, …) dan ganjil (0, 1, 0, 1, …); hubungan rata-rata dari 1/(1 − x) dan 1/(1 + x).</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(1 − x²) = ∑ₖ₌₀^∞ x^{2k} = 1 + x² + x⁴ + …; sedangkan x/(1 − x²) = ∑ₖ₌₀^∞ x^{2k+1} = x + x³ + x⁵ + ….</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk kelipatan d: bentuk 1/(1 − xᵈ) = ∑ x^{dk}; untuk sisa r saat dibagi d (0 ≤ r kurang dari d): kalikan dengan xʳ menjadi xʳ/(1 − xᵈ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Banyak cara mengambil buku dalam jumlah ganjil tak terbatas diwakili x/(1 − x²) = x + x³ + x⁵ + …. Latihan: tulis bentuk tertutup barisan (0, 0, 1, 0, 0, 1, …) untuk indeks kongruen 2 mod 3.</p>
-  <h4>Batas Cakupan</h4><p>Penyaringan kongruensi kompleks dengan akar satuan kompleks (roots of unity filter) berada di luar lingkup dasar buku ini.</p>
-  <h4>Keterkaitan</h4><p>Mendukung pemodelan kendala paritas di Bab 8 dan soal cerita pengemasan di Bab 15. Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Salah meletakkan faktor x pada pembilang saat membentuk deret pangkat ganjil sehingga indeks nol justru bernilai 1.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memilih secara cepat bentuk tertutup yang tepat bagi barisan periodik berpola satu dan nol.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan 4 aturan: dasar, geser kanan ($x^k$), tanda berganti ($-x$), dan loncatan ($x^d$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Deret $\frac{x^r}{1 - x^d} = \sum_{m=0}^{\infty} x^{r + md}$ membangkitkan indikator posisi $n \equiv r \pmod{d}$ bagi semua $n \ge r$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan posisi suku $1$ pertama ($r$). 2) Tentukan jarak antar suku $1$ ($d$). 3) Tuliskan $\frac{x^r}{1-x^d}$ dan cek kembali tiga suku pertamanya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(0, 1, 0, 0, 1, 0, 0, 1, \dots)$ memiliki $r=1$ dan $d=3$, sehingga fungsi pembangkitnya $\frac{x}{1-x^3}$. <strong>Latihan:</strong> Tentukan fungsi pembangkit biasa untuk barisan indikator bilangan genap positif $(0, 0, 1, 0, 1, 0, 1, \dots)$. <strong>Kunci:</strong> Suku $1$ pertama di $n=2$ ($r=2$) dengan langkah $d=2$, maka $A(x) = \frac{x^2}{1-x^2}$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk barisan indikator periodik; barisan dengan koefisien lebih dari satu jenis bilangan masuk Bab 3–4. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Jembatan dari Bab 2 ke Bab 3 (Barisan konstan dan geometri umum).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{1-x^2}$ untuk bilangan genap positif sehingga $a_0 = 1$ (nol ikut terhitung).</p>
   </details>
   <details>
-  <summary><h3>E. Pergeseran awal barisan satu dengan faktor xᵏ/(1 − x)</h3></summary>
-  <p><strong>Catatan:</strong> Ketika penghitungan dimulai dari k alih-alih 0, seluruh barisan cukup digeser ke kanan sejauh k posisi.</p>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Latihan audit koefisien $[x^n]$ pada bentuk $\frac{x^r}{1-x^d}$ dan $\frac{1}{1+x}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan barisan dengan k nol di depan diikuti deret angka satu tanpa henti.</p>
-  <h4>Poin bahasan</h4><p>Arti kombinatorial 'minimal k objek dipilih'; faktor pengali xᵏ sebagai penggeser pangkat ke kanan; verifikasi koefisien sebelum dan sesudah k.</p>
-  <h4>Definisi &amp; notasi</h4><p>xᵏ/(1 − x) = ∑ₙ₌ₖ^∞ xⁿ = xᵏ + x^{k+1} + x^{k+2} + … dengan koefisien 0 untuk n kurang dari k dan 1 untuk n ≥ k.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis syarat minimal k; keluarkan faktor xᵏ; sisakan pilihan sisa mulai 0 yaitu 1/(1 − x); gabungkan menjadi xᵏ/(1 − x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan (0, 0, 0, 1, 1, 1, …) yang dimulai pada indeks 3 memiliki OGF x³/(1 − x). Latihan: nyatakan OGF barisan bernilai 1 hanya pada 2 ≤ n ≤ 5 dalam bentuk pecahan rasional.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pergeseran indeks mundur tak berhingga yang memunculkan pangkat negatif x⁻¹.</p>
-  <h4>Keterkaitan</h4><p>Langsung digunakan dalam Bab 8 (batas bawah dan atas variabel) dan Bab 15 (pembagian objek dengan syarat minimum). Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi total n dengan k saat membaca [xⁿ](xᵏ/(1 − x)) dalam kombinasi bersama faktor lain.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Fungsi pembangkit barisan konstan</h2></summary>
-<p><strong>Catatan:</strong> Bab ketiga memperluas barisan satu menuju barisan konstan c, barisan geometri crⁿ, serta barisan aritmetika dasar.</p>
-  <details>
-  <summary><h3>A. Skala konstanta c/(1 − x) untuk barisan konstan</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan seluruh deret dengan konstanta skalar c menggandakan setiap suku tanpa menggeser pangkat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun dan mengenali fungsi pembangkit barisan (c, c, c, …) untuk sembarang konstanta real c.</p>
-  <h4>Poin bahasan</h4><p>Sifat homogenitas deret formal c ∑ aₙxⁿ = ∑ (caₙ)xⁿ; perbedaan antara konstanta sebagai koefisien semua suku versus konstanta di indeks 0 saja.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk konstanta c ∈ ℝ, c/(1 − x) = ∑ₙ₌₀^∞ cxⁿ = c + cx + cx² + ….</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika setiap suku n ≥ 0 bernilai sama sebesar c, langsung tulis c/(1 − x). Jika hanya a₀ yang berbeda (misal a₀ = b dan aₙ = c untuk n ≥ 1), tulis b + cx/(1 − x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan (5, 5, 5, 5, …) memiliki OGF 5/(1 − x), sedangkan barisan (2, 5, 5, 5, …) memiliki OGF 2 + 5x/(1 − x) = (2 + 3x)/(1 − x). Latihan: tentukan OGF barisan (7, 7, 7, 0, 0, 0, …).</p>
-  <h4>Batas Cakupan</h4><p>Skalar terbatas pada bilangan real/rasional; medan hingga 𝔽_p tidak diulas di sini.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Bab 2A dan menjadi dasar penjumlahan kombinasi linear di Bab 4. Rujukan: Brualdi (2010), Bab 7; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menulis 1/(1 − cx) padahal yang diminta barisan konstan c, sehingga justru memperoleh barisan geometri cⁿ.</p>
-  </details>
-  <details>
-  <summary><h3>B. Barisan geometri crⁿ dari bentuk tertutup c/(1 − rx)</h3></summary>
-  <p><strong>Catatan:</strong> Mengganti x dengan rx melahirkan pertumbuhan eksponensial murni rⁿ di dalam koefisien xⁿ.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan dan membaca fungsi pembangkit barisan geometri aₙ = crⁿ untuk nilai r positif maupun negatif.</p>
-  <h4>Poin bahasan</h4><p>Substitusi formal x → rx ke identitas 1/(1 − x); peran parameter r sebagai rasio suku berurutan; pembacaan kembali a₀ = c dan rasio = r dari pecahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>c/(1 − rx) = ∑ₙ₌₀^∞ crⁿxⁿ = c + crx + cr²x² + cr³x³ + ….</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah pecahan bentuk a/(b − dx) menjadi bentuk baku (a/b)/(1 − (d/b)x), lalu langsung baca suku awal c = a/b dan rasio r = d/b sehingga aₙ = (a/b)(d/b)ⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari 6/(2 − 10x), bagi pembilang dan penyebut dengan 2 untuk memperoleh 3/(1 − 5x), sehingga aₙ = 3 · 5ⁿ (barisan 3, 15, 75, 375, …). Latihan: ekstrak bentuk eksplisit aₙ dari 4/(3 + 6x).</p>
-  <h4>Batas Cakupan</h4><p>Solusi umum rekursi homogen berorde tinggi dengan akar karakteristik tetap menjadi fokus utama Buku 14.</p>
-  <h4>Keterkaitan</h4><p>Menjadi komponen utama hasil dekomposisi pecahan parsial di Bab 9 dan Bab 10. Rujukan: Brualdi (2010), Bab 7; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Langsung membaca rasio r = 10 dari 6/(2 − 10x) tanpa terlebih dahulu menormalkan suku konstan penyebut menjadi 1.</p>
-  </details>
-  <details>
-  <summary><h3>C. Barisan hitung (1, 2, 3, 4, …) melalui 1/(1 − x)²</h3></summary>
-  <p><strong>Catatan:</strong> Menguadratkan deret barisan satu secara alami menghitung berapa banyak pasangan pangkat berjumlah n.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan hubungan antara 1/(1 − x)² dan barisan bilangan asli tergeser (n + 1).</p>
-  <h4>Poin bahasan</h4><p>Perkalian Cauchy dari (1 + x + x² + …) dengan dirinya sendiri; penghitungan pasangan (i, j) non-negatif yang memenuhi i + j = n yaitu sebanyak n + 1 pasangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(1 − x)² = ∑ₙ₌₀^∞ (n + 1)xⁿ = 1 + 2x + 3x² + 4x³ + …; sedangkan x/(1 − x)² = ∑ₙ₌₀^∞ nxⁿ = x + 2x² + 3x³ + ….</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung [xⁿ](1/(1 − x)²) = n + 1; untuk memperoleh barisan (0, 1, 2, 3, …) yang dimulai dari 0 di indeks 0, kalikan dengan x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Banyak pasangan bilangan cacah (i, j) berjumlah 5 adalah [x⁵](1/(1 − x)²) = 6, yakni (0,5),(1,4),(2,3),(3,2),(4,1),(5,0). Latihan: tentukan OGF barisan (2, 4, 6, 8, …).</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan menyeluruh pangkat tinggi 1/(1 − x)ᵏ untuk k sembarang dibedah tuntas di Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2A ke Bab 5 (perkalian deret) dan Bab 7 (kombinasi dengan pengulangan). Rujukan: Brualdi (2010), Bab 7; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara 1/(1 − x)² yang menghasilkan aₙ = n + 1 dengan x/(1 − x)² yang menghasilkan aₙ = n.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menyusun barisan aritmetika umum aₙ = a + dn</h3></summary>
-  <p><strong>Catatan:</strong> Setiap barisan aritmetika merupakan gabungan linear antara barisan konstan dan barisan hitung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk fungsi pembangkit tertutup untuk barisan aritmetika sembarang dengan suku awal a dan beda d.</p>
-  <h4>Poin bahasan</h4><p>Dekomposisi aₙ = a · 1 + d · n; penjumlahan a/(1 − x) + dx/(1 − x)²; penyatuan penyebut menjadi (a + (d − a)x)/(1 − x)².</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₙ₌₀^∞ (a + dn)xⁿ = a/(1 − x) + dx/(1 − x)² = (a + (d − a)x)/(1 − x)².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan suku indeks nol a = a₀ dan beda d = a₁ − a₀; substitusi ke a/(1 − x) + dx/(1 − x)²; samakan penyebut jika diperlukan bentuk satu pecahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk barisan ganjil (1, 3, 5, 7, …), a = 1 dan d = 2, sehingga G(x) = 1/(1 − x) + 2x/(1 − x)² = (1 + x)/(1 − x)². Latihan: tentukan bentuk tertutup untuk barisan (4, 7, 10, 13, …).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk barisan aritmetika tingkat satu (beda konstan); polinomial derajat tiga ke atas dibahas ringkas lewat diferensiasi formal di Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan skala konstanta Bab 3A bersama barisan hitung Bab 3C sebagai prasyarat Bab 4. Rujukan: Brualdi (2010), Bab 7; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap suku awal barisan dimulai pada indeks 1 alih-alih indeks 0 sehingga konstanta a bergeser sebesar d.</p>
-  </details>
-  <details>
-  <summary><h3>E. Barisan kuadrat sempurna dan trik operator x·d/dx</h3></summary>
-  <p><strong>Catatan:</strong> Turunan formal mengalikan setiap koefisien aₙ dengan pangkatnya n, membuka jalan menuju barisan n².</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan fungsi pembangkit barisan kuadrat (0, 1, 4, 9, 16, …) lewat turunan formal berulang.</p>
-  <h4>Poin bahasan</h4><p>Tindakan operator turunan formal D(xⁿ) = nxⁿ⁻¹; pemulihan pangkat lewat perkalian x sehingga (xD)(xⁿ) = nxⁿ; penerapan dua kali untuk menghasilkan n².</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika G(x) = ∑ aₙxⁿ, maka xG'(x) = ∑ naₙxⁿ; khususnya ∑ₙ₌₀^∞ n²xⁿ = x(1 + x)/(1 − x)³.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari G(x) = 1/(1 − x); hitung G'(x) = 1/(1 − x)² lalu kalikan x menjadi x/(1 − x)²; turunkan lagi menghasilkan (1 + x)/(1 − x)³, lalu kalikan x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji suku awal x(1 + x)/(1 − x)³ = (x + x²)(1 + 3x + 6x² + 10x³ + …) = x + 4x² + 9x³ + 16x⁴ + …. Latihan: buktikan koefisien x³ bernilai 9.</p>
-  <h4>Batas Cakupan</h4><p>Turunan didefinisikan murni secara aljabar D(∑ aₙxⁿ) = ∑ naₙxⁿ⁻¹ tanpa memakai definisi limit selisih kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Menjadi persiapan awal untuk teknik diferensiasi formal di Bab 10. Rujukan: Brualdi (2010), Bab 7; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan kembali dengan x setelah menurunkan sehingga barisan kuadrat tergeser ke indeks lebih kecil.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menentukan nilai $[x^n]$ secara tepat tanpa menuliskan ekspansi panjang.</p>
+  <h4>Poin bahasan</h4><p>Uji sisa bagi $n - r$ terhadap $d$; paritas $n$ untuk $\frac{1}{1+x}$; nilai $0$ saat $n \lt r$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A(x) = \frac{x^r}{1-x^d}$ ($d \ge 1$), berlaku $[x^n]A(x) = 1$ jika $n \ge r$ dan $d \mid (n-r)$, serta $[x^n]A(x) = 0$ selainnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cek apakah $n \lt r$; jika ya, hasil $0$. 2) Hitung $n - r$ dan uji apakah habis dibagi $d$. 3) Jika tanda berganti ($\frac{1}{1+x^d}$), kalikan hasil dengan $(-1)^{(n-r)/d}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $\frac{x^2}{1-x^3}$, $[x^8] = 1$ (karena $8-2=6$ habis dibagi $3$), sedangkan $[x^7] = 0$. <strong>Latihan:</strong> Hitung $[x^{11}]$ untuk $A(x) = \frac{x^2}{1+x^3}$. <strong>Kunci:</strong> $11 - 2 = 9$ habis dibagi $3$ dengan hasil bagi $m = 3$. Karena tanda berganti $(-1)^3 = -1$, maka $[x^{11}]A(x) = -1$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk penyebut binomial bentuk $1 \pm x^d$; kasus penyebut berpangkat tinggi dibahas di Bab 7. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan menyiapkan pembaca untuk Bab 3E serta Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai paritas $n$ (ganjil/genap) untuk menentukan tanda pada $\frac{x^2}{1+x^3}$, padahal yang menentukan tanda adalah $(n-2)/3$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Operasi penjumlahan deret</h2></summary>
-<p><strong>Catatan:</strong> Bab keempat memformalkan cara menggabungkan, memotong, menggeser, dan menyaring barisan lewat operasi linear.</p>
+<summary><h2>Bab 3: Fungsi Pembangkit Barisan Konstan</h2></summary>
+<p><strong>Catatan:</strong> Memperluas barisan semua satu menjadi barisan konstan $a_n = c$ dan barisan geometri umum $a_n = c r^n$.</p>
   <details>
-  <summary><h3>A. Penjumlahan dan pengurangan dua deret suku demi suku</h3></summary>
-  <p><strong>Catatan:</strong> Menjumlahkan dua OGF sama persis dengan menjumlahkan dua barisan yang berada di posisi indeks identik.</p>
+  <summary><h3>A. Deret geometri</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan fungsi pembangkit untuk barisan konstan $a_n = c$ dan barisan geometri $a_n = c r^n$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melakukan penjumlahan, pengurangan, dan kombinasi linear dari dua atau lebih fungsi pembangkit.</p>
-  <h4>Poin bahasan</h4><p>Struktur ruang vektor deret formal; aturan [xⁿ](A + B) = [xⁿ]A + [xⁿ]B; makna kombinatorial penjumlahan untuk kejadian saling lepas (aturan jumlah).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika A(x) = ∑ aₙxⁿ dan B(x) = ∑ bₙxⁿ, maka αA(x) + βB(x) = ∑ (αaₙ + βbₙ)xⁿ untuk setiap α, β ∈ ℝ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Samakan penyebut bila keduanya pecahan rasional; gabungkan pembilang menurut pangkat x; verifikasi 3 suku pertama dari bentuk tertutup baru terhadap aₙ + bₙ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gabungan barisan (1, 1, 1, …) dan (1, 2, 4, 8, …) adalah 1/(1 − x) + 1/(1 − 2x) = (2 − 3x)/((1 − x)(1 − 2x)) yang koefisiennya (2, 3, 5, 9, …). Latihan: hitung bentuk tertutup untuk aₙ = 3·2ⁿ − 5.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk penjumlahan berhingga buah deret (atau penjumlahan tak hingga bila hanya berhingga suku menyumbang di tiap pangkat xⁿ).</p>
-  <h4>Keterkaitan</h4><p>Memakai fondasi Bab 2–3 dan diterapkan langsung dalam memecahkan rekursi di Bab 9. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan penyebut dengan penyebut saat menggabungkan pecahan rasional alih-alih menyamakan penyebut.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun bentuk tertutup $\frac{c}{1-x}$ dan $\frac{c}{1-rx}$ serta mengekstrak koefisiennya.</p>
+  <h4>Poin bahasan</h4><p>Faktor skala konstan $c$; substitusi $x \to rx$ pada $\frac{1}{1-x}$; perluasan ke bilangan bulat negatif dan rasional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk konstanta $c$ dan rasio $r$, barisan $a_n = c r^n$ ($n \ge 0$) memiliki fungsi pembangkit $A(x) = \sum_{n=0}^{\infty} c r^n x^n = \frac{c}{1 - rx}$. Jika $r=1$, diperoleh $A(x) = \frac{c}{1-x}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan suku pertama $c = a_0$. 2) Tentukan rasio $r = a_{n+1}/a_n$. 3) Substitusikan $c$ dan $r$ ke $\frac{c}{1-rx}$. 4) Uji pada $n=0,1,2$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(5, 5, 5, \dots)$ dibangkitkan oleh $\frac{5}{1-x}$, sedangkan $(3, 6, 12, 24, \dots)$ memiliki $c=3, r=2$ sehingga $A(x) = \frac{3}{1-2x}$. <strong>Latihan:</strong> Tentukan fungsi pembangkit biasa untuk barisan $(2, -6, 18, -54, \dots)$. <strong>Kunci:</strong> $a_0 = 2$ dan $r = -3$, sehingga $A(x) = \frac{2}{1 - (-3)x} = \frac{2}{1 + 3x}$.</p>
+  <h4>Batas Cakupan</h4><p>Membahas deret geometri formal tunggal; penjumlahan beberapa deret geometri diulas di Bab 4. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 2A dan menjadi dasar penyelesaian pecahan parsial pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menaruh rasio $r$ di pembilang atau lupa mengubah tanda negatif saat $r \lt 0$ pada $1 - rx$.</p>
   </details>
   <details>
-  <summary><h3>B. Menggabungkan beberapa barisan dasar dengan pengurangan</h3></summary>
-  <p><strong>Catatan:</strong> Pengurangan membuang pola yang tidak diinginkan, misalnya menyisakan suku selain nol atau membuang pola tertentu.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Penerapan deret geometri pada barisan berpangkat, barisan dengan jeda awal nol, dan koefisien konstanta tidak mulai dari $n=0$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekspresikan barisan berpola kompleks sebagai selisih dua atau lebih deret geometri/konstan.</p>
-  <h4>Poin bahasan</h4><p>Prinsip komplemen dalam deret formal; pengurangan barisan parsial hingga untuk menyisakan ekor deret mulai indeks k.</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₙ₌ₖ^∞ aₙxⁿ = A(x) − ∑ₙ₌₀^{k−1} aₙxⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ambil OGF penuh A(x); hitung eksplisit suku 0 hingga k−1; kurangkan polinom suku awal tersebut dari A(x) untuk memperoleh ekor murni.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk barisan 2ⁿ mulai n = 3 (0, 0, 0, 8, 16, 32, …), gunakan 1/(1 − 2x) − (1 + 2x + 4x²) = 8x³/(1 − 2x). Latihan: bentuk ekor barisan aₙ = 3ⁿ untuk n ≥ 2 dengan dua cara berbeda.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas teknik inklusi-eksklusi bertingkat yang menjadi bahasan tersendiri pada Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan erat dengan pergeseran pangkat Bab 2E dan penyelesaian rekursi di Bab 9. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Salah menghitung batas akhir polinom yang dikurangkan sehingga suku indeks k ikut hilang.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun fungsi pembangkit bagi barisan geometri yang dimulai pada indeks $n = k$.</p>
+  <h4>Poin bahasan</h4><p>Faktor $c r^k x^k$ di pembilang; pemisahan suku awal yang menyimpang dari pola geometri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan $a_n = 0$ untuk $n \lt k$ dan $a_n = c r^{n-k}$ untuk $n \ge k$ memiliki fungsi pembangkit $A(x) = \frac{c x^k}{1 - rx}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan indeks awal $k$ dan nilai $a_k$. 2) Tentukan rasio tetap $r$ bagi $n \ge k$. 3) Tulis $\frac{a_k x^k}{1-rx}$ dan cek tiga suku pertama mulai dari $n=k$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(0, 0, 4, 12, 36, \dots)$ memiliki $k=2, a_2=4, r=3$, maka $A(x) = \frac{4x^2}{1-3x}$. <strong>Latihan:</strong> Tentukan barisan 4 suku pertama dari $A(x) = 1 + \frac{2x}{1-5x}$. <strong>Kunci:</strong> Suku $n=0$ adalah $1$; untuk $n \ge 1$, $a_n = 2 \cdot 5^{n-1}$. Maka barisannya $(1, 2, 10, 50)$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada deret geometri bergeser; jumlah tak hingga dua deret penuh diulas di Bab 4. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3A dengan Bab 11 (Tabel fungsi pembangkit dasar).</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan $\frac{a_k x^k}{1-rx}$ dengan $r^k$ lagi sehingga suku $a_k$ menjadi terlalu besar.</p>
   </details>
   <details>
-  <summary><h3>C. Penjumlahan parsial dengan perkalian 1/(1 − x)</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan deret A(x) dengan 1/(1 − x) otomatis mengubah setiap suku menjadi jumlah kumulatif hingga posisi n.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi silang koefisien $a_n = c r^n$ terhadap bentuk tertutup pecahan rasional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk fungsi pembangkit barisan jumlah parsial Sₙ = a₀ + a₁ + … + aₙ tanpa menghitung sigma manual.</p>
-  <h4>Poin bahasan</h4><p>Mekanisme perkalian A(x)·(1 + x + x² + …); pembacaan Sₙ = [xⁿ](A(x)/(1 − x)); pembuktian rumus jumlah bilangan asli dan jumlah kuadrat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika Sₙ = ∑ₖ₌₀ⁿ aₖ, maka S(x) = ∑ₙ₌₀^∞ Sₙxⁿ = A(x)/(1 − x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenali fungsi pembangkit barisan penjumlah A(x); cukup bagi A(x) dengan (1 − x); baca rumus Sₙ sebagai koefisien [xⁿ] dari pecahan baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena A(x) = x/(1 − x)² menyimpan aₙ = n, maka S(x) = x/(1 − x)³ menyimpan jumlah parsial 1 + 2 + … + n = C(n+1, 2) = n(n+1)/2. Latihan: gunakan metode ini untuk membuktikan jumlah 1 + 3 + 5 + … + (2n−1) = n².</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas jumlah parsial diskrit berhingga dari 0 sampai n, bukan jumlah tak hingga deret angka.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan koefisien binomial negatif pada Bab 7 dan ekstraksi koefisien di Bab 10. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengira A(x)/(1 − x) menghitung selisih antar-suku padahal justru mengakumulasi jumlah.</p>
+  <h4>Tujuan</h4><p>Peserta mampu membuktikan kebenaran bentuk $\frac{c}{1-rx}$ melalui perkalian $(1-rx)$ atau uji rasio.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $(1-rx)A(x) = c$; uji rasio $a_{n+1}/a_n = r$; deteksi salah tanda pada penyebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas $A(x) = \frac{c}{1-rx}$ benar jika dan hanya jika $(1-rx)A(x) = c$, yakni $a_0 = c$ dan $a_n - r a_{n-1} = 0$ untuk semua $n \ge 1$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ambil 3–4 suku awal barisan. 2) Cek $a_0 = c$. 3) Cek apakah setiap suku berikutnya tepat $r$ kali suku sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $A(x) = \frac{3}{1+2x}$ dan dugaan barisan $(3, -6, 12, -24, \dots)$: $(1+2x)(3-6x+12x^2-\dots) = 3$. <strong>Latihan:</strong> Periksa apakah $\frac{4}{2-x}$ membangkitkan $(2, 1, 1/2, 1/4, \dots)$. <strong>Kunci:</strong> Bagi pembilang dan penyebut dengan $2$: $\frac{2}{1 - x/2}$, memberi $c=2, r=1/2$, sehingga barisannya $(2, 1, 1/2, 1/4, \dots)$. Benar.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk menormalisasi penyebut linear $p - qx$ menjadi bentuk baku $1 - (q/p)x$. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan teknik normalisasi pecahan sebelum Bab 9 (Fungsi pembangkit untuk rekursi).</p>
+  <h4>Kesalahan umum</h4><p>Langsung membaca $c=4$ dan $r=1$ dari $\frac{4}{2-x}$ tanpa menormalisasi konstanta penyebut menjadi $1$.</p>
   </details>
   <details>
-  <summary><h3>D. Selisih maju antar-suku dengan perkalian (1 − x)</h3></summary>
-  <p><strong>Catatan:</strong> Kebalikan dari penjumlahan parsial, mengalikan dengan (1 − x) mengembalikan barisan ke selisih antar-suku berurutan.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis pola penulisan fungsi pembangkit barisan konstan dan geometri ke dalam bentuk baku.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak barisan beda pertama aₙ − aₙ₋₁ secara aljabar menggunakan faktor (1 − x).</p>
-  <h4>Poin bahasan</h4><p>Hubungan invers antara operator akumulasi 1/(1 − x) dan operator beda mundur (1 − x); penanganan suku batas n = 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>(1 − x)A(x) = a₀ + ∑ₙ₌₁^∞ (aₙ − aₙ₋₁)xⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kalikan A(x) dengan (1 − x); suku konstan tetap a₀; setiap suku n ≥ 1 berubah menjadi selisih aₙ − aₙ₋₁.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk A(x) = ∑ (n + 1)xⁿ = 1/(1 − x)², perkalian (1 − x)A(x) = 1/(1 − x) = 1 + x + x² + … sesuai beda antar-suku yang selalu 1. Latihan: tentukan koefisien xⁿ dari (1 − x)∑ 2ⁿxⁿ.</p>
-  <h4>Batas Cakupan</h4><p>Notasi operator selisih terhingga kompleks untuk interpolasi numerik tidak dibahas di buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi konsep kunci ketika menurunkan OGF dari persamaan rekursi di Bab 9. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan bahwa suku n = 0 tetap bernilai a₀, bukan a₀ − a₁.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menormalisasi bentuk $\frac{a}{b - dx}$ dan membaca langsung rumus eksplisit $a_n$.</p>
+  <h4>Poin bahasan</h4><p>Bentuk baku $\frac{a/b}{1 - (d/b)x}$; hubungan langsung ke suku ke-$n$ $a_n = (a/b)(d/b)^n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $b \ne 0$, berlaku $\frac{a}{b - dx} = \frac{a/b}{1 - (d/b)x} = \sum_{n=0}^{\infty} \frac{a}{b}\left(\frac{d}{b}\right)^n x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Faktorkan $b$ dari penyebut $b - dx$. 2) Bagi pembilang $a$ dengan $b$ untuk memperoleh $c = a/b$. 3) Baca rasio $r = d/b$ dan tulis rumus eksplisit $a_n = c r^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bentuk $\frac{6}{3 - 9x} = \frac{2}{1 - 3x}$ langsung memberi $a_n = 2 \cdot 3^n$. <strong>Latihan:</strong> Tentukan rumus eksplisit $a_n$ untuk $A(x) = \frac{10}{5 + 10x}$. <strong>Kunci:</strong> $\frac{10}{5(1+2x)} = \frac{2}{1-(-2)x}$, sehingga $a_n = 2(-2)^n$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk faktor linear berderajat satu; faktor berulang $(1-rx)^k$ dibahas di Bab 7. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Rujukan penting untuk Bab 9 (Rekursi linear) dan Bab 10 (Ekstraksi koefisien).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pembagian pembilang dengan $b$ saat memfaktorkan $b$ dari penyebut.</p>
   </details>
   <details>
-  <summary><h3>E. Penyaringan suku berindeks genap dan ganjil</h3></summary>
-  <p><strong>Catatan:</strong> Kombinasi A(x) dan A(−x) menghilangkan setengah deret secara rapi tanpa perlu memeriksa satu per satu.</p>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat pasangan baku barisan geometri dan fungsi pembangkitnya ke dalam tabel ringkas yang mudah dirujuk ulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengisolasi bagian genap (a₀, 0, a₂, 0, …) dan bagian ganjil (0, a₁, 0, a₃, …) dari sembarang OGF.</p>
-  <h4>Poin bahasan</h4><p>Simetri tanda pada A(−x); rumus (A(x) + A(−x))/2 untuk mempertahankan indeks genap; rumus (A(x) − A(−x))/2 untuk mempertahankan indeks ganjil.</p>
-  <h4>Definisi &amp; notasi</h4><p>A_genap(x) = (A(x) + A(−x))/2 = ∑ a_{2k}x^{2k}; A_ganjil(x) = (A(x) − A(−x))/2 = ∑ a_{2k+1}x^{2k+1}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung A(−x) dengan mengganti tiap x menjadi −x; jumlahkan atau kurangkan dengan A(x); bagi 2; sederhanakan bentuk pecahan rasionalnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk A(x) = 1/(1 − 2x), bagian genapnya ialah (1/(1 − 2x) + 1/(1 + 2x))/2 = 1/(1 − 4x²) = 1 + 4x² + 16x⁴ + …. Latihan: cari bagian ganjil dari 1/(1 − 3x) dan uji tiga suku pertamanya.</p>
-  <h4>Batas Cakupan</h4><p>Penyaringan kelipatan d ≥ 3 dengan bilangan kompleks akar satuan tidak dibahas pada level dasar ini.</p>
-  <h4>Keterkaitan</h4><p>Memperluas ide tanda berselang Bab 2C menuju manipulasi lanjutan Bab 10. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa membagi dua hasil penjumlahan atau pengurangan sehingga semua koefisien terhitung ganda.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pergeseran indeks kiri dan kanan dalam penjumlahan</h3></summary>
-  <p><strong>Catatan:</strong> Agar dua deret dapat dijumlahkan dalam satu simbol sigma, batas bawah dan pangkat x harus diselaraskan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyeragamkan indeks pangkat deret formal sebelum mengonversi persamaan rekursi menjadi bentuk tertutup.</p>
-  <h4>Poin bahasan</h4><p>Pergeseran ke kanan (xᵏA(x) menggeser aₙ ke pangkat n+k); pergeseran ke kiri ((A(x) − suku awal)/xᵏ menggeser aₙ ke pangkat n−k).</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₙ₌₀^∞ a_{n+1}xⁿ = (A(x) − a₀)/x; secara umum ∑ₙ₌₀^∞ a_{n+k}xⁿ = (A(x) − ∑ᵢ₌₀^{k−1} aᵢxⁱ)/xᵏ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis ulang sigma agar pangkat x menjadi xⁿ; pisahkan suku berindeks di bawah k yang belum muncul; nyatakan sisanya memakai A(x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah ∑ₙ₌₀^∞ a_{n+2}xⁿ ke dalam A(x): diperoleh (A(x) − a₀ − a₁x)/x². Latihan: nyatakan ∑ₙ₌₂^∞ a_{n−2}xⁿ dalam bentuk A(x).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup deret dua arah yang meluas ke indeks negatif.</p>
-  <h4>Keterkaitan</h4><p>Menjadi langkah wajib pertama saat memecahkan relasi rekursi di Bab 9. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangkan suku awal a₀ dan a₁x saat membagi dengan x² sehingga muncul suku pangkat negatif.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mendokumentasikan minimal tiga entri pasangan barisan–deret–rumus tertutup secara rapi.</p>
+  <h4>Poin bahasan</h4><p>Kolom standar: barisan, bentuk deret $\sum$, bentuk tertutup baku, dan rumus $[x^n]$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pencatatan lengkap deret geometri memuat empat unsur: $(a_0, a_1, a_2, \dots)$, $\sum_{n=0}^{\infty} c r^n x^n$, $\frac{c}{1-rx}$, dan $[x^n]A(x) = c r^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis tiga suku awal barisan. 2) Catat bentuk tertutup sudah ternormalisasi ($1 - rx$ di penyebut). 3) Tulis rumus $[x^n]$ dan satu uji nilai $n=2$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Entri contoh: $(4, 4, 4, \dots) \mid \sum 4x^n \mid \frac{4}{1-x} \mid [x^n] = 4$ (uji $n=2$: $4$). <strong>Latihan:</strong> Susun satu entri catatan lengkap untuk $A(x) = \frac{1}{1-4x}$. <strong>Kunci:</strong> Barisan: $(1, 4, 16, 64, \dots)$ | Deret: $\sum_{n=0}^{\infty} 4^n x^n$ | Bentuk tertutup: $\frac{1}{1-4x}$ | $[x^n] = 4^n$ (uji $n=2$: $16$).</p>
+  <h4>Batas Cakupan</h4><p>Dokumentasi dasar yang kemudian diperluas menjadi tabel penuh pada Bab 11. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 dan menyambung ke Bab 4 (Penjumlahan deret).</p>
+  <h4>Kesalahan umum</h4><p>Mencatat bentuk pecahan yang belum disederhanakan sehingga keliru saat mencocokkan rasio $r$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Operasi perkalian deret</h2></summary>
-<p><strong>Catatan:</strong> Bab kelima membedah perkalian Cauchy dua deret formal sebagai mesin penggabung kombinasi independen.</p>
+<summary><h2>Bab 4: Operasi Penjumlahan Deret</h2></summary>
+<p><strong>Catatan:</strong> Membahas penjumlahan, pengurangan, dan kombinasi linear dua atau lebih fungsi pembangkit biasa.</p>
   <details>
-  <summary><h3>A. Definisi konvolusi Cauchy pada perkalian dua deret</h3></summary>
-  <p><strong>Catatan:</strong> Koefisien xⁿ dari hasil kali A(x)·B(x) mengumpulkan semua pasangan suku yang pangkatnya berjumlah tepat n.</p>
+  <summary><h3>A. Menjumlah dua deret</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan operasi penjumlahan suku demi suku dan sifat linearitas operator ekstraksi koefisien.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung koefisien hasil kali dua deret pangkat formal menggunakan rumus konvolusi diskrit.</p>
-  <h4>Poin bahasan</h4><p>Pengertian konvolusi (a * b)ₙ; struktur penjumlahan silang i + j = n; kejelasan mengapa tiap koefisien cₙ selalu berupa jumlah berhingga walaupun A dan B tak hingga.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika C(x) = A(x)B(x), maka cₙ = ∑ₖ₌₀ⁿ aₖb_{n−k} = a₀bₙ + a₁b_{n−1} + … + aₙb₀.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk mencari cₙ: daftarkan indeks k dari 0 sampai n; pasangkan aₖ dengan b_{n−k}; kalikan setiap pasangan; jumlahkan seluruh hasil kali.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk A(x) = 1 + 2x + 3x² dan B(x) = 4 + 5x + 6x², diperoleh c₂ = a₀b₂ + a₁b₁ + a₂b₀ = 1(6) + 2(5) + 3(4) = 28. Latihan: hitung c₃ jika keduanya diperluas satu suku lagi.</p>
-  <h4>Batas Cakupan</h4><p>Konvolusi kontinu integral (f * g)(t) untuk transformasi Laplace atau Fourier tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi inti teknis bagi Bab 6 (perkalian sebagai pemilihan) dan Bab 14 (latihan perkalian deret). Rujukan: Brualdi (2010), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan koefisien seletak aₙ·bₙ alih-alih menjumlahkan semua pasangan indeks berjumlah n.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menjumlahkan dua fungsi pembangkit biasa baik dalam bentuk deret maupun bentuk tertutup.</p>
+  <h4>Poin bahasan</h4><p>Definisi $A(x) + B(x) = \sum (a_n + b_n)x^n$; kombinasi linear $\alpha A(x) + \beta B(x)$; linearitas $[x^n]$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $A(x) = \sum_{n=0}^{\infty} a_n x^n$ dan $B(x) = \sum_{n=0}^{\infty} b_n x^n$, maka untuk skalar $\alpha, \beta$ berlaku $\alpha A(x) + \beta B(x) = \sum_{n=0}^{\infty} (\alpha a_n + \beta b_n)x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan kedua deret diindeks pada pangkat $x^n$ yang sama. 2) Jumlahkan koefisien pangkat sejenis. 3) Untuk bentuk tertutup, samakan penyebut hanya bila diperlukan penyederhanaan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $A(x) = \frac{1}{1-x}$ dan $B(x) = \frac{1}{1+x}$: $A(x)+B(x) = \frac{2}{1-x^2}$ membangkitkan $(2, 0, 2, 0, \dots)$. <strong>Latihan:</strong> Tentukan $[x^n]$ dari $C(x) = \frac{3}{1-2x} - \frac{1}{1-x}$. <strong>Kunci:</strong> Dengan linearitas, $[x^n]C(x) = 3 \cdot 2^n - 1$ (suku awal: $2, 5, 11, 23$).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada operasi penjumlahan/linearitas; perkalian konvolusi dibahas pada Bab 5. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Membangun di atas Bab 2–3 dan merupakan kunci pembacaan hasil dekomposisi pecahan parsial di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan pembilang dan penyebut pecahan secara langsung seperti $\frac{1}{1-x} + \frac{1}{1+x} = \frac{2}{2}$.</p>
   </details>
   <details>
-  <summary><h3>B. Sifat aljabar: komutatif, asosiatif, dan distributif</h3></summary>
-  <p><strong>Catatan:</strong> Hukum-hukum aljabar dasar memungkinkan kita mengelompokkan faktor dalam urutan yang paling hemat perhitungan.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan barisan gabungan seperti $a_n = 2^n + 3^n$ dan barisan periodik berpola ganjil-genap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memanfaatkan sifat gelanggang komutatif ℝ[[x]] untuk menyederhanakan perkalian tiga atau lebih deret.</p>
-  <h4>Poin bahasan</h4><p>Komutativitas A·B = B·A; asosiatif (A·B)·C = A·(B·C); distributif A·(B + C) = A·B + A·C; elemen identitas perkalian bernilai 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk setiap A, B, C ∈ ℝ[[x]]: AB = BA, (AB)C = A(BC), A(B + C) = AB + AC, dan 1·A = A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Sebelum mengekspansi produk panjang, urutkan dan kelompokkan faktor yang saling meniadakan (seperti (1 − x) dan 1/(1 − x)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Daripada mengalikan tiga polinom besar, hitung ((1 − x)(1 + x + x² + x³))·(1 + 2x) = (1 − x⁴)(1 + 2x) = 1 + 2x − x⁴ − 2x⁵. Latihan: sederhanakan (1 − x)²·(1 + x)²·1/(1 − x²)².</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian abstrak aksioma gelanggang komutatif.</p>
-  <h4>Keterkaitan</h4><p>Membantu efisiensi manipulasi di Bab 8 dan Bab 14. Rujukan: Brualdi (2010), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mencoret faktor secara tidak sah atau mengasumsikan semua deret memiliki invers perkalian.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun bentuk tertutup bagi barisan yang merupakan jumlah dua barisan dasar.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan suku barisan menjadi komponen geometri; penyatuan pecahan dengan penyebut sekutu; verifikasi suku awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan $a_n = c_1 r_1^n + c_2 r_2^n$ memiliki fungsi pembangkit $A(x) = \frac{c_1}{1 - r_1 x} + \frac{c_2}{1 - r_2 x} = \frac{(c_1+c_2) - (c_1 r_2 + c_2 r_1)x}{(1-r_1 x)(1-r_2 x)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pecah rumus $a_n$ menjadi komponen dasar. 2) Cari fungsi pembangkit tiap komponen. 3) Jumlahkan keduanya dan samakan penyebut bila diminta satu pecahan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $a_n = 1 + 2^n$ memberi $\frac{1}{1-x} + \frac{1}{1-2x} = \frac{2 - 3x}{(1-x)(1-2x)}$. <strong>Latihan:</strong> Tentukan satu pecahan tunggal untuk fungsi pembangkit barisan $a_n = 3^n - 2^n$. <strong>Kunci:</strong> $\frac{1}{1-3x} - \frac{1}{1-2x} = \frac{(1-2x)-(1-3x)}{(1-3x)(1-2x)} = \frac{x}{(1-3x)(1-2x)}$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada dua komponen geometri; kasus tiga komponen atau penyebut kuadrat tak terfaktor di luar bahasan bab ini. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4A dengan Bab 4C (Memeriksa hasil).</p>
+  <h4>Kesalahan umum</h4><p>Salah tanda saat mengurangkan pecahan sehingga suku $-(-3x)$ ditulis $-3x$.</p>
   </details>
   <details>
-  <summary><h3>C. Perkalian dua polinom berhingga secara terstruktur</h3></summary>
-  <p><strong>Catatan:</strong> Tabel koefisien atau skema pengelompokan pangkat mencegah ada pasangan suku yang terlewat atau terhitung ganda.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi hasil penjumlahan dua fungsi pembangkit lewat pencocokan koefisien suku awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung seluruh koefisien hasil kali dua polinom berderajat kecil dengan akurasi penuh.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan matriks/kisi perkalian (grid diagonal) di mana setiap diagonal memuat pangkat x yang sama; pengecekan cepat derajat hasil = deg(A) + deg(B) serta uji x = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika deg(A) = p dan deg(B) = q, maka deg(AB) = p + q dan (AB)(1) = A(1)·B(1) sebagai kontrol aritmetika.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun koefisien A di baris atas dan B di kolom kiri; isi sel (i, j) dengan aᵢbⱼ; jumlahkan sel sepanjang diagonal i + j = n; validasi dengan mengalikan jumlah koefisien A dan B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung (1 + x + x²)(2 + 3x + x²) = 2 + 5x + 6x² + 4x³ + x⁴. Uji x = 1: (3)(6) = 18 dan 2 + 5 + 6 + 4 + 1 = 18. Latihan: kalikan (1 + 2x + x³)(1 + x + x²) dan uji dengan x = 1.</p>
-  <h4>Batas Cakupan</h4><p>Untuk polinom berhingga saja; uji substitusi x = 1 tidak boleh dipakai pada deret tak hingga divergen.</p>
-  <h4>Keterkaitan</h4><p>Menjadi teknik verifikasi praktis untuk Bab 6 dan Bab 14. Rujukan: Brualdi (2010), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan koefisien 0 pada pangkat yang hilang saat menyusun tabel diagonal.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mendeteksi kesalahan aljabar pada penyatuan pecahan lewat evaluasi $a_0, a_1, a_2$.</p>
+  <h4>Poin bahasan</h4><p>Pencocokan langsung $[x^n](A+B) = a_n + b_n$; uji nilai $x=0$; pengecekan suku pertama negatif/nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $C(x) = A(x) + B(x)$, maka harus berlaku $c_0 = a_0 + b_0$, $c_1 = a_1 + b_1$, dan seterusnya untuk setiap $n \ge 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $a_n + b_n$ secara terpisah untuk $n=0,1,2$. 2) Ekspansi $C(x)$ hasil penyatuan hingga $x^2$. 3) Jika ada selisih, periksa kembali tanda pada pembilang.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $\frac{x}{(1-3x)(1-2x)} = \frac{x}{1-5x+6x^2}$: $c_0=0 = 3^0-2^0$, $c_1=1 = 3^1-2^1$, $c_2=5 = 3^2-2^2$. <strong>Latihan:</strong> Uji apakah $C(x) = \frac{1}{1-2x} + \frac{1}{1+2x}$ benar menghasilkan barisan $(2, 0, 8, 0, \dots)$. <strong>Kunci:</strong> Penyatuan memberi $\frac{2}{1-4x^2} = 2 + 8x^2 + 32x^4 + \dots$, sehingga $c_0=2, c_1=0, c_2=8, c_3=0$. Benar.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan difokuskan pada 3–4 suku awal secara manual; uji rekursi penuh dilakukan pada Bab 9. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan tanda sebelum memasuki Bab 4D–E.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa suku ganjil bisa saling meniadakan menjadi nol saat menjumlahkan $r^n$ dan $(-r)^n$.</p>
   </details>
   <details>
-  <summary><h3>D. Syarat dan prosedur mencari invers perkalian deret</h3></summary>
-  <p><strong>Catatan:</strong> Suatu deret formal memiliki invers perkalian tepat ketika suku konstannya a₀ tidak sama dengan nol.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan keuntungan mempertahankan bentuk jumlah pecahan parsial dibandingkan satu pecahan tunggal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan beberapa suku awal kebalikan 1/A(x) secara rekursif koefisien demi koefisien.</p>
-  <h4>Poin bahasan</h4><p>A(x)·B(x) = 1 menghasilkan a₀b₀ = 1 dan sistem rekursif untuk b₁, b₂, …; kaitan langsung ke pembagian panjang formal.</p>
-  <h4>Definisi &amp; notasi</h4><p>A(x) = ∑ aₙxⁿ memiliki invers B(x) ∈ ℝ[[x]] jika dan hanya jika a₀ ≠ 0, dengan b₀ = 1/a₀ dan bₙ = −(1/a₀)∑ₖ₌₁ⁿ aₖb_{n−k} untuk n ≥ 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek a₀ ≠ 0; hitung b₀ = 1/a₀; substitusi ke rumus rekursif berurutan b₁, b₂, b₃; uji ulang dengan mengalikan A(x)B(x) hingga pangkat n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cari invers A(x) = 1 − x − x² hingga x⁴: b₀ = 1, b₁ = 1, b₂ = 2, b₃ = 3, b₄ = 5 (barisan Fibonacci!). Latihan: hitung b₀ sampai b₄ untuk 1/(1 − 2x + x²).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ekspansi pecahan kontinu atau teori invers pada aljabar operator.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan asal-usul alami deret Fibonacci dalam fungsi pembangkit sebelum Bab 9. Rujukan: Brualdi (2010), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Membagi langsung dengan 1/A(x) ketika a₀ = 0 (misal 1/x) lalu menganggap hasilnya masih deret pangkat formal.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menentukan kapan bentuk terurai lebih berguna daripada bentuk pecahan gabungan.</p>
+  <h4>Poin bahasan</h4><p>Bentuk terurai untuk membaca $[x^n]$; bentuk tunggal untuk menyederhanakan persamaan rekursi; prinsip dua arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk jumlah $\sum_i \frac{c_i}{1 - r_i x}$ langsung mengungkap rumus eksplisit $a_n = \sum_i c_i r_i^n$, sedangkan bentuk tunggal $\frac{P(x)}{Q(x)}$ lebih ringkas untuk manipulasi persamaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Jika tujuan akhirnya membaca $[x^n]$, biarkan atau pecah menjadi jumlah pecahan sederhana. 2) Jika tujuan akhirnya substitusi/perkalian lanjutan, satukan menjadi satu pecahan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $\frac{2-3x}{(1-x)(1-2x)}$ sulit dibaca langsung koefisiennya, tetapi bentuk $\frac{1}{1-x} + \frac{1}{1-2x}$ langsung memberi $a_n = 1 + 2^n$. <strong>Latihan:</strong> Mana yang lebih cepat memberi nilai $[x^5]$: $\frac{1}{1-x} + \frac{2}{1-3x}$ atau $\frac{3-5x}{(1-x)(1-3x)}$? Hitung nilainya. <strong>Kunci:</strong> Bentuk terurai jauh lebih cepat: $[x^5] = 1 + 2 \cdot 3^5 = 1 + 486 = 487$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada kombinasi linear pecahan berfaktor linear berbeda. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi dekomposisi pecahan parsial pada Bab 9 dan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyatukan pecahan secara tergesa-gesa padahal soal langsung menanyakan $[x^n]$.</p>
   </details>
   <details>
-  <summary><h3>E. Pemotongan derajat (modulo xᴺ⁺¹) saat hanya butuh koefisien kecil</h3></summary>
-  <p><strong>Catatan:</strong> Jika soal hanya meminta [xⁿ], setiap suku berpangkat lebih besar dari n boleh langsung dibuang.</p>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan gabungan menyusun deret pembangkit dari kombinasi linear barisan dasar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghemat langkah hitung secara drastis dengan bekerja modulo xⁿ⁺¹ sepanjang proses perkalian.</p>
-  <h4>Poin bahasan</h4><p>Konsep kongruensi formal A(x) ≡ B(x) (mod xⁿ⁺¹); sifat keamanan pembuangan suku tinggi karena pangkat non-negatif tidak pernah turun kembali.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk menghitung [xⁿ](A(x)B(x)), cukup gunakan suku-suku pangkat 0 sampai n dari A dan B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan target n; pangkas seluruh suku berderajat di atas n sebelum maupun sesudah tiap tahap perkalian; kumpulkan hanya koefisien xⁿ di akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk mencari [x³]((1 + 2x + 5x² + 9x⁴)(1 + x + x³ + 7x⁵)), pangkas menjadi (1 + 2x + 5x²)(1 + x + x³) lalu hitung [x³] = 1(1) + 2(0) + 5(1) = 6. Latihan: cari [x⁴]((1 + x²)³(1 + x + x⁵)).</p>
-  <h4>Batas Cakupan</h4><p>Hanya sah bila seluruh faktor berderajat non-negatif; tidak sah jika ada pembagi xᵏ di penyebut sebelum disederhanakan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi trik waktu terbaik saat menyelesaikan soal Bab 14 dan Bab 15. Rujukan: Brualdi (2010), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Membuang suku berpangkat di atas n pada bagian dalam sebelum membagi dengan xᵏ.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Perkalian sebagai pemilihan</h2></summary>
-<p><strong>Catatan:</strong> Bab keenam adalah jantung intuisi kombinatorial: mengubah kata 'DAN' pada pemilihan objek menjadi perkalian faktor OGF.</p>
-  <details>
-  <summary><h3>A. Aturan perkalian diterjemahkan menjadi produk faktor OGF</h3></summary>
-  <p><strong>Catatan:</strong> Eksponen merekam jumlah objek yang dipilih; perkalian basis yang sama otomatis menjumlahkan eksponennya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan masalah pemilihan dari beberapa kelompok terpisah menjadi perkalian polinom atau deret.</p>
-  <h4>Poin bahasan</h4><p>Hukum eksponen xᵃ · xᵇ = xᵃ⁺ᵇ sebagai mekanisme hitung total objek; hubungan satu-satu antara satu cara pemilihan dan satu suku hasil ekspansi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika pilihan dari kelompok i sebanyak k objek dikodekan oleh faktor Fᵢ(x) = ∑ xᵏ (untuk k yang diizinkan), maka cacah cara memilih total n objek dari m kelompok adalah [xⁿ]∏ᵢ₌₁ᵐ Fᵢ(x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pecah masalah ke kelompok independen; tulis daftar jumlah sah tiap kelompok sebagai polinom Fᵢ(x); kalikan semua Fᵢ(x); ekstrak [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Memilih total 3 buah dari keranjang apel (0–2 buah: 1+x+x²) dan jeruk (0–2 buah: 1+x+x²) memberikan [x³](1+x+x²)² = [x³](1+2x+3x²+2x³+x⁴) = 2 cara. Latihan: hitung cara memilih 4 buah jika tersedia 0–3 apel dan 1–2 jeruk.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk objek yang dibedakan berdasarkan kelompok jenisnya, bukan susunan permutasi berurutan (yang memakai EGF).</p>
-  <h4>Keterkaitan</h4><p>Menyatukan operasi perkalian Bab 5 dengan pemodelan kombinatorial menuju Bab 7 dan Bab 8. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencantumkan suku 1 (= x⁰) pada kelompok yang memperbolehkan tidak dipilih sama sekali.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menuliskan fungsi pembangkit bagi barisan yang memadukan konstanta, pangkat, dan tanda berganti.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi barisan; penyusunan suku per suku; pemeriksaan 3 nilai awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan kombinasi linear $a_n = \alpha u_n + \beta v_n$ selalu memiliki fungsi pembangkit $A(x) = \alpha U(x) + \beta V(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi komponen $u_n$ dan $v_n$ beserta pengalinya $\alpha, \beta$. 2) Substitusikan $U(x)$ dan $V(x)$. 3) Verifikasi dengan $n=0,1,2$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $a_n = 4 \cdot (-1)^n + 2$ memberi $A(x) = \frac{4}{1+x} + \frac{2}{1-x}$. <strong>Latihan:</strong> Susun fungsi pembangkit biasa (bentuk terurai) untuk barisan $a_n = 5 + 3 \cdot 2^n - (-1)^n$. <strong>Kunci:</strong> $A(x) = \frac{5}{1-x} + \frac{3}{1-2x} - \frac{1}{1+x}$ (uji $n=0$: $5+3-1=7$).</p>
+  <h4>Batas Cakupan</h4><p>Khusus kombinasi linear tanpa perkalian antar-barisan. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 4A–D sebelum Bab 5 (Perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Mengubah tanda pengali konstanta negatif hanya pada suku $n=0$ saja.</p>
   </details>
   <details>
-  <summary><h3>B. Faktor (1 + x) untuk objek unik yang diambil atau tidak</h3></summary>
-  <p><strong>Catatan:</strong> Satu objek berbeda memiliki dua pilihan: tidak ikut (x⁰ = 1) atau ikut satu kali (x¹ = x).</p>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit koefisien hasil penjumlahan dua barisan dengan penekanan pada suku yang saling meniadakan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memodelkan pemilihan himpunan bagian (subset) berukuran n dari k objek berbeda lewat (1 + x)ᵏ.</p>
-  <h4>Poin bahasan</h4><p>Ekspansi binomial (1 + x)ᵏ = ∑ C(k, n)xⁿ; pembuktian kombinatorial identitas binomial dari produk k buah faktor (1 + x).</p>
-  <h4>Definisi &amp; notasi</h4><p>Cacah subset berukuran n dari k objek berbeda adalah [xⁿ](1 + x)ᵏ = C(k, n).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap objek tunggal yang hanya boleh dipilih paling banyak 1 kali, tulis faktor (1 + x). Untuk k objek serupa tanpa ikatan urutan, kalikan faktor sebanyak k kali menjadi (1 + x)ᵏ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cacah cara memilih 3 soal dari 5 soal berbeda adalah [x³](1 + x)⁵ = C(5, 3) = 10. Latihan: gunakan [xⁿ]((1+x)ᵃ(1+x)ᵇ) = [xⁿ](1+x)ᵃ⁺ᵇ untuk menjelaskan identitas Vandermonde.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pemilihan permutasi yang membedakan urutan pengambilan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kontras langsung terhadap pemilihan berulang tak terbatas 1/(1 − x)ᵏ di Bab 7. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memakai faktor 1/(1 − x)ᵏ pada soal pemilihan anggota komite di mana setiap orang hanya boleh dipilih sekali.</p>
-  </details>
-  <details>
-  <summary><h3>C. Faktor berbobot untuk objek dengan ukuran atau nilai berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Eksponen x tidak harus menghitung 'banyak barang'; eksponen boleh mewakili berat, harga, atau nilai poin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun faktor OGF dengan pangkat loncat (seperti 1 + x³ atau 1 + x⁵) sesuai nilai tiap objek.</p>
-  <h4>Poin bahasan</h4><p>Prinsip eksponen sebagai kuantitas aditif (total harga, total massa, total angka dadu); fleksibilitas memakai xʷ untuk objek bernilai w.</p>
-  <h4>Definisi &amp; notasi</h4><p>Objek tunggal bernilai w yang boleh dipilih 0 atau 1 kali menghasilkan faktor (1 + xʷ); bila boleh dipilih berulang tanpa batas menghasilkan 1/(1 − xʷ) = 1 + xʷ + x²ʷ + ….</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan kuantitas yang dijumlahkan sebagai target n; tuliskan faktor pangkat sesuai nilai w setiap jenis barang; kalikan dan cari [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan kupon bernilai 2, 3, dan 5 (masing-masing 1 lembar), total nilai yang mungkin adalah (1 + x²)(1 + x³)(1 + x⁵) = 1 + x² + x³ + 2x⁵ + x⁷ + x⁸ + x¹⁰; tepat 2 cara mencapai nilai 5. Latihan: susun OGF dua dadu bernomor {1, 2, 2, 3, 3, 4} dan {1, 3, 4, 5, 6, 8}.</p>
-  <h4>Batas Cakupan</h4><p>Nilai w dibatasi pada bilangan bulat non-negatif agar tetap berbentuk deret pangkat formal.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi Bab 18 (kajian kasus penukaran uang). Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menulis faktor (1 + wx) alih-alih (1 + xʷ) sehingga mengalikan koefisien bukannya menjumlahkan nilai.</p>
-  </details>
-  <details>
-  <summary><h3>D. Membaca arti setiap koefisien dari hasil ekspansi</h3></summary>
-  <p><strong>Catatan:</strong> Satu polinom hasil perkalian menjawab sekaligus pertanyaan untuk seluruh target n dari 0 hingga derajat maksimum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menginterpretasikan secara utuh makna koefisien [xⁿ] sekaligus memeriksa jumlah seluruh koefisien sebagai cek kewajaran.</p>
-  <h4>Poin bahasan</h4><p>Distribusi frekuensi total cacah; uji integritas jumlah koefisien F(1) = total semua konfigurasi yang mungkin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada polinom pemilihan F(x) = ∑ cₙxⁿ, nilai F(1) harus sama dengan hasil kali banyak opsi tiap kelompok.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ekspansi penuh produk faktor; baca koefisien n tertentu sesuai soal; jumlahkan semua koefisien dan bandingkan dengan ∏ Fᵢ(1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari (1 + x + x²)(1 + x³), diperoleh 1 + x + x² + x³ + x⁴ + x⁵; tampak setiap total dari 0 hingga 5 tepat 1 cara, dan F(1) = 3 · 2 = 6 cocok dengan 1+1+1+1+1+1. Latihan: interpretasikan setiap koefisien dari (1 + x)(1 + x²)(1 + x⁴).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas visualisasi histogram statistik distribusi probabilitas kontinu.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 1C dan memperkuat kontrol mutu hitungan di Bab 13–15. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Hanya memeriksa satu angka akhir tanpa mengecek apakah total F(1) masuk akal.</p>
-  </details>
-  <details>
-  <summary><h3>E. Menerjemahkan kata 'ATAU' dibandingkan 'DAN' ke aljabar</h3></summary>
-  <p><strong>Catatan:</strong> Kesalahan pemodelan tersering berakar dari tertukarnya operasi penjumlahan dan perkalian pada struktur kalimat soal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan aturan penerjemahan kata hubung bahasa alami menjadi struktur faktor penjumlahan atau perkalian OGF.</p>
-  <h4>Poin bahasan</h4><p>ATAU (saling lepas) → tanda tambah (+); DAN (dua tahap independen) → tanda kali (·); kombinasi campuran memakai tanda kurung eksplisit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam satu kelompok pilihan saling lepas: F = ∑ xʷᵢ; antar kelompok pilihan independen: F_total = ∏ F_kelompok.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tandai kata 'atau' di dalam satu jenis pilihan lalu ubah ke (+); tandai kata 'dan'/'bersamaan' antar jenis berbeda lalu ubah ke (·); uji nilai untuk kasus kecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kantin menyediakan '1 roti (harga 2) atau 1 kue (harga 3)' DAN '1 teh (harga 1) atau 1 susu (harga 2)': F(x) = (x² + x³)(x + x²) = x³ + 2x⁴ + x⁵. Latihan: terjemahkan aturan 'ambil 0 atau 2 barang A, dan 1 atau 3 barang B'.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup logika proposisional formal (Buku 01–06) selain sebagai intuisi penerjemahan kalimat soal.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani intuisi kombinatorial Bab 6 menuju kendala kompleks Bab 8 dan soal cerita Bab 15. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menulis (x² · x³) untuk pilihan 'ambil A bernilai 2 atau B bernilai 3', padahal seharusnya (x² + x³).</p>
+  <h4>Tujuan</h4><p>Peserta mampu menghitung $[x^n]$ secara akurat dari ekspresi kombinasi linear tiga suku.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi $[x^n]$ terpisah tiap suku; penjumlahan bertanda; pemeriksaan kasus $n=0$ (suku batas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kombinasi linear $C(x) = \sum_{j=1}^{k} \alpha_j A_j(x)$, berlaku $[x^n]C(x) = \sum_{j=1}^{k} \alpha_j [x^n]A_j(x)$ untuk setiap $n \ge 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung koefisien $x^n$ dari setiap suku secara mandiri. 2) Kalikan dengan skalar masing-masing. 3) Jumlahkan seluruh hasil dengan cermat memperhatikan tanda minus.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $C(x) = \frac{2}{1-x} - \frac{3}{1-2x} + \frac{1}{1+x}$ pada $n=2$: $2(1) - 3(4) + 1(1) = -9$. <strong>Latihan:</strong> Hitung $[x^3]$ dari $C(x) = \frac{2}{1-x} - \frac{3}{1-2x} + \frac{1}{1+x}$. <strong>Kunci:</strong> $2(1) - 3(2^3) + 1(-1)^3 = 2 - 24 - 1 = -23$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk kombinasi linear tanpa suku pergeseran kompleks. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan melangkah ke Bab 5 (Operasi perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $(-3 \cdot 2)^3 = -216$ alih-alih $-3 \cdot (2^3) = -24$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Fungsi pembangkit pemilihan berulang</h2></summary>
-<p><strong>Catatan:</strong> Bab ketujuh menghubungkan teorema binomial yang diperluas untuk pangkat negatif dengan penghitungan kombinasi berulang (multiset).</p>
+<summary><h2>Bab 5: Operasi Perkalian Deret</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan perkalian Cauchy (konvolusi) dua deret pangkat formal sebagai alat hitung kombinasi dua komponen.</p>
   <details>
-  <summary><h3>A. Pemilihan berulang tanpa batas untuk k jenis objek</h3></summary>
-  <p><strong>Catatan:</strong> Ketika k jenis barang masing-masing tersedia tanpa batas, OGF totalnya menjadi 1/(1 − x)ᵏ.</p>
+  <summary><h3>A. Hasil kali dua deret</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus koefisien konvolusi dari perkalian dua deret pangkat $A(x)$ dan $B(x)$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun fungsi pembangkit bagi solusi bilangan cacah dari persamaan e₁ + e₂ + … + eₖ = n.</p>
-  <h4>Poin bahasan</h4><p>Tiap jenis objek diwakili faktor 1/(1 − x); independensi antarkelompok mengalikan k faktor serupa; kesetaraan dengan metode bintang-dan-sekat (stars and bars).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk k ≥ 1 jenis objek yang boleh dipilih berulang tanpa batas, G(x) = (1 + x + x² + …)ᵏ = 1/(1 − x)ᵏ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan banyak jenis objek berbeda k; pasangkan faktor 1/(1 − x) untuk tiap jenis; pangkatkan menjadi 1/(1 − x)ᵏ; arahkan pencarian ke [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Banyak cara membeli 6 donat dari 3 varian rasa tanpa batas adalah [x⁶](1/(1 − x)³). Latihan: tuliskan bentuk tertutup OGF untuk solusi e₁ + e₂ + e₃ + e₄ = n dengan eᵢ ≥ 0.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada kombinasi tanpa urutan (multiset); permutasi berulang memakai fungsi pembangkit eksponensial yang berada di luar fokus buku ini.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Bab 6A (perkalian sebagai pemilihan) dan menggeneralisasi Bab 3C (kasus k = 2). Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara k (banyak jenis/kotak) dengan n (total objek yang dipilih) saat menentukan eksponen penyebut.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menerapkan rumus konvolusi $c_n = \sum_{k=0}^{n} a_k b_{n-k}$ untuk menghitung suku hasil kali.</p>
+  <h4>Poin bahasan</h4><p>Definisi konvolusi diskrit; pasangan indeks $(k, n-k)$ berjumlah $n$; sifat komutatif dan asosiatif perkalian deret.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $A(x) = \sum_{n=0}^{\infty} a_n x^n$ dan $B(x) = \sum_{n=0}^{\infty} b_n x^n$, maka hasil kalinya $C(x) = A(x)B(x) = \sum_{n=0}^{\infty} c_n x^n$ dengan $c_n = \sum_{k=0}^{n} a_k b_{n-k}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan derajat target $n$. 2) Daftarkan semua pasangan bilangan bulat non-negatif $(k, j)$ dengan $k + j = n$. 3) Kalikan $a_k \cdot b_j$ untuk tiap pasangan. 4) Jumlahkan seluruh hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $n=2$, $c_2 = a_0 b_2 + a_1 b_1 + a_2 b_0$. <strong>Latihan:</strong> Tulis rumus $c_3$ dan hitung nilainya bila $A(x) = 1 + 2x + 3x^2$ dan $B(x) = 2 + x + x^3$. <strong>Kunci:</strong> $c_3 = a_0 b_3 + a_1 b_2 + a_2 b_1 + a_3 b_0 = 1(1) + 2(0) + 3(1) + 0(2) = 4$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada konvolusi biasa dua deret; tafsir kombinatorik pemilihan dibahas khusus pada Bab 6. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Dasar utama Bab 6 (Perkalian sebagai pemilihan), Bab 7, dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan koefisien secara suku demi suku ($c_n = a_n b_n$) seperti pada penjumlahan.</p>
   </details>
   <details>
-  <summary><h3>B. Koefisien binomial yang diperluas C(−k, n)</h3></summary>
-  <p><strong>Catatan:</strong> Perluasan definisi C(α, n) untuk α negatif membuka jalan bagi ekspansi resmi 1/(1 − x)ᵏ.</p>
+  <summary><h3>B. Contoh kecil</h3></summary>
+  <p><strong>Catatan:</strong> Mengerjakan perkalian eksplisit dua polinom pendek dan satu kasus deret $\left(\frac{1}{1-x}\right)^2$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung nilai koefisien binomial umum C(α, n) dan mengubah tanda negatif menjadi bentuk C(n + k − 1, n).</p>
-  <h4>Poin bahasan</h4><p>Definisi C(α, n) = α(α−1)…(α−n+1)/n!; penarikan faktor (−1)ⁿ; kesetaraan C(−k, n)·(−1)ⁿ = C(n + k − 1, n).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan real α dan bulat n ≥ 0: C(α, n) = α(α−1)…(α−n+1)/n!; khususnya C(−k, n) = (−1)ⁿ C(n + k − 1, n).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis n faktor menurun dimulai dari α; bagi dengan n!; jika α = −k, tarik tanda negatif dari tiap faktor sehingga menghasilkan (−1)ⁿ dan balikkan urutan menjadi k(k+1)…(k+n−1)/n!.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung C(−3, 4) = (−3)(−4)(−5)(−6)/24 = 360/24 = 15, cocok dengan (−1)⁴ C(4+3−1, 4) = C(6, 4) = 15. Latihan: evaluasi C(−4, 3) dan C(−2, 5) langsung dan lewat rumus konversi.</p>
-  <h4>Batas Cakupan</h4><p>Pangkat pecahan α seperti 1/2 (deret bilangan Catalan) hanya disentuh sekilas di Bab 11 tanpa pembuktian analisis kompleks.</p>
-  <h4>Keterkaitan</h4><p>Menjadi alat hitung aljabar wajib untuk Bab 7C, Bab 8, dan Bab 10. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap C(−k, n) = 0 sebagaimana C(k, n) saat n melebihi k pada pangkat positif.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menghitung seluruh koefisien hasil kali dua polinom berderajat kecil dan pola penjumlahan parsial.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $(1+x+x^2)(1+2x)$; identitas $(1-x)^{-2} = \sum_{n=0}^{\infty} (n+1)x^n$; hubungan konvolusi dengan jumlah parsial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mengalikan $A(x)$ dengan $\frac{1}{1-x}$ menghasilkan barisan jumlah parsial: $[x^n]\left(\frac{A(x)}{1-x}\right) = \sum_{k=0}^{n} a_k$. Khususnya, $\frac{1}{(1-x)^2} = \sum_{n=0}^{\infty} (n+1)x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Susun tabel perkalian baris-kolom untuk polinom pendek. 2) Kelompokkan suku berpangkat $x^n$ sama. 3) Untuk $\frac{A(x)}{1-x}$, jumlahkan secara kumulatif dari $a_0$ hingga $a_n$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $(1 + 2x + 3x^2) \cdot (1 + x) = 1 + 3x + 5x^2 + 3x^3$. <strong>Latihan:</strong> Tentukan $[x^4]$ dari $\frac{1}{(1-x)^2}$ dan $[x^3]$ dari $\frac{1+2x+x^2}{1-x}$. <strong>Kunci:</strong> $[x^4](1-x)^{-2} = 4 + 1 = 5$. Untuk $\frac{1+2x+x^2}{1-x}$, $[x^3] = a_0 + a_1 + a_2 + a_3 = 1 + 2 + 1 + 0 = 4$.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada perkalian dua faktor; perkalian banyak faktor dibahas pada Bab 7 dan Bab 14. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Contoh konkret Bab 5A dan penghubung ke rumus $\binom{n+k-1}{k-1}$ pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $[x^n](1-x)^{-2} = n$ sehingga meleset satu indeks (seharusnya $n+1$).</p>
   </details>
   <details>
-  <summary><h3>C. Ekspansi 1/(1 − x)ᵏ = ∑ C(n + k − 1, n)xⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Rumus binomial negatif memberi jalan pintas langsung menuju koefisien tanpa ekspansi bertahap.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi hasil perkalian dua polinom pembangkit dengan uji substitusi $x=1$ dan pemeriksaan derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan rumus tertutup [xⁿ](1/(1 − x)ᵏ) = C(n + k − 1, n) = C(n + k − 1, k − 1).</p>
-  <h4>Poin bahasan</h4><p>Substitusi (−x) pada teorema binomial yang diperluas; saling meniadakannya (−1)ⁿ dengan (−1)ⁿ; simetri C(n + k − 1, n) = C(n + k − 1, k − 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(1 − x)ᵏ = ∑ₙ₌₀^∞ C(n + k − 1, n)xⁿ = ∑ₙ₌₀^∞ C(n + k − 1, k − 1)xⁿ untuk bulat k ≥ 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cocokkan bentuk penyebut dengan (1 − x)ᵏ; catat nilai k dan pangkat target n; hitung C(n + k − 1, k − 1) karena biasanya k − 1 lebih kecil dan cepat dihitung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk 6 donat dari 3 rasa (k = 3, n = 6): [x⁶](1/(1 − x)³) = C(6 + 3 − 1, 3 − 1) = C(8, 2) = 28 cara. Latihan: hitung [x⁵](1/(1 − x)⁴) dan uji dengan menghitung jumlah pasangan suku dari 1/(1−x)²·1/(1−x)².</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk k bilangan bulat positif; kasus akar pangkat pecahan memerlukan penanganan terpisah.</p>
-  <h4>Keterkaitan</h4><p>Memverifikasi kembali rumus bintang-dan-sekat lewat kerangka aljabar OGF. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menulis C(n + k − 1, k) alih-alih C(n + k − 1, k − 1) sehingga kelebihan satu faktor.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengaudit keakuratan perkalian polinom pembangkit secara cepat.</p>
+  <h4>Poin bahasan</h4><p>Uji $C(1) = A(1) \cdot B(1)$; uji $C(0) = a_0 b_0$; uji derajat $\deg(C) = \deg(A) + \deg(B)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk polinom $C(x) = A(x)B(x)$, berlaku tiga invarian: $C(0) = A(0)B(0)$, $C(1) = A(1)B(1)$, dan $\deg(C) = \deg(A) + \deg(B)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $A(1)$ dan $B(1)$, lalu kalikan. 2) Jumlahkan semua koefisien hasil $C(x)$ dan cocokkan. 3) Pastikan suku konstanta dan derajat tertinggi sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $(1+2x)(1+x+x^2) = 1 + 3x + 3x^2 + 2x^3$: $A(1)=3, B(1)=3 \Rightarrow C(1)=9 = 1+3+3+2$. <strong>Latihan:</strong> Seseorang mengalikan $(1+x)^2(1+2x) = 1 + 4x + 4x^2 + 2x^3$. Gunakan uji $x=1$ untuk mendeteksi kesalahannya. <strong>Kunci:</strong> Seharusnya $C(1) = 4 \cdot 3 = 12$, sedangkan hasil ekspansi memberi $1+4+4+2 = 11$. Koefisien $x^2$ seharusnya $5$, bukan $4$.</p>
+  <h4>Batas Cakupan</h4><p>Uji $x=1$ hanya berlaku untuk polinom berhingga dan tidak mendeteksi kesalahan pertukaran posisi koefisien yang jumlahnya tetap. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 5A–B sebelum Bab 5D.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan uji $x=1$ saja tanpa mengecek koefisien $x^0$ atau derajat tertinggi.</p>
   </details>
   <details>
-  <summary><h3>D. Skala rasio 1/(1 − rx)ᵏ untuk bobot geometri ganda</h3></summary>
-  <p><strong>Catatan:</strong> Jika setiap jenis objek memiliki bobot geometri r, koefisien tinggal dikalikan rⁿ.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis peran perkalian deret sebagai mesin penjumlahan parsial dan konvolusi indeks.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak koefisien [xⁿ] dari pecahan berbentuk c/(1 − rx)ᵏ yang sering muncul di pecahan parsial.</p>
-  <h4>Poin bahasan</h4><p>Substitusi x → rx pada ekspansi 1/(1 − x)ᵏ; pemisahan konstanta pengali c dan pangkat rⁿ; penormalan bentuk 1/(a − bx)ᵏ.</p>
-  <h4>Definisi &amp; notasi</h4><p>c/(1 − rx)ᵏ = ∑ₙ₌₀^∞ c · C(n + k − 1, k − 1) rⁿ xⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Normalkan suku konstan penyebut menjadi 1 dengan memfaktorkan aᵏ keluar; identifikasi rasio r = b/a; kalikan koefisien binomial dengan rⁿ dan konstanta di luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [x³](2/(1 − 3x)²) = 2 · C(3 + 2 − 1, 1) · 3³ = 2 · 4 · 27 = 216. Latihan: temukan rumus umum [xⁿ] dari 5/(2 − 4x)³.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup rasio bilangan kompleks konjugat untuk rekursi berakar imajiner.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan wajib dekomposisi akar rangkap pada Bab 9 dan Bab 10. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memangkatkan konstanta penyebut a dengan k saat menarik a keluar dari (a − bx)ᵏ.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menjelaskan secara ringkas arti kombinatorik dan aljabar dari $C(x) = A(x)B(x)$.</p>
+  <h4>Poin bahasan</h4><p>Aturan jumlah eksponen $k + j = n$; konvolusi vs perkalian skalar; peran identitas $1/(1-x)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perkalian deret pangkat menerjemahkan aturan penjumlahan eksponen $x^k \cdot x^j = x^{k+j}$ sehingga semua cara memecah total $n$ menjadi $k + j$ otomatis terjumlahkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Saat melihat rumus $c_n = \sum_{k=0}^{n} a_k b_{n-k}$, kenali sebagai produk $A(x)B(x)$. 2) Bila salah satu faktornya $(1,1,1,\dots)$, kenali sebagai jumlah parsial.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Deret segitiga $1, 3, 6, 10, \dots$ merupakan jumlah parsial dari $(1, 2, 3, 4, \dots)$, maka fungsi pembangkitnya $\frac{1}{1-x} \cdot \frac{1}{(1-x)^2} = \frac{1}{(1-x)^3}$. <strong>Latihan:</strong> Jika $A(x)$ membangkitkan $(a_0, a_1, \dots)$, fungsi pembangkit mana yang membangkitkan barisan jumlah parsial $S_n = \sum_{k=0}^{n} a_k$? <strong>Kunci:</strong> $S(x) = \frac{A(x)}{1 - x}$.</p>
+  <h4>Batas Cakupan</h4><p>Belum memodelkan objek nyata (kotak/keping), yang mulai dibahas penuh di Bab 6. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Transisi langsung menuju Bab 6 (Perkalian sebagai pemilihan).</p>
+  <h4>Kesalahan umum</h4><p>Membingungkan $A(x) \cdot \frac{1}{1-x}$ (jumlah parsial) dengan $\frac{A(x)}{x}$ (geser kiri).</p>
   </details>
   <details>
-  <summary><h3>E. Pengaruh substitusi xᵈ pada pemilihan berkelompok</h3></summary>
-  <p><strong>Catatan:</strong> Ketika barang hanya boleh dibeli dalam paket isi d, penyebut berubah menjadi (1 − xᵈ)ᵏ.</p>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Latihan memverifikasi koefisien $[x^n](A(x)B(x))$ dengan mencocokkan semua pasangan indeks $(k, n-k)$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan koefisien [xⁿ] dari ekspansi 1/(1 − xᵈ)ᵏ dengan memeriksa syarat keterbagian.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan pangkat kelipatan d; aturan koefisien nol bila d tidak membagi habis n; konversi indeks m = n/d saat n habis dibagi d.</p>
-  <h4>Definisi &amp; notasi</h4><p>[xⁿ](1/(1 − xᵈ)ᵏ) = C(n/d + k − 1, k − 1) jika d membagi habis n, dan 0 jika sebaliknya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa sisa pembagian n oleh d; bila sisa ≠ 0, hasil langsung 0; bila sisa = 0, tetapkan m = n/d lalu evaluasi C(m + k − 1, k − 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [x⁸](1/(1 − x²)³): karena 8 habis dibagi 2 dengan m = 4, diperoleh C(4 + 3 − 1, 2) = C(6, 2) = 15. Sedangkan [x⁷](1/(1 − x²)³) = 0. Latihan: cari [x⁹](1/(1 − x³)⁴) dan [x¹⁰](1/(1 − x³)⁴).</p>
-  <h4>Batas Cakupan</h4><p>Untuk kombinasi campuran penyebut berbeda seperti 1/((1−x)(1−x²)), diperlukan teknik penjumlahan/pecahan parsial di Bab 10 dan Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan pemodelan paket koin di Bab 18. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan n langsung ke dalam rumus C(n + k − 1, k − 1) tanpa membagi n dengan d terlebih dahulu.</p>
-  </details>
-  <details>
-  <summary><h3>F. Verifikasi rumus binomial negatif terhadap hitung manual kecil</h3></summary>
-  <p><strong>Catatan:</strong> Nilai n kecil selalu menjadi jangkar keamanan terbaik sebelum mempercayai jawaban n besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membangun kebiasaan memeriksa rumus tertutup 1/(1 − x)ᵏ lewat tabel Pascal miring atau enumerasi eksplisit.</p>
-  <h4>Poin bahasan</h4><p>Kesesuaian baris diagonal segitiga Pascal dengan koefisien 1/(1 − x)ᵏ; uji silang k = 1, 2, 3, 4 untuk n = 0, 1, 2, 3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kolom k = 1 memberi (1,1,1,1,…); k = 2 memberi (1,2,3,4,…); k = 3 memberi (1,3,6,10,…); k = 4 memberi (1,4,10,20,…).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung satu nilai kecil n = 2 atau n = 3 dengan mendaftar semua tupel (e₁, …, eₖ) secara manual; bandingkan dengan keluaran rumus C(n + k − 1, k − 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk k = 3 dan n = 2, tupel sah adalah (2,0,0),(0,2,0),(0,0,2),(1,1,0),(1,0,1),(0,1,1) = 6 cara, cocok dengan C(4, 2) = 6. Latihan: daftarkan semua tupel untuk k = 3, n = 3 lalu cocokkan dengan rumus.</p>
-  <h4>Batas Cakupan</h4><p>Enumerasi manual hanya dipakai sebagai cek kewajaran ukuran kecil, bukan metode utama untuk n besar.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 sebelum menerapkan batas bawah dan batas atas di Bab 8. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Langsung menyimpulkan rumus akhir untuk n = 50 tanpa menguji kasus uji n = 0, 1, 2.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mendaftar seluruh pasangan indeks yang menyumbang pada $x^n$ dan menghindari suku terlewat.</p>
+  <h4>Poin bahasan</h4><p>Daftar pasangan sistematis $k = 0, 1, \dots, n$; penyaringan suku bernilai nol; verifikasi hasil akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai $[x^n](A(x)B(x))$ sama dengan jumlah seluruh $a_k b_{n-k}$ untuk $k \in \{0, 1, \dots, n\}$ dengan $a_k \ne 0$ dan $b_{n-k} \ne 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Batasi $k$ hanya pada pangkat yang muncul di $A(x)$ dan $\le n$. 2) Hitung $j = n - k$ dan cek koefisien $b_j$. 3) Kalikan dan jumlahkan seluruh pasangan yang sah.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $(1 + x^2 + x^4)(1 + x + x^3)$ untuk $n=4$: satu-satunya pasangan sah $(k,j)$ yang muncul di kedua faktor adalah $(4,0)$ sehingga $[x^4] = 1 \cdot 1 = 1$. <strong>Latihan:</strong> Tentukan $[x^5]$ dari $(1 + x^2 + x^3)(1 + 2x^2 + 3x^3)$. <strong>Kunci:</strong> Pasangan $(k,j)$ dengan $k+j=5$: $(2,3) \to 1 \cdot 3 = 3$ dan $(3,2) \to 1 \cdot 2 = 2$. Total $[x^5] = 3 + 2 = 5$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada perkalian dua faktor polinom eksplisit. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan teknik daftar pasangan untuk Bab 6–8.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa $k=0$ dan $k=n$ termasuk indeks yang sah bila suku konstanta ada.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Fungsi pembangkit dengan pembatasan</h2></summary>
-<p><strong>Catatan:</strong> Bab kedelapan menunjukkan kekuatan sejati OGF: menangani batas bawah, batas atas, paritas, dan kelipatan sekaligus dalam satu perkalian aljabar.</p>
+<summary><h2>Bab 6: Perkalian sebagai Pemilihan</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan aturan perkalian pada penghitungan objek dari beberapa kelompok ke dalam perkalian faktor fungsi pembangkit.</p>
   <details>
-  <summary><h3>A. Kendala batas bawah (minimal mᵢ objek tiap jenis)</h3></summary>
-  <p><strong>Catatan:</strong> Syarat minimal mᵢ cukup ditangani dengan mengeluarkan faktor xᵐⁱ sebelum menggabungkan semua penyebut.</p>
+  <summary><h3>A. Memilih dari dua jenis objek</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan pemilihan $n$ objek total dari dua kelompok berbeda sebagai perkalian dua polinom pembangkit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung cacah solusi bilangan bulat e₁ + … + eₖ = n dengan syarat eᵢ ≥ mᵢ.</p>
-  <h4>Poin bahasan</h4><p>Faktor xᵐⁱ/(1 − x) untuk tiap variabel; pengumpulan semua faktor x menjadi x^(∑ mᵢ); reduksi ke [x^(n − M)](1/(1 − x)ᵏ) dengan M = ∑ mᵢ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika eᵢ ≥ mᵢ untuk tiap i = 1, …, k dan M = ∑ mᵢ, maka banyak solusi adalah [xⁿ](xᴹ/(1 − x)ᵏ) = C(n − M + k − 1, k − 1) untuk n ≥ M (dan 0 jika n kurang dari M).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan seluruh batas bawah M = ∑ mᵢ; periksa n ≥ M; kurangi n dengan M; terapkan rumus binomial negatif biasa pada n − M.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cari solusi e₁ + e₂ + e₃ = 12 dengan e₁ ≥ 2, e₂ ≥ 1, e₃ ≥ 3. Karena M = 6, tersisa [x⁶](1/(1 − x)³) = C(8, 2) = 28 cara. Latihan: ubah syarat menjadi e₁ ≥ 4, e₂ ≥ 2, e₃ ≥ 0 untuk total 10.</p>
-  <h4>Batas Cakupan</h4><p>Untuk batas bawah seragam mᵢ = 1, ini identik dengan komposisi bilangan bulat; tidak membahas partisi bilangan bulat tak berurut.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 2E (pergeseran awal) bersama Bab 7C (binomial negatif). Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan M hanya satu kali pada k bukannya pada n, atau lupa mengembalikan hasil 0 saat n kurang dari M.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengonversi aturan banyak objek tiap jenis menjadi faktor polinom masing-masing.</p>
+  <h4>Poin bahasan</h4><p>Eksponen = jumlah objek terpilih; koefisien = banyak cara memilih jumlah tersebut; perkalian = memilih sekaligus dari dua jenis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika jenis 1 memiliki himpunan jumlah sah $S_1$ dan jenis 2 memiliki $S_2$, maka banyak cara memilih tepat $n$ objek (identik dalam tiap jenis) adalah $[x^n]\left(\sum_{i \in S_1} x^i\right)\left(\sum_{j \in S_2} x^j\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Daftarkan semua jumlah pilihan sah untuk jenis 1 sebagai eksponen $x^i$. 2) Lakukan hal yang sama untuk jenis 2 sebagai $x^j$. 3) Kalikan kedua faktor dan baca $[x^n]$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Memilih $0$–$2$ apel dan $0$–$1$ jeruk dimodelkan oleh $(1 + x + x^2)(1 + x) = 1 + 2x + 2x^2 + x^3$. Ada $2$ cara memilih tepat $2$ buah. <strong>Latihan:</strong> Tuliskan fungsi pembangkit untuk memilih $1$–$3$ buku merah dan $0$–$2$ buku biru. <strong>Kunci:</strong> $(x + x^2 + x^3)(1 + x + x^2)$.</p>
+  <h4>Batas Cakupan</h4><p>Objek dalam satu jenis dianggap tidak terbedakan (kombinasi tanpa memperhatikan urutan). <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Mengubah konvolusi Bab 5 menjadi pemodelan kombinatorik nyata untuk Bab 7 dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan $1$ pada faktor jenis pertama padahal soal mewajibkan memilih minimal $1$ objek.</p>
   </details>
   <details>
-  <summary><h3>B. Kendala batas atas (maksimal uᵢ objek tiap jenis)</h3></summary>
-  <p><strong>Catatan:</strong> Batas atas uᵢ mengubah faktor tak terbatas menjadi polinom hingga (1 − x^(uᵢ+1))/(1 − x).</p>
+  <summary><h3>B. Contoh dua kotak</h3></summary>
+  <p><strong>Catatan:</strong> Studi kasus lengkap memilih kelereng dari dua kotak dengan batasan jumlah berbeda dan membaca seluruh koefisien.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung solusi persamaan e₁ + … + eₖ = n dengan batas atas 0 ≤ eᵢ ≤ uᵢ melalui prinsip inklusi-eksklusi tersembunyi.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan pembilang produk (1 − x^(uᵢ+1)) dari penyebut (1 − x)ᵏ; ekspansi pembilang lalu pembacaan beberapa suku [x^(n−s)] dari 1/(1 − x)ᵏ.</p>
-  <h4>Definisi &amp; notasi</h4><p>G(x) = ∏ᵢ₌₁ᵏ (1 − x^(uᵢ+1)) / (1 − x)ᵏ; tiap suku −xᵃ pada pembilang otomatis membuang kasus yang melampaui batas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis faktor (1 − x^(uᵢ+1)) untuk tiap variabel; ekspansi pembilang sambil membuang pangkat di atas n; kalikan setiap suku pembilang dengan rumus [x^(n−pangkat)](1/(1 − x)ᵏ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung solusi e₁ + e₂ + e₃ = 7 dengan 0 ≤ eᵢ ≤ 3. G(x) = (1 − x⁴)³/(1 − x)³. Pembilang mod x⁸ adalah 1 − 3x⁴. Maka [x⁷] = C(9, 2) − 3·C(5, 2) = 36 − 30 = 6. Latihan: hitung solusi untuk total 6 dengan batas 0 ≤ e₁ ≤ 2, 0 ≤ e₂ ≤ 3, 0 ≤ e₃ ≤ 4.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memerlukan hafalan rumus inklusi-eksklusi terpisah karena ekspansi pembilang sudah mengerjakannya secara otomatis.</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan mengapa OGF jauh lebih ringkas daripada metode bintang-dan-sekat bercabang ketika batas atas berbeda-beda. Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menulis (1 − x^(uᵢ)) pada pembilang alih-alih (1 − x^(uᵢ+1)) sehingga nilai tepat eᵢ = uᵢ terbuang.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mencocokkan hasil fungsi pembangkit dengan pencacahan manual semua kemungkinan pasangan $(i, j)$.</p>
+  <h4>Poin bahasan</h4><p>Pendaftaran kombinasi $(i,j)$; pencocokan terhadap koefisien polinom; interpretasi tiap suku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua kotak dengan pilihan sah $S_1$ dan $S_2$, koefisien $[x^n]$ tepat sama dengan kardinalitas $\{(i,j) \in S_1 \times S_2 \mid i + j = n\}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Susun faktor kotak 1 dan kotak 2. 2) Ekspansi seluruh hasil kali. 3) Daftarkan secara manual semua pasangan $(i,j)$ untuk salah satu nilai $n$ guna memverifikasi koefisien.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kotak 1: $0$ atau $2$ kelereng ($1+x^2$). Kotak 2: $1, 2,$ atau $3$ kelereng ($x+x^2+x^3$). Hasil: $x + x^2 + 2x^3 + x^4 + x^5$. <strong>Latihan:</strong> Pada contoh dua kotak di atas, sebutkan dua pasangan $(i,j)$ yang menghasilkan $[x^3] = 2$. <strong>Kunci:</strong> $(i,j) = (0, 3)$ dan $(2, 1)$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada dua kotak berbatas kecil agar mudah diverifikasi secara manual. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6A dan mengantar ke Bab 6C (Pemeriksaan).</p>
+  <h4>Kesalahan umum</h4><p>Membedakan dua kelereng di kotak yang sama seolah-olah urutan memengaruhi jumlah cara.</p>
   </details>
   <details>
-  <summary><h3>C. Gabungan batas bawah dan batas atas sekaligus</h3></summary>
-  <p><strong>Catatan:</strong> Kombinasi lᵢ ≤ eᵢ ≤ uᵢ tetap menghasilkan satu faktor pecahan bersih dengan panjang rentang uᵢ − lᵢ + 1.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Validasi model pemilihan dua jenis objek melalui jumlah total semua cara dan nilai ekstrem.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan sistem penjumlahan dengan interval berbeda pada setiap variabel.</p>
-  <h4>Poin bahasan</h4><p>Faktorisasi xˡⁱ(1 − x^(uᵢ−lᵢ+1))/(1 − x); penyederhanaan awal dengan membagi seluruh target n dengan jumlah batas bawah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Variabel dengan syarat lᵢ ≤ eᵢ ≤ uᵢ memiliki OGF xˡⁱ(1 − x^(uᵢ−lᵢ+1))/(1 − x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tarik xˡⁱ keluar dari semua faktor untuk digeser ke target n' = n − ∑ lᵢ; sisa variabel berubah menjadi 0 ≤ e'ᵢ ≤ uᵢ − lᵢ; jalankan metode batas atas Bab 8B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Syarat 1 ≤ e₁ ≤ 4, 2 ≤ e₂ ≤ 4, 0 ≤ e₃ ≤ 3 dengan jumlah 8 digeser menjadi e'₁ + e'₂ + e'₃ = 5 dengan 0 ≤ e'₁ ≤ 3, 0 ≤ e'₂ ≤ 2, 0 ≤ e'₃ ≤ 3. Pembilang mod x⁶: 1 − x³ − 2x⁴. Jadi [x⁵] = C(7, 2) − C(4, 2) − 2·C(3, 2) = 21 − 6 − 6 = 9. Latihan: verifikasi hasil 9 dengan mendaftar semua tupel.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk batas berupa bilangan bulat; pertidaksamaan linear tak-terpisah antar variabel berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan utama menuju soal cerita pembagian objek di Bab 15. Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi uᵢ dengan lᵢ saat membentuk panjang rentang uᵢ − lᵢ + 1.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memastikan jumlah seluruh koefisien sama dengan hasil kali banyak opsi tiap jenis.</p>
+  <h4>Poin bahasan</h4><p>Uji $A(1) = |S_1| \cdot |S_2|$; uji jumlah minimum $\min(S_1)+\min(S_2)$; uji jumlah maksimum $\max(S_1)+\max(S_2)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $G(x) = F_1(x)F_2(x)$ dengan koefisien indikator $0/1$, berlaku $G(1) = |S_1| \cdot |S_2|$, pangkat terendah $= \min S_1 + \min S_2$, dan pangkat tertinggi $= \max S_1 + \max S_2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung banyak opsi di tiap kotak dan kalikan. 2) Bandingkan dengan jumlah seluruh koefisien hasil ekspansi. 3) Cek eksponen terkecil dan terbesar.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $(1+x^2)(x+x^2+x^3)$: $|S_1|\cdot|S_2| = 2\cdot 3 = 6 = 1+1+2+1+1$. Min $= 0+1=1$, maks $= 2+3=5$. <strong>Latihan:</strong> Periksa apakah $G(x) = (x+x^3)(1+x+x^2)$ mungkin menghasilkan tepat $6$ objek. Jelaskan lewat pangkat maksimum. <strong>Kunci:</strong> Tidak mungkin; pangkat maksimum adalah $3 + 2 = 5$, sehingga $[x^6]G(x) = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk model polinom berhingga tanpa pengulangan tak terbatas. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6A–B sebelum Bab 6D.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa opsi '0 objek' tetap dihitung sebagai 1 pilihan saat menghitung $|S_i|$.</p>
   </details>
   <details>
-  <summary><h3>D. Kendala paritas (genap saja atau ganjil saja)</h3></summary>
-  <p><strong>Catatan:</strong> Variabel yang hanya boleh bernilai genap atau ganjil dengan mudah diganti memakai faktor 1/(1 − x²) atau x/(1 − x²).</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan tata cara menerjemahkan syarat bahasa alami ('minimal', 'maksimal', 'genap') menjadi faktor eksponen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung cacah komposisi dengan sebagian variabel dibatasi genap, sebagian ganjil, dan sebagian bebas.</p>
-  <h4>Poin bahasan</h4><p>Penyatuan faktor 1/(1 − x) dan 1/(1 − x²) dengan mengalikan (1 + x)/(1 + x); penyederhanaan ke penyebut (1 − x²)ᵏ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan 1/(1 − x²) untuk e genap (0,2,4,…) dan x/(1 − x²) untuk e ganjil (1,3,5,…); jika ada batas atas ganjil/genap, gunakan polinom eksplisit.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis faktor sesuai paritas tiap variabel; jika penyebut campuran antara (1 − x) dan (1 − x²), ubah 1/(1 − x) menjadi (1 + x)/(1 − x²) agar semua penyebut seragam (1 − x²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Solusi e₁ + e₂ + e₃ = 6 dengan e₁ genap, e₂ ganjil, e₃ bebas: G(x) = [1/(1−x²)]·[x/(1−x²)]·[1/(1−x)] = x(1+x)/(1−x²)³. Suku yang menghasilkan x⁶ hanya dari x·(1/(1−x²)³) pangkat x⁵ (mustahil) dan x²·(1/(1−x²)³) pangkat x⁴ → C(4/2 + 2, 2) = C(4, 2) = 6 cara. Latihan: cari untuk total 7 dengan syarat identik.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup kendala hubungan paritas silang seperti 'e₁ dan e₂ harus berparitas sama' selain memecahnya jadi dua kasus saling lepas.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Bab 2D (indikator genap-ganjil) dan Bab 7E (substitusi xᵈ). Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba memakai rumus C(n+k−1, k−1) langsung pada penyebut campuran (1−x)(1−x²) tanpa menyeragamkan pangkat.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun kamus mini penerjemahan syarat soal ke dalam faktor fungsi pembangkit.</p>
+  <h4>Poin bahasan</h4><p>Minimal $a$ ($x^a + \dots$); maksimal $b$ ($1 + \dots + x^b$); genap ($1 + x^2 + x^4 + \dots$); ganjil ($x + x^3 + x^5 + \dots$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap batasan pada satu jenis objek menjadi satu faktor independen dalam produk $G(x) = \prod_{j=1}^{m} F_j(x)$, dengan eksponen tiap suku merepresentasikan banyaknya objek jenis ke-$j$ yang diambil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pisahkan kalimat syarat per jenis objek. 2) Terjemahkan tiap syarat menjadi himpunan eksponen yang boleh muncul. 3) Kalikan seluruh faktor tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> 'Maksimal 3 buah dan harus genap' menghasilkan faktor $1 + x^2$ (karena $0$ dan $2$ genap dan $\le 3$). <strong>Latihan:</strong> Tuliskan faktor polinom untuk syarat: 'minimal $2$, maksimal $5$, dan harus bilangan ganjil'. <strong>Kunci:</strong> Bilangan ganjil pada rentang $[2,5]$ adalah $3$ dan $5$, sehingga faktornya $x^3 + x^5$.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan pilihan antarjenis saling bebas sebelum syarat total $n$ diterapkan. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peralihan ke Bab 7 (Pemilihan berulang) dan Bab 8 (Pembatasan).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $x^2 + x^4$ untuk 'genap $\le 5$' dan melupakan $0$ ($x^0 = 1$) bila 'minimal' tidak disebutkan.</p>
   </details>
   <details>
-  <summary><h3>E. Kendala kelipatan dan sisa pembagian</h3></summary>
-  <p><strong>Catatan:</strong> Memilih barang hanya dalam kelipatan d (seperti pak isi 3 atau pak isi 5) sangat alami dimodelkan oleh xʳ/(1 − xᵈ).</p>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun dokumentasi model pemilihan yang memuat faktor tiap jenis, ekspansi, dan hasil pembacaan $[x^n]$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun dan mengekstrak koefisien dari model yang memuat kendala kongruensi modular.</p>
-  <h4>Poin bahasan</h4><p>Faktor kelipatan 1/(1 − xᵈ); faktor sisa r yaitu xʳ/(1 − xᵈ); penyamaan penyebut ke KPK bila beberapa kelipatan berbeda muncul bersamaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Variabel e ≡ r (mod d) dengan e ≥ 0 dan 0 ≤ r kurang dari d diwakili oleh OGF xʳ/(1 − xᵈ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan sisa terkecil r ≥ 0 dan langkah d untuk tiap variabel; tulis xʳ/(1 − xᵈ); tarik semua faktor xʳ keluar untuk mengurangi n; seragamkan penyebut bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tiga kotak A (kelipatan 2), B (kelipatan 2), dan C (kelipatan 3) berisi total 8 bola: G(x) = 1/((1−x²)²(1−x³)). Koefisien x⁸ diperoleh dari koefisien (1+x³+x⁶) dikali 1/(1−x²)²: untuk x³ sisa x⁵ (0), untuk x⁰ sisa x⁸ (C(5,1)=5), untuk x⁶ sisa x² (C(2,1)=2). Total = 5 + 2 = 7 cara. Latihan: hitung untuk total 10 bola.</p>
-  <h4>Batas Cakupan</h4><p>Hanya menggunakan aljabar polinom dan pengelompokan pangkat; bukan algoritma program dinamis atau teori bilangan analitik.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan pembaca menghadapi koin bernilai 1, 2, 5, 10, dst. pada Bab 18. Rujukan: Rosen (2019), Seksi 8.4; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan suku kelipatan 3 yang lebih tinggi (seperti x⁶) saat menjumlahkan kontribusi terhadap target n.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Fungsi pembangkit untuk rekursi</h2></summary>
-<p><strong>Catatan:</strong> Bab kesembilan memperlihatkan cara OGF menyelesaikan relasi rekursi linear homogen maupun non-homogen dalam satu alur mekanis terpadu.</p>
-  <details>
-  <summary><h3>A. Resep empat langkah mengubah rekursi menjadi bentuk tertutup</h3></summary>
-  <p><strong>Catatan:</strong> Semua relasi rekursi linear berkoefisien tetap dapat diselesaikan melalui urutan kerja standar tanpa menebak solusi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi persamaan rekursi lengkap dengan kondisi awalnya menjadi bentuk rasional G(x) = P(x)/Q(x).</p>
-  <h4>Poin bahasan</h4><p>Langkah 1: kalikan rekursi dengan xⁿ dan jumlahkan atas seluruh n yang valid. Langkah 2: ganti tiap sigma dengan G(x) dikurangi suku awal. Langkah 3: selesaikan persamaan aljabar untuk G(x). Langkah 4: ekstrak [xⁿ]G(x).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk rekursi orde d: aₙ + c₁aₙ₋₁ + … + c_daₙ₋_d = f(n) untuk n ≥ d, penyebut Q(x) selalu berbentuk 1 + c₁x + … + c_dxᵈ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis batas sigma n ≥ d; ubah ∑ₙ₌_d^∞ aₙ₋ᵢxⁿ = xⁱ(G(x) − ∑ⱼ₌₀^{d−i−1} aⱼxʲ); kumpulkan faktor G(x) di ruas kiri; pindahkan semua konstanta awal dan OGF f(n) ke ruas kanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk aₙ = 3aₙ₋₁ + 2 (n ≥ 1) dengan a₀ = 1: G(x) − 1 = 3xG(x) + 2x/(1 − x), sehingga (1 − 3x)G(x) = (1 + x)/(1 − x) dan G(x) = (1 + x)/((1 − x)(1 − 3x)). Latihan: cari bentuk tertutup G(x) untuk aₙ = 2aₙ₋₁ − aₙ₋₂ dengan a₀ = 0, a₁ = 3.</p>
-  <h4>Batas Cakupan</h4><p>Metode akar karakteristik murni telah dibahas di Buku 14 dan solusi khusus rekursi non-homogen di Buku 15; bab ini berfokus pada jalur OGF sebagai alternatif seragam.</p>
-  <h4>Keterkaitan</h4><p>Memakai operasi pergeseran indeks Bab 4F dan menjadi masukan utama bagi ekstraksi koefisien di Bab 10. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Memulai penjumlahan sigma dari n = 0 pada rekursi yang baru berlaku mulai n = 1 atau n = 2.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penyelesaian rekursi homogen orde satu dan dua</h3></summary>
-  <p><strong>Catatan:</strong> Dari bentuk tertutup G(x), kita langsung membaca hubungan antara faktor penyebut dan akar karakteristik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan rekursi homogen linear orde 1 dan orde 2 menggunakan OGF dan pecahan parsial.</p>
-  <h4>Poin bahasan</h4><p>Contoh pertumbuhan eksponensial orde satu; contoh orde dua dengan dua akar berbeda; pengecekan kembali terhadap a₀, a₁, a₂.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika aₙ = paₙ₋₁ + qaₙ₋₂ (n ≥ 2), maka G(x) = (a₀ + (a₁ − pa₀)x)/(1 − px − qx²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Substitusi p, q, a₀, a₁; faktorkan penyebut 1 − px − qx² = (1 − r₁x)(1 − r₂x); urai ke A/(1 − r₁x) + B/(1 − r₂x); baca aₙ = Ar₁ⁿ + Br₂ⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rekursi aₙ = 5aₙ₋₁ − 6aₙ₋₂ dengan a₀ = 1, a₁ = 4 menghasilkan G(x) = (1 − x)/((1 − 2x)(1 − 3x)) = 2/(1 − 3x) − 1/(1 − 2x), sehingga aₙ = 2·3ⁿ − 2ⁿ. Cek: a₀ = 1, a₁ = 4, a₂ = 14. Latihan: selesaikan aₙ = aₙ₋₁ + 6aₙ₋₂ dengan a₀ = 2, a₁ = 1.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian teori ruang solusi homogen yang telah dibahas lengkap di Buku 14.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan secara visual polinomial karakteristik r² − pr − q (Buku 14) dengan penyebut 1 − px − qx². Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa tanda minus pada pembilang (a₁ − pa₀)x sehingga konstanta A dan B meleset.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menurunkan rumus tertutup barisan Fibonacci (rumus Binet)</h3></summary>
-  <p><strong>Catatan:</strong> Barisan Fibonacci Fₙ = Fₙ₋₁ + Fₙ₋₂ menjadi contoh klasik keanggunan fungsi pembangkit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk OGF barisan Fibonacci F(x) = x/(1 − x − x²) dan mengekstrak rumus eksplisit Binet.</p>
-  <h4>Poin bahasan</h4><p>Kondisi awal F₀ = 0, F₁ = 1; faktorisasi 1 − x − x² = (1 − φx)(1 − ψx) dengan φ = (1+√5)/2 dan ψ = (1−√5)/2; pecahan parsial menuju rumus Binet.</p>
-  <h4>Definisi &amp; notasi</h4><p>F(x) = x/(1 − x − x²) dan Fₙ = (φⁿ − ψⁿ)/√5 dengan φ = (1 + √5)/2 dan ψ = (1 − √5)/2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Turunkan F(x) dari F₀ = 0, F₁ = 1; faktorkan penyebut memakai rumus kuadrat pada 1/x; hitung konstanta A = 1/√5 dan B = −1/√5; uji untuk n = 0, 1, 2, 3, 4.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji n = 2: (φ² − ψ²)/√5 = (φ − ψ)(φ + ψ)/√5 = (√5)(1)/√5 = 1 = F₂. Latihan: cari OGF barisan Lucas (L₀ = 2, L₁ = 1, Lₙ = Lₙ₋₁ + Lₙ₋₂) dan buktikan Lₙ = φⁿ + ψⁿ.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan asimtotik φⁿ/√5 untuk n besar akan diringkas tersendiri pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan invers formal 1/(1 − x − x²) yang sempat muncul di Bab 5D. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menghasilkan rumus yang tergeser satu indeks karena menggunakan F₀ = 1 alih-alih F₀ = 0.</p>
-  </details>
-  <details>
-  <summary><h3>D. Rekursi non-homogen tanpa perlu menebak solusi partikular</h3></summary>
-  <p><strong>Catatan:</strong> Pada metode OGF, suku paksa non-homogen seperti 2ⁿ atau n otomatis ikut berubah menjadi pecahan rasional di ruas kanan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan rekursi non-homogen secara langsung termasuk kasus resonansi ketika suku paksa sama dengan akar homogen.</p>
-  <h4>Poin bahasan</h4><p>Transformasi suku paksa ∑ f(n)xⁿ; munculnya faktor rangkap (1 − rx)² secara otomatis saat terjadi resonansi; ekstraksi melalui Bab 7D.</p>
-  <h4>Definisi &amp; notasi</h4><p>Contoh resonansi: aₙ − 2aₙ₋₁ = 2ⁿ menghasilkan (1 − 2x)G(x) = a₀ + 2x/(1 − 2x), sehingga G(x) memuat penyebut (1 − 2x)².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah suku paksa f(n) untuk n ≥ d ke bentuk tertutup OGF-nya; bagi dengan Q(x); dekomposisi pecahan parsial seluruh penyebut gabungan; terapkan rumus eksponen dan binomial negatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk aₙ = 2aₙ₋₁ + 2ⁿ (n ≥ 1) dengan a₀ = 1: (1 − 2x)G(x) − 1 = 2x/(1 − 2x), jadi G(x) = 1/(1 − 2x) + 2x/(1 − 2x)². Koefisiennya aₙ = 2ⁿ + n·2ⁿ = (n + 1)2ⁿ. Cek: a₀ = 1, a₁ = 4, a₂ = 12. Latihan: selesaikan aₙ = 3aₙ₋₁ + 1 dengan a₀ = 0.</p>
-  <h4>Batas Cakupan</h4><p>Kasus suku paksa non-polinomial/non-eksponensial seperti n! atau ln(n) tidak memiliki OGF rasional sederhana.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan keunggulan praktis OGF dibandingkan tebakan solusi partikular pada Buku 15. Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menyertakan nilai f(0) ke dalam penjumlahan suku paksa padahal relasi rekursi baru dimulai dari n = 1.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rekursi dengan akar karakteristik kembar</h3></summary>
-  <p><strong>Catatan:</strong> Faktor kuadrat (1 − rx)² di penyebut secara alami melahirkan suku n·rⁿ pada solusi tertutup.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak solusi rekursi linear yang memiliki akar rangkap menggunakan kombinasi 1/(1 − rx) dan 1/(1 − rx)².</p>
-  <h4>Poin bahasan</h4><p>Bentuk dekomposisi A/(1 − rx) + B/(1 − rx)²; pembacaan aₙ = (A + B(n + 1))rⁿ; verifikasi tiga suku pertama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika G(x) = P(x)/(1 − rx)² dengan deg(P) kurang dari 2, maka P(x)/(1 − rx)² = A/(1 − rx) + B/(1 − rx)² menghasilkan aₙ = (A + B + Bn)rⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Samakan pembilang P(x) = A(1 − rx) + B; cari B dengan substitusi x = 1/r dan A dari koefisien x; terapkan [xⁿ](1/(1 − rx)²) = (n + 1)rⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk aₙ = 4aₙ₋₁ − 4aₙ₋₂ (a₀ = 1, a₁ = 5), G(x) = (1 + x)/(1 − 2x)². Dengan A = −1/2 dan B = 3/2, diperoleh aₙ = (−1/2 + (3/2)(n+1))2ⁿ = (3n + 2)·2ⁿ⁻¹. Cek: a₀ = 1, a₁ = 5, a₂ = 16. Latihan: selesaikan aₙ = 6aₙ₋₁ − 9aₙ₋₂ dengan a₀ = 2, a₁ = 3.</p>
-  <h4>Batas Cakupan</h4><p>Pembuktian umum multiplicity m untuk akar orde tinggi disajikan ringkas lewat aturan pecahan parsial Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan erat dengan Bab 7D dan persiapan Bab 17 (gabungan rekursi dan fungsi pembangkit). Rujukan: Rosen (2019), Seksi 8.4; Wilf (2006), Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Menulis bentuk pecahan parsial sebagai A/(1 − rx) + Bx/(1 − rx)² tapi kemudian mencampurkan rumus koefisien (n+1) dengan n.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menuliskan pemodelan fungsi pembangkit dari soal pemilihan secara runtut dan dapat diaudit.</p>
+  <h4>Poin bahasan</h4><p>Struktur catatan: definisi tiap faktor, bentuk produk, uji total opsi $G(1)$, dan nilai $[x^n]$ yang diminta.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan model pemilihan dinyatakan lengkap bila setiap jenis objek dihubungkan eksplisit dengan satu faktor $F_j(x)$ dan diikuti pemeriksaan $[x^n]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Beri label tiap jenis objek. 2) Tulis faktor $F_j(x)$ masing-masing. 3) Tulis produk $G(x)$ dan nilai $[x^n]$ target beserta daftar pasangan pendukungnya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Model dua kotak: Jenis A $(1+x^2)$, Jenis B $(x+x^2+x^3)$, $G(1)=6$, $[x^3]=2$ yaitu $(0,3)$ dan $(2,1)$. <strong>Latihan:</strong> Catat satu model pemilihan untuk memilih total $3$ buah dari apel ($0$–$2$) dan mangga ($0$–$2$). <strong>Kunci:</strong> Apel: $1+x+x^2$, Mangga: $1+x+x^2$. Produk: $(1+x+x^2)^2$, $G(1)=9$. $[x^3] = 2$, yaitu $(1,2)$ dan $(2,1)$.</p>
+  <h4>Batas Cakupan</h4><p>Menutup bab pemilihan dua jenis objek berhingga. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6 ke Bab 7 (Pemilihan berulang tanpa batas atas).</p>
+  <h4>Kesalahan umum</h4><p>Langsung menuliskan hasil akhir tanpa mencatat faktor tiap jenis sehingga sulit diperiksa ulang.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Mengekstrak koefisien</h2></summary>
-<p><strong>Catatan:</strong> Bab kesepuluh merangkum kotak peralatan lengkap untuk menarik nilai [xⁿ] dari berbagai bentuk tertutup rasional maupun produk.</p>
+<summary><h2>Bab 7: Fungsi Pembangkit Pemilihan Berulang</h2></summary>
+<p><strong>Catatan:</strong> Menggunakan deret binomial negatif $\frac{1}{(1-x)^k}$ untuk menghitung kombinasi dengan pengulangan tanpa batas atas.</p>
   <details>
-  <summary><h3>A. Dekomposisi pecahan parsial untuk faktor linear berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Pecahan rasional dengan akar berbeda dipecah menjadi jumlah pecahan geometri sederhana yang koefisiennya langsung terbaca.</p>
+  <summary><h3>A. Faktor satu per satu kurang x</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tiap jenis objek tanpa batas atas diwakili oleh faktor $\frac{1}{1-x}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan P(x)/∏(1 − rᵢx) menjadi ∑ Aᵢ/(1 − rᵢx) menggunakan metode penutupan (cover-up).</p>
-  <h4>Poin bahasan</h4><p>Syarat derajat deg(P) kurang dari deg(Q); metode substitusi titik x = 1/rᵢ untuk menemukan Aᵢ secara cepat; pembacaan akhir aₙ = ∑ Aᵢrᵢⁿ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika Q(x) = ∏ᵢ₌₁ᵐ (1 − rᵢx) dengan rᵢ saling berbeda dan deg(P) kurang dari m, maka P(x)/Q(x) = ∑ᵢ₌₁ᵐ Aᵢ/(1 − rᵢx) dan aₙ = ∑ Aᵢrᵢⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan deg(P) kurang dari deg(Q) (lakukan pembagian polinom jika perlu); untuk tiap i, tutup faktor (1 − rᵢx) dan substitusi x = 1/rᵢ untuk memperoleh Aᵢ; konversi tiap pecahan ke Aᵢrᵢⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Urai (5 − 7x)/((1 − x)(1 − 2x)): tutup (1 − x) dan pasang x = 1 → A₁ = (5−7)/(1−2) = 2; tutup (1 − 2x) dan pasang x = 1/2 → A₂ = (5−3,5)/(1−0,5) = 3. Hasil: aₙ = 2 + 3·2ⁿ. Latihan: ekstrak [xⁿ] dari (3 + x)/((1 − 2x)(1 + x)).</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas pecahan parsial atas bilangan real/rasional untuk penyebut yang terfaktorisasi penuh.</p>
-  <h4>Keterkaitan</h4><p>Memakai identitas geometri Bab 3B dan menjadi metode paling sering dipakai pada soal Bab 9. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan metode penutupan ketika derajat pembilang sama atau lebih besar dari derajat penyebut tanpa pembagian polinom awal.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menurunkan $\frac{1}{(1-x)^k} = \sum_{n=0}^{\infty} \binom{n+k-1}{k-1} x^n$ sebagai model pemilihan berulang.</p>
+  <h4>Poin bahasan</h4><p>Kaitan dengan kombinasi berulang (<em>stars and bars</em>); rumus binomial negatif; makna $k$ jenis objek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $k$ jenis objek tanpa batas atas, fungsi pembangkitnya adalah $\frac{1}{(1-x)^k} = \sum_{n=0}^{\infty} \binom{n+k-1}{n} x^n = \sum_{n=0}^{\infty} \binom{n+k-1}{k-1} x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung banyak jenis objek berbeda ($k$). 2) Kalikan faktor $\frac{1}{1-x}$ sebanyak $k$ kali menjadi $\frac{1}{(1-x)^k}$. 3) Baca $[x^n] = \binom{n+k-1}{k-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $k=3$ jenis buah tanpa batas, banyak cara memilih $n=4$ buah adalah $[x^4]\frac{1}{(1-x)^3} = \binom{4+3-1}{3-1} = \binom{6}{2} = 15$. <strong>Latihan:</strong> Hitung $[x^5]$ dari $\frac{1}{(1-x)^4}$ menggunakan rumus binomial negatif. <strong>Kunci:</strong> $\binom{5+4-1}{4-1} = \binom{8}{3} = \frac{8 \cdot 7 \cdot 6}{6} = 56$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku bila setiap jenis boleh dipilih $0, 1, 2, \dots$ tanpa batas atas; batas atas diulas pada Bab 8. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 2A dan Bab 6 ke deret tak berhingga.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar menggunakan $\binom{n+k-1}{k}$ alih-alih $\binom{n+k-1}{k-1}$.</p>
   </details>
   <details>
-  <summary><h3>B. Pecahan parsial untuk faktor linear berulang</h3></summary>
-  <p><strong>Catatan:</strong> Ketika suatu faktor (1 − rx) muncul sebanyak m kali, kita perlu menyiapkan m pecahan dengan pangkat 1 sampai m.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan $\frac{1}{(1-x)^k}$ pada masalah distribusi barang identik ke kotak berbeda dengan syarat batas bawah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan pecahan rasional dengan akar rangkap menjadi jumlah bentuk Aⱼ/(1 − rx)ʲ.</p>
-  <h4>Poin bahasan</h4><p>Aturan penentuan jumlah suku pecahan parsial untuk multiplisitas m; penyelesaian sistem persamaan koefisien; ekstraksi memakai C(n + j − 1, j − 1)rⁿ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor (1 − rx)ᵐ di penyebut menyumbangkan suku A₁/(1 − rx) + A₂/(1 − rx)² + … + Aₘ/(1 − rx)ᵐ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kalikan kedua ruas dengan penyebut penuh; kumpulkan koefisien pangkat x yang sama; selesaikan sistem linear untuk A₁, …, Aₘ; jumlahkan kontribusi tiap pecahan pada [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Urai 1/((1 − x)²(1 − 2x)) = A/(1 − x) + B/(1 − x)² + C/(1 − 2x). Diperoleh C = 4, B = −1, A = −2. Maka [xⁿ] = 4·2ⁿ − (n + 1) − 2 = 2ⁿ⁺² − n − 3. Cek n=0: 4−0−3=1; n=1: 8−1−3=4. Latihan: urai x/((1 − x)³(1 − 2x)).</p>
-  <h4>Batas Cakupan</h4><p>Multiplisitas dibatasi pada kasus orde kecil (m ≤ 4) agar tetap praktis dikerjakan tanpa perangkat lunak aljabar simbolik.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Bab 9E dan Bab 7D ke bentuk campuran linear dan rangkap. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Hanya menuliskan satu suku A/(1 − rx)ᵐ tanpa menyertakan pangkat-pangkat yang lebih rendah.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menggeser batas bawah tiap kotak (misal minimal $a_i$) menjadi faktor $x^{a_i}$ di pembilang.</p>
+  <h4>Poin bahasan</h4><p>Syarat $e_i \ge a_i$; penggabungan $x^{a_1 + \dots + a_k}$; substitusi $m = n - \sum a_i$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memilih $n$ objek dari $k$ jenis dengan minimal $a_i$ pada jenis ke-$i$ memberi $\frac{x^{a_1+\dots+a_k}}{(1-x)^k}$, sehingga koefisien $x^n$ adalah $\binom{n - S + k - 1}{k - 1}$ dengan $S = \sum_{i=1}^{k} a_i$ (untuk $n \ge S$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Jumlahkan semua batas bawah $S = \sum a_i$. 2) Jika $n \lt S$, hasilnya $0$. 3) Jika $n \ge S$, cari $[x^{n-S}]\frac{1}{(1-x)^k} = \binom{n-S+k-1}{k-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Membagikan $10$ permen identik ke $3$ anak dengan minimal $1$ permen per anak: $S=3$, maka $[x^{10}]\frac{x^3}{(1-x)^3} = [x^7]\frac{1}{(1-x)^3} = \binom{9}{2} = 36$. <strong>Latihan:</strong> Hitung banyak solusi bulat non-negatif dari $e_1 + e_2 + e_3 + e_4 = 12$ dengan syarat $e_1 \ge 2$ dan $e_2 \ge 1$. <strong>Kunci:</strong> $S = 2 + 1 + 0 + 0 = 3$, $k=4$, sisa $12 - 3 = 9$. Banyak solusi $= \binom{9+4-1}{4-1} = \binom{12}{3} = 220$.</p>
+  <h4>Batas Cakupan</h4><p>Membahas batas bawah saja; kombinasi batas bawah dan batas atas dibahas di Bab 8. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7A dengan Bab 15 (Soal cerita pembagian objek).</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangi $n$ dengan jumlah batas bawah $S$ sebelum memasukkan ke rumus $\binom{n+k-1}{k-1}$.</p>
   </details>
   <details>
-  <summary><h3>C. Menangani derajat pembilang yang lebih besar atau sama dengan penyebut</h3></summary>
-  <p><strong>Catatan:</strong> Pecahan tak sejati harus dibagi terlebih dahulu agar muncul suku polinom awal yang hanya memengaruhi nilai n kecil.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi hasil rumus $\binom{n+k-1}{k-1}$ menggunakan kasus kecil dan ekspansi berurutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melakukan pembagian panjang polinom terlebih dahulu sebelum dekomposisi pecahan parsial.</p>
-  <h4>Poin bahasan</h4><p>Pengertian pecahan rasional sejati vs tak sejati; peran hasil bagi polinom H(x) sebagai penyesuai suku indeks kecil; sisa R(x) dengan deg(R) kurang dari deg(Q).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika P(x) = H(x)Q(x) + R(x) dengan deg(R) kurang dari deg(Q), maka [xⁿ](P(x)/Q(x)) = [xⁿ]H(x) + [xⁿ](R(x)/Q(x)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi P(x) dengan Q(x) menurut urutan pangkat menurun; pisahkan hasil bagi H(x); dekomposisi sisa R(x)/Q(x); tambahkan [xⁿ]H(x) hanya untuk n ≤ deg(H).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk (1 + 2x²)/((1 − x)(1 − 2x)): pembagian memberi H(x) = 1 dan sisa R(x) = 3x, jadi aₙ = [xⁿ]1 + 3·(2ⁿ − 1) (yakni a₀ = 1, dan aₙ = 3·2ⁿ − 3 untuk n ≥ 1). Latihan: ekstrak rumus aₙ untuk (2 + x + x²)/(1 − 3x + 2x²).</p>
-  <h4>Batas Cakupan</h4><p>Pembagian dilakukan menurut pangkat tertinggi terlebih dahulu (bukan pangkat terendah).</p>
-  <h4>Keterkaitan</h4><p>Menutup celah kesalahan fatal yang sering terjadi saat menggunakan rumus pecahan parsial. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan bahwa [x⁰]H(x) ikut menambah nilai a₀ sehingga rumus tertutup hanya cocok mulai n ≥ 1.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menguji keakuratan nilai $[x^n]\frac{1}{(1-x)^k}$ lewat pencacahan manual untuk $n$ kecil.</p>
+  <h4>Poin bahasan</h4><p>Uji $n=0$ selalu $1$; uji $n=1$ selalu $k$; uji segitiga Pascal (identitas jumlah).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk semua $k \ge 1$, berlaku $[x^0](1-x)^{-k} = 1$, $[x^1](1-x)^{-k} = k$, dan $[x^2](1-x)^{-k} = \frac{k(k+1)}{2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cocokkan nilai formula untuk $n=0, 1, 2$ dengan pencacahan langsung. 2) Untuk $k=2$, pastikan selalu muncul $n+1$. 3) Untuk $k=3$, pastikan selalu muncul bilangan segitiga $\frac{(n+1)(n+2)}{2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $k=3, n=2$: rumus memberi $\binom{4}{2} = 6$, cocok dengan $(2,0,0), (0,2,0), (0,0,2), (1,1,0), (1,0,1), (0,1,1)$. <strong>Latihan:</strong> Cek apakah klaim $[x^3]\frac{1}{(1-x)^3} = 9$ benar atau salah, lalu tunjukkan nilai yang tepat. <strong>Kunci:</strong> Salah; $\binom{3+3-1}{3-1} = \binom{5}{2} = 10$, bukan $9$.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian cepat untuk verifikasi aljabar sebelum melangkah ke kasus berkelipatan. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menjaga akurasi sebelum Bab 7D (Pemilihan berkelipatan).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $\binom{5}{2}$ secara keliru karena lupa membagi dengan $2!$.</p>
   </details>
   <details>
-  <summary><h3>D. Ekstraksi lewat diferensiasi dan integrasi formal</h3></summary>
-  <p><strong>Catatan:</strong> Turunan formal menurunkan pangkat dan memunculkan faktor pengali n; integrasi formal melakukan kebalikannya dengan faktor 1/n.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum rumus umum $\frac{1}{(1-x^d)^k}$ dan $\frac{x^S}{(1-x)^k}$ untuk pemodelan cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan rumus tertutup deret seperti ∑ xⁿ/n dan ∑ n(n+1)xⁿ melalui operator turunan dan integral formal.</p>
-  <h4>Poin bahasan</h4><p>Aturan D(1/(1 − x)) = 1/(1 − x)²; integrasi formal ∫ 1/(1 − t) dt = −ln(1 − x) = ∑ xⁿ/n; manipulasi deret logaritma dan trigonometri formal.</p>
-  <h4>Definisi &amp; notasi</h4><p>D(∑ aₙxⁿ) = ∑ naₙxⁿ⁻¹; ∫₀ˣ (∑ aₙtⁿ) dt = ∑ (aₙ/(n+1))xⁿ⁺¹; khususnya ln(1/(1 − x)) = ∑ₙ₌₁^∞ xⁿ/n.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenali apakah koefisien yang dicari memuat faktor n di pembilang (pakai turunan) atau faktor n di penyebut (pakai integrasi); sesuaikan pangkat akhir dengan mengalikan atau membagi x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung bentuk tertutup ∑ₙ₌₁^∞ nxⁿ/2ⁿ: mulai dari ∑ (x/2)ⁿ = 1/(1 − x/2), turunkan terhadap x memberi 1/(2(1 − x/2)²), lalu kalikan x menjadi 2x/(2 − x)². Latihan: tentukan bentuk tertutup ∑ₙ₌₁^∞ xⁿ/(n·3ⁿ).</p>
-  <h4>Batas Cakupan</h4><p>Semua proses dianggap formal dalam gelanggang deret pangkat; tidak membahas konstanta integrasi C selain menetapkan suku konstan = 0 untuk deret mulai n = 1.</p>
-  <h4>Keterkaitan</h4><p>Menyambung kembali trik x·d/dx yang diperkenalkan di Bab 3E. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan faktor r dari aturan rantai saat menurunkan 1/(1 − rx).</p>
+  <h4>Tujuan</h4><p>Peserta mampu memilih bentuk $\frac{1}{(1-x^d)^k}$ ketika setiap objek diambil dalam kelipatan tetap $d$.</p>
+  <h4>Poin bahasan</h4><p>Pemodelan paket isi $d$ sebagai $\frac{1}{1-x^d}$; substitusi $m = n/d$; pembacaan nol bila $d \nmid n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $k$ jenis objek masing-masing diambil dalam kelipatan $d$, maka $[x^n]\frac{1}{(1-x^d)^k} = \binom{n/d + k - 1}{k - 1}$ bila $d \mid n$, dan $0$ bila $d \nmid n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cek apakah $n$ habis dibagi $d$; jika tidak, jawab $0$. 2) Jika ya, hitung $m = n/d$. 3) Evaluasi $\binom{m+k-1}{k-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Memilih $6$ kelereng dari $3$ warna masing-masing dalam jumlah genap ($d=2$): $m=3$, $[x^6]\frac{1}{(1-x^2)^3} = \binom{5}{2} = 10$. <strong>Latihan:</strong> Hitung $[x^7]\frac{1}{(1-x^2)^3}$ dan $[x^8]\frac{1}{(1-x^2)^3}$. <strong>Kunci:</strong> $[x^7] = 0$ (ganjil tidak habis dibagi $2$). Untuk $n=8$, $m=4$, sehingga $[x^8] = \binom{4+3-1}{2} = \binom{6}{2} = 15$.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan seluruh faktor memiliki langkah $d$ yang sama; langkah berbeda dibahas di Bab 18 (Penukaran uang). <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju Bab 8 dan Bab 18 (Kajian kasus penukaran uang).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan $n=6$ langsung ke $\binom{n+k-1}{k-1}$ tanpa membaginya dengan $d=2$ terlebih dahulu.</p>
   </details>
   <details>
-  <summary><h3>E. Menggabungkan ekspansi seri dengan aturan konvolusi</h3></summary>
-  <p><strong>Catatan:</strong> Bila satu faktor berbentuk polinom kecil (misal 1 + 2x − 3x²) dan faktor lain rasional sederhana, ekspansi langsung jauh lebih cepat.</p>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan memodelkan soal pemilihan berulang tanpa batas atas menjadi bentuk tertutup fungsi pembangkit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak koefisien [xⁿ](P(x)·A(x)) dengan mendistribusikan setiap suku polinom P(x) ke rumus [xⁿ⁻ᵏ]A(x).</p>
-  <h4>Poin bahasan</h4><p>Linearitas operator [xⁿ](∑ pₖxᵏ A(x)) = ∑ pₖ [xⁿ⁻ᵏ]A(x); syarat indeks batas bawah n ≥ max(k) agar rumus seragam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk P(x) = p₀ + p₁x + … + p_mxᵐ, berlaku [xⁿ](P(x)A(x)) = ∑ₖ₌₀ᵐ pₖ a_{n−k} dengan anggapan a_j = 0 bila j kurang dari 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urai P(x) menjadi suku-suku tunggal pₖxᵏ; hitung a_{n−k} memakai rumus ekspansi A(x); gabungkan secara linear; sebutkan pengecualian bila n kurang dari m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [xⁿ]((2 − x + 3x²)/(1 − 2x)²) untuk n ≥ 2: 2(n+1)2ⁿ − n·2ⁿ⁻¹ + 3(n−1)2ⁿ⁻² = (8n + 8 − 2n + 3n − 3)·2ⁿ⁻² = (9n + 5)·2ⁿ⁻². Cek n=2: (23)·1 = 23. Latihan: cari [xⁿ]((1 + x³)/(1 − x)³) untuk n ≥ 3.</p>
-  <h4>Batas Cakupan</h4><p>Cocok bila pembilang berderajat kecil; untuk polinom panjang gunakan pembagian atau komputasi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi cara cepat utama untuk soal batas atas Bab 8B dan soal cerita Bab 15. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan nilai n − k yang negatif ke dalam rumus eksplisit a_{n−k} padahal seharusnya bernilai 0.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun fungsi pembangkit gabungan antara faktor tanpa batas dan faktor batas bawah.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi $k$; penggabungan faktor $x^a$ dan $\frac{1}{1-x}$; pembacaan koefisien akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap variabel bebas $e_i \ge a_i$ menyumbangkan faktor $\frac{x^{a_i}}{1-x}$ pada fungsi pembangkit gabungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis faktor untuk tiap variabel sesuai batas bawahnya. 2) Gabungkan pangkat $x$ di pembilang dan $(1-x)$ di penyebut. 3) Gunakan $[x^{n-S}]\frac{1}{(1-x)^k}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $e_1 \ge 0, e_2 \ge 2, e_3 \ge 3$ memberi $G(x) = \frac{1}{1-x}\cdot\frac{x^2}{1-x}\cdot\frac{x^3}{1-x} = \frac{x^5}{(1-x)^3}$. <strong>Latihan:</strong> Susun fungsi pembangkit untuk $e_1 + e_2 + e_3 = n$ dengan $e_1 \ge 1, e_2 \ge 1, e_3 \ge 0$, lalu hitung untuk $n=5$. <strong>Kunci:</strong> $G(x) = \frac{x^2}{(1-x)^3}$. Untuk $n=5$, $[x^3](1-x)^{-3} = \binom{5}{2} = 10$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk batasan bawah tanpa batasan atas. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Persiapan langsung untuk Bab 8 (Batas atas).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{1-x^2}$ untuk syarat $e_2 \ge 2$, padahal yang benar adalah $\frac{x^2}{1-x}$.</p>
   </details>
   <details>
-  <summary><h3>F. Strategi memilih metode ekstraksi paling efisien</h3></summary>
-  <p><strong>Catatan:</strong> Keahlian praktis tidak hanya tahu semua metode, tetapi cepat memilih jalur terpendek untuk soal tertentu.</p>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit cepat nilai $[x^n]\frac{x^S}{(1-x)^k}$ termasuk pemeriksaan syarat batas $n \lt S$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan alur ekstraksi koefisien paling hemat berdasarkan bentuk aljabar G(x).</p>
-  <h4>Poin bahasan</h4><p>Matriks keputusan cepat: bentuk tunggal 1/(1−rx)ᵏ → binomial negatif; produk linear berbeda → pecahan parsial cover-up; ada polinom pembilang pendek → geser indeks; hanya butuh satu nilai n kecil → perkalian mod xⁿ⁺¹.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pilihan utama: (1) jika n kecil (n ≤ 6), potong derajat mod xⁿ⁺¹; (2) jika diminta rumus umum n dan penyebut terfaktor, pakai pecahan parsial; (3) jika ada faktor xᵏ di pembilang, geser indeks sebelum ekstraksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah soal meminta angka tunggal [xⁿ] untuk n kecil atau rumus umum dalam n; periksa apakah penyebut mudah difaktorkan; pilih metode paling sedikit langkah hitung dan lakukan uji n = 0, 1, 2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk mencari [x⁴] dari (1 + x + x²)/(1 − x)³, memotong derajat jauh lebih cepat daripada pecahan parsial: [x⁴] = C(6,2) + C(5,2) + C(4,2) = 15 + 10 + 6 = 31. Latihan: tentukan metode terbaik untuk lima ekspresi G(x) berbeda.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup metode titik pelana (saddle-point) analisis kompleks untuk ekstraksi asimtotik tingkat riset.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh teknik Bab 10 sebelum menyusun tabel referensi di Bab 11. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Wilf (2006), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan pecahan parsial rumit padahal soal hanya menanyakan satu angka [x³].</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Tabel fungsi pembangkit dasar</h2></summary>
-<p><strong>Catatan:</strong> Bab kesebelas menjadi buku saku referensi yang menyandingkan barisan, bentuk tertutup, rumus koefisien, serta contoh pemakaiannya.</p>
-  <details>
-  <summary><h3>A. Katalog barisan konstan, geometri, dan tanda berselang</h3></summary>
-  <p><strong>Catatan:</strong> Lima bentuk paling dasar berikut mencakup sebagian besar blok penyusun OGF.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai secara cepat pasangan barisan ↔ bentuk tertutup untuk deret geometri dan turunannya.</p>
-  <h4>Poin bahasan</h4><p>1/(1 − x) ↔ (1, 1, 1, …); 1/(1 + x) ↔ (1, −1, 1, −1, …); 1/(1 − rx) ↔ (1, r, r², …); 1/(1 − xᵈ) ↔ indikator kelipatan d; (1 − xᵐ⁺¹)/(1 − x) ↔ indikator 0 ≤ n ≤ m.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap entri memenuhi [xⁿ]G(x) = aₙ untuk seluruh bilangan bulat n ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cara membaca tabel: gunakan arah kiri-ke-kanan saat menerjemahkan soal ke aljabar, dan arah kanan-ke-kiri saat mengekstrak koefisien akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kombinasi 1/(1 − 2x) − 1/(1 + 2x) langsung terbaca sebagai barisan (0, 4, 0, 16, 0, 64, …) berkat tabel geometri dan tanda berselang. Latihan: susun dua variasi baru dari entri katalog untuk barisan (1, 0, 3, 0, 9, …).</p>
-  <h4>Batas Cakupan</h4><p>Mencakup OGF saja; tabel fungsi pembangkit eksponensial (EGF) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Merangkum hasil Bab 2 dan Bab 3 ke dalam satu referensi cepat. Rujukan: Rosen (2019), Seksi 8.4 (Tabel); Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara pangkat variabel 1/(1 − xᵈ) dan rasio konstanta 1/(1 − dx).</p>
-  </details>
-  <details>
-  <summary><h3>B. Katalog barisan binomial positif dan negatif</h3></summary>
-  <p><strong>Catatan:</strong> Dua keluarga binomial menjadi penopang utama seluruh pemodelan memilih tanpa dan dengan pengulangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan dan memanggil secara akurat tabel ekspansi (1 + x)ᵐ, (1 − x)ᵐ, dan 1/(1 − x)ᵏ.</p>
-  <h4>Poin bahasan</h4><p>Ekspansi (1 + x)ᵐ = ∑ C(m, n)xⁿ; ekspansi (1 − x)ᵐ = ∑ (−1)ⁿ C(m, n)xⁿ; ekspansi 1/(1 − x)ᵏ = ∑ C(n+k−1, n)xⁿ; ekspansi 1/(1 − rx)ᵏ = ∑ C(n+k−1, k−1)rⁿxⁿ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk k, m bilangan bulat positif: [xⁿ](1+x)ᵐ = C(m, n) dan [xⁿ](1−x)⁻ᵏ = C(n+k−1, k−1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan tanda di dalam kurung (+ atau −) dan tanda pangkat luar (positif atau negatif) cocok sebelum menyalin rumus koefisien.</p>
-  <h4>Contoh &amp; latihan</h4><p>Perbedaan mencolok: [x³](1 + x)⁵ = C(5, 3) = 10, sedangkan [x³](1 − x)⁻⁵ = C(7, 3) = 35. Latihan: bandingkan [x⁴] dari (1 − x)⁶ dan 1/(1 − x)⁶.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup koefisien multinomial umum untuk banyak variabel sekaligus.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan Bab 6B dan Bab 7C dalam format acuan siap pakai. Rujukan: Rosen (2019), Seksi 8.4 (Tabel); Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rumus C(n+k−1, k−1) pada ekspresi (1 + x)⁻ᵏ dengan melupakan faktor tanda (−1)ⁿ.</p>
-  </details>
-  <details>
-  <summary><h3>C. Katalog barisan polinomial (n, n², bilangan segitiga)</h3></summary>
-  <p><strong>Catatan:</strong> Barisan polinomial berderajat rendah memiliki bentuk tertutup pecahan rasional berpenyebut (1 − x)ᵈ⁺¹.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali dan menurunkan bentuk tertutup bagi barisan n, n(n+1)/2, n², dan C(n, k).</p>
-  <h4>Poin bahasan</h4><p>∑ nxⁿ = x/(1 − x)²; ∑ C(n+1, 2)xⁿ = 1/(1 − x)³; ∑ C(n, 2)xⁿ = x²/(1 − x)³; ∑ n²xⁿ = x(1 + x)/(1 − x)³; ∑ n³xⁿ = x(1 + 4x + x²)/(1 − x)⁴.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk sembarang polinomial P(n) berderajat d, OGF ∑ P(n)xⁿ selalu berbentuk A(x)/(1 − x)ᵈ⁺¹ dengan deg(A) ≤ d.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cari derajat d polinomial aₙ; siapkan penyebut (1 − x)ᵈ⁺¹; hitung (1 − x)ᵈ⁺¹∑ aₙxⁿ untuk pangkat 0 sampai d guna memperoleh pembilang A(x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bentuk tertutup bilangan segitiga tₙ = n(n+1)/2 dimulai dari t₀=0, t₁=1, t₂=3, t₃=6 adalah x/(1 − x)³. Latihan: temukan pembilang A(x) untuk barisan aₙ = n² + n.</p>
-  <h4>Batas Cakupan</h4><p>Bilangan Eulerian secara umum untuk derajat d ≥ 4 hanya disebut sekilas sebagai perluasan konsep.</p>
-  <h4>Keterkaitan</h4><p>Memperkaya Bab 3C–3E dan memudahkan pemecahan rekursi non-homogen berpenyebut polinomial. Rujukan: Rosen (2019), Seksi 8.4 (Tabel); Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa penyebut untuk barisan kuadrat (derajat 2) adalah (1 − x)³, bukan (1 − x)².</p>
-  </details>
-  <details>
-  <summary><h3>D. Katalog barisan rekursi klasik (Fibonacci, Lucas, Catalan sekilas)</h3></summary>
-  <p><strong>Catatan:</strong> Beberapa barisan masyhur dalam kombinatorika memiliki bentuk tertutup ikonik yang patut dikenali di luar kepala.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali bentuk tertutup Fibonacci, Lucas, dan mencicipi struktur non-rasional Catalan.</p>
-  <h4>Poin bahasan</h4><p>Fibonacci: x/(1 − x − x²); Lucas: (2 − x)/(1 − x − x²); barisan Pell: x/(1 − 2x − x²); Catalan (pengenalan): (1 − √(1 − 4x))/(2x) = ∑ Cₙxⁿ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cₙ = C(2n, n)/(n + 1) menghasilkan (1, 1, 2, 5, 14, 42, …) dan memenuhi persamaan kuadrat xC(x)² − C(x) + 1 = 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan barisan klasik ini untuk verifikasi cepat model rekursi: jika bentuk tertutup G(x) cocok dengan salah satu pola, rumus eksplisit dapat langsung diadopsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cacah cara menaiki n anak tangga dengan langkah 1 atau 2 memenuhi aₙ = aₙ₋₁ + aₙ₋₂ (a₀=1, a₁=1), memberi OGF 1/(1 − x − x²) = F(x)/x = ∑ F_{n+1}xⁿ. Latihan: periksa lima suku pertama barisan Pell dari x/(1 − 2x − x²).</p>
-  <h4>Batas Cakupan</h4><p>Pembuktian konvergensi deret akar √(1 − 4x) dan teori penuh bilangan Catalan menjadi ranah lanjut kombinatorika enumeratif.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9C (Fibonacci) ke dunia kombinatorika yang lebih luas. Rujukan: Rosen (2019), Seksi 8.4 (Tabel); Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh OGF harus berupa pecahan rasional sehingga kebingungan melihat akar kuadrat pada bilangan Catalan.</p>
-  </details>
-  <details>
-  <summary><h3>E. Katalog identitas transformasi dan aturan operasional</h3></summary>
-  <p><strong>Catatan:</strong> Ringkasan satu halaman untuk seluruh operasi manipulasi deret formal yang telah dipelajari dari Bab 1 sampai Bab 10.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memakai tabel aturan transformasi untuk mempercepat konversi antar-ekspresi deret tanpa mengulang pembuktian.</p>
-  <h4>Poin bahasan</h4><p>Pergeseran kanan xᵏA(x); pergeseran kiri (A(x) − suku awal)/xᵏ; skala A(rx); jumlah parsial A(x)/(1−x); selisih (1−x)A(x); bobot n yaitu xA'(x); saringan genap/ganjil (A(x)±A(−x))/2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tabel transformasi mengaitkan operasi pada domain barisan aₙ secara satu-satu dengan operasi aljabar pada G(x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji kecocokan setiap baris tabel terhadap barisan uji paling mudah G(x) = 1/(1 − x) agar tanda dan pergeseran selalu akurat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk menemukan OGF bagi naₙ dari G(x) = 1/(1 − 2x), terapkan xG'(x) = x·2/(1 − 2x)² = 2x/(1 − 2x)² = 2x + 8x² + 24x³ + …. Latihan: terapkan dua transformasi berurutan untuk barisan n·2ⁿ⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas transformasi Z dua arah untuk sinyal waktu diskrit.</p>
-  <h4>Keterkaitan</h4><p>Menjadi lembar rujukan penutup bagian teori sebelum Bab 12 (diagnosis kesalahan umum). Rujukan: Rosen (2019), Seksi 8.4 (Tabel); Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menukar urutan dua transformasi tak-komutatif seperti menggeser pangkat terlebih dahulu lalu menurunkan xA'(x).</p>
+  <h4>Tujuan</h4><p>Peserta mampu memastikan hasil perhitungan binomial negatif bebas dari kesalahan batas bawah atau salah $k$.</p>
+  <h4>Poin bahasan</h4><p>Cek $n \ge S$; cek dimensi $k$ (banyak jenis objek); hitung ulang kombinasi $\binom{m+k-1}{k-1}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $\frac{x^S}{(1-x)^k}$, nilai koefisien selalu $0$ jika $n \lt S$, bernilai $1$ jika $n = S$, dan bernilai $k$ jika $n = S + 1$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan $n \ge S$. 2) Uji kasus batas $n=S$ dan $n=S+1$. 3) Hitung $\binom{n-S+k-1}{k-1}$ menggunakan perkalian faktorial yang disederhanakan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $\frac{x^4}{(1-x)^3}$: $[x^3]=0$, $[x^4]=1$, $[x^5]=3$, $[x^6]=\binom{4}{2}=6$. <strong>Latihan:</strong> Tentukan $[x^2]$ dan $[x^6]$ dari $G(x) = \frac{x^3}{(1-x)^4}$. <strong>Kunci:</strong> $[x^2] = 0$ (karena $2 \lt 3$). $[x^6] = [x^3](1-x)^{-4} = \binom{3+4-1}{3} = \binom{6}{3} = 20$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus bentuk $\frac{x^S}{(1-x)^k}$ tunggal. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan masuk ke Bab 8 (Fungsi pembangkit dengan pembatasan).</p>
+  <h4>Kesalahan umum</h4><p>Tetap memasukkan $n - S = -1$ ke rumus kombinasi alih-alih langsung menyimpulkan $0$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum fungsi pembangkit</h2></summary>
-<p><strong>Catatan:</strong> Bab kedua belas mengulas jebakan yang paling kerap muncul saat memodelkan, memanipulasi, dan mengekstrak koefisien fungsi pembangkit.</p>
+<summary><h2>Bab 8: Fungsi Pembangkit dengan Pembatasan</h2></summary>
+<p><strong>Catatan:</strong> Membahas pemodelan pemilihan objek dengan batas atas menggunakan identitas $\frac{1 - x^{m+1}}{1 - x}$ dan pengurangan inklusi-eksklusi otomatis.</p>
   <details>
-  <summary><h3>A. Kesalahan pergeseran indeks nol dan satu</h3></summary>
-  <p><strong>Catatan:</strong> Selisih satu posisi antara indeks mulai 0 dan indeks mulai 1 adalah sumber bug klasik pada OGF.</p>
+  <summary><h3>A. Batas atas tiap jenis</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah faktor deret geometri berhingga $1 + x + \dots + x^m$ menjadi bentuk tertutup rasional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendeteksi dan memperbaiki kesalahan off-by-one pada perumusan barisan, kondisi awal, dan pembacaan koefisien.</p>
-  <h4>Poin bahasan</h4><p>Konvensi OGF selalu berjangkar di x⁰; perbedaan 1/(1−x)² (mulai 1) dengan x/(1−x)² (mulai 0); perbedaan kasus a₀ = 0 dengan a₀ = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek selalu [x⁰]G(x) = a₀ dan [x¹]G(x) = a₁ sebelum menyimpulkan hasil umum [xⁿ]G(x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis eksplisit nilai untuk n = 0, 1, 2 dari masalah asli; bandingkan dengan tiga suku pertama dari ekspansi G(x); jika semua nilai bergeser satu langkah, kalikan atau bagi x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Siswa mengklaim OGF untuk (0, 1, 2, 3, …) adalah 1/(1 − x)². Cek n = 0 memberi 1 ≠ 0, tanda pergeseran satu langkah. Perbaikan: x/(1 − x)². Latihan: temukan dan perbaiki kesalahan indeks pada tiga contoh solusi rekursi.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan kekeliruan pemodelan diskrit, bukan kesalahan pembulatan numerik.</p>
-  <h4>Keterkaitan</h4><p>Mengumpulkan peringatan penting yang tersebar dari Bab 1 sampai Bab 10. Rujukan: Wilf (2006), Bab 1–2; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan setiap rumus barisan otomatis dimulai dari n = 1 sebagaimana notasi suku pertama di SMA.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun faktor $\frac{1 - x^{m+1}}{1-x}$ bagi setiap jenis objek berbatas maksimum $m$.</p>
+  <h4>Poin bahasan</h4><p>Identitas deret geometri berhingga; penggabungan faktor berbatas dengan $\frac{1}{(1-x)^k}$; ekspansi pembilang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pilihan antara $0$ sampai $m$ objek identik memiliki fungsi pembangkit $1 + x + x^2 + \dots + x^m = \frac{1 - x^{m+1}}{1 - x}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Untuk tiap jenis dengan batas $0 \le e_i \le m_i$, tulis $\frac{1 - x^{m_i+1}}{1-x}$. 2) Kalikan seluruh faktor: $G(x) = \frac{\prod (1 - x^{m_i+1})}{(1-x)^k}$. 3) Ekspansi pembilang menjadi polinom, lalu baca $[x^n]$ memakai linearitas.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tiga variabel dengan $0 \le e_i \le 3$ menghasilkan $G(x) = \left(\frac{1-x^4}{1-x}\right)^3 = (1 - 3x^4 + 3x^8 - x^{12})\frac{1}{(1-x)^3}$. <strong>Latihan:</strong> Hitung $[x^5]$ pada contoh $G(x) = \left(\frac{1-x^4}{1-x}\right)^3$ di atas. <strong>Kunci:</strong> $[x^5] = [x^5](1-x)^{-3} - 3[x^1](1-x)^{-3} = \binom{7}{2} - 3\binom{3}{2} = 21 - 9 = 12$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk kombinasi batas atas berhingga; kasus dengan pembatasan berpola kelipatan diulas pada Bab 18. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Pengembangan langsung dari Bab 7 ke kasus berbatas nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menulis eksponen pembilang sebagai $m$ alih-alih $m+1$ (misal $1-x^3$ untuk $0 \le e_i \le 3$).</p>
   </details>
   <details>
-  <summary><h3>B. Tersilap antara urutan (permutasi) dan tidak berurutan (kombinasi)</h3></summary>
-  <p><strong>Catatan:</strong> OGF tidak membedakan urutan objek yang dipilih; memakai OGF langsung untuk soal susunan huruf akan gagal.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Studi kasus lengkap menggabungkan batas bawah dan batas atas sekaligus pada 3 jenis objek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan secara tepat masalah kombinatorial yang cocok memakai OGF versus masalah permutasi berurutan.</p>
-  <h4>Poin bahasan</h4><p>Uji urutan: apakah 'AB' dan 'BA' dianggap sama atau berbeda; contoh mengapa (1+x)ⁿ menghitung kombinasi bukan permutasi; pengenalan sekilas peran EGF (xⁿ/n!) untuk permutasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>OGF G(x) = ∑ aₙxⁿ menghitung konfigurasi tak berurutan/kombinasi; EGF E(x) = ∑ aₙxⁿ/n! menghitung konfigurasi berlabel/berurutan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ajukan satu uji kalimat: 'Jika dua objek berbeda ditukar posisinya, apakah hasilnya dihitung sebagai cara baru?' Jika YA, hentikan pemakaian OGF naif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mencari banyak kata sepanjang 3 dari huruf A, B (boleh ulang) dengan (1/(1−x))² memberi [x³] = 4 (jumlah A dan B: 0A3B, 1A2B, 2A1B, 3A0B), padahal kata berurutan berjumlah 2³ = 8. Latihan: klasifikasikan enam soal cerita ke OGF atau bukan OGF.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan mendalam mengenai fungsi pembangkit eksponensial (EGF) berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan batasan domain yang sangat penting sebelum masuk ke latihan soal cerita Bab 13–15. Rujukan: Wilf (2006), Bab 1–2; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Memakai OGF (1 + x)ⁿ untuk menghitung banyak susunan antrean n orang berbeda.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyelesaikan masalah $e_1 + e_2 + e_3 = n$ dengan interval $[a_i, b_i]$ berbeda.</p>
+  <h4>Poin bahasan</h4><p>Substitusi $y_i = e_i - a_i$ agar batas bawah menjadi nol; faktor panjang $m_i = b_i - a_i$; pembacaan $[x^n]$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel $a_i \le e_i \le b_i$ memiliki faktor $x^{a_i} + \dots + x^{b_i} = x^{a_i}\frac{1 - x^{b_i - a_i + 1}}{1 - x}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ubah setiap batas $[a_i, b_i]$ menjadi $x^{a_i}\frac{1-x^{b_i-a_i+1}}{1-x}$. 2) Gabungkan seluruh $x^{a_i}$ di pembilang sebagai $x^S$. 3) Ekspansi faktor $(1-x^{m_i+1})$ lalu terapkan rumus binomial negatif pada sisa $n - S$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $e_1 + e_2 + e_3 = 8$ dengan $1 \le e_i \le 4$: $S=3$, panjang $m_i=3$, maka $[x^8]x^3\left(\frac{1-x^4}{1-x}\right)^3 = [x^5]\frac{1-3x^4+\dots}{(1-x)^3} = 21 - 9 = 12$. <strong>Latihan:</strong> Hitung banyak solusi bulat dari $e_1 + e_2 + e_3 = 7$ dengan $0 \le e_1 \le 2$, $0 \le e_2 \le 3$, dan $e_3 \ge 0$. <strong>Kunci:</strong> $G(x) = \frac{(1-x^3)(1-x^4)}{(1-x)^3} = \frac{1 - x^3 - x^4 + x^7}{(1-x)^3}$. Maka $[x^7] = \binom{9}{2} - \binom{6}{2} - \binom{5}{2} + \binom{2}{2} = 36 - 15 - 10 + 1 = 12$.</p>
+  <h4>Batas Cakupan</h4><p>Kasus dengan hingga 3–4 faktor berbatas agar ekspansi pembilang tetap ringkas. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 7B dan Bab 8A sebelum Bab 8C (Pemeriksaan).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $b_i + 1$ alih-alih $b_i - a_i + 1$ saat $a_i \gt 0$.</p>
   </details>
   <details>
-  <summary><h3>C. Kesalahan tanda aljabar dan normalisasi penyebut</h3></summary>
-  <p><strong>Catatan:</strong> Tanda minus yang tertukar atau penyebut yang tidak dinormalkan ke 1 menghasilkan pertumbuhan yang salah arah.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi jawaban batas atas melalui sifat simetri komplemen atau pencacahan manual kasus kecil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah kekeliruan saat memfaktorkan 1/(a − bx), menyubstitusi −x, dan melakukan pecahan parsial.</p>
-  <h4>Poin bahasan</h4><p>Jebakan membaca rasio langsung dari 1/(2 − 6x); tanda negatif pada ekspansi (1 + x)⁻ᵏ; tanda pada hasil penutupan pecahan parsial.</p>
-  <h4>Definisi &amp; notasi</h4><p>1/(a − bx) = (1/a)/(1 − (b/a)x) = ∑ₙ₌₀^∞ (bⁿ/aⁿ⁺¹)xⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu ubah suku konstan penyebut menjadi tepat +1 sebelum menerapkan rumus geometri atau binomial negatif; uji nilai koefisien n = 0 dan n = 1 terhadap ekspresi awal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari 1/(2 − 6x), kesalahan umum menulis 6ⁿ. Yang benar: faktor keluar 2 → (1/2)/(1 − 3x) = ∑ (1/2)·3ⁿxⁿ. Cek n = 0 memberi 1/2, bukan 1. Latihan: perbaiki kesalahan tanda dan normalisasi pada empat pecahan rasional.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemrosesan kesalahan perangkat lunak kalkulus simbolik.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan disiplin aljabar dari Bab 3B, Bab 7D, dan Bab 10A. Rujukan: Wilf (2006), Bab 1–2; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada pembagi x = −1/r saat menghitung konstanta metode penutupan.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memeriksa bahwa $[x^n]G(x)$ simetris terhadap titik tengah pada faktor berbatas identik.</p>
+  <h4>Poin bahasan</h4><p>Simetri palindrom $c_n = c_{M-n}$ (dengan $M = \sum m_i$); uji $[x^M] = 1$; uji $[x^n] = 0$ untuk $n \gt M$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $G(x) = \prod_{i=1}^{k}(1 + x + \dots + x^{m_i})$ dan $M = \sum m_i$, maka koefisiennya bersifat palindrom: $[x^n]G(x) = [x^{M-n}]G(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung jumlah maksimum $M = \sum m_i$. 2) Cek apakah $[x^n]$ berada dalam $[0, M]$. 3) Bandingkan $[x^n]$ dengan $[x^{M-n}]$ yang sering kali lebih pendek perhitungannya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $0 \le e_i \le 3$ ($k=3$), $M = 9$. Nilai $[x^5] = 12$ harus sama dengan $[x^4] = \binom{6}{2} - 3\binom{2}{2} = 15 - 3 = 12$. <strong>Latihan:</strong> Gunakan simetri untuk menghitung $[x^7]$ pada $G(x) = (1 + x + x^2 + x^3)^3$. <strong>Kunci:</strong> $M=9$, maka $[x^7] = [x^{9-7}] = [x^2] = \binom{2+3-1}{2} = \binom{4}{2} = 6$.</p>
+  <h4>Batas Cakupan</h4><p>Sifat simetri palindrom hanya berlaku bila semua faktor berbentuk rentang penuh berurutan tanpa celah atau faktor tak hingga. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Alat validasi cepat sebelum Bab 8D.</p>
+  <h4>Kesalahan umum</h4><p>Memakai simetri pada soal yang salah satu variabelnya tidak memiliki batas atas.</p>
   </details>
   <details>
-  <summary><h3>D. Kesalahan batas atas dan pengurangan suku kosong</h3></summary>
-  <p><strong>Catatan:</strong> Melupakan opsi nol pada faktor objek atau salah batas (1 − xᵐ) menggugurkan tepat satu kasus ekstrem.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis hubungan erat antara metode pembilang $(1-x^{m+1})$ dan prinsip inklusi-eksklusi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa kelengkapan suku awal dan batas maksimum setiap faktor pemodelan.</p>
-  <h4>Poin bahasan</h4><p>Kasus 'boleh tidak dipilih' (wajib ada suku 1); kasus 'minimal 1' (suku mulai dari x); batas 'paling banyak u' (pangkat terakhir xᵘ sehingga pembilang 1 − xᵘ⁺¹).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rentang 0 ≤ e ≤ u memiliki (u + 1) suku dengan bentuk tertutup (1 − xᵘ⁺¹)/(1 − x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung jumlah opsi tiap faktor melalui substitusi Fᵢ(1): harus tepat sama dengan uᵢ − lᵢ + 1; periksa apakah suku terendah xˡᵢ dan tertinggi xᵘᵢ cocok dengan kalimat soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk 'maksimal 3 koin', banyak opsi = 4 (0, 1, 2, 3), sehingga F(x) = (1 − x⁴)/(1 − x) dengan F(1) = 4. Menulis (1 − x³)/(1 − x) hanya memberi F(1) = 3 opsi. Latihan: audit empat faktor pemodelan soal cerita yang keliru.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada batasan diskrit berhingga dan tak hingga sederhana.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat Bab 6A dan Bab 8B–8C. Rujukan: Wilf (2006), Bab 1–2; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Membaca frasa 'kurang dari 5' sebagai batas 5 (padahal seharusnya maksimal 4, yakni pembilang 1 − x⁵).</p>
+  <h4>Tujuan</h4><p>Peserta mampu menjelaskan secara intuitif arti setiap tanda tambah dan kurang pada ekspansi pembilang.</p>
+  <h4>Poin bahasan</h4><p>Suku $+1$ (tanpa batas); suku $-x^{m_i+1}$ (kurangi pelanggaran 1 batas); suku $+x^{m_i+m_j+2}$ (kembalikan irisan 2 pelanggaran).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap suku $-x^{m_i+1}$ mengurangkan solusi yang melanggar batas atas $e_i \ge m_i + 1$, sedangkan suku $+x^{m_i+m_j+2}$ mengembalikan solusi yang terkurang dua kali.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ekspansi pembilang $\prod(1-x^{m_i+1})$ dan urutkan pangkatnya. 2) Buang suku yang pangkatnya melebihi $n$. 3) Terapkan $[x^{n-p}](1-x)^{-k}$ pada tiap suku yang tersisa.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $[x^7]\frac{1 - x^3 - x^4 + x^7}{(1-x)^3}$, suku $+x^7$ mengembalikan kasus tunggal $e_1 = 3, e_2 = 4, e_3 = 0$ yang terkurang dua kali. <strong>Latihan:</strong> Pada $e_1+e_2+e_3=5$ dengan $0 \le e_1, e_2 \le 2$ dan $e_3 \ge 0$, suku mana saja dari $(1-x^3)^2$ yang perlu dihitung? <strong>Kunci:</strong> $(1-x^3)^2 = 1 - 2x^3 + x^6$. Karena $6 \gt 5$, hanya $1 - 2x^3$ yang relevan: $[x^5] = \binom{7}{2} - 2\binom{4}{2} = 21 - 12 = 9$.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan keterkaitan konseptual saja; pembahasan formal inklusi-eksklusi berada di rumpun sebelumnya. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis pembatasan dan menyiapkan pemodelan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memasukkan suku dengan eksponen $p \gt n$ ke rumus kombinasi sehingga muncul nilai negatif.</p>
   </details>
   <details>
-  <summary><h3>E. Protokol verifikasi mandiri tiga lapis sebelum mengunci jawaban</h3></summary>
-  <p><strong>Catatan:</strong> Satu pemeriksaan sederhana selama 30 detik dapat menangkap hampir seluruh kekeliruan pemodelan maupun hitungan.</p>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit koefisien pada ekspansi bertanda untuk memastikan tidak ada tanda plus/minus atau faktor pengali yang tertukar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan daftar periksa tiga lapis (uji n kecil, uji batas n = 0, uji kewajaran total) pada setiap solusi OGF.</p>
-  <h4>Poin bahasan</h4><p>Lapis 1: cocokkan a₀, a₁, a₂ manual dengan ekspansi G(x). Lapis 2: uji apakah rumus eksplisit benar saat dimasukkan n = 0, 1, 2. Lapis 3: pastikan koefisien berupa bilangan bulat non-negatif untuk soal cacah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jawaban sah harus memenuhi: aₙ ∈ ℤ≥₀ (untuk cacah) dan cocok pada minimal tiga titik uji awal independen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jalankan berurutan: (1) hitung manual 3 kasus kecil dari cerita, (2) bandingkan dengan koefisien bentuk tertutup, (3) pastikan tidak ada pecahan tersisa atau angka negatif pada rumus akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika rumus menghasilkan a₁ = 2,5 atau a₂ = −3 untuk pertanyaan banyak cara memilih apel, pasti terjadi kesalahan aljabar pecahan parsial atau normalisasi. Latihan: terapkan protokol tiga lapis pada dua soal gabungan rekursi dan pemodelan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pembuktian formal dengan induksi matematika menyeluruh (cakupan cabang Logika/Pembuktian).</p>
-  <h4>Keterkaitan</h4><p>Menutup bagian konsep &amp; diagnosis sebelum masuk ke blok latihan intensif Bab 13–15. Rujukan: Wilf (2006), Bab 1–2; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti langsung setelah mendapat rumus panjang tanpa menguji satu pun nilai n kecil.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Latihan menyusun deret</h2></summary>
-<p><strong>Catatan:</strong> Bab ketiga belas melatih kefasihan menerjemahkan barisan bilangan, aturan verbal, dan kendala langsung menjadi bentuk tertutup OGF.</p>
-  <details>
-  <summary><h3>A. Menyusun OGF dari pola barisan angka eksplisit</h3></summary>
-  <p><strong>Catatan:</strong> Latihan membaca pola berulang, lompatan tetap, dan selisih antar-suku dari sederetan angka pertama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali aturan barisan dari lima hingga tujuh suku awal lalu menuliskan bentuk tertutup OGF-nya.</p>
-  <h4>Poin bahasan</h4><p>Dekomposisi barisan periodik; penjumlahan pola geometri dan aritmetika; pengecekan ulang tiga suku berikutnya dari hasil pecahan rasional.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap barisan periodik dengan periode p: (c₀, c₁, …, c_{p−1}, c₀, …) memiliki OGF (c₀ + c₁x + … + c_{p−1}x^{p−1})/(1 − xᵖ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek apakah barisan periodik, aritmetika, geometri, atau gabungan; bentuk ekspresi pecahan; ekspansi ulang minimal 6 suku untuk memastikan tidak ada penyimpangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan periodik (1, 0, 2, 1, 0, 2, …) memiliki periode 3, sehingga G(x) = (1 + 2x²)/(1 − x³). Latihan: susun bentuk tertutup untuk (a) (0, 3, 0, 3, …), (b) (1, 4, 9, 16, …), dan (c) (2, 5, 11, 23, …).</p>
-  <h4>Batas Cakupan</h4><p>Diasumsikan pola sederhana yang terdefinisi jelas; menghindari teka-teki barisan ambigu tanpa konteks.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 2, Bab 3, dan tabel katalog Bab 11. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan penyebut (1 − x³) tetapi lupa menyertakan semua suku dalam satu siklus penuh di pembilang.</p>
-  </details>
-  <details>
-  <summary><h3>B. Latihan menyusun deret dari kendala rentang tunggal dan ganda</h3></summary>
-  <p><strong>Catatan:</strong> Latihan bertahap mengubah syarat kalimat matematika menjadi faktor xˡ(1 − xᵘ⁻ˡ⁺¹)/(1 − x).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan berbagai deskripsi batas bawah, batas atas, dan eksklusi titik menjadi faktor OGF yang tepat.</p>
-  <h4>Poin bahasan</h4><p>Variasi kalimat: 'paling sedikit', 'lebih dari', 'tidak lebih dari', 'kurang dari', 'kecuali nilai 2', 'hanya bernilai 1, 3, atau 5'.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas tegas: 'lebih dari m' berarti mulai m + 1; 'kurang dari u' berarti berakhir di u − 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daftarkan terlebih dahulu himpunan bilangan bulat sah untuk tiap variabel sebagai kontrol visual; baru tuliskan faktor polinom atau pecahan tertutupnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Syarat 'lebih dari 1 dan kurang dari 5' memberi himpunan {2, 3, 4}, sehingga faktornya x² + x³ + x⁴ = x²(1 − x³)/(1 − x). Latihan: susun faktor OGF untuk lima deskripsi syarat kalimat berbeda termasuk satu kasus 'selain kelipatan 3'.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada himpunan nilai bulat non-negatif.</p>
-  <h4>Keterkaitan</h4><p>Melatih kepekaan bahasa soal yang dipersiapkan di Bab 8 dan Bab 12D. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan makna 'kurang dari 5' dengan 'paling banyak 5'.</p>
-  </details>
-  <details>
-  <summary><h3>C. Latihan menyusun OGF untuk barisan bernilai bolak-balik dan tersisip nol</h3></summary>
-  <p><strong>Catatan:</strong> Barisan dengan selingan angka nol atau pergantian tanda menguji keluwesan substitusi variabel −x dan xᵈ.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membentuk fungsi pembangkit bagi barisan berpola jarang (sparse) dan bertanda negatif berkala.</p>
-  <h4>Poin bahasan</h4><p>Kombinasi substitusi x → −x, x → xᵈ, serta pergeseran xʳ; penyederhanaan tanda pada pembilang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk barisan (a₀, 0, −a₀, 0, a₀, 0, …): G(x) = a₀/(1 + x²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan jarak antar suku tak-nol d, posisi mulai r, dan rasio bertanda (−c); tulis bentuk tertutup (a₀ xʳ)/(1 − (−c)xᵈ) lalu verifikasi suku-sukunya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan (0, 2, 0, −6, 0, 18, 0, −54, …) memiliki r = 1, d = 2, suku awal 2, rasio −3, sehingga G(x) = 2x/(1 + 3x²). Latihan: susun OGF untuk (3, 0, 0, −3, 0, 0, 3, …).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup barisan yang melompat dengan jarak tidak seragam seperti indeks bilangan prima.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat penguasaan Bab 2C–2D dan Bab 3B. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Salah meletakkan tanda minus di luar kurung sehingga semua suku bernilai negatif, bukannya berselang-seling.</p>
-  </details>
-  <details>
-  <summary><h3>D. Latihan membangun OGF dari rekursi dengan syarat awal bervariasi</h3></summary>
-  <p><strong>Catatan:</strong> Mengganti kondisi awal a₀, a₁ mengubah pembilang G(x) meskipun penyebutnya tetap sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membiasakan siswa menuliskan bentuk tertutup G(x) dengan cepat dari relasi rekursi linear orde 1 hingga 3.</p>
-  <h4>Poin bahasan</h4><p>Pengaruh nilai awal terhadap pembilang P(x); pola tetap penyebut Q(x); verifikasi koefisien sampai n = 4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada aₙ = c₁aₙ₋₁ + c₂aₙ₋₂ (n ≥ 2), pembilang selalu P(x) = a₀ + (a₁ − c₁a₀)x dan penyebut Q(x) = 1 − c₁x − c₂x².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung koefisien P(x) satu per satu; tulis G(x) = P(x)/Q(x); lakukan dua langkah pembagian panjang formal guna mencocokkan a₂ dan a₃.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk aₙ = 2aₙ₋₁ + 3aₙ₋₂ dengan a₀ = 1, a₁ = 5: Q(x) = 1 − 2x − 3x² dan P(x) = 1 + (5−2)x = 1 + 3x. Cek a₂ = 2(5)+3(1) = 13. Latihan: susun G(x) untuk tiga variasi kondisi awal berbeda pada rekursi yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Ekstraksi rumus eksplisit belum dituntut pada subbab ini karena fokusnya adalah ketepatan menyusun bentuk tertutup.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat langkah 1–3 dari resep Bab 9A. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Menukar tanda koefisien c₁ dan c₂ saat memindahkan ruas menuju G(x).</p>
-  </details>
-  <details>
-  <summary><h3>E. Latihan penggabungan dua barisan berbeda secara linear dan parsial</h3></summary>
-  <p><strong>Catatan:</strong> Beberapa soal membentuk barisan gabungan (piecewise) di mana rumus berubah mulai indeks tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun satu bentuk tertutup tunggal untuk barisan yang memiliki pengecualian di beberapa suku awal.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan antara bagian reguler dan suku koreksi awal; penambahan polinom koreksi ∑ (aᵢ_aktual − aᵢ_pola)xⁱ.</p>
-  <h4>Definisi &amp; notasi</h4><p>G(x) = G_pola(x) + ∑ᵢ₌₀ᵐ (aᵢ − bᵢ)xⁱ dengan bᵢ adalah koefisien pola reguler.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi pola yang berlaku untuk n besar; tulis G_pola(x); bandingkan suku-suku awal dengan barisan asli; tambahkan selisih sebagai polinom koreksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan (5, 3, 4, 8, 16, 32, …) mengikuti pola 2ⁿ mulai n = 2 (yang seharusnya 1, 2, 4, 8, …). Koreksinya (5−1) + (3−2)x = 4 + x. Jadi G(x) = 1/(1 − 2x) + 4 + x. Latihan: tulis OGF satu pecahan untuk (0, 0, 1, 3, 9, 27, …).</p>
-  <h4>Batas Cakupan</h4><p>Pengecualian terbatas pada berhingga banyak suku awal.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4A–4B dalam konteks soal gabungan. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan seluruh nilai aᵢ bukannya selisih (aᵢ − bᵢ) sehingga suku awal terhitung berlebih.</p>
-  </details>
-  <details>
-  <summary><h3>F. Kunci jawaban ringkas dan uji silang mandiri Bab 13</h3></summary>
-  <p><strong>Catatan:</strong> Umpan balik bertahap membantu pembaca mengenali pola kesalahan paling awal sebelum beranjak ke perkalian deret.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyajikan panduan pemeriksaan mandiri untuk seluruh paket latihan Bab 13A–13E.</p>
-  <h4>Poin bahasan</h4><p>Contoh solusi singkat langkah kunci; trik substitusi kecil untuk cek kebenaran bentuk tertutup; rubrik nilai kesiapan menuju Bab 14.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria tuntas Bab 13: tepat menyusun minimal 4 dari 5 tipe barisan dan bebas kesalahan off-by-one pada [x⁰] sampai [x³].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap latihan, hitung 4 suku pertama hasil ekspansi pecahan sendiri lalu bandingkan langsung dengan barisan target soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji mandiri cepat: jika G(x) = (1 + 3x)/(1 − 2x − 3x²) menghasilkan 1 + 5x + 13x² + 41x³ + …, cek 2(13)+3(5)=41 benar. Latihan: evaluasi ulang dua jawaban tersulit dari Bab 13A–13E.</p>
-  <h4>Batas Cakupan</h4><p>Bukan ujian formal bersertifikasi, melainkan kalibrasi kesiapan internal buku.</p>
-  <h4>Keterkaitan</h4><p>Menjadi gerbang menuju latihan perkalian dan konvolusi di Bab 14. Rujukan: Brualdi (2010), Bab 7; Rosen (2019), Seksi 8.4.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mencocokkan bentuk akhir dengan kunci tanpa melakukan ekspansi uji balik.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memeriksa ulang hasil $[x^n]\frac{P(x)}{(1-x)^k}$ secara akurat untuk kasus berbatas.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi koefisien pembilang $P(x)$; cek semua tanda berganti; cek ulang tiap binomial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $P(x) = \sum c_p x^p$, maka $[x^n]\frac{P(x)}{(1-x)^k} = \sum_{p \le n} c_p \binom{n - p + k - 1}{k - 1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan $P(x)$ diekspansi benar (uji $P(1) = 0$ bila ada faktor $1-x^d$). 2) Tandai $p \le n$. 3) Hitung dan jumlahkan tiap suku $c_p \binom{n-p+k-1}{k-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $e_1+e_2+e_3=6$ dengan $0 \le e_i \le 3$, $P(x) = 1-3x^4+3x^8-x^{12}$; $[x^6] = \binom{8}{2} - 3\binom{4}{2} = 28 - 18 = 10$. <strong>Latihan:</strong> Temukan kesalahan pada hitungan $[x^6]\frac{1 - 2x^3 + x^6}{(1-x)^3} = \binom{8}{2} - 2\binom{5}{2} = 28 - 20 = 8$. <strong>Kunci:</strong> Suku $+x^6$ memiliki $p = 6 \le 6$ sehingga wajib dihitung: $+1 \cdot \binom{6-6+3-1}{2} = +\binom{2}{2} = 1$. Hasil benar adalah $28 - 20 + 1 = 9$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk $P(x)$ polinom berhingga; deret pembilang tak hingga bukan cakupan bab ini. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan mengantar pembaca ke Bab 9 (Fungsi pembangkit untuk rekursi).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan suku $p = n$ karena mengira hanya $p \lt n$ yang berkontribusi.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan perkalian deret</h2></summary>
-<p><strong>Catatan:</strong> Bab keempat belas mengasah kecepatan dan ketelitian dalam mengalikan polinom, menghitung konvolusi, serta memotong derajat modulo xᴺ⁺¹.</p>
+<summary><h2>Bab 9: Fungsi Pembangkit untuk Rekursi</h2></summary>
+<p><strong>Catatan:</strong> Mengubah relasi rekurensi linear berkoefisien tetap beserta kondisi awalnya menjadi persamaan aljabar dalam $A(x)$.</p>
   <details>
-  <summary><h3>A. Latihan perkalian polinom dua dan tiga faktor</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan faktor-faktor pendek secara bertahap dan memeriksa jumlah koefisien mencegah kekeliruan diagonal.</p>
+  <summary><h3>A. Mengubah rekursi menjadi persamaan deret</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan aturan baku mengonversi $a_n, a_{n-1}, a_{n-2}$ menjadi ekspresi $A(x)$ dan kondisi awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Meningkatkan akurasi hitung manual saat mengekspansi produk dua atau tiga polinom berderajat rendah.</p>
-  <h4>Poin bahasan</h4><p>Skema pengelompokan pangkat; uji nilai x = 1 pada setiap langkah antara; pemanfaatan faktor yang sama (a+b)² atau (1−x)(1+x).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kontrol: (P·Q·R)(1) = P(1)·Q(1)·R(1) dan derajat total = deg(P) + deg(Q) + deg(R).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kalikan dua faktor paling pendek terlebih dahulu; lakukan uji x = 1; baru kalikan hasil dengan faktor ketiga; ulangi uji x = 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kalikan (1 + x)(1 + x²)(1 + x + x²): tahap satu (1 + x)(1 + x²) = 1 + x + x² + x³ (uji 2·2=4); tahap dua dikali (1+x+x²) = 1 + 2x + 3x² + 3x³ + 2x⁴ + x⁵ (uji 4·3=12, jumlah koefisien 1+2+3+3+2+1=12). Latihan: ekspansi penuh (1 + x + 2x²)(1 − x + x²)(1 + x³).</p>
-  <h4>Batas Cakupan</h4><p>Maksimum derajat hasil sekitar 8–10 agar tetap masuk akal dikerjakan tanpa komputer.</p>
-  <h4>Keterkaitan</h4><p>Melatih secara langsung prosedur Bab 5B–5C. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan suku silang pangkat tengah saat mengalikan langsung tiga faktor dalam satu baris.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengalikan relasi rekurensi dengan $x^n$ dan menjumlahkannya untuk memperoleh persamaan tertutup $A(x)$.</p>
+  <h4>Poin bahasan</h4><p>Identitas $\sum_{n=1}^{\infty} a_{n-1} x^n = x A(x)$; identitas $\sum_{n=2}^{\infty} a_{n-2} x^n = x^2 A(x)$; penanganan kondisi awal $a_0, a_1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A(x) = \sum_{n=0}^{\infty} a_n x^n$, berlaku $\sum_{n=1}^{\infty} a_n x^n = A(x) - a_0$ dan $\sum_{n=2}^{\infty} a_n x^n = A(x) - a_0 - a_1 x$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan indeks mulai $m$ tempat rekursi berlaku ($n \ge m$). 2) Kalikan kedua ruas dengan $x^n$ dan jumlahkan dari $n=m$ hingga $\infty$. 3) Nyatakan tiap jumlah dalam $A(x)$ dan kondisi awal. 4) Pecahkan secara aljabar untuk $A(x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $a_n = 2a_{n-1} + 1$ ($n \ge 1, a_0 = 0$): $A(x) - 0 = 2xA(x) + \frac{x}{1-x}$, maka $A(x) = \frac{x}{(1-x)(1-2x)}$. <strong>Latihan:</strong> Ubah rekursi $a_n = 3a_{n-1}$ ($n \ge 1, a_0 = 2$) menjadi bentuk tertutup $A(x)$. <strong>Kunci:</strong> $A(x) - 2 = 3xA(x) \Rightarrow (1-3x)A(x) = 2 \Rightarrow A(x) = \frac{2}{1-3x}$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada relasi rekurensi linear berkoefisien tetap orde 1–2; kasus akar kompleks/orde lanjut dibahas di luar buku ini. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 14–15 (Solusi rekursi) dengan metode fungsi pembangkit (Wilf Bab 1).</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan $a_0$ (dan $a_1 x$ untuk orde 2) dari $\sum_{n=m}^{\infty} a_n x^n$.</p>
   </details>
   <details>
-  <summary><h3>B. Latihan mengekstrak satu koefisien [xⁿ] dengan pemotongan derajat</h3></summary>
-  <p><strong>Catatan:</strong> Tidak perlu mengekspansi keseluruhan polinom jika soal hanya meminta satu koefisien tertentu.</p>
+  <summary><h3>B. Contoh sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan rekursi Fibonacci dan rekursi non-homogen orde satu hingga diperoleh rumus eksplisit $a_n$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan pemangkasan modulo xⁿ⁺¹ secara disiplin untuk mempercepat ekstraksi satu koefisien.</p>
-  <h4>Poin bahasan</h4><p>Pembuangan suku di atas n sebelum perkalian; pasangan indeks yang langsung berjumlah n tanpa menghitung pangkat lain.</p>
-  <h4>Definisi &amp; notasi</h4><p>[xⁿ](A(x)B(x)) = ∑ₖ₌₀ⁿ aₖb_{n−k} dengan mengabaikan semua suku berpangkat melebihi n.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan n; coret semua suku lebih besar dari xⁿ pada setiap faktor; pasangkan hanya suku-suku pangkat k dan n − k; jumlahkan hasil kalinya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cari [x⁵]((1 + 2x + x³ + 4x⁶)(1 + x² + 3x⁴ + 5x⁵)). Buang 4x⁶. Pasangan berjumlah 5: (1·5x⁵) + (2x·3x⁴) + (x³·x²) = 5 + 6 + 1 = 12. Latihan: hitung [x⁶] dari (1 + x + x³)³.</p>
-  <h4>Batas Cakupan</h4><p>Hanya sah bila seluruh eksponen bernilai non-negatif.</p>
-  <h4>Keterkaitan</h4><p>Menjadi penerapan nyata teknik Bab 5E untuk soal ujian berbatas waktu. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung seluruh koefisien dari x⁰ sampai x¹⁰ padahal yang ditanyakan hanya [x⁴].</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun $A(x)$, memecah menjadi pecahan parsial, dan membaca rumus eksplisit $a_n$.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi pecahan parsial; fungsi pembangkit Fibonacci $F(x) = \frac{x}{1-x-x^2}$; verifikasi suku awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk barisan Fibonacci $F_0 = 0, F_1 = 1, F_n = F_{n-1} + F_{n-2}$ ($n \ge 2$), diperoleh $F(x) - 0 - x = x(F(x) - 0) + x^2 F(x)$, sehingga $F(x) = \frac{x}{1 - x - x^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Susun $A(x)$ dari rekursi dan kondisi awal. 2) Faktorkan penyebut menjadi $(1-r_1 x)(1-r_2 x)$. 3) Cari konstanta $c_1, c_2$ lewat pecahan parsial. 4) Baca $a_n = c_1 r_1^n + c_2 r_2^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dari $A(x) = \frac{x}{(1-x)(1-2x)} = \frac{1}{1-2x} - \frac{1}{1-x}$, langsung diperoleh $a_n = 2^n - 1$. <strong>Latihan:</strong> Selesaikan $a_n = 3a_{n-1} + 2$ ($n \ge 1, a_0 = 1$) menggunakan fungsi pembangkit dan pecahan parsial. <strong>Kunci:</strong> $A(x) - 1 = 3xA(x) + \frac{2x}{1-x} \Rightarrow A(x) = \frac{1+x}{(1-x)(1-3x)} = \frac{2}{1-3x} - \frac{1}{1-x}$, sehingga $a_n = 2 \cdot 3^n - 1$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk penyebut yang dapat difaktorkan menjadi faktor linear nyata sederhana. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 9A dan Bab 4A.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\sum_{n=1}^{\infty} 1 \cdot x^n = \frac{1}{1-x}$ alih-alih $\frac{x}{1-x}$ sehingga suku $n=0$ terhitung dua kali.</p>
   </details>
   <details>
-  <summary><h3>C. Latihan konvolusi antara dua barisan umum</h3></summary>
-  <p><strong>Catatan:</strong> Perkalian dua deret tak hingga melahirkan identitas jumlah berhingga yang sering tidak disangka.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi rumus eksplisit hasil fungsi pembangkit dengan memasukkan kembali ke kondisi awal dan rekursi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi jumlah berbentuk ∑ₖ₌₀ⁿ aₖb_{n−k} dengan mengenali OGF masing-masing faktornya.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi A(x) dan B(x); pembentukan produk A(x)B(x); ekstraksi rumus tertutup [xⁿ](A(x)B(x)).</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₖ₌₀ⁿ aₖb_{n−k} = [xⁿ](A(x)·B(x)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cocokkan suku aₖ dengan tabel OGF Bab 11; cocokkan b_{n−k} dengan tabel OGF; kalikan kedua bentuk tertutupnya; ekstrak koefisien xⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung ∑ₖ₌₀ⁿ (k + 1)·2ⁿ⁻ᵏ: kenali A(x) = 1/(1 − x)² dan B(x) = 1/(1 − 2x). Produknya 1/((1−x)²(1−2x)) = 4/(1−2x) − 1/(1−x)² − 2/(1−x), menghasilkan 2ⁿ⁺² − n − 3. Cek n=2: 1(4)+2(2)+3(1)=11 dan 16−2−3=11. Latihan: evaluasi ∑ₖ₌₀ⁿ C(n−k, 0)·3ᵏ.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup konvolusi dua arah tak hingga atas seluruh bilangan bulat.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan konvolusi Bab 5A langsung ke pecahan parsial Bab 10B. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengenali batas indeks awal k = 1 versus k = 0 sehingga faktor x terlewat.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengonfirmasi kebenaran $a_n$ baik lewat ekspansi deret maupun substitusi ke persamaan asal.</p>
+  <h4>Poin bahasan</h4><p>Uji kondisi awal $a_0, a_1$; uji rekursi untuk $n=2,3$; cek kesesuaian koefisien $[x^n]$ pecahan parsial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus $a_n$ hasil fungsi pembangkit terverifikasi jika memenuhi seluruh kondisi awal dan memuaskan relasi rekurensi untuk semua $n$ yang diuji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $a_0, a_1, a_2, a_3$ dari rumus eksplisit. 2) Cek kecocokan dengan kondisi awal. 3) Substitusikan ke ruas kanan rekursi dan bandingkan dengan ruas kiri.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $a_n = 2\cdot 3^n - 1$: $a_0 = 1$, $a_1 = 5 = 3(1)+2$, $a_2 = 17 = 3(5)+2$, $a_3 = 53 = 3(17)+2$. <strong>Latihan:</strong> Periksa apakah $A(x) = \frac{1}{(1-x)(1-2x)}$ menghasilkan $a_n = 2^{n+1} - 1$. <strong>Kunci:</strong> $\frac{2}{1-2x} - \frac{1}{1-x} = \sum (2 \cdot 2^n - 1)x^n = \sum (2^{n+1} - 1)x^n$ (uji $n=0,1,2$: $1, 3, 7$). Benar.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada uji aljabar langsung dan suku awal; pembuktian induksi lengkap dibahas di Logika Matematika. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 9A–B sebelum Bab 9D.</p>
+  <h4>Kesalahan umum</h4><p>Tidak menguji $n=0$ pada rumus pecahan parsial sehingga selisih konstanta tidak terdeteksi.</p>
   </details>
   <details>
-  <summary><h3>D. Latihan menyederhanakan perkalian dengan pembatalan faktor</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali identitas aljabar seperti (1 − x)/(1 − x) atau (1 − x²) = (1 − x)(1 + x) memangkas perhitungan menjadi sekejap.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keunggulan metode fungsi pembangkit terhadap metode persamaan karakteristik pada rekursi non-homogen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi pembatalan faktor pembilang-penyebut sebelum melakukan ekspansi atau ekstraksi.</p>
-  <h4>Poin bahasan</h4><p>Pola klasik: (1 − xᵐ)/(1 − x) = 1 + x + … + xᵐ⁻¹; (1 − x²ᵏ)/(1 − xᵏ) = 1 + xᵏ; pemfaktoran selisih kuadrat berulang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selalu periksa faktor persekutuan antara pembilang dan penyebut sebelum membuka tanda kurung.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Faktorkan penyebut dan pembilang sebisa mungkin; coret faktor sekutu formal; ekstrak koefisien dari bentuk yang jauh lebih ringkas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung [x⁷]((1 − x⁴)/(1 − x))²: tidak perlu memakai binomial negatif, cukup (1 + x + x² + x³)² sehingga tidak ada x⁷ karena derajat maksimum hanya 6, hasilnya langsung 0! Latihan: sederhanakan (1 − x⁶)/((1 − x²)(1 − x³)).</p>
-  <h4>Batas Cakupan</h4><p>Hindari mencoret faktor x/x pada saat mencari suku negatif yang tak sah dalam deret formal.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan sifat gelanggang Bab 5B agar hitungan tetap elegan. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Langsung melakukan pecahan parsial panjang pada ekspresi yang sebenarnya polinom murni.</p>
+  <h4>Tujuan</h4><p>Peserta mampu merangkum alur 4 langkah penyelesaian rekursi memakai fungsi pembangkit.</p>
+  <h4>Poin bahasan</h4><p>Empat langkah baku: konversi ke $A(x)$, isolasi $A(x)$, dekomposisi pecahan parsial, baca $[x^n]$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari metode karakteristik yang memisahkan solusi homogen dan khusus, metode fungsi pembangkit otomatis menyatukan kondisi awal dan suku non-homogen ke dalam satu persamaan $A(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih metode fungsi pembangkit saat suku non-homogen berbentuk deret standar atau kondisi awal sudah tersedia. 2) Ikuti urutan 4 langkah hingga diperoleh $[x^n]$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $a_n = 2a_{n-1} + 1$, kondisi awal $a_0 = 0$ langsung masuk pada langkah pertama tanpa perlu mencari konstanta homogen di akhir. <strong>Latihan:</strong> Sebutkan empat langkah berurutan untuk menyelesaikan relasi rekurensi dengan fungsi pembangkit biasa. <strong>Kunci:</strong> (1) Kalikan rekursi dengan $x^n$ dan jumlahkan, (2) nyatakan dan isolasi $A(x)$, (3) uraikan ke bentuk pecahan parsial/deret baku, (4) baca $[x^n]$.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan metodologis yang dipraktikkan lebih dalam pada Bab 17 (Gabungan rekursi dan fungsi pembangkit). <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 dengan Bab 10 (Mengekstrak koefisien) dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fungsi pembangkit selalu lebih singkat dari metode karakteristik untuk rekursi homogen orde 2 sederhana.</p>
   </details>
   <details>
-  <summary><h3>E. Pembuktian identitas binomial dengan perkalian deret</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan [xⁿ] dari dua cara menulis OGF yang sama menghasilkan bukti kombinatorial super singkat.</p>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun arsip penyelesaian rekursi berbasis fungsi pembangkit yang memuat persamaan awal, $A(x)$, dan rumus eksplisit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan identitas seperti Vandermonde dan jumlah kuadrat koefisien binomial lewat perkalian formal.</p>
-  <h4>Poin bahasan</h4><p>Identitas (1+x)ᵃ(1+x)ᵇ = (1+x)ᵃ⁺ᵇ; pengekspresian ∑ C(n, k)² = C(2n, n); identifikasi suku simetris C(n, n−k) = C(n, k).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika A(x) = B(x), maka [xⁿ]A(x) = [xⁿ]B(x) untuk setiap n ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis dua ekspresi aljabar yang setara; jabarkan koefisien [xⁿ] ruas kiri memakai konvolusi; jabarkan koefisien [xⁿ] ruas kanan memakai rumus binomial; samakan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari (1 + x)ⁿ(1 + x)ⁿ = (1 + x)²ⁿ, koefisien xⁿ ruas kiri adalah ∑ₖ₌₀ⁿ C(n, k)C(n, n−k) = ∑ C(n, k)², sedangkan ruas kanan C(2n, n). Latihan: buktikan ∑ₖ₌₀ⁿ (−1)ᵏ C(n, k)C(n, n−k) = 0 untuk n ganjil dari (1−x)ⁿ(1+x)ⁿ.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada identitas binomial tunggal; identitas hypergeometrik lanjut tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi puncak penguasaan perkalian deret sebelum soal cerita terapan di Bab 15. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengganti tanda negatif saat menyamakan koefisien dari (1 − x)ⁿ(1 + x)ⁿ = (1 − x²)ⁿ.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Soal cerita pembagian objek</h2></summary>
-<p><strong>Catatan:</strong> Bab kelima belas mengubah beragam skenario nyata—buah, kursi, panitia, bola, dan anggaran—menjadi model OGF lengkap.</p>
-  <details>
-  <summary><h3>A. Pembagian objek identik ke dalam wadah berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Ini adalah arketipe paling murni dari pemilihan berulang dengan batas bawah dan atas pada tiap wadah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan masalah distribusi benda identik ke wadah berbeda dengan syarat kapasitas berbeda.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi benda identik (sebagai nilai n) vs wadah berbeda (sebagai faktor-faktor perkalian); kapasitas tiap wadah menjadi rentang eksponen lᵢ ≤ eᵢ ≤ uᵢ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cacah distribusi = [xⁿ]∏ᵢ₌₁ᵐ (∑_{eᵢ=lᵢ}^{uᵢ} x^{eᵢ}).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan mana yang berperan sebagai 'objek identik' dan mana 'wadah berbeda'; susun satu faktor untuk setiap wadah; kalikan dan cari [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Membagikan 10 permen identik kepada 3 anak sehingga anak pertama mendapat 1–4, kedua 2–5, ketiga minimal 1: geser M = 1+2+1 = 4 → sisa 6 dengan batas 0–3, 0–3, tanpa batas. G(x) = (1−x⁴)²/(1−x)³. [x⁶] = C(8,2) − 2·C(4,2) = 28 − 12 = 16 cara. Latihan: ubah menjadi 12 permen dengan batas maksimum tiap anak 5.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pembagian objek identik ke wadah identik (partisi bilangan bulat).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan secara utuh teknik Bab 8A–8C. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menukar peran antara jumlah wadah (m) dengan jumlah objek (n) saat menyusun faktor.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pemilihan paket buah dan menu dengan syarat variasi</h3></summary>
-  <p><strong>Catatan:</strong> Syarat 'setiap jenis wajib terpilih minimal satu' atau 'jumlah buah A harus genap' mudah disisipkan langsung ke faktor masing-masing.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan soal cerita pemilihan keranjang belanja, paket makanan, atau komposisi tim.</p>
-  <h4>Poin bahasan</h4><p>Penerjemahan syarat kombinasi batas dan paritas sekaligus; uji satu konfigurasi valid sebagai cek awal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika barang A wajib genap dan barang B minimal 2, faktor gabungan adalah (1/(1 − x²))·(x²/(1 − x)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pecah daftar menu menjadi kategori independen; tulis syarat tiap kategori dalam bentuk faktor OGF; seragamkan penyebut sebelum mencari [xⁿ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Memilih 8 kue dari 3 jenis (cokelat genap, keju minimal 1, stroberi 0–2): F(x) = [1/(1−x²)]·[x/(1−x)]·(1+x+x²). Dengan mengubah 1/(1−x) = (1+x)/(1−x²), diperoleh x(1+x)(1+x+x²)/(1−x²)² = x(1+2x+2x²+x³)/(1−x²)². Pembilang menjadi x + 2x² + 2x³ + x⁴; untuk memperoleh x⁸ dari perkalian dengan 1/(1−x²)² hanya suku berpangkat genap yang berkontribusi, yakni 2x²·[x⁶](1/(1−x²)²) + x⁴·[x⁴](1/(1−x²)²) = 2·C(4, 1) + 1·C(3, 1) = 8 + 3 = 11 cara. Latihan: uji dengan mendaftar semua (c, k, s) untuk total 6 kue.</p>
-  <h4>Batas Cakupan</h4><p>Masalah optimasi harga termurah (linear programming) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Bab 8C dan Bab 8D dalam skenario nyata. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa kecocokan paritas pembilang saat mengalikan dengan 1/(1−x²)².</p>
-  </details>
-  <details>
-  <summary><h3>C. Masalah penjumlahan angka dadu dan perolehan poin</h3></summary>
-  <p><strong>Catatan:</strong> Setiap dadu atau babak permainan menjadi satu faktor dengan eksponen sesuai angka pada setiap sisinya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung banyak kombinasi hasil lemparan beberapa dadu standar maupun dadu khusus berangka ulang.</p>
-  <h4>Poin bahasan</h4><p>Dadu standar 6 sisi: x+x²+x³+x⁴+x⁵+x⁶ = x(1−x⁶)/(1−x); dadu tak standar (angka kembar memakai koefisien lebih dari 1); perhitungan banyak cara meraih jumlah skor tertentu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk k dadu bersisi enam biasa, cacah hasil berjumlah S adalah [xˢ]xᵏ(1−x⁶)ᵏ/(1−x)ᵏ = [x^{S−k}](1−x⁶)ᵏ/(1−x)ᵏ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis faktor setiap dadu sesuai frekuensi angkanya; tarik x keluar dari setiap dadu standar untuk menggeser target menjadi S − k; ekspansi pembilang mod x^{S−k+1}.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tiga dadu standar berjumlah 11: target geser 11 − 3 = 8. Pembilang (1−x⁶)³ mod x⁹ = 1 − 3x⁶. Jadi [x⁸] = C(10, 2) − 3·C(4, 2) = 45 − 18 = 27 cara. Latihan: hitung banyak cara mendapatkan jumlah 12 dari tiga dadu standar.</p>
-  <h4>Batas Cakupan</h4><p>Hanya menghitung banyak cara (frekuensi); bukan distribusi peluang teoretis atau nilai harapan.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan kesatuan antara soal distribusi bola dan soal lemparan dadu. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi total S dengan banyak dadu k ketika menarik xᵏ keluar dari pembilang.</p>
-  </details>
-  <details>
-  <summary><h3>D. Distribusi anggaran dan pemecahan poin berdenominasi berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Ketika harga barang berbeda-beda (misal 2 ribu, 3 ribu, 5 ribu), faktornya menjadi berbentuk loncat xʷ.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun model OGF untuk mengalokasikan anggaran diskrit n ke berbagai pos berbiaya tetap.</p>
-  <h4>Poin bahasan</h4><p>Normalisasi satuan (misal bagi semua harga dengan FPB 1.000); faktor 1/(1−xʷ) bila tanpa batas kuota dan (1−x^{(u+1)w})/(1−xʷ) bila ada kuota.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pos berbiaya w satuan dengan kuota maksimal u memiliki faktor 1 + xʷ + x²ʷ + … + xᵘʷ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi anggaran dan seluruh harga barang dengan FPB satuan mata uang agar eksponen kecil; tuliskan faktor tiap pos; ekstrak [xⁿ] dengan pemotongan derajat atau pengelompokan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Anggaran 9 satuan untuk kupon bernilai 2 (tanpa batas) dan 3 (maksimal 2 lembar): F(x) = (1 + x³ + x⁶)/(1 − x²). Suku x⁹ dari pembilang: x³·x⁶ (1 cara) + x⁶·x³ (0) + 1·x⁹ (0) → tepat 1 cara (3+2+2+2). Latihan: hitung untuk anggaran 12 satuan.</p>
-  <h4>Batas Cakupan</h4><p>Penanganan sistematis koin banyak denominasi secara menyeluruh didalami di Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6C (faktor berbobot) langsung menuju kajian kasus Bab 18. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Tidak membagi harga ribuan dengan FPB-nya sehingga terpaksa bekerja dengan pangkat raksasa x²⁰⁰⁰.</p>
-  </details>
-  <details>
-  <summary><h3>E. Menulis ulang kendala ketidaksamaan (jumlah ≤ n) memakai variabel selisih</h3></summary>
-  <p><strong>Catatan:</strong> Syarat 'paling banyak n objek dipilih' cukup diubah menjadi persamaan tepat '= n' dengan menambah satu wadah pembuang (slack variable).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah soal cerita berbentuk ketidaksamaan e₁ + … + eₖ ≤ n menjadi bentuk persamaan standar.</p>
-  <h4>Poin bahasan</h4><p>Pengenalan variabel selisih s = n − (e₁ + … + eₖ) ≥ 0; faktor tambahan 1/(1 − x) untuk s; hubungan erat dengan jumlah parsial Bab 4C.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cacah solusi e₁ + … + eₖ ≤ n setara dengan cacah solusi e₁ + … + eₖ + s = n (s ≥ 0), yang berarti mengalikan OGF asli dengan 1/(1 − x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan satu faktor 1/(1 − x) ke produk OGF asal; lakukan ekstraksi [xⁿ] seperti biasa; cek apakah batas bawah tetap terjaga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jumlah cara memilih paling banyak 5 buah dari 3 jenis (masing-masing minimal 1): e₁ + e₂ + e₃ ≤ 5 dengan eᵢ ≥ 1 → e₁ + e₂ + e₃ + s = 5 → geser 5 − 3 = 2 dengan k = 4 variabel (3 jenis + s). Hasil: C(2+4−1, 3) = C(5, 3) = 10 cara. Cek: tepat 3 (1), tepat 4 (3), tepat 5 (6) → 1+3+6=10. Latihan: cari untuk paling banyak 7 buah dengan batas eᵢ ≤ 3.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pertidaksamaan linear satu sisi berjumlah kurang dari atau sama dengan n.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan kembali prinsip jumlah parsial Bab 4C secara intuitif. Rujukan: Rosen (2019), Seksi 8.4; Brualdi (2010), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan dengan 1/(1 − x) dua kali atau lupa menghitung variabel s dalam nilai k.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mendokumentasikan satu proses penyelesaian rekursi lengkap secara terstruktur dan mudah diaudit.</p>
+  <h4>Poin bahasan</h4><p>Format catatan: relasi & kondisi awal, bentuk $A(x)$, dekomposisi parsial, rumus $a_n$, dan uji 3 suku awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan penyelesaian rekursi harus mencantumkan domain berlaku (misal $n \ge 0$) dan verifikasi nilai $a_0, a_1, a_2$ terhadap rekursi asal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis kembali rekursi beserta $a_0$. 2) Tulis hasil isolasi $A(x)$. 3) Tulis bentuk pecahan parsial dan $a_n$. 4) Tambahkan satu baris verifikasi suku awal.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Contoh: '$a_n=2a_{n-1}+1, a_0=0 \Rightarrow A(x)=\frac{x}{(1-x)(1-2x)} = \frac{1}{1-2x}-\frac{1}{1-x} \Rightarrow a_n=2^n-1$ (cek: $0,1,3,7$).' <strong>Latihan:</strong> Buat catatan ringkas penyelesaian untuk $a_n = 4a_{n-1}$ ($n \ge 1, a_0 = 3$). <strong>Kunci:</strong> $a_n=4a_{n-1}, a_0=3 \Rightarrow A(x)-3=4xA(x) \Rightarrow A(x)=\frac{3}{1-4x} \Rightarrow a_n=3\cdot 4^n$ (cek: $3, 12, 48$).</p>
+  <h4>Batas Cakupan</h4><p>Dokumentasi standar untuk latihan rekursi Bab 9 dan Bab 17. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 dan menjadi pengantar menuju Bab 10 (Mengekstrak koefisien).</p>
+  <h4>Kesalahan umum</h4><p>Lupa menuliskan nilai batas indeks $n$ pada catatan rekursi sehingga $\sum$ dimulai dari indeks keliru.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir koefisien besar</h2></summary>
-<p><strong>Catatan:</strong> Bab keenam belas mengenalkan intuisi asimtotik dasar: suku mana yang mendominasi pertumbuhan aₙ saat n membesar menuju ratusan atau ribuan.</p>
+<summary><h2>Bab 10: Mengekstrak Koefisien</h2></summary>
+<p><strong>Catatan:</strong> Menghimpun teknik sistematis untuk membaca koefisien $[x^n]A(x)$ dari bentuk rasional, pecahan parsial, dan deret produk.</p>
   <details>
-  <summary><h3>A. Akar dominan pada fungsi pembangkit rasional</h3></summary>
-  <p><strong>Catatan:</strong> Di antara beberapa suku Aᵢrᵢⁿ, suku dengan nilai mutlak basis |rᵢ| paling besar akan menelan seluruh suku lainnya saat n besar.</p>
+  <summary><h3>A. Membaca koefisien deret</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan aturan $[x^n](x^k A(x)) = [x^{n-k}]A(x)$ dan sifat linearitas pada ekspresi gabungan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan laju pertumbuhan eksponensial dominan dari OGF berbentuk rasional melalui letak kutub terdekat ke nol.</p>
-  <h4>Poin bahasan</h4><p>Hubungan antara rasio r terbesar dan titik singular x = 1/r yang paling dekat ke asal; arti asimtotik aₙ ~ A·rⁿ (rasio aₙ/(A·rⁿ) → 1).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika G(x) = ∑ Aᵢ/(1 − rᵢx) dan |r₁| lebih besar dari |rᵢ| untuk semua i ≥ 2 serta A₁ ≠ 0, maka aₙ ~ A₁ r₁ⁿ saat n → ∞.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Faktorkan penyebut Q(x); cari semua akar x₀ sehingga Q(x₀) = 0; pilih akar dengan |x₀| paling kecil; rasio dominannya ialah r₁ = 1/x₀; hitung konstanta dominan A₁.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada barisan Fibonacci Fₙ = (φⁿ − ψⁿ)/√5 dengan φ ≈ 1,618 dan |ψ| ≈ 0,618, rasio φ jauh mendominasi sehingga Fₙ ~ φⁿ/√5. Untuk n = 10, φ¹⁰/√5 ≈ 55,0036 dibandingkan F₁₀ = 55. Latihan: tentukan taksiran dominan untuk aₙ = 3·5ⁿ − 100·2ⁿ + 7.</p>
-  <h4>Batas Cakupan</h4><p>Penggunaan analisis kompleks lanjutan (teorema Darboux, lingkaran Cauchy, metode titik pelana) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti solusi eksplisit Bab 9B–9C dengan pemahaman perilaku jangka panjang. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memilih akar penyebut terbesar |x₀| padahal yang tumbuh paling cepat adalah kebalikannya r = 1/x₀ terbesar.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menyederhanakan ekstraksi koefisien yang melibatkan faktor penggeser $x^k$ dan konstanta pengali.</p>
+  <h4>Poin bahasan</h4><p>Aturan pergeseran indeks; aturan penskalaan $A(rx)$; aturan substitusi $A(x^d)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A(x) = \sum_{n=0}^{\infty} a_n x^n$ berlaku: $[x^n](x^k A(x)) = a_{n-k}$ (dan $0$ jika $n \lt k$), $[x^n]A(rx) = r^n a_n$, serta $[x^n]A(x^d) = a_{n/d}$ jika $d \mid n$ ($0$ selainnya).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tarik keluar faktor konstanta dan pangkat $x^k$. 2) Kurangi indeks target menjadi $m = n - k$. 3) Bila $m \lt 0$, jawab $0$. 4) Terapkan aturan skala atau loncatan bila ada $rx$ atau $x^d$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk mencari $[x^7]\frac{3x^2}{1 - 2x}$: tarik $3x^2$ sehingga menjadi $3[x^5]\frac{1}{1-2x} = 3 \cdot 2^5 = 96$. <strong>Latihan:</strong> Hitung $[x^8]$ dari $A(x) = \frac{5x^2}{1 - 3x^2}$. <strong>Kunci:</strong> Tarik $5x^2$: $5[x^6]\frac{1}{1-3x^2}$. Karena $6/2 = 3$, hasilnya $5 \cdot 3^3 = 5 \cdot 27 = 135$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk aturan aljabar ekstraksi koefisien dasar; ekspansi Taylor/Maclaurin berbasis turunan dibahas di Calculus Buku 30. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 1C dan Bab 9 ke ekstraksi bentuk tertutup yang lebih kompleks.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan $r$ dengan pangkat $n$ awal bukan pangkat $m = n - k$ setelah menarik $x^k$.</p>
   </details>
   <details>
-  <summary><h3>B. Menaksir akar rangkap dominan dengan faktor polinomial nᵐ⁻¹</h3></summary>
-  <p><strong>Catatan:</strong> Jika akar dominan memiliki multiplisitas m, pertumbuhan tidak sekadar rⁿ tetapi diperkuat oleh faktor pangkat nᵐ⁻¹.</p>
+  <summary><h3>B. Contoh kasus</h3></summary>
+  <p><strong>Catatan:</strong> Mengekstrak koefisien $[x^n]$ dari pecahan rasional dengan dua faktor linear berbeda maupun satu faktor berulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan suku dominan dari OGF rasional yang memiliki faktor penyebut rangkap (1 − rx)ᵐ.</p>
-  <h4>Poin bahasan</h4><p>Dominasi suku C(n + m − 1, m − 1) ~ nᵐ⁻¹/(m − 1)!; perbandingan kekuatan antara nᵐ·r₁ⁿ dan r₂ⁿ ketika |r₁| lebih besar dari |r₂|.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suku utama dari B/(1 − rx)ᵐ adalah B · (nᵐ⁻¹ / (m − 1)!) · rⁿ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi multiplisitas tertinggi m pada rasio dominan r; hitung konstanta koefisien B untuk pangkat tertinggi m (tutup (1 − rx)ᵐ dan substitusi x = 1/r); gabungkan ke rumus taksiran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk G(x) = (1 + x)/((1 − 3x)²(1 − 2x)), rasio dominan r = 3 bermultiplisitas 2. Konstanta B = (1 + 1/3)/(1 − 2/3) = (4/3)/(1/3) = 4. Jadi aₙ ~ 4·n·3ⁿ. Latihan: tentukan taksiran asimtotik untuk 1/((1 − 2x)³(1 − x)).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk kutub dominan tunggal real positif; kasus dua kutub kompleks berkonjugasi menghasilkan osilasi yang dibahas singkat di Bab 16C.</p>
-  <h4>Keterkaitan</h4><p>Memakai langsung ekspansi binomial negatif Bab 7D dan pecahan parsial Bab 10B. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap suku berderajat rendah A/(1 − rx) sama kuatnya dengan B/(1 − rx)² saat n besar.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menggunakan dekomposisi pecahan parsial untuk membaca $[x^n]$ secara eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi $\frac{P(x)}{(1-r_1 x)(1-r_2 x)}$; faktor kuadrat $(1-rx)^2$; kombinasi dengan rumus binomial negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $A(x) = \frac{c_1}{1-r_1 x} + \frac{c_2}{(1-r_2 x)^2}$, maka $[x^n]A(x) = c_1 r_1^n + c_2 (n+1) r_2^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Faktorkan penyebut ke bentuk $(1 - r_i x)^{m_i}$. 2) Susun persamaan pecahan parsial dengan konstanta tak diketahui. 3) Cari konstanta dengan substitusi nilai $x$ yang meniadakan penyebut lain. 4) Ekstrak $[x^n]$ tiap suku.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $\frac{1}{(1-x)(1-2x)} = \frac{2}{1-2x} - \frac{1}{1-x}$: $[x^n] = 2^{n+1} - 1$. <strong>Latihan:</strong> Tentukan $[x^n]$ dari $A(x) = \frac{1}{(1-x)^2(1-2x)}$ dengan dekomposisi $\frac{A}{1-x} + \frac{B}{(1-x)^2} + \frac{C}{1-2x}$. <strong>Kunci:</strong> Nilai $C=4$ (uji $x=1/2$), $B=-1$ (uji $x=1$), dan $A=-2$ (uji $x=0$: $-2-1+4=1$). Jadi $[x^n] = 4 \cdot 2^n - (n+1) - 2 = 2^{n+2} - n - 3$ (cek $n=0$: $4-3=1$, $n=1$: $8-4=4$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada penyebut rasional yang terfaktor linear di atas bilangan real. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4A dan Bab 7A pada perhitungan koefisien pecahan parsial.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{B}{1-x}$ saja untuk faktor berulang $(1-x)^2$ tanpa menyertakan suku $\frac{B}{(1-x)^2}$.</p>
   </details>
   <details>
-  <summary><h3>C. Kasus dua kutub sama kuat (osilasi atau pembatalan)</h3></summary>
-  <p><strong>Catatan:</strong> Jika ada dua rasio sama besar seperti r dan −r, keduanya bergabung dan bisa saling meniadakan pada indeks tertentu.</p>
+  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi rumus $[x^n]$ hasil ekstraksi menggunakan minimal tiga nilai kecil ($n=0, 1, 2$).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali situasi di mana suku dominan tidak tunggal sehingga memerlukan penjumlahan dua suku utama.</p>
-  <h4>Poin bahasan</h4><p>Contoh G(x) = 1/(1 − 4x²) menghasilkan kutub r₁ = 2 dan r₂ = −2; perilaku genap-ganjil 2ⁿ + (−2)ⁿ = 0 pada n ganjil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika beberapa kutub memiliki nilai mutlak minimum yang sama, taksiran utama adalah jumlah seluruh suku kontribusi kutub-kutub tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai mutlak seluruh kutub penyebut; kumpulkan semua kutub yang berjarak sama terdekat ke 0; jumlahkan suku dominan dari masing-masing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari G(x) = 1/(1 − 4x²) + 1/(1 − x), rasio dominan adalah ±2: aₙ ~ (1/2)(2ⁿ + (−2)ⁿ), yang bernilai 2ⁿ untuk n genap dan 0 (sehingga suku kedua 1 muncul!) untuk n ganjil. Latihan: jelaskan perilaku asimtotik aₙ untuk G(x) = (1 + 2x)/(1 − 9x²).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus osilasi sudut fase bilangan kompleks untuk akar kuadrat tak terfaktorisasi.</p>
-  <h4>Keterkaitan</h4><p>Mencegah salah tafsir terhadap hasil saringan genap-ganjil Bab 4E. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menulis notasi ~ pada indeks di mana suku dominan berjumlah tepat nol.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengonfirmasi kebenaran koefisien pecahan parsial sebelum mengklaim rumus eksplisit selesai.</p>
+  <h4>Poin bahasan</h4><p>Uji $x=0$ pada identitas pecahan parsial; perbandingan nilai $n=0, 1, 2$ terhadap pembagian panjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil ekstraksi $[x^n] = f(n)$ konsisten jika nilai $f(0), f(1), f(2)$ sama persis dengan koefisien $x^0, x^1, x^2$ dari pembagian panjang $P(x) / Q(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $f(0), f(1), f(2)$ dari rumus eksplisit. 2) Cari 3 suku awal dari $\frac{P(x)}{Q(x)}$ secara langsung (misal perkalian deret). 3) Pastikan ketiga nilai cocok seluruhnya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada contoh Bab 10B, $\frac{1}{(1-x)^2(1-2x)} = (1+2x+3x^2+\dots)(1+2x+4x^2+\dots) = 1 + 4x + 11x^2 + \dots$. Rumus $2^{n+2}-n-3$ memberi $n=0:1, n=1:4, n=2:11$. Cocok. <strong>Latihan:</strong> Uji kebenaran klaim $[x^n]\frac{1+x}{(1-x)^2} = 2n + 1$ pada $n=0, 1, 2, 3$. <strong>Kunci:</strong> Ekspansi $(1+x)(1+2x+3x^2+4x^3+\dots) = 1 + 3x + 5x^2 + 7x^3 + \dots$. Rumus $2n+1$ memberi $1, 3, 5, 7$. Benar.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi berbasis koefisien awal untuk deteksi cepat kesalahan konstanta pecahan parsial. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 10B sebelum merangkum strategi di Bab 10D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek $n=0$ sehingga salah hitung pada koefisien pangkat $(1-rx)^2$ lolos tidak terdeteksi.</p>
   </details>
   <details>
-  <summary><h3>D. Membandingkan taksiran dengan nilai eksak secara numerik</h3></summary>
-  <p><strong>Catatan:</strong> Menguji galat relatif |eksak − taksiran|/eksak membantu membangun kepekaan seberapa cepat konvergensi terjadi.</p>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan pohon keputusan pemilihan teknik ekstraksi koefisien berdasarkan bentuk $A(x)$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung galat absolut dan galat relatif taksiran asimtotik pada n = 5, 10, dan 20.</p>
-  <h4>Poin bahasan</h4><p>Konsep galat relatif menuju nol meskipun galat absolut kadang tetap ada atau membesar; pengaruh rasio |r₂/r₁| terhadap kecepatan konvergensi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif = |aₙ − âₙ| / |aₙ|; semakin kecil rasio |r₂/r₁|, semakin cepat taksiran âₙ akurat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai eksak aₙ dan taksiran âₙ untuk beberapa nilai n bertingkat; hitung selisih lalu bagi dengan |aₙ| dalam persen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada aₙ = 3·5ⁿ − 2ⁿ dengan taksiran âₙ = 3·5ⁿ: untuk n = 2, eksak 71, taksiran 75 (galat relatif 5,6%); untuk n = 5, eksak 9343, taksiran 9375 (galat relatif 0,34%). Latihan: buat tabel galat untuk Fₙ dibandingkan φⁿ/√5 pada n = 3, 6, 9.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas ekspansi asimtotik bertingkat (deret Poincaré) untuk mengecilkan galat orde kedua.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan pemodelan diskrit dengan literasi numerik praktis. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengira taksiran akurat berarti selisih |aₙ − âₙ| harus mendekati nol.</p>
+  <h4>Tujuan</h4><p>Peserta mampu memilih teknik tercepat: rumus langsung, binomial negatif, geser indeks, atau pecahan parsial.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan bentuk ke metode: $\frac{c}{1-rx}$ (langsung), $\frac{x^S}{(1-x)^k}$ (binomial negatif), $\frac{P(x)}{(1-r_1 x)(1-r_2 x)}$ (pecahan parsial).</p>
+  <h4>Definisi &amp; notasi</h4><p>Strategi ekstraksi optimal menyederhanakan ekspresi terlebih dahulu (normalisasi dan tarik keluar $x^k$) sebelum menerapkan identitas tabel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cek apakah bentuknya sudah ada di tabel dasar. 2) Jika berupa produk polinom dengan $(1-x)^{-k}$, ekspansi polinom pembilang lalu jumlahkan. 3) Jika berupa rasio faktor linear berbeda/berulang, pakai pecahan parsial.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $[x^5]\frac{1+x^2}{(1-x)^3}$, jauh lebih cepat menulis $\binom{7}{2}+\binom{5}{2}=21+10=31$ daripada melakukan pecahan parsial. <strong>Latihan:</strong> Pilih metode paling efisien untuk menghitung $[x^6]\frac{1-x^4}{(1-x)^3}$ lalu tentukan nilainya. <strong>Kunci:</strong> Gunakan linearitas langsung: $[x^6](1-x)^{-3} - [x^2](1-x)^{-3} = \binom{8}{2} - \binom{4}{2} = 28 - 6 = 22$.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan strategi ekstraksi untuk fungsi rasional dasar dan produk polinom sederhana. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk merangkum Tabel Dasar pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pecahan parsial pada bentuk $\frac{P(x)}{(1-x)^k}$ padahal ekspansi pembilang jauh lebih sederhana.</p>
   </details>
   <details>
-  <summary><h3>E. Membaca skala pertumbuhan kombinatorial pada jumlah koin dan langkah</h3></summary>
-  <p><strong>Catatan:</strong> Dalam banyak masalah nyata, pertanyaan pentingnya bukan angka eksak 30 digit, melainkan 'tumbuh secepat apa bila n digandakan?'.</p>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan dua arah: menyusun fungsi pembangkit dari rumus $[x^n]$ yang diberikan dan mengekstraknya kembali.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menginterpretasikan makna laju pertumbuhan rⁿ dan nᵏ dalam konteks penghitungan diskrit dan kompleksitas algoritma sederhana.</p>
-  <h4>Poin bahasan</h4><p>Dampak menaikkan n sebesar 1 terhadap perkalian faktor r; perbedaan tajam antara pertumbuhan polinomial (penukaran uang) dan eksponensial (string/tangga).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk penukaran uang memakai koin {1, 2, …, d} tanpa batas, kutub dominan semuanya bernilai x = 1 dengan multiplisitas d sehingga aₙ tumbuh polinomial ~ c·nᵈ⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah akar dominan bernilai |x₀| = 1 (pertumbuhan polinomial) atau |x₀| kurang dari 1 (pertumbuhan eksponensial); gunakan hasil tersebut untuk membandingkan dua skenario.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cacah cara menaiki tangga dengan langkah 1 atau 2 tumbuh eksponensial ~ φⁿ/√5 (bertambah ~62% tiap 1 anak tangga), sedangkan cacah cara menukar uang n rupiah memakai koin 1, 2, 5 tumbuh kuadratik ~ n²/20. Latihan: bandingkan laju pertumbuhan pada n = 100.</p>
-  <h4>Batas Cakupan</h4><p>Analisis kompleksitas asimtotik lengkap (notasi Big-O algoritma graf/sorting) menjadi ranah cabang Struktur Data &amp; Algoritma.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan intuitif menuju kajian kasus penukaran uang di Bab 18. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua masalah penghitungan dengan OGF pasti tumbuh eksponensial.</p>
+  <h4>Tujuan</h4><p>Peserta mampu berpindah lancar antara rumus eksplisit barisan dan bentuk tertutup pecahan rasional.</p>
+  <h4>Poin bahasan</h4><p>Sintesis $a_n = c_1 r_1^n + c_2 (n+1)$; penggabungan suku pergeseran; audit nilai awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi pembangkit dari $a_n = c_1 r_1^n + c_2 (n+1) r_2^n$ adalah $A(x) = \frac{c_1}{1-r_1 x} + \frac{c_2}{(1-r_2 x)^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pisahkan suku-suku $a_n$ ke bentuk baku ($r^n$, $n+1$, dll.). 2) Ganti tiap komponen dengan fungsi pembangkitnya. 3) Verifikasi 2 suku awal.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $a_n = 3(n+1) + 2^n$ memiliki fungsi pembangkit $A(x) = \frac{3}{(1-x)^2} + \frac{1}{1-2x}$. <strong>Latihan:</strong> Susun fungsi pembangkit biasa untuk barisan $a_n = n + 2 \cdot 3^n$ ($n \ge 0$). <strong>Kunci:</strong> Karena $n$ memiliki fungsi pembangkit $\frac{x}{(1-x)^2}$, maka $A(x) = \frac{x}{(1-x)^2} + \frac{2}{1-3x}$ (cek $n=0$: $2$, $n=1$: $7$).</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk kombinasi suku polinom berderajat rendah dan geometri. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 10A–D menuju Bab 11 (Tabel fungsi pembangkit dasar).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{(1-x)^2}$ untuk $a_n = n$, padahal $\frac{1}{(1-x)^2}$ membangkitkan $n+1$ (geser satu indeks).</p>
   </details>
   <details>
-  <summary><h3>F. Batas penggunaan metode kutub rasional</h3></summary>
-  <p><strong>Catatan:</strong> Taksiran rasional bekerja hebat untuk pecahan P(x)/Q(x), tetapi harus hati-hati bila muncul akar kuadrat atau logaritma.</p>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit ketepatan perhitungan $[x^n]$ pada ekspresi gabungan yang memuat penggeser $x^k$ dan skala $rx$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengetahui kapan taksiran kutub rasional berlaku langsung dan kapan diperlukan teori lanjutan.</p>
-  <h4>Poin bahasan</h4><p>Syarat keberlakuan: G(x) rasional dan kutub dominan teridentifikasi; catatan singkat perilaku berbeda pada bilangan Catalan (4ⁿ / (√π n³/²)) karena adanya titik cabang akar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode bab ini berlaku mutlak bagi seluruh fungsi pembangkit rasional P(x)/Q(x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa struktur G(x): jika rasional, lanjutkan dengan langkah Bab 16A–16C; jika memuat √(1−4x) atau ln(1−x), tandai perlunya teori singularitas lanjutan.</p>
-  <h4>Contoh &amp; latihan</h4><p>OGF bilangan Catalan C(x) = (1 − √(1 − 4x))/(2x) memiliki kutub cabang di x = 1/4 yang memberi faktor 4ⁿ disertai pembagi n³/², bukan pengali nᵏ positif seperti kutub rasional. Latihan: identifikasi dari lima OGF mana yang bisa langsung ditaksir dengan metode rasional.</p>
-  <h4>Batas Cakupan</h4><p>Teorema transfer Flajolet-Odlyzko tidak dibahas secara teknis di buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan batas kejujuran analitik sebelum menuju gabungan rekursi dan OGF di Bab 17. Rujukan: Wilf (2006), Bab 2; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan rumus polinomial kutub rangkap pada ekspresi yang mengandung akar kuadrat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Gabungan rekursi dan fungsi pembangkit</h2></summary>
-<p><strong>Catatan:</strong> Bab ketujuh belas memadukan pemodelan kombinatorial rekursif dengan kekuatan aljabar fungsi pembangkit pada masalah yang lebih kaya.</p>
-  <details>
-  <summary><h3>A. Dari masalah ubin dan string menuju rekursi lalu OGF</h3></summary>
-  <p><strong>Catatan:</strong> Banyak masalah cacah dimulai dengan membedah kasus ujung terakhir untuk melahirkan relasi rekursi sebelum diubah ke OGF.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan masalah penutupan ubin (tiling) dan string terlarang lewat alur cerita → rekursi → OGF → rumus.</p>
-  <h4>Poin bahasan</h4><p>Dekonstruksi papan 1×n dari ubin paling kanan; contoh ubin 1×1 dan 1×2 (Fibonacci); variasi dengan ubin berwarna.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika papan 1×n ditutup ubin 1×1 (a warna) dan 1×2 (b warna), maka tₙ = a·tₙ₋₁ + b·tₙ₋₂ dengan T(x) = 1/(1 − ax − bx²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan t₀ = 1 (papan kosong); periksa kasus ubin ujung terakhir untuk menurunkan rekursi; konversi langsung ke T(x); ekstrak [xⁿ] bila diminta.</p>
-  <h4>Contoh &amp; latihan</h4><p>Papan 1×n ditutup ubin 1×1 merah/biru (2 warna) dan 1×2 hijau (1 warna): tₙ = 2tₙ₋₁ + tₙ₋₂ (t₀=1, t₁=2) memberi T(x) = 1/(1 − 2x − x²). Cek t₂ = 5, t₃ = 12. Latihan: bangun OGF untuk papan 1×n dengan ubin 1×1 dan 1×3.</p>
-  <h4>Batas Cakupan</h4><p>Masalah ubin dua dimensi lebar ≥ 3 (seperti papan 3×n) diselesaikan lewat sistem rekursi majemuk yang cukup dicontohkan ringan pada Bab 17B.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan teknik Bab 9 dengan intuisi kombinatorial Bab 6. Rujukan: Wilf (2006), Bab 1; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Salah menetapkan t₀ = 0 alih-alih t₀ = 1 sehingga seluruh ekspresi kehilangan suku konstan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Sistem dua rekursi terikat dan eliminasi OGF</h3></summary>
-  <p><strong>Catatan:</strong> Ketika dua barisan aₙ dan bₙ saling bergantung, mengubah keduanya menjadi A(x) dan B(x) mengubah masalah menjadi sistem dua persamaan linear biasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan pasangan rekursi simultan dengan metode substitusi/eliminasi pada domain OGF.</p>
-  <h4>Poin bahasan</h4><p>Pembentukan dua persamaan aljabar dalam A(x) dan B(x); eliminasi satu variabel untuk mengisolasi A(x); pembacaan hasil eksplisit aₙ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem linear aₙ = p·aₙ₋₁ + q·bₙ₋₁ dan bₙ = r·aₙ₋₁ + s·bₙ₋₁ berubah menjadi sistem 2×2 atas ℝ(x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah tiap persamaan rekursi menjadi bentuk OGF masing-masing; susun sebagai persamaan linear A(x) dan B(x); selesaikan dengan eliminasi atau aturan Cramer; ekstrak [xⁿ]A(x).</p>
-  <h4>Contoh &amp; latihan</h4><p>Misal aₙ = aₙ₋₁ + bₙ₋₁ dan bₙ = aₙ₋₁ (n ≥ 1) dengan a₀ = 1, b₀ = 0. Maka A − 1 = xA + xB dan B = xA. Substitusi: A(1 − x − x²) = 1 → A(x) = 1/(1 − x − x²) = ∑ F_{n+1}xⁿ. Latihan: selesaikan aₙ = 2aₙ₋₁ + bₙ₋₁, bₙ = aₙ₋₁ + 2bₙ₋₁ dengan a₀ = 1, b₀ = 0.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas diagonalisasi matriks nilai eigen secara umum (bagian dari Aljabar Linear).</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan bahwa aljabar linear sederhana atas OGF langsung menyelesaikan sistem rekursi. Rujukan: Wilf (2006), Bab 1; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi kondisi awal a₀ atau b₀ saat mengonversi kedua persamaan secara bersamaan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Rekursi konvolusi menuju persamaan kuadrat OGF</h3></summary>
-  <p><strong>Catatan:</strong> Jika rekursi memuat perkalian aₖ·a_{n−1−k}, penjumlahan terhadap xⁿ otomatis berubah menjadi kuadrat G(x)².</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali pola konvolusi diri sendiri pada relasi rekursi dan mengubahnya menjadi persamaan kuadrat dalam G(x).</p>
-  <h4>Poin bahasan</h4><p>Asal-usul persamaan Catalan cₙ₊₁ = ∑ cₖcₙ₋ₖ; konversi menjadi C(x) − 1 = xC(x)²; pemilihan tanda akar negatif agar C(0) = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dari C(x) − 1 = xC(x)², rumus kuadrat memberi C(x) = (1 ± √(1 − 4x))/(2x); dipilih tanda (−) agar limit saat x → 0 bernilai 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi bentuk sigma konvolusi; ganti dengan x·G(x)²; kumpulkan dalam bentuk ax·G² + b·G + c = 0; gunakan rumus kuadrat; uji tanda dengan syarat G(0) = a₀.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek pilihan tanda pada x = 0: pembilang (1 − √(1 − 4x)) = 1 − (1 − 2x − 2x² − …) = 2x + 2x² + …, dibagi 2x memberi 1 + x + 2x² + … (cocok dengan c₀=1, c₁=1, c₂=2). Latihan: terapkan metode ini untuk tₙ = ∑ tₖtₙ₋ₖ₋₁ dengan t₀ = 2.</p>
-  <h4>Batas Cakupan</h4><p>Ekstraksi umum [xⁿ]√(1 − 4x) lewat binomial pecahan hanya disebut sebagai hasil akhir tanpa pembuktian panjang.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi perkenalan barisan Catalan dari Bab 11D. Rujukan: Wilf (2006), Bab 1; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Memilih tanda (+) pada rumus kuadrat sehingga muncul kutub x⁻¹ yang melanggar bentuk deret pangkat formal.</p>
-  </details>
-  <details>
-  <summary><h3>D. Membuktikan identitas jumlah barisan dengan menumpuk rekursi</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan rekursi barisan dengan faktor 1/(1 − x) menghasilkan pembuktian rapi bagi rumus jumlah kumulatif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan OGF untuk menghitung jumlah parsial barisan rekursif seperti ∑ₖ₌₀ⁿ Fₖ = Fₙ₊₂ − 1.</p>
-  <h4>Poin bahasan</h4><p>Hubungan S(x) = F(x)/(1 − x); manipulasi aljabar pembilang agar memisahkan F(x)/x² dan 1/(1 − x); verifikasi pada n = 0 sampai 5.</p>
-  <h4>Definisi &amp; notasi</h4><p>∑ₖ₌₀ⁿ Fₖ = Fₙ₊₂ − 1 dibuktikan dari F(x)/(1 − x) = (F(x) − x)/x² − 1/(1 − x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis S(x) = G(x)/(1 − x); uji apakah selisih antara S(x) dan versi pergeseran G(x) menyisakan pecahan sederhana; terjemahkan kembali ke bentuk n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek untuk Fibonacci: n = 4 memberi F₀+F₁+F₂+F₃+F₄ = 0+1+1+2+3 = 7, dan F₆ − 1 = 8 − 1 = 7. Latihan: gunakan metode OGF untuk menemukan rumus jumlah parsial suku ganjil F₁ + F₃ + … + F_{2n−1}.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pembuktian dengan matriks Fibonacci Q = [[1,1],[1,0]].</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4C (jumlah parsial) dengan Bab 9C (Fibonacci). Rujukan: Wilf (2006), Bab 1; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa konstanta offset −1 yang berasal dari suku 1/(1 − x).</p>
-  </details>
-  <details>
-  <summary><h3>E. Mengevaluasi ulang keabsahan hasil gabungan terhadap batas kombinatorial</h3></summary>
-  <p><strong>Catatan:</strong> Setiap kali rekursi dan OGF dipadukan, verifikasi balik ke cerita awal menjaga konsistensi logika pemodelan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjalankan uji silang tiga arah antara deskripsi cerita, persamaan rekursi, dan ekspansi OGF.</p>
-  <h4>Poin bahasan</h4><p>Uji n = 0, 1, 2, 3 pada cerita langsung; uji rumus rekursi; uji koefisien hasil ekspansi OGF; rekonsiliasi jika muncul satu saja perbedaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ketiga representasi (cerita, rekursi, koefisien OGF) wajib menghasilkan barisan identik pada setiap nilai uji.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buat tabel mini 4 baris (n = 0..3) dengan kolom 'Hitung Cerita', 'Rekursi', dan 'OGF'; tandai cocok hanya bila ketiga kolom bernilai persis sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada masalah papan 1×n ubin 1×1 dan 1×2: cerita n=0→1, n=1→1, n=2→2, n=3→3; rekursi identik; ekspansi 1/(1−x−x²) = 1+x+2x²+3x³+…. Ketiganya seragam. Latihan: buat tabel verifikasi serupa untuk soal string biner tanpa '00'.</p>
-  <h4>Batas Cakupan</h4><p>Verifikasi hingga n = 4 cukup untuk menangkap kesalahan model; pembuktian absolut tetap bertumpu pada derivasi aljabar.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan ketelitian akhir sebelum mengeksekusi studi kasus puncak Bab 18. Rujukan: Wilf (2006), Bab 1; Graham, Knuth &amp; Patashnik (1994), Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mencocokkan OGF dengan rekursi tanpa mengecek apakah rekursi sendiri sudah sesuai cerita.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengidentifikasi kesalahan pergeseran indeks atau skala pada hasil ekstraksi.</p>
+  <h4>Poin bahasan</h4><p>Cek urutan operasi (tarik $x^k$ sebelum skala); cek indeks negatif bernilai $0$; verifikasi contoh kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $\frac{c x^k}{(1 - rx)^m}$, koefisien $[x^n]$ adalah $0$ jika $n \lt k$, dan bernilai $c r^{n-k} \binom{n-k+m-1}{m-1}$ jika $n \ge k$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan $n \ge k$. 2) Hitung $j = n - k$. 3) Evaluasi $c \cdot r^j \cdot \binom{j+m-1}{m-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $\frac{2x}{(1-3x)^2}$ untuk $n=3$: $j = 3-1 = 2$, maka $[x^3] = 2 \cdot 3^2 \cdot \binom{3}{1} = 2 \cdot 9 \cdot 3 = 54$. <strong>Latihan:</strong> Hitung $[x^4]$ dari $A(x) = \frac{x^2}{(1-2x)^3}$. <strong>Kunci:</strong> $j = 4 - 2 = 2, m = 3, r = 2$: $[x^4] = 2^2 \cdot \binom{2+3-1}{2} = 4 \cdot \binom{4}{2} = 4 \cdot 6 = 24$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada audit bentuk tunggal $\frac{c x^k}{(1-rx)^m}$. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan dipakai ulang pada Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $r^n$ alih-alih $r^{n-k}$ setelah menarik faktor $x^k$.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penukaran uang</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup membedah masalah klasik penukaran uang (coin change) secara tuntas dari model OGF, reduksi bertahap, dekomposisi kuasi-polinomial, hingga verifikasi.</p>
+<summary><h2>Bab 11: Tabel Fungsi Pembangkit Dasar</h2></summary>
+<p><strong>Catatan:</strong> Menyusun referensi ringkas pasangan barisan, fungsi pembangkit tertutup, dan rumus koefisien $[x^n]$ yang paling sering dipakai.</p>
   <details>
-  <summary><h3>A. Merumuskan OGF penukaran uang dengan koin tak terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Setiap pecahan koin d menyumbangkan satu faktor geometri 1/(1 − xᵈ) di mana pangkatnya melambangkan total nominal.</p>
+  <summary><h3>A. Kolom barisan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan daftar barisan kanonik yang wajib masuk dalam tabel rujukan dasar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun fungsi pembangkit resmi untuk cacah cara menukar nominal n dengan himpunan pecahan koin tertentu.</p>
-  <h4>Poin bahasan</h4><p>Koin tidak membedakan urutan pengambilan (misal 1+2 sama dengan 2+1); peran stok tak terbatas; normalisasi FPB bila seluruh pecahan kelipatan 100 atau 500.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pecahan koin D = {d₁, d₂, …, dₖ} tanpa batas stok, C(x) = ∏ᵢ₌₁ᵏ 1/(1 − x^{dᵢ}).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi nominal target dan seluruh pecahan dengan FPB-nya agar eksponen sesederhana mungkin; bentuk satu faktor 1/(1 − xᵈ) per jenis koin; kalikan semua faktor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk koin Indonesia {Rp100, Rp200, Rp500}, bagi semua dengan 100 sehingga D = {1, 2, 5} dan C(x) = 1/((1−x)(1−x²)(1−x⁵)). Menukar Rp1.000 setara mencari [x¹⁰]C(x). Latihan: susun OGF untuk pecahan {1, 5, 10, 25}.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan menukar uang yang membedakan urutan pemberian (misal 1+2 berbeda dari 2+1) merupakan komposisi, bukan masalah koin biasa.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan kembali Bab 6C (faktor berbobot) dan Bab 15D (distribusi anggaran). Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung penukaran koin dengan mengasumsikan urutan penting memakai rekursi cₙ = cₙ₋₁ + cₙ₋₂ + cₙ₋₅ (ini justru menghitung komposisi terurut!).</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengklasifikasikan barisan diskrit standar menurut pola pertumbuhannya (konstan, geometri, binomial, segitiga).</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan barisan: indikator/konstan, geometri, polinom kecil ($n, n+1, \binom{n}{k}$), dan binomial berhingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar barisan inti untuk penghitungan diskrit mencakup: $(1,1,1,\dots)$, $(r^n)$, $(n+1)$, $(n)$, $\binom{n+k-1}{k-1}$, dan $\binom{m}{n}$ ($0 \le n \le m$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Urutkan barisan dari yang paling dasar (konstan) hingga binomial negatif. 2) Tuliskan minimal 4 suku awal dan rumus eksplisit $a_n$ dengan syarat indeks $n \ge 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan segitiga $(1, 3, 6, 10, \dots)$ ditulis sebagai $a_n = \binom{n+2}{2}$ untuk $n \ge 0$. <strong>Latihan:</strong> Tuliskan rumus eksplisit $a_n$ ($n \ge 0$) untuk barisan $(0, 1, 2, 3, 4, \dots)$ dan $(1, 2, 4, 8, \dots)$. <strong>Kunci:</strong> $(0, 1, 2, 3, 4, \dots) \to a_n = n$; $(1, 2, 4, 8, \dots) \to a_n = 2^n$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan fungsi pembangkit eksponensial (EGF) maupun fungsi pembangkit momen (Probabilitas Buku 16). <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh barisan dari Bab 1–8 menjadi satu referensi terstruktur.</p>
+  <h4>Kesalahan umum</h4><p>Menulis rumus $a_n$ mulai dari $n=1$ di dalam tabel yang standarnya mulai dari $n=0$.</p>
   </details>
   <details>
-  <summary><h3>B. Menghitung penukaran nominal kecil dengan pembaruan bertahap (tabel DP-OGF)</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan satu faktor 1/(1 − xᵈ) berarti memperbarui tabel koefisien menggunakan c_baru[i] = c_lama[i] + c_baru[i − d].</p>
+  <summary><h3>B. Kolom deret</h3></summary>
+  <p><strong>Catatan:</strong> Memasangkan setiap barisan kanonik dengan deret pangkat formal dan bentuk tertutup bakunya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak koefisien [xⁿ]C(x) secara super cepat dan bebas salah hitung memakai tabel baris demi baris.</p>
-  <h4>Poin bahasan</h4><p>Kesesuaian aljabar (1 − xᵈ)C_baru = C_lama dengan relasi c_baru[i] = c_lama[i] + c_baru[i − d]; peran tabel sebagai simulasi perkalian deret berurutan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk menambah koin bernilai d: c_baru[i] = c_lama[i] jika i kurang dari d, dan c_baru[i] = c_lama[i] + c_baru[i − d] jika i ≥ d.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari baris awal [1, 0, 0, …, 0] (panjang n + 1); untuk tiap koin d, perbarui array dari kiri ke kanan dengan menambahkan nilai d posisi di kirinya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk D = {1, 2, 5} hingga n = 10: setelah d=1 → [1,1,1,1,1,1,1,1,1,1,1]; setelah d=2 → [1,1,2,2,3,3,4,4,5,5,6]; setelah d=5 → [1,1,2,2,3,4,5,6,7,8,10]. Jadi [x¹⁰] = 10 cara menukar Rp1.000! Latihan: perluas tabel hingga n = 12 dan daftarkan seluruh 10 cara untuk n = 10.</p>
-  <h4>Batas Cakupan</h4><p>Efektif untuk n menengah; pemrograman komputer untuk n raksasa menjadi bahasan mata kuliah Algoritma.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan secara konkret arti aljabar 1/(1 − xᵈ) dengan prosedur pengisian tabel yang anti-salah. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Memperbarui array dari kanan ke kiri (yang hanya cocok untuk stok koin 1 buah) bukannya dari kiri ke kanan.</p>
+  <h4>Tujuan</h4><p>Peserta mampu melengkapi kolom bentuk tertutup dari tabel fungsi pembangkit dasar dengan tepat.</p>
+  <h4>Poin bahasan</h4><p>Bentuk $(1+x)^m$, $\frac{1}{1-x}$, $\frac{1}{1-rx}$, $\frac{1}{(1-x)^k}$, $\frac{x}{(1-x)^2}$, dan $\frac{1}{1-x^d}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tujuh identitas inti: $(1+x)^m \leftrightarrow \binom{m}{n}$; $\frac{1}{1-rx} \leftrightarrow r^n$; $\frac{1}{(1-x)^k} \leftrightarrow \binom{n+k-1}{k-1}$; $\frac{1}{(1-rx)^k} \leftrightarrow r^n \binom{n+k-1}{k-1}$; $\frac{x}{(1-x)^2} \leftrightarrow n$; $\frac{1}{1-x^d} \leftrightarrow [d \mid n]$; $\frac{1-x^{m+1}}{1-x} \leftrightarrow [0 \le n \le m]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Cantumkan bentuk deret $\sum a_n x^n$ di kolom tengah. 2) Cantumkan bentuk tertutup ternormalisasi di kolom kanan. 3) Tambahkan keterangan indeks mulai jika tidak dari $n=0$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Entri binomial berhingga: $(1+x)^m = \sum_{n=0}^{m} \binom{m}{n} x^n$ dengan $[x^n] = 0$ untuk $n \gt m$. <strong>Latihan:</strong> Pasangkan bentuk tertutup untuk barisan $a_n = (n+1) 2^n$ dan barisan $a_n = 1$ bagi $n$ kelipatan $3$ ($0$ selainnya). <strong>Kunci:</strong> $a_n = (n+1)2^n \leftrightarrow \frac{1}{(1-2x)^2}$; indikator kelipatan $3 \leftrightarrow \frac{1}{1-x^3}$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk fungsi pembangkit biasa dasar; bentuk lanjut seperti bilangan Catalan/logaritma di luar cakupan tabel pemula ini. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Pasangan langsung bagi Bab 11A dan rujukan utama Bab 12–18.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar antara $\frac{1}{(1-x)^2}$ (untuk $n+1$) dan $\frac{x}{(1-x)^2}$ (untuk $n$).</p>
   </details>
   <details>
-  <summary><h3>C. Rumus tertutup untuk koin {1, 2} dan koin {1, 2, 5}</h3></summary>
-  <p><strong>Catatan:</strong> Dengan sedikit aljabar pecahan parsial atau pembagian pola modulo KPK, kita memperoleh rumus satu baris yang berlaku untuk n berapapun.</p>
+  <summary><h3>C. Contoh pengisian</h3></summary>
+  <p><strong>Catatan:</strong> Mendemonstrasikan pengisian satu baris tabel secara lengkap mulai dari barisan hingga verifikasi koefisien.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan rumus tertutup langsung untuk kasus koin dua pecahan {1, 2} dan mengenali pola kuasi-polinomial {1, 2, 5}.</p>
-  <h4>Poin bahasan</h4><p>Untuk {1, 2}: cₙ = ⌊n/2⌋ + 1; untuk {1, 2, 5}: perilaku periodik modulo 10 akibat penyebut (1−x)(1−x²)(1−x⁵); bentuk pembulatan terdekat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk D = {1, 2}: [xⁿ](1/((1−x)(1−x²))) = ⌊n/2⌋ + 1. Untuk D = {1, 2, 5}: rumus asimtotik utama ~ (n + 4)²/20 + koreksi periodik kecil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada {1, 2}, ubah 1/(1−x) menjadi (1+x)/(1−x²) sehingga diperoleh (1+x)/(1−x²)², lalu pisahkan n genap dan ganjil. Untuk {1, 2, 5}, kelompokkan berdasarkan sisa n mod 10.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji rumus {1, 2}: n = 7 memberi ⌊7/2⌋ + 1 = 4 (yakni 7×1, 5×1+1×2, 3×1+2×2, 1×1+3×2). Cek {1, 2, 5} untuk n = 10: (10+4)²/20 = 196/20 = 9,8 → dibulatkan 10 cara. Latihan: turunkan rumus eksak untuk D = {1, 3}.</p>
-  <h4>Batas Cakupan</h4><p>Penurunan penuh rumus kuasi-polinomial untuk 4+ pecahan besar seperti {1, 5, 10, 25, 50} tidak diwajibkan secara manual.</p>
-  <h4>Keterkaitan</h4><p>Memadukan teknik Bab 8E, Bab 10, dan pemahaman laju pertumbuhan Bab 16E. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba mengasumsikan rumus tertutup koin hanya berupa satu polinomial tunggal tanpa komponen pembulatan atau sisa modulo.</p>
+  <h4>Tujuan</h4><p>Peserta mampu mengisi minimal dua baris tabel baru dengan menurunkan bentuk tertutupnya terlebih dahulu.</p>
+  <h4>Poin bahasan</h4><p>Pengisian lengkap: barisan, deret, bentuk tertutup, syarat indeks, dan satu uji nilai $n=3$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap baris baru yang ditambahkan ke tabel dasar wajib menyertakan pembuktian singkat atau substitusi dari baris sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari entri dasar (misal $\frac{1}{1-x}$). 2) Terapkan substitusi atau pergeseran untuk mendapat entri baru. 3) Verifikasi dengan menghitung $[x^3]$ dari kedua sisi.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Mengisi baris $a_n = (-1)^n (n+1)$: substitusi $x \to -x$ pada $\frac{1}{(1-x)^2}$ menghasilkan $\frac{1}{(1+x)^2}$ (uji $n=3$: $-4$). <strong>Latihan:</strong> Lengkapi baris tabel untuk $a_n = 2^n$ bagi $n \ge 1$ (dan $a_0 = 0$) beserta uji pada $n=3$. <strong>Kunci:</strong> Barisan: $(0, 2, 4, 8, \dots)$ | Bentuk tertutup: $\frac{2x}{1-2x}$ | Uji $n=3$: $[x^3] = 2 \cdot 2^{3-1} = 8$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pengisian baris turunan sederhana (1 langkah dari tabel dasar). <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan pemakaian tabel sebagai alat kerja aktif pada Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan bentuk tertutup hasil hafalan tanpa melakukan satu uji substitusi $n$ kecil.</p>
   </details>
   <details>
-  <summary><h3>D. Variasi stok koin terbatas dan syarat minimal tiap pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Ketika laci kasir hanya punya 3 keping koin 200-an, faktornya otomatis memendek menjadi (1 − x⁸)/(1 − x²).</p>
+  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <p><strong>Catatan:</strong> Mengaudit konsistensi seluruh entri tabel rujukan dasar agar bebas dari salah tanda atau salah indeks.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyesuaikan model penukaran uang untuk kondisi stok koin terbatas maupun syarat wajib memakai koin tertentu.</p>
-  <h4>Poin bahasan</h4><p>Penerapan faktor hingga (1 − x^{(u+1)d})/(1 − xᵈ); faktor batas bawah x^{ld}/(1 − xᵈ); pembaruan tabel dari kanan ke kiri khusus untuk stok 1 keping.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koin bernilai d dengan stok minimal l dan maksimal u memiliki faktor x^{ld}(1 − x^{(u−l+1)d})/(1 − xᵈ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tarik semua nominal minimal ke depan untuk mengurangi target n; terapkan pembatasan atas pada tiap jenis koin; hitung sisa koefisien memakai ekspansi atau tabel berurutan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menukar n = 10 dengan koin 1 (tanpa batas), koin 2 (maks 2 keping: 1+x²+x⁴), koin 5 (wajib tepat 1 keping: x⁵). Geser target: 10 − 5 = 5, lalu hitung [x⁵]((1+x²+x⁴)/(1−x)) = 1 + 1 + 1 = 3 cara. Latihan: cari banyak cara menukar n = 10 jika stok koin 1 maks 4, koin 2 maks 3, koin 5 maks 1.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup optimasi meminimalkan banyak keping koin (greedy atau coin-change minimum).</p>
-  <h4>Keterkaitan</h4><p>Menyatukan Bab 8C (batas bawah-atas) ke dalam kasus penukaran uang. Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi nominal target saat menetapkan koin tertentu wajib dipakai minimal satu keping.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menguji baris mana pun di dalam tabel dengan mencocokkan nilai $a_0, a_1, a_2$ dan rasio suku.</p>
+  <h4>Poin bahasan</h4><p>Uji $n=0$ (suku konstanta); uji tanda berganti; uji $x=0$ pada pecahan rasional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap baris $a_n \leftrightarrow A(x)$ dalam tabel, wajib berlaku $A(0) = a_0$ serta $[x^1]A(x) = a_1$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Substitusikan $x=0$ ke bentuk tertutup dan pastikan sama dengan $a_0$. 2) Hitung suku $x^1$ dan $x^2$ secara aljabar. 3) Koreksi segera bila ada perbedaan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Cek baris $a_n = n \leftrightarrow \frac{x}{(1-x)^2}$: $A(0) = 0 = a_0$, dan $x(1+2x+3x^2+\dots) = x + 2x^2 + 3x^3 + \dots$. <strong>Latihan:</strong> Temukan kesalahan pada entri tabel berikut: $a_n = 3^n \leftrightarrow \frac{3}{1-3x}$. <strong>Kunci:</strong> Saat $x=0$, $\frac{3}{1-3x}$ bernilai $3$, padahal $a_0 = 3^0 = 1$. Bentuk yang benar adalah $\frac{1}{1-3x}$.</p>
+  <h4>Batas Cakupan</h4><p>Audit terfokus pada tabel dasar fungsi pembangkit biasa. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keandalan rujukan sebelum melangkah ke Bab 12 (Kesalahan umum).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan faktor pengali tambahan di pembilang yang sebenarnya sudah terserap oleh $r^0 = 1$.</p>
   </details>
   <details>
-  <summary><h3>E. Sintesis penutup: kerangka kerja menyeluruh dari soal ke jawaban terverifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Seluruh isi Buku 16 bermuara pada satu kebiasaan berpikir runtut yang dapat diterapkan pada sembarang masalah penghitungan diskrit.</p>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Latihan cepat memilih baris tabel yang tepat dan membaca koefisien $[x^n]$ secara langsung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum alur kerja utuh dari identifikasi masalah, pemodelan OGF, penyederhanaan, ekstraksi koefisien, hingga verifikasi akhir.</p>
-  <h4>Poin bahasan</h4><p>Daftar periksa lima tahap (model → normalisasi → sederhanakan → ekstrak → verifikasi tiga lapis); refleksi keterkaitan dengan Buku 14, Buku 15, dan cabang lanjutan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Alur produksi solusi OGF: (1) pastikan urutan tak diperhatikan, (2) bangun faktor independen, (3) normalisasi/sederhanakan bentuk tertutup, (4) ekstrak [xⁿ], (5) verifikasi n kecil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Terapkan lima tahap tersebut secara berurutan pada setiap masalah baru tanpa melompati tahap 1 (cek urutan) dan tahap 5 (uji n kecil).</p>
-  <h4>Contoh &amp; latihan</h4><p>Proyek mini penutup: tentukan banyak cara menukar uang Rp2.000 dengan koin {Rp100, Rp200, Rp500, Rp1.000} tanpa batas (D = {1, 2, 5, 10}, target n = 20) dengan tabel bertahap, lalu konfirmasi ulang memakai pembagian kasus jumlah koin 10 (0, 1, atau 2 keping). Latihan: uji pemahaman lintas bab dengan membuat 1 soal cerita orisinal berbatas bawah-atas dan paritas beserta kunci verifikasinya.</p>
-  <h4>Batas Cakupan</h4><p>Penutup cakupan Matematika Diskrit — Rumpun 03 (Rekursi dan Fungsi Pembangkit); teori graf dasar dilanjutkan pada Buku 17.</p>
-  <h4>Keterkaitan</h4><p>Menutup secara resmi Buku 16 sekaligus menyiapkan transisi mulus menuju Rumpun 04: Teori Graf Dasar (Buku 17). Rujukan: Graham, Knuth &amp; Patashnik (1994), Bab 7; Bender &amp; Williamson (2010), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan bahwa OGF hanyalah alat bantu berpikir; tanpa pemahaman definisi variabel dan batas masalah, manipulasi aljabar sesempurna apa pun dapat menjawab pertanyaan yang salah.</p>
+  <h4>Tujuan</h4><p>Peserta mampu menjawab soal pembacaan koefisien memakai tabel dasar tanpa mengulang derivasi dari awal.</p>
+  <h4>Poin bahasan</h4><p>Pencocokan pola $A(x)$ ke tabel; evaluasi $[x^n]$ dengan substitusi nilai $n, r, k, m$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan tabel dasar, evaluasi $[x^n]$ menjadi operasi substitusi parameter langsung: misalnya $[x^n]\frac{1}{(1-rx)^k} = r^n \binom{n+k-1}{k-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Kenali bentuk struktur $A(x)$. 2) Baca parameter ($r, k, m, d$). 3) Substitusikan ke rumus koefisien pada tabel.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dari $\frac{1}{(1-2x)^3}$ ($r=2, k=3$): $[x^2] = 2^2 \binom{2+3-1}{2} = 4 \cdot 6 = 24$. <strong>Latihan:</strong> Gunakan tabel dasar untuk menghitung $[x^3]$ dari $A(x) = \frac{1}{(1+x)^3}$. <strong>Kunci:</strong> Parameter $r=-1, k=3$: $[x^3] = (-1)^3 \binom{3+3-1}{2} = -1 \cdot \binom{5}{2} = -10$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menggunakan entri yang tercantum dalam tabel dasar Bab 11. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan mempersiapkan identifikasi jebakan di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasukkan tanda $(-1)^n$ ketika menggunakan rumus $\frac{1}{(1+x)^k}$ (yakni $r=-1$).</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Daftar Pustaka Utama</h2></summary>
+<summary><h2>Bab 12: Kesalahan Umum Fungsi Pembangkit</h2></summary>
+<p><strong>Catatan:</strong> Membedah kesalahan yang paling sering terjadi saat menyusun, mengalikan, dan membatasi fungsi pembangkit biasa.</p>
+  <details>
+  <summary><h3>A. Salah indeks awal</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi kesalahan pergeseran indeks akibat mengira barisan selalu dimulai dari $a_1$ alih-alih $a_0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengenali dan memperbaiki selisih satu indeks antara barisan dan deret pangkat $x^n$.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan $\sum_{n=0}^{\infty}$ vs $\sum_{n=1}^{\infty}$; kesalahan pada $a_0$ saat mengonversi rekursi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada deret biasa $A(x) = \sum_{n=0}^{\infty} a_n x^n$, suku konstanta selalu $a_0$, sedangkan jumlah mulai $n=1$ adalah $A(x) - a_0$, bukan $A(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Selalu tulis eksplisit $n=0$ pada baris pertama. 2) Bila soal mulai dari $n=1$, tetapkan $a_0 = 0$ secara eksplisit. 3) Cek $[x^0]A(x)$ dan $[x^1]A(x)$ di setiap langkah.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika $a_n = 1$ untuk $n \ge 1$ (dan $a_0=0$), maka $A(x) = \frac{x}{1-x}$, bukan $\frac{1}{1-x}$. <strong>Latihan:</strong> Seorang siswa menulis $\sum_{n=1}^{\infty} 2^n x^n = \frac{1}{1-2x}$. Jelaskan kesalahannya dan tulis bentuk yang benar. <strong>Kunci:</strong> Ruas kiri tidak memuat suku $n=0$ yaitu $2^0 x^0 = 1$. Bentuk benar adalah $\frac{1}{1-2x} - 1 = \frac{2x}{1-2x}$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kesalahan indeks awal $n=0$ vs $n=1$ dalam deret biasa. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Mengulas kembali kewaspadaan dari Bab 1A, Bab 2D, dan Bab 9A.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\sum_{n=1}^{\infty} a_n x^n = A(x)$ saat mengonversi relasi rekurensi sehingga kondisi awal hilang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Salah mengalikan deret</h3></summary>
+  <p><strong>Catatan:</strong> Mengkoreksi kekeliruan perkalian suku demi suku ($a_n b_n$) dan kehilangan suku silang saat mengalikan dua deret.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menemukan suku silang yang hilang ketika mengalikan dua fungsi pembangkit.</p>
+  <h4>Poin bahasan</h4><p>Kesalahan $c_n = a_n b_n$; melupakan pasangan $(k, n-k)$; salah tanda pada ekspansi $(1-x^m)(1-x^p)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Secara umum, $[x^n](A(x)B(x)) = \sum_{k=0}^{n} a_k b_{n-k} \ne a_n b_n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan tabel perkalian atau daftar pasangan $(k, j)$ dengan $k+j=n$. 2) Uji hasil kali polinom dengan $x=1$ ($C(1)=A(1)B(1)$). 3) Pastikan semua tanda positif/negatif ikut dikalikan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $(1 + x)(1 + x) = 1 + 2x + x^2$, bukan $1 + x^2$ (suku silang $x\cdot 1 + 1\cdot x = 2x$ wajib ada). <strong>Latihan:</strong> Temukan kesalahan pada perkalian $(1 - x^2)(1 - x^3) = 1 - x^2 - x^3 - x^5$ dan perbaiki. <strong>Kunci:</strong> Hasil $(-x^2)(-x^3)$ bernilai $+x^5$, bukan $-x^5$. Bentuk benar adalah $1 - x^2 - x^3 + x^5$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk kesalahan aljabar perkalian dua deret pangkat biasa. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 5A–C dan Bab 8A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap koefisien $x^5$ hanya muncul dari $x^2 \cdot x^3$ tanpa memperhatikan tanda negatif keduanya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Lupa pembatasan</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi kesalahan ketika batas atas maksimum atau syarat kelipatan diabaikan dalam penyusunan faktor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu memeriksa apakah setiap syarat verbal pada soal sudah terwakili sebagai eksponen atau pembilang faktor.</p>
+  <h4>Poin bahasan</h4><p>Lupa batas atas ($1 - x^{m+1}$); lupa batas bawah ($x^a$); lupa syarat genap/ganjil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mengganti faktor berbatas $\frac{1-x^{m+1}}{1-x}$ dengan $\frac{1}{1-x}$ akan melebih-hitung semua konfigurasi yang memakai lebih dari $m$ objek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Baca ulang soal dan tandai semua kata kunci pembatas ('maksimal', 'minimal', 'genap', 'ganjil', 'kelipatan'). 2) Cocokkan satu per satu ke faktor fungsi pembangkit. 3) Cek apakah eksponen terkecil dan terbesar tiap faktor masuk akal.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Soal memilih $0$–$2$ apel dan $0$–$5$ jeruk tidak boleh memakai $\frac{1}{(1-x)^2}$; wajib memakai $(1+x+x^2)(1+x+\dots+x^5)$. <strong>Latihan:</strong> Dalam soal membagikan $5$ buku ke $2$ anak dengan maksimal $3$ buku per anak, berapa kelebihan hitungan jika memakai $\frac{1}{(1-x)^2}$? <strong>Kunci:</strong> Tanpa batas: $[x^5](1-x)^{-2} = 6$. Dengan batas: $(1-x^4)^2/(1-x)^2 \Rightarrow [x^5] = 6 - 2(2) = 2$. Kelebihan hitungan adalah $4$ cara (yang melanggar $e_1 \ge 4$ atau $e_2 \ge 4$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada audit syarat pembatasan model pemilihan. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Penguatan langsung Bab 6–8 sebelum memasuki latihan Bab 13–15.</p>
+  <h4>Kesalahan umum</h4><p>Menulis batas atas $m$ menjadi $(1-x^m)$ alih-alih $(1-x^{m+1})$ sehingga nilai tepat $m$ ikut terbuang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun daftar periksa perbaikan 4 tahap ketika jawaban fungsi pembangkit terasa tidak masuk akal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mendiagnosis sumber kesalahan (indeks, faktor, ekspansi, atau ekstraksi) secara sistematis.</p>
+  <h4>Poin bahasan</h4><p>Daftar periksa: (1) definisi $a_0$, (2) eksponen tiap faktor, (3) tanda ekspansi, (4) uji kasus kecil manual.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan model dapat dipisahkan dari kesalahan hitung dengan mencocokkan hasil fungsi pembangkit terhadap pencacahan manual untuk $n$ paling kecil yang tidak nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Periksa kembali arti variabel $n$ dan indeks awal $n=0$. 2) Uji eksponen terkecil dan terbesar tiap faktor. 3) Periksa tanda saat mengekspansi pembilang atau memecah pecahan parsial. 4) Bandingkan 2–3 nilai kecil dengan pencacahan langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bila hasil hitungan soal pemilihan bernilai negatif atau pecahan, pasti ada kesalahan tanda ekspansi atau suku batas $p \le n$ yang terlewat. <strong>Latihan:</strong> Seseorang mendapat jawaban $-2$ untuk banyak cara membagikan $4$ kue ke $2$ anak (maksimal $2$ kue per anak). Langkah perbaikan mana yang langsung menemukan bugnya? <strong>Kunci:</strong> Uji kasus kecil dan periksa faktor pembatas: $[x^4](1+x+x^2)^2 = 1$ (yaitu $(2,2)$). Hasil $-2$ menunjukkan tanda suku $+x^6$ atau salah koefisien pada $(1-x^3)^2 = 1 - 2x^3 + x^6$ (seharusnya $5 - 2\cdot 2 = 1$).</p>
+  <h4>Batas Cakupan</h4><p>Prosedur debugging manual untuk soal fungsi pembangkit tingkat dasar hingga menengah. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori Bab 1–11 menuju rangkaian latihan Bab 13–18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengulang seluruh hitungan dari awal tanpa menguji dulu di tahap mana nilai mulai menyimpang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan pencatatan kesalahan yang pernah ditemukan beserta perbaikannya sebagai bahan evaluasi mandiri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu membuat entri log kesalahan yang berisi kekeliruan awal, penyebab, dan bentuk yang benar.</p>
+  <h4>Poin bahasan</h4><p>Format catatan: jenis kesalahan (indeks/perkalian/batas), contoh salah, koreksi, dan cara mencegah ulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan evaluasi kesalahan yang baik mendokumentasikan satu pemicu uji cepat (misalnya $A(0)=a_0$ atau $G(1)$) agar kesalahan serupa tidak terulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis kembali kesalahan yang terjadi. 2) Identifikasi kategorinya (Bab 12A–C). 3) Tulis versi yang benar dan satu uji verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Entri log: 'Kategori: Lupa pembatas. Salah: pakai $(1-x)^{-2}$ untuk $0 \le e_i \le 3$. Benar: $(1-x^4)^2(1-x)^{-2}$. Uji: cek $[x^7]=0$.' <strong>Latihan:</strong> Tulis satu entri log perbaikan untuk kesalahan mengekstrak $[x^3](1-x)^{-2} = 3$. <strong>Kunci:</strong> Kategori: Salah indeks. Salah: mengira $[x^n](1-x)^{-2}=n$. Benar: $[x^n](1-x)^{-2}=n+1 \Rightarrow [x^3]=4$. Uji: $n=0$ memberi $1$.</p>
+  <h4>Batas Cakupan</h4><p>Menutup bab kesalahan umum sebelum memasuki blok latihan penuh. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 12 ke Bab 13 (Latihan menyusun deret) dan Bab 14 (Latihan perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Hanya mencatat jawaban akhir yang benar tanpa menyebut akar kesalahan sebelumnya.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Latihan Menyusun Deret</h2></summary>
+<p><strong>Catatan:</strong> Kumpulan latihan bertingkat menyusun fungsi pembangkit dari barisan angka, syarat pembatasan, dan kasus campuran.</p>
+  <details>
+  <summary><h3>A. Soal barisan</h3></summary>
+  <p><strong>Catatan:</strong> Latihan mengonversi barisan eksplisit dan rumus suku ke-$n$ menjadi fungsi pembangkit bentuk tertutup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun fungsi pembangkit biasa dari lima jenis barisan standar secara cepat dan akurat.</p>
+  <h4>Poin bahasan</h4><p>Barisan konstan; geometri; berganti tanda; loncatan genap/ganjil; kombinasi linear dua barisan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi barisan ke $A(x)$ memetakan langsung aturan $a_n$ ke deret baku $\frac{c}{1-rx}$, $\frac{x^k}{1-x^d}$, dan kombinasinya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Periksa suku awal $a_0$ dan pola suku berikutnya. 2) Pecah menjadi komponen dasar bila campuran. 3) Tulis $A(x)$ dan cek ulang untuk $n=0, 1, 2$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Barisan $(3, 3, 3, 3, \dots) \to \frac{3}{1-x}$; barisan $(1, 0, 2, 0, 4, 0, \dots) \to \frac{1}{1-2x^2}$. <strong>Latihan:</strong> Susun fungsi pembangkit biasa untuk barisan $(0, 1, 3, 9, 27, \dots)$. <strong>Kunci:</strong> $a_0 = 0$ dan untuk $n \ge 1$, $a_n = 3^{n-1}$. Maka $A(x) = \frac{x}{1-3x}$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada soal barisan eksplisit tanpa narasi objek nyata. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Latihan terapan dari Bab 1–4 dan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menuliskan faktor $x$ di pembilang ketika suku ke-0 bernilai $0$ dan pola mulai di $n=1$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Soal pembatasan</h3></summary>
+  <p><strong>Catatan:</strong> Latihan menerjemahkan berbagai syarat batas bawah, batas atas, dan paritas menjadi faktor fungsi pembangkit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu membentuk produk $G(x)$ yang tepat untuk soal pemilihan berbatas multi-variabel.</p>
+  <h4>Poin bahasan</h4><p>Rentang $[a_i, b_i]$; bilangan genap/ganjil; kelipatan $d$; kombinasi batas bawah dan atas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap variabel dengan kendala domain $D_i \subseteq \mathbb{Z}_{\ge 0}$ menyumbang faktor $F_i(x) = \sum_{e \in D_i} x^e$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tuliskan himpunan nilai sah $D_i$ tiap variabel. 2) Nyatakan $F_i(x)$ dalam bentuk ringkas (polinom atau $\frac{x^a}{1-x^d}$). 3) Kalikan seluruh $F_i(x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> $e_1$ genap ($\ge 0$), $e_2$ ganjil ($\ge 1$), dan $e_3 \in \{0, 1, 2\}$ memberi $G(x) = \frac{1}{1-x^2} \cdot \frac{x}{1-x^2} \cdot (1+x+x^2)$. <strong>Latihan:</strong> Susun fungsi pembangkit untuk $e_1 + e_2 + e_3 = n$ dengan $e_1 \in \{1,2,3\}$, $e_2$ kelipatan $3$ ($\ge 0$), dan $e_3 \ge 2$. <strong>Kunci:</strong> $G(x) = (x + x^2 + x^3) \cdot \frac{1}{1-x^3} \cdot \frac{x^2}{1-x} = \frac{x^3(1-x^3)}{(1-x)(1-x^3)(1-x)} = \frac{x^3}{(1-x)^2}$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada tahap penyusunan $G(x)$ dan penyederhanaan pembilang-penyebut. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6–8 secara terpadu sebelum Bab 13C.</p>
+  <h4>Kesalahan umum</h4><p>Tidak memperhatikan bahwa faktor $(1-x^3)$ pada pembilang dan penyebut dapat saling mencoret secara aljabar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Soal campuran</h3></summary>
+  <p><strong>Catatan:</strong> Latihan gabungan yang memadukan penyusunan deret, penyederhanaan pecahan, dan pembacaan koefisien.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyelesaikan satu soal lengkap dari deskripsi kendala hingga nilai angka $[x^n]$.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi faktor; penyederhanaan aljabar; ekstraksi $[x^n]$; verifikasi kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyederhanaan aljabar seperti $\frac{1-x^3}{1-x^3} = 1$ sah dilakukan pada deret pangkat formal asalkan faktor yang dicoret memiliki suku konstanta tak nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Susun seluruh faktor $G(x)$. 2) Sederhanakan faktor persekutuan yang mungkin. 3) Ekstrak $[x^n]$ memakai metode tercepat (Bab 10D).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada soal Bab 13B di atas, penyederhanaan langsung memberi $G(x) = \frac{x^3}{(1-x)^2}$, sehingga $[x^n] = n - 2$ untuk $n \ge 3$ ($0$ untuk $n \lt 3$). <strong>Latihan:</strong> Tentukan $[x^6]$ dari fungsi pembangkit soal Bab 13B tersebut dan cocokkan dengan satu daftar solusi manual. <strong>Kunci:</strong> $[x^6] = 6 - 2 = 4$. Empat solusi $(e_1,e_2,e_3)$: $(1,0,5), (2,0,4), (3,0,3), (1,3,2)$.</p>
+  <h4>Batas Cakupan</h4><p>Soal campuran berdimensi 2–3 variabel agar tetap dapat diverifikasi manual. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 13A–B menuju Bab 13D (Pembahasan).</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan penyederhanaan faktor sehingga harus menghitung ekspansi yang jauh lebih panjang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pembahasan</h3></summary>
+  <p><strong>Catatan:</strong> Pembahasan langkah demi langkah bagi soal barisan, pembatasan, dan campuran lengkap dengan alasan tiap identitas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengevaluasi jawaban sendiri dengan mencocokkan struktur faktor dan penyederhanaannya.</p>
+  <h4>Poin bahasan</h4><p>Alur pembahasan: daftar syarat $\to$ faktor $\to$ bentuk tertutup $\to$ verifikasi suku awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembahasan lengkap selalu menunjukkan alasan setiap penyederhanaan dan menyertakan minimal satu pencocokan numerik (kasus kecil atau substitusi $n$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Periksa apakah tiap faktor awal sudah sesuai syarat. 2) Cek langkah aljabar penyederhanaan. 3) Bandingkan jawaban akhir $[x^n]$ dengan pencacahan langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pencoretan $(1-x^3)$ di Bab 13B, dijelaskan bahwa $(1+x+x^2)(1+x^3+x^6+\dots) = 1+x+x^2+x^3+\dots = \frac{1}{1-x}$ karena setiap bilangan bulat non-negatif unik ditulis $q \cdot 3 + r$ dengan $r \in \{0,1,2\}$. <strong>Latihan:</strong> Jelaskan secara singkat mengapa $(1 + x)(1 + x^2 + x^4 + \dots) = \frac{1}{1-x}$. <strong>Kunci:</strong> Karena setiap bilangan bulat non-negatif dapat ditulis secara unik sebagai jumlah satu bilangan genap ($0,2,4,\dots$) dan satu bilangan dari $\{0,1\}$. Secara aljabar, $(1+x)\frac{1}{1-x^2} = \frac{1+x}{(1-x)(1+x)} = \frac{1}{1-x}$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada justifikasi kombinatorik dan aljabar sederhana dari penyederhanaan deret. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menambah pemahaman konseptual atas Bab 13A–C.</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil pencoretan faktor secara mekanis tanpa memahami maknanya dalam representasi bilangan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan tambahan menyusun deret pembangkit dengan variasi syarat kelipatan dan tanda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyelesaikan dua variasi tambahan penyusunan deret tanpa bantuan tabel.</p>
+  <h4>Poin bahasan</h4><p>Barisan bernilai nol pada indeks tertentu; kendala jumlah minimum yang berbeda tiap variabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola kelipatan $d$ yang dimulai dari $a$ memiliki faktor $x^a + x^{a+d} + x^{a+2d} + \dots = \frac{x^a}{1-x^d}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan nilai terkecil yang memenuhi ($a$). 2) Tentukan langkah kenaikan ($d$). 3) Tulis $\frac{x^a}{1-x^d}$ dan uji tiga nilai pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bilangan ganjil $\ge 3$ memiliki faktor $x^3 + x^5 + x^7 + \dots = \frac{x^3}{1-x^2}$. <strong>Latihan:</strong> Susun fungsi pembangkit untuk bilangan bulat positif yang bersisa $1$ saat dibagi $4$ ($1, 5, 9, 13, \dots$). <strong>Kunci:</strong> $a = 1, d = 4 \Rightarrow F(x) = \frac{x}{1 - x^4}$.</p>
+  <h4>Batas Cakupan</h4><p>Latihan variasi mandiri untuk memantapkan konversi syarat ke deret. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Penguatan sebelum memasuki Bab 14 (Latihan perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{1-x^4}$ sehingga ikut memuat $0$, padahal $0$ bersisa $0$ dibagi $4$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit koefisien dari seluruh soal latihan Bab 13 untuk memastikan bebas kesalahan indeks maupun tanda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menguji dua nilai indeks berbeda ($n$ kecil dan $n$ sedang) pada setiap deret hasil latihan.</p>
+  <h4>Poin bahasan</h4><p>Substitusi nilai uji; pencocokan sisa bagi; verifikasi nilai $0$ di bawah batas bawah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $\frac{x^a}{1-x^d}$, $[x^n] = 0$ apabila $n \lt a$ atau $d \nmid (n-a)$, dan bernilai $1$ selainnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih satu nilai $n \lt a$ (harus $0$). 2) Pilih satu nilai $n = a + md$ (harus $1$). 3) Pilih satu nilai di antara kelipatan (harus $0$).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $\frac{x}{1-x^4}$: $[x^0]=0, [x^1]=1, [x^3]=0, [x^5]=1, [x^9]=1$. <strong>Latihan:</strong> Uji koefisien $[x^4]$, $[x^7]$, dan $[x^{10}]$ pada $F(x) = \frac{x^3}{1-x^2}$. <strong>Kunci:</strong> $[x^4] = 0$ (genap), $[x^7] = 1$ (ganjil $\ge 3$), $[x^{10}] = 0$ (genap).</p>
+  <h4>Batas Cakupan</h4><p>Audit cepat berbasis definisi indikator deret kelipatan. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan membuka Bab 14 (Latihan perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Mengecek hanya $n=1$ atau $n=2$ padahal pola mulai di $n=3$.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Latihan Perkalian Deret</h2></summary>
+<p><strong>Catatan:</strong> Latihan berjenjang menghitung hasil kali dan koefisien $[x^n]$ dari dua, tiga, atau lebih faktor fungsi pembangkit.</p>
+  <details>
+  <summary><h3>A. Soal dua faktor</h3></summary>
+  <p><strong>Catatan:</strong> Latihan perkalian dua polinom pendek dan satu faktor polinom dengan $(1-x)^{-k}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menghitung seluruh suku maupun satu koefisien $[x^n]$ spesifik pada produk dua faktor.</p>
+  <h4>Poin bahasan</h4><p>Konvolusi dua polinom; produk $P(x) \cdot \frac{1}{1-rx}$; pencocokan derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada produk dua faktor $P(x)Q(x)$, koefisien $[x^n]$ adalah jumlah $p_k q_{n-k}$ untuk semua pasangan eksponen $(k, n-k)$ yang muncul di kedua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan seluruh pangkat $x$ di $P(x)$ yang $\le n$. 2) Hitung pasangan $j = n - k$. 3) Ambil $q_j$, kalikan dengan $p_k$, lalu jumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $[x^4](1+2x+x^3)(1+x+x^2+x^4)$: pasangan sah yang muncul di kedua faktor adalah $(0,4) \to 1\cdot 1$ dan $(3,1) \to 1\cdot 1$. Total $[x^4] = 1 + 1 = 2$. <strong>Latihan:</strong> Hitung $[x^4]$ dari produk $(1 + 3x + 2x^2)(2 + x + 4x^3)$. <strong>Kunci:</strong> Pasangan $(k, j)$ dengan $k+j=4$: $(1,3) \to 3\cdot 4 = 12$. (Karena $k=0 \to j=4$ tak ada di faktor kedua, $k=2 \to j=2$ tak ada.) Jadi $[x^4] = 12$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk produk dua faktor polinom berhingga. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Latihan langsung dari Bab 5 (Operasi perkalian deret).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $[x^4]$ pasti memuat pasangan $(0,4)$ atau $(2,2)$ tanpa memeriksa keberadaan suku di tiap faktor.</p>
+  </details>
+  <details>
+  <summary><h3>B. Soal tiga faktor</h3></summary>
+  <p><strong>Catatan:</strong> Latihan mengalikan tiga faktor sekaligus baik berupa polinom maupun pecahan $\frac{1-x^m}{1-x}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengelompokkan tiga faktor secara efisien dan mengekstrak koefisien $[x^n]$.</p>
+  <h4>Poin bahasan</h4><p>Sifat asosiatif $(F_1 F_2) F_3$; penyederhanaan faktor geometri berhingga; seleksi suku relevan $\le n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada produk tiga faktor $\frac{(1-x^a)(1-x^b)(1-x^c)}{(1-x)^3}$, ekspansi pembilang hanya perlu menyimpan suku berderajat $\le n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Kalikan dua faktor pertama terlebih dahulu sambil membuang suku berderajat $\gt n$. 2) Kalikan hasilnya dengan faktor ketiga (buang lagi suku $\gt n$). 3) Terapkan $[x^{n-p}](1-x)^{-3}$ pada tiap suku.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $[x^5]\frac{(1-x^2)(1-x^3)(1-x^4)}{(1-x)^3}$: pembilang $\le x^5$ adalah $1 - x^2 - x^3 - x^4 + x^5$. Maka $[x^5] = \binom{7}{2}-\binom{5}{2}-\binom{4}{2}-\binom{3}{2}+\binom{2}{2} = 21-10-6-3+1 = 3$. <strong>Latihan:</strong> Hitung $[x^4]$ dari $(1 + x + x^2)^3$. <strong>Kunci:</strong> Tulis sebagai $\frac{(1-x^3)^3}{(1-x)^3} = \frac{1 - 3x^3 + \dots}{(1-x)^3}$. Maka $[x^4] = \binom{6}{2} - 3\binom{3}{2} = 15 - 9 = 6$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada tiga faktor dengan pemangkasan pangkat $\gt n$. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan Bab 14A ke kasus multi-faktor Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menghabiskan waktu mengekspansi seluruh suku berderajat tinggi yang lebih besar dari $n$ yang diminta.</p>
+  </details>
+  <details>
+  <summary><h3>C. Soal campuran</h3></summary>
+  <p><strong>Catatan:</strong> Latihan perkalian campuran antara polinom berhingga, $\frac{1}{1-x}$, dan $\frac{1}{1-x^2}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyelesaikan ekstraksi $[x^n]$ dari produk yang memuat faktor loncatan berbeda.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $(1+x+x^2)\frac{1}{(1-x)(1-x^2)}$; konvolusi berurutan; pencocokan paritas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat mengalikan $P(x)$ dengan $Q(x) = \sum q_j x^j$ (deret tak berhingga), $[x^n](P(x)Q(x)) = \sum_{k=0}^{\deg P} p_k q_{n-k}$ dengan $q_{n-k} = 0$ jika $n-k \lt 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ekspansi suku-suku polinom pendek $P(x)$ terlebih dahulu. 2) Cari rumus koefisien $q_m$ untuk faktor tak berhingga $Q(x)$. 3) Jumlahkan $p_k q_{n-k}$ untuk tiap suku di $P(x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $[x^5]\frac{1+x^2}{(1-x)(1-x^2)}$: di sini $q_m = \lfloor m/2 \rfloor + 1$ ($q_5=3, q_3=2$). Maka $[x^5] = q_5 + q_3 = 3 + 2 = 5$. <strong>Latihan:</strong> Hitung $[x^6]$ dari $\frac{1 + 2x^2}{(1 - x^2)^2}$. <strong>Kunci:</strong> Karena $\frac{1}{(1-x^2)^2} = \sum_{m=0}^{\infty} (m+1) x^{2m}$: untuk $x^6$ ($m=3$) koefisien $4$, untuk $x^4$ ($m=2$) koefisien $3$. Maka $[x^6] = 4 + 2(3) = 10$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk produk satu polinom pendek dengan satu deret berpola eksplisit. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 10A dan persiapan Bab 18 (Penukaran uang).</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa untuk $\frac{1}{(1-x^2)^2}$, koefisien $x^6$ adalah $3+1=4$, bukan $6+1=7$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pembahasan</h3></summary>
+  <p><strong>Catatan:</strong> Pembahasan terperinci soal perkalian dua faktor, tiga faktor, dan campuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu meninjau keakuratan setiap langkah pemangkasan derajat dan perhitungan binomial.</p>
+  <h4>Poin bahasan</h4><p>Pembandingan dua cara: ekspansi langsung vs bentuk rasional $(1-x^{m+1})/(1-x)$; verifikasi daftar kombinasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua metode berbeda (ekspansi polinom langsung dan bentuk rasional berpembilang $(1-x^{m+1})$) wajib menghasilkan nilai $[x^n]$ yang identik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $[x^n]$ dengan metode utama. 2) Lakukan pemeriksaan silang memakai pencacahan manual untuk $n$ kecil. 3) Verifikasi seluruh tanda koefisien.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada soal Bab 14B $(1+x+x^2)^3$ untuk $n=4$: tripel $(e_1,e_2,e_3) \in \{0,1,2\}^3$ berjumlah $4$ adalah permutasi $(2,2,0)$ (3 cara) dan $(2,1,1)$ (3 cara). Total $6$ cara, cocok dengan $15-9=6$. <strong>Latihan:</strong> Buktikan bahwa $[x^5](1+x+x^2)^3 = 3$ dengan mendaftar seluruh tripel $(e_1,e_2,e_3) \in \{0,1,2\}^3$ yang berjumlah $5$. <strong>Kunci:</strong> Maksimum per elemen adalah $2$, sehingga hanya permutasi dari $(2,2,1)$ yang berjumlah $5$: $(2,2,1), (2,1,2), (1,2,2)$ (tepat $3$ cara).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada verifikasi silang aljabar dan kombinatorik. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 14A–C sebelum masuk ke soal cerita Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan salah satu permutasi posisi saat melakukan verifikasi manual tripel $(e_1,e_2,e_3)$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit cepat hasil perkalian deret melalui uji derajat maksimum, $C(1)$, dan satu nilai koefisien pembanding.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu memastikan tidak ada faktor pengali atau pangkat yang hilang pada hasil perkalian deret.</p>
+  <h4>Poin bahasan</h4><p>Uji $C(1) = \prod F_i(1)$; uji $C(0) = \prod F_i(0)$; cek koefisien pangkat tertinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $C(x) = F_1(x) F_2(x) F_3(x)$ berupa polinom, maka $C(1) = F_1(1) F_2(1) F_3(1)$ dan $\deg(C) = \deg(F_1)+\deg(F_2)+\deg(F_3)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung hasil kali $F_i(1)$ untuk menguji jumlah koefisien. 2) Pastikan $[x^0]$ sama dengan hasil kali suku konstanta. 3) Cek kesesuaian satu nilai tengah lewat daftar pasangan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $(1+x+x^2)^3$: $C(1) = 3^3 = 27$, $C(0) = 1$, derajat maksimum $6$ dengan $[x^6]=1$. <strong>Latihan:</strong> Periksa apakah klaim $(1+x)^2(1+x^2) = 1 + 2x + 2x^2 + 3x^3 + x^4$ lolos uji $C(1)$. Tentukan koefisien yang salah. <strong>Kunci:</strong> Seharusnya $C(1) = 2^2 \cdot 2 = 8$, tetapi jumlah koefisien ekspansi adalah $1+2+2+3+1 = 9$ (lebih $1$). Koefisien $x^3$ seharusnya $2$, bukan $3$.</p>
+  <h4>Batas Cakupan</h4><p>Audit khusus polinom hasil perkalian beberapa faktor. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dan membuka Bab 15 (Soal cerita pembagian objek).</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan $F_1(1)$ saat menghitung $C(1)$ untuk faktor yang berpangkat.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Soal Cerita Pembagian Objek</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan fungsi pembangkit biasa untuk menyelesaikan soal cerita distribusi objek identik dengan berbagai syarat penerima.</p>
+  <details>
+  <summary><h3>A. Membaca aturan</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi jumlah objek total $n$, jumlah penerima berbeda $k$, dan batas tiap penerima dari naskah soal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengekstrak seluruh variabel, domain, dan kendala pembatasan dari teks soal cerita secara tepat.</p>
+  <h4>Poin bahasan</h4><p>Identik vs berbeda; kendala 'paling sedikit', 'paling banyak', 'genap/ganjil'; penentuan $n$ dan $k$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah distribusi $n$ objek identik ke $k$ wadah berbeda setara dengan mencari banyak solusi bulat $e_1 + e_2 + \dots + e_k = n$ dengan $e_i \in D_i$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan objek yang dibagikan (total $= n$). 2) Tentukan wadah/penerima (banyak $= k$). 3) Catat syarat $D_i$ untuk masing-masing wadah.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> 'Membagikan $8$ bolpoin identik ke $3$ siswa dengan tiap siswa mendapat $1$–$4$ bolpoin' memberi $n=8, k=3$, dan $D_i = \{1,2,3,4\}$. <strong>Latihan:</strong> Ekstrak $n, k,$ dan $D_i$ dari soal: 'Memilih $10$ roti dari toko yang menyediakan roti keju (minimal $2$), cokelat (maksimal $3$), dan pandan (bebas).' <strong>Kunci:</strong> $n=10, k=3$; $D_1 = \{2,3,4,\dots\}$, $D_2 = \{0,1,2,3\}$, dan $D_3 = \{0,1,2,\dots\}$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk objek identik ke wadah berbeda; objek berbeda memerlukan fungsi pembangkit eksponensial (di luar cakupan buku ini). <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan keterampilan pemodelan Bab 6–8 pada narasi kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Menukar nilai $n$ (jumlah objek) dengan $k$ (jumlah wadah/jenis).</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan setiap himpunan syarat penerima $D_i$ menjadi faktor fungsi pembangkit dan menggabungkannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun fungsi pembangkit gabungan $G(x)$ yang sudah rapi dari hasil pembacaan soal.</p>
+  <h4>Poin bahasan</h4><p>Konversi $D_i \to F_i(x)$; penggabungan $x^S$ di pembilang; pengelompokan $(1-x)^k$ di penyebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi pembangkit dari soal distribusi $k$ wadah adalah $G(x) = \prod_{i=1}^{k} F_i(x)$ dengan $F_i(x) = \sum_{e \in D_i} x^e$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis $F_i(x)$ masing-masing wadah. 2) Gunakan bentuk $\frac{1-x^{m+1}}{1-x}$ untuk rentang penuh berbatas. 3) Gabungkan semua faktor ke satu pecahan rasional.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada soal toko roti Bab 15A: keju $\frac{x^2}{1-x}$, cokelat $\frac{1-x^4}{1-x}$, pandan $\frac{1}{1-x}$. Produk: $G(x) = \frac{x^2(1-x^4)}{(1-x)^3}$. <strong>Latihan:</strong> Susun fungsi pembangkit $G(x)$ untuk membagikan $n$ apel identik ke $4$ anak: anak pertama mendapat minimal $1$, anak lain masing-masing $0$–$2$ apel. <strong>Kunci:</strong> $G(x) = \frac{x}{1-x} \cdot \left(\frac{1-x^3}{1-x}\right)^3 = \frac{x(1-x^3)^3}{(1-x)^4}$.</p>
+  <h4>Batas Cakupan</h4><p>Menghasilkan model $G(x)$ siap diekstrak pada Bab 15C. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 15A ke Bab 15C (Mengambil koefisien).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap syarat 'minimal $2$' hanya menambahkan $-2$ pada pembilang bukan faktor $x^2$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengambil koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $[x^n]G(x)$ dari model soal cerita secara akurat menggunakan ekspansi pembilang dan binomial negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menemukan jawaban numerik akhir dari soal cerita distribusi objek.</p>
+  <h4>Poin bahasan</h4><p>Tarik faktor $x^S$; pangkas suku pembilang berderajat $\gt n-S$; evaluasi binomial negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $G(x) = \frac{x^S P(x)}{(1-x)^k}$ dengan $P(x) = \sum c_p x^p$, banyak cara distribusi adalah $\sum_{p \le n-S} c_p \binom{n - S - p + k - 1}{k - 1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Geser target dari $n$ menjadi $m = n - S$. 2) Ekspansi $P(x)$ hingga pangkat $m$. 3) Terapkan $[x^{m-p}](1-x)^{-k}$ pada tiap suku dan jumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada soal toko roti Bab 15A–B ($n=10, S=2, k=3$): $m=8$, $P(x)=1-x^4$. Maka $[x^{10}]G(x) = \binom{10}{2} - \binom{6}{2} = 45 - 15 = 30$. <strong>Latihan:</strong> Hitung banyak cara pada soal Bab 15B ($G(x) = \frac{x(1-x^3)^3}{(1-x)^4}$) untuk $n = 6$. <strong>Kunci:</strong> $S=1 \Rightarrow m = 5$. $(1-x^3)^3 = 1 - 3x^3 + \dots$ (suku $x^6$ diabaikan). $[x^5] = \binom{5+4-1}{3} - 3\binom{2+4-1}{3} = \binom{8}{3} - 3\binom{5}{3} = 56 - 30 = 26$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk ekstraksi nilai numerik $n$ tertentu dari soal cerita. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 8 dan Bab 10 pada soal cerita.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menggeser $n$ menjadi $n - S$ saat memeriksa apakah eksponen pembilang $p \le m$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan kembali angka $[x^n]G(x)$ ke dalam kalimat kesimpulan yang menjawab tepat pertanyaan soal cerita.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyampaikan hasil hitungan dalam bahasa Indonesia baku lengkap dengan satuannya ('cara'/'kombinasi').</p>
+  <h4>Poin bahasan</h4><p>Menjawab konteks asli; menyebut kembali kendala utama; mencatat kasus khusus bila hasilnya $0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesimpulan soal cerita menyatakan: banyaknya cara memenuhi seluruh syarat untuk total $n$ objek adalah tepat $[x^n]G(x)$ cara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis kembali inti pertanyaan soal. 2) Cantumkan nilai numerik $[x^n]G(x)$. 3) Bila hasil $0$, jelaskan apakah $n$ kurang dari jumlah batas bawah atau melebihi jumlah batas atas.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kesimpulan soal toko roti: 'Terdapat tepat $30$ cara memilih $10$ roti yang memenuhi syarat minimal $2$ keju dan maksimal $3$ cokelat.' <strong>Latihan:</strong> Tulis kesimpulan untuk soal membagikan $12$ permen ke $3$ anak jika tiap anak maksimal mendapat $3$ permen. <strong>Kunci:</strong> Batas maksimum total adalah $3 \times 3 = 9 \lt 12$, sehingga $[x^{12}]G(x) = 0$. Kesimpulan: tidak ada cara ($0$ cara) untuk membagikan $12$ permen dengan syarat tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Menghindari jawaban matematis telanjang tanpa konteks soal cerita. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi alur penyelesaian Bab 15A–C sebelum Bab 15E.</p>
+  <h4>Kesalahan umum</h4><p>Tidak menyadari bahwa hasil $0$ menandakan syarat soal mustahil dipenuhi, bukan berarti salah hitung.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Mengarsipkan pemodelan soal cerita lengkap dalam format tabel ringkas agar mudah diverifikasi kembali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu membuat catatan satu halaman ringkas berisi variabel, faktor, ekstraksi, dan kesimpulan.</p>
+  <h4>Poin bahasan</h4><p>Format catatan: identitas $n, k$, faktor tiap wadah, ekspresi $G(x)$, hitungan $[x^n]$, dan kalimat kesimpulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Arsip soal cerita distribusi yang lengkap memungkinkan pembaca mengaudit tiap kendala tanpa membaca ulang seluruh paragraf soal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Catat $(n, k)$ dan semua syarat $D_i$. 2) Tulis faktor $F_i(x)$ dan $G(x)$. 3) Catat langkah ekstraksi beserta satu cek cepat (misal nilai $n$ minimum). 4) Tulis kesimpulan akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Contoh: '$n=10, k=3$ (keju $\ge 2$, cokelat $\le 3$, pandan $\ge 0$) $\Rightarrow G(x)=\frac{x^2(1-x^4)}{(1-x)^3} \Rightarrow [x^{10}]=45-15=30$ cara.' <strong>Latihan:</strong> Buat satu catatan ringkas serupa untuk memilih $4$ buah dari $2$ jenis (apel $\ge 1$, jeruk $\ge 1$). <strong>Kunci:</strong> $n=4, k=2$ (apel $\ge 1$, jeruk $\ge 1$) $\Rightarrow G(x)=\frac{x^2}{(1-x)^2} \Rightarrow [x^4]=[x^2](1-x)^{-2}=3$ cara: $(1,3),(2,2),(3,1)$.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15 dan menyiapkan transisi ke Bab 16 (Menaksir koefisien besar). <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menyambung Bab 15 ke Bab 16–18.</p>
+  <h4>Kesalahan umum</h4><p>Tidak mencantumkan satuan konteks atau lupa menuliskan kendala yang dipakai saat mencatat $G(x)$.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Menaksir Koefisien Besar</h2></summary>
+<p><strong>Catatan:</strong> Mengenali pola pertumbuhan koefisien $a_n$ saat $n$ membesar dari faktor penyebut fungsi pembangkit rasional (suku dominan).</p>
+  <details>
+  <summary><h3>A. Pola deret</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi suku dominan dari kombinasi linear $a_n = c_1 r_1^n + c_2 r_2^n$ ketika $|r_1| \gt |r_2|$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menentukan suku mana yang mendominasi laju pertumbuhan $a_n$ untuk nilai $n$ besar.</p>
+  <h4>Poin bahasan</h4><p>Bandingan rasio $|r_1|$ vs $|r_2|$; laju eksponensial vs polinom; makna 'mendekati $c_1 r_1^n$'.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a_n = c_1 r_1^n + c_2 r_2^n$ dengan $c_1 \ne 0$ dan $|r_1| \gt |r_2|$, maka rasio $\frac{a_n}{c_1 r_1^n} \to 1$ saat $n$ membesar sehingga $c_1 r_1^n$ disebut suku dominan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Uraikan $A(x)$ ke pecahan parsial untuk mendapatkan semua rasio $r_i$. 2) Pilih $r_i$ dengan nilai mutlak $|r_i|$ terbesar. 3) Gunakan sukunya sebagai taksiran utama untuk $n$ besar.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $a_n = 2 \cdot 3^n - 1$, suku $2 \cdot 3^n$ mendominasi karena $|3| \gt |1|$. Untuk $n=5$, $a_5 = 485$ sedangkan $2\cdot 3^5 = 486$ (galat hanya $0{,}2\%$). <strong>Latihan:</strong> Tentukan suku dominan dari $a_n = 5 \cdot 2^n + 100 \cdot (1)^n$ dan bandingkan nilai keduanya pada $n=10$. <strong>Kunci:</strong> Suku dominan adalah $5 \cdot 2^n$ karena $|2| \gt |1|$. Pada $n=10$: $5 \cdot 1024 = 5120$ vs $100$ (suku pertama sudah $\approx 98\%$ dari total).</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan intuitif suku dominan pada kombinasi linear sederhana; analisis singularitas/asimtotik kompleks dibahas di luar buku ini (lihat Wilf Bab 5). <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan dekomposisi Bab 10 dengan estimasi perilaku jangka panjang.</p>
+  <h4>Kesalahan umum</h4><p>Mengira koefisien pengali besar ($100$) selalu mengalahkan rasio eksponensial lebih besar ($2^n$) untuk $n$ besar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Contoh pembanding</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan laju pertumbuhan dua barisan berbeda: geometri ($2^n$) versus polinom ($n+1$ atau $\binom{n+2}{2}$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menunjukkan secara numerik kapan barisan geometri melampaui barisan kuadratik atau linear.</p>
+  <h4>Poin bahasan</h4><p>Uji nilai $n=1, 5, 10$; perbandingan $\frac{1}{(1-x)^3}$ (kuadratik) vs $\frac{1}{1-2x}$ (eksponensial).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap konstanta $k \ge 1$ dan basis $r \gt 1$, suku eksponensial $r^n$ pada akhirnya selalu melampaui suku polinom $\binom{n+k-1}{k-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung kedua rumus untuk beberapa nilai $n$ meningkat. 2) Cari titik silang saat eksponensial mulai lebih besar. 3) Catat selisih pertumbuhannya.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bandingkan $u_n = \binom{n+2}{2}$ (dari $(1-x)^{-3}$) dan $v_n = 2^n$ (dari $(1-2x)^{-1}$): pada $n=5$, $u_5=21 \lt v_5=32$; pada $n=10$, $u_{10}=66 \ll v_{10}=1024$. <strong>Latihan:</strong> Bandingkan nilai $a_n = (n+1)^2$ dan $b_n = 2^n$ untuk $n=4, 6,$ dan $8$. <strong>Kunci:</strong> $n=4$: $25$ vs $16$; $n=6$: $49$ vs $64$; $n=8$: $81$ vs $256$. Eksponensial $2^n$ melampaui $(n+1)^2$ mulai $n=6$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada perbandingan numerik konkret barisan yang dibangkitkan oleh $(1-x)^{-k}$ dan $(1-rx)^{-1}$. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 16A sebelum pemeriksaan ketepatan taksiran pada Bab 16C.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan $a_n \gt b_n$ selamanya hanya karena pada $n=2$ atau $n=4$ nilai $a_n$ lebih besar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Memeriksa</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur galat relatif taksiran suku dominan dibandingkan nilai eksak $a_n$ pada beberapa nilai $n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menghitung selisih mutlak dan persentase galat antara nilai eksak dan taksiran dominannya.</p>
+  <h4>Poin bahasan</h4><p>Galat mutlak $|a_n - \hat{a}_n|$; galat relatif $\frac{|a_n - \hat{a}_n|}{|a_n|} \times 100\%$; tren penyusutan galat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika taksiran $\hat{a}_n = c_1 r_1^n$ digunakan untuk $a_n = c_1 r_1^n + c_2 r_2^n$, maka galat mutlaknya adalah $|c_2 r_2^n|$ dan rasio galatnya sebanding dengan $|r_2/r_1|^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung nilai eksak $a_n$ dan taksiran $\hat{a}_n$. 2) Hitung selisih $|a_n - \hat{a}_n|$. 3) Bagi dengan $|a_n|$ untuk melihat persentase galat relatif.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $a_n = 2^n + 1$ dengan $\hat{a}_n = 2^n$: pada $n=4$, $a_4=17$, galat $1$, galat relatif $1/17 \approx 5{,}9\%$; pada $n=6$, $a_6=65$, galat relatif $1/65 \approx 1{,}5\%$. <strong>Latihan:</strong> Hitung galat mutlak dan galat relatif saat menaksir $a_n = 3^n - 2^n$ dengan $\hat{a}_n = 3^n$ pada $n=4$. <strong>Kunci:</strong> $a_4 = 81 - 16 = 65$, $\hat{a}_4 = 81$. Galat mutlak $= 16$, galat relatif $= 16/65 \approx 24{,}6\%$.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian numerik dasar pada nilai $n$ kecil hingga sedang tanpa kalkulus limit formal. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Membangun kesadaran atas batas ketelitian taksiran Bab 16A–B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap galat relatif sudah nol pada $n=4$ padahal rasio $(2/3)^4 \approx 0{,}198$ masih cukup besar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan cara cepat memperkirakan pertumbuhan koefisien dari bentuk faktor penyebut tanpa mencari seluruh pecahan parsial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu membaca akar terkecil penyebut (atau rasio $|r_i|$ terbesar) sebagai penentu laju tumbuh $a_n$.</p>
+  <h4>Poin bahasan</h4><p>Hubungan penyebut $(1-r_1 x)$ dengan rasio $r_1$; penanda akar terkecil $x_0 = 1/r_1$; perkiraan orde pertumbuhan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada fungsi rasional $A(x) = \frac{P(x)}{Q(x)}$ tanpa pembatalan faktor, faktor $(1 - r x)$ dengan $|r|$ terbesar (ekuivalen dengan akar $x = 1/r$ terdekat ke $0$) menentukan basis eksponensial pertumbuhan $a_n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Faktorkan penyebut $Q(x)$ menjadi bentuk $(1 - r_i x)^{m_i}$. 2) Tentukan nilai $|r_i|$ terbesar. 3) Simpulkan laju pertumbuhan eksponensialnya kira-kira sebanding dengan $r_{\max}^n$ (dikali $n^{m-1}$ jika berulang).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk Fibonacci $F(x) = \frac{x}{1-x-x^2}$, faktor terbesar bernilai $r_1 = \frac{1+\sqrt{5}}{2} \approx 1{,}618$, sehingga $F_n$ tumbuh secepat $\approx \frac{1}{\sqrt{5}}(1{,}618)^n$. <strong>Latihan:</strong> Manakah yang koefisien $[x^n]$-nya tumbuh lebih cepat untuk $n$ besar: $\frac{1}{(1-x)^5}$ atau $\frac{1}{1-1{,}5x}$? Jelaskan. <strong>Kunci:</strong> $\frac{1}{1-1{,}5x}$ tumbuh lebih cepat karena koefisiennya eksponensial $(1{,}5)^n$, sedangkan $\frac{1}{(1-x)^5}$ hanya polinom berderajat $4$ ($\binom{n+4}{4}$).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan kualitatif dan estimasi orde; bukti asimtotik lengkap menggunakan analisis kompleks di luar cakupan buku. <strong>Sumber:</strong> Bender &amp; Williamson (2010), <em>Ordinary Generating Functions</em>, Bab 10 §10.1.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi performa/skala bagi pembaca yang melanjutkan ke algoritma dan rekursi.</p>
+  <h4>Kesalahan umum</h4><p>Memilih akar penyebut paling besar padahal laju pertumbuhan ditentukan oleh akar terkecil (yang memberi $|r|$ terbesar).</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Latihan membandingkan dua fungsi pembangkit berdasarkan pola koefisien besar dan menyusun contoh pembandingnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun satu fungsi pembangkit dengan laju pertumbuhan lebih cepat dari target yang diberikan.</p>
+  <h4>Poin bahasan</h4><p>Menentukan basis rasio lebih besar; menulis bentuk pecahan rasional; menguji pada $n=10$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk menghasilkan pertumbuhan lebih cepat daripada $a_n \approx c r_1^n$, cukup memilih faktor $(1 - r_2 x)^{-1}$ dengan $|r_2| \gt |r_1|$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi basis pertumbuhan maksimum pada $A(x)$. 2) Pilih basis baru $r_2 \gt r_1$. 3) Susun $B(x) = \frac{1}{1-r_2 x}$ dan verifikasi pada $n=5$ atau $10$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika $A(x) = \frac{1}{1-2x}$, maka $B(x) = \frac{1}{1-3x}$ jelas tumbuh lebih cepat ($3^5=243 \gt 2^5=32$). <strong>Latihan:</strong> Susun satu fungsi pembangkit yang koefisien $[x^n]$-nya tumbuh eksponensial lebih cepat dari $2^n$, namun tetap lebih lambat dari $4^n$. <strong>Kunci:</strong> $B(x) = \frac{1}{1-3x}$ (koefisien $3^n$, memenuhi $2^n \lt 3^n \lt 4^n$ untuk semua $n \ge 1$).</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk laju pertumbuhan rasio bulat/rasional sederhana. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 16A–D sebelum Bab 16F.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah pembilang menjadi konstanta lebih besar (misal $\frac{5}{1-2x}$) dan mengira laju pertumbuhan eksponensialnya ikut naik.</p>
+  </details>
+  <details>
+  <summary><h3>F. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Audit nilai taksiran koefisien besar dan perbandingan laju pertumbuhan pada titik uji $n$ konkret.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu memverifikasi bahwa klaim pertumbuhan relatif benar untuk nilai $n$ besar yang diuji.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan rasio $a_{n+1}/a_n$; uji silang koefisien besar vs taksiran dominan; deteksi salah tanda dominan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk barisan yang didominasi oleh $c_1 r_1^n$, rasio suku berurutan $\frac{a_{n+1}}{a_n}$ mendekati nilai $r_1$ saat $n$ membesar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $a_n$ dan $a_{n+1}$ untuk $n$ cukup besar. 2) Hitung rasio $a_{n+1}/a_n$. 3) Bandingkan dengan basis $|r_{\max}|$ yang diduga.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada $a_n = 2^n + 1$: $a_5=33, a_6=65 \Rightarrow 65/33 \approx 1{,}97$, sudah sangat dekat dengan $r_{\max} = 2$. <strong>Latihan:</strong> Hitung rasio $a_5 / a_4$ untuk barisan $a_n = 3^n - 2^n$ dan bandingkan dengan basis dominan $3$. <strong>Kunci:</strong> $a_4 = 65$, $a_5 = 243 - 32 = 211$. Rasio $211 / 65 \approx 3{,}25$, mulai mendekati $3$ dari atas.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi numerik berbasis rasio dua suku berurutan. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan membuka Bab 17 (Gabungan rekursi dan fungsi pembangkit).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai rasio pada $n=1$ atau $n=2$ untuk menyimpulkan nilai basis dominan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Gabungan Rekursi dan Fungsi Pembangkit</h2></summary>
+<p><strong>Catatan:</strong> Sintesis lengkap pemodelan masalah rekursif, penyusunan persamaan $A(x)$, penyelesaian bentuk tertutup, dan pemeriksaan hasil.</p>
+  <details>
+  <summary><h3>A. Membaca soal</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali struktur rekursif dari soal cerita berindeks $n$ dan menuliskan kondisi awal beserta relasi rekurensinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengekstrak relasi rekurensi dan kondisi awal yang sah dari deskripsi masalah berurutan.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi kasus dasar ($a_0, a_1$); hubungan suku ke-$n$ dengan suku sebelumnya; batas indeks berlaku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah pencacahan rekursif dinyatakan lengkap oleh tiga komponen: (1) definisi $a_n$, (2) kondisi awal yang cukup, dan (3) persamaan $a_n = f(a_{n-1}, a_{n-2}, \dots, n)$ beserta batas $n \ge m$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Definisikan arti $a_n$ dengan jelas. 2) Hitung manual $a_0$ dan $a_1$. 3) Turunkan aturan bagaimana konfigurasi ukuran $n$ dibentuk dari ukuran lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Menutupi papan $2 \times n$ dengan ubin $1 \times 2$ memiliki $a_0=1, a_1=1,$ dan $a_n = a_{n-1} + a_{n-2}$ ($n \ge 2$). <strong>Latihan:</strong> Tuliskan kondisi awal dan relasi rekurensi untuk banyak string biner panjang $n$ tanpa dua angka $1$ berurutan ($a_0=1, a_1=2$). <strong>Kunci:</strong> Jika berakhir $0$, sisanya bebas ($a_{n-1}$); jika berakhir $1$, sebelumnya wajib $0$ ($a_{n-2}$). Jadi $a_n = a_{n-1} + a_{n-2}$ ($n \ge 2$) dengan $a_0=1, a_1=2$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada rekursi linear berkoefisien tetap orde 1–2 yang umum muncul di Matematika Diskrit. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 14–15 dengan Bab 9 (Fungsi pembangkit untuk rekursi).</p>
+  <h4>Kesalahan umum</h4><p>Salah menetapkan $a_0$ atau lupa mencatat syarat indeks $n \ge 2$ pada relasi orde 2.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyusun persamaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah relasi rekurensi dan kondisi awal menjadi persamaan aljabar dalam fungsi pembangkit $A(x)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyusun persamaan $A(x)$ yang tepat untuk rekursi orde 1 maupun orde 2 dengan suku non-homogen.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $x^n$; penjumlahan dari $n=m$ sampai $\infty$; substitusi kondisi awal ke dalam $\sum a_n x^n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk rekursi orde 2 $a_n = p a_{n-1} + q a_{n-2} + g(n)$ ($n \ge 2$), persamaan fungsi pembangkitnya adalah $A(x) - a_0 - a_1 x = p x(A(x) - a_0) + q x^2 A(x) + \sum_{n=2}^{\infty} g(n) x^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Kalikan seluruh suku rekursi dengan $x^n$. 2) Jumlahkan mulai $n=m$. 3) Nyatakan tiap $\sum$ dalam $A(x)$ dan kondisi awal. 4) Pindahkan seluruh suku $A(x)$ ke ruas kiri.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk string biner Bab 17A ($a_n = a_{n-1} + a_{n-2}$, $a_0=1, a_1=2$): $A(x) - 1 - 2x = x(A(x)-1) + x^2 A(x) \Rightarrow A(x) = \frac{1+x}{1 - x - x^2}$. <strong>Latihan:</strong> Susun dan isolasi $A(x)$ untuk $a_n = 5a_{n-1} - 6a_{n-2}$ ($n \ge 2$) dengan $a_0 = 1, a_1 = 4$. <strong>Kunci:</strong> $A(x) - 1 - 4x = 5x(A(x)-1) - 6x^2 A(x) \Rightarrow (1 - 5x + 6x^2)A(x) = 1 - x \Rightarrow A(x) = \frac{1-x}{(1-2x)(1-3x)}$.</p>
+  <h4>Batas Cakupan</h4><p>Menghasilkan bentuk tertutup $A(x)$ sebelum tahap pemecahan pecahan parsial. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 9A pada kasus orde 2 yang lebih kaya.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan $a_0$ di dalam $x(A(x) - a_0)$ sehingga pembilang meleset satu suku $x$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menyelesaikan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bentuk tertutup $A(x)$ menjadi pecahan parsial dan membaca rumus eksplisit $a_n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengekstrak rumus eksplisit $a_n$ secara lengkap dari persamaan $A(x)$ hasil Bab 17B.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi pecahan parsial; penyelesaian sistem konstanta $A, B$; konversi ke $a_n = c_1 r_1^n + c_2 r_2^n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A(x) = \frac{p + qx}{(1 - r_1 x)(1 - r_2 x)}$ dengan $r_1 \ne r_2$, terdapat konstanta unik $c_1, c_2$ sehingga $A(x) = \frac{c_1}{1-r_1 x} + \frac{c_2}{1-r_2 x}$ dan $a_n = c_1 r_1^n + c_2 r_2^n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Tulis $p + qx = c_1(1 - r_2 x) + c_2(1 - r_1 x)$. 2) Substitusikan $x = 1/r_1$ untuk $c_1$ dan $x = 1/r_2$ untuk $c_2$. 3) Gabungkan hasilnya ke rumus eksplisit $a_n$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada soal Bab 17B, $A(x) = \frac{1-x}{(1-2x)(1-3x)}$: tulis $1-x = c_1(1-3x)+c_2(1-2x)$. Uji $x=1/2$: $1/2 = c_1(-1/2) \Rightarrow c_1=-1$. Uji $x=1/3$: $2/3 = c_2(1/3) \Rightarrow c_2=2$. Jadi $a_n = 2 \cdot 3^n - 2^n$. <strong>Latihan:</strong> Selesaikan $A(x) = \frac{2 - 5x}{(1 - 2x)(1 - 3x)}$ menjadi rumus eksplisit $a_n$. <strong>Kunci:</strong> $2 - 5x = c_1(1-3x) + c_2(1-2x)$. Uji $x=1/2$: $-1/2 = c_1(-1/2) \Rightarrow c_1 = 1$. Uji $x=1/3$: $1/3 = c_2(1/3) \Rightarrow c_2 = 1$. Jadi $a_n = 2^n + 3^n$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk faktor linear berbeda berderajat 2; akar ganda diulas singkat di Bab 10B. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 9B dan Bab 10B menjadi satu solusi penuh.</p>
+  <h4>Kesalahan umum</h4><p>Salah mensubstitusikan $x = r_1$ alih-alih $x = 1/r_1$ saat mencari konstanta pecahan parsial.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi rumus eksplisit $a_n$ terhadap kondisi awal dan tiga nilai rekursi berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu memastikan rumus $a_n$ memenuhi seluruh persamaan rekurensi asal.</p>
+  <h4>Poin bahasan</h4><p>Uji $n=0, 1, 2, 3$; perbandingan ruas kiri dan kanan rekursi; konfirmasi tidak ada salah tanda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi solusi rekursi memeriksa: (1) nilai $a_0, a_1$ cocok kondisi awal, dan (2) untuk $n=2, 3$, nilai rumus memenuhi $a_n = p a_{n-1} + q a_{n-2} + g(n)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Hitung $a_0, a_1, a_2, a_3$ dari rumus eksplisit. 2) Cocokkan $a_0, a_1$ dengan soal. 3) Masukkan ke relasi rekurensi untuk $n=2$ dan $n=3$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $a_n = 2\cdot 3^n - 2^n$ (Bab 17C): $a_0=1, a_1=4, a_2=14, a_3=46$. Cek: $5(4)-6(1)=14$ dan $5(14)-6(4)=70-24=46$. Benar. <strong>Latihan:</strong> Uji apakah rumus $a_n = 2^n + 3^n$ memenuhi $a_0=2, a_1=5,$ dan $a_n = 5a_{n-1} - 6a_{n-2}$ pada $n=2, 3$. <strong>Kunci:</strong> $a_0=2, a_1=5, a_2=13, a_3=35$. Cek: $5(5)-6(2)=13$ dan $5(13)-6(5)=65-30=35$. Terbukti cocok.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian numerik 4 suku awal; bukti induksi matematis lengkap berada di cabang Logika Matematika. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menjamin ketepatan akhir sebelum rangkuman Bab 17E.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti memeriksa setelah $a_0$ dan $a_1$ cocok padahal kesalahan faktor penyebut baru tampak pada $a_2$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi silang koefisien $A(x)$ lewat pembagian panjang/ekspansi awal untuk mendeteksi salah susun persamaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menguji bahwa $A(x)$ yang disusun di Bab 17B benar-benar membangkitkan barisan soal.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $(Q(x) \cdot A_{\text{deret}}(x)) = P(x)$; audit 3 suku pertama; cek tanda penyebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $A(x) = \frac{P(x)}{Q(x)}$ dan barisan soal berawal $(a_0, a_1, a_2, a_3)$, maka tiga suku pertama hasil kali $Q(x)(a_0 + a_1 x + a_2 x^2 + \dots)$ harus persis sama dengan $P(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Ambil 4 suku awal barisan dari rekursi asal. 2) Kalikan dengan penyebut $Q(x)$ hingga derajat $x^3$. 3) Pastikan koefisien $x^0, x^1, x^2, x^3$ cocok dengan pembilang $P(x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk string biner Bab 17B: $(1 - x - x^2)(1 + 2x + 3x^2 + 5x^3 + \dots) = 1 + (2-1)x + (3-2-1)x^2 + (5-3-2)x^3 + \dots = 1 + x$. Cocok dengan $P(x)=1+x$. <strong>Latihan:</strong> Cek kecocokan $A(x) = \frac{1-x}{1-5x+6x^2}$ terhadap 3 suku awal barisan $(1, 4, 14, \dots)$. <strong>Kunci:</strong> $(1 - 5x + 6x^2)(1 + 4x + 14x^2 + \dots) = 1 + (4-5)x + (14-20+6)x^2 + \dots = 1 - x$. Cocok.</p>
+  <h4>Batas Cakupan</h4><p>Audit cepat sebelum masuk kajian kasus penutup Bab 18. <strong>Sumber:</strong> Wilf (1994), <em>generatingfunctionology</em>, Bab 1 §1.1–§1.2.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan membuka Bab 18 (Kajian kasus penukaran uang).</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek $[x^0]$ pada $Q(x)A(x)$ sehingga kesalahan pada koefisien $a_1$ tidak terdeteksi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Kajian Kasus Penukaran Uang</h2></summary>
+<p><strong>Catatan:</strong> Kajian kasus klasik dari Concrete Mathematics (Graham–Knuth–Patashnik §7.1) yang menghitung banyak cara menukar sejumlah uang menggunakan koin berbeda pecahan.</p>
+  <details>
+  <summary><h3>A. Membaca aturan pecahan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan masalah penukaran uang $n$ menjadi persamaan Diophantine linear non-negatif berdasarkan pecahan koin tersedia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengenali himpunan pecahan koin dan batas jumlah koin tiap pecahan dari narasi kajian kasus.</p>
+  <h4>Poin bahasan</h4><p>Pecahan koin $(d_1, d_2, \dots, d_k)$; syarat urutan tidak diperhatikan; ada tidaknya batas stok koin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menukar nominal $n$ memakai koin bernilai $d_1, d_2, \dots, d_k$ tanpa batas stok setara dengan mencari banyak solusi bulat non-negatif $d_1 e_1 + d_2 e_2 + \dots + d_k e_k = n$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Daftarkan semua nilai pecahan koin (satuan sama, misal ribu rupiah atau sen). 2) Pastikan apakah stok koin tak terbatas atau terbatas. 3) Tetapkan nominal target $n$.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Menukar nominal $10$ (dalam ribuan) memakai koin pecahan $1, 2,$ dan $5$ tanpa batas stok memberi $e_1 + 2e_2 + 5e_3 = 10$. <strong>Latihan:</strong> Tuliskan persamaan nominal untuk menukar uang $8$ satuan menggunakan pecahan $1, 2,$ dan $5$ jika tersedia maksimal $1$ koin pecahan $5$. <strong>Kunci:</strong> $e_1 + 2e_2 + 5e_3 = 8$ dengan $e_1, e_2 \ge 0$ dan $e_3 \in \{0, 1\}$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada penukaran uang dengan kombinasi tanpa memperhatikan urutan koin (bukan permutasi urutan koin). <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Puncak penerapan gabungan Bab 6–8, Bab 14, dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $(2, 5)$ dan $(5, 2)$ sebagai dua cara berbeda padahal keduanya memakai himpunan koin yang sama.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyusun deret</h3></summary>
+  <p><strong>Catatan:</strong> Membangun faktor $\frac{1}{1 - x^{d_i}}$ untuk tiap pecahan koin tak terbatas atau polinom berhingga untuk stok terbatas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menuliskan fungsi pembangkit lengkap bagi masalah penukaran uang dengan berbagai jenis pecahan.</p>
+  <h4>Poin bahasan</h4><p>Koin pecahan $d$ tak terbatas ($\frac{1}{1-x^d}$); stok maksimum $m$ ($\sum_{j=0}^{m} x^{jd}$); perkalian seluruh jenis pecahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pecahan $d_1, \dots, d_k$ tanpa batas stok, fungsi pembangkit banyak cara menukar nominal $n$ adalah $C(x) = \prod_{i=1}^{k} \frac{1}{1 - x^{d_i}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Untuk tiap pecahan $d_i$ tak terbatas, tulis faktor $1 + x^{d_i} + x^{2d_i} + \dots = \frac{1}{1-x^{d_i}}$. 2) Jika stok dibatasi maksimal $m_i$ keping, tulis polinom $1 + x^{d_i} + \dots + x^{m_i d_i}$. 3) Kalikan seluruh faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk pecahan $1, 2,$ dan $5$ tanpa batas stok: $C(x) = \frac{1}{(1-x)(1-x^2)(1-x^5)}$. <strong>Latihan:</strong> Susun fungsi pembangkit $C(x)$ untuk soal Bab 18A (pecahan $1, 2,$ dan $5$ dengan maksimal $1$ koin pecahan $5$). <strong>Kunci:</strong> $C(x) = \frac{1 + x^5}{(1-x)(1-x^2)}$.</p>
+  <h4>Batas Cakupan</h4><p>Model penukaran uang memakai nilai pecahan bulat positif; analisis asimtotik pecahan banyak di luar cakupan buku. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 7D dan Bab 8A pada konteks ekonomi sehari-hari.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\frac{1}{(1-x)^5}$ untuk pecahan koin bernilai $5$, padahal yang benar adalah $\frac{1}{1-x^5}$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengambil koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $[x^n]C(x)$ secara bertahap satu jenis pecahan demi satu jenis pecahan (metode tabel konvolusi bertingkat).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mengekstrak koefisien $[x^n]$ untuk produk pecahan berbeda seperti $\frac{1}{(1-x)(1-x^2)(1-x^5)}$.</p>
+  <h4>Poin bahasan</h4><p>Perkalian bertahap (rekursi konvolusi); rumus $c_k[n] = c_{k-1}[n] + c_k[n - d_k]$; pencacahan terverifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $C_k(x) = \frac{C_{k-1}(x)}{1 - x^{d_k}}$, maka koefisiennya memenuhi rekursi sederhana $c_k[n] = c_{k-1}[n] + c_k[n - d_k]$ (dengan $c_k[m] = 0$ untuk $m \lt 0$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari baris pertama $c_1[n]$ untuk pecahan terkecil ($1$ selalu bernilai $1$). 2) Untuk pecahan $d_2$, isi baris kedua memakai $c_2[n] = c_1[n] + c_2[n - d_2]$. 3) Lanjutkan hingga pecahan terakhir $d_k$ dan baca $c_k[n]$ target.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk pecahan $1, 2,$ dan $5$: $c_2[n] = \lfloor n/2 \rfloor + 1$ ($c_2[0..10] = 1,1,2,2,3,3,4,4,5,5,6$). Lalu $c_3[10] = c_2[10] + c_2[5] + c_2[0] = 6 + 3 + 1 = 10$ cara. <strong>Latihan:</strong> Hitung banyak cara menukar nominal $n = 8$ pada soal Bab 18B ($C(x) = \frac{1 + x^5}{(1-x)(1-x^2)}$). <strong>Kunci:</strong> Di sini $c_2[n] = \lfloor n/2 \rfloor + 1$, maka $[x^8]C(x) = c_2[8] + c_2[3] = (\lfloor 8/2 \rfloor + 1) + (\lfloor 3/2 \rfloor + 1) = 5 + 2 = 7$ cara.</p>
+  <h4>Batas Cakupan</h4><p>Metode tabel konvolusi bertingkat yang sangat akurat dan bebas galat pecahan parsial berderajat tinggi. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 14C dan Bab 17 dengan komputasi tabel diskrit.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa koin pecahan $5$ dapat dipakai lebih dari satu kali pada $n=10$ (sehingga melewatkan $c_2[0]=1$ untuk dua koin $5$).</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan simpulan kajian kasus lengkap beserta verifikasi daftar kombinasi koin dan catatan pengaruh stok koin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu menyajikan hasil kajian kasus penukaran uang secara utuh, terverifikasi, dan bermakna.</p>
+  <h4>Poin bahasan</h4><p>Pernyataan jumlah cara; perbandingan dengan dan tanpa batas stok; contoh daftar kombinasi kunci.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penambahan batas stok pada satu pecahan mengurangi banyak cara tepat sebesar kontribusi suku yang memakai koin melebihi batas stok tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Nyatakan nilai $[x^n]C(x)$ dalam kalimat lengkap. 2) Bandingkan bila ada kendala stok terbatas. 3) Daftarkan sebagian atau seluruh kombinasi koin untuk kasus kecil sebagai bukti.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk $n=10$ dengan pecahan $(1,2,5)$ tanpa batas, ada $10$ cara ($6$ cara tanpa koin $5$, $3$ cara dengan tepat satu koin $5$, dan $1$ cara dengan dua koin $5$). <strong>Latihan:</strong> Tulis daftar lengkap $7$ cara untuk menukar $n = 8$ dengan pecahan $(1, 2, 5)$ dan maksimal $1$ koin pecahan $5$ (soal Bab 18C). <strong>Kunci:</strong> Tanpa koin $5$ ($5$ cara): $(8\cdot 1)$, $(6\cdot 1+2)$, $(4\cdot 1+2\cdot 2)$, $(2\cdot 1+3\cdot 2)$, $(4\cdot 2)$. Dengan $1$ koin $5$ ($2$ cara): $(3\cdot 1+5)$, $(1+2+5)$. Total $7$ cara.</p>
+  <h4>Batas Cakupan</h4><p>Menutup kajian kasus dengan verifikasi kombinatorik penuh. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 8 §8.4.</p>
+  <h4>Keterkaitan</h4><p>Menyimpulkan keseluruhan alur Buku 16 (Fungsi Pembangkit untuk Penghitungan).</p>
+  <h4>Kesalahan umum</h4><p>Hanya menulis angka akhir tanpa memisahkan kasus berdasarkan banyak koin terbesar sehingga sulit diperiksa ulang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mencatat hasil</h3></summary>
+  <p><strong>Catatan:</strong> Mengarsipkan tabel konvolusi bertingkat dan kesimpulan kajian kasus penukaran uang sebagai penutup buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta mampu mendokumentasikan seluruh proses pemodelan, tabel koefisien, dan referensi kajian kasus dengan rapi.</p>
+  <h4>Poin bahasan</h4><p>Struktur arsip akhir: aturan pecahan, fungsi pembangkit $C(x)$, tabel $c_k[n]$, uji silang daftar koin, dan simpulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan kajian kasus akhir memuat identitas pecahan, batas stok, ekspresi $C(x)$, nilai $[x^n]$ yang terverifikasi, serta rujukan sumber primer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Catat himpunan pecahan dan target $n$. 2) Tulis $C(x)$ dan baris ringkas koefisien bertingkat. 3) Verifikasi minimal satu total baris dengan daftar kombinasi manual. 4) Simpan rujukan pustaka.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Arsip contoh: 'Kasus Penukaran Uang $(1,2,5)$, target $n=10$: $C(x)=\frac{1}{(1-x)(1-x^2)(1-x^5)}$, $c_3[10]=c_2[10]+c_2[5]+c_2[0]=6+3+1=10$ cara (terverifikasi).' <strong>Latihan:</strong> Sebutkan tiga elemen wajib dalam catatan akhir agar rekan lain dapat memverifikasi hitungan $c_3[10]=10$ tanpa mengulang dari awal. <strong>Kunci:</strong> (1) Daftar pecahan koin dan status batas stoknya, (2) ekspresi $C(x)$ atau rekursi $c_k[n]=c_{k-1}[n]+c_k[n-d_k]$, dan (3) nilai antara yang dijumlahkan ($c_2[10]=6, c_2[5]=3, c_2[0]=1$).</p>
+  <h4>Batas Cakupan</h4><p>Penutup dokumentatif seluruh Blueprint Buku 16. <strong>Sumber:</strong> Graham, Knuth, &amp; Patashnik (1994), <em>Concrete Mathematics</em> (ed. ke-2), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 16 dalam rumpun 03. Rekursi dan Fungsi Pembangkit cabang Matematika Diskrit.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus baris nilai antara $c_2[n]$ dari catatan sehingga penjumlahan akhir tidak dapat ditelusuri.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka</h2>
+
 <ul>
-  <li>Bender, E. A., &amp; Williamson, S. G. (2010). <em>Foundations of Combinatorics with Applications</em>. University of California, San Diego, Bab 10 (Ordinary Generating Functions).</li>
-  <li>Brualdi, R. A. (2010). <em>Introductory Combinatorics</em> (Ed. 5). Pearson, Bab 7 (Generating Functions and Their Applications).</li>
-  <li>Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994). <em>Concrete Mathematics: A Foundation for Computer Science</em> (Ed. 2). Addison-Wesley, Bab 7 (Generating Functions).</li>
-  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (Ed. 8). McGraw-Hill Education, Seksi 8.4 (Generating Functions).</li>
-  <li>Wilf, H. S. (2006). <em>generatingfunctionology</em> (Ed. 3). A K Peters / CRC Press, Bab 1–2 (Introductory Ideas and Examples; Series).</li>
+  <li>Bender, E. A., &amp; Williamson, S. G. (2010). <em>Foundations of Combinatorics with Applications</em>. University of California, San Diego. <a href="https://mathweb.ucsd.edu/~ebender/CombText/ch-10.pdf">https://mathweb.ucsd.edu/~ebender/CombText/ch-10.pdf</a> (Bab 10: Ordinary Generating Functions, §10.1–§10.2)</li>
+  <li>Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994). <em>Concrete Mathematics: A Foundation for Computer Science</em> (ed. ke-2). Addison-Wesley. (Bab 7: Generating Functions, §7.1–§7.5)</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (ed. ke-8). McGraw-Hill. <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf</a> (Bab 8 §8.4: Generating Functions)</li>
+  <li>Wilf, H. S. (1994). <em>generatingfunctionology</em> (ed. ke-2). Academic Press / University of Pennsylvania. <a href="https://www2.math.upenn.edu/~wilf/gfology2.pdf">https://www2.math.upenn.edu/~wilf/gfology2.pdf</a> (Bab 1 §1.1–§1.2)</li>
 </ul>
-</details>
