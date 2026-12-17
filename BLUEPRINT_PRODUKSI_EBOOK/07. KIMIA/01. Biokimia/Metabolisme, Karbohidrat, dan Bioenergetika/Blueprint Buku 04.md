@@ -40,7 +40,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini membedah distribusi jaringan: hati, otot rangka, dan korteks ginjal dalam kerangka Bab 1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan perbedaan kontribusi tiga organ utama terhadap pasokan glukosa lokal maupun sistemik.</p>
-  <h4>Poin bahasan</h4><p>Hati (75–80% EGP pasca-absorptif), korteks ginjal (20–25% EGP pasca-absorptif melalui glukoneogenesis), otot rangka (glikogen tinggi ~300–400 g tetapi eksklusif lokal).</p>
+  <h4>Poin bahasan</h4><p>Hati sebagai penyumbang utama EGP pasca-absorptif, korteks ginjal melalui glukoneogenesis kompensatoris (rincian persentase dan laju EGP dibahas tuntas pada Bab 19A), dan otot rangka (glikogen tinggi ~300–400 g tetapi eksklusif lokal).</p>
   <h4>Definisi &amp; notasi</h4><p>Enzim penentu ekspor glukosa: glukosa-6-fosfatase (G6PC) pada hati, korteks ginjal, dan usus halus; absen di otot rangka.</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan alur destino G6P: masuk ke lumen RE via SLC37A4 (hati/ginjal) vs masuk ke glikolisis sitosol (otot).</p>
   <h4>Contoh &amp; latihan</h4><p>Massa glikogen otot ~3–4× lebih besar daripada hati namun tidak menaikkan glikemia darah. Latihan: jelaskan efek klinis defisiensi G6PC pada hati.</p>
@@ -336,7 +336,7 @@
   <h4>Poin bahasan</h4><p>Glikogenolisis sitosolik menghasilkan G1P (~3 ATP bersih anaerobik/residu); jalur lisosomal melepaskan glukosa bebas (~2 ATP bersih setelah fosforilasi heksokinase).</p>
   <h4>Definisi &amp; notasi</h4><p>Selisih energi = 1 mol ATP/mol glukosa (ekuivalen ~30,5 kJ/mol standar atau ~50 kJ/mol aktual).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih yield ATP ketika 100 mmol glikogen didegradasi melalui sitosol dibanding seluruhnya melalui lisosom.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jalur lisosomal tidak cocok untuk sprint otot karena lambat dan lebih boros 1 ATP/residu. Latihan: diskusikan mengapa sel mempertahankan jalur lisosomal meskipun kurang efisien secara ATP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: 100 mmol glikogen menghasilkan 300 mmol ATP anaerobik via jalur sitosolik (3 ATP/residu) dibanding 200 mmol ATP via jalur lisosomal (2 ATP/residu), sehingga selisihnya 100 mmol ATP. Jalur lisosomal tidak cocok untuk sprint otot karena lambat. Latihan: diskusikan mengapa sel mempertahankan jalur lisosomal meskipun kurang efisien secara ATP.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup metabolisme lipid lisosomal.</p>
   <h4>Keterkaitan</h4><p>Memperkuat perbandingan termodinamika Bab 3A dan Subbab 5A. Rujukan utama: Roach et al. (2012); Baynes &amp; Dominiczak (2019), Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kedua jalur saling menggantikan secara bebas dalam merespons adrenalin.</p>
@@ -450,7 +450,7 @@
   <h4>Poin bahasan</h4><p>Keseimbangan adenilat kinase (2 ADP ⇌ ATP + AMP); pengikatan AMP ke situs alosterik PYGM b menggeser T → R; kompetisi langsung oleh ATP dan G6P.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstanta kesetimbangan adenilat kinase K_eq ≈ 1; penurunan ATP 10% menaikkan [AMP] bebas hingga beberapa kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung perubahan relatif [AMP] ketika [ATP] turun dari 5,0 mM menjadi 4,5 mM dan [ADP] naik dari 0,05 mM menjadi 0,55 mM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada awal sprint maksimal, lonjakan kecil AMP/IMP langsung memicu PYGM b jauh sebelum kaskade hormon selesai. Latihan: mengapa G6P berlebih mengerem PYGM?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (Keq ≈ 1): [AMP] awal = (0,05)² / 5,0 = 0,0005 mM (0,5 µM), sedangkan saat kerja intens [AMP] melonjak menjadi (0,55)² / 4,5 ≈ 0,0672 mM (67,2 µM), meningkat ~134× sehingga langsung memicu PYGM b jauh sebelum kaskade hormon selesai. Latihan: mengapa G6P berlebih mengerem PYGM?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kinetika miokinase secara struktural penuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kinetika PYGM di Bab 3D–3E. Rujukan utama: Agius (2015); Bergström et al. (1967); Nelson, Cox, &amp; Hoskins (2021), Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira otot membutuhkan fosforilasi penuh PYGM b → a sebelum mampu meningkatkan laju glikogenolisis saat kontraksi awal.</p>
@@ -489,7 +489,7 @@
   <h4>Poin bahasan</h4><p>Hidrolisis fosfokreatin (PCr + ADP → Cr + ATP) dan ATPase otot melepaskan Pi bebas sehingga menaikkan rasio [Pi]/[G1P] intraseluler.</p>
   <h4>Definisi &amp; notasi</h4><p>Peningkatan [Pi] otot dari ~2–5 mM (istirahat) menjadi &gt;15–20 mM selama latihan berat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung perubahan ΔG reaksi fosforolisis saat [Pi] naik 4× sementara [G1P] dijaga tetap 0,2 mM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kenaikan [Pi] bertindak ganda: sebagai substrat langsung PYGM sekaligus pendorong termodinamika reaksi ke arah G1P. Latihan: tafsirkan mengapa defisit PCr awal beriringan dengan lonjakan laktat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (pada 37 °C / 310,15 K): saat [Pi] naik 4× dengan [G1P] tetap 0,2 mM, ΔΔG = −RT ln(4) = −8,314 × 310,15 × 1,3863 ≈ −3,6 kJ/mol, mendorong reaksi ke arah fosforolisis. Kenaikan [Pi] bertindak ganda sebagai substrat PYGM dan pendorong termodinamika. Latihan: tafsirkan mengapa defisit PCr awal beriringan dengan lonjakan laktat.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metabolisme kreatin kinase secara lengkap.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan termodinamika fosforolisis (Bab 3A) dengan praktik olahraga. Rujukan utama: Agius (2015); Bergström et al. (1967); Nelson, Cox, &amp; Hoskins (2021), Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perubahan konsentrasi substrat Pi sebagai penggerak laju glikogenolisis otot.</p>
@@ -502,7 +502,7 @@
   <h4>Poin bahasan</h4><p>PKA dan PhK memfosforilasi fosforilase (AKTIF) dan glikogen sintase (INAKTIF) secara serentak; PP1 membalikkan keduanya secara terpadu (sintase AKTIF, fosforilase INAKTIF).</p>
   <h4>Definisi &amp; notasi</h4><p>Siklus substrat sia-sia: 1 putaran Glikogen_n → G1P → UDP-Glc → Glikogen_n menghabiskan 1 ikatan fosfoanhidrida berenergi tinggi (UTP → UDP + Pi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kerugian energi harian jika hanya 1% cadangan glikogen hati mengalami siklus sia-sia 100 kali per hari.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pemisahan kondisi aktif/inaktif oleh status fosforilasi tunggal menghemat ratusan kJ/hari dan menjaga stabilitas suhu. Latihan: analisis akibat kegagalan inhibisi glikogen sintase saat glukagon tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (asumsi cadangan hati 90 g ≈ 0,5 mol unit glukosa): 1% cadangan = 5 mmol; 100 putaran siklus sia-sia membakar 0,5 mol UTP × 30,5 kJ/mol ≈ 15,3 kJ/hari pada kondisi standar (atau ~25 kJ/hari pada ΔG aktual ~50 kJ/mol). Pemisahan kondisi aktif/inaktif menjaga efisiensi energi dan stabilitas suhu. Latihan: analisis akibat kegagalan inhibisi glikogen sintase saat glukagon tinggi.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan secara panjang kaskade GSK3β oleh insulin.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 7; menjadi sejajar dengan pencegahan siklus sia-sia glukoneogenesis via F2,6BP (Bab 16). Rujukan utama: Agius (2015); Bergström et al. (1967); Nelson, Cox, &amp; Hoskins (2021), Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menganggap glikogen sintase dan fosforilase keduanya diaktifkan oleh fosforilasi.</p>
@@ -741,7 +741,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan reaksi ireversibel pemutusan gugus fosfat posisi C1 pada fruktosa-1,6-bisfosfat tanpa menghasilkan ATP.</p>
   <h4>Poin bahasan</h4><p>Reaksi: Fruktosa-1,6-bisfosfat + H₂O → Fruktosa-6-fosfat + Pi (EC 3.1.3.11); ΔG'° ≈ −16,3 kJ/mol.</p>
-  <h4>Definisi &amp; notasi</h4><p>FBP1 hati/ginjal (tetramer homotetramerik) vs FBP2 otot rangka (jauh lebih sensitif terhadap inhibisi AMP).</p>
+  <h4>Definisi &amp; notasi</h4><p>FBP1 hati/ginjal (homotetramer) vs FBP2 otot rangka (jauh lebih sensitif terhadap inhibisi AMP).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan ΔG'° reaksi FBP1 (−16,3 kJ/mol) dengan reaksi kebalikan PFK-1 (−14,2 kJ/mol) untuk membuktikan keduanya tidak dapat saling menggantikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Penjumlahan PFK-1 dan FBP1 adalah hidrolisis bersih 1 ATP menjadi ADP + Pi (−30,5 kJ/mol). Latihan: mengapa FBP1 tidak menghasilkan ATP dengan mentransfer fosfat ke ADP?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang mekanisme alosterik rinci PFK-1 (Buku 01).</p>
@@ -782,7 +782,7 @@
   <h4>Poin bahasan</h4><p>F2,6BP bersaing langsung dengan substrat F1,6BP di situs aktif sekaligus menstabilkan keadaan T yang rentan terhadap AMP; menaikkan Km semu FBP1.</p>
   <h4>Definisi &amp; notasi</h4><p>Konsentrasi fisiologis F2,6BP di hepatosit berubah drastis antara ~1 µM (puasa) dan ~10–20 µM (pasca-makan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung dampak kenaikan F2,6BP dari 1 µM ke 15 µM terhadap rasio kecepatan v / Vmax FBP1 menggunakan persamaan inhibisi kompetitif.</p>
-  <h4>Contoh &amp; latihan</h4><p>F2,6BP adalah regulator alosterik terkuat FBP1 sekaligus aktivator terkuat PFK-1 sehingga menjamin kendali timbal-balik hati. Latihan: tafsirkan mengapa defisiensi FBP1 menyebabkan asidosis laktat parah saat puasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (asumsi ilustratif [F1,6BP] = 10 µM, Km = 5 µM, Ki = 2 µM): pada [F2,6BP] = 1 µM, v/Vmax = 10 / (10 + 5 × 1,5) ≈ 0,57; saat naik ke 15 µM, v/Vmax = 10 / (10 + 5 × 8,5) ≈ 0,19 (turun ~67%). F2,6BP adalah regulator alosterik terkuat FBP1 sekaligus aktivator PFK-1. Latihan: tafsirkan mengapa defisiensi FBP1 menyebabkan asidosis laktat parah saat puasa.</p>
   <h4>Batas Cakupan</h4><p>Enzim pengatur kadar F2,6BP (PFKFB1) dibahas lengkap di Bab 16.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 11 dengan regulasi resiprokal Bab 16. Rujukan utama: Nelson, Cox, &amp; Hoskins (2021), Bab 14; Rodwell et al. (2018), Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan F2,6BP sebagai zat antara jalur metabolik glikolisis/glukoneogenesis; F2,6BP murni molekul sinyal.</p>
@@ -852,7 +852,7 @@
   <h4>Poin bahasan</h4><p>Km G6PC (~2–3 mM) berada di atas kadar G6P basal (~0,1–0,3 mM) sehingga laju hidrolisis naik hampir linier bersama lonjakan G6P. Transkripsi G6PC diinduksi glukagon/kortisol (FOXO1/CREB) dan ditekan insulin.</p>
   <h4>Definisi &amp; notasi</h4><p>Hukum laju mendekati orde pertama: v ≈ (Vmax / Km) · [G6P] ketika [G6P] &lt;&lt; Km.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung peningkatan relatif kecepatan hidrolisis G6PC apabila [G6P] meningkat dari 0,2 mM ke 0,8 mM (Km = 2,5 mM).</p>
-  <h4>Contoh &amp; latihan</h4><p>Respons hampir linier membuat hati cepat melepas glukosa tepat ketika glikogenolisis/glukoneogenesis membanjiri kolam G6P. Latihan: kaitkan over-ekspresi G6PC pada DMT2 dengan hiperglikemia puasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (Km = 2,5 mM): pada [G6P] = 0,2 mM diperoleh v/Vmax = 0,2/2,7 ≈ 0,0741; pada 0,8 mM diperoleh v/Vmax = 0,8/3,3 ≈ 0,2424, sehingga kecepatan meningkat 0,2424 / 0,0741 ≈ 3,27×. Respons hampir linier membuat hati cepat melepas glukosa saat kolam G6P naik. Latihan: kaitkan over-ekspresi G6PC pada DMT2 dengan hiperglikemia puasa.</p>
   <h4>Batas Cakupan</h4><p>Detail aksis FOXO1/CREB diuraikan di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 12A dengan fisiologi diabetes (Bab 21). Rujukan utama: Gerich (2010); Baynes &amp; Dominiczak (2019), Bab 21; Rodwell et al. (2018), Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mengira G6PC selalu bekerja pada kondisi jenuh Vmax pada hepatosit sehat.</p>
@@ -862,7 +862,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini membedah kompartemen g6pc pada ginjal dan usus halus dalam kerangka Bab 12.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran ekstra-hepatik G6PC dalam menjaga homeostasis glukosa saat puasa panjang maupun pasca-operasi.</p>
-  <h4>Poin bahasan</h4><p>Korteks ginjal mengekspresikan kompleks G6PC/SLC37A4 penuh (menyumbang 20–25% EGP pasca-absorptif hingga ~40–50% puasa panjang); enterosit usus halus berkontribusi pada sensasi vena porta.</p>
+  <h4>Poin bahasan</h4><p>Korteks ginjal mengekspresikan kompleks G6PC/SLC37A4 penuh sebagai penyumbang glukoneogenesis kompensatoris (rincian persentase pasca-absorptif dan puasa panjang dibahas pada Bab 19A); enterosit usus halus berkontribusi pada sensasi vena porta.</p>
   <h4>Definisi &amp; notasi</h4><p>Peran khusus G6PC intestinal dalam memicu sinyal saraf aferen vagus ke hipotalamus untuk menekan rasa lapar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan aktivitas G6PC relatif di hati, korteks ginjal, dan usus halus.</p>
   <h4>Contoh &amp; latihan</h4><p>Kompensasi G6PC ginjal memungkinkan kelangsungan hidup pasien dengan gangguan fungsi hati sedang agar terhindar dari hipoglikemia mendadak. Latihan: analisis risiko hipoglikemia pada pasien gagal ginjal kronis yang berpuasa.</p>
@@ -1145,7 +1145,7 @@
   <h4>Poin bahasan</h4><p>Siklus sia-sia PFK-1 + FBP1 menghidrolisis 1 ATP → ADP + Pi per putaran; kontrol timbal-balik oleh F2,6BP dan AMP menekan laju siklus sia-sia hingga &lt;5–10% fluks bersih.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio amplifikasi sensitivitas fluks = perubahan fraksional fluks / perubahan fraksional [F2,6BP].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kehilangan panas dalam kkal/hari bila 10% glukosa plasma (~18 g/hari) berputar sia-sia 50 kali melalui simpul F6P ↔ F1,6BP.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kondisi tertentu (misal hibernasi mamalia atau otot terbang lebah), siklus F6P ↔ F1,6BP sengaja dibocorkan sedikit untuk menghasilkan panas tubuh. Latihan: jelaskan efek mutasi resistensi fosforilasi Ser32Ala pada tikus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: 18 g glukosa = 0,1 mol; 50 putaran siklus sia-sia menghidrolisis 5 mol ATP × 7,3 kkal/mol ≈ 36,5 kkal/hari pada kondisi standar (atau ~60 kkal/hari pada ΔG aktual ~12 kkal/mol). Pada hibernasi mamalia atau otot terbang lebah, kebocoran kecil siklus ini menghasilkan panas. Latihan: jelaskan efek mutasi resistensi fosforilasi Ser32Ala pada tikus.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas termogenesis otot skeletal sarcolipin.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16; menjadi paralel langsung dengan Bab 7E (glikogen). Rujukan utama: Nelson, Cox, &amp; Hoskins (2021), Bab 15; Petersen, Vatner, &amp; Shulman (2017).</p>
   <h4>Kesalahan umum</h4><p>Menganggap siklus substrat selalu memiliki laju nol absolut pada sel sehat; tingkat kebocoran kecil masih berguna bagi sensitivitas sinyal.</p>
@@ -1246,7 +1246,7 @@
   <h4>Poin bahasan</h4><p>Penurunan insulin dan kenaikan bertahap glukagon → aktivasi PYGL hati; cadangan glikogen hati awal ~80–100 g turun tajam; kontribusi glikogenolisis ~50–65% EGP di jam ke-8.</p>
   <h4>Definisi &amp; notasi</h4><p>Laju EGP basal manusia ~10 µmol·kg⁻¹·menit⁻¹ (75–80% hati, 20–25% ginjal).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung waktu habis cadangan 90 g glikogen hati jika dikonsumsi rata-rata 5 g/jam selama fase pasca-absorptif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Setelah 12–18 jam tanpa asupan kalori, cadangan glikogen hati hampir habis sehingga glikemia sepenuhnya bergantung pada glukoneogenesis. Latihan: mengapa olahraga pagi sebelum sarapan menguras glikogen hati jauh lebih cepat?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: cadangan 90 g glikogen hati yang dikonsumsi rata-rata 5 g/jam akan habis dalam 90 / 5 = 18 jam. Setelah 12–18 jam tanpa asupan kalori, glikemia bergantung penuh pada glukoneogenesis (rincian pergeseran kontribusi ginjal dibahas pada Bab 19A). Latihan: mengapa olahraga pagi sebelum sarapan menguras glikogen hati jauh lebih cepat?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perubahan hormon pertumbuhan secara mendalam.</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 1B dan Bab 6–7. Rujukan utama: Cahill (2006); Owen et al. (1969); Baynes &amp; Dominiczak (2019), Bab 21.</p>
   <h4>Kesalahan umum</h4><p>Mengira cadangan glikogen hati mampu menopang puasa penuh selama 2–3 hari.</p>
@@ -1410,7 +1410,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkarakterisasi defisiensi glikogen fosforilase hati (PYGL) dan fosforilase kinase (PhK) yang bergejala lebih ringan.</p>
   <h4>Poin bahasan</h4><p>Hepatomegali ringan-sedang, retardasi pertumbuhan ringan, hipoglikemia ketotik saat puasa panjang; kadar laktat dan asam urat normal; sering membaik secara klinis menjelang pubertas.</p>
-  <h4>Definisi &amp; notasi</h4><p>GSD VI: mutasi PYGL (resesif autosom); GSD IXa: mutasi subunit α PhK hati (terkait-X dominan/resesif).</p>
+  <h4>Definisi &amp; notasi</h4><p>GSD VI: mutasi PYGL (resesif autosom); GSD IXa: mutasi subunit α PhK hati (gen PHKA2, resesif terkait-X).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bedakan gejala klinis GSD VI/IX dari GSD Ia dan GSD III berdasarkan keparahan asidosis laktat, CK, dan respons pemulihan glikemia.</p>
   <h4>Contoh &amp; latihan</h4><p>Aktivitas residual enzim dan glukoneogenesis hati yang utuh menjelaskan mengapa pasien GSD VI jarang membutuhkan infus glukosa kontinu seperti GSD Ia. Latihan: mengapa pemeriksaan genetik molekuler lebih dipilih daripada biopsi hati invasif?</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci seluruh subtipe jarang GSD IXb/IXc.</p>
@@ -1443,7 +1443,7 @@
   <h4>Poin bahasan</h4><p>Pada orang sehat, glukemia puasa seimbang di ~85 mg/dL; pada DMT2, HGP tetap tinggi (~2–3× relatif terhadap glikemia) akibat resistensi insulin hati selektif dan hiperglukagonemia.</p>
   <h4>Definisi &amp; notasi</h4><p>Kontribusi dominan hiperglikemia puasa DMT2 berasal dari peningkatan laju glukoneogenesis, bukan sekadar glikogenolisis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih produksi glukosa harian (g/hari) apabila EGP naik dari 10 menjadi 13 µmol·kg⁻¹·menit⁻¹ pada pasien 70 kg.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hiperglikemia puasa berkorelasi kuat dengan tingginya laju glukoneogenesis hepatik di dini hari dan menjadi target utama terapi lini pertama metformin. Latihan: mengapa hiperglikemia postprandial lebih mencerminkan kegagalan ambilan otot dibanding glukoneogenesis puasa?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (pasien 70 kg): kenaikan EGP sebesar +3 µmol·kg⁻¹·menit⁻¹ (dari 10 ke 13) menghasilkan tambahan 3 × 70 × 1.440 = 302.400 µmol = 0,3024 mol × 180 g/mol = +54,4 g glukosa/hari. Hiperglikemia puasa menjadi target utama metformin. Latihan: mengapa hiperglikemia postprandial lebih mencerminkan kegagalan ambilan otot dibanding glukoneogenesis puasa?</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci komplikasi mikrovaskular retinopati/nefropati diabetes.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan homeostasis Bab 1 dan Bab 18 dengan patologi kronis. Rujukan utama: Petersen, Vatner, &amp; Shulman (2017); Gerich (2010); Devlin (2011), Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menganggap hiperglikemia puasa pada DMT2 murni disebabkan oleh kurangnya ambilan glukosa oleh otot.</p>
@@ -1539,7 +1539,7 @@
   <h4>Poin bahasan</h4><p>Metode air berdeuterium (²H₂O): penandaan atom hidrogen posisi C5 glukosa (hanya terlabel lewat glukoneogenesis) dibagi penandaan posisi C2 glukosa (terlabel oleh kedua jalur). Pelacak ¹³C-laktat/alanin untuk mengukur siklus Cori dan Cahill.</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi glukoneogenesis (%) = [Pengayaan ²H pada C5] / [Pengayaan ²H pada C2] × 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung persentase kontribusi glukoneogenesis apabila rasio pengayaan ²H pada C5 = 0,42% dan pada C2 = 0,70%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Teknik ²H₂O aman tanpa radiasi sehingga menggantikan biopsi hati berulang pada uji klinik metabolik modern. Latihan: tafsirkan perubahan rasio C5/C2 dari 0,35 (puasa 6 jam) ke 0,88 (puasa 24 jam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: rasio pengayaan ²H pada C5 (0,42%) dibagi C2 (0,70%) menghasilkan kontribusi glukoneogenesis = (0,42% / 0,70%) × 100% = 60%. Teknik ²H₂O aman tanpa radiasi sehingga menggantikan biopsi hati berulang pada uji klinik. Latihan: tafsirkan perubahan rasio C5/C2 dari 0,35 (puasa 6 jam) ke 0,88 (puasa 24 jam).</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci protokol spektrometri massa GC-MS atau NMR karbon-13.</p>
   <h4>Keterkaitan</h4><p>Memberi fondasi metodologis atas angka-angka persentase Bab 18 dan Bab 19. Rujukan utama: Madiraju et al. (2014); Foretz et al. (2010); Agius (2015); Salway (2017).</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh karbon yang terlabel ¹³C dari laktat otomatis mencerminkan laju glukoneogenesis total tanpa koreksi pengenceran siklus Krebs.</p>
@@ -1565,7 +1565,7 @@
   <h4>Poin bahasan</h4><p>Kasus 1: kalkulasi biaya energi bersih gabungan siklus Cori + sintesis glukosa dari 2 mol gliserol pada atlet pasca-maraton. Kasus 2: evaluasi pasien hipoglikemia puasa pasca-konsumsi alkohol vs pasien GSD Ia vs defisiensi FBP1.</p>
   <h4>Definisi &amp; notasi</h4><p>Integrasi neraca ATP/GTP/NADH, biomarker laktat/asam urat/CK/BHB, serta respons uji glukagon.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan secara berurutan: (a) neraca ATP kasus 1 dalam kJ/mol; (b) pohon diagnosis diferensial kasus 2 dengan menyingkirkan opsi salah berdasarkan data laboratorium.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kasus atlet dengan 50 mmol laktat (siklus Cori) dan 20 mmol gliserol → glukosa, beban total hati adalah 150 + 20 = 170 mmol ATP-eq. Latihan: modifikasi kasus 2 dengan menambahkan nilai eGFR 20 mL/menit dan bahas pergeseran risiko.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada kasus atlet dengan 50 mmol laktat (siklus Cori) dan 20 mmol gliserol → glukosa, beban total hati adalah 150 + 20 = 170 mmol ATP-eq, setara 0,17 mol × 30,5 kJ/mol ≈ 5,19 kJ pada kondisi standar. Latihan: modifikasi kasus 2 dengan menambahkan nilai eGFR 20 mL/menit dan bahas pergeseran risiko hipoglikemia.</p>
   <h4>Batas Cakupan</h4><p>Tidak memberikan resep medis atau dosis terapi individual.</p>
   <h4>Keterkaitan</h4><p>Menutup keseluruhan Blueprint Buku 04; menyiapkan jembatan menuju rumpun metabolisme lipid atau buku biokimia berikutnya. Rujukan utama: Madiraju et al. (2014); Foretz et al. (2010); Agius (2015); Salway (2017).</p>
   <h4>Kesalahan umum</h4><p>Menyelesaikan kasus klinis tanpa memisahkan mekanisme bioenergetik, status redoks sitosol, dan kompartemen organ.</p>
