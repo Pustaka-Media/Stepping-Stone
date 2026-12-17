@@ -272,9 +272,9 @@
 <h4>Definisi &amp; notasi</h4><p>Tegangan bidang adalah keadaan dengan komponen tegangan pada arah ketiga dianggap nol atau tidak diperlukan dalam model yang sedang digunakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk elemen tegangan bidang kontinu, hitung pusat lingkaran C = (σx + σy)/2 dan jari-jari R = √[((σx - σy)/2)² + τxy²], lalu plot titik acuan (σx, τxy) dan (σy, -τxy) pada bidang σ-τ.</p>
 <h4>Contoh &amp; latihan</h4><p>Elemen pelat menerima σx = 70 MPa, σy = -10 MPa, dan τxy = 30 MPa, sehingga C = 30 MPa dan R = √(40² + 30²) = 50 MPa (σ1 = 80 MPa, σ2 = -20 MPa). Latihan: hitung C dan R bila σx = 50 MPa, σy = 10 MPa, τxy = 15 MPa (kunci: C = 30 MPa; R = 25 MPa).</p>
-<h4>Batas Cakupan</h4><p>Rumus bejana memerlukan dinding tipis, respons elastis, dan tekanan internal; efek ujung, sambungan, serta konsentrasi tegangan tidak tercakup.</p>
-<h4>Keterkaitan</h4><p>Tegangan hoop dan longitudinal dapat menjadi komponen normal awal sebelum analisis transformasi bidang.</p>
-<p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; Gere dan Goodno, Mechanics of Materials.</p>
+<h4>Batas Cakupan</h4><p>Asumsi elemen kecil tegangan bidang (σz = 0, τxz = τyz = 0) dan material kontinu; tidak membahas kriteria kegagalan Buku 38.</p>
+<h4>Keterkaitan</h4><p>Dasar pusat C dan jari-jari R ini digunakan langsung pada Bab 5 untuk menentukan tegangan utama dan bidang utama.</p>
+<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials (10th ed., Bab 9); Engineering LibreTexts, Stress Transformation.</p>
 </details>
 </details>
 <details><summary><h2>Bab 5: Tegangan Utama dan Bidang Utama dari Lingkaran Mohr</h2></summary>
@@ -401,7 +401,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada poros bertakik, σx=50 MPa, σy=10 MPa, τxy=20 MPa memberi R=√(20²+20²)=28,3 MPa. Radius takik dapat menaikkan tegangan setempat, sehingga pemeriksaan tegangan nominal saja belum menjamin ketahanan. Latihan: σx=30, σy=10, τxy=15 MPa; kunci: τmaks,bidang=18,0 MPa.</p>
 <h4>Batas Cakupan</h4><p>Persamaan transformasi tegangan tidak memprediksi umur retak, mutu sambungan, atau laju korosi; gunakan inspeksi dan ketentuan desain yang relevan.</p>
 <h4>Keterkaitan</h4><p>Temuan lokasi rawan membantu menetapkan spesifikasi komponen katalog dan kebutuhan pemeriksaan berkala.</p>
-<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; panduan inspeksi dan standar sambungan yang berlaku.</p>
+<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; AWS D1.1 Structural Welding Code dan API 510.</p>
 </details>
 <details><summary><h3>E. Tegangan Geser Maksimum dalam Bidang dan di Luar Bidang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -412,7 +412,7 @@
 <h4>Contoh &amp; latihan</h4><p>Katalog pasak mencantumkan tegangan geser izin 55 MPa. Hasil analisis sambungan memberi σx=40 MPa, σy=0, τxy=18 MPa; R=√(20²+18²)=26,9 MPa. Rasio izin terhadap hasil=55/26,9=2,04. Latihan: rating 48 MPa dan hasil 32 MPa; kunci: rasio=1,50.</p>
 <h4>Batas Cakupan</h4><p>Contoh mengasumsikan rating katalog memang berupa tegangan geser izin. Kapasitas beban tidak boleh dianggap setara tanpa luas efektif dan metode penilaian produsen.</p>
 <h4>Keterkaitan</h4><p>Untuk bejana tekan dinding tipis, data material dan tekanan desain juga perlu cocok dengan tegangan hoop serta longitudinal hasil perhitungan.</p>
-<p><strong>Sumber:</strong> Katalog teknis pabrikan komponen terpilih; Engineering LibreTexts, Thin-Walled Pressure Vessels.</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett, Shigley's Mechanical Engineering Design (11th ed., Bab 7); DIN 6885 / ASME B17.1.</p>
 </details>
 </details>
 <details><summary><h2>Bab 7: Transformasi Regangan dan Lingkaran Mohr Regangan Sekilas</h2></summary>
@@ -459,7 +459,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika εx=300 με, εy=100 με, dan γxy=80 με, ordinat lingkaran Mohr adalah 40 με, bukan 80 με. Memakai 80 sebagai ordinat akan menghasilkan jari-jari keliru: nilai benar √(100²+40²)=107,7 με. Latihan: untuk γxy=−60 με, berapa ordinat diagram? (kunci: −30 με).</p>
 <h4>Batas Cakupan</h4><p>Persamaan rotasi bergantung pada definisi arah positif sudut dan sumbu. Cocokkan konvensi gambar kerja atau alat ukur sebelum menginterpretasikan tanda hasil.</p>
 <h4>Keterkaitan</h4><p>Catatan bengkel yang menyertakan unit, orientasi, dan sketsa sumbu memudahkan insinyur menelusuri sumber selisih antara hasil ukur dan perhitungan.</p>
-<p><strong>Sumber:</strong> Rujukan: Beer dan Johnston, Mechanics of Materials; manual pemasangan dan kalibrasi sensor regangan yang digunakan.</p>
+<p><strong>Sumber:</strong> Rujukan: Beer dan Johnston, Mechanics of Materials; Vishay Micro-Measurements Tech Note TN-505 dan ASTM E251 regangan yang digunakan.</p>
 </details>
 <details><summary><h3>E. Transformasi Regangan dan Lingkaran Mohr Regangan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -840,7 +840,7 @@
 <h4>Contoh &amp; latihan</h4><p>Diketahui σx=80 MPa, σy=20 MPa, dan τxy=30 MPa. C=50 MPa, R=√(30²+30²)=42,4 MPa, sehingga σ1=92,4 MPa dan σ2=7,6 MPa. Cocokkan pasangan tersebut dengan sumbu grafik yang dinyatakan sumber. Latihan: jika C=40 MPa dan R=10 MPa, tentukan σ1 dan σ2 (kunci: 50 MPa dan 30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Grafik dari edisi atau standar berbeda mungkin memakai konvensi tanda maupun besaran pembanding yang berlainan; verifikasi petunjuk sumber sebelum menarik kesimpulan.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menyiapkan pembacaan data untuk pemeriksaan batas aman pada subbab B, bukan menggantikan kriteria desain Buku 38.</p>
-<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; dokumentasi grafik atau tabel yang secara khusus dirujuk Buku 38.</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett, Shigley's Mechanical Engineering Design (11th ed., Bab 5); ASME BPVC Section VIII Div. 2.</p>
 </details>
 <details><summary><h3>B. Hubungan Tegangan Utama dengan Kriteria Kegagalan Buku 38: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -851,7 +851,7 @@
 <h4>Contoh &amp; latihan</h4><p>Misalkan sumber desain memberi σb=240 MPa, sedangkan hasil hitung tegangan pembanding adalah 80 MPa. Rasio n=240/80=3,0. Angka itu hanya menunjukkan rasio untuk masukan tersebut, bukan keputusan universal; syarat penerimaan tetap merujuk aturan proyek. Latihan: σb=180 MPa dan σd=60 MPa, berapa rasionya (kunci: 3,0).</p>
 <h4>Batas Cakupan</h4><p>Nilai faktor keamanan tidak boleh dipilih hanya dari kebiasaan bengkel. Ketidakpastian beban, mutu bahan, sambungan, dan ketentuan kode berada di luar rasio sederhana ini.</p>
 <h4>Keterkaitan</h4><p>Nilai σd dapat berupa tegangan utama atau besaran lain yang diwajibkan metode Buku 38; pemilihan besaran harus dilakukan sebelum pembagian.</p>
-<p><strong>Sumber:</strong> Buku 38, spesifikasi desain proyek, dan rujukan bahan yang disebut di dalamnya; Hibbeler, Mechanics of Materials, untuk transformasi tegangan.</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett, Shigley's Mechanical Engineering Design (11th ed., Bab 5); ASME BPVC Section VIII Div. 2.</p>
 </details>
 <details><summary><h3>C. Hubungan Tegangan Utama dengan Kriteria Kegagalan Buku 38: Mode Gagal yang Harus Dicegah</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -862,7 +862,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada keadaan utama σ1=100 MPa, σ2=20 MPa, dan σ3=−40 MPa, diperoleh τmaks=[100−(−40)]/2=70 MPa. Nilai ini membantu mengidentifikasi besarnya geser maksimum, tetapi tidak sendirinya menetapkan mode gagal. Latihan: σmaks=75 MPa dan σmin=−25 MPa, tentukan τmaks (kunci: 50 MPa).</p>
 <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan kriteria luluh, patah, tekuk, atau umur lelah. Penentuan penerimaan dan pencegahan harus mengikuti Buku 38 serta ketentuan komponen terkait.</p>
 <h4>Keterkaitan</h4><p>Daftar mode yang disepakati menjadi dasar memilih besaran pemeriksaan dari tabel atau panduan desain, lalu dicatat bersama hasil hitung.</p>
-<p><strong>Sumber:</strong> Buku 38 untuk definisi mode desain; Gere dan Goodno, Mechanics of Materials, untuk keadaan tegangan dan tegangan geser maksimum.</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett, Shigley's Mechanical Engineering Design (11th ed., Bab 5); ASME BPVC Section VIII Div. 2.</p>
 </details>
 <details><summary><h3>D. Hubungan Tegangan Utama dengan Kriteria Kegagalan Buku 38: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -873,7 +873,7 @@
 <h4>Contoh &amp; latihan</h4><p>Bejana silinder memiliki p=2 MPa, r=150 mm, t=5 mm. Maka σh=2×150/5=60 MPa dan σl=2×150/(2×5)=30 MPa. Bandingkan dengan batas katalog yang sesuai konfigurasi produk. Latihan: p=1,2 MPa, r=100 mm, t=4 mm, hitung σh (kunci: 30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Rumus dinding tipis mengandaikan ketebalan kecil dibanding jari-jari. Katalog harus menyatakan cakupan tekanan, temperatur, fluida, sambungan, dan standar yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Jika data katalog tidak menyatakan tegangan utama atau kondisi pembebanan gabungan, jangan menyimpulkan kesetaraan tanpa pemeriksaan teknik tambahan.</p>
-<p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; katalog resmi pabrikan; Buku 38 untuk aturan pemilihan komponen.</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett, Shigley's Mechanical Engineering Design (11th ed., Bab 5); ASME BPVC Section VIII Div. 2.</p>
 </details>
 <details><summary><h3>E. Hubungan Tegangan Utama dengan Kriteria Kegagalan Buku 38: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -942,7 +942,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk σx=22 MPa, σy=36 MPa, τxy=0, diperoleh C=29 MPa dan R=7 MPa; tegangan utama ialah 36 dan 22 MPa. Latihan: berapa τmaks bidang? (kunci: 7 MPa).</p>
 <h4>Batas Cakupan</h4><p>Keputusan akhir tidak dapat ditetapkan dari tegangan elastis saja apabila kode, temperatur, siklus tekanan, sambungan, dan faktor korosi belum dipastikan.</p>
 <h4>Keterkaitan</h4><p>Notasi seragam yang diperkenalkan pada subbab E membuat alasan keputusan dapat ditelusuri dan ditinjau ulang.</p>
-<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; spesifikasi kode perpipaan yang berlaku.</p>
+<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; ASME B31.3 Process Piping Code.</p>
 </details>
 <details><summary><h3>E. Studi Penutup: Elemen Dinding Pipa Bertekanan dengan Beban Aksial: Notasi, Simbol, dan Satuannya</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1058,7 +1058,7 @@
 <h4>Contoh &amp; latihan</h4><p>Grafik memberi fn=0,75 dan ft=0,433 pada θ=30°. Jika σ=100 MPa, hasilnya σn=75,0 MPa dan |τ|=43,3 MPa. Latihan: fn=0,50, ft=0,50, σ=64 MPa (kunci: 32 MPa untuk masing-masing komponen).</p>
 <h4>Batas Cakupan</h4><p>Ketebalan garis, pembulatan sudut, dan resolusi gambar membatasi ketelitian pembacaan; gunakan persamaan analitis untuk nilai desain akhir.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi prosedur hitung dengan verifikasi visual, bukan menggantikan penetapan geometri dan satuan.</p>
-<p><strong>Sumber:</strong> ASME BPVC Section VIII Div. 1; diagram transformasi tegangan pada Beer dan Johnston serta pastikan legenda sudutnya dibaca sebelum interpolasi.</p>
+<p><strong>Sumber:</strong> AWS D1.1 Structural Welding Code; Hibbeler, Mechanics of Materials (10th ed., Bab 9).</p>
 </details>
 <details><summary><h3>C. Tegangan pada Bidang Las Miring akibat Gaya Aksial Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1080,7 +1080,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika σ=90 MPa dan θ=45°, komponen normal dan geser masing-masing 45 MPa. Pemeriksaan menunjukkan dua tuntutan yang perlu dinilai terpisah. Latihan: θ=0° dengan σ=90 MPa (kunci: σn=90 MPa, τ=0).</p>
 <h4>Batas Cakupan</h4><p>Retak, cacat fusi, kelelahan, korosi, dan tegangan sisa membutuhkan evaluasi khusus; hitungan nominal ini tidak menjamin bebas kerusakan.</p>
 <h4>Keterkaitan</h4><p>Orientasi bidang menentukan pembagian traksi, sementara inspeksi dan kualifikasi prosedur las menilai kondisi nyata sambungan.</p>
-<p><strong>Sumber:</strong> ASME BPVC Section VIII Div. 1; terminologi inspeksi dan persyaratan sambungan dari standar pengelasan yang relevan, bukan menyimpulkan mutu hanya dari proyeksi tegangan.</p>
+<p><strong>Sumber:</strong> AWS D1.1 Structural Welding Code; Hibbeler, Mechanics of Materials (10th ed., Bab 9).</p>
 </details>
 <details><summary><h3>E. Tegangan pada Bidang Las Miring akibat Gaya Aksial Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1276,7 +1276,7 @@
 <h4>Contoh &amp; latihan</h4><p>Tabel proyek memberi K = 1,20 untuk geometri tertentu; dengan p = 1,0 MPa, D = 1,0 m, t = 10 mm, σ = 1,20×1,0×1,0/(2×0,010) = 60 MPa. Latihan: jika K = 1,10 dan parameter lain tetap (kunci: 55 MPa).</p>
 <h4>Batas Cakupan</h4><p>Angka K pada contoh bersifat ilustratif, bukan nilai desain universal; konfirmasi sumber, cakupan, dan satuan sebelum dipakai.</p>
 <h4>Keterkaitan</h4><p>Faktor terpilih memengaruhi tegangan masukan bagi penilaian kombinasi dan orientasi tegangan.</p>
-<p><strong>Sumber:</strong> Standar desain bejana tekan yang berlaku; Engineering LibreTexts, Thin-Walled Pressure Vessels.</p>
+<p><strong>Sumber:</strong> ASME BPVC Section VIII Div. 1; Engineering LibreTexts, Thin-Walled Pressure Vessels.</p>
 </details>
 <details><summary><h3>D. Tegangan pada Bejana Bola dan Kepala Elipsoida Dinding Tipis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
 <p><strong>Brief:</strong></p>
