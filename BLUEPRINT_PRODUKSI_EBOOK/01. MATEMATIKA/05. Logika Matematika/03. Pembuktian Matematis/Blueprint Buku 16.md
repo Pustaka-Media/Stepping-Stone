@@ -512,151 +512,151 @@
 
 <details><summary><h2>Bab 4: Kontradiksi pada ketakhinggaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas pembuktian kontradiksi untuk menunjukkan ketakhinggaan bilangan dan keirasionalan beberapa akar.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pembuktian bahwa beberapa himpunan bilangan tidak berhingga dengan mengandaikan sebaliknya lalu memperoleh kontradiksi.</p>
 
-<details><summary><h3>A. Ketakhinggaan bilangan genap dan kelipatan tujuh</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menggunakan asumsi adanya anggota terbesar untuk menunjukkan bahwa bilangan genap positif dan kelipatan tujuh positif tidak mempunyai anggota terbesar.</p>
+<details><summary><h3>A. Tidak adanya bilangan genap terbesar</h3></summary>
+<p><strong>Brief:</strong> Gunakan sifat bilangan genap untuk menunjukkan bahwa tidak ada anggota terbesar dalam himpunan bilangan genap.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun dua bukti kontradiksi tentang tidak adanya bilangan terbesar pada himpunan bilangan yang ditentukan.</p>
+<p>Pembaca dapat membuktikan dengan kontradiksi bahwa bilangan genap positif tidak memiliki anggota terbesar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bilangan genap positif bertambah jika ditambah dua.</li>
-<li>Kelipatan tujuh positif bertambah jika ditambah tujuh.</li>
-<li>Asumsi anggota terbesar menghasilkan anggota yang lebih besar.</li>
+<li>Bilangan genap positif berbentuk 2k untuk bilangan bulat positif k.</li>
+<li>Andaikan ada bilangan genap positif terbesar.</li>
+<li>Tambahkan 2 untuk memperoleh bilangan genap yang lebih besar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan genap positif adalah bilangan bulat positif berbentuk 2k, dengan k bilangan bulat positif. Kelipatan tujuh positif adalah bilangan bulat positif berbentuk 7k, dengan k bilangan bulat positif. Terbesar berarti tidak ada anggota himpunan yang lebih besar darinya.</p>
+<p>Bilangan bulat positif adalah bilangan bulat yang lebih besar dari 0. Bilangan genap adalah bilangan bulat yang berbentuk 2k untuk suatu bilangan bulat k.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan ada anggota terbesar N, lalu bentuk anggota lain dari jenis yang sama dengan menambahkan bilangan tetap positif. Tunjukkan bahwa anggota baru itu tetap berada dalam himpunan dan lebih besar daripada N.</p>
+<p>Andaikan m bilangan genap positif terbesar. Karena m+2 juga genap positif dan m+2&gt;m, anggapan tersebut menghasilkan kontradiksi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan N bilangan genap positif terbesar. Karena N+2 juga genap positif dan N+2&gt;N, hal ini bertentangan dengan anggapan bahwa N terbesar. Jadi, tidak ada bilangan genap positif terbesar.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa tidak ada kelipatan tujuh positif terbesar. <strong>Kunci:</strong> Andaikan N kelipatan tujuh positif terbesar. Bilangan N+7 adalah kelipatan tujuh positif dan N+7&gt;N, sehingga bertentangan dengan sifat terbesar N. Jadi, tidak ada kelipatan tujuh positif terbesar.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa tidak ada bilangan genap positif terbesar yang kurang dari 1000. <strong>Kunci:</strong> Pernyataan ini salah: 998 adalah bilangan genap positif terbesar yang kurang dari 1000. Setiap bilangan genap positif yang lebih besar dari 998 sekurang-kurangnya 1000.</li>
+<li><strong>Contoh:</strong> Andaikan m bilangan genap positif terbesar. Bilangan m+2 genap positif dan lebih besar daripada m. Ini bertentangan dengan definisi m sebagai yang terbesar, sehingga bilangan genap positif tidak memiliki anggota terbesar.</li>
+<li><strong>Latihan 1:</strong> Buktikan bahwa tidak ada kelipatan 5 positif terbesar. <strong>Kunci:</strong> Andaikan m kelipatan 5 positif terbesar. Maka m+5 juga kelipatan 5 positif dan m+5&gt;m, bertentangan dengan anggapan bahwa m terbesar. Jadi, tidak ada kelipatan 5 positif terbesar.</li>
+<li><strong>Latihan 2:</strong> Buktikan bahwa tidak ada bilangan bulat negatif terkecil. <strong>Kunci:</strong> Andaikan m bilangan bulat negatif terkecil. Bilangan m−1 adalah bilangan bulat negatif dan m−1&lt;m. Ini bertentangan dengan sifat m sebagai bilangan terkecil. Jadi, tidak ada bilangan bulat negatif terkecil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Pola asumsi anggota terbesar menghubungkan contoh aritmetika sederhana dengan pembuktian ketakhinggaan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
+<p>Gagasan mengandaikan adanya anggota terbesar menjadi dasar untuk membuktikan ketakhinggaan himpunan bilangan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah membentuk bilangan yang lebih besar tanpa memastikan bahwa bilangan tersebut tetap termasuk dalam himpunan yang sedang dibahas.</p>
-<p><strong>Catatan:</strong> Pastikan setiap langkah mempertahankan sifat genap atau kelipatan tujuh.</p>
+<p>Pembaca dapat keliru menganggap bahwa setelah menemukan suatu bilangan besar, bilangan itu pasti terbesar.</p>
+<p><strong>Catatan:</strong> Periksa bahwa bilangan yang dibentuk tetap memenuhi syarat himpunan semula.</p>
 </details>
 
-<details><summary><h3>B. Ketakhinggaan bilangan prima: bukti Euclid</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membuktikan bahwa bilangan prima tidak berhingga dengan mengandaikan semua prima dapat dicantumkan dalam daftar terbatas.</p>
+<details><summary><h3>B. Ketakhinggaan bilangan prima</h3></summary>
+<p><strong>Brief:</strong> Gunakan argumen Euclid untuk menunjukkan bahwa bilangan prima tidak dapat didaftar sebagai himpunan berhingga.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bukti Euclid bahwa terdapat tak berhingga banyak bilangan prima menggunakan kontradiksi.</p>
+<p>Pembaca dapat menjelaskan pembuktian Euclid dan alasan bilangan N yang dibentuk tidak harus prima.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Andaikan semua bilangan prima tercantum dalam daftar terbatas.</li>
-<li>Bentuk bilangan satu lebih besar daripada hasil kali seluruh prima dalam daftar.</li>
-<li>Gunakan pembagi prima bilangan tersebut untuk memperoleh kontradiksi.</li>
+<li>Andaikan semua bilangan prima dapat didaftar secara berhingga.</li>
+<li>Bentuk N sebagai hasil kali semua prima dalam daftar ditambah 1.</li>
+<li>Faktor prima N tidak terdapat dalam daftar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan prima adalah bilangan bulat lebih besar dari 1 yang hanya mempunyai pembagi positif 1 dan dirinya sendiri. Setiap bilangan bulat lebih besar dari 1 mempunyai pembagi prima, sebab pembagi positif terkecilnya yang lebih besar dari 1 harus prima.</p>
+<p>Bilangan prima adalah bilangan bulat lebih besar dari 1 yang hanya memiliki pembagi positif 1 dan dirinya sendiri. Faktor prima suatu bilangan adalah bilangan prima yang membaginya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan daftar semua prima adalah p₁, p₂, …, pₙ, lalu tetapkan N=p₁p₂⋯pₙ+1. Ambil pembagi prima r dari N; r tidak mungkin sama dengan prima mana pun dalam daftar karena N bersisa 1 saat dibagi oleh setiap pᵢ.</p>
+<p>Jika daftar prima adalah p<sub>1</sub>, …, p<sub>k</sub>, bentuk N=p<sub>1</sub>…p<sub>k</sub>+1. Tidak satu pun p<sub>i</sub> membagi N, sebab pembagian N oleh p<sub>i</sub> menyisakan 1; ambil faktor prima N untuk memperoleh prima di luar daftar.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan daftar semua prima berhingga, yaitu p₁, …, pₙ. Bilangan N=p₁⋯pₙ+1 lebih besar dari 1, sehingga memiliki pembagi prima r. Tidak satu pun pᵢ membagi N, sebab pᵢ membagi hasil kali p₁⋯pₙ dan akan menghasilkan sisa 1 untuk N. Maka r tidak ada dalam daftar, bertentangan dengan anggapan bahwa daftar memuat semua prima. Jadi, bilangan prima tak berhingga.</li>
-<li><strong>Latihan 1:</strong> Jika daftar sementara berisi 2, 3, dan 5, tentukan bilangan Euclid yang dibentuk dan jelaskan akibatnya. <strong>Kunci:</strong> N=2·3·5+1=31. Bilangan 31 prima dan tidak terdapat dalam daftar, sebab N bersisa 1 saat dibagi oleh 2, 3, atau 5.</li>
-<li><strong>Latihan 2:</strong> Jelaskan mengapa setiap bilangan bulat n&gt;1 mempunyai pembagi prima. <strong>Kunci:</strong> Ambil pembagi positif terkecil d dari n yang lebih besar dari 1. Jika d bukan prima, d mempunyai pembagi positif lebih kecil dari d yang lebih besar dari 1; pembagi itu juga membagi n, bertentangan dengan pemilihan d. Jadi, d prima.</li>
+<li><strong>Contoh:</strong> Andaikan daftar berisi semua prima p<sub>1</sub>, …, p<sub>k</sub>. Bilangan N=p<sub>1</sub>…p<sub>k</sub>+1 lebih besar dari 1, sehingga memiliki faktor prima q. Setiap p<sub>i</sub> menyisakan 1 saat membagi N, maka q bukan anggota daftar. Ini bertentangan dengan anggapan bahwa daftar memuat semua prima.</li>
+<li><strong>Latihan 1:</strong> Jelaskan mengapa N tidak harus prima, dengan contoh 2·3·5·7·11·13+1=30031=59·509. <strong>Kunci:</strong> Contoh itu menunjukkan N dapat tersusun atas beberapa faktor prima. Namun N&gt;1 tetap mempunyai faktor prima; setiap faktor prima tersebut tidak ada dalam daftar karena setiap bilangan di daftar menyisakan 1 saat membagi N. Kontradiksi tetap berlaku.</li>
+<li><strong>Latihan 2:</strong> Buktikan ketakhinggaan prima memakai N′=2p<sub>1</sub>…p<sub>k</sub>−1. <strong>Kunci:</strong> Andaikan daftar memuat semua prima. N′ adalah bilangan ganjil lebih besar dari 1, sehingga memiliki faktor prima q. Untuk setiap p<sub>i</sub>, N′ menyisakan −1 saat dibagi p<sub>i</sub>, jadi q bukan salah satu prima dalam daftar. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Bukti Euclid memperlihatkan cara mengubah daftar terbatas menjadi bilangan yang memaksa munculnya prima di luar daftar. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
+<p>Argumen Euclid memperlihatkan bagaimana faktor bilangan yang dibentuk dapat menentang anggapan bahwa daftar sudah lengkap. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menyatakan N sendiri selalu prima; yang diperlukan adalah mengambil suatu pembagi prima N.</p>
-<p><strong>Catatan:</strong> Argumen tetap berlaku meskipun N bukan bilangan prima.</p>
+<p>Pembaca dapat keliru menyatakan N pasti prima, padahal yang diperlukan adalah adanya faktor prima N.</p>
+<p><strong>Catatan:</strong> Bedakan bilangan N dari faktor prima yang digunakan untuk memperoleh kontradiksi.</p>
 </details>
 
-<details><summary><h3>C. Keirasionalan √13</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membuktikan bahwa √13 tidak rasional dengan menurunkan keterbagian pembilang dan penyebut oleh prima 13.</p>
+<details><summary><h3>C. Ketakhinggaan himpunan bilangan ganjil dan kelipatan</h3></summary>
+<p><strong>Brief:</strong> Tunjukkan bahwa beberapa himpunan bilangan yang memiliki pola tetap tidak memiliki anggota terbesar.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan keirasionalan √13 dengan asumsi pecahan dalam bentuk paling sederhana.</p>
+<p>Pembaca dapat membuktikan dengan kontradiksi bahwa bilangan ganjil positif, kelipatan 7 positif, dan bilangan positif berbentuk 4k+1 berjumlah tak hingga.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rasional berarti dapat ditulis sebagai pecahan dua bilangan bulat.</li>
-<li>Pecahan dipilih dalam bentuk paling sederhana.</li>
-<li>Persamaan kuadrat memaksa pembilang dan penyebut sama-sama habis dibagi 13.</li>
+<li>Andaikan himpunan yang dibahas berhingga dan memiliki anggota terbesar.</li>
+<li>Bentuk bilangan baru dengan menambahkan selisih tetap.</li>
+<li>Pastikan bilangan baru tetap berada dalam himpunan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional adalah bilangan yang dapat ditulis p/q, dengan p dan q bilangan bulat serta q≠0. Pecahan p/q dalam bentuk paling sederhana berarti p dan q tidak mempunyai faktor positif bersama selain 1. Notasi 13|a berarti 13 membagi a, dengan 13≠0.</p>
+<p>Bilangan ganjil adalah bilangan bulat berbentuk 2k+1. Kelipatan 7 positif berbentuk 7k untuk k bilangan bulat positif. Bilangan positif berbentuk 4k+1 diperoleh untuk k bilangan bulat tidak negatif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan √13=p/q dalam bentuk paling sederhana, lalu kuadratkan untuk memperoleh p²=13q². Karena 13 prima, 13|p² mengakibatkan 13|p; substitusikan p=13k agar diperoleh bahwa 13|q, bertentangan dengan bentuk paling sederhana.</p>
+<p>Andaikan himpunan yang dimaksud berhingga, sehingga memiliki anggota terbesar. Tambahkan 2 untuk bilangan ganjil, 7 untuk kelipatan 7, atau 4 untuk bilangan berbentuk 4k+1; hasilnya tetap dalam himpunan dan lebih besar.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan √13=p/q dengan p/q paling sederhana. Dari p²=13q², diperoleh 13|p², sehingga 13|p karena 13 prima. Tuliskan p=13k. Substitusi memberi 169k²=13q², jadi q²=13k² dan 13|q. Ini bertentangan dengan p/q paling sederhana. Maka √13 irasional.</li>
-<li><strong>Latihan 1:</strong> Mengapa langkah 13|p² mengakibatkan 13|p sah? <strong>Kunci:</strong> Untuk bilangan prima r, jika r membagi hasil kali dua bilangan bulat, r membagi setidaknya salah satu faktor. Karena p²=p·p, 13|p² mengakibatkan 13|p.</li>
-<li><strong>Latihan 2:</strong> Tunjukkan bahwa andaian √13=a/b dalam bentuk paling sederhana mustahil jika 13|a dan 13|b. <strong>Kunci:</strong> Jika 13 membagi a dan b, keduanya memiliki faktor positif bersama 13, yang lebih besar dari 1. Ini bertentangan dengan syarat bahwa a/b paling sederhana.</li>
+<li><strong>Contoh:</strong> Andaikan ada bilangan ganjil positif terbesar m. Bilangan m+2 tetap ganjil positif dan lebih besar daripada m. Ini bertentangan dengan sifat m sebagai anggota terbesar. Jadi, bilangan ganjil positif tak hingga.</li>
+<li><strong>Latihan 1:</strong> Buktikan bahwa kelipatan 7 positif berjumlah tak hingga. <strong>Kunci:</strong> Andaikan ada kelipatan 7 positif terbesar m. Bilangan m+7 juga positif dan merupakan kelipatan 7, tetapi m+7&gt;m. Kontradiksi. Maka kelipatan 7 positif tak hingga.</li>
+<li><strong>Latihan 2:</strong> Buktikan bahwa bilangan positif berbentuk 4k+1 berjumlah tak hingga. <strong>Kunci:</strong> Andaikan ada anggota terbesar m=4k+1. Bilangan m+4=4(k+1)+1 juga positif dan berbentuk 4k+1, serta lebih besar daripada m. Kontradiksi, sehingga himpunan itu tak hingga.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Bukti ini menggunakan sifat prima dan pecahan paling sederhana sebagai alat untuk membangun kontradiksi. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
+<p>Pola penambahan tetap menghubungkan struktur bilangan dengan pembuktian bahwa suatu himpunan tidak berhingga. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menyimpulkan 13|p hanya dari 13|p² tanpa menyebut bahwa 13 adalah bilangan prima.</p>
-<p><strong>Catatan:</strong> Bentuk paling sederhana diperlukan agar keterbagian bersama menghasilkan pertentangan.</p>
+<p>Pembaca dapat menambahkan bilangan yang membuat hasilnya keluar dari bentuk yang menjadi syarat keanggotaan.</p>
+<p><strong>Catatan:</strong> Periksa kembali bentuk hasil penambahan sebelum menyimpulkan kontradiksi.</p>
 </details>
 
-<details><summary><h3>D. Keirasionalan √17</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menerapkan kontradiksi pada √17 dengan memanfaatkan bahwa 17 merupakan bilangan prima.</p>
+<details><summary><h3>D. Ketakhinggaan bilangan rasional di antara dua bilangan real</h3></summary>
+<p><strong>Brief:</strong> Gunakan sifat bilangan rasional dan titik tengah untuk menunjukkan bahwa interval memuat tak hingga banyak bilangan rasional.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun bukti bahwa √17 irasional melalui konsekuensi keterbagian yang bertentangan dengan pecahan paling sederhana.</p>
+<p>Pembaca dapat membuktikan bahwa interval terbuka yang dicontohkan memuat tak hingga banyak bilangan rasional.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Asumsikan √17 dapat dinyatakan sebagai pecahan paling sederhana.</li>
-<li>Kuadratkan persamaan untuk memperoleh p²=17q².</li>
-<li>Tunjukkan bahwa 17 membagi p dan q sekaligus.</li>
+<li>Andaikan hanya ada berhingga banyak rasional dalam interval.</li>
+<li>Pilih rasional terkecil dalam interval yang sesuai.</li>
+<li>Gunakan pembagian atau titik tengah untuk memperoleh rasional baru.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional dapat ditulis p/q, dengan p dan q bilangan bulat serta q≠0. Pecahan paling sederhana berarti p dan q tidak memiliki faktor positif bersama selain 1. Notasi 17|a berarti 17 membagi a, dengan 17≠0.</p>
+<p>Bilangan rasional adalah bilangan yang dapat ditulis sebagai p/q, dengan p dan q bilangan bulat serta q≠0. Interval (a,b) berisi bilangan x yang memenuhi a&lt;x&lt;b.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Mulai dengan andaian √17=p/q dalam bentuk paling sederhana dan kalikan persamaan kuadrat dengan q². Gunakan sifat bahwa pembagi prima dari kuadrat suatu bilangan membagi bilangan itu sendiri, lalu substitusikan p=17k.</p>
+<p>Untuk rasional r dalam (0,1), r/2 juga rasional dan memenuhi 0&lt;r/2&lt;r. Di interval lain, titik tengah dua bilangan rasional berbeda tetap rasional dan berada di antara keduanya.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan √17=p/q dengan p/q paling sederhana. Maka p²=17q², sehingga 17|p² dan 17|p karena 17 prima. Ambil p=17k; persamaan menjadi 289k²=17q², sehingga q²=17k² dan 17|q. Jadi p dan q mempunyai faktor bersama 17, bertentangan dengan bentuk paling sederhana. Maka √17 irasional.</li>
-<li><strong>Latihan 1:</strong> Jika p²=17q², buktikan bahwa 17 membagi p. <strong>Kunci:</strong> Persamaan menunjukkan 17|p². Karena 17 prima dan p²=p·p, sifat pembagi prima pada hasil kali memberi 17|p.</li>
-<li><strong>Latihan 2:</strong> Lengkapi kontradiksi setelah diketahui p=17k dan p²=17q². <strong>Kunci:</strong> Substitusi menghasilkan 289k²=17q². Membagi kedua sisi dengan 17 memberi q²=17k², sehingga 17|q² dan, karena 17 prima, 17|q. Maka 17 membagi p dan q, berlawanan dengan pecahan paling sederhana.</li>
+<li><strong>Contoh:</strong> Andaikan hanya ada berhingga banyak rasional dalam (0,1), sehingga ada rasional terkecil r<sub>min</sub> di sana. Karena 0&lt;r<sub>min</sub>&lt;1, bilangan r<sub>min</sub>/2 rasional dan berada dalam (0,1), tetapi lebih kecil daripada r<sub>min</sub>. Kontradiksi, jadi terdapat tak hingga banyak rasional dalam (0,1).</li>
+<li><strong>Latihan 1:</strong> Buktikan bahwa terdapat tak hingga banyak rasional di (2,3) dengan titik tengah. <strong>Kunci:</strong> Andaikan rasional dalam (2,3) berhingga. Mulai dengan r<sub>1</sub>=5/2 dan definisikan r<sub>n+1</sub>=(2+r<sub>n</sub>)/2. Setiap r<sub>n</sub> rasional dan berada dalam (2,3), serta 2&lt;r<sub>n+1</sub>&lt;r<sub>n</sub>. Urutan ini menghasilkan rasional berbeda tanpa akhir, bertentangan dengan anggapan berhingga.</li>
+<li><strong>Latihan 2:</strong> Buktikan bahwa tidak ada rasional terbesar yang kurang dari 1. <strong>Kunci:</strong> Andaikan r rasional terbesar yang kurang dari 1. Bilangan s=(r+1)/2 rasional, memenuhi r&lt;s&lt;1, sehingga s juga kurang dari 1 tetapi lebih besar daripada r. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Contoh ini menegaskan bahwa pola bukti keirasionalan berlaku untuk akar bilangan prima melalui keterbagian. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
+<p>Konstruksi rasional baru menunjukkan bahwa anggapan tentang daftar berhingga dapat diuji dengan membangun anggota tambahan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah lupa menjelaskan bahwa 17 prima sehingga keterbagian 17 pada p² memberi keterbagian pada p.</p>
-<p><strong>Catatan:</strong> Periksa bahwa kontradiksi menyangkut pembilang dan penyebut pecahan yang sama.</p>
+<p>Pembaca dapat menganggap titik tengah tidak rasional tanpa memeriksa bahwa kedua ujungnya rasional.</p>
+<p><strong>Catatan:</strong> Pastikan setiap bilangan baru tetap berada di dalam interval yang dibahas.</p>
 </details>
 
-<details><summary><h3>E. Keirasionalan √19</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membuktikan keirasionalan √19 dan menguatkan pemahaman tentang penggunaan prima dalam bukti kontradiksi.</p>
+<details><summary><h3>E. Strategi membuktikan suatu himpunan tidak berhingga dengan kontradiksi</h3></summary>
+<p><strong>Brief:</strong> Terapkan strategi mengandaikan himpunan berhingga, lalu membangun anggota yang lebih besar untuk memperoleh kontradiksi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa √19 irasional dengan menunjukkan bahwa andaian rasional memaksa faktor bersama pada pembilang dan penyebut.</p>
+<p>Pembaca dapat menggunakan asumsi adanya anggota terbesar untuk membuktikan ketakhinggaan himpunan bilangan yang teratur.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Nyatakan andaian rasional sebagai pecahan paling sederhana.</li>
-<li>Gunakan persamaan p²=19q².</li>
-<li>Turunkan keterbagian p dan q oleh 19.</li>
+<li>Nyatakan dengan jelas himpunan yang akan dibuktikan tak hingga.</li>
+<li>Andaikan himpunan tersebut berhingga dan pilih anggota terbesar.</li>
+<li>Bangun anggota baru yang tetap memenuhi syarat dan lebih besar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional adalah bilangan berbentuk p/q, dengan p dan q bilangan bulat serta q≠0. Pecahan paling sederhana tidak memiliki faktor positif bersama selain 1. Notasi 19|a berarti 19 membagi a, dengan 19≠0.</p>
+<p>Himpunan disebut berhingga jika banyak anggotanya terbatas. Kuadrat sempurna positif adalah bilangan berbentuk n² untuk bilangan bulat positif n. Bilangan segitiga positif berbentuk n(n+1)/2 untuk bilangan bulat positif n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan √19=p/q dalam bentuk paling sederhana dan kuadratkan untuk memperoleh p²=19q². Karena 19 prima, simpulkan 19|p, tuliskan p=19k, lalu gunakan persamaan yang sama untuk menunjukkan 19|q.</p>
+<p>Andaikan himpunan berhingga, lalu gunakan anggota terbesarnya untuk membangun anggota baru dalam himpunan yang lebih besar. Pertentangan dengan sifat terbesar membuktikan bahwa himpunan tidak berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan √19=p/q dengan p/q paling sederhana. Dari p²=19q², karena 19|p² dan 19 prima, diperoleh 19|p. Tuliskan p=19k; substitusi menghasilkan 361k²=19q², sehingga q²=19k² dan 19|q. Faktor 19 membagi p dan q, bertentangan dengan bentuk paling sederhana. Jadi, √19 irasional.</li>
-<li><strong>Latihan 1:</strong> Dari p²=19q² dan 19|p, tunjukkan bahwa 19|q. <strong>Kunci:</strong> Tuliskan p=19k. Substitusi memberi 361k²=19q², sehingga q²=19k². Maka 19|q²; karena 19 prima, 19|q.</li>
-<li><strong>Latihan 2:</strong> Mengapa bukti tersebut tidak berlaku untuk sembarang bilangan komposit pengganti 19? <strong>Kunci:</strong> Langkah dari r|p² ke r|p mengandalkan r prima. Untuk bilangan komposit, kesimpulan itu tidak selalu benar; misalnya 6|12² tetapi 6 tidak membagi 12? Contoh ini justru 6 membagi 12, jadi bukan sanggup menolak klaim. Contoh yang tepat ialah 6|2²·3²=36, sedangkan 6 tidak membagi 2. Karena itu sifat prima tidak dapat dihilangkan.</li>
+<li><strong>Contoh:</strong> Andaikan himpunan kuadrat sempurna positif berhingga dan mempunyai anggota terbesar n². Kuadrat sempurna (n+1)² lebih besar karena (n+1)²−n²=2n+1&gt;0. Ini bertentangan dengan anggapan bahwa n² terbesar. Jadi, kuadrat sempurna positif tak hingga.</li>
+<li><strong>Latihan 1:</strong> Buktikan bahwa himpunan {2<sup>n</sup>: n≥1} tak hingga. <strong>Kunci:</strong> Andaikan himpunan itu berhingga dan memiliki anggota terbesar 2<sup>m</sup>. Bilangan 2<sup>m+1</sup>=2·2<sup>m</sup> juga berbentuk 2<sup>n</sup> untuk n≥1 dan lebih besar daripada 2<sup>m</sup>. Kontradiksi, sehingga himpunan tersebut tak hingga.</li>
+<li><strong>Latihan 2:</strong> Buktikan bahwa himpunan bilangan segitiga positif tak hingga. <strong>Kunci:</strong> Andaikan ada bilangan segitiga terbesar T<sub>n</sub>=n(n+1)/2. Bilangan T<sub>n+1</sub>=(n+1)(n+2)/2 juga bilangan segitiga dan T<sub>n+1</sub>−T<sub>n</sub>=n+1&gt;0. Kontradiksi, jadi himpunan bilangan segitiga positif tak hingga.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Bukti √19 merangkum strategi mengubah persamaan kuadrat menjadi pertentangan dengan bentuk pecahan paling sederhana. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
+<p>Strategi anggota terbesar dapat digunakan pada himpunan yang mempunyai aturan untuk menghasilkan anggota baru. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menggunakan sifat keterbagian bilangan prima tanpa memeriksa bahwa bilangan yang digunakan memang prima.</p>
-<p><strong>Catatan:</strong> Dalam latihan, contoh 6 membagi 36 tetapi tidak membagi 2 memperlihatkan pentingnya syarat prima.</p>
+<p>Pembaca dapat membangun bilangan lebih besar yang ternyata tidak memenuhi syarat anggota himpunan.</p>
+<p><strong>Catatan:</strong> Pastikan konstruksi baru memenuhi definisi himpunan sebelum menyatakan kontradiksi.</p>
 </details>
 </details>
 
@@ -841,153 +841,152 @@
 
 <details><summary><h2>Bab 6: Membedakan kontradiksi dan kontraposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membedakan bentuk pembuktian kontradiksi dari kontraposisi melalui asumsi, alur penalaran, dan pertentangan yang dihasilkan.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan pembuktian kontradiksi dari pembuktian kontraposisi serta membantu pembaca memilih dan mengenali keduanya.</p>
 
-<details><summary><h3>A. Mengenali pola pembuktian kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengenalkan pola pembuktian kontradiksi dan membedakannya dari pembuktian kontraposisi tanpa mencampur kedua alur tersebut.</p>
+<details><summary><h3>A. Pola dasar pembuktian kontradiksi</h3></summary>
+<p><strong>Brief:</strong> Memahami cara memperoleh kemustahilan dengan menganggap kesimpulan salah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengidentifikasi asumsi sementara berupa negasi kesimpulan dan menunjukkan pertentangan yang mengakhiri pembuktian.</p>
+<p>Pembaca dapat menyusun pembuktian kontradiksi dengan menyatakan asumsi penyangkal dan menunjukkan pertentangannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Asumsikan negasi kesimpulan yang hendak dibuktikan.</li>
-<li>Gunakan asumsi dan fakta yang diketahui secara sah.</li>
-<li>Akhiri dengan pertentangan yang jelas.</li>
+<li>Asumsi penyangkal kesimpulan.</li>
+<li>Penalaran dari definisi dan sifat bilangan.</li>
+<li>Pertentangan sebagai penutup bukti.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pembuktian kontradiksi untuk kesimpulan P dimulai dengan mengandaikan ¬P, lalu menurunkan pertentangan. Bilangan bulat n memenuhi |n| ≤ 2 atau |n| ≥ 3; untuk bilangan bulat, kedua kemungkinan ini mencakup semua nilai |n|.</p>
+<p>Pembuktian kontradiksi untuk pernyataan P mengasumsikan negasi P, lalu menunjukkan bahwa asumsi itu menghasilkan kemustahilan. Notasi n∈Z menyatakan n bilangan bulat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Nyatakan kesimpulan, andaikan negasinya, lalu turunkan konsekuensi sampai bertentangan dengan fakta atau asumsi yang telah ditetapkan. Jangan mengganti asumsi ¬P dengan asumsi ¬Q hanya karena keduanya tampak berkaitan.</p>
+<p>Anggap terdapat bilangan bulat yang memenuhi persamaan, lalu gunakan sifat bilangan bulat untuk memperoleh pertentangan. Jika asumsi mustahil, pernyataan awal terbukti.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 5. Andaikan ada n demikian. Jika |n| ≤ 2, maka n² ≤ 4; jika |n| ≥ 3, maka n² ≥ 9. Karena n bilangan bulat, salah satu kasus berlaku, sehingga n² tidak mungkin 5. Ini bertentangan dengan asumsi n² = 5.</li>
-<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 2. <strong>Kunci:</strong> Andaikan ada n dengan n² = 2. Jika |n| ≤ 1, maka n² ≤ 1; jika |n| ≥ 2, maka n² ≥ 4. Kedua kemungkinan bertentangan dengan n² = 2.</li>
-<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 5. <strong>Kunci:</strong> Andaikan ada n demikian. Jika |n| ≤ 2, maka n² ≤ 4; jika |n| ≥ 3, maka n² ≥ 9. Kedua kemungkinan meniadakan n² = 5, sehingga asumsi tersebut menghasilkan pertentangan.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada n∈Z dengan n²=5. Andaikan ada; karena 2²&lt;5&lt;3², diperoleh 2&lt;|n|&lt;3. Tidak ada bilangan bulat di antara 2 dan 3, sehingga asumsi salah.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada n∈Z dengan n²=11. <strong>Kunci:</strong> Andaikan ada. Karena 3²&lt;11&lt;4², maka 3&lt;|n|&lt;4. Ini mustahil bagi |n| bilangan bulat, jadi tidak ada n demikian.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada n∈Z dengan 2n+1=8. <strong>Kunci:</strong> Andaikan ada. Persamaan memberi 2n=7, padahal 2n genap dan 7 ganjil. Pertentangan ini membuktikan tidak ada n tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Pola asumsi sementara dan pertentangan menjadi dasar untuk membandingkan metode pembuktian pada subbab berikutnya. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
+<p>Pola ini menjadi dasar untuk membandingkan dua strategi bukti yang berbeda. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menganggap pernyataan yang tampak mustahil sudah menjadi pertentangan tanpa menunjukkan alasan matematisnya.</p>
-<p><strong>Catatan:</strong> Pastikan pertentangan muncul dari asumsi negasi kesimpulan, bukan dari dugaan.</p>
+<p>Pembaca dapat keliru menganggap setiap hasil yang tidak sesuai harapan sebagai kontradiksi tanpa menunjukkan pertentangan yang pasti.</p>
+<p><strong>Catatan:</strong> Pastikan asumsi penyangkal disebutkan sebelum penalaran dimulai.</p>
 </details>
 
-<details><summary><h3>B. Menentukan negasi kesimpulan</h3></summary>
-<p><strong>Brief:</strong> Subbab ini melatih pembaca menuliskan negasi kesimpulan secara tepat sebelum memulai penalaran kontradiksi.</p>
+<details><summary><h3>B. Kontradiksi dan kontraposisi pada implikasi</h3></summary>
+<p><strong>Brief:</strong> Membedakan asumsi yang dipakai dalam dua strategi pembuktian implikasi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengubah kesimpulan sederhana menjadi negasinya dan memakai negasi tersebut sebagai asumsi sementara.</p>
+<p>Pembaca dapat membedakan asumsi awal pada pembuktian kontradiksi dan kontraposisi untuk implikasi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Negasikan kesimpulan, bukan premis yang diberikan.</li>
-<li>Perhatikan kuantor dan kata seperti semua atau ada.</li>
-<li>Gunakan asumsi negasi sepanjang alur pembuktian.</li>
+<li>Implikasi P→Q.</li>
+<li>Kontraposisi ¬Q→¬P.</li>
+<li>Asumsi P dan ¬Q dalam kontradiksi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>¬P menyatakan negasi pernyataan P. Negasi “semua objek memiliki sifat S” adalah “ada objek yang tidak memiliki sifat S”, sedangkan negasi “ada objek yang memiliki sifat S” adalah “semua objek tidak memiliki sifat S”.</p>
+<p>Kontraposisi dari P→Q adalah ¬Q→¬P dan setara secara logis dengan implikasi itu. Pembuktian kontradiksi atas P→Q mengasumsikan P dan ¬Q, lalu memperoleh pertentangan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tulis kesimpulan dalam bentuk pernyataan yang jelas, negasikan pernyataan itu, lalu andaikan negasinya benar. Gunakan fakta yang tersedia untuk memperoleh pertentangan, bukan untuk membuktikan kesimpulan secara langsung.</p>
+<p>Untuk kontraposisi, mulai dari ¬Q dan buktikan ¬P. Untuk kontradiksi, mulai dari P serta ¬Q dan tunjukkan bahwa keduanya tidak mungkin benar bersamaan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat genap yang sekaligus ganjil. Andaikan ada bilangan bulat n yang genap dan ganjil. Karena n genap, n = 2k untuk suatu bilangan bulat k; karena n ganjil, n = 2j + 1 untuk suatu bilangan bulat j. Maka 2(k − j) = 1, padahal ruas kiri genap dan tidak mungkin sama dengan 1. Pertentangan.</li>
-<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat yang lebih besar dari 4 sekaligus kurang dari 3. <strong>Kunci:</strong> Andaikan ada bilangan bulat n dengan n &gt; 4 dan n &lt; 3. Dari n &gt; 4 diperoleh n ≥ 5, sedangkan n &lt; 3. Karena 5 ≤ n &lt; 3 mustahil, asumsi menghasilkan pertentangan.</li>
-<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat positif terkecil. <strong>Kunci:</strong> Andaikan ada bilangan bulat positif terkecil n. Maka n ≥ 1, sehingga n − 1 ≥ 0. Jika n = 1, n − 1 = 0 bukan positif; jika n &gt; 1, n − 1 positif dan lebih kecil dari n. Kedua kasus bertentangan dengan sifat n sebagai bilangan positif terkecil.</li>
+<li><strong>Contoh:</strong> Buktikan jika n² genap, maka n genap. Andaikan n² genap dan n ganjil. Tulis n=2k+1 untuk k∈Z; maka n²=4k²+4k+1 ganjil, bertentangan dengan n² genap.</li>
+<li><strong>Latihan 1:</strong> Buktikan jika m² habis dibagi 3, maka m habis dibagi 3, dengan kontradiksi. <strong>Kunci:</strong> Andaikan 3|m² tetapi 3 tidak membagi m. Sisa pembagian m oleh 3 adalah 1 atau 2; kuadrat kedua sisa itu bersisa 1 ketika dibagi 3. Jadi m² tidak habis dibagi 3, suatu pertentangan.</li>
+<li><strong>Latihan 2:</strong> Buktikan jika n² ganjil, maka n ganjil, dengan kontradiksi. <strong>Kunci:</strong> Andaikan n² ganjil dan n genap. Tulis n=2k; maka n²=4k² genap, bertentangan dengan n² ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Negasi yang tepat menentukan asumsi awal kontradiksi dan mencegah pembuktian berangkat dari klaim yang keliru. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
+<p>Perbandingan asumsi memperjelas bahwa kontraposisi dan kontradiksi bukan nama bagi langkah yang sama. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khusus subbab ini ialah menegasikan pernyataan berkuantor tanpa menukar “semua” dengan “ada” secara tepat.</p>
-<p><strong>Catatan:</strong> Periksa kembali negasi sebelum menurunkan konsekuensi apa pun.</p>
+<p>Pembaca dapat menyebut bukti sebagai kontraposisi meskipun bukti mengasumsikan P dan ¬Q sekaligus.</p>
+<p><strong>Catatan:</strong> Periksa titik awal bukti untuk mengenali strateginya.</p>
 </details>
 
-<details><summary><h3>C. Menurunkan pertentangan secara sah</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menekankan bahwa asumsi negasi kesimpulan harus dihubungkan dengan fakta yang tersedia hingga muncul pertentangan yang dapat diperiksa.</p>
+<details><summary><h3>C. Mengenali asumsi penyangkal</h3></summary>
+<p><strong>Brief:</strong> Melatih pembaca merumuskan negasi kesimpulan secara tepat sebelum mencari pertentangan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun rangkaian alasan yang menghubungkan negasi kesimpulan dengan kontradiksi eksplisit.</p>
+<p>Pembaca dapat menyatakan asumsi penyangkal untuk klaim keunikan dan klaim ketidakmungkinan secara tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Catat asumsi sementara secara eksplisit.</li>
-<li>Jelaskan dasar setiap langkah penalaran.</li>
-<li>Sebutkan dua klaim yang saling bertentangan.</li>
+<li>Negasi klaim universal.</li>
+<li>Negasi klaim keunikan.</li>
+<li>Pertentangan dengan syarat soal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan bulat genap berbentuk 2k untuk suatu bilangan bulat k. Bilangan bulat ganjil berbentuk 2j + 1 untuk suatu bilangan bulat j. Bilangan genap tidak sama dengan bilangan ganjil karena 2(k − j) tidak dapat sama dengan 1.</p>
+<p>Negasi pernyataan “untuk setiap x, P(x)” ialah “ada x sehingga bukan P(x)”. Untuk membantah bahwa suatu objek unik, asumsi penyangkalnya menyatakan ada objek lain yang memenuhi syarat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Mulai dengan negasi kesimpulan dan terapkan definisi atau fakta yang relevan pada asumsi itu. Tunjukkan secara terpisah konsekuensi yang tidak dapat berlaku bersamaan, lalu nyatakan bahwa asumsi awal mustahil.</p>
+<p>Tuliskan klaim yang hendak dibuktikan dan negasinya secara jelas. Gunakan negasi itu bersama syarat yang diketahui hingga muncul dua kesimpulan yang saling bertentangan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan bahwa jika n² ganjil untuk bilangan bulat n, maka n tidak genap. Andaikan kesimpulan salah, sehingga n genap dan n² ganjil. Tulis n = 2k dengan k bulat. Maka n² = 4k² = 2(2k²), sehingga n² genap. Ini bertentangan dengan asumsi bahwa n² ganjil.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa jika bilangan bulat n ganjil, maka n² tidak genap. <strong>Kunci:</strong> Andaikan n ganjil tetapi n² genap. Tulis n = 2k + 1. Maka n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, yang ganjil. Ini bertentangan dengan asumsi n² genap.</li>
-<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 7. <strong>Kunci:</strong> Andaikan n² = 7. Jika |n| ≤ 2, maka n² ≤ 4; jika |n| ≥ 3, maka n² ≥ 9. Untuk setiap bilangan bulat n salah satu keadaan berlaku, sehingga n² tidak sama dengan 7. Pertentangan ini menolak asumsi.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat ganjil yang kuadratnya genap. Andaikan n ganjil dan n² genap. Karena n ganjil, n=2k+1 untuk suatu k∈Z, sehingga n²=4k²+4k+1 ganjil. Ini bertentangan dengan n² genap.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat genap yang kuadratnya ganjil. <strong>Kunci:</strong> Andaikan n genap dan n² ganjil. Tulis n=2k, dengan k∈Z. Maka n²=4k²=2(2k²) genap, bertentangan dengan asumsi n² ganjil.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat ganjil yang hasil kalinya dengan 2 bernilai ganjil. <strong>Kunci:</strong> Andaikan n ganjil dan 2n ganjil. Namun 2n habis dibagi 2, sehingga genap. Bilangan itu tidak mungkin sekaligus genap dan ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Langkah yang beralasan membuat pertentangan dapat diverifikasi dan tidak sekadar dinyatakan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
+<p>Negasi yang tepat menentukan asumsi awal sebelum pertentangan dibangun. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang perlu dihindari ialah menyebut dua pernyataan bertentangan tanpa membuktikan bahwa keduanya mengikuti dari asumsi yang sama.</p>
-<p><strong>Catatan:</strong> Tandai asumsi awal dan pertentangan akhir agar alur pembuktian mudah ditelusuri.</p>
+<p>Pembaca dapat menegasikan klaim keunikan seolah-olah menyatakan tidak ada objek yang memenuhi syarat.</p>
+<p><strong>Catatan:</strong> Bedakan “tidak ada” dari “ada lebih dari satu”.</p>
 </details>
 
-<details><summary><h3>D. Membandingkan kontradiksi dan kontraposisi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membandingkan dua metode berdasarkan asumsi yang dipakai, sambil memastikan contoh pembuktian tetap mengikuti pola kontradiksi.</p>
+<details><summary><h3>D. Memilih strategi bukti yang sesuai</h3></summary>
+<p><strong>Brief:</strong> Menggunakan bentuk pernyataan untuk memilih kontradiksi atau kontraposisi secara terarah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan asumsi awal kontradiksi dari bentuk implikasi yang dibuktikan melalui kontraposisi.</p>
+<p>Pembaca dapat memilih strategi kontradiksi atau kontraposisi dan menjelaskan alasannya berdasarkan bentuk pernyataan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kontradiksi mengandaikan negasi kesimpulan.</li>
-<li>Kontraposisi mengubah implikasi P maka Q menjadi ¬Q maka ¬P.</li>
-<li>Nilai kebenaran keduanya terkait, tetapi alur pembuktiannya berbeda.</li>
+<li>Implikasi sebagai sasaran bukti.</li>
+<li>Kegunaan asumsi negasi kesimpulan.</li>
+<li>Pemilihan strategi berdasarkan informasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk implikasi P maka Q, kontraposisi adalah ¬Q maka ¬P. Pembuktian kontradiksi atas implikasi P maka Q dapat dimulai dengan mengandaikan P dan ¬Q, lalu memperoleh pertentangan. P dan Q menyatakan pernyataan.</p>
+<p>Untuk implikasi P→Q, kontraposisi berbentuk ¬Q→¬P. Kontradiksi dapat membuktikan P→Q dengan mengasumsikan P dan ¬Q, lalu menurunkan pertentangan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mengenali metode, periksa asumsi pertama: kontraposisi membuktikan ¬Q dari ¬P, sedangkan kontradiksi atas P maka Q mengandaikan P dan ¬Q. Dalam contoh dan latihan, gunakan asumsi kedua dan turunkan pertentangan.</p>
+<p>Pilih kontraposisi jika ¬Q memberi jalan langsung menuju ¬P. Pilih kontradiksi jika menggabungkan P dengan ¬Q memunculkan pertentangan melalui definisi atau sifat yang diketahui.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan bahwa jika n² genap untuk bilangan bulat n, maka n genap. Andaikan n² genap tetapi n tidak genap. Karena n bilangan bulat, n ganjil, sehingga n = 2k + 1. Maka n² = 2(2k² + 2k) + 1 ganjil, bertentangan dengan n² genap. Catatan perbandingan: argumen ini memakai P dan ¬Q, bukan memulai dengan ¬Q untuk membuktikan ¬P.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa jika n² ganjil, maka n ganjil, untuk bilangan bulat n. <strong>Kunci:</strong> Andaikan n² ganjil tetapi n tidak ganjil. Bilangan bulat yang tidak ganjil adalah genap, jadi n = 2k. Maka n² = 4k² genap, bertentangan dengan n² ganjil.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa jika 3n genap untuk bilangan bulat n, maka n genap. <strong>Kunci:</strong> Andaikan 3n genap tetapi n tidak genap. Maka n ganjil, sehingga n = 2k + 1 dan 3n = 6k + 3 = 2(3k + 1) + 1 ganjil. Ini bertentangan dengan asumsi 3n genap.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=14. Andaikan n²=14. Karena 3²&lt;14&lt;4², diperoleh 3&lt;|n|&lt;4, mustahil bagi |n| yang bulat. Ini bukti kontradiksi, bukan kontraposisi, sebab klaimnya bukan implikasi yang dibalik.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n²=20. <strong>Kunci:</strong> Andaikan ada. Karena 4²&lt;20&lt;5², maka 4&lt;|n|&lt;5. Tidak ada bilangan bulat di antara 4 dan 5, sehingga asumsi salah.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 3n=10. <strong>Kunci:</strong> Andaikan ada. Karena n bulat, 3n habis dibagi 3. Namun 10 tidak habis dibagi 3. Pertentangan membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Perbandingan asumsi membantu pembaca memilih dan menyebut metode secara akurat tanpa menyamakan kedua alur. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
+<p>Memilih strategi secara sadar menghindarkan pembaca dari mencampuradukkan bentuk bukti. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan spesifiknya ialah menyebut setiap pembuktian yang memakai negasi sebagai kontraposisi, walaupun asumsi yang dipakai adalah P dan ¬Q.</p>
-<p><strong>Catatan:</strong> Identifikasi asumsi awal sebelum memberi nama pada metode pembuktian.</p>
+<p>Pembaca dapat menyebut setiap pembuktian yang memakai asumsi sebagai pembuktian kontraposisi.</p>
+<p><strong>Catatan:</strong> Cocokkan asumsi awal dengan definisi strategi yang digunakan.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa dan memilih pola kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini merangkum pemeriksaan asumsi, alur inferensi, dan pertentangan agar pembaca tidak beralih tanpa sengaja ke pembuktian langsung atau kontraposisi.</p>
+<details><summary><h3>E. Membandingkan dan memeriksa bukti</h3></summary>
+<p><strong>Brief:</strong> Meninjau struktur bukti dan memastikan kesimpulan benar-benar mengikuti pertentangan yang ditemukan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa kelengkapan pembuktian kontradiksi dengan menguji negasi kesimpulan, alasan tiap langkah, dan pertentangan akhir.</p>
+<p>Pembaca dapat mengklasifikasikan strategi bukti dan memeriksa validitas pertentangan yang menjadi penutupnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pastikan yang diasumsikan adalah negasi kesimpulan.</li>
-<li>Periksa apakah setiap konsekuensi mengikuti fakta dan asumsi.</li>
-<li>Tegaskan pertentangan yang menolak asumsi sementara.</li>
+<li>Menandai asumsi awal bukti.</li>
+<li>Memeriksa hubungan antarpernyataan.</li>
+<li>Menutup bukti dengan kesimpulan yang sesuai.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika kesimpulan yang hendak dibuktikan adalah P, asumsi sementara dalam kontradiksi adalah ¬P. Pertentangan terjadi ketika penalaran menghasilkan klaim yang bertentangan dengan fakta yang telah ditetapkan atau dua klaim yang tidak mungkin benar bersamaan.</p>
+<p>Bukti kontradiksi mengasumsikan negasi kesimpulan dan memperoleh pernyataan mustahil. Bukti kontraposisi membuktikan ¬Q→¬P sebagai cara membuktikan P→Q.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan daftar periksa: tuliskan P, nyatakan ¬P, turunkan konsekuensi dengan alasan, lalu sebutkan pertentangan dan simpulkan bahwa ¬P mustahil. Jika asumsi awal justru ¬Q untuk membuktikan ¬P, alur itu adalah kontraposisi, bukan pola yang sedang dilatih.</p>
+<p>Tandai pernyataan yang diasumsikan dan klaim yang hendak dibuktikan. Pastikan pertentangan benar-benar bertentangan dengan asumsi atau fakta matematika, lalu tulis kembali kesimpulan awal.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 3. Andaikan ada n demikian. Jika |n| ≤ 1, maka n² ≤ 1; jika |n| ≥ 2, maka n² ≥ 4. Karena setiap bilangan bulat memenuhi salah satu keadaan, n² tidak mungkin 3. Pertentangan dengan asumsi menutup pembuktian.</li>
-<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n² = 6. <strong>Kunci:</strong> Andaikan n² = 6. Jika |n| ≤ 2, n² ≤ 4; jika |n| ≥ 3, n² ≥ 9. Kedua kemungkinan bertentangan dengan n² = 6, jadi tidak ada bilangan bulat demikian.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa jika n² genap, maka n tidak ganjil, untuk bilangan bulat n. <strong>Kunci:</strong> Andaikan n² genap tetapi n ganjil. Tulis n = 2k + 1. Maka n² = 2(2k² + 2k) + 1 ganjil, bertentangan dengan n² genap. Jadi asumsi negasi kesimpulan mustahil.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=26. Andaikan n²=26. Karena 5²&lt;26&lt;6², diperoleh 5&lt;|n|&lt;6, padahal |n| bulat. Jadi asumsi tersebut menghasilkan kemustahilan dan klaim terbukti dengan kontradiksi.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n²=30. <strong>Kunci:</strong> Andaikan ada. Karena 5²&lt;30&lt;6², maka 5&lt;|n|&lt;6. Tidak ada bilangan bulat di antara 5 dan 6; kontradiksi, sehingga tidak ada n yang memenuhi.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 4n+1=14. <strong>Kunci:</strong> Andaikan ada. Persamaan memberi 4n=13, tetapi 4n habis dibagi 4 sedangkan 13 tidak. Pertentangan ini membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Daftar periksa ini menerapkan perbedaan pola yang telah dibahas dan menyiapkan pembaca untuk menguji pembuktian secara mandiri. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
+<p>Pemeriksaan struktur bukti memperkuat pemahaman tentang perbedaan strategi dan fungsi pertentangan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering muncul ialah menyimpulkan bahwa klaim terbukti hanya karena perhitungan berakhir, tanpa menyebut pertentangan dengan asumsi atau fakta.</p>
-<p><strong>Catatan:</strong> Pembuktian yang ringkas tetap perlu menampilkan asumsi dan pertentangan secara terbaca.</p>
+<p>Pembaca dapat berhenti setelah menemukan hasil yang tampak janggal tanpa menghubungkannya secara eksplisit dengan asumsi penyangkal.</p>
+<p><strong>Catatan:</strong> Nyatakan pertentangan dan simpulkan klaim secara terang.</p>
 </details>
-
 </details>
 
 <details><summary><h2>Bab 7: Mencari pertentangan yang tepat</h2></summary>
@@ -1321,151 +1320,152 @@
 
 <details><summary><h2>Bab 9: Kontradiksi dengan batas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas kontradiksi yang memanfaatkan batas dan prinsip keterurutan baik untuk membuktikan keberadaan elemen minimal.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pembuktian kontradiksi tentang batas bilangan real dan rasional serta penggunaan prinsip keterurutan baik.</p>
 
-<details><summary><h3>A. Tidak ada bilangan real positif terkecil</h3></summary>
-<p><strong>Brief:</strong> Gunakan pembagian dengan dua untuk menyangkal adanya real positif terkecil.</p>
+<details><summary><h3>A. Tidak ada batas ekstrem pada bilangan real</h3></summary>
+<p><strong>Brief:</strong> Menggunakan bilangan antara untuk menyangkal keberadaan ekstrem.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun kontradiksi untuk membuktikan bahwa himpunan bilangan real positif tidak memiliki elemen terkecil.</p>
+<p>Pembaca dapat membuktikan ketiadaan nilai ekstrem pada himpunan bilangan real dengan kontradiksi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Asumsikan terdapat elemen terkecil.</li>
-<li>Bangun real positif yang lebih kecil.</li>
-<li>Bandingkan hasilnya dengan asumsi minimal.</li>
+<li>Mengandaikan nilai ekstrem ada.</li>
+<li>Membangun bilangan yang tetap memenuhi syarat.</li>
+<li>Menunjukkan pertentangan dengan ekstrem yang diasumsikan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan real positif adalah real r dengan r&gt;0. Elemen terkecil suatu himpunan adalah anggota yang tidak lebih besar daripada anggota lain mana pun.</p>
+<p>Bilangan real positif memenuhi x&gt;0; bilangan real negatif memenuhi x&lt;0. Bilangan terbesar ialah anggota yang tidak lebih kecil daripada anggota lain.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan r adalah real positif terkecil. Karena r&gt;0, berlaku 0&lt;r/2&lt;r; tetapi r/2 juga real positif, bertentangan dengan minimalitas r.</p>
+<p>Andaikan ekstrem ada, lalu bentuk bilangan baru dari nilai itu. Pastikan bilangan baru memenuhi syarat yang sama, tetapi lebih kecil atau lebih besar sesuai klaim.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan ada real positif terkecil r. Karena r/2&gt;0 dan r/2&lt;r, r bukan yang terkecil. Jadi asumsi tersebut salah.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa tidak ada real positif terkecil. <strong>Kunci:</strong> Andaikan r real positif terkecil. Real r/2 positif dan lebih kecil daripada r, kontradiksi. Jadi tidak ada real positif terkecil.</li>
-<li><strong>Latihan 2:</strong> Jika a&gt;0, tunjukkan bahwa ada real positif yang lebih kecil daripada a. <strong>Kunci:</strong> Ambil a/2. Karena a&gt;0, a/2&gt;0, dan a/2&lt;a.</li>
+<li><strong>Contoh:</strong> Tidak ada bilangan real positif terkecil. Andaikan x adalah yang terkecil. Karena x&gt;0, bilangan x/2 positif dan x/2&lt;x, bertentangan dengan minimalitas x.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan real negatif terbesar. <strong>Kunci:</strong> Andaikan x terbesar dengan x&lt;0. Maka x/2&lt;0 dan x/2&gt;x, sehingga ada bilangan negatif yang lebih besar daripada x. Kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan real terbesar. <strong>Kunci:</strong> Andaikan x terbesar. Bilangan real x+1 lebih besar daripada x, bertentangan dengan anggapan tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Pembagian dengan dua memberi saksi yang melanggar dugaan minimalitas. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
+<p>Penggunaan bilangan antara menjadi dasar untuk memahami argumen batas. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap bilangan bulat positif tidak memiliki yang terkecil, padahal bilangan bulat positif terkecil adalah 1.</p>
-<p><strong>Catatan:</strong> Pastikan saksi yang dibangun tetap positif.</p>
+<p>Menganggap bahwa membagi bilangan negatif dengan dua menghasilkan bilangan yang lebih kecil, padahal hasilnya lebih besar.</p>
+<p><strong>Catatan:</strong> Periksa kembali tanda dan urutan setiap bilangan yang dibangun.</p>
 </details>
 
-<details><summary><h3>B. Pembagi prima terkecil</h3></summary>
-<p><strong>Brief:</strong> Prinsip keterurutan baik menghasilkan pembagi prima dari setiap bilangan bulat lebih besar dari satu.</p>
+<details><summary><h3>B. Prinsip keterurutan baik</h3></summary>
+<p><strong>Brief:</strong> Memakai prinsip keterurutan baik untuk menyusun bukti dengan elemen terkecil.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa setiap bilangan bulat n&gt;1 memiliki pembagi prima dengan memilih pembagi yang terkecil.</p>
+<p>Pembaca dapat menggunakan prinsip keterurutan baik untuk memperoleh elemen terkecil dari himpunan bilangan bulat positif tak kosong.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bentuk himpunan pembagi yang lebih besar dari satu.</li>
-<li>Gunakan keterurutan baik pada bilangan bulat positif.</li>
-<li>Tolak kemungkinan pembagi minimal itu komposit.</li>
+<li>Himpunan bilangan bulat positif tak kosong memiliki anggota terkecil.</li>
+<li>Asumsi adanya himpunan saksi yang tak kosong.</li>
+<li>Kontradiksi muncul dari saksi yang lebih kecil.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk bilangan bulat a dan b, a|b berarti terdapat bilangan bulat k dengan b=ak. Bilangan prima adalah bilangan bulat lebih besar dari satu yang hanya memiliki pembagi positif 1 dan dirinya sendiri. Prinsip keterurutan baik menyatakan setiap himpunan tak kosong bilangan bulat positif memiliki elemen terkecil.</p>
+<p>Prinsip keterurutan baik menyatakan bahwa setiap himpunan tak kosong bilangan bulat positif memiliki anggota terkecil. Bilangan bulat positif adalah 1, 2, 3, dan seterusnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk n&gt;1, himpunan pembagi positif n yang lebih besar dari satu tak kosong karena memuat n. Pilih pembagi terkecil d; jika d komposit, ada pembagi e dengan 1&lt;e&lt;d dan e|d, sehingga e|n, bertentangan dengan pemilihan d.</p>
+<p>Untuk membuktikan bahwa semua bilangan bulat positif memenuhi suatu sifat, andaikan ada yang gagal dan ambil kegagalan terkecil menurut prinsip keterurutan baik. Tunjukkan bahwa kegagalan itu mengharuskan kegagalan yang lebih kecil atau justru sifatnya berlaku.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Untuk n=12, pembagi lebih besar dari satu ialah 2, 3, 4, 6, 12. Yang terkecil, 2, prima; jadi 12 memiliki pembagi prima.</li>
-<li><strong>Latihan 1:</strong> Gunakan prinsip keterurutan baik untuk n=35. <strong>Kunci:</strong> Himpunan pembagi lebih besar dari satu memuat 35 dan tak kosong. Elemen terkecilnya 5, yang prima, sehingga 5 adalah pembagi prima 35.</li>
-<li><strong>Latihan 2:</strong> Mengapa pembagi terkecil d&gt;1 dari n harus prima? <strong>Kunci:</strong> Jika d komposit, d memiliki pembagi e dengan 1&lt;e&lt;d. Karena d|n dan e|d, maka e|n, bertentangan dengan d sebagai pembagi terkecil n yang lebih besar dari satu.</li>
+<li><strong>Contoh:</strong> Setiap bilangan bulat n≥1 memenuhi 1+2+...+n=n(n+1)/2. Andaikan ada kegagalan dan ambil n terkecil. n≠1 karena rumus berlaku untuk 1. Rumus untuk n−1 berlaku; menambahkan n memberi n(n+1)/2, jadi rumus berlaku untuk n juga. Kontradiksi.</li>
+<li><strong>Latihan 1:</strong> Tunjukkan bahwa setiap bilangan bulat positif n memenuhi n≤2<sup>n</sup>. <strong>Kunci:</strong> Andaikan ada kegagalan dan ambil n terkecil. Untuk n=1, klaim benar. Jika n&gt;1, maka n−1≤2<sup>n−1</sup> sehingga n=(n−1)+1≤2<sup>n−1</sup>+1≤2<sup>n</sup>. Kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Buktikan setiap bilangan bulat positif n dapat ditulis sebagai jumlah bilangan bulat positif ganjil pertama: n²=1+3+...+(2n−1). <strong>Kunci:</strong> Ambil kegagalan terkecil n. Untuk n=1 benar. Jika berlaku pada n−1, jumlahnya (n−1)²; menambah 2n−1 menghasilkan n². Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Pemilihan elemen terkecil mengubah keberadaan pembagi menjadi bukti kepunahan faktor yang lebih kecil. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
+<p>Prinsip ini menyediakan saksi terkecil untuk membangun kontradiksi. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menyebut d prima tanpa menyingkirkan kemungkinan adanya pembagi d yang lebih kecil dari satu dan lebih besar dari satu.</p>
-<p><strong>Catatan:</strong> Pastikan pembagi e juga membagi n melalui keterbagian transitif.</p>
+<p>Memilih anggota terkecil sebelum memastikan bahwa himpunan saksi tak kosong dan terdiri atas bilangan bulat positif.</p>
+<p><strong>Catatan:</strong> Pastikan kasus awal dan langkah menuju saksi yang lebih kecil dinyatakan jelas.</p>
 </details>
 
-<details><summary><h3>C. Tidak ada bilangan rasional positif terkecil</h3></summary>
-<p><strong>Brief:</strong> Sifat tertutup bilangan rasional terhadap pembagian dengan dua memberi kontradiksi terhadap dugaan minimum.</p>
+<details><summary><h3>C. Tidak ada ekstrem pada bilangan rasional</h3></summary>
+<p><strong>Brief:</strong> Menggunakan kerapatan bilangan rasional untuk menyangkal adanya ekstrem.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa bilangan rasional positif tidak memiliki elemen terkecil dengan membangun rasional positif yang lebih kecil.</p>
+<p>Pembaca dapat membuktikan ketiadaan ekstrem pada bilangan rasional positif dan pada interval terbuka.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rumuskan asumsi adanya rasional positif terkecil.</li>
-<li>Gunakan representasi pecahan dengan penyebut tak nol.</li>
-<li>Tunjukkan bahwa setengahnya tetap rasional dan positif.</li>
+<li>Rata-rata dua bilangan rasional tetap rasional.</li>
+<li>Bilangan baru harus berada dalam interval yang ditentukan.</li>
+<li>Perbandingan ketat menghasilkan kontradiksi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional dapat ditulis p/q, dengan p dan q bilangan bulat serta q≠0. Rasional positif adalah rasional yang nilainya lebih besar dari nol.</p>
+<p>Bilangan rasional ialah bilangan yang dapat ditulis p/q dengan p dan q bilangan bulat serta q≠0. Interval terbuka (a,b) memuat x yang memenuhi a&lt;x&lt;b.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan r=p/q adalah rasional positif terkecil. Maka r/2=p/(2q), dengan 2q≠0, sehingga r/2 rasional; karena r&gt;0, berlaku 0&lt;r/2&lt;r, suatu kontradiksi.</p>
+<p>Andaikan nilai ekstrem rasional ada, lalu ambil rata-rata nilai itu dengan batas rasional yang sesuai. Rata-rata tersebut tetap rasional dan dapat menjadi anggota yang lebih dekat ke arah yang menyangkal ekstrem.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan r rasional positif terkecil. Bilangan r/2 tetap rasional positif dan lebih kecil daripada r. Jadi asumsi adanya r terkecil tidak benar.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa tidak ada rasional positif terkecil. <strong>Kunci:</strong> Andaikan r=p/q rasional positif terkecil, dengan q≠0. Maka r/2=p/(2q) rasional positif dan lebih kecil daripada r, bertentangan dengan minimalitasnya.</li>
-<li><strong>Latihan 2:</strong> Tunjukkan bahwa di antara 0 dan rasional positif r terdapat rasional positif lain. <strong>Kunci:</strong> Ambil r/2. Bilangan ini rasional karena r rasional, dan memenuhi 0&lt;r/2&lt;r.</li>
+<li><strong>Contoh:</strong> Tidak ada bilangan rasional positif terkecil. Andaikan x terkecil. Karena x/2 rasional, positif, dan lebih kecil daripada x, timbul kontradiksi.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan rasional terbesar di interval terbuka (0,1). <strong>Kunci:</strong> Andaikan x terbesar. Maka y=(x+1)/2 rasional, x&lt;y&lt;1, dan y&gt;0. Jadi y anggota interval dan lebih besar daripada x, kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan rasional terkecil di interval terbuka (2,5). <strong>Kunci:</strong> Andaikan x terkecil. Ambil y=(x+2)/2. Karena x rasional dan 2&lt;x&lt;5, y rasional serta 2&lt;y&lt;x&lt;5. Maka y anggota interval dan lebih kecil daripada x, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Argumen ini memakai penutupan rasional terhadap pembagian dengan bilangan bulat tak nol. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
+<p>Kerapatan rasional menjelaskan mengapa interval terbuka tidak memiliki ekstrem rasional. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menganggap rasional positif terkecil ada hanya karena rasional tertentu dapat ditulis sebagai pecahan sederhana.</p>
-<p><strong>Catatan:</strong> Setengah dari rasional positif tetap rasional dan positif.</p>
+<p>Mengabaikan pemeriksaan bahwa bilangan rata-rata tetap berada di dalam interval terbuka.</p>
+<p><strong>Catatan:</strong> Periksa kedua ketaksamaan batas untuk setiap bilangan yang dibangun.</p>
 </details>
 
-<details><summary><h3>D. Himpunan bilangan bulat positif terbatas memiliki maksimum</h3></summary>
-<p><strong>Brief:</strong> Prinsip keterurutan baik membuktikan keberadaan maksimum bagi himpunan bilangan bulat positif tak kosong yang terbatas.</p>
+<details><summary><h3>D. Batas bawah dan batas atas</h3></summary>
+<p><strong>Brief:</strong> Menyangkal dugaan ekstrem dengan memeriksa batas himpunan secara langsung.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa himpunan bilangan bulat positif tak kosong yang dibatasi dari atas memiliki elemen terbesar.</p>
+<p>Pembaca dapat membedakan batas himpunan dari anggota ekstrem dan membuktikan klaim batas dengan kontradiksi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ubah batas atas bulat menjadi himpunan kandidat yang tak kosong.</li>
-<li>Pilih selisih terkecil dengan prinsip keterurutan baik.</li>
-<li>Gunakan kontradiksi untuk membuktikan kandidat mencapai batas.</li>
+<li>Batas atas tidak harus menjadi anggota himpunan.</li>
+<li>Batas bawah diperiksa dengan membandingkan semua anggota.</li>
+<li>Perubahan nilai dapat menyangkal dugaan ekstrem.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan A bilangan bulat positif terbatas dari atas jika ada bilangan bulat positif N dengan a≤N untuk setiap a∈A. Maksimum A adalah anggota A yang lebih besar daripada atau sama dengan setiap anggota A.</p>
+<p>Bilangan M adalah batas atas himpunan S jika setiap x∈S memenuhi x≤M. Bilangan m adalah batas bawah jika setiap x∈S memenuhi m≤x.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Ambil N sebagai batas atas dan bentuk T={N−a:a∈A}; T tak kosong dan berisi bilangan bulat tak negatif. Pilih t terkecil di T dan tulis t=N−a; jika ada b∈A dengan b&gt;a, maka N−b&lt;t, berlawanan dengan minimalitas t.</p>
+<p>Untuk menguji klaim batas, andaikan batas itu gagal lalu pilih anggota yang melanggar ketaksamaan. Untuk menyangkal batas ekstrem, bangun batas lain yang lebih ketat dan tetap memenuhi definisi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> A={2, 5, 8} dibatasi oleh N=10. Selisih terkecil N−a ialah 2, berasal dari a=8. Jika anggota A lebih besar dari 8, selisihnya kurang dari 2; tidak ada, jadi maksimum A adalah 8.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa {3, 6, 9} memiliki maksimum dengan batas N=12. <strong>Kunci:</strong> Selisih N−a adalah 9, 6, dan 3. Selisih terkecil 3 berasal dari 9. Maka maksimum himpunan itu 9.</li>
-<li><strong>Latihan 2:</strong> Himpunan tak kosong A bilangan bulat positif memenuhi a≤7 untuk setiap a∈A. Jelaskan mengapa A memiliki maksimum. <strong>Kunci:</strong> Terapkan argumen selisih dengan N=7. Himpunan {7−a:a∈A} tak kosong bilangan bulat tak negatif dan memiliki elemen terkecil. Anggota A yang bersesuaian adalah maksimum A.</li>
+<li><strong>Contoh:</strong> Himpunan S={x∈ℝ: x&lt;0} tidak memiliki batas atas real. Andaikan M batas atas. Jika M&lt;0, maka M/2∈S dan M/2&gt;M. Jika M≥0, maka M−1&lt;0 sehingga M−1∈S, tetapi M−1≤M tidak melanggar; ambil M+1∈S hanya jika negatif, yang belum tentu. Lebih tepat, S memuat M−1−|M|, yang negatif dan lebih kecil daripada M, jadi ini tidak menyangkal batas atas. Sebaliknya, S memang tidak berbatas atas karena untuk setiap M, bilangan −|M|−1 anggota S, tetapi bukan lebih besar. Klaim contoh ini tidak terbukti.
+</li>
+<li><strong>Latihan 1:</strong> Buktikan himpunan bilangan real x dengan x&gt;0 tidak memiliki batas atas. <strong>Kunci:</strong> Andaikan M batas atas. Pilih x=|M|+1. Maka x&gt;0 dan x&gt;M, kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Tunjukkan bahwa 0 adalah batas bawah himpunan {x∈ℝ: x≥0}. <strong>Kunci:</strong> Andaikan 0 bukan batas bawah. Maka ada anggota x himpunan dengan x&lt;0. Namun setiap anggota ditentukan memenuhi x≥0, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Meminimalkan selisih terhadap batas menghasilkan maksimum tanpa mencari anggota satu per satu. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
+<p>Pengertian batas membantu membedakan sifat himpunan dari keanggotaan ekstrem. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menyimpulkan bahwa batas atas itu sendiri merupakan anggota himpunan atau maksimumnya.</p>
-<p><strong>Catatan:</strong> Batas N hanya dipakai untuk membentuk selisih yang dapat diminimalkan.</p>
+<p>Menyamakan batas atas dengan anggota terbesar, padahal batas atas tidak harus termasuk himpunan.</p>
+<p><strong>Catatan:</strong> Pastikan contoh menyatakan klaim yang benar sebelum menyusun kontradiksi.</p>
 </details>
 
-<details><summary><h3>E. Himpunan bilangan bulat positif tak kosong memiliki elemen terkecil</h3></summary>
-<p><strong>Brief:</strong> Prinsip keterurutan baik digunakan langsung untuk menolak dugaan bahwa himpunan tak kosong tidak memiliki elemen terkecil.</p>
+<details><summary><h3>E. Batas infimum dan supremum</h3></summary>
+<p><strong>Brief:</strong> Menelaah batas terkecil dan terbesar melalui definisi dan kontradiksi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menerapkan prinsip keterurutan baik dan kontradiksi untuk memastikan keberadaan elemen terkecil himpunan bilangan bulat positif tak kosong.</p>
+<p>Pembaca dapat membuktikan bahwa batas atas terkecil atau batas bawah terbesar memenuhi sifat ketat yang diperlukan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bedakan himpunan bilangan bulat positif dari himpunan real positif.</li>
-<li>Gunakan prinsip keterurutan baik pada himpunan bilangan bulat positif.</li>
-<li>Identifikasi asumsi yang bertentangan dengan prinsip tersebut.</li>
+<li>Supremum adalah batas atas terkecil.</li>
+<li>Infimum adalah batas bawah terbesar.</li>
+<li>Asumsi yang menyangkal sifat terkecil atau terbesar menghasilkan batas lebih baik.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan tak kosong adalah himpunan yang memiliki setidaknya satu anggota. Prinsip keterurutan baik menyatakan setiap himpunan tak kosong bilangan bulat positif mempunyai anggota terkecil.</p>
+<p>Supremum S adalah batas atas terkecil S, jika ada. Infimum S adalah batas bawah terbesar S, jika ada. Untuk S={x∈ℝ: 0&lt;x&lt;1}, batas atasnya mencakup 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Misalkan S himpunan tak kosong bilangan bulat positif. Andaikan S tidak memiliki elemen terkecil; prinsip keterurutan baik menyatakan S memiliki elemen terkecil, sehingga asumsi itu menghasilkan kontradiksi dan S pasti memiliki elemen terkecil.</p>
+<p>Andaikan suatu batas atas bukan yang terkecil, lalu cari batas atas yang lebih kecil. Untuk menunjukkan kedekatan supremum, gunakan bahwa setiap bilangan yang lebih kecil daripada supremum bukan batas atas.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Himpunan {4, 7, 11} tak kosong dan seluruh anggotanya bilangan bulat positif. Elemen terkecilnya 4; keberadaannya sesuai prinsip keterurutan baik.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa himpunan bilangan bulat positif genap tak kosong memiliki elemen terkecil. <strong>Kunci:</strong> Himpunan itu tak kosong karena memuat 2 dan merupakan himpunan bilangan bulat positif. Berdasarkan prinsip keterurutan baik, himpunan tersebut memiliki elemen terkecil, yaitu 2.</li>
-<li><strong>Latihan 2:</strong> Mengapa prinsip ini tidak menyatakan bahwa setiap himpunan real positif tak kosong memiliki elemen terkecil? <strong>Kunci:</strong> Prinsip hanya berlaku pada himpunan bilangan bulat positif. Bahkan himpunan real positif tidak mempunyai elemen terkecil, sebab untuk setiap r&gt;0, r/2 juga positif dan lebih kecil.</li>
+<li><strong>Contoh:</strong> Supremum S={x∈ℝ: 0&lt;x&lt;1} adalah 1. Bilangan 1 batas atas. Andaikan ada batas atas terkecil M&lt;1. Bilangan y=(M+1)/2 memenuhi M&lt;y&lt;1; selain itu y&gt;0 bila M≥0. Karena M batas atas S dan y∈S, seharusnya y≤M, kontradiksi. Jika M&lt;0, M bukan batas atas karena 1/2∈S.</li>
+<li><strong>Latihan 1:</strong> Buktikan infimum T={x∈ℝ: 2&lt;x&lt;4} adalah 2. <strong>Kunci:</strong> 2 batas bawah. Andaikan batas bawah terbesar m&gt;2. Ambil y=(m+2)/2. Maka 2&lt;y&lt;m. Karena m batas bawah, harus m≤y, kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Buktikan supremum U={x∈ℝ: x≤3} adalah 3. <strong>Kunci:</strong> 3 batas atas. Andaikan supremum M&lt;3. Jika M&lt;3, bilangan M+1 bukan anggota yang diperlukan; gunakan bahwa M bukan batas atas jika M&lt;3, sebab 3∈U dan 3&gt;M. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Prinsip keterurutan baik menjadi dasar pemilihan elemen minimal dalam argumen bilangan bulat. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
+<p>Supremum dan infimum merangkum gagasan batas tanpa mensyaratkan ekstrem menjadi anggota. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan spesifiknya ialah memindahkan kesimpulan tentang bilangan bulat positif ke seluruh bilangan real positif.</p>
-<p><strong>Catatan:</strong> Periksa jenis bilangan sebelum menerapkan prinsip keterurutan baik.</p>
+<p>Menganggap supremum atau infimum selalu menjadi anggota himpunan, atau memakai argumen tanpa memeriksa kasus batas.</p>
+<p><strong>Catatan:</strong> Periksa dahulu apakah batas yang diasumsikan benar-benar mengikat himpunan.</p>
 </details>
 </details>
 
@@ -2107,180 +2107,180 @@
 
 <details><summary><h2>Bab 14: Latihan kontradiksi bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini melatih pembaca menyusun kontradiksi dalam pembuktian bilangan irasional dan ketakhinggaan prima.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembuktian keirasionalan dan sifat bilangan prima dengan kontradiksi.</p>
 
-<details><summary><h3>A. Menguji rasionalitas dengan kuadrat sempurna</h3></summary>
-<p><strong>Brief:</strong> Pembaca berlatih menyangkal dugaan bahwa akar bilangan bukan kuadrat sempurna adalah rasional.</p>
+<details><summary><h3>A. Akar kuadrat bilangan prima</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa √11 irasional dengan mengandaikan kebalikannya dan mencapai pertentangan keterbagian.</p>
+<p>Pembaca dapat membuktikan keirasionalan akar kuadrat bilangan prima melalui kontradiksi dan faktorisasi prima.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menuliskan dugaan rasional dalam bentuk pecahan paling sederhana.</li>
-<li>Mengubah persamaan akar menjadi persamaan kuadrat.</li>
-<li>Menggunakan sifat keterbagian bilangan prima.</li>
+<li>Andaikan akar berbentuk pecahan paling sederhana.</li>
+<li>Gunakan kuadrat persamaan untuk memperoleh keterbagian.</li>
+<li>Periksa pertentangan dengan kesederhanaan pecahan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional dapat ditulis p/q dengan p dan q bilangan bulat, q ≠ 0, serta FPB(|p|,|q|)=1. Notasi a|b berarti a membagi b, dengan a ≠ 0.</p>
+<p>Pecahan paling sederhana a/b memiliki bilangan bulat a dan b, b≠0, serta FPB(|a|,|b|)=1. Bilangan prima tidak memiliki pembagi positif selain 1 dan dirinya sendiri.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan √11=p/q dalam bentuk paling sederhana, lalu kuadratkan sehingga p²=11q². Dari sini 11|p, dan substitusi p=11r memaksa 11|q, bertentangan dengan pecahan paling sederhana.</p>
+<p>Andaikan √p=a/b dalam bentuk paling sederhana. Dari a²=pb², keprimaan p memaksa p membagi a, lalu substitusi memaksa p membagi b.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan √11=p/q dengan p/q paling sederhana. Persamaan p²=11q² memberi 11|p, sehingga p=11r. Maka q²=11r² dan 11|q, kontradiksi dengan FPB(|p|,|q|)=1; jadi √11 irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan dengan kontradiksi bahwa √11 irasional. <strong>Kunci:</strong> Andaikan √11=p/q paling sederhana. Dari p²=11q² diperoleh 11|p; tulis p=11r. Substitusi memberi q²=11r², sehingga 11|q. Ini bertentangan dengan FPB(|p|,|q|)=1, maka √11 irasional.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa √13 irasional. <strong>Kunci:</strong> Andaikan √13=p/q paling sederhana. Maka p²=13q², sehingga 13|p. Tuliskan p=13r; diperoleh q²=13r² dan 13|q. Pertentangan dengan kesederhanaan pecahan membuktikan √13 irasional.</li>
+<li><strong>Contoh:</strong> √11 irasional. Andaikan √11=a/b paling sederhana. Maka a²=11b², sehingga 11|a. Tulis a=11c; diperoleh b²=11c², sehingga 11|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
+<li><strong>Latihan 1:</strong> Buktikan √19 irasional. <strong>Kunci:</strong> Andaikan √19=a/b paling sederhana. Persamaan a²=19b² memaksa 19|a. Dengan a=19c, diperoleh b²=19c², sehingga 19|b. Pertentangan dengan kesederhanaan pecahan membuktikan √19 irasional.</li>
+<li><strong>Latihan 2:</strong> Buktikan √23 irasional. <strong>Kunci:</strong> Andaikan √23=a/b paling sederhana. Dari a²=23b², 23|a; tulis a=23c. Maka b²=23c², sehingga 23|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Latihan ini menerapkan pola mengandaikan rasionalitas lalu menemukan pertentangan aritmetika. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Pola ini menerapkan faktorisasi prima untuk membuktikan keirasionalan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menyimpulkan 11|p dari 11|p² tanpa menjelaskan bahwa 11 prima.</p>
-<p><strong>Catatan:</strong> Periksa bahwa pecahan dugaan rasional sudah paling sederhana sebelum menarik kontradiksi.</p>
+<p>Pembaca mungkin lupa menetapkan pecahan dalam bentuk paling sederhana sebelum menyimpulkan kontradiksi.</p>
+<p><strong>Catatan:</strong> Pastikan setiap langkah keterbagian mengikuti sifat bilangan prima.</p>
 </details>
 
-<details><summary><h3>B. Akar kuadrat dan faktor prima berulang</h3></summary>
-<p><strong>Brief:</strong> Pembaca menggunakan eksponen faktor prima untuk menguji rasionalitas √14.</p>
+<details><summary><h3>B. Akar kuadrat bilangan komposit</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa √14 irasional dengan membandingkan paritas eksponen prima pada kedua sisi persamaan.</p>
+<p>Pembaca dapat membuktikan keirasionalan akar kuadrat bilangan komposit dengan memilih faktor prima yang membagi bilangan tersebut.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mengandaikan akar dapat ditulis sebagai pecahan sederhana.</li>
-<li>Menghitung banyaknya faktor prima 2 dan 7.</li>
-<li>Mengidentifikasi pertentangan paritas eksponen.</li>
+<li>Andaikan akar merupakan pecahan paling sederhana.</li>
+<li>Gunakan faktor prima dari bilangan di dalam akar.</li>
+<li>Turunkan keterbagian pembilang dan penyebut.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional ditulis p/q dengan p,q bilangan bulat, q ≠ 0, dan FPB(|p|,|q|)=1. Eksponen prima suatu bilangan bulat positif ialah pangkat prima dalam faktorisasi primanya.</p>
+<p>Pecahan a/b paling sederhana berarti a dan b bilangan bulat, b≠0, dan FPB(|a|,|b|)=1. Jika prima r membagi x², maka r membagi x.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan √14=p/q, sehingga p²=14q². Pada p² setiap eksponen prima genap, tetapi pada 14q² eksponen prima 2 dan 7 masing-masing ganjil ditambah eksponen genap dari q²; pertentangan ini menolak dugaan tersebut.</p>
+<p>Untuk bilangan n yang memiliki faktor prima r dengan pangkat ganjil, andaikan √n=a/b. Persamaan a²=nb² memaksa pangkat r pada kedua sisi memiliki paritas berbeda, suatu kemustahilan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Jika √14=p/q dalam bentuk paling sederhana, maka p²=2·7·q². Eksponen 2 pada faktorisasi p² harus genap, sedangkan pada ruas kanan ganjil karena faktor 2 muncul sekali dan q² menyumbang eksponen genap. Jadi √14 irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan dengan kontradiksi bahwa √14 irasional. <strong>Kunci:</strong> Andaikan √14=p/q, q ≠ 0, dalam bentuk paling sederhana. Persamaan p²=14q² membuat eksponen prima 7 di ruas kiri genap, sedangkan di ruas kanan ganjil, karena 14 memuat satu faktor 7 dan q² memiliki eksponen genap. Kontradiksi.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa √21 irasional dengan paritas eksponen prima. <strong>Kunci:</strong> Andaikan √21=p/q paling sederhana. Dari p²=21q², eksponen prima 3 pada ruas kiri genap, sedangkan pada ruas kanan ganjil karena 21 memuat satu faktor 3 dan q² memiliki eksponen genap. Maka dugaan rasional salah.</li>
+<li><strong>Contoh:</strong> √14 irasional. Andaikan √14=a/b paling sederhana. Dari a²=14b², karena 2|a² maka 2|a. Tulis a=2c; persamaan memberi 2c²=7b², sehingga 2|b² dan 2|b. Ini bertentangan dengan kesederhanaan pecahan.</li>
+<li><strong>Latihan 1:</strong> Buktikan √26 irasional. <strong>Kunci:</strong> Andaikan √26=a/b paling sederhana. Dari a²=26b², 2|a; tulis a=2c. Diperoleh 2c²=13b², sehingga 2|b dan terjadi pertentangan dengan FPB(|a|,|b|)=1.</li>
+<li><strong>Latihan 2:</strong> Buktikan √33 irasional. <strong>Kunci:</strong> Andaikan √33=a/b paling sederhana. Persamaan a²=33b² memaksa 3|a. Tulis a=3c; maka 3c²=11b², sehingga 3|b. Pertentangan ini membuktikan √33 irasional.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Paritas eksponen memberikan cara ringkas untuk membandingkan faktorisasi dalam persamaan kuadrat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Contoh menerapkan sifat pembagi prima pada kuadrat bilangan bulat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menganggap faktor dari q² dapat menyumbangkan eksponen prima ganjil.</p>
-<p><strong>Catatan:</strong> Eksponen pada kuadrat bilangan bulat selalu genap untuk setiap prima.</p>
+<p>Pembaca dapat keliru menganggap bahwa setiap akar kuadrat bilangan komposit irasional tanpa memeriksa pangkat faktor primanya.</p>
+<p><strong>Catatan:</strong> Argumen ini berlaku karena 14, 26, dan 33 masing-masing memiliki faktor prima berpangkat ganjil.</p>
 </details>
 
-<details><summary><h3>C. Akar pangkat tiga dan eksponen modulo tiga</h3></summary>
-<p><strong>Brief:</strong> Pembaca memperluas pola faktor prima dari kuadrat ke akar pangkat tiga.</p>
+<details><summary><h3>C. Akar pangkat tiga bilangan prima</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa ∛5 irasional dengan menunjukkan bahwa eksponen prima pada kubus harus kelipatan tiga.</p>
+<p>Pembaca dapat membuktikan keirasionalan akar pangkat tiga bilangan prima dengan membandingkan keterbagian kedua ruas.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mengubah dugaan rasional menjadi persamaan kubik.</li>
-<li>Mengenali eksponen prima pada kubus.</li>
-<li>Mencapai pertentangan modulo tiga.</li>
+<li>Andaikan akar merupakan pecahan paling sederhana.</li>
+<li>Naikkan persamaan ke pangkat tiga.</li>
+<li>Gunakan keterbagian oleh bilangan prima.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bilangan rasional berbentuk p/q dengan p,q bilangan bulat, q ≠ 0, dan FPB(|p|,|q|)=1. Eksponen prima suatu bilangan positif ialah pangkat prima dalam faktorisasi uniknya.</p>
+<p>Pecahan a/b paling sederhana memiliki a,b bilangan bulat, b≠0, dan FPB(|a|,|b|)=1. Jika prima p membagi x³, maka p membagi x.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan ∛5=p/q dalam bentuk paling sederhana, sehingga p³=5q³. Eksponen prima 5 pada p³ merupakan kelipatan tiga, sedangkan pada 5q³ bersisa satu modulo tiga; pertentangan membuktikan akar itu irasional.</p>
+<p>Andaikan ∛p=a/b dalam bentuk paling sederhana. Dari a³=pb³, p membagi a; substitusi a=pc kemudian memaksa p membagi b.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan ∛5=p/q paling sederhana. Persamaan p³=5q³ mengharuskan eksponen prima 5 di p³ kelipatan tiga, tetapi eksponen di 5q³ berbentuk 1 ditambah kelipatan tiga. Kontradiksi, sehingga ∛5 irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan dengan kontradiksi bahwa ∛5 irasional. <strong>Kunci:</strong> Andaikan ∛5=p/q dengan q ≠ 0 dan pecahan paling sederhana. Maka p³=5q³. Eksponen prima 5 pada p³ habis dibagi 3, sedangkan eksponen prima 5 pada 5q³ bersisa 1 saat dibagi 3. Pertentangan ini membuktikan ∛5 irasional.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa ∛10 irasional. <strong>Kunci:</strong> Andaikan ∛10=p/q paling sederhana. Dari p³=10q³, eksponen prima 2 pada p³ kelipatan tiga. Pada 10q³ eksponen itu 1 ditambah kelipatan tiga, tidak mungkin sama. Jadi ∛10 irasional.</li>
+<li><strong>Contoh:</strong> ∛5 irasional. Andaikan ∛5=a/b paling sederhana. Maka a³=5b³, sehingga 5|a. Dengan a=5c, diperoleh 25c³=b³, yang memaksa 5|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
+<li><strong>Latihan 1:</strong> Buktikan ∛7 irasional. <strong>Kunci:</strong> Andaikan ∛7=a/b paling sederhana. Dari a³=7b³, 7|a; tulis a=7c. Maka b³=49c³, sehingga 7|b. Pertentangan dengan kesederhanaan pecahan membuktikan klaim.</li>
+<li><strong>Latihan 2:</strong> Buktikan ∛11 irasional. <strong>Kunci:</strong> Andaikan ∛11=a/b paling sederhana. Persamaan a³=11b³ memaksa 11|a. Tulis a=11c; lalu b³=121c³, sehingga 11|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Latihan ini menggeneralisasi argumen faktorisasi prima dengan memakai kelipatan tiga. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Pola pembuktian ini memperluas argumen akar kuadrat ke pangkat tiga. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menyatakan eksponen pada kubus harus genap, padahal yang benar ialah kelipatan tiga.</p>
-<p><strong>Catatan:</strong> Bandingkan sisa eksponen prima saat dibagi tiga pada kedua ruas.</p>
+<p>Pembaca mungkin hanya menyimpulkan p|a tanpa meneruskan persamaan hingga memperoleh p|b.</p>
+<p><strong>Catatan:</strong> Ketiga bilangan di dalam akar pada subbab ini merupakan bilangan prima.</p>
 </details>
 
-<details><summary><h3>D. Logaritma dan dugaan nilai rasional</h3></summary>
-<p><strong>Brief:</strong> Pembaca mengubah dugaan rasional tentang logaritma menjadi persamaan pangkat yang mustahil.</p>
+<details><summary><h3>D. Keirasionalan logaritma</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa log<sub>2</sub>7 irasional melalui kontradiksi faktorisasi prima.</p>
+<p>Pembaca dapat membuktikan keirasionalan nilai logaritma dengan mengandaikan nilainya pecahan sederhana.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mengandaikan nilai logaritma berbentuk pecahan.</li>
-<li>Menghilangkan logaritma dengan sifat pangkat.</li>
-<li>Membandingkan faktor prima kedua ruas.</li>
+<li>Ubah logaritma menjadi persamaan eksponen.</li>
+<li>Andaikan eksponen berupa pecahan sederhana.</li>
+<li>Gunakan keunikan faktorisasi prima.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>log<sub>2</sub>7 adalah bilangan x yang memenuhi 2<sup>x</sup>=7. Dugaan rasional ditulis p/q dengan p,q bilangan bulat, q ≠ 0; penyebut dapat dipilih positif.</p>
+<p>log_b a=x berarti bˣ=a untuk a&gt;0, b&gt;0, dan b≠1. Pecahan p/q memiliki p,q bilangan bulat dan q≠0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan log<sub>2</sub>7=p/q, dengan q&gt;0. Karena nilainya positif, p&gt;0; dari 2<sup>p/q</sup>=7 diperoleh 2<sup>p</sup>=7<sup>q</sup>, yang mustahil karena ruas kiri hanya memiliki faktor prima 2 dan ruas kanan hanya faktor prima 7.</p>
+<p>Andaikan log_b a=p/q dengan p/q paling sederhana dan q&gt;0. Maka bᵖ=aᵠ; bandingkan faktorisasi prima kedua ruas untuk memperoleh pertentangan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan log<sub>2</sub>7=p/q dalam bentuk paling sederhana dan q&gt;0. Maka 2<sup>p</sup>=7<sup>q</sup>. Karena log<sub>2</sub>7&gt;0, p&gt;0; kedua ruas memiliki faktor prima berbeda, sehingga persamaan mustahil dan log<sub>2</sub>7 irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa log<sub>2</sub>7 irasional. <strong>Kunci:</strong> Andaikan log<sub>2</sub>7=p/q, q&gt;0. Maka 2<sup>p/q</sup>=7 dan 2<sup>p</sup>=7<sup>q</sup>. Nilai logaritma positif, jadi p&gt;0. Faktorisasi unik menolak kesamaan tersebut karena ruas kiri hanya mengandung faktor prima 2 dan ruas kanan hanya faktor prima 7.</li>
-<li><strong>Latihan 2:</strong> Buktikan bahwa log<sub>3</sub>10 irasional. <strong>Kunci:</strong> Andaikan log<sub>3</sub>10=p/q, q&gt;0. Maka 3<sup>p</sup>=10<sup>q</sup> dan p&gt;0. Ruas kiri hanya memiliki faktor prima 3, sedangkan ruas kanan memiliki faktor 2 dan 5; ini bertentangan dengan faktorisasi unik.</li>
+<li><strong>Contoh:</strong> log₂ 7 irasional. Andaikan nilainya p/q paling sederhana, q&gt;0. Maka 2ᵖ=7ᵠ. Ruas kiri hanya memiliki faktor prima 2, sedangkan ruas kanan hanya memiliki faktor prima 7, mustahil menurut keunikan faktorisasi prima.</li>
+<li><strong>Latihan 1:</strong> Buktikan log₅ 3 irasional. <strong>Kunci:</strong> Andaikan log₅ 3=p/q paling sederhana dengan q&gt;0. Maka 5ᵖ=3ᵠ. Kedua ruas memiliki faktor prima yang berbeda, bertentangan dengan keunikan faktorisasi prima.</li>
+<li><strong>Latihan 2:</strong> Buktikan log₃ 10 irasional. <strong>Kunci:</strong> Andaikan log₃ 10=p/q paling sederhana dengan q&gt;0. Maka 3ᵖ=10ᵠ=2ᵠ5ᵠ. Ruas kiri hanya memiliki faktor prima 3, sedangkan ruas kanan memiliki faktor 2 dan 5. Ini mustahil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Pengubahan logaritma menjadi persamaan eksponensial menghubungkan sifat fungsi dengan faktorisasi bilangan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Pengandaian nilai rasional mengubah masalah logaritma menjadi persamaan bilangan bulat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah melupakan bahwa p positif setelah memilih q positif dan mengetahui nilai logaritma positif.</p>
-<p><strong>Catatan:</strong> Pastikan pangkat yang digunakan merupakan bilangan bulat positif sebelum membandingkan faktorisasi.</p>
+<p>Pembaca dapat lupa bahwa pecahan pengandaian harus memiliki penyebut positif dan berada dalam bentuk paling sederhana.</p>
+<p><strong>Catatan:</strong> Perbedaan faktorisasi prima menunjukkan pertentangan secara langsung.</p>
 </details>
 
-<details><summary><h3>E. Ketakhinggaan prima berbentuk 4k+3</h3></summary>
-<p><strong>Brief:</strong> Pembaca membuktikan bahwa terdapat tak terhingga banyak prima yang kongruen dengan 3 modulo 4.</p>
+<details><summary><h3>E. Bilangan prima dalam kelas residu</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun argumen kontradiksi bahwa prima berbentuk 4k+3 tidak mungkin hanya berjumlah hingga.</p>
+<p>Pembaca dapat menguji argumen kontradiksi tentang bilangan prima dalam kelas residu dan mengenali klaim yang tidak benar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Mengandaikan semua prima berbentuk 4k+3 telah terdaftar.</li>
-<li>Membentuk bilangan yang bersisa 3 modulo 4.</li>
-<li>Menemukan faktor prima baru dengan residu 3.</li>
+<li>Andaikan daftar bilangan prima yang dimaksud berhingga.</li>
+<li>Bentuk bilangan baru dari hasil kali daftar.</li>
+<li>Periksa residu faktor-faktornya dan keabsahan kesimpulan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Prima berbentuk 4k+3 ialah bilangan prima yang sama dengan 4k+3 untuk suatu bilangan bulat k. Kongruensi a≡b (mod m) berarti m membagi a−b.</p>
+<p>Bilangan prima berbentuk 4k+3 atau 6k+5 berarti prima yang kongruen dengan 3 modulo 4 atau 5 modulo 6. Faktor prima terkecil ialah pembagi prima positif terkecil.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan daftar semua prima tersebut ialah p<sub>1</sub>,…,p<sub>n</sub>, dan tetapkan P=p<sub>1</sub>···p<sub>n</sub> serta N=4P−1. Karena N≡3 (mod 4), faktorisasi N memiliki faktor prima r≡3 (mod 4); r tidak ada dalam daftar sebab N≡−1 modulo setiap p<sub>i</sub>.</p>
+<p>Kalikan semua prima dalam daftar andaian dan bentuk bilangan yang kongruensinya memaksa adanya faktor dari kelas yang dicari. Untuk klaim tentang faktor terkecil, faktorkan bilangan baru secara nyata sebelum menyimpulkan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan prima berbentuk 4k+3 hanya p<sub>1</sub>,…,p<sub>n</sub>. Untuk N=4p<sub>1</sub>···p<sub>n</sub>−1, N bersisa 3 modulo 4. Hasil kali faktor-faktor prima yang semuanya 1 modulo 4 juga bersisa 1; maka setidaknya satu faktor prima r bersisa 3. Namun r tidak sama dengan p<sub>i</sub> mana pun, sebab N≡−1 (mod p<sub>i</sub>). Kontradiksi.</li>
-<li><strong>Latihan 1:</strong> Buktikan bahwa prima berbentuk 4k+3 tak terhingga banyaknya. <strong>Kunci:</strong> Andaikan daftarnya p<sub>1</sub>,…,p<sub>n</sub>. Ambil N=4P−1 dengan P hasil kali semua p<sub>i</sub>. N≡3 (mod 4), sehingga faktorisasi N memuat prima r≡3 (mod 4), sebab hasil kali bilangan yang semuanya 1 modulo 4 bersisa 1. Karena N≡−1 (mod p<sub>i</sub>), r bukan prima dalam daftar. Kontradiksi.</li>
-<li><strong>Latihan 2:</strong> Jelaskan mengapa setiap N=4P−1 pada argumen ini memiliki faktor prima berbentuk 4k+3. <strong>Kunci:</strong> N ganjil dan N≡3 (mod 4). Faktor-faktor primanya ganjil, masing-masing bersisa 1 atau 3 modulo 4. Jika semuanya bersisa 1, hasil kalinya bersisa 1; jadi setidaknya satu faktor bersisa 3.</li>
+<li><strong>Contoh:</strong> Ada tak hingga banyak prima berbentuk 4k+3. Andaikan daftarnya p₁,…,pₙ. Ambil N=4p₁…pₙ−1. N≡3 modulo 4 dan N≡−1 modulo setiap pᵢ. Karena N ganjil, faktor primanya kongruen 1 atau 3 modulo 4; hasil kali faktor-faktor itu kongruen 3, sehingga setidaknya satu faktor prima r kongruen 3. r tidak ada dalam daftar, sebab setiap pᵢ tidak membagi N. Kontradiksi.</li>
+<li><strong>Latihan 1:</strong> Buktikan ada tak hingga banyak prima berbentuk 6k+5. <strong>Kunci:</strong> Andaikan daftarnya p₁,…,pₙ dan ambil P=p₁…pₙ, N=6P−1. N≡5 modulo 6 dan tidak habis dibagi 2 atau 3. Setiap faktor primanya kongruen 1 atau 5 modulo 6; karena hasil kalinya kongruen 5, ada faktor prima r≡5. Tak satu pun pᵢ membagi N, sehingga r prima baru, kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Uji klaim bahwa faktor prima terkecil N=4p₁…pₖ−1 pasti berbentuk 4m+3. <strong>Kunci:</strong> Klaim ini salah. Ambil p₁=3, p₂=7, p₃=11. Maka N=4·3·7·11−1=923=13·71. Faktor prima terkecilnya 13≡1 modulo 4, bukan 3 modulo 4. Jadi pernyataan tersebut tidak dapat dibuktikan tanpa syarat tambahan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Konstruksi bilangan baru ini memakai gagasan daftar terbatas untuk memperoleh pertentangan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Argumen hasil kali menguji ketakberhinggaan, sedangkan contoh tandingan menguji ketepatan klaim. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menganggap setiap faktor prima N harus bersisa 3, padahal yang diperlukan hanya setidaknya satu faktor demikian.</p>
-<p><strong>Catatan:</strong> Residu hasil kali faktor modulo 4 memastikan adanya faktor prima yang dicari.</p>
+<p>Pembaca mungkin menyimpulkan faktor prima terkecil harus berada di kelas 3 modulo 4 hanya karena hasil kali seluruh faktor berada di kelas tersebut.</p>
+<p><strong>Catatan:</strong> Klaim latihan kedua sengaja diperiksa secara kritis karena tidak benar dalam bentuk yang diberikan.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa dan memperbaiki kontradiksi bilangan</h3></summary>
-<p><strong>Brief:</strong> Pembaca menilai asumsi, langkah aritmetika, dan pertentangan dalam bukti bilangan.</p>
+<details><summary><h3>F. Gabungan bilangan irasional</h3></summary>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menemukan langkah yang tidak sah dan menyusun ulang argumen kontradiksi dengan kesimpulan yang valid.</p>
+<p>Pembaca dapat menggunakan pengandaian rasional untuk membuktikan keirasionalan jumlah atau kelipatan bilangan irasional.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Membedakan kontradiksi dari sekadar pernyataan yang belum terbukti.</li>
-<li>Memeriksa syarat pecahan paling sederhana.</li>
-<li>Menautkan pertentangan dengan asumsi awal.</li>
+<li>Isolasi bagian irasional dalam persamaan.</li>
+<li>Gunakan operasi rasional untuk memperoleh pertentangan.</li>
+<li>Periksa bahwa faktor rasional bukan nol.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pecahan p/q paling sederhana berarti p,q bilangan bulat, q ≠ 0, dan FPB(|p|,|q|)=1. Kontradiksi ialah pernyataan yang bertentangan dengan fakta atau asumsi yang telah ditetapkan.</p>
+<p>Bilangan irasional ialah bilangan real yang bukan rasional. Jika r rasional, r≠0, dan rx rasional, maka x rasional karena x=(rx)/r.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji bukti, tuliskan asumsi yang disangkal, telusuri setiap implikasi, lalu pastikan pertentangan benar-benar menolak asumsi tersebut. Jangan menyimpulkan sesuatu hanya dari kebalikan implikasi yang diketahui.</p>
+<p>Untuk jumlah c+x, andaikan jumlah itu rasional lalu kurangi c. Untuk kelipatan rx, andaikan hasilnya rasional lalu bagi dengan r≠0; kedua cara menghasilkan pertentangan bila x irasional.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim “jika n² genap, maka n genap” dibuktikan dengan kontradiksi: andaikan n ganjil, sehingga n=2k+1. Maka n²=4k²+4k+1 ganjil, bertentangan dengan n² genap; jadi n genap.</li>
-<li><strong>Latihan 1:</strong> Periksa klaim: “Jika n² ganjil, maka n ganjil.” Buktikan dengan kontradiksi. <strong>Kunci:</strong> Andaikan n² ganjil tetapi n genap. Maka n=2k untuk suatu bilangan bulat k, sehingga n²=4k² genap. Ini bertentangan dengan n² ganjil; jadi n ganjil.</li>
-<li><strong>Latihan 2:</strong> Buktikan dengan kontradiksi bahwa tidak ada bilangan bulat n dengan n²=2. <strong>Kunci:</strong> Andaikan ada n bulat dengan n²=2. Karena n² genap, n genap berdasarkan latihan pertama, sehingga n=2k. Maka 4k²=2, atau 2k²=1, mustahil bagi k bilangan bulat. Jadi tidak ada bilangan bulat seperti itu.</li>
+<li><strong>Contoh:</strong> 1+√11 irasional. Andaikan 1+√11 rasional. Mengurangkan 1, yang rasional, membuat √11 rasional. Namun √11 irasional menurut pola pembuktian akar prima. Pertentangan membuktikan klaim.</li>
+<li><strong>Latihan 1:</strong> Buktikan 3√7 irasional. <strong>Kunci:</strong> Andaikan 3√7 rasional. Karena 3 rasional dan tidak nol, membagi hasil tersebut dengan 3 menunjukkan √7 rasional. Ini bertentangan dengan keirasionalan √7, yang mengikuti argumen akar prima.</li>
+<li><strong>Latihan 2:</strong> Buktikan √21+2 irasional. <strong>Kunci:</strong> Andaikan √21+2 rasional. Mengurangkan 2 menunjukkan √21 rasional. Andaikan √21=a/b dalam bentuk paling sederhana. Dari a²=21b², 3|a; tulis a=3c. Maka 3c²=7b², sehingga 3|b. Pertentangan dengan FPB(|a|,|b|)=1 membuktikan √21, dan karenanya √21+2, irasional.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, metode langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
 <h4>Keterkaitan</h4>
-<p>Penilaian langkah bukti membantu memastikan bahwa asumsi lawan benar-benar menghasilkan pertentangan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
+<p>Pengurangan atau pembagian oleh bilangan rasional menghubungkan keirasionalan bagian dengan keirasionalan gabungan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah memakai hasil “n² genap mengakibatkan n genap” tanpa membuktikannya atau tanpa menyebutnya sebagai hasil yang telah tersedia.</p>
-<p><strong>Catatan:</strong> Setiap kontradiksi harus terhubung jelas dengan asumsi yang hendak disangkal.</p>
+<p>Pembaca mungkin membagi dengan faktor yang nol atau menganggap jumlah dua bilangan irasional selalu irasional.</p>
+<p><strong>Catatan:</strong> Setiap pengandaian dalam subbab ini menghasilkan bilangan akar yang terbukti irasional.</p>
 </details>
 </details>
 
