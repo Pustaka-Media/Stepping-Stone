@@ -1,4349 +1,2728 @@
 <h1>Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan</h1>
 
+<p><strong>Catatan:</strong> Blueprint ini merancang struktur buku <em>Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan</em> (Bidang 01. MATEMATIKA — Cabang 06. Matematika Diskrit — Rumpun 03. Rekursi dan Fungsi Pembangkit). Cakupan buku meliputi pembedaan bentuk rekursif dari solusi tertutup, substitusi mundur dan maju, penutupan deret geometri hingga, koefisien berubah dan substitusi variabel, substitusi rekursi berganda serta pembagian dua, perhitungan langkah substitusi dan pencegahan galat off-by-one, metode penjumlahan langsung dan faktor penjumlah, penjumlahan teleskop (pecahan parsial, faktorial, binomial, akar), eksplorasi tabel, metode tebak-dan-induksi, audit nilai awal, katalog kesalahan umum, latihan bertahap, soal cerita biaya bertingkat, perbandingan metode, taksiran laju pertumbuhan, serta kajian kasus pembelahan bakteri.</p>
+
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> penyelesaian rekursi lewat substitusi dan metode penjumlahan; akar karakteristik untuk kasus homogen menjadi milik Buku 14, penanganan non-homogen serta kondisi awal menjadi milik Buku 15, fungsi pembangkit menjadi milik Buku 16.</p>
+<p><strong>Batas Cakupan:</strong> penyelesaian rekursi lewat substitusi dan metode penjumlahan; perumusan persamaan rekursi dari masalah menjadi milik Buku 12, akar karakteristik untuk kasus homogen menjadi milik Buku 14, penanganan non-homogen serta kondisi awal orde tinggi menjadi milik Buku 15, dan fungsi pembangkit menjadi milik Buku 16.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan menyelesaikan rekursi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui mencari bentuk tertutup; Contoh sederhana; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan menyelesaikan rekursi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mencari bentuk tertutup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari bentuk tertutup secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencari bentuk tertutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari bentuk tertutup dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencari bentuk tertutup sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (mencari bentuk tertutup) diurai lebih dulu, sebab kekeliruan pada gagasan menyelesaikan rekursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencari bentuk tertutup diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencari bentuk tertutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencari bentuk tertutup dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada mencari bentuk tertutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencari bentuk tertutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencari bentuk tertutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan menyelesaikan rekursi. Ruang subbab berikutnya ("Contoh sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencari bentuk tertutup meletakkan bekal bagi seluruh rangkaian gagasan menyelesaikan rekursi. Ke depan, hasilnya diteruskan ke "Contoh sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencari bentuk tertutup sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab pembuka membedakan definisi rekursif dari bentuk tertutup, menetapkan prasyarat batas nilai awal, serta memetakan metode substitusi dan penjumlahan.</p>
 
   <details>
-  <summary><h3>B. Contoh sederhana</h3></summary>
-
+  <summary><h3>A. Makna solusi bentuk tertutup bagi barisan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan perbedaan komputasi berantai pada relasi rekursi dan evaluasi langsung lewat rumus eksplisit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sederhana secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan bentuk rekursif dari solusi bentuk tertutup serta memeriksa apakah suatu rumus eksplisit memenuhi relasi yang diberikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh sederhana dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perbedaan waktu evaluasi langsung a_n = f(n) dibanding evaluasi bertahap dari a_0 sampai a_n.</li>
+    <li>Pengertian solusi bentuk tertutup sebagai ekspresi eksplisit dalam n tanpa merujuk suku sebelumnya.</li>
+    <li>Dua syarat kelengkapan solusi: memenuhi persamaan rekursi untuk seluruh n pada domain dan cocok dengan seluruh nilai awal.</li>
+    <li>Alasan beberapa rekursi diselesaikan dengan manipulasi langsung alih-alih metode akar karakteristik.</li>
+    <li>Posisi metode substitusi dan penjumlahan sebagai fondasi sebelum teknik lanjutan di buku berikutnya.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sederhana sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — contoh sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan menyelesaikan rekursi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Relasi rekursi orde pertama berbentuk a_n = G(a_{n-1}, n) untuk n &gt;= n_0 dengan nilai awal a_{n_0} = c. Fungsi eksplisit f: {n &gt;= n_0} -&gt; R disebut solusi bentuk tertutup apabila f(n_0) = c dan f(n) = G(f(n-1), n) untuk setiap n &gt; n_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sederhana diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur verifikasi kandidat f(n): (1) Substitusi n = n_0 dan periksa f(n_0) = a_{n_0}; (2) Substitusi a_{n-1} = f(n-1) ke ruas kanan rekursi; (3) Sederhanakan hingga identik dengan f(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sederhana dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada contoh sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + 3 dengan a_0 = 2, kandidat f(n) = 3n + 2 memberi f(0) = 2 dan f(n-1) + 3 = 3(n-1) + 2 + 3 = 3n + 2 = f(n), sehingga f valid. Latihan: Verifikasi apakah g(n) = 2^{n+1} - 1 adalah solusi a_n = 2a_{n-1} + 1 dengan a_0 = 1. Kunci: g(0) = 2^1 - 1 = 1 dan 2g(n-1) + 1 = 2(2^n - 1) + 1 = 2^{n+1} - 1 = g(n), valid.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan menyelesaikan rekursi. Ruang subbab sebelumnya ("Mencari bentuk tertutup") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menjelaskan pengertian dan verifikasi solusi bentuk tertutup; perumusan relasi rekursi dari soal cerita menjadi milik Buku 12, sedangkan metode akar karakteristik menjadi milik Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari bentuk tertutup" sebagai bekal masuk; tanpa bekal itu, contoh sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sederhana sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan menyelesaikan rekursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan menyelesaikan rekursi. Ruang subbab sebelumnya ("Contoh sederhana") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan menyelesaikan rekursi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan menyelesaikan rekursi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan menyelesaikan rekursi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi pijakan seluruh bab pada buku ini dan berhubungan langsung dengan hasil formulasi dari Buku 12. Sumber: Epp (2020), §5.7, hlm. 340-342; Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap rumus eksplisit sudah benar hanya karena cocok untuk a_0, a_1, dan a_2 tanpa memverifikasi kesamaan aljabar pada indeks umum n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
+  <summary><h3>B. Anatomi relasi rekursi: indeks, koefisien, dan suku beban</h3></summary>
+  <p><strong>Catatan:</strong> Membedah komponen relasi rekursi agar pembaca dapat memilih strategi penyelesaian yang sesuai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan substitusi berulang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi suku rekursif, koefisien, pergeseran indeks, dan suku non-homogen f(n) pada persamaan rekursi orde pertama maupun pembagian indeks.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan substitusi berulang dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Peran indeks n sebagai parameter ukuran masalah atau langkah waktu diskrit.</li>
+    <li>Klasifikasi koefisien tetap c versus koefisien bergantung indeks c(n).</li>
+    <li>Identifikasi suku tambahan g(n) yang tidak bergantung pada suku barisan sebelumnya.</li>
+    <li>Perbedaan rekursi pengurangan indeks (n - 1, n - k) dan rekursi pembagian indeks (n/2, floor(n/2)).</li>
+    <li>Dampak perubahan indeks awal n_0 = 0 atau n_0 = 1 terhadap ekspresi akhir.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan substitusi berulang sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — latihan substitusi berulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan menyelesaikan rekursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada bentuk umum a_n = c_n * a_{n-1} + g(n), c_n adalah koefisien pengali, g(n) adalah suku beban (inhomogeneity), dan n - 1 adalah indeks pendahulu. Jika c_n konstan c, relasi disebut berkoefisien tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan substitusi berulang diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan substitusi berulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pemeriksaan struktur empat langkah: (1) Tentukan semua indeks di ruas kanan; (2) Catat koefisien setiap suku a_j; (3) Isolasi suku g(n) yang bebas dari barisan; (4) Tetapkan domain n &gt;= n_0 beserta nilai awalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan substitusi berulang dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada latihan substitusi berulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan substitusi berulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan substitusi berulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada b_n = 2b_{n-1} + n^2 untuk n &gt;= 1, b_0 = 4, koefisien tetap c = 2, indeks mundur 1 langkah, dan suku beban g(n) = n^2. Latihan: Tentukan komponen c_n, indeks pendahulu, dan g(n) dari T(n) = n * T(n-1) + 5 untuk n &gt;= 2. Kunci: c_n = n (tidak konstan), indeks pendahulu n - 1, suku beban g(n) = 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan menyelesaikan rekursi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada identifikasi struktur persamaan; solusi sistematis untuk kasus non-homogen orde tinggi menggunakan solusi khusus menjadi milik Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan substitusi berulang sebagai bahan mentahnya.</p>
-
+  <p>Persiapan langsung sebelum memilih antara substitusi berulang (Bab 2) dan metode penjumlahan (Bab 5). Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 1-2; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan suku konstanta aditif seperti +5 ke dalam koefisien pengali atau mengabaikan syarat domain n &gt;= n_0.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
+  <summary><h3>C. Peran nilai awal dalam menjamin ketunggalan solusi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa satu relasi rekursi menghasilkan keluarga solusi tak hingga jika kondisi awal tidak ditetapkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian gagasan menyelesaikan rekursi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa indeks dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan dan membuktikan secara ringkas bahwa nilai awal menentukan satu solusi tunggal dari keluarga solusi umum rekursi orde pertama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam gagasan menyelesaikan rekursi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keluarga solusi dengan parameter bebas C ketika kondisi awal dihilangkan.</li>
+    <li>Pembuktian ketunggalan sederhana dengan induksi matematika pada n &gt;= n_0.</li>
+    <li>Pengaruh kesalahan satu digit pada nilai awal terhadap pertumbuhan suku besar.</li>
+    <li>Kasus khusus ketika persamaan tidak bergantung pada nilai awal pada domain tergeser.</li>
+    <li>Konsistensi antara banyaknya syarat awal dan kedalaman indeks pendahulu.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — memeriksa indeks — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan menyelesaikan rekursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk relasi orde satu a_n = G(a_{n-1}, n) pada n &gt; n_0, pasangan (relasi, a_{n_0} = c) menentukan barisan tunggal bila G merupakan fungsi terdefinisi baik pada setiap pasangan (nilai, n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema induksi ketunggalan: Misalkan (a_n) dan (b_n) sama-sama memenuhi relasi dan a_{n_0} = b_{n_0}. Basis: a_{n_0} = b_{n_0}. Langkah induksi: jika a_{k-1} = b_{k-1}, maka a_k = G(a_{k-1}, k) = G(b_{k-1}, k) = b_k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan menyelesaikan rekursi yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Relasi a_n = 2a_{n-1} dipenuhi oleh a_n = C * 2^n untuk sebarang C. Saat a_0 = 5, hanya C = 5 yang valid sehingga a_n = 5 * 2^n tunggal. Latihan: Tentukan nilai C sehingga a_n = C * 3^n - 1 memenuhi a_n = 3a_{n-1} + 2 dengan a_1 = 8. Kunci: C * 3^1 - 1 = 8 memberi 3C = 9, jadi C = 3 dan a_n = 3^{n+1} - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan menyelesaikan rekursi. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada rekursi orde pertama dan pengingat peran nilai awal; penentuan nilai awal simultan pada rekursi non-homogen orde tinggi menjadi milik Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan menyelesaikan rekursi untuk dipakai pada bab berikutnya, "Metode substitusi berulang". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berlanjut ke Bab 10 tentang verifikasi solusi memakai nilai awal. Sumber: Epp (2020), §5.6-5.7; Lehman, Leighton, &amp; Meyer (2015), Ch. 5 &amp; Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kondisi awal pada n = 1 ke rumus yang diturunkan dengan asumsi n_0 = 0 tanpa menggeser eksponen atau indeks.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Kapan memilih substitusi, penjumlahan, atau tabel eksplorasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan matriks pemilihan taktis berdasarkan bentuk relasi sebelum masuk ke hitungan detail.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan bentuk relasi rekursi ke metode penyelesaian paling ringkas: substitusi maju/mundur, penjumlahan teleskop, atau tabel pola.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rekursi a_n - a_{n-1} = g(n) langsung cocok dengan penjumlahan teleskop.</li>
+    <li>Rekursi a_n = r * a_{n-1} + g(n) dengan r konstan cocok dengan substitusi mundur lalu deret geometri.</li>
+    <li>Rekursi koefisien berubah a_n = c_n * a_{n-1} + g(n) cocok dengan faktor penjumlah atau substitusi bertahap.</li>
+    <li>Rekursi pembagian indeks T(n) = aT(n/b) + f(n) cocok dengan substitusi berulang pada pangkat b.</li>
+    <li>Kapan tabel eksplorasi membantu merumuskan dugaan sebelum dibuktikan dengan induksi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi penyelesaian dikatakan efisien bila meminimalkan langkah aljabar berulang dan menghasilkan bentuk tertutup yang segera dapat diverifikasi dengan induksi matematika.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan keputusan cepat: (1) Jika koefisien a_{n-1} adalah 1 -&gt; gunakan teleskop/penjumlahan; (2) Jika koefisien konstan r != 1 -&gt; substitusi mundur menjadi jumlah berbobot r^k; (3) Jika indeks terbagi b -&gt; substitusi dengan n = b^k; (4) Jika pola belum tampak -&gt; bangun tabel 6 suku pertama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Relasi a_n = a_{n-1} + 4n lebih cepat dijumlahkan secara teleskop menjadi a_0 + 2n(n+1), bukan dikalikan faktor pangkat. Latihan: Pilih metode paling ringkas untuk T(n) = 2T(n/2) + n dengan T(1) = 1. Kunci: Substitusi mundur dengan n = 2^k menghasilkan jumlah k+1 suku bernilai n, yakni T(n) = n(log_2 n + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memberi peta pemilihan metode dalam lingkup buku ini; perbandingan menyeluruh antar teknik dilakukan di Bab 15, dan fungsi pembangkit tetap menjadi milik Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pengenalan bentuk (1.B) dengan teknik praktis di Bab 2, 5, 6, 7, dan 8. Sumber: Cormen et al. (2022), Ch. 4 (§4.3-4.4); Graham, Knuth, &amp; Patashnik (1994), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan substitusi berulang panjang pada relasi selisih sederhana yang sebenarnya langsung selesai dalam satu baris teleskop.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Standar pembuktian hasil substitusi dengan induksi</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan bahwa substitusi dan pola tabel menghasilkan konjektur yang wajib ditutup dengan bukti induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun bukti induksi lengkap (basis, hipotesis, langkah induktif, simpulan) untuk mengesahkan rumus eksplisit hasil substitusi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peran pola substitusi sebagai alat penemuan (heuristik), bukan bukti deduktif penuh.</li>
+    <li>Kewajiban mencocokkan nilai awal pada basis induksi.</li>
+    <li>Penggunaan hipotesis induksi pada n = k untuk membuktikan klaim pada n = k + 1.</li>
+    <li>Penyesuaian batas bawah ketika pembuktian memerlukan induksi kuat.</li>
+    <li>Struktur penulisan bukti yang ringkas dan dapat diaudit baris demi baris.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk pernyataan P(n) yang menyatakan a_n = f(n), induksi matematika memverifikasi: (i) P(n_0) benar, dan (ii) untuk setiap k &gt;= n_0, P(k) berimplikasi P(k + 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerangka bukti empat baris: Basis: hitung a_{n_0} dan f(n_0). Hipotesis: asumsikan a_k = f(k) untuk suatu k &gt;= n_0. Langkah induktif: a_{k+1} = G(a_k, k+1) = G(f(k), k+1) = f(k+1). Simpulan: P(n) berlaku bagi semua n &gt;= n_0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dugaan a_n = 2^n - 1 untuk a_n = 2a_{n-1} + 1, a_0 = 0. Basis n = 0: f(0) = 1 - 1 = 0 = a_0. Langkah: a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1. Terbukti. Latihan: Buktikan dengan induksi bahwa a_n = a_{n-1} + 2n - 1, a_0 = 0 memiliki solusi a_n = n^2. Kunci: Basis a_0 = 0 = 0^2; langkah a_{k+1} = k^2 + 2(k+1) - 1 = k^2 + 2k + 1 = (k+1)^2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan induksi sebatas alat pengesahan rumus rekursi; teori induksi terstruktur dan pembuktian umum berada di ranah Logika Matematika (cabang 05).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar wajib untuk seluruh latihan di Bab 2, 7, 9, dan 12. Sumber: Epp (2020), §5.7, hlm. 345-349; Rosen (2019), §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada frase 'dan seterusnya' sesudah tiga kali substitusi tanpa menutup argumen dengan induksi formal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Metode substitusi berulang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui mengganti suku sebelumnya; Contoh tambah tetap; Mencari pola; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan metode substitusi berulang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengganti suku sebelumnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengganti suku sebelumnya secara tepat dalam rangkaian metode substitusi berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengganti suku sebelumnya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengganti suku sebelumnya dalam metode substitusi berulang</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengganti suku sebelumnya dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — mengganti suku sebelumnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode substitusi berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengganti suku sebelumnya bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengganti suku sebelumnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode substitusi berulang diambil kasus yang memuat mengganti suku sebelumnya, lalu mengganti suku sebelumnya dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengganti suku sebelumnya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengganti suku sebelumnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metode substitusi berulang. Ruang subbab berikutnya ("Contoh tambah tetap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengganti suku sebelumnya meletakkan bekal bagi seluruh rangkaian metode substitusi berulang. Ke depan, hasilnya diteruskan ke "Contoh tambah tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan metode substitusi berulang dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab inti berjumlah enam subbab yang mengupas substitusi mundur dan maju secara bertahap untuk relasi linear orde satu berkoefisien tetap maupun berubah.</p>
 
   <details>
-  <summary><h3>B. Contoh tambah tetap</h3></summary>
-
+  <summary><h3>A. Substitusi mundur: membuka rekursi lapis demi lapis</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan mekanisme membuka a_n ke dalam a_{n-1}, a_{n-2}, hingga a_{n-k} secara tertib tanpa menyederhanakan terlalu cepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tambah tetap secara tepat dalam rangkaian metode substitusi berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tambah tetap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan ekspansi substitusi mundur sedikitnya tiga langkah dan membaca pola koefisien serta suku tambahan secara presisi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tambah tetap dalam metode substitusi berulang</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Aturan menjaga struktur ekspresi (misalnya menulis 2(2a_{n-2} + 1) + 1) sebelum mereduksi.</li>
+    <li>Penandaan indeks k sebagai banyaknya substitusi yang sudah dijalankan.</li>
+    <li>Konsistensi antara pangkat koefisien dan indeks suku a_{n-k}.</li>
+    <li>Identifikasi saat ekspansi berhenti tepat di nilai awal a_{n_0}.</li>
+    <li>Pencatatan jumlah suku pada bagian deret tambahan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tambah tetap, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (contoh tambah tetap) diurai lebih dulu, sebab kekeliruan pada metode substitusi berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Substitusi mundur (backward substitution atau unwinding) adalah proses mengganti suku a_{n-j} pada ruas kanan persamaan rekursi dengan definisi rekursifnya untuk j = 1, 2, ..., k secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tambah tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tambah tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk a_n = r*a_{n-1} + c: langkah 1 memberi r*a_{n-1} + c; langkah 2 memberi r^2*a_{n-2} + r*c + c; langkah k memberi r^k*a_{n-k} + c * sum_{j=0}^{k-1} r^j.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode substitusi berulang yang memuat contoh tambah tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada contoh tambah tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tambah tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tambah tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 3a_{n-1} + 2 dengan a_0 = 1: a_n = 3(3a_{n-2}+2)+2 = 3^2 a_{n-2} + 2(3+1) = 3^k a_{n-k} + 2(3^{k-1}+...+1). Saat k = n, a_n = 3^n(1) + 2((3^n-1)/2) = 2*3^n - 1. Latihan: Ekspansikan b_n = 2b_{n-1} + 5 hingga langkah ke-k dan substitusi b_0 = 1. Kunci: b_n = 2^k b_{n-k} + 5(2^k - 1); untuk k = n diperoleh b_n = 2^n + 5(2^n - 1) = 6*2^n - 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam metode substitusi berulang. Ruang subbab sebelumnya ("Mengganti suku sebelumnya") dan subbab berikutnya ("Mencari pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas substitusi mundur pada satu suku pendahulu; kasus bercabang atau dua suku pendahulu dibahas di Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengganti suku sebelumnya" sebagai bekal masuk; tanpa bekal itu, contoh tambah tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencari pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencari pola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari pola secara tepat dalam rangkaian metode substitusi berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencari pola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari pola dalam metode substitusi berulang</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencari pola, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (mencari pola) diurai lebih dulu, sebab kekeliruan pada metode substitusi berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencari pola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencari pola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode substitusi berulang yang memuat mencari pola: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada mencari pola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencari pola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencari pola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode substitusi berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tambah tetap") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tambah tetap" sebagai bekal masuk; tanpa bekal itu, mencari pola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian metode substitusi berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam metode substitusi berulang</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metode substitusi berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metode substitusi berulang. Ruang subbab sebelumnya ("Mencari pola") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari pola" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian metode substitusi berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa indeks dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa indeks dalam metode substitusi berulang</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa indeks dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa indeks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metode substitusi berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa indeks bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa indeks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode substitusi berulang diambil kasus yang memuat memeriksa indeks, lalu memeriksa indeks dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa indeks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam metode substitusi berulang. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metode substitusi berulang untuk dipakai pada bab berikutnya, "Substitusi pada rekursi berganda". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan metode substitusi berulang dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar langsung untuk deret geometri dan penjumlahan suku pada Bab 2.C serta Bab 4. Sumber: Rosen (2019), §8.1; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa indeks, kekeliruan khas pembaca adalah tertukar antara memeriksa indeks dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyederhanakan hasil kali konstan terlalu dini (misal menulis 6+2=8 alih-alih 2*3+2) sehingga pola pangkat tertutup.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Substitusi maju: membangun pola dari nilai awal</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan arah sebaliknya, yaitu menghitung a_0, a_1, a_2, a_3 dari awal tanpa menyederhanakan nilai numerik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan substitusi maju secara simbolik agar rumus umum tampak jelas dari suku-suku kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan arah substitusi maju versus mundur untuk mengenali pola.</li>
+    <li>Teknik menyimpan suku sebagai ekspresi terstruktur bukan bilangan tunggal.</li>
+    <li>Penempatan kondisi awal a_0 langsung pada baris pertama.</li>
+    <li>Validitas strategi ini untuk relasi yang memiliki suku bergantung n seperti +n atau +2^n.</li>
+    <li>Pemeriksaan lintas arah dengan substitusi mundur untuk mencegah salah indeks.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi maju (forward substitution) adalah evaluasi berurutan a_{n_0+1}, a_{n_0+2}, a_{n_0+3}, ... dengan menyubstitusikan ekspresi simbolik suku sebelumnya sehingga pola sebagai fungsi n terbaca.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk a_n = a_{n-1} + g(n): a_1 = a_0 + g(1), a_2 = a_0 + g(1) + g(2), ..., a_n = a_0 + sum_{i=1}^{n} g(i).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = 2a_{n-1} + 1, a_0 = 3: a_1 = 2*3 + 1, a_2 = 2^2*3 + 2 + 1, a_3 = 2^3*3 + 2^2 + 2 + 1. Polanya a_n = 3*2^n + (2^n - 1) = 4*2^n - 1. Latihan: Gunakan substitusi maju untuk menebak rumus a_n = a_{n-1} + 2n dengan a_0 = 1. Kunci: a_1 = 1+2, a_2 = 1+2+4, a_3 = 1+2+4+6; pola a_n = 1 + n(n+1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk penemuan pola awal pada rekursi orde pertama; pengesahan matematis tetap memerlukan induksi (Subbab 1.E).</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat selaras dengan pembuatan tabel substitusi pada Bab 8. Sumber: Epp (2020), §5.7, hlm. 340-344.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghitung hasil numerik (misal a_3 = 31) sehingga hubungan pangkat 2^n dan nilai awal a_0 tidak kelihatan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menutup deret geometri yang muncul saat substitusi</h3></summary>
+  <p><strong>Catatan:</strong> Merinci evaluasi jumlah hingga geometri saat koefisien r konstan dan mengantisipasi kasus batas r = 1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan ekspresi deret geometri hingga dalam hasil substitusi mundur untuk r != 1 maupun r = 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus jumlah hingga sum_{j=0}^{k-1} r^j = (r^k - 1)/(r - 1) untuk r != 1.</li>
+    <li>Penanganan kasus khusus r = 1 yang menghasilkan k alih-alih pembagian nol.</li>
+    <li>Adaptasi rumus untuk rasio pecahan 0 &lt; r &lt; 1 atau rasio negatif r &lt; 0.</li>
+    <li>Batas indeks penjumlahan ketika nilai awal berada pada n_0 = 1 alih-alih n_0 = 0.</li>
+    <li>Pemeriksaan ulang dengan substitusi k = 1 dan k = 2.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk r != 1 dan bilangan bulat k &gt;= 1, deret geometri hingga didefinisikan oleh S_k(r) = 1 + r + r^2 + ... + r^{k-1} = (r^k - 1)/(r - 1). Untuk r = 1, S_k(1) = k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Solusi umum a_n = r*a_{n-1} + c dengan nilai awal a_0 adalah: a_n = r^n*a_0 + c*(r^n - 1)/(r - 1) jika r != 1, dan a_n = a_0 + c*n jika r = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = (1/2)a_{n-1} + 4, a_0 = 2: diperoleh a_n = 2*(1/2)^n + 4*(1 - (1/2)^n)/(1/2) = 8 - 6*(1/2)^n. Latihan: Selesaikan a_n = -2a_{n-1} + 3 dengan a_0 = 0. Kunci: a_n = 3*((-2)^n - 1)/(-2 - 1) = 1 - (-2)^n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk jumlah geometri berkoefisien tetap; deret aritmetika-geometri yang muncul dari g(n) = n dibahas di Bab 2.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung langsung dari ekspansi 2.A dan menjadi modal utama untuk Bab 4 dan Bab 14. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2-2.3; Rosen (2019), §2.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis batas atas eksponen menjadi r^{k-1} - 1 atau keliru membagi dengan (1 - r) alih-alih (r - 1) tanpa membalik tanda pembilang.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Substitusi pada suku beban bergantung n (linear dan eksponensial)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kasus g(n) tidak konstan, yaitu polinomial linear atau eksponensial c^n, memakai manipulasi deret dasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengekspresikan hasil substitusi mundur ketika g(n) = d*n atau g(n) = q^n serta menyederhanakan penjumlahannya secara tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekspansi a_n = r*a_{n-1} + q^n menghasilkan deret geometri dengan rasio (q/r).</li>
+    <li>Pemisahan kasus resonansi saat q = r yang menghasilkan faktor n*r^n.</li>
+    <li>Penggunaan identitas sum_{j=0}^{k-1} j*x^j untuk suku beban linear g(n) = d*n.</li>
+    <li>Pengecekan indeks g(n - j) agar tidak tertukar dengan g(j).</li>
+    <li>Verifikasi nilai pada n = 0, 1, 2 setelah penyederhanaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk a_n = r*a_{n-1} + g(n) dengan nilai awal a_0, substitusi penuh sebanyak n langkah menghasilkan a_n = r^n*a_0 + sum_{j=0}^{n-1} r^j * g(n - j).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika g(n) = q^n: (1) Untuk q != r, sum_{j=0}^{n-1} r^j q^{n-j} = q*(q^n - r^n)/(q - r); (2) Untuk q = r, sum_{j=0}^{n-1} r^j r^{n-j} = n*r^n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = 2a_{n-1} + 2^n dengan a_0 = 1, substitusi menghasilkan 2^n*1 + sum_{j=0}^{n-1} 2^j * 2^{n-j} = 2^n + n*2^n = (n+1)2^n. Latihan: Tentukan solusi a_n = 2a_{n-1} + 3^n dengan a_0 = 1. Kunci: a_n = 2^n + 3*(3^n - 2^n)/(3 - 2) = 3^{n+1} - 2^{n+1}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menyelesaikan suku beban sederhana dengan substitusi langsung; teori umum solusi khusus dan metode koefisien tak tentu menjadi milik Buku 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Bab 2.C menuju teknik penjumlahan sistematis di Bab 5. Sumber: Rosen (2019), §8.1-8.2; Graham, Knuth, &amp; Patashnik (1994), §2.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis g(j) alih-alih g(n - j) di dalam tanda sigma sehingga urutan pembobotan pangkat r^j terbalik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Substitusi pada koefisien bergantung indeks (munculnya faktorial)</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana koefisien seperti c_n = n atau c_n = n/(n-1) membentuk hasil kali berantai atau pembatalan faktorial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengekspresikan solusi rekursi a_n = c_n * a_{n-1} + g(n) dengan menyusun hasil kali koefisien menjadi faktorial atau pecahan tereduksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk murni a_n = c_n * a_{n-1} menghasilkan a_n = a_{n_0} * prod_{i=n_0+1}^{n} c_i.</li>
+    <li>Pengenalan faktorial n! saat c_n = n dan rasio faktorial saat c_n = n + d.</li>
+    <li>Pembatalan berantai pada koefisien rasional seperti c_n = (n+1)/n.</li>
+    <li>Penambahan suku g(n) dengan membagi kedua ruas dengan hasil kali faktor penjumlah.</li>
+    <li>Pemeriksaan domain agar tidak terjadi pembagian dengan nol pada faktor penyebut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor penjumlah (summation factor) s_n dipilih sehingga s_n * c_n = s_{n-1}. Mengalikan kedua ruas a_n = c_n*a_{n-1} + g(n) dengan s_n mengubah relasi menjadi s_n*a_n = s_{n-1}*a_{n-1} + s_n*g(n).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk c_n = (a_n koefisien) dengan n &gt;= 1: s_n = 1 / prod_{i=1}^{n} c_i. Setelah dikalikan, S_n = s_n*a_n diselesaikan dengan penjumlahan biasa S_n = S_0 + sum_{k=1}^{n} s_k*g(k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = ((n+1)/n) * a_{n-1} untuk n &gt;= 1 dengan a_0 = 2, substitusi memberi a_n = [(n+1)/n]*[n/(n-1)]*...*[2/1]*a_0 = 2(n+1) (cek n = 1: a_1 = (2/1)*2 = 4, cocok dengan 2(1+1) = 4). Latihan: Selesaikan a_n = n*a_{n-1} untuk n &gt;= 1 dengan a_0 = 3. Kunci: a_n = 3*n!.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk rekursi orde pertama berkoefisien berubah; persamaan diferensial atau rekursi nonlinear berderajat tinggi di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca untuk metode penjumlahan teleskop (Bab 6) dan rekursi berganda (Bab 3). Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2, hlm. 27-29.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyesuaikan pembagian penjumlahan sehingga faktor s_n tertinggal di ruas kiri saat mencari nilai akhir a_n.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Rekursi nonlinear sederhana lewat substitusi variabel</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan transformasi substitusi variabel (seperti logaritma atau kebalikan) agar relasi nonlinear kembali menjadi linear.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali substitusi variabel b_n = log(a_n), b_n = 1/a_n, atau b_n = a_n^2 untuk mereduksi rekursi menjadi linear yang dapat diselesaikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transformasi b_n = log_c(a_n) untuk relasi perkalian atau perpangkatan a_n = a_{n-1}^p * c.</li>
+    <li>Transformasi b_n = 1/a_n untuk relasi berbentuk pecahan a_n = a_{n-1}/(1 + k*a_{n-1}).</li>
+    <li>Transformasi b_n = a_n^2 untuk relasi akar kuadrat seperti a_n = sqrt(a_{n-1} + c).</li>
+    <li>Kewajiban mentransformasi nilai awal ke variabel baru b_{n_0}.</li>
+    <li>Kewajiban mengembalikan hasil b_n ke variabel asli a_n di akhir langkah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi variabel adalah pemilihan fungsi bijektif phi pada domain nilai barisan sehingga b_n = phi(a_n) memenuhi relasi rekursi linear yang lebih sederhana untuk diselesaikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur empat tahap: (1) Pilih phi yang melinierkan operasi dominan; (2) Hitung b_0 = phi(a_0); (3) Selesaikan b_n dengan substitusi atau penjumlahan; (4) Balikkan a_n = phi^{-1}(b_n).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = a_{n-1}^2 dengan a_0 = 3, ambil b_n = log_3(a_n) sehingga b_n = 2b_{n-1} dan b_0 = 1. Hasilnya b_n = 2^n, maka a_n = 3^{2^n}. Latihan: Selesaikan a_n = a_{n-1}/(1 + a_{n-1}) untuk n &gt;= 1 dengan a_0 = 1/2. Kunci: Ambil b_n = 1/a_n sehingga b_n = b_{n-1} + 1 dan b_0 = 2; maka b_n = n + 2 sehingga a_n = 1/(n + 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memuat transformasi variabel elementer satu langkah; analisis sistem dinamik diskrit dan rekursi Riccati umum di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan rekursi pembagian indeks pada Bab 7 yang memakai substitusi n = 2^k. Sumber: Rosen (2019), §8.1; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menerapkan invers phi^{-1} pada tahap akhir sehingga menuliskan rumus b_n sebagai jawaban untuk a_n.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Substitusi pada rekursi berganda</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui contoh suku sebelumnya dikali dua; Mencari pola; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan substitusi pada rekursi berganda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas substitusi bertahap pada rekursi dengan lebih dari satu suku pendahulu atau cabang rekursi untuk mengenali pertumbuhan dan pohon panggilan tanpa memakai akar karakteristik.</p>
 
   <details>
-  <summary><h3>A. Contoh suku sebelumnya dikali dua</h3></summary>
-
+  <summary><h3>A. Rekursi dua suku pendahulu: struktur cabang substitusi</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana membuka a_n = c_1 a_{n-1} + c_2 a_{n-2} menyebabkan jumlah suku membelah di tiap lapis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh suku sebelumnya dikali dua secara tepat dalam rangkaian substitusi pada rekursi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh suku sebelumnya dikali dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengekspresikan dua sampai tiga langkah ekspansi pada rekursi dua suku dan mengidentifikasi lonjakan jumlah suku.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh suku sebelumnya dikali dua dalam substitusi pada rekursi berganda</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbedaan rantai linear pada orde satu dibanding pohon biner pada orde dua.</li>
+    <li>Penampilan koefisien binomial pada ekspansi a_n = a_{n-1} + a_{n-2}.</li>
+    <li>Mengapa substitusi langsung menjadi berat bila suku tidak digabung secara sistematis.</li>
+    <li>Penggunaan dua syarat awal a_0 dan a_1 sebagai daun penghenti ekspansi.</li>
+    <li>Peran ekspansi ini sebagai intuisi pertumbuhan eksponensial sebelum Bab 16.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh suku sebelumnya dikali dua dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — contoh suku sebelumnya dikali dua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi pada rekursi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rekursi berganda (multi-term recurrence) berorde k berbentuk a_n = G(a_{n-1}, a_{n-2}, ..., a_{n-k}, n) yang memerlukan k nilai awal agar barisan terdefinisi tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh suku sebelumnya dikali dua bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh suku sebelumnya dikali dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk a_n = a_{n-1} + a_{n-2}: lapis 1 -&gt; a_{n-1} + a_{n-2}; lapis 2 -&gt; 2a_{n-2} + a_{n-3}; lapis 3 -&gt; 3a_{n-3} + 2a_{n-4}; lapis j -&gt; F_{j+1}*a_{n-j} + F_j*a_{n-j-1}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi pada rekursi berganda diambil kasus yang memuat contoh suku sebelumnya dikali dua, lalu contoh suku sebelumnya dikali dua dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh suku sebelumnya dikali dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh suku sebelumnya dikali dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada Fibonacci F_n = F_{n-1} + F_{n-2} dengan F_0 = 0, F_1 = 1, tiga langkah substitusi pada F_5 memberi F_5 = F_4 + F_3 = 2F_3 + F_2 = 3F_2 + 2F_1 = 5F_1 + 3F_0 = 5. Latihan: Ekspansikan a_n = 2a_{n-1} + a_{n-2} hingga tersisa suku a_{n-3} dan a_{n-4}. Kunci: a_n = 2(2a_{n-2}+a_{n-3})+a_{n-2} = 5a_{n-2} + 2a_{n-3} = 12a_{n-3} + 5a_{n-4}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi pada rekursi berganda. Ruang subbab berikutnya ("Mencari pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk ekspansi substitusi dan pengenalan pola; pencarian rumus tertutup dengan akar karakteristik menjadi milik Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh suku sebelumnya dikali dua meletakkan bekal bagi seluruh rangkaian substitusi pada rekursi berganda. Ke depan, hasilnya diteruskan ke "Mencari pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan substitusi pada rekursi berganda dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan pembaca menghadapi rekursi cabang pembagian indeks di Bab 7. Sumber: Graham, Knuth, &amp; Patashnik (1994), §6.6; Epp (2020), §5.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti hanya suku pertama a_{n-1} dan membiarkan suku kedua tertinggal pada lapis indeks yang tidak seragam sehingga koefisien salah gabung.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mencari pola</h3></summary>
-
+  <summary><h3>B. Membuka cabang kembar dengan faktor pengali seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan kasus khusus ketika dua panggilan rekursif berukuran sama, seperti T(n) = 2T(n - 1) + c.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari pola secara tepat dalam rangkaian substitusi pada rekursi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencari pola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyatukan suku kembar pada setiap lapis substitusi agar pohon panggilan kembali terkompresi menjadi satu ekspresi linear.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari pola dalam substitusi pada rekursi berganda</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengenalan pola T(n) = T(n-1) + T(n-1) + g(n) sebagai 2T(n-1) + g(n).</li>
+    <li>Pemetaan banyak daun pohon panggilan pada kedalaman k sebagai 2^k.</li>
+    <li>Akumulasi biaya simpul internal di setiap tingkat pohon.</li>
+    <li>Penggunaan induksi untuk memvalidasi jumlah total simpul pohon.</li>
+    <li>Contoh klasik: teka-teki Menara Hanoi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencari pola dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — mencari pola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi pada rekursi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rekursi bercabang kembar berjarak seragam memiliki bentuk T(n) = b * T(n - d) + g(n) dengan b &gt;= 2 merupakan faktor percabangan dan d &gt;= 1 langkah pengurangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencari pola bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencari pola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk T(n) = b*T(n - 1) + c: setelah k langkah diperoleh T(n) = b^k * T(n - k) + c*(b^k - 1)/(b - 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi pada rekursi berganda diambil kasus yang memuat mencari pola, lalu mencari pola dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencari pola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencari pola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada Menara Hanoi, T(n) = 2T(n - 1) + 1 dengan T(1) = 1. Ekspansi k = n - 1 memberi T(n) = 2^{n-1}*T(1) + (2^{n-1} - 1) = 2^n - 1. Latihan: Selesaikan T(n) = 3T(n - 1) + 2 dengan T(0) = 1. Kunci: T(n) = 3^n(1) + 2*(3^n - 1)/2 = 2*3^n - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini substitusi pada rekursi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh suku sebelumnya dikali dua") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk cabang dengan ukuran submasalah identik; kasus cabang tidak simetris dibahas dengan batas atas/bawah pada Subbab 3.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh suku sebelumnya dikali dua" sebagai bekal masuk; tanpa bekal itu, mencari pola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan substitusi pada rekursi berganda dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berkaitan langsung dengan contoh klasik Menara Hanoi di Buku 12 dan laju eksponensial di Bab 16. Sumber: Rosen (2019), §8.1; Cormen et al. (2022), §4.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan biaya lapis sebagai k*c alih-alih mengalikan jumlah simpul b^j pada tiap kedalaman j.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Rekursi bersistem dua barisan saling terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan substitusi eliminasi pada dua persamaan rekursi yang saling merujuk satu sama lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian substitusi pada rekursi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengeliminasi satu variabel barisan dari sistem rekursi 2x2 menjadi satu persamaan rekursi tunggal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam substitusi pada rekursi berganda</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bentuk umum sistem a_n = p*a_{n-1} + q*b_{n-1} dan b_n = r*a_{n-1} + s*b_{n-1}.</li>
+    <li>Teknik substitusi mundur satu langkah untuk mengeliminasi b_n.</li>
+    <li>Metode penjumlahan dan pengurangan dua barisan untuk menghasilkan bentuk tertutup simetris.</li>
+    <li>Pemisahan nilai awal a_0 dan b_0 saat mengembalikan variabel kedua.</li>
+    <li>Contoh aplikasi pada pertumbuhan populasi dua kelas usia.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada substitusi pada rekursi berganda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sistem rekursi linear kopel dua barisan adalah pasangan relasi yang menyatakan suku a_n dan b_n secara bersama-sama dalam a_{n-1} dan b_{n-1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk sistem simetris a_n = p*a_{n-1} + q*b_{n-1} dan b_n = q*a_{n-1} + p*b_{n-1}: bentuk jumlah S_n = a_n + b_n = (p+q)*S_{n-1} dan selisih D_n = a_n - b_n = (p-q)*D_{n-1}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang substitusi pada rekursi berganda yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika a_n = 2a_{n-1} + b_{n-1} dan b_n = a_{n-1} + 2b_{n-1} dengan a_0 = 3, b_0 = 1, maka S_n = 3S_{n-1} (S_0 = 4 =&gt; S_n = 4*3^n) dan D_n = D_{n-1} (D_0 = 2 =&gt; D_n = 2). Diperoleh a_n = (S_n+D_n)/2 = 2*3^n + 1 dan b_n = 2*3^n - 1. Latihan: Tentukan S_n dan D_n bila a_n = 3a_{n-1} + b_{n-1} dan b_n = a_{n-1} + 3b_{n-1} dengan a_0 = 2, b_0 = 0. Kunci: S_n = 2*4^n, D_n = 2*2^n, sehingga a_n = 4^n + 2^n dan b_n = 4^n - 2^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam substitusi pada rekursi berganda. Ruang subbab sebelumnya ("Mencari pola") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada eliminasi substitusi dan kombinasi jumlah-selisih untuk sistem 2x2 simetris; diagonalisasi matriks umum berada di Aljabar Linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari pola" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung dengan pemodelan multi-kompartemen yang dirumuskan di Buku 12. Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 1; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung S_n dan D_n dengan benar tetapi salah menuliskan a_n = S_n + D_n tanpa dibagi 2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Estimasi batas atas dan bawah pada rekursi cabang tak simetris</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara menjepit rekursi berganda yang berbeda langkah indeks dengan fungsi pembatas yang lebih sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian substitusi pada rekursi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengganti suku berindeks berbeda dengan batas seragam untuk memperoleh taksiran atas dan bawah yang valid.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam substitusi pada rekursi berganda</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengapa monotonisitas (a_n &gt;= a_{n-1}) memungkinkan substitusi pengapitan.</li>
+    <li>Penetapan batas atas dengan mengganti indeks lebih kecil menjadi lebih besar.</li>
+    <li>Penetapan batas bawah dengan mengganti indeks lebih besar menjadi lebih kecil.</li>
+    <li>Penggunaan induksi untuk memverifikasi ketaksamaan hasil jepitan.</li>
+    <li>Evaluasi seberapa ketat rentang antara batas bawah dan batas atas.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada substitusi pada rekursi berganda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk barisan tak menurun a_n dengan relasi a_n = a_{n-1} + a_{n-2}, berlaku 2a_{n-2} &lt;= a_n &lt;= 2a_{n-1} sehingga laju pertumbuhan dapat dijepit di antara dua rekursi satu suku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jika a_n &gt;= a_{n-1} &gt;= ... &gt;= a_0 &gt;= 0: batas bawah diperoleh dari a_n &gt;= 2a_{n-2} dan batas atas dari a_n &lt;= 2a_{n-1}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi pada rekursi berganda diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk Fibonacci F_n (n &gt;= 2), karena F_n &gt;= F_{n-1}, maka F_n &lt;= 2F_{n-1} memberi batas atas F_n &lt;= 2^{n-1} dan F_n &gt;= 2F_{n-2} memberi batas bawah F_n &gt;= 2^{floor((n-2)/2)} untuk n &gt;= 2. Latihan: Periksa apakah batas atas F_n &lt;= 2^{n-1} berlaku untuk n = 1, 2, 3, 4, 5. Kunci: F_1=1&lt;=1, F_2=1&lt;=2, F_3=2&lt;=4, F_4=3&lt;=8, F_5=5&lt;=16; seluruhnya benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam substitusi pada rekursi berganda. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memberi jepitan substitusi elementer; perhitungan asimtotik ketat memakai akar karakteristik menjadi milik Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan substitusi pada rekursi berganda dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan dasar langsung untuk Bab 16 tentang taksiran laju pertumbuhan solusi. Sumber: Cormen et al. (2022), §4.3-4.4; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan pengapitan a_{n-2} &lt;= a_{n-1} tanpa memastikan terlebih dahulu bahwa barisan tersebut monoton tak menurun.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>E. Membuka rekursi berindeks loncatan (n - 2 dan n - d)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani rekursi satu suku tetapi berjarak d &gt; 1 sehingga barisan terpecah menjadi d sub-barisan terpisah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian substitusi pada rekursi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat bentuk tertutup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memisahkan barisan berindeks loncatan d menjadi d rantai paritas/kelas residu dan menyelesaikan tiap rantai dengan substitusi biasa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam substitusi pada rekursi berganda</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemisahan indeks genap (n = 2m) dan ganjil (n = 2m + 1) untuk loncatan d = 2.</li>
+    <li>Peran nilai awal terpisah a_0 untuk sub-barisan genap dan a_1 untuk sub-barisan ganjil.</li>
+    <li>Generalisasi menjadi d sub-barisan menurut sisa pembagian n mod d.</li>
+    <li>Penyatuan solusi sebagai fungsi bercabang (piecewise).</li>
+    <li>Penggunaan fungsi floor/ceil bila hasil kedua cabang dapat diringkas.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat bentuk tertutup, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — mencatat bentuk tertutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di substitusi pada rekursi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rekursi berloncatan d memiliki bentuk a_n = r*a_{n-d} + g(n) untuk n &gt;= d dengan d buah nilai awal a_0, a_1, ..., a_{d-1}. Setiap kelas residu n ≡ j (mod d) membentuk rantai substitusi independen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat bentuk tertutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat bentuk tertutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk j in {0, 1, ..., d-1}, tetapkan b_m^{(j)} = a_{dm + j}. Maka b_m^{(j)} = r*b_{m-1}^{(j)} + g(dm + j) dengan b_0^{(j)} = a_j.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang substitusi pada rekursi berganda yang memuat mencatat bentuk tertutup: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada mencatat bentuk tertutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat bentuk tertutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat bentuk tertutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-2} + 3 dengan a_0 = 1 dan a_1 = 4: untuk n = 2m, a_{2m} = 1 + 3m; untuk n = 2m + 1, a_{2m+1} = 4 + 3m. Latihan: Tentukan rumus untuk a_n = 2a_{n-2} dengan a_0 = 1 dan a_1 = 3. Kunci: Untuk n = 2m, a_{2m} = 2^m; untuk n = 2m + 1, a_{2m+1} = 3*2^m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi pada rekursi berganda. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi loncatan satu suku pendahulu; loncatan dengan banyak suku seperti a_n = a_{n-2} + a_{n-3} berada di lingkup Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal substitusi pada rekursi berganda untuk dipakai pada bab berikutnya, "Menghitung banyak langkah substitusi". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berhubungan dengan aritmetika modulo dasar dan menjadi latihan penting di Bab 12. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai awal a_0 ke sub-barisan ganjil atau menulis eksponen 2^n alih-alih 2^{n/2}.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Menghitung banyak langkah substitusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui berapa kali penggantian; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung banyak langkah substitusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Berfokus pada ketepatan menentukan parameter penghenti k (banyak langkah substitusi) agar berhenti persis di nilai awal a_{n_0} tanpa galat off-by-one.</p>
 
   <details>
-  <summary><h3>A. Berapa kali penggantian</h3></summary>
-
+  <summary><h3>A. Menentukan nilai k agar indeks berhenti tepat di n_0</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan persamaan penghenti sederhana untuk mencegah kesalahan satu langkah pada eksponen maupun jumlah suku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berapa kali penggantian secara tepat dalam rangkaian menghitung banyak langkah substitusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil berapa kali penggantian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan nilai k dari persamaan penghenti untuk rekursi pengurangan n - d dan pembagian n / b.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berapa kali penggantian dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan n - k = n_0 memberi k = n - n_0 untuk langkah satu.</li>
+    <li>Persamaan n - k*d = n_0 memberi k = (n - n_0)/d untuk langkah d.</li>
+    <li>Persamaan n / b^k = n_0 memberi k = log_b(n/n_0) untuk pembagian b.</li>
+    <li>Pencocokan otomatis antara nilai awal n_0 = 0 dan n_0 = 1.</li>
+    <li>Pemeriksaan cepat saat n = n_0 harus menghasilkan k = 0.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti berapa kali penggantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — berapa kali penggantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung banyak langkah substitusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Banyak langkah substitusi k adalah bilangan bulat non-negatif sedemikian sehingga indeks suku rekursif tersisa setelah k ekspansi tepat sama dengan indeks nilai awal n_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur berapa kali penggantian diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi berapa kali penggantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan k: (1) Indeks n - k = n_0 =&gt; k = n - n_0; (2) Indeks n - kd = n_0 =&gt; k = (n - n_0)/d; (3) Indeks n/b^k = 1 =&gt; k = log_b(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus berapa kali penggantian dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada berapa kali penggantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data berapa kali penggantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang berapa kali penggantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika a_n = 2a_{n-1} + 3 berhenti di a_1 = 5, maka n - k = 1 =&gt; k = n - 1. Ekspansi memberi a_n = 2^{n-1}*a_1 + 3*(2^{n-1} - 1) = 5*2^{n-1} + 3*2^{n-1} - 3 = 8*2^{n-1} - 3 = 2^{n+2} - 3. Latihan: Tentukan k bila T(n) = T(n-3) + 2 berhenti di T(2). Kunci: n - 3k = 2 =&gt; k = (n - 2)/3 (untuk n ≡ 2 mod 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung banyak langkah substitusi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas ketepatan nilai k eksak; kasus n bukan pangkat bulat dari b dibahas dengan fungsi lantai/atap di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, berapa kali penggantian meletakkan bekal bagi seluruh rangkaian menghitung banyak langkah substitusi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil berapa kali penggantian sebagai bahan mentahnya.</p>
-
+  <p>Menghilangkan sumber galat paling sering dari Bab 2 dan dipakai di seluruh bab berikutnya. Sumber: Rosen (2019), §8.1; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada berapa kali penggantian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung banyak langkah substitusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Otomatis memakai k = n padahal nilai awal diberikan pada a_1 = c, bukan a_0 = c.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Menyelaraskan batas atas sigma dan jumlah suku tambahan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan banyak suku tambahan yang terkumpul tepat sama dengan k, tidak lebih dan tidak kurang satu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menghitung banyak langkah substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menuliskan batas bawah dan batas atas notasi sigma dari hasil substitusi k langkah serta menghitung jumlah sukunya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Jumlah suku pada sum_{j=0}^{k-1} adalah k suku, bukan k - 1.</li>
+    <li>Jumlah suku pada sum_{j=1}^{k} juga k suku.</li>
+    <li>Perbedaan indeks dimulai dari 0 dibanding dimulai dari 1 pada deret geometri.</li>
+    <li>Teknik uji cepat memakai k = 1 dan k = 2.</li>
+    <li>Pencatatan suku g(n - j) pada batas j = 0 (suku pertama g(n)) dan j = k - 1 (suku terakhir g(n - k + 1)).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menghitung banyak langkah substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk bilangan bulat a &lt;= b, banyaknya suku dalam jumlah sum_{j=a}^{b} u_j adalah b - a + 1. Setelah k langkah substitusi, selalu terkumpul tepat k buah suku tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk a_n = r*a_{n-1} + g(n): setelah k langkah, a_n = r^k*a_{n-k} + sum_{j=0}^{k-1} r^j * g(n - j). Uji k = 1: r*a_{n-1} + r^0*g(n) = r*a_{n-1} + g(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + n dengan a_1 = 1, k = n - 1 memberi a_n = a_1 + sum_{j=0}^{n-2} (n - j) = 1 + (2 + 3 + ... + n) = n(n+1)/2. Latihan: Hitung jumlah suku dalam sum_{j=2}^{n-1} r^j dan tuliskan batas ekuivalennya bila dimulai dari j = 0. Kunci: Banyak suku = (n-1) - 2 + 1 = n - 2; bentuk ekuivalen r^2 * sum_{m=0}^{n-3} r^m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung banyak langkah substitusi. Ruang subbab sebelumnya ("Berapa kali penggantian") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada manajemen indeks sigma dalam hasil substitusi; manipulasi lanjut pertukaran urutan sigma ada pada literatur kombinatorika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berapa kali penggantian" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menjadi prasyarat wajib sebelum menerapkan penjumlahan teleskop pada Bab 5 dan Bab 6. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.1-2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung banyak langkah substitusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis sum_{j=0}^{k} sehingga terdapat k + 1 suku dan menyebabkan kelebihan satu suku g(n_0) di hasil akhir.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Menghindari galat off-by-one dengan substitusi uji k = 0, 1, 2</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan verifikasi mekanis langsung pada ekspresi berparameter k sebelum memasang k akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menghitung banyak langkah substitusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung banyak langkah substitusi.</p>
-
+  <p>Pembaca mampu menangkap galat off-by-one di tengah jalan menggunakan uji konsistensi pada k = 0, 1, dan 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat k = 0 pada rumus antara harus mengembalikan identitas a_n = a_n.</li>
+    <li>Syarat k = 1 harus mengembalikan persis persamaan rekursi asli.</li>
+    <li>Syarat k = 2 harus cocok dengan dua kali substitusi manual.</li>
+    <li>Keunggulan mendeteksi galat sebelum penyederhanaan panjang.</li>
+    <li>Penerapan uji ini sebagai kebiasaan baku di kertas kerja.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menghitung banyak langkah substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Galat off-by-one terjadi ketika eksponen, indeks batas, atau banyaknya suku meleset tepat satu satuan dari nilai seharusnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Daftar periksa 3-titik untuk rumus antara A(n, k): (i) A(n, 0) = a_n; (ii) A(n, 1) = G(a_{n-1}, n); (iii) A(n, 2) = G(G(a_{n-2}, n-1), n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika seorang siswa menulis a_n = 2^k a_{n-k} + 2^k - 1 untuk a_n = 2a_{n-1} + 1, cek k=0: 1*a_n + 0 = a_n (cocok); k=1: 2a_{n-1} + 1 (cocok); k=2: 4a_{n-2} + 3 = 2(2a_{n-2}+1)+1 (cocok). Latihan: Deteksi galat pada kandidat rumus antara a_n = 3^k a_{n-k} + 3^{k-1} - 1 untuk a_n = 3a_{n-1} + 2. Kunci: Saat k = 0 memberi a_n + (1/3 - 1) != a_n; perbaikan tepat adalah 3^k a_{n-k} + (3^k - 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung banyak langkah substitusi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mencakup verifikasi formula antara; daftar kesalahan umum substitusi secara menyeluruh dibahas kembali di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Bekerja berdampingan dengan tabel substitusi di Bab 8 dan verifikasi nilai awal di Bab 10. Sumber: Epp (2020), §5.7, hlm. 348.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung banyak langkah substitusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menguji k = 1 saja sehingga formula yang salah di suku pangkat tinggi (baru muncul saat k &gt;= 2) lolos pemeriksaan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Menghitung langkah pada rekursi pembagian indeks</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas hubungan antara n = b^k, tinggi pohon rekursi, dan jumlah tingkat yang berkontribusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung banyak langkah substitusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung kedalaman substitusi k untuk T(n) = aT(n/b) + f(n) dan membedakan banyak lapis internal (k) dari total lapis termasuk daun (k + 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Asumsi awal n = b^k agar n/b^j selalu bilangan bulat.</li>
+    <li>Jumlah lapis internal (yang memiliki biaya f) adalah j = 0, 1, ..., k - 1.</li>
+    <li>Jumlah daun pada kedalaman k adalah a^k = n^{log_b(a)}.</li>
+    <li>Identitas logaritma a^{log_b n} = n^{log_b a}.</li>
+    <li>Perbedaan jelas antara total tinggi k dan total level k + 1.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung banyak langkah substitusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada rekursi T(n) = aT(n/b) + f(n) dengan T(1) = c dan n = b^k, indeks berurut adalah n, n/b, n/b^2, ..., n/b^k = 1. Banyak langkah pembagian adalah k = log_b n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>T(n) = a^k * T(1) + sum_{j=0}^{k-1} a^j * f(n/b^j) = c * n^{log_b a} + sum_{j=0}^{log_b n - 1} a^j * f(n/b^j).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk Merge Sort T(n) = 2T(n/2) + n dengan T(1) = 1 dan n = 2^k: k = log_2 n. Diperoleh T(n) = 2^k(1) + sum_{j=0}^{k-1} 2^j(n/2^j) = n + k*n = n*(log_2 n + 1). Latihan: Hitung jumlah daun dan banyak lapis internal untuk T(n) = 4T(n/2) + n^2 dengan n = 16. Kunci: k = log_2 16 = 4 lapis internal; jumlah daun = 4^4 = 256 = 16^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung banyak langkah substitusi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan rinci mengenai kasus f(n) berbeda dan Teorema Master informal didalami lebih lanjut di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Dasar langsung untuk Bab 7 (Rekursi pembagian dua) dan Bab 14 (soal cerita biaya bertingkat). Sumber: Cormen et al. (2022), §4.4, hlm. 95-100; Rosen (2019), §8.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan biaya f(1) sebagai bagian dari jumlah internal hingga j = k sekaligus tetap menambahkan c*a^k sehingga lapis daun terhitung dua kali.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
+  <summary><h3>E. Menangani kondisi awal tergeser (n_0 sembarang)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan strategi pergeseran indeks m = n - n_0 untuk menyederhanakan rekursi dengan nilai awal bukan 0 atau 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian menghitung banyak langkah substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan substitusi berulang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menggeser indeks rekursi sehingga kondisi awal berada di m = 0, menyelesaikan dalam m, lalu mengembalikan ke n.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan substitusi berulang dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi variabel bantu b_m = a_{m + n_0}.</li>
+    <li>Transformasi suku beban g(n) menjadi g(m + n_0).</li>
+    <li>Penyelesaian standar dalam m menggunakan rumus a_0.</li>
+    <li>Substitusi balik m = n - n_0 pada baris akhir.</li>
+    <li>Pengujian langsung dengan nilai asli a_{n_0}.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan substitusi berulang, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — latihan substitusi berulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung banyak langkah substitusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pergeseran indeks memetakan domain n &gt;= n_0 ke domain standar m &gt;= 0 lewat b_m = a_{m + n_0}, sehingga kondisi awal b_0 = a_{n_0}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan substitusi berulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan substitusi berulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika a_n = r*a_{n-1} + g(n) untuk n &gt; n_0 dengan a_{n_0} = c, maka b_m = r*b_{m-1} + g(m + n_0) untuk m &gt;= 1 dengan b_0 = c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung banyak langkah substitusi yang memuat latihan substitusi berulang: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada latihan substitusi berulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan substitusi berulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan substitusi berulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2a_{n-1} + 3 untuk n &gt;= 4 dengan a_3 = 5, misalkan b_m = a_{m+3} sehingga b_0 = 5 dan b_m = 2b_{m-1} + 3. Diperoleh b_m = 5*2^m + 3(2^m - 1) = 8*2^m - 3. Kembalikan m = n - 3: a_n = 8*2^{n-3} - 3 = 2^n - 3. Cek n = 3: 8 - 3 = 5. Latihan: Gunakan pergeseran indeks untuk menyelesaikan a_n = a_{n-1} + 4 untuk n &gt;= 6 dengan a_5 = 12. Kunci: b_m = 12 + 4m; kembalikan m = n - 5 memberi a_n = 12 + 4(n - 5) = 4n - 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung banyak langkah substitusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk kondisi awal tunggal yang tergeser; penetapan multi-kondisi awal pada rekursi orde tinggi menjadi milik Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian menghitung banyak langkah substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa indeks dalam menghitung banyak langkah substitusi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa indeks dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa indeks) diurai lebih dulu, sebab kekeliruan pada menghitung banyak langkah substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa indeks bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa indeks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung banyak langkah substitusi diambil kasus yang memuat memeriksa indeks, lalu memeriksa indeks dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa indeks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung banyak langkah substitusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung banyak langkah substitusi untuk dipakai pada bab berikutnya, "Metode penjumlahan". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menghitung banyak langkah substitusi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup rangkaian ketepatan indeks di Bab 4 sebelum berpindah ke metode penjumlahan di Bab 5. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser suku barisan b_m = a_{m+n_0} tetapi lupa menggeser argumen suku beban g(n) menjadi g(m + n_0).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Metode penjumlahan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui menuliskan selisih antarsuku; Menjumlah deret; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan metode penjumlahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperkenalkan penyelesaian rekursi selisih a_n - a_{n-1} = g(n) lewat penjumlahan langsung suku-suku g(k) menggunakan identitas sigma dasar.</p>
 
   <details>
-  <summary><h3>A. Menuliskan selisih antarsuku</h3></summary>
-
+  <summary><h3>A. Dari relasi selisih ke jumlah eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kesetaraan antara persamaan selisih maju/mundur dan jumlahan parsial deret.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan selisih antarsuku secara tepat dalam rangkaian metode penjumlahan. Pada akhir subbab, pembaca sanggup membedakan menuliskan selisih antarsuku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metode penjumlahan.</p>
-
+  <p>Pembaca mampu mengubah relasi rekursi berbentuk a_n = a_{n-1} + g(n) langsung menjadi bentuk penjumlahan a_n = a_{n_0} + sum g(k).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan selisih antarsuku dalam metode penjumlahan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penulisan ulang rekursi menjadi bentuk selisih pertama Delta a_{k-1} = a_k - a_{k-1} = g(k).</li>
+    <li>Penjumlahan kedua ruas dari k = n_0 + 1 hingga n.</li>
+    <li>Penggunaan linearitas sigma untuk memecah g(k) menjadi komponen sederhana.</li>
+    <li>Identitas bahwa banyak suku g(k) sama dengan n - n_0.</li>
+    <li>Interpretasi kumulatif: a_n adalah nilai awal ditambah seluruh perubahan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan selisih antarsuku sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menuliskan selisih antarsuku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk barisan (a_n), operator selisih mundur didefinisikan nabla a_k = a_k - a_{k-1}. Bila nabla a_k = g(k) untuk k = n_0 + 1, ..., n, maka a_n = a_{n_0} + sum_{k=n_0+1}^{n} g(k).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan selisih antarsuku diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan selisih antarsuku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk n_0 = 0: a_n = a_0 + sum_{k=1}^{n} g(k). Jika g(k) = alpha*u(k) + beta*v(k), maka sum g(k) = alpha*sum u(k) + beta*sum v(k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan selisih antarsuku dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menuliskan selisih antarsuku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan selisih antarsuku yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan selisih antarsuku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + (2n + 3) dengan a_0 = 5, maka a_n = 5 + sum_{k=1}^{n} (2k + 3) = 5 + 2*(n(n+1)/2) + 3n = n^2 + 4n + 5. Latihan: Selesaikan a_n = a_{n-1} + 6k - 1 (g(n) = 6n - 1) dengan a_0 = 2. Kunci: a_n = 2 + 6*(n(n+1)/2) - n = 3n^2 + 2n + 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metode penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menjumlah deret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku langsung bila koefisien a_{n-1} sama dengan 1; kasus koefisien r != 1 perlu penyesuaian faktor pengali sebelum dijumlahkan (Bab 5.D).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuliskan selisih antarsuku meletakkan bekal bagi seluruh rangkaian metode penjumlahan. Ke depan, hasilnya diteruskan ke "Menjumlah deret", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan selisih antarsuku sebagai bahan mentahnya.</p>
-
+  <p>Menjadi bentuk khusus dari metode penjumlahan teleskop umum pada Bab 6. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2-2.3; Rosen (2019), §2.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan selisih antarsuku rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam metode penjumlahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan suku g(0) ke dalam penjumlahan dari k = 0 hingga n padahal relasi rekursi baru berlaku mulai k = 1.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menjumlah deret</h3></summary>
-
+  <summary><h3>B. Identitas penjumlahan polinomial (pangkat 1, 2, dan 3)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rumus baku jumlahan bilangan bulat, kuadrat, dan kubik yang paling sering muncul pada g(n).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah deret secara tepat dalam rangkaian metode penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjumlah deret — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengevaluasi sum k, sum k^2, dan sum k^3 serta menggabungkannya secara linear untuk menyelesaikan rekursi polinomial.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah deret dalam metode penjumlahan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus Gauss sum_{k=1}^{n} k = n(n+1)/2.</li>
+    <li>Rumus jumlah kuadrat sum_{k=1}^{n} k^2 = n(n+1)(2n+1)/6.</li>
+    <li>Rumus jumlah kubik sum_{k=1}^{n} k^3 = [n(n+1)/2]^2.</li>
+    <li>Pemeriksaan derajat: jumlahan polinomial derajat d menghasilkan polinomial derajat d + 1.</li>
+    <li>Penyederhanaan faktor persekutuan agar bentuk akhir ringkas.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlah deret, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (menjumlah deret) diurai lebih dulu, sebab kekeliruan pada metode penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah pangkat ke-m dari n bilangan asli pertama didefinisikan S_m(n) = sum_{k=1}^{n} k^m untuk m in {0, 1, 2, 3}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlah deret.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlah deret, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>S_0(n) = n; S_1(n) = n(n+1)/2; S_2(n) = n(n+1)(2n+1)/6; S_3(n) = n^2(n+1)^2/4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode penjumlahan yang memuat menjumlah deret: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada menjumlah deret baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlah deret diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlah deret, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + n^2 - n dengan a_0 = 0, diperoleh a_n = n(n+1)(2n+1)/6 - n(n+1)/2 = [n(n+1)/6]*((2n+1)-3) = n(n+1)(n-1)/3. Cek n = 3: 3*4*2/3 = 8; manual: 0 + 0 + 2 + 6 = 8. Latihan: Selesaikan a_n = a_{n-1} + n^3 dengan a_0 = 1. Kunci: a_n = 1 + [n(n+1)/2]^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metode penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan selisih antarsuku") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada pangkat m &lt;= 3; rumus Bernoulli dan bilangan Stirling untuk pangkat tinggi berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan selisih antarsuku" sebagai bekal masuk; tanpa bekal itu, menjumlah deret kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyokong latihan penjumlahan di Bab 13 dan perbandingan efisiensi di Bab 15. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.5; Rosen (2019), §2.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah deret ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah menulis penyebut S_2(n) sebagai 3 alih-alih 6 atau mengabaikan fakta bahwa S_0(n) = n saat n mulai dari 1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Penjumlahan untuk suku beban eksponensial dan campuran</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan rekursi selisih dengan g(n) = c^n atau g(n) = c^n + p(n) menggunakan gabungan sifat linear dan deret geometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian metode penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memecah g(n) eksponensial-polinomial menjadi jumlahan terpisah dan mengevaluasi masing-masing secara tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam metode penjumlahan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Evaluasi sum_{k=1}^{n} c^k = c*(c^n - 1)/(c - 1) untuk c != 1.</li>
+    <li>Perbedaan hasil sum mulai k = 0 versus mulai k = 1.</li>
+    <li>Penanganan koefisien bergeser seperti 2^{k-1} yang menghemat satu langkah aljabar.</li>
+    <li>Pemisahan suku campuran c^k + k menjadi dua penjumlahan bebas.</li>
+    <li>Pengecekan batas bawah saat n = 0 pada rumus tertutup.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metode penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk c != 1, jumlah geometri tergeser dimulai dari k = m hingga n dirumuskan sum_{k=m}^{n} c^k = c^m * (c^{n-m+1} - 1)/(c - 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk a_n = a_{n-1} + A*c^n + B*n dengan a_0: a_n = a_0 + A*c*(c^n - 1)/(c - 1) + B*n(n+1)/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode penjumlahan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + 2^{n-1} + 1 dengan a_0 = 3, maka a_n = 3 + sum_{k=1}^{n} 2^{k-1} + n = 3 + (2^n - 1) + n = 2^n + n + 2. Cek n = 2: 4+2+2=8; manual: a_1=3+1+1=5, a_2=5+2+1=8. Latihan: Selesaikan a_n = a_{n-1} + 3^n - 2n dengan a_0 = 1. Kunci: a_n = 1 + 3*(3^n - 1)/2 - n(n+1) = (3^{n+1} - 1)/2 - n(n+1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metode penjumlahan. Ruang subbab sebelumnya ("Menjumlah deret") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi selisih satu suku; penyelesaian kasus non-homogen umum menggunakan koefisien tak tentu menjadi milik Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah deret" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan metode penjumlahan dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian metode penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam metode penjumlahan</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode penjumlahan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metode penjumlahan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung dengan kasus suku beban eksponensial pada Bab 2.D. Sumber: Rosen (2019), §2.4 &amp; §8.1; Graham, Knuth, &amp; Patashnik (1994), §2.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai rumus (c^{n+1} - 1)/(c - 1) untuk penjumlahan yang dimulai dari k = 1 sehingga kelebihan suku pertama c^0 = 1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Normalisasi rekursi dengan pembagi pangkat r^n</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah rekursi a_n = r*a_{n-1} + g(n) menjadi bentuk selisih murni b_n - b_{n-1} = g(n)/r^n agar metode penjumlahan berlaku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian metode penjumlahan. Pada akhir subbab, pembaca sanggup membedakan memeriksa indeks dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metode penjumlahan.</p>
-
+  <p>Pembaca mampu membagi kedua ruas rekursi berkoefisien tetap r != 0 dengan r^n lalu menjumlahkannya secara langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam metode penjumlahan</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi b_n = a_n / r^n sehingga a_{n-1} / r^{n-1} = b_{n-1}.</li>
+    <li>Pengubahan persamaan menjadi b_n - b_{n-1} = g(n)/r^n.</li>
+    <li>Penjumlahan kedua ruas dari k = 1 sampai n.</li>
+    <li>Perkalian balik dengan r^n untuk memperoleh a_n.</li>
+    <li>Keunggulan metode ini dibanding substitusi berulang ketika g(n) rumit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (memeriksa indeks) diurai lebih dulu, sebab kekeliruan pada metode penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk r != 0, pembagi normalisasi 1/r^n adalah faktor penjumlah sederhana yang mereduksi rekursi linear orde satu berkoefisien tetap menjadi penjumlahan murni.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>a_n / r^n = a_{n-1} / r^{n-1} + g(n)/r^n =&gt; a_n = r^n * (a_0 + sum_{k=1}^{n} g(k)/r^k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode penjumlahan yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2a_{n-1} + n*2^n dengan a_0 = 1, bagi dengan 2^n: b_n = b_{n-1} + n, b_0 = 1. Maka b_n = 1 + n(n+1)/2, sehingga a_n = 2^n * (1 + n(n+1)/2). Latihan: Selesaikan a_n = 3a_{n-1} + 3^n dengan a_0 = 2 memakai pembagi 3^n. Kunci: b_n = b_{n-1} + 1, b_0 = 2 =&gt; b_n = n + 2 =&gt; a_n = (n + 2)*3^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metode penjumlahan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk r != 0; untuk kasus r = 0 persamaan langsung degeneratif menjadi a_n = g(n).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metode penjumlahan untuk dipakai pada bab berikutnya, "Penjumlahan teleskop". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan kesatuan antara metode substitusi (Bab 2) dan metode penjumlahan (Bab 5). Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2, hlm. 27-30.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi suku g(n) dengan r^{n-1} alih-alih r^n sehingga pangkat r di dalam sigma meleset satu tingkat.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Faktor penjumlah untuk koefisien berubah</h3></summary>
+  <p><strong>Catatan:</strong> Mengeneralisasi pembagi r^n menjadi faktor penjumlah s_n agar rekursi a_n = c_n*a_{n-1} + g(n) dapat dijumlahkan langsung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung faktor penjumlah s_n untuk relasi orde satu berkoefisien fungsi n (seperti c_n = n/(n-1) atau c_n = 2n) dan menyelesaikan jumlahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat kesetaraan s_n * c_n = s_{n-1} agar kedua ruas membentuk selisih bersih.</li>
+    <li>Penurunan eksplisit s_n = s_0 / prod_{k=1}^{n} c_k.</li>
+    <li>Pembentukan variabel bantu b_n = s_n * a_n.</li>
+    <li>Evaluasi b_n = b_0 + sum_{k=1}^{n} s_k * g(k).</li>
+    <li>Pemulihan a_n = b_n / s_n.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan tak nol (s_n) disebut faktor penjumlah bagi relasi a_n = c_n*a_{n-1} + g(n) jika s_n*c_n = s_{n-1} untuk seluruh n &gt;= 1 (atau n &gt;= n_0 + 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dengan memilih s_0 = 1: s_n = 1 / (c_1 * c_2 * ... * c_n). Diperoleh s_n*a_n = a_0 + sum_{k=1}^{n} s_k*g(k), sehingga a_n = (1/s_n) * (a_0 + sum_{k=1}^{n} s_k*g(k)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada a_n = (n/(n+1))*a_{n-1} + 1/(n+1) dengan a_0 = 0 (n &gt;= 1): s_n = prod_{k=1}^{n} ((k+1)/k) = n + 1. Kalikan: (n+1)a_n = n*a_{n-1} + 1. Jumlahkan: (n+1)a_n = 0 + n, maka a_n = n/(n+1). Latihan: Tentukan faktor penjumlah untuk a_n = n*a_{n-1} + n! dengan a_0 = 1. Kunci: s_n = 1/n!, sehingga a_n/n! = a_{n-1}/(n-1)! + 1 =&gt; a_n/n! = n + 1 =&gt; a_n = (n+1)!.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada faktor penjumlah satu langkah untuk rekursi orde pertama; kasus non-homogen dengan koefisien tetap orde tinggi ditangani di Buku 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani langsung ke teknik teleskop pada Bab 6 dan soal cerita biaya bertingkat di Bab 14. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2, hlm. 27-29.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah membalik pecahan c_n saat menyusun s_n sehingga bukan membentuk selisih melainkan produk berantai baru.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Penjumlahan teleskop</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui suku saling menghapus; Contoh deret pecahan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan teleskop sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Suku saling menghapus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan suku saling menghapus secara tepat dalam rangkaian penjumlahan teleskop. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil suku saling menghapus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok suku saling menghapus dalam penjumlahan teleskop</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti suku saling menghapus sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — suku saling menghapus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan teleskop. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur suku saling menghapus diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi suku saling menghapus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus suku saling menghapus dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada suku saling menghapus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data suku saling menghapus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang suku saling menghapus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan teleskop. Ruang subbab berikutnya ("Contoh deret pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, suku saling menghapus meletakkan bekal bagi seluruh rangkaian penjumlahan teleskop. Ke depan, hasilnya diteruskan ke "Contoh deret pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil suku saling menghapus sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab enam subbab yang membahas pembatalan berantai (telescoping) baik untuk jumlah eksak pecahan parsial maupun pembuktian deret yang muncul dari rekursi.</p>
 
   <details>
-  <summary><h3>B. Contoh deret pecahan</h3></summary>
-
+  <summary><h3>A. Prinsip pembatalan berantai pada jumlah teleskop</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan mekanisme suku tengah yang saling meniadakan sehingga hanya tersisa suku ujung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh deret pecahan secara tepat dalam rangkaian penjumlahan teleskop. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh deret pecahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengenali dan mengevaluasi sum_{k=a}^{b} (h(k) - h(k-1)) maupun sum_{k=a}^{b} (h(k+1) - h(k)) secara langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh deret pecahan dalam penjumlahan teleskop</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bentuk baku sum_{k=a}^{b} (h(k) - h(k-1)) = h(b) - h(a-1).</li>
+    <li>Bentuk alternatif sum_{k=a}^{b} (h(k) - h(k+1)) = h(a) - h(b+1).</li>
+    <li>Visualisasi ekspansi tiga suku pertama dan dua suku terakhir untuk memastikan pembatalan.</li>
+    <li>Kesetaraan antara rumus teleskop dan teorema dasar kalkulus diskrit.</li>
+    <li>Penggunaan teleskop pada penyelesaian relasi rekursi selisih.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh deret pecahan dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — contoh deret pecahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan teleskop. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suatu penjumlahan disebut teleskop (telescoping sum) jika suku umumnya dapat ditulis sebagai selisih dua nilai berurutan dari fungsi pembantu h, yakni u_k = h(k) - h(k-1) atau u_k = h(k) - h(k+1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh deret pecahan bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh deret pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>sum_{k=a}^{b} (h(k) - h(k-1)) = h(b) - h(a-1); sum_{k=a}^{b} (h(k) - h(k+1)) = h(a) - h(b+1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan teleskop diambil kasus yang memuat contoh deret pecahan, lalu contoh deret pecahan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh deret pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh deret pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + (sqrt(n) - sqrt(n-1)) dengan a_0 = 1, diperoleh a_n = 1 + sum_{k=1}^{n} (sqrt(k) - sqrt(k-1)) = 1 + (sqrt(n) - 0) = sqrt(n) + 1. Latihan: Evaluasi sum_{k=1}^{n} [ln(k+1) - ln(k)]. Kunci: ln(n+1) - ln(1) = ln(n+1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan teleskop. Ruang subbab sebelumnya ("Suku saling menghapus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas teleskop jarak satu langkah; teleskop jarak dua langkah dibahas di Subbab 6.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Suku saling menghapus" sebagai bekal masuk; tanpa bekal itu, contoh deret pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penjumlahan teleskop dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bentuk langsung dari metode penjumlahan di Bab 5.A. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2 &amp; §2.6; Rosen (2019), §2.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh deret pecahan, kekeliruan khas pembaca adalah tertukar antara contoh deret pecahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah menulis batas bawah h(a) alih-alih h(a-1) pada bentuk sum_{k=a}^{b} (h(k) - h(k-1)).</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Dekomposisi pecahan parsial untuk suku beban rasional</h3></summary>
+  <p><strong>Catatan:</strong> Memecah fungsi rasional 1/(k(k+1)) atau 1/(k(k+2)) menjadi selisih yang langsung berteleskop.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penjumlahan teleskop. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan dekomposisi pecahan parsial pada g(k) rasional dan menyelesaikan rekursi yang memuatnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam penjumlahan teleskop</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Identitas dasar 1/(k(k+1)) = 1/k - 1/(k+1).</li>
+    <li>Identitas umum 1/(k(k+d)) = (1/d) * (1/k - 1/(k+d)).</li>
+    <li>Penentuan konstanta A dan B pada bentuk A/k + B/(k+d).</li>
+    <li>Penghindaran pembagian nol pada batas bawah indeks.</li>
+    <li>Penerapan pada rekursi peluang dan biaya rata-rata sederhana.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan teleskop, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dekomposisi pecahan parsial menulis fungsi rasional P(k)/((k+p)(k+q)) (dengan p != q dan deg P &lt; 2) sebagai jumlah A/(k+p) + B/(k+q) sehingga selisihnya dapat dibatalkan berantai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk a_n = a_{n-1} + 1/(n(n+1)) dengan a_0 = 0: a_n = sum_{k=1}^{n} (1/k - 1/(k+1)) = 1 - 1/(n+1) = n/(n+1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + 1/((2n-1)(2n+1)) dengan a_0 = 0, dekomposisi memberi (1/2)*(1/(2k-1) - 1/(2k+1)). Teleskop: a_n = (1/2)*(1 - 1/(2n+1)) = n/(2n+1). Latihan: Selesaikan a_n = a_{n-1} + 1/(n^2 + 3n + 2) dengan a_0 = 0. Kunci: n^2+3n+2 = (n+1)(n+2), sehingga a_n = sum_{k=1}^{n} (1/(k+1) - 1/(k+2)) = 1/2 - 1/(n+2) = n/(2(n+2)).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan teleskop. Ruang subbab sebelumnya ("Contoh deret pecahan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memuat penyebut faktor linear berbeda; integrasi fungsi rasional kontinu di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh deret pecahan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penjumlahan teleskop. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan teleskop.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penjumlahan teleskop</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan teleskop. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan teleskop diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan teleskop dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penjumlahan teleskop dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung dengan latihan penjumlahan di Bab 13 dan perbandingan metode di Bab 15. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6; Rosen (2019), §2.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan faktor koreksi 1/d ketika selisih kedua faktor penyebut lebih besar dari 1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>C. Teleskop dengan faktorial dan koefisien binomial</h3></summary>
+  <p><strong>Catatan:</strong> Mengungkap identitas teleskop pada ekspresi k*k! dan identitas tongkat hoki koefisien binomial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian penjumlahan teleskop. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat bentuk tertutup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memanipulasi suku berbentuk k*k! atau C(k, r) menjadi selisih teleskop yang menghasilkan bentuk tertutup singkat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam penjumlahan teleskop</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Identitas k*k! = (k+1)! - k! untuk penjumlahan rekursi faktorial.</li>
+    <li>Identitas k/(k+1)! = 1/k! - 1/(k+1)!.</li>
+    <li>Identitas Pascal C(k, r) = C(k+1, r+1) - C(k, r+1).</li>
+    <li>Penjumlahan kolom koefisien binomial (Hockey-Stick Identity).</li>
+    <li>Verifikasi hasil untuk n = 1, 2, 3.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat bentuk tertutup, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (mencatat bentuk tertutup) diurai lebih dulu, sebab kekeliruan pada penjumlahan teleskop umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk bilangan bulat non-negatif k dan r, manipulasi teleskop faktorial dan binomial memanfaatkan hubungan rekursif dasar dari fungsi tersebut sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat bentuk tertutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat bentuk tertutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>sum_{k=1}^{n} k*k! = (n+1)! - 1; sum_{k=1}^{n} k/(k+1)! = 1 - 1/(n+1)!; sum_{k=r}^{n} C(k, r) = C(n+1, r+1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan teleskop yang memuat mencatat bentuk tertutup: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada mencatat bentuk tertutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat bentuk tertutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat bentuk tertutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + n*n! dengan a_0 = 1, a_n = 1 + sum_{k=1}^{n} ((k+1)! - k!) = 1 + (n+1)! - 1 = (n+1)!. Latihan: Selesaikan a_n = a_{n-1} + C(n, 2) dengan a_1 = 0 (n &gt;= 2). Kunci: a_n = sum_{k=2}^{n} (C(k+1, 3) - C(k, 3)) = C(n+1, 3) - C(2, 3) = C(n+1, 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan teleskop dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk identitas teleskop dasar faktorial dan binomial; metode fungsi pembangkit untuk identitas kombinatorika lanjut menjadi milik Buku 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan teleskop untuk dipakai pada bab berikutnya, "Rekursi pembagian dua". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berkaitan langsung dengan koefisien berubah faktorial di Bab 2.E dan Bab 5.E. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6 &amp; §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis C(k, r) sebagai C(k+1, r+1) - C(k-1, r+1) yang melanggar identitas Pascal.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Teleskop jarak dua langkah (dua suku ujung tersisa)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani jumlah seperti sum [1/(k(k+2))] yang menyisakan dua suku di awal dan dua suku di akhir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan suku awal dan suku akhir yang tidak saling membatalkan ketika selisih indeks fungsi h adalah dua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola pembatalan untuk sum_{k=a}^{b} (h(k) - h(k+2)).</li>
+    <li>Suku tersisa di awal: h(a) + h(a+1); di akhir: -h(b+1) - h(b+2).</li>
+    <li>Pengecekan syarat b - a &gt;= 2 agar pembatalan tengah terjadi.</li>
+    <li>Penggunaan ulang pada selisih jarak d secara umum.</li>
+    <li>Penyederhanaan hasil menjadi satu pecahan bila diminta.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teleskop jarak d berbentuk sum_{k=a}^{b} (h(k) - h(k+d)) akan menyisakan d suku awal positif dan d suku akhir negatif untuk b - a &gt;= d.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>sum_{k=a}^{b} (h(k) - h(k+2)) = [h(a) + h(a+1)] - [h(b+1) + h(b+2)] untuk b &gt;= a + 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a_n = a_{n-1} + 1/(n(n+2)) dengan a_0 = 0 (n &gt;= 1): a_n = (1/2) * sum_{k=1}^{n} (1/k - 1/(k+2)) = (1/2) * (1 + 1/2 - 1/(n+1) - 1/(n+2)) = 3/4 - (2n+3)/(2(n+1)(n+2)). Cek n = 2: 3/4 - 7/24 = 11/24; manual: 1/3 + 1/8 = 11/24. Latihan: Evaluasi sum_{k=1}^{n} (k - (k+2)). Kunci: [1+2] - [(n+1)+(n+2)] = 3 - (2n+3) = -2n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada jarak d tetap kecil; tidak membahas penjumlahan asimtotik deret harmonik tak hingga di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pecahan parsial Bab 6.B dan menajamkan kepekaan batas indeks Bab 4.B. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2 &amp; §2.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyisakan satu suku awal h(a) dan satu suku akhir -h(b+2), sehingga kehilangan suku kedua h(a+1) dan -h(b+1).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rasionalisasi akar untuk memicu pembatalan teleskop</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan trik mengalikan sekawan pada suku beban berakar sehingga berubah menjadi selisih akar berurutan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merasionalisasi penyebut seperti 1/(sqrt(k) + sqrt(k+1)) menjadi bentuk teleskop dan menyelesaikan rekursi terkait.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan identitas (a+b)(a-b) = a^2 - b^2 pada bentuk akar.</li>
+    <li>Penghapusan penyebut akar untuk memunculkan selisih sqrt(k+1) - sqrt(k).</li>
+    <li>Penanganan kasus selisih di dalam akar lebih dari 1 seperti sqrt(k) + sqrt(k+2).</li>
+    <li>Penentuan batas bawah agar nilai dalam akar tidak negatif.</li>
+    <li>Pengujian numerik untuk n kecil sebagai kontrol.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasionalisasi sekawan mengubah suku u_k = 1/(sqrt(f(k)) + sqrt(g(k))) menjadi (sqrt(g(k)) - sqrt(f(k)))/(g(k) - f(k)). Bila g(k) - f(k) konstan dan g(k) = f(k+1), deret menjadi teleskop.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk a_n = a_{n-1} + 1/(sqrt(n) + sqrt(n-1)) dengan a_0 = 0: rasionalisasi memberi sqrt(k) - sqrt(k-1), sehingga a_n = sqrt(n).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika a_n = a_{n-1} + 2/(sqrt(2n+1) + sqrt(2n-1)) dengan a_0 = 1, kalikan sekawan memberi sqrt(2k+1) - sqrt(2k-1). Teleskop menghasilkan a_n = 1 + (sqrt(2n+1) - 1) = sqrt(2n+1). Latihan: Selesaikan a_n = a_{n-1} + 1/(sqrt(n+1) + sqrt(n)) dengan a_0 = 0. Kunci: a_n = sum_{k=1}^{n} (sqrt(k+1) - sqrt(k)) = sqrt(n+1) - 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk ekspresi akar kuadrat dengan selisih linear konstan; akar pangkat tinggi di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup variasi trik aljabar penjumlahan teleskop sebelum masuk ke rekursi pembagian dua di Bab 7. Sumber: Rosen (2019), §2.4; Graham, Knuth, &amp; Patashnik (1994), §2.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda selisih saat mengalikan sekawan sehingga memperoleh sqrt(k) - sqrt(k+1) yang bernilai negatif padahal semua suku asli positif.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Membuktikan rumus jumlahan baku memakai teleskop</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan cara mendapatkan sendiri rumus sum k dan sum k^2 lewat identitas selisih (perturbation / telescoping) tanpa menghafal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan kembali identitas Gauss dan jumlah kuadrat dengan menuliskan teleskop pangkat lebih tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggunakan sum [(k+1)^2 - k^2] = (n+1)^2 - 1 untuk menemukan sum k.</li>
+    <li>Menggunakan sum [(k+1)^3 - k^3] = (n+1)^3 - 1 untuk menemukan sum k^2.</li>
+    <li>Pemisahan suku binomial di dalam sigma secara tertib.</li>
+    <li>Generalisasi pola teleskop untuk menemukan sum k^m.</li>
+    <li>Keunggulan metode ini sebagai cadangan saat lupa rumus di lapangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode teleskop pangkat menurunkan jumlahan S_m(n) = sum_{k=1}^{n} k^m dari identitas (k+1)^{m+1} - k^{m+1} = sum_{j=0}^{m} C(m+1, j)*k^j.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk m = 1: (n+1)^2 - 1 = 2*S_1(n) + n =&gt; S_1(n) = (n^2 + n)/2. Untuk m = 2: (n+1)^3 - 1 = 3*S_2(n) + 3*S_1(n) + n =&gt; S_2(n) = n(n+1)(2n+1)/6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari (k+1)^2 - k^2 = 2k + 1, penjumlahan k = 1..n memberi (n+1)^2 - 1 = 2S_1(n) + n, sehingga 2S_1(n) = n^2 + n dan S_1(n) = n(n+1)/2. Latihan: Gunakan (k+1)^3 - k^3 = 3k^2 + 3k + 1 untuk memverifikasi S_2(3) = 14. Kunci: 4^3 - 1 = 63 = 3S_2(3) + 3(6) + 3 =&gt; 3S_2(3) = 42 =&gt; S_2(3) = 14.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada derivasi jumlahan pangkat dasar m &lt;= 3; metode perturbasi umum untuk deret geometri-polinomial ada pada Concrete Mathematics.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan asal rumus yang dipakai di Bab 5.B secara deduktif. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6, hlm. 47-50.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis suku ujung kanan sebagai n^{m+1} - 1 alih-alih (n+1)^{m+1} - 1.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Rekursi pembagian dua</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui contoh suku dibagi dua tambah tetap; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekursi pembagian dua sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas substitusi indeks n = 2^k untuk menyelesaikan rekursi bagi-dan-taklukkan (divide-and-conquer) seperti pencarian biner, pengurutan gabung, dan rekursi berpangkat dua.</p>
 
   <details>
-  <summary><h3>A. Contoh suku dibagi dua tambah tetap</h3></summary>
-
+  <summary><h3>A. Substitusi n = 2^k pada rekursi pembagian dua</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah rekursi pembagian indeks T(n) menjadi rekursi pengurangan satu S(k) agar seluruh teknik Bab 2 dan Bab 5 dapat langsung diterapkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh suku dibagi dua tambah tetap secara tepat dalam rangkaian rekursi pembagian dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh suku dibagi dua tambah tetap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengubah T(n) = aT(n/2) + f(n) (n = 2^k) menjadi S(k) = aS(k-1) + f(2^k) lalu mengembalikan k = log_2 n.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh suku dibagi dua tambah tetap dalam rekursi pembagian dua</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi S(k) = T(2^k) sehingga T(n/2) = T(2^{k-1}) = S(k-1).</li>
+    <li>Pemetaan nilai awal T(1) = c menjadi S(0) = c.</li>
+    <li>Penyelesaian S(k) memakai substitusi atau faktor penjumlah.</li>
+    <li>Pengembalian hasil ke variabel asli lewat k = log_2 n dan 2^k = n.</li>
+    <li>Kegunaan khusus saat menganalisis algoritma pencarian biner dan pengurutan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh suku dibagi dua tambah tetap dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (contoh suku dibagi dua tambah tetap) diurai lebih dulu, sebab kekeliruan pada rekursi pembagian dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk n = 2^k (k &gt;= 0), substitusi perubahan indeks S(k) = T(2^k) memetakan rekursi pembagian dua T(n) = aT(n/2) + f(n) menjadi rekursi linear orde pertama S(k) = aS(k-1) + f(2^k).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh suku dibagi dua tambah tetap bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh suku dibagi dua tambah tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>S(k) = a^k * S(0) + sum_{j=0}^{k-1} a^j * f(2^{k-j}). Dengan substitusi balik 2^k = n dan a^k = n^{log_2 a}: T(n) = c*n^{log_2 a} + sum_{j=0}^{log_2 n - 1} a^j * f(n/2^j).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rekursi pembagian dua diambil kasus yang memuat contoh suku dibagi dua tambah tetap, lalu contoh suku dibagi dua tambah tetap dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh suku dibagi dua tambah tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh suku dibagi dua tambah tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada pencarian biner T(n) = T(n/2) + 1 dengan T(1) = 1 dan n = 2^k, diperoleh S(k) = S(k-1) + 1, S(0) = 1. Solusinya S(k) = k + 1, sehingga T(n) = log_2 n + 1. Latihan: Selesaikan T(n) = 2T(n/2) + 1 dengan T(1) = 1 untuk n = 2^k. Kunci: S(k) = 2S(k-1) + 1, S(0) = 1 memberi S(k) = 2^{k+1} - 1 = 2n - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rekursi pembagian dua dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada penyelesaian eksak saat n = 2^k; pembulatan floor/ceil untuk n umum dijelaskan di Subbab 7.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh suku dibagi dua tambah tetap meletakkan bekal bagi seluruh rangkaian rekursi pembagian dua. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rekursi pembagian dua dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung langsung dengan perhitungan banyak langkah pembagian pada Bab 4.D. Sumber: Rosen (2019), §8.3; Cormen et al. (2022), §4.3-4.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengganti n di dalam suku beban f(n) menjadi 2^k ketika menyusun persamaan untuk S(k).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Kasus biaya konstan versus linear pada tiap lapis</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan perilaku T(n) = 2T(n/2) + c dengan T(n) = 2T(n/2) + c*n dan T(n) = T(n/2) + c*n.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian rekursi pembagian dua. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rekursi pembagian dua.</p>
-
+  <p>Pembaca mampu membedakan apakah biaya total didominasi oleh daun, tersebar merata di seluruh lapis, atau didominasi oleh akar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam rekursi pembagian dua</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pada T(n) = 2T(n/2) + c, biaya membesar secara geometri menuju daun sehingga T(n) = (1+c)n - c.</li>
+    <li>Pada T(n) = 2T(n/2) + n, setiap lapis bernilai persis n sehingga T(n) = n(log_2 n + 1).</li>
+    <li>Pada T(n) = T(n/2) + n, biaya menyusut geometri menuju daun sehingga T(n) = 2n - 1.</li>
+    <li>Pembacaan rasio biaya antar lapis r = a/b^d.</li>
+    <li>Penafsiran praktis untuk memilih algoritma yang lebih hemat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rekursi pembagian dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada rekursi T(n) = aT(n/2) + c*n^d, rasio biaya antar lapis berturut-turut adalah rho = a / 2^d. Nilai rho menentukan apakah jumlah biaya per lapis membentuk deret naik, konstan, atau turun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jumlah biaya internal: sum_{j=0}^{k-1} a^j * c*(n/2^j)^d = c*n^d * sum_{j=0}^{k-1} (a/2^d)^j. Jika rho = 1, jumlahnya c*n^d*log_2 n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekursi pembagian dua yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk T(n) = T(n/2) + n dengan T(1) = 1 (n = 2^k): T(n) = 1 + n*(1 + 1/2 + 1/4 + ... + 1/2^{k-1}) = 1 + n*(2 - 2/n) = 2n - 1. Latihan: Tentukan T(n) untuk T(n) = 4T(n/2) + n^2 dengan T(1) = 1 dan n = 2^k. Kunci: Setiap lapis bernilai 4^j*(n/2^j)^2 = n^2, sehingga T(n) = 4^k*1 + k*n^2 = n^2*(log_2 n + 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rekursi pembagian dua. Ruang subbab sebelumnya ("Contoh suku dibagi dua tambah tetap") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menyelesaikan lewat deret substitusi; pembuktian formal Teorema Master lengkap untuk sebarang fungsi reguler dipelajari di mata kuliah Analisis Algoritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh suku dibagi dua tambah tetap" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan intuisi utama untuk taksiran laju pertumbuhan di Bab 16. Sumber: Cormen et al. (2022), §4.4-4.5; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua rekursi pembagian dua otomatis memiliki suku log_2 n padahal T(n) = T(n/2) + n dan T(n) = 2T(n/2) + 1 keduanya murni linear.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Rekursi pohon pembagian dua dengan biaya kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kasus ketika biaya penggabungan tumbuh lebih cepat daripada jumlah cabang, seperti T(n) = 2T(n/2) + n^2.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian rekursi pembagian dua. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rekursi pembagian dua.</p>
-
+  <p>Pembaca mampu menghitung solusi eksak T(n) = aT(n/2) + c*n^2 dengan deret geometri menurun dan memeriksa dominasi akar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam rekursi pembagian dua</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ekspansi T(n) = 2T(n/2) + n^2 menghasilkan rasio lapis 2/4 = 1/2.</li>
+    <li>Penggunaan rumus jumlah deret geometri hingga untuk rasio pecahan.</li>
+    <li>Penggabungan suku daun c_0*n^{log_2 a} dengan hasil penjumlahan internal.</li>
+    <li>Konfirmasi bahwa suku dominan tetap n^2.</li>
+    <li>Perbandingan hasil dengan T(n) = 4T(n/2) + n^2 dan T(n) = 8T(n/2) + n^2.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rekursi pembagian dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat biaya lapis akar f(n) = c*n^2 dan rasio rho = a/4 &lt; 1, kontribusi total lapis internal dibatasi oleh deret geometri konvergen (4/(4-a))*c*n^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk T(n) = 2T(n/2) + n^2, T(1) = c_0, n = 2^k: T(n) = c_0*n + n^2 * sum_{j=0}^{k-1} (1/2)^j = c_0*n + n^2*(2 - 2/n) = 2n^2 + (c_0 - 2)n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekursi pembagian dua yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan T(1) = 1, T(n) = 2T(n/2) + n^2 menghasilkan T(n) = 2n^2 - n. Uji n = 4: 2(16)-4 = 28; manual: T(2)=2(1)+4=6, T(4)=2(6)+16=28. Latihan: Selesaikan T(n) = 2T(n/2) + 3n^2 dengan T(1) = 2 untuk n = 2^k. Kunci: T(n) = 2n + 3n^2*(2 - 2/n) = 6n^2 - 4n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rekursi pembagian dua. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk n pangkat dua dengan fungsi f(n) monomial; kombinasi f(n) tidak seragam seperti n log n di luar kasus dasar bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melanjutkan Bab 7.B dan memperkuat pemakaian deret geometri rasio pecahan dari Bab 2.C. Sumber: Cormen et al. (2022), §4.4, hlm. 95-99.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan rasio lapis sebagai 4/2 = 2 alih-alih 2/4 = 1/2 karena keliru membandingkan pembagi (n/2)^2 terhadap jumlah cabang 2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
+  <summary><h3>D. Membaca biaya lewat gambar pohon rekursi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan representasi visual pohon panggilan untuk memverifikasi aljabar substitusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian rekursi pembagian dua. Pada akhir subbab, pembaca sanggup membedakan menuliskan rapi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rekursi pembagian dua.</p>
-
+  <p>Pembaca mampu menyusun pohon rekursi tiga lapis pertama, menghitung biaya per baris, dan menjumlahkannya menjadi rumus tertutup.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan rapi dalam rekursi pembagian dua</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Akar memiliki 1 simpul berukuran n dan biaya lokal f(n).</li>
+    <li>Lapis ke-j memiliki a^j simpul yang masing-masing berukuran n/2^j.</li>
+    <li>Biaya total lapis ke-j adalah a^j * f(n/2^j).</li>
+    <li>Lapis daun ke-k memiliki a^k simpul berukuran 1.</li>
+    <li>Keunggulan verifikasi silang visual terhadap hasil substitusi aljabar.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — menuliskan rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rekursi pembagian dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pohon rekursi adalah representasi berakar yang memetakan setiap pemanggilan rekursif menjadi satu simpul dengan label biaya non-rekursifnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Total biaya = sum_{j=0}^{k-1} (jumlah simpul lapis j) * (biaya per simpul lapis j) + (jumlah daun) * T(1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rekursi pembagian dua diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk T(n) = 3T(n/2) + n: lapis 0 bernilai n, lapis 1 bernilai 3(n/2) = (3/2)n, lapis 2 bernilai 9(n/4) = (9/4)n. Total internal = n * sum_{j=0}^{k-1} (3/2)^j = 2n*((3/2)^k - 1) = 2(n^{log_2 3} - n). Latihan: Hitung biaya lapis ke-3 untuk T(n) = 2T(n/2) + n^3. Kunci: 2^3 * (n/2^3)^3 = 8 * n^3/512 = n^3/64.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rekursi pembagian dua. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berperan sebagai alat bantu penemuan dan cek visual; bukti sahih tetap memakai substitusi induktif (Subbab 1.E).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rekursi pembagian dua dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sangat membantu soal cerita biaya bertingkat di Bab 14 dan perbandingan metode di Bab 15. Sumber: Cormen et al. (2022), §4.4, hlm. 95-100.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan biaya simpul di lapis j sebagai f(n) alih-alih f(n/2^j) sehingga semua lapis terlihat terlalu besar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
+  <summary><h3>E. Rekursi pembagian dua untuk n bukan pangkat dua (floor/ceil)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan apa yang terjadi saat n ganjil sehingga muncul floor(n/2) atau ceil(n/2) pada persamaan rekursi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian rekursi pembagian dua. Pada akhir subbab, pembaca sanggup membedakan latihan substitusi berulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rekursi pembagian dua.</p>
-
+  <p>Pembaca mampu menyelesaikan bentuk T(n) = T(floor(n/2)) + 1 serta menjepit T(n) untuk n sembarang memakai monotonisitas antara dua pangkat dua berdekatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan substitusi berulang dalam rekursi pembagian dua</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penggunaan identitas panjang biner floor(n/2) menghapus satu bit paling kanan.</li>
+    <li>Solusi eksak T(n) = T(floor(n/2)) + 1 dengan T(1) = 1 adalah floor(log_2 n) + 1.</li>
+    <li>Pengapitan 2^k &lt;= n &lt; 2^{k+1} untuk fungsi tak menurun T(n).</li>
+    <li>Pencegahan kesalahan dengan tidak mengabaikan floor saat membuktikan induksi eksak.</li>
+    <li>Kapan asumsi n = 2^k cukup untuk taksiran pertumbuhan kasar.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan substitusi berulang dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (latihan substitusi berulang) diurai lebih dulu, sebab kekeliruan pada rekursi pembagian dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk bilangan bulat positif n, 2^{floor(log_2 n)} &lt;= n &lt; 2^{floor(log_2 n) + 1}. Jika T tak menurun, maka T(2^{floor(log_2 n)}) &lt;= T(n) &lt;= T(2^{ceil(log_2 n)}).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan substitusi berulang bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan substitusi berulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jika T(n) = T(floor(n/2)) + 1 dengan T(1) = 1, maka T(n) = floor(log_2 n) + 1 untuk setiap n &gt;= 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rekursi pembagian dua diambil kasus yang memuat latihan substitusi berulang, lalu latihan substitusi berulang dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan substitusi berulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan substitusi berulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Uji T(n) = T(floor(n/2)) + 1, T(1) = 1 pada n = 5: T(5) = T(2) + 1 = T(1) + 2 = 3; rumus floor(log_2 5) + 1 = 2 + 1 = 3. Latihan: Tentukan nilai T(10) untuk T(n) = T(ceil(n/2)) + 1 dengan T(1) = 0. Kunci: 10-&gt;5-&gt;3-&gt;2-&gt;1 membutuhkan 4 langkah, cocok dengan ceil(log_2 10) = 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rekursi pembagian dua. Ruang subbab sebelumnya ("Menuliskan rapi") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memuat bentuk pembagian dua elementer; pembuktian umum batas asimtotik rekursi dengan floor/ceil (Akra-Bazzi) di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rekursi pembagian dua dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian rekursi pembagian dua. Pada akhir subbab, pembaca sanggup membedakan memeriksa indeks dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rekursi pembagian dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa indeks dalam rekursi pembagian dua</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa indeks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rekursi pembagian dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekursi pembagian dua yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rekursi pembagian dua. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rekursi pembagian dua untuk dipakai pada bab berikutnya, "Substitusi dengan tabel". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 7 sebelum masuk ke alat bantu tabel di Bab 8. Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 3 (§3.1-3.2); Rosen (2019), §8.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai floor(log_2 n) pada kasus T(ceil(n/2)) + 1 sehingga meleset satu untuk semua n bukan pangkat dua.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Substitusi dengan tabel</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui kolom n; Kolom nilai; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan substitusi dengan tabel sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengajarkan penyusunan tabel berkolom terstruktur untuk melacak suku, selisih, rasio, dan rumus sementara ketika pola tidak langsung terbaca dari aljabar.</p>
 
   <details>
-  <summary><h3>A. Kolom n</h3></summary>
-
+  <summary><h3>A. Merancang tabel nilai dan selisih berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kolom n, a_n, selisih pertama Delta_1, dan selisih kedua Delta_2 untuk mendeteksi pertumbuhan linear maupun kuadrat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom n secara tepat dalam rangkaian substitusi dengan tabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom n — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membangun tabel selisih hingga tiga tingkat dan mengenali derajat polinomial dari baris selisih konstan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom n dalam substitusi dengan tabel</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Format minimal lima kolom: n, a_n, Delta_1 = a_n - a_{n-1}, Delta_2, dan ekspresi tak-tersederhana.</li>
+    <li>Ciri barisan linear: selisih pertama konstan.</li>
+    <li>Ciri barisan kuadrat: selisih kedua konstan c sehingga koefisien n^2 adalah c/2.</li>
+    <li>Ciri barisan kubik: selisih ketiga konstan c sehingga koefisien n^3 adalah c/6.</li>
+    <li>Pentingnya menghitung minimal 6 baris pertama agar pola tidak menipu.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom n sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (kolom n) diurai lebih dulu, sebab kekeliruan pada substitusi dengan tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Operator selisih maju tingkat pertama didefinisikan Delta a_n = a_{n+1} - a_n, dan tingkat ke-m didefinisikan rekursif sebagai Delta^m a_n = Delta(Delta^{m-1} a_n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom n diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom n pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bila Delta^d a_n = c (konstan tak nol) untuk semua n, maka a_n adalah polinomial berderajat d dengan koefisien suku tertinggi c / d!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom n dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada kolom n, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom n yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom n dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + 2n + 1, a_0 = 2: nilai n=0..4 adalah 2, 5, 10, 17, 26. Selisih pertama: 3, 5, 7, 9. Selisih kedua: 2, 2, 2 (konstan!). Jadi koefisien n^2 adalah 2/2 = 1. Uji a_n - n^2 memberi 2, 4, 6, 8, 10 (= 2n + 2), maka a_n = n^2 + 2n + 2. Latihan: Tentukan derajat polinomial untuk barisan 1, 3, 7, 13, 21. Kunci: Delta_1 = 2, 4, 6, 8; Delta_2 = 2, 2, 2 (konstan) =&gt; derajat 2, rumus n^2 + n + 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam substitusi dengan tabel. Ruang subbab berikutnya ("Kolom nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk deteksi pola polinomial dari tabel; teori interpolasi Newton secara umum berada di Analisis Numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom n meletakkan bekal bagi seluruh rangkaian substitusi dengan tabel. Ke depan, hasilnya diteruskan ke "Kolom nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom n sebagai bahan mentahnya.</p>
-
+  <p>Menjadi teknik penemu dugaan untuk Bab 9 (Menebak lalu memeriksa). Sumber: Epp (2020), §5.6-5.7; Graham, Knuth, &amp; Patashnik (1994), §2.6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom n rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam substitusi dengan tabel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Berhenti hanya pada 3 titik data (yang selalu dapat dicocokkan oleh parabola) sehingga salah mengenali barisan eksponensial sebagai kuadrat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom nilai</h3></summary>
-
+  <summary><h3>B. Kolom rasio dan selisih tergeser untuk pola eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rasio a_n / a_{n-1} serta rasio selisih Delta a_n / Delta a_{n-1} untuk mendeteksi bentuk A*r^n + B.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nilai secara tepat dalam rangkaian substitusi dengan tabel. Pada akhir subbab, pembaca sanggup membedakan kolom nilai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam substitusi dengan tabel.</p>
-
+  <p>Pembaca mampu mengenali basis eksponensial r dari kolom rasio selisih pertama meskipun terdapat konstanta geser B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom nilai dalam substitusi dengan tabel</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pada a_n = A*r^n murni, rasio a_n / a_{n-1} konstan bernilai r.</li>
+    <li>Pada a_n = A*r^n + B (dengan B != 0), rasio a_n/a_{n-1} berubah tetapi rasio Delta a_n / Delta a_{n-1} tetap konstan r.</li>
+    <li>Menghitung B lewat B = a_n - A*r^n setelah A dan r diperoleh.</li>
+    <li>Penggunaan tabel saat suku g(n) konstan tidak segera tampak.</li>
+    <li>Verifikasi tiga baris berturut-turut untuk membedakan r = 2 dari pola polinomial.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom nilai sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — kolom nilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi dengan tabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk barisan a_n = A*r^n + B dengan A != 0 dan r != 1, selisih pertamanya adalah Delta a_n = A*(r-1)*r^n sehingga rasio Delta a_{n+1} / Delta a_n = r selalu konstan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom nilai diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom nilai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah penemuan A, r, B dari tabel: (1) Hitung Delta a_n; (2) Ambil r = Delta a_2 / Delta a_1 (cek konsisten di Delta a_3 / Delta a_2); (3) Hitung A = Delta a_1 / (r*(r-1)) jika Delta a_1 = a_2 - a_1; (4) Hitung B = a_0 - A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom nilai dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada kolom nilai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom nilai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom nilai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Barisan 4, 7, 13, 25, 49 memiliki Delta a_n = 3, 6, 12, 24. Rasio Delta konstan r = 2. Karena Delta a_0 = a_1 - a_0 = 3 = A*(2-1)*2^0, maka A = 3 dan B = a_0 - A = 4 - 3 = 1. Rumus: a_n = 3*2^n + 1. Latihan: Tentukan rumus A*r^n + B untuk 1, 5, 17, 53, 161. Kunci: Delta = 4, 12, 36, 108 =&gt; r = 3. Delta a_0 = 4 = A*(3-1) =&gt; A = 2, B = 1 - 2 = -1; rumus a_n = 2*3^n - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi dengan tabel. Ruang subbab sebelumnya ("Kolom n") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk eksponensial tunggal dengan pergeseran konstan; bentuk A*r_1^n + B*r_2^n diselesaikan dengan akar karakteristik di Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom n" sebagai bekal masuk; tanpa bekal itu, kolom nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom nilai sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian substitusi dengan tabel. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam substitusi dengan tabel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam substitusi dengan tabel</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi dengan tabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi dengan tabel. Ruang subbab sebelumnya ("Kolom nilai") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nilai" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <p>Menyambung dengan substitusi berulang Bab 2.A dan menjadi inti gabungan metode di Bab 17. Sumber: Rosen (2019), §8.1; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam substitusi dengan tabel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menguji rasio a_n / a_{n-1} pada barisan bergeser sehingga menyimpulkan barisan bukan eksponensial.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Tabel dua kolom untuk melacak indeks dan ekspresi simbolik</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan hitungan simbolik dan hitungan numerik berdampingan agar pola rumus langsung terbaca.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian substitusi dengan tabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun tabel berdampingan (nilai numerik vs. ekspresi tak-tersederhana) untuk menjaga kejelasan pola dan akurasi hitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam substitusi dengan tabel</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kolom ekspresi simbolik menyimpan struktur perkalian dan penjumlahan asli.</li>
+    <li>Kolom nilai numerik memudahkan pengecekan aritmetika langsung.</li>
+    <li>Kolom 'dugaan f(n)' diisi saat pola terlihat dan diverifikasi pada baris berikutnya.</li>
+    <li>Penggunaan warna atau garis bawah untuk menandai parameter k yang tumbuh.</li>
+    <li>Sangat efektif ketika rekursi melibatkan kombinasi faktorial dan jumlah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di substitusi dengan tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tabel ekspresi-numerik adalah tabel kerja empat kolom (n, ekspresi tak-tersederhana, nilai numerik, uji dugaan) yang memisahkan penemuan pola dari penyederhanaan hitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Isi tiap baris n: (n) | (hasil substitusi a_{n-1} tanpa diringkas) | (nilai akhir bilangan) | (evaluasi kandidat f(n)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = n*a_{n-1} + 1, a_0 = 1: n=1 -&gt; 1*1+1 (2); n=2 -&gt; 2*1+2*1+1 = 2!+2!+1 (5); n=3 -&gt; 3!+3!+3+1 (16). Kolom numerik menunjukkan 1, 2, 5, 16; pola a_n = n! * sum_{j=0}^{n} 1/j!. Latihan: Buat dua baris berikutnya (n=3 dan n=4) untuk a_n = 2a_{n-1} + 3, a_0 = 1 dengan kolom ekspresi. Kunci: n=3 -&gt; 2^3*1 + 3*(2^2+2+1) = 29; n=4 -&gt; 2^4*1 + 3*(2^3+2^2+2+1) = 61.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi dengan tabel. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alat bantu pengamatan pola untuk rekursi sederhana; tidak menggantikan bukti formal induksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyokong langsung teknik substitusi maju Bab 2.B dan Bab 17. Sumber: Epp (2020), §5.7, hlm. 341-343.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus kolom ekspresi simbolik sehingga saat nilai numerik mencapai ratusan, bentuk rumus umum tidak lagi terbaca.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Membaca suku pengganggu dengan tabel residu (a_n - dugaan)</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan cara mengisolasi komponen sisa ketika dugaan utama hampir benar tetapi meleset oleh suku kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian substitusi dengan tabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa indeks — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membuat kolom residu r_n = a_n - h_0(n) dan mengidentifikasi pola r_n untuk melengkapi rumus eksak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam substitusi dengan tabel</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pilih tebakan utama h_0(n) dari laju pertumbuhan dominan.</li>
+    <li>Hitung residu r_n = a_n - h_0(n) untuk lima sampai enam nilai awal.</li>
+    <li>Periksa apakah r_n konstan, linear, atau eksponensial kecil.</li>
+    <li>Tambahkan formula r_n ke h_0(n) untuk membentuk dugaan baru.</li>
+    <li>Buktikan rumus lengkap memakai induksi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa indeks dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (memeriksa indeks) diurai lebih dulu, sebab kekeliruan pada substitusi dengan tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Residu terhadap pendekatan h_0(n) didefinisikan sebagai r_n = a_n - h_0(n). Jika r_n membentuk barisan yang lebih sederhana, maka a_n = h_0(n) + r_n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa indeks bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa indeks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Iterasi koreksi residu: hitung r_n = a_n - h_0(n) -&gt; temukan rumus R(n) untuk r_n -&gt; tetapkan h_1(n) = h_0(n) + R(n) -&gt; uji r'_n = a_n - h_1(n) = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi dengan tabel diambil kasus yang memuat memeriksa indeks, lalu memeriksa indeks dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa indeks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Barisan 2, 5, 11, 23, 47 jelas mendekati 2^n (1, 2, 4, 8, 16), bahkan mendekati 3*2^n (3, 6, 12, 24, 48). Kolom residu r_n = a_n - 3*2^n memberi -1, -1, -1, -1, -1. Maka a_n = 3*2^n - 1. Latihan: Gunakan residu terhadap n^2 untuk menemukan rumus barisan 3, 6, 11, 18, 27 (n=0..4). Kunci: r_n = a_n - n^2 = 3, 5, 7, 9, 11 = 2n + 3 =&gt; a_n = n^2 + 2n + 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi dengan tabel. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya efektif untuk suku dominan tunggal yang mudah ditebak; suku campur banyak tetap sebaiknya dipecahkan langsung dengan penjumlahan atau metode Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal substitusi dengan tabel untuk dipakai pada bab berikutnya, "Menebak lalu memeriksa". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan substitusi dengan tabel dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sangat berguna sebagai jembatan ke Bab 9 (Menebak lalu memeriksa). Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah memilih faktor pengali h_0(n) (misal memakai 2^n padahal seharusnya 3*2^n) sehingga residu terus membesar bukannya menyederhana.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Batas keandalan tabel: kapan pola awal menyesatkan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh klasik (seperti pembagian lingkaran oleh tali busur) ketika pola lima suku pertama patah di suku keenam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami mengapa tabel eksplorasi harus selalu ditutup dengan bukti aljabar atau induksi dan mampu mengenali pola kebetulan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh klasik daerah lingkaran: 1, 2, 4, 8, 16 lalu melompat ke 31 (bukan 32!).</li>
+    <li>Mengapa n titik kecil tidak pernah cukup sebagai pembuktian umum.</li>
+    <li>Peran hubungan rekursi asli dalam menyaring apakah sebuah rumus benar-benar cocok.</li>
+    <li>Daftar cek: apakah rumus cocok secara simbolik ke persamaan rekursi?</li>
+    <li>Kebiasaan mencurigai rumus yang terlalu kebetulan tanpa dasar mekanisme.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan ekstrapolasi tabel terjadi saat dua fungsi berbeda f(n) dan g(n) berimpit pada n = 0, 1, ..., M namun berbeda untuk n &gt; M.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Contoh: P_M(n) = 1 + C(n, 2) + C(n, 4) bernilai 1, 2, 4, 8, 16 untuk n = 1, 2, 3, 4, 5, tetapi P_M(6) = 31 != 2^5 = 32.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Barisan a_n = 2^n + n(n-1)(n-2)(n-3) cocok persis dengan 2^n pada n = 0, 1, 2, 3, tetapi pada n = 4 bernilai 16 + 24 = 40 != 16. Latihan: Periksa apakah f(n) = n^2 + n + 41 selalu menghasilkan bilangan prima untuk semua n &gt;= 0. Kunci: Tidak; untuk n = 40 memberi 40*41 + 41 = 41^2 (komposit) dan untuk n = 41 memberi 41*43 (komposit).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menegaskan prinsip validitas pembuktian dalam lingkup buku ini; pembahasan teori komputabilitas tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alasan filosofis langsung mengapa Bab 9 (Menebak lalu memeriksa) bersifat wajib. Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 1; Epp (2020), §5.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan jawaban akhir langsung dari kolom pola tabel tanpa mengujinya ke persamaan rekursi asli.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Menebak lalu memeriksa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui menebak bentuk tertutup; Memeriksa dengan induksi; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menebak lalu memeriksa sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menebak bentuk tertutup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menebak bentuk tertutup secara tepat dalam rangkaian menebak lalu memeriksa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menebak bentuk tertutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menebak bentuk tertutup dalam menebak lalu memeriksa</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menebak bentuk tertutup, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — menebak bentuk tertutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menebak lalu memeriksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menebak bentuk tertutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menebak bentuk tertutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menebak lalu memeriksa yang memuat menebak bentuk tertutup: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada menebak bentuk tertutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menebak bentuk tertutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menebak bentuk tertutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menebak lalu memeriksa. Ruang subbab berikutnya ("Memeriksa dengan induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menebak bentuk tertutup meletakkan bekal bagi seluruh rangkaian menebak lalu memeriksa. Ke depan, hasilnya diteruskan ke "Memeriksa dengan induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membahas metode tebak-dan-induksi (substitution method ala CLRS) baik untuk rumus eksak maupun batas atas/bawah berbentuk ketaksamaan.</p>
 
   <details>
-  <summary><h3>B. Memeriksa dengan induksi</h3></summary>
-
+  <summary><h3>A. Tahapan metode tebak-dan-induksi untuk rumus eksak</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan disiplin dua langkah: ajukan bentuk f(n) dengan alasan jelas lalu buktikan dengan induksi matematika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan induksi secara tepat dalam rangkaian menebak lalu memeriksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjalankan prosedur tebak-lalu-periksa untuk mengesahkan kandidat solusi eksak dari rekursi linear maupun pembagian dua.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan induksi dalam menebak lalu memeriksa</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sumber tebakan yang baik: substitusi mundur, tabel nilai, atau analogi rekursi dikenal.</li>
+    <li>Penggunaan hipotesis induksi tepat sesuai indeks yang dibutuhkan (n-1 atau floor(n/2)).</li>
+    <li>Manipulasi aljabar langkah induktif hingga persis cocok dengan bentuk kandidat.</li>
+    <li>Verifikasi basis induksi yang sesuai dengan domain klaim.</li>
+    <li>Penarikan kesimpulan formal yang mengikat seluruh n &gt;= n_0.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan induksi sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menebak lalu memeriksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Metode substitusi tebak-dan-periksa (guess-and-verify) terdiri dari (1) merumuskan hipotesis eksplisit f(n) untuk solusi rekursi, dan (2) membuktikan kebenaran f(n) dengan induksi matematika.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan induksi diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk T(n) = G(T(m), n) dengan m &lt; n: asumsikan T(m) = f(m) bagi semua n_0 &lt;= m &lt; n (induksi kuat), lalu tunjukkan G(f(m), n) = f(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan induksi dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memeriksa dengan induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = 3a_{n-1} - 2, a_0 = 2, tebak a_n = 3^n + 1. Basis n = 0: 3^0 + 1 = 2 = a_0. Induksi: a_k = 3(3^{k-1} + 1) - 2 = 3^k + 3 - 2 = 3^k + 1. Terbukti. Latihan: Buktikan bahwa a_n = 2a_{n-1} + 3, a_0 = 0 memenuhi a_n = 3(2^n - 1). Kunci: Basis 3(1-1)=0; induksi 2*3(2^{k-1}-1)+3 = 3*2^k - 6 + 3 = 3(2^k - 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menebak lalu memeriksa. Ruang subbab sebelumnya ("Menebak bentuk tertutup") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk verifikasi tebakan eksplisit maupun ketaksamaan; metode mencari tebakan dari akar karakteristik ada di Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menebak bentuk tertutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan induksi sebagai bahan mentahnya.</p>
-
+  <p>Menyambung dengan standar pembuktian di Bab 1.E dan tabel eksplorasi di Bab 8. Sumber: Cormen et al. (2022), §4.3, hlm. 90-94; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa dengan induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menebak lalu memeriksa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai pernyataan yang sedang dibuktikan di dalam hipotesis induksi tanpa menurunkan indeks terlebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Menetapkan parameter tak tentu c pada tebakan batas atas</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara menebak bentuk seperti T(n) &lt;= c*n*log_2 n dengan konstanta c dibiarkan simbolik hingga langkah akhir induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menebak lalu memeriksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan rentang konstanta c yang sah sehingga langkah induktif maupun basis ketaksamaan keduanya terpenuhi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menebak lalu memeriksa</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jangan menetapkan nilai numerik c di awal sebelum langkah induksi selesai.</li>
+    <li>Penggunaan hipotesis induksi T(m) &lt;= c*m*log_2 m pada m = floor(n/2).</li>
+    <li>Pemilihan c agar memenuhi syarat basis sekaligus ketaksamaan induktif.</li>
+    <li>Mengapa syarat batas n &gt;= n_0 terkadang perlu digeser dari n = 1 ke n = 2.</li>
+    <li>Penulisan akhir yang menyatakan secara eksplisit pasangan (c, n_0).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menebak lalu memeriksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk membuktikan T(n) &lt;= c*h(n) bagi semua n &gt;= n_0, konstanta c &gt; 0 harus dipilih cukup besar sehingga (i) T(n_0) &lt;= c*h(n_0) (basis) dan (ii) langkah induktif menghasilkan batas &lt;= c*h(n) tanpa sisa positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk T(n) = 2T(floor(n/2)) + n: substitusi memberi &lt;= 2c*floor(n/2)*log_2(floor(n/2)) + n &lt;= c*n*(log_2 n - 1) + n = c*n*log_2 n + (1 - c)n &lt;= c*n*log_2 n bila c &gt;= 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menebak lalu memeriksa diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada T(n) = 2T(floor(n/2)) + n dengan T(1) = 1, pada n = 1 nilai log_2 1 = 0 sehingga basis gagal di n = 1. Geser basis ke n = 2 (T(2)=4) dan n = 3 (T(3)=5). Karena 4 &lt;= c*2*1 =&gt; c &gt;= 2, dan 5 &lt;= c*3*log_2 3 (≈4,75c) =&gt; c &gt;= 2 juga cukup. Pilih c = 2, n_0 = 2. Latihan: Tentukan syarat minimal c agar T(n) = 2T(floor(n/2)) + 3n memenuhi T(n) &lt;= c*n*log_2 n. Kunci: Langkah induktif menuntut (3 - c)n &lt;= 0 =&gt; c &gt;= 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menebak lalu memeriksa. Ruang subbab sebelumnya ("Memeriksa dengan induksi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk pembuktian batas atas/bawah induktif; tidak membahas manipulasi notasi asimtotik formal di luar kebutuhan dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan induksi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menebak lalu memeriksa dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung langsung ke taksiran laju pertumbuhan di Bab 16. Sumber: Cormen et al. (2022), §4.3, hlm. 90-93.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih c = 1 tanpa memeriksa bahwa pada n = 1, c*1*log_2 1 = 0 tidak mungkin lebih besar atau sama dengan T(1) = 1.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Trik mengurangi suku berorde rendah saat induksi macet</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan teknik memperkuat hipotesis induksi (misalnya dari c*n menjadi c*n - d) ketika muncul sisa konstanta positif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menebak lalu memeriksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memperbaiki tebakan batas atas yang gagal karena sisa konstanta +b dengan mengurangkan suku berorde lebih rendah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menebak lalu memeriksa</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gejala macet: langkah induktif menghasilkan c*n + 1, bukan &lt;= c*n.</li>
+    <li>Solusi paradoks: perkuat hipotesis menjadi T(n) &lt;= c*n - d dengan d &gt; 0.</li>
+    <li>Pemilihan nilai d agar dapat menyerap konstanta +b.</li>
+    <li>Syarat tambahan pada c agar basis tetap terpenuhi sesudah dikurangi d.</li>
+    <li>Pencocokan ketaksamaan akhir secara ketat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menebak lalu memeriksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penguatan hipotesis induksi adalah penggantian klaim T(n) &lt;= c*h(n) menjadi T(n) &lt;= c*h(n) - d*l(n) dengan d &gt; 0 dan l(n) tumbuh lebih lambat dari h(n) agar suku pengganggu positif terhapus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk T(n) = T(floor(n/2)) + T(ceil(n/2)) + 1: tebakan T(n) &lt;= c*n - b memberi &lt;= c*n - 2b + 1 = (c*n - b) + (1 - b) &lt;= c*n - b bila b &gt;= 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menebak lalu memeriksa diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Membuktikan T(n) &lt;= c*n secara langsung pada T(n) = 2T(floor(n/2)) + 1 menghasilkan c*n + 1 (gagal). Dengan T(n) &lt;= c*n - 1 (n &gt;= 1, T(1) = 1): langkah induksi memberi &lt;= 2(c*floor(n/2) - 1) + 1 &lt;= c*n - 2 + 1 = c*n - 1. Basis T(1) = 1 &lt;= c - 1 =&gt; pilih c = 2. Terbukti T(n) &lt;= 2n - 1. Latihan: Cari nilai b minimal agar T(n) = 2T(floor(n/2)) + 5 memenuhi T(n) &lt;= c*n - b. Kunci: -2b + 5 &lt;= -b =&gt; b &gt;= 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menebak lalu memeriksa. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk perbaikan induksi batas atas pada rekursi elementer; teknik fungsi Lyapunov di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menebak lalu memeriksa dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi senjata utama saat verifikasi rekursi pohon bercabang di Bab 7 dan Bab 16. Sumber: Cormen et al. (2022), §4.3, hlm. 92-94.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan c untuk mencoba menghapus suku +1 pada c*n + 1, padahal menaikkan c tidak pernah menghilangkan konstanta +1 di luar c*n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>D. Menghindari jebakan konstanta berubah pada langkah induktif</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti kesalahan halus saat menulis T(n) &lt;= c*n + n = (c+1)n lalu mengklaim terbukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian menebak lalu memeriksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat bentuk tertutup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan bukti induktif yang sah (konstanta c tetap) dari bukti palsu di mana konstanta c membesar setiap langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam menebak lalu memeriksa</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aturan mutlak: konstanta c pada kesimpulan harus identik dengan c pada hipotesis.</li>
+    <li>Kesalahan umum: menyamarkan O(n) sebagai 'c*n + n = O(n)' di tengah induksi.</li>
+    <li>Alasan mengapa kesalahan ini bisa 'membuktikan' klaim salah seperti T(n) = O(n) untuk T(n) = 2T(n/2) + n.</li>
+    <li>Penggunaan tanda ketaksamaan eksplisit tanpa notasi O-besar di dalam induksi.</li>
+    <li>Prosedur audit singkat untuk memeriksa konsistensi simbol c.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat bentuk tertutup sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — mencatat bentuk tertutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menebak lalu memeriksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jebakan konstanta bergeser (moving-target constant) terjadi bila bukti induksi menyimpulkan T(n) &lt;= c'*h(n) dengan c' &gt; c sementara hipotesis mengasumsikan T(m) &lt;= c*h(m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat bentuk tertutup diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat bentuk tertutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sah: T(n) &lt;= c*h(n) + (negatif/nol) &lt;= c*h(n). Tidak sah: T(n) &lt;= c*h(n) + positif = (c + delta)*h(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat bentuk tertutup dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada mencatat bentuk tertutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat bentuk tertutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat bentuk tertutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Klaim palsu 'T(n) = O(n)' untuk Merge Sort T(n) = 2T(n/2) + n gagal karena T(n) &lt;= 2(c*n/2) + n = (c + 1)n; nilai c+1 tidak sama dengan c, sehingga klaim tidak terbukti. Latihan: Mengapa argumen 'a_n = a_{n-1} + 2 =&gt; a_n &lt;= c + 2 =&gt; a_n = O(1)' salah? Kunci: Karena konstanta bertambah +2 di setiap langkah, nilai akhirnya tumbuh 2n, bukan tetap O(1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menebak lalu memeriksa. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas ketepatan logika induksi pada batas rekursi; teori formal kelas kompleksitas P/NP berada di ranah lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menebak lalu memeriksa untuk dipakai pada bab berikutnya, "Memeriksa solusi dengan nilai awal". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat bentuk tertutup sebagai bahan mentahnya.</p>
+  <p>Terhubung erat dengan daftar kesalahan umum Bab 11 dan pembuktian formal Bab 1.E. Sumber: Cormen et al. (2022), §4.3, hlm. 93.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai notasi asimtotik O(...) secara langsung di dalam kalimat hipotesis induksi sehingga pertambahan konstanta tidak terlihat.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Menyusun kontra-contoh untuk menggugurkan tebakan keliru</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara cepat membuktikan sebuah rumus dugaan salah cukup dengan satu nilai n yang tidak cocok.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan indeks n terkecil tempat rumus dugaan menyimpang dari definisi rekursi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa satu kontra-contoh sudah cukup untuk membatalkan klaim 'untuk semua n'.</li>
+    <li>Strategi pengujian berurutan: n = n_0, n_0 + 1, n_0 + 2, hingga n_0 + 4.</li>
+    <li>Perbandingan nilai langsung dari rekursi dengan nilai dari rumus dugaan.</li>
+    <li>Penggunaan selisih kedua nilai untuk mendiagnosis apa yang keliru (nilai awal atau koefisien).</li>
+    <li>Pemisahan antara rumus yang salah total dan rumus yang hanya perlu pergeseran indeks.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk klaim universal 'a_n = f(n) untuk semua n &gt;= n_0', nilai m &gt;= n_0 disebut kontra-contoh apabila nilai aktual a_m dari rekursi memenuhi a_m != f(m).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek kontra-contoh berurutan: hitung e_m = a_m - f(m) untuk m = n_0, n_0+1, ...; jika e_m != 0, klaim gugur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dugaan bahwa a_n = 2a_{n-1} + 1 (a_0 = 1) memiliki solusi f(n) = 2^n + n gugur di n = 2: aktual a_1 = 3, a_2 = 7, sedangkan f(2) = 4 + 2 = 6 != 7. Latihan: Tentukan nilai n terkecil yang menggugurkan dugaan a_n = n^2 + 1 untuk rekursi a_n = a_{n-1} + 2n - 1 dengan a_0 = 1. Kunci: Tidak ada kontra-contoh; basis n = 0 memberi 1 = 1 dan langkah induksi memberi k^2 + 1 + 2(k+1) - 1 = (k+1)^2 + 1, sehingga dugaan sah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pengujian keabsahan solusi rekursi diskrit; tidak membahas pengujian statistik hipotesis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Bab 9 ke Bab 10 (Memeriksa solusi dengan nilai awal). Sumber: Epp (2020), §5.7, hlm. 347-349.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan sebuah rumus salah tanpa menghitung ulang kedua ruas pada indeks yang persis sama.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Memeriksa solusi dengan nilai awal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui menguji beberapa nilai n; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa solusi dengan nilai awal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Berfokus pada protokol audit akhir terhadap rumus tertutup memakai nilai awal, suku tetangga, kasus batas domain, serta pergeseran indeks.</p>
 
   <details>
-  <summary><h3>A. Menguji beberapa nilai n</h3></summary>
-
+  <summary><h3>A. Audit tiga lapis: nilai awal, suku kedua, dan suku ketiga</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan protokol pemeriksaan cepat untuk memastikan hasil akhir bebas dari galat aritmetika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji beberapa nilai n secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menguji beberapa nilai n tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan audit tiga titik awal dan satu substitusi umum ke persamaan rekursi sebelum menyerahkan jawaban.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji beberapa nilai n dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Lapis 1: hitung f(n_0) dan cocokkan eksak dengan a_{n_0}.</li>
+    <li>Lapis 2: hitung a_{n_0+1} dari rekursi lalu bandingkan dengan f(n_0+1).</li>
+    <li>Lapis 3: hitung a_{n_0+2} dari rekursi lalu bandingkan dengan f(n_0+2).</li>
+    <li>Lapis 4: substitusi simbolik f(n) dan f(n-1) ke persamaan rekursi asli.</li>
+    <li>Jika keempat lapis cocok, solusi dijamin benar secara matematis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menguji beberapa nilai n dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menguji beberapa nilai n) diurai lebih dulu, sebab kekeliruan pada memeriksa solusi dengan nilai awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Audit kelengkapan solusi rekursi orde pertama mensyaratkan kesamaan nilai pada basis n_0 serta kesamaan aljabar G(f(n-1), n) = f(n) untuk semua n &gt; n_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguji beberapa nilai n bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menguji beberapa nilai n dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cek cepat: (1) f(n_0) == a_{n_0}; (2) f(n_0+1) == G(a_{n_0}, n_0+1); (3) f(n_0+2) == G(a_{n_0+1}, n_0+2); (4) f(n) - G(f(n-1), n) == 0 secara simbolik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa solusi dengan nilai awal diambil kasus yang memuat menguji beberapa nilai n, lalu menguji beberapa nilai n dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menguji beberapa nilai n dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menguji beberapa nilai n harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = 2a_{n-1} + 3, a_0 = 1, kandidat f(n) = 4*2^n - 3. Audit: f(0)=1 (=a_0), f(1)=5 (=2(1)+3), f(2)=13 (=2(5)+3), simbolik: 2(4*2^{n-1}-3)+3 = 4*2^n - 3 = f(n). Lolos semua. Latihan: Audit kandidat f(n) = 3^n + 2 untuk a_n = 3a_{n-1} - 4 dengan a_0 = 3. Kunci: f(0)=3, f(1)=5 (=3*3-4), f(2)=11 (=3*5-4), simbolik 3(3^{n-1}+2)-4 = 3^n+2. Valid.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa solusi dengan nilai awal. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dikhususkan bagi rekursi orde satu; untuk orde dua atau lebih pemeriksaan wajib menyertakan seluruh nilai awal (a_0, a_1, ...).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menguji beberapa nilai n meletakkan bekal bagi seluruh rangkaian memeriksa solusi dengan nilai awal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan memeriksa solusi dengan nilai awal dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menindaklanjuti verifikasi standar dari Bab 1.C dan Bab 9.A. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menguji beberapa nilai n, kekeliruan khas pembaca adalah tertukar antara menguji beberapa nilai n dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hanya memeriksa f(0) = a_0 sehingga kesalahan koefisien pangkat atau tanda suku beban tidak terdeteksi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Menangani ketidaksesuaian akibat indeks awal berbeda (0 vs 1)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan cara memperbaiki rumus yang sebenarnya sudah benar bentuknya tetapi meleset satu indeks karena beda konvensi n_0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengonversi solusi yang berbasis n_0 = 0 ke n_0 = 1 (dan sebaliknya) tanpa mengulang seluruh penurunan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengenali gejala: deretan nilai cocok tetapi tergeser satu kolom ke kiri atau kanan.</li>
+    <li>Aturan pergeseran: mengganti n menjadi n - 1 bila nilai awal pindah dari 0 ke 1.</li>
+    <li>Memeriksa kembali apakah suku beban g(n) ikut bergeser atau tetap.</li>
+    <li>Menyederhanakan eksponen r^{n-1} agar konsisten dengan nilai awal baru.</li>
+    <li>Penulisan eksplisit domain berlaku di samping jawaban akhir.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada memeriksa solusi dengan nilai awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konversi indeks memetakan solusi f(n) untuk domain n &gt;= 0 menjadi f*(n) = f(n - n_0) bagi relasi identik berindeks geser yang dimulai pada n_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika a_n = r*a_{n-1} + c memiliki a_0 = A dengan solusi f(n), maka untuk a_1 = A (bila suku beban konstan), solusinya adalah f(n - 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa solusi dengan nilai awal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Menara Hanoi T(n) = 2T(n-1) + 1 memiliki T(1) = 1 =&gt; T(n) = 2^n - 1. Jika diindeks ulang mulai n = 0 (M(0) = 1), maka M(n) = 2^{n+1} - 1. Latihan: Jika a_n = 3a_{n-1} + 2 dengan a_0 = 1 memberi a_n = 2*3^n - 1, tentukan rumus bila kondisi awalnya diganti menjadi a_1 = 1. Kunci: Geser n ke n - 1 memberi a_n = 2*3^{n-1} - 1 (cek: a_1 = 2 - 1 = 1, a_2 = 5 = 3(1)+2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa solusi dengan nilai awal. Ruang subbab sebelumnya ("Menguji beberapa nilai n") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aturan geser murni berlaku langsung saat suku beban g(n) konstan; bila g(n) bergantung n, tetap lakukan pergeseran lengkap Bab 4.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji beberapa nilai n" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berkaitan langsung dengan Bab 4.E dan meminimalkan salah tafsir di soal cerita Bab 14. Sumber: Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan geseran n -&gt; n - 1 pada relasi dengan suku beban bergantung n seperti +n tanpa menghitung ulang suku beban.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Menetapkan kembali parameter bebas saat nilai awal berubah</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan bentuk umum berparameter C untuk menghitung cepat dampak perubahan nilai awal tanpa mengulang penjumlahan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memisahkan bagian solusi yang bergantung pada a_0 dari bagian yang hanya bergantung pada suku beban g(n).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Struktur umum rekursi linear orde satu: a_n = C*r^n + a_n^{(p)}.</li>
+    <li>Bagian C*r^n mengendalikan perubahan nilai awal a_0.</li>
+    <li>Bagian khusus a_n^{(p)} tidak berubah selama g(n) tetap sama.</li>
+    <li>Menghitung C baru langsung dari a_{n_0} - a_{n_0}^{(p)} dibagi r^{n_0}.</li>
+    <li>Interpretasi stabilitas: bila |r| &lt; 1, pengaruh perubahan nilai awal meluruh menuju nol.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa solusi dengan nilai awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk a_n = r*a_{n-1} + g(n), perubahan nilai awal sebesar Delta a_0 = a'_0 - a_0 mengubah seluruh barisan tepat sebesar r^n * Delta a_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>a'_n = a_n + (a'_0 - a_0) * r^n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa solusi dengan nilai awal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2a_{n-1} + 1, saat a_0 = 0 solusinya a_n = 2^n - 1. Jika a_0 diubah menjadi 5, maka tanpa mengulang substitusi, a'_n = (2^n - 1) + 5*2^n = 6*2^n - 1. Latihan: Jika a_n = (1/2)a_{n-1} + 4 dengan a_0 = 2 memberi 8 - 6*(1/2)^n, tentukan solusi saat a_0 = 10. Kunci: a'_n = 8 - 6*(1/2)^n + 8*(1/2)^n = 8 + 2*(1/2)^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa solusi dengan nilai awal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada sensitivitas nilai awal rekursi orde satu; sistem orde tinggi dan kondisi awal simultan menjadi milik Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan memeriksa solusi dengan nilai awal dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sangat berguna pada kajian kasus pertumbuhan bakteri Bab 18 untuk membandingkan populasi awal berbeda. Sumber: Graham, Knuth, &amp; Patashnik (1994), Ch. 1; Epp (2020), §5.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira mengganti nilai awal dari 0 ke 5 hanya menambahkan +5 pada hasil akhir tanpa mengalikan 5 dengan faktor r^n.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Pemeriksaan kasus batas domain (r = 0, r = 1, dan n = 0)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketahanan rumus tertutup terhadap nilai parameter khusus yang dapat memicu pembagian nol atau bentuk tak tentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi parameter degeneratif (r = 1, r = 0, q = r) dan menyediakan cabang rumus terpisah yang terdefinisi baik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembagian nol (r - 1) saat r = 1 pada rumus deret geometri.</li>
+    <li>Bentuk 0^0 pada r^n saat r = 0 dan n = 0.</li>
+    <li>Kasus resonansi q = r pada suku beban eksponensial q^n.</li>
+    <li>Penulisan syarat parameter di samping setiap rumus berparameter.</li>
+    <li>Uji substitusi parameter tepat di titik batas.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada memeriksa solusi dengan nilai awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kasus degeneratif terjadi bila nilai parameter tertentu membuat rumus umum tidak terdefinisi (seperti penyebut nol) meskipun persamaan rekursinya sendiri tetap sah dan memiliki solusi tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk a_n = r*a_{n-1} + c: pisahkan r = 1 =&gt; a_n = a_0 + c*n; r = 0 =&gt; a_n = c (untuk n &gt;= 1) dan a_0 tetap; r != 0, 1 =&gt; a_n = r^n*a_0 + c*(r^n - 1)/(r - 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa solusi dengan nilai awal yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = r*a_{n-1} + 5, jika r = 1, rumus 5(r^n-1)/(r-1) menjadi 0/0. Cabang khusus memberi a_n = a_0 + 5n. Latihan: Tentukan cabang khusus solusi a_n = r*a_{n-1} + 2^n (a_0 = 1) saat r = 2. Kunci: a_n = (n + 1)*2^n (terverifikasi n=0: 1, n=1: 4, n=2: 12).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa solusi dengan nilai awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk parameter riil elementer; studi limit kontinu seperti aturan L'Hôpital tidak diperlukan bila cabang diskrit dituliskan langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung dengan kasus r = 1 di Bab 2.C dan resonansi di Bab 2.D. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2-2.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai r = 1 ke rumus pecahan (r^n - 1)/(r - 1) alih-alih berpindah ke cabang linear a_0 + c*n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
+  <summary><h3>E. Verifikasi silang dengan kalkulator atau skrip pendek</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan perhitungan berulang sederhana untuk mengecek 10 suku pertama secara bebas dari galat hitung manusia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan substitusi berulang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membandingkan keluaran iteratif rekursi terhadap evaluasi rumus tertutup untuk n = 0 sampai n = 10 sebagai kontrol akhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan substitusi berulang dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Peran komputasi numerik sebagai pemeriksa galat aljabar, bukan pengganti bukti.</li>
+    <li>Menulis loop pendek yang membandingkan a_n (iteratif) dan f(n) (eksplisit).</li>
+    <li>Kewaspadaan terhadap galat pembulatan titik mengambang (floating point) pada pecahan.</li>
+    <li>Penggunaan pecahan eksak atau bilangan bulat bila r rasional.</li>
+    <li>Catatan singkat saat memeriksa kasus n besar seperti n = 20.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan substitusi berulang, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — latihan substitusi berulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa solusi dengan nilai awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Verifikasi komputasional adalah pengujian kesamaan |a_n - f(n)| = 0 (aritmetika eksak) atau di bawah toleransi pembulatan untuk sejumlah indeks uji n_0 &lt;= n &lt;= N.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan substitusi berulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan substitusi berulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur cek: inisialisasi a = a_0; untuk n = n_0+1..N perbarui a = G(a, n) dan periksa apakah a == f(n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa solusi dengan nilai awal yang memuat latihan substitusi berulang: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada latihan substitusi berulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan substitusi berulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan substitusi berulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = 2a_{n-1} + n, a_0 = 1 dan kandidat f(n) = 3*2^n - n - 2: n=0: 1 vs 1; n=1: 3 vs 3; n=2: 8 vs 8; n=3: 19 vs 19; n=4: 42 vs 42. Seluruhnya cocok. Latihan: Periksa n = 0..4 secara manual untuk a_n = 3a_{n-1} + 1, a_0 = 0 dan kandidat f(n) = (3^n - 1)/2. Kunci: n=0: 0; n=1: 1; n=2: 4; n=3: 13; n=4: 40; keduanya cocok tepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa solusi dengan nilai awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Verifikasi numerik melengkapi pembuktian; tidak boleh dipakai sendirian untuk menyatakan solusi berlaku untuk seluruh n tak hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian memeriksa solusi dengan nilai awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa indeks — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa indeks dalam memeriksa solusi dengan nilai awal</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa indeks dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa indeks) diurai lebih dulu, sebab kekeliruan pada memeriksa solusi dengan nilai awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa indeks bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa indeks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa solusi dengan nilai awal diambil kasus yang memuat memeriksa indeks, lalu memeriksa indeks dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa indeks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa solusi dengan nilai awal. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa solusi dengan nilai awal untuk dipakai pada bab berikutnya, "Kesalahan umum substitusi". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan memeriksa solusi dengan nilai awal dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup siklus penyelesaian dan pemeriksaan sebelum masuk ke diagnosis kesalahan umum di Bab 11. Sumber: Epp (2020), §5.7; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai hasil floating-point seperti 0.9999999999999999 sebagai bukti bahwa rumus eksak salah tanpa memeriksa pembulatan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan umum substitusi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui salah indeks; Lupa kondisi awal; Salah menjumlah suku; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum substitusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Katalog diagnosis kesalahan yang paling sering terjadi saat menyelesaikan rekursi lewat substitusi dan penjumlahan beserta cara memperbaikinya.</p>
 
   <details>
-  <summary><h3>A. Salah indeks</h3></summary>
-
+  <summary><h3>A. Salah kurung saat mendistribusikan koefisien pengali</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti kelalaian memberi tanda kurung ketika mengganti a_{n-1} dengan ekspresi majemuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah indeks secara tepat dalam rangkaian kesalahan umum substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mendeteksi dan memperbaiki galat distribusi koefisien r*(r*a_{n-2} + c) + c yang sering berubah keliru menjadi r^2*a_{n-2} + c + c.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah indeks dalam kesalahan umum substitusi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kewajiban membungkus ekspresi pengganti a_{n-1} dengan tanda kurung.</li>
+    <li>Distribusi penuh r ke seluruh suku di dalam kurung.</li>
+    <li>Gejala khas: koefisien suku c tidak membentuk deret pangkat r^j.</li>
+    <li>Dampak besarnya: jawaban akhir menjadi linear padahal seharusnya eksponensial.</li>
+    <li>Uji deteksi cepat memakai substitusi pada k = 2.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah indeks, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (salah indeks) diurai lebih dulu, sebab kekeliruan pada kesalahan umum substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Galat distribusi terjadi saat pengali luar r hanya dikalikan pada suku rekursif r*a_{n-2} dan tidak dikalikan pada suku tambahan c.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Benar: r*(r*a_{n-2} + c) + c = r^2*a_{n-2} + r*c + c. Salah: r^2*a_{n-2} + c + c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum substitusi yang memuat salah indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada salah indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 3a_{n-1} + 2, bentuk salah memberi 9a_{n-2} + 4, sehingga untuk a_0 = 1 menghasilkan a_2 = 13. Bentuk benar adalah 3(3a_{n-2}+2)+2 = 9a_{n-2} + 8, menghasilkan a_2 = 17. Latihan: Temukan galat pada ekspansi T(n) = 2T(n/2) + n =&gt; 2(2T(n/4) + n/2) + n = 4T(n/4) + n/2 + n. Kunci: 2*(n/2) = n (bukan n/2), sehingga baris benar adalah 4T(n/4) + 2n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum substitusi. Ruang subbab berikutnya ("Lupa kondisi awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada kesalahan aljabar saat substitusi; masalah desain model di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah indeks meletakkan bekal bagi seluruh rangkaian kesalahan umum substitusi. Ke depan, hasilnya diteruskan ke "Lupa kondisi awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berkaitan langsung dengan Bab 2.A dan Bab 7.A. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah indeks ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Terburu-buru menghilangkan tanda kurung ketika mengerjakan langkah substitusi lebih dari dua tingkat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Lupa kondisi awal</h3></summary>
-
+  <summary><h3>B. Menyederhanakan bilangan terlalu dini sehingga pola tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa menggabungkan hasil kali/tambah menjadi satu angka menghancurkan keterbacaan pola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa kondisi awal secara tepat dalam rangkaian kesalahan umum substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa kondisi awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca terbiasa mempertahankan bentuk terfaktor (pangkat, perkalian, jumlah) selama proses substitusi sampai pola eksplisit jelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa kondisi awal dalam kesalahan umum substitusi</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bandingkan '3^2*a_{n-2} + 2*(3 + 1)' versus '9a_{n-2} + 8'.</li>
+    <li>Penggunaan tanda kali eksplisit untuk membedakan koefisien dari indeks.</li>
+    <li>Penyatuan suku baru dilakukan sesudah tiga sampai empat lapis selesai.</li>
+    <li>Penghematan waktu saat berhadapan dengan suku beban non-konstan.</li>
+    <li>Kemudahan melacak asal setiap konstanta ketika terjadi salah hitung.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa kondisi awal sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — lupa kondisi awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum substitusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penyederhanaan prematur adalah reduksi aritmetika yang melebur struktur pangkat, faktorial, atau penjumlahan menjadi bilangan tunggal sebelum ekspresi umum langkah ke-k teridentifikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa kondisi awal diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa kondisi awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan simpan struktur: biarkan suku sebagai sum r^j * g(n - j) atau prod c_i hingga langkah ke-k selesai ditulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa kondisi awal dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada lupa kondisi awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa kondisi awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa kondisi awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2a_{n-1} + n, menulis 2(2a_{n-2}+(n-1))+n = 4a_{n-2} + 3n - 2 menyembunyikan pola. Menulis 2^2 a_{n-2} + 2(n-1) + n langsung memperlihatkan jumlah sum_{j=0}^{k-1} 2^j(n-j). Latihan: Tulis tiga langkah substitusi mundur untuk a_n = 2a_{n-1} + 3 tanpa melebur angka 3*(2+1). Kunci: a_n = 2^3 a_{n-3} + 3*(2^2 + 2^1 + 2^0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum substitusi. Ruang subbab sebelumnya ("Salah indeks") dan subbab berikutnya ("Salah menjumlah suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aturan ini mengatur proses kerja substitusi; pada baris jawaban akhir ekspresi tetap harus disederhanakan penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah indeks" sebagai bekal masuk; tanpa bekal itu, lupa kondisi awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menjumlah suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa kondisi awal sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah menjumlah suku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menjumlah suku secara tepat dalam rangkaian kesalahan umum substitusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah menjumlah suku — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menjumlah suku dalam kesalahan umum substitusi</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menjumlah suku dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — salah menjumlah suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum substitusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menjumlah suku bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menjumlah suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum substitusi diambil kasus yang memuat salah menjumlah suku, lalu salah menjumlah suku dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menjumlah suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menjumlah suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum substitusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa kondisi awal") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa kondisi awal" sebagai bekal masuk; tanpa bekal itu, salah menjumlah suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum substitusi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sejalan dengan tabel dua kolom Bab 8.C. Sumber: Epp (2020), §5.7, hlm. 340-342.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada salah menjumlah suku, kekeliruan khas pembaca adalah tertukar antara salah menjumlah suku dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung menjumlahkan 2(n-1) + n menjadi 3n - 2 pada langkah kedua sehingga pola umum gagal ditemukan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Tertukar batas indeks n_0 = 0 dan n_0 = 1</h3></summary>
+  <p><strong>Catatan:</strong> Membedah galat off-by-one akibat menganggap semua barisan dimulai pada indeks nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memperbaiki kesalahan jumlah langkah k dan batas bawah sigma ketika kondisi awal diberikan pada n_0 = 1 atau n_0 = 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum substitusi</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mencocokkan persamaan berhenti n - k = n_0 terlebih dahulu.</li>
+    <li>Jumlah suku selalu n - n_0, bukan selalu n.</li>
+    <li>Pengujian langsung dengan memasang n = n_0 harus mengembalikan a_{n_0}.</li>
+    <li>Kesalahan umum pada deret geometri saat indeks awal digeser.</li>
+    <li>Kejelasan menuliskan domain berlaku di samping hasil akhir.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum substitusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Galat basis indeks terjadi saat rumus yang diturunkan dengan asumsi nilai awal a_0 dipakai langsung pada masalah yang menetapkan nilai awal a_1 atau a_2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Perbaikan: gunakan k = n - n_0 dan substitusi a_{n_0} pada baris akhir; cek saat n = n_0 nilai r^{n-n_0} = r^0 = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + 3 dengan a_1 = 4, memakai rumus salah a_1 + 3n memberi a_1 = 7 (!= 4). Rumus benar a_1 + 3(n - 1) = 3n + 1 memberi a_1 = 4. Latihan: Koreksi solusi salah a_n = 2^n*a_1 + (2^n - 1) untuk a_n = 2a_{n-1} + 1, a_1 = 2. Kunci: Seharusnya k = n - 1: a_n = 2^{n-1}*2 + (2^{n-1} - 1) = 3*2^{n-1} - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum substitusi. Ruang subbab sebelumnya ("Salah menjumlah suku") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mencakup kesalahan indeks awal tunggal; penggabungan banyak kondisi awal ada pada Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menjumlah suku" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <p>Menegaskan kembali protokol Bab 4.A dan Bab 10.B. Sumber: Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum substitusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis a_0 = 0 secara diam-diam saat soal hanya mendefinisikan barisan mulai n = 1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Salah menerapkan rumus deret geometri pada suku beban</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kekeliruan memakai rumus deret geometri konstan untuk suku beban yang bergantung n atau saat r = 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian kesalahan umum substitusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa indeks — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengenali syarat berlakunya rumus (r^k - 1)/(r - 1) dan menggantinya dengan metode tepat ketika syarat dilanggar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam kesalahan umum substitusi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus c*(r^k - 1)/(r - 1) hanya sah bila r != 1 dan c konstan terhadap j.</li>
+    <li>Tidak sah dipakai pada sum r^j * (n - j) karena faktor (n - j) berubah.</li>
+    <li>Tidak sah dipakai saat r = 1 (menghasilkan pembagian nol).</li>
+    <li>Kewajiban memeriksa tanda pembilang dan penyebut konsisten.</li>
+    <li>Alternatif: gunakan deret aritmetika-geometri atau faktor penjumlah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa indeks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum substitusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penyalahgunaan rumus deret geometri terjadi bila penjumlahan dengan suku non-geometri diperlakukan seolah-olah koefisien pengalinya tetap konstan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cek rasio u_{j+1}/u_j: hanya boleh menggunakan rumus deret geometri apabila rasio tersebut konstan terhadap indeks jumlah j.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum substitusi yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada sum_{j=0}^{k-1} 2^j * (n - j), rasio suku berurutan bukan 2 karena faktor (n - j) ikut berubah. Solusi benar memerlukan pemisahan n*sum 2^j - sum j*2^j. Latihan: Mengapa sum_{j=0}^{n-1} 3^j * 2^{n-j} tetap merupakan deret geometri? Kunci: Karena dapat ditulis 2^n * sum_{j=0}^{n-1} (3/2)^j dengan rasio konstan 3/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum substitusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk kesalahan penerapan deret hingga; uji konvergensi deret tak hingga berada di Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum substitusi untuk dipakai pada bab berikutnya, "Latihan substitusi". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berkaitan langsung dengan Bab 2.C, Bab 2.D, dan Bab 5.C. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik keluar (n - j) dari tanda sigma seolah-olah ia konstanta bebas terhadap j.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Menganggap substitusi berpola otomatis sah tanpa bukti</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kesalahan logika klasik melompat dari 'terlihat jelas polanya' langsung ke kesimpulan tanpa induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit draf penyelesaian sendiri untuk menemukan lompatan logika ('dan seterusnya') lalu menutupnya dengan bukti induksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola tiga langkah hanya menghasilkan dugaan (konjektur).</li>
+    <li>Mengapa penulisan 'dst.' rawan menyembunyikan pengecualian di suku besar.</li>
+    <li>Kewajiban menulis minimal kerangka induksi 4 baris setelah substitusi.</li>
+    <li>Peran uji basis n_0 dan uji simbolik pada n = k + 1.</li>
+    <li>Peningkatan kualitas argumen pada laporan dan ujian.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lompatan deduktif adalah penarikan kesimpulan universal atas semua n &gt;= n_0 hanya berdasarkan sejumlah berhingga ekspansi atau contoh numerik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tutup setiap substitusi dengan: Basis (cek n_0) -&gt; Asumsi P(k) -&gt; Buktikan P(k+1) memakai rekursi -&gt; Simpulkan berlaku untuk semua n &gt;= n_0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah menemukan dugaan a_n = 2^n - 1 untuk a_n = 2a_{n-1} + 1 (a_0 = 0), bukti resmi menutup dengan: a_0 = 0 = 2^0 - 1, dan jika a_k = 2^k - 1 maka a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1. Latihan: Perbaiki draf 'a_1=2, a_2=4, a_3=8, dst., jadi a_n = 2^n' untuk a_n = 2a_{n-1}, a_1 = 2. Kunci: Tambahkan basis a_1 = 2^1 = 2 dan langkah induksi a_{k+1} = 2*a_k = 2*2^k = 2^{k+1}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menegaskan standar pembuktian buku ini tanpa mengulas sistem aksiomatika logika formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 dan menjadi standar disiplin selama mengerjakan Bab 12 dan Bab 13. Sumber: Epp (2020), §5.7; Lehman, Leighton, &amp; Meyer (2015), Ch. 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti tepat setelah menuliskan tanda sigma tertutup tanpa memverifikasi ulang hasil akhirnya ke persamaan asli.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Latihan substitusi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui soal tambah tetap; Soal kali tetap; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan substitusi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal tambah tetap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tambah tetap secara tepat dalam rangkaian latihan substitusi. Pada akhir subbab, pembaca sanggup membedakan soal tambah tetap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan substitusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tambah tetap dalam latihan substitusi</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tambah tetap dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (soal tambah tetap) diurai lebih dulu, sebab kekeliruan pada latihan substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tambah tetap bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tambah tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan substitusi diambil kasus yang memuat soal tambah tetap, lalu soal tambah tetap dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tambah tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tambah tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan substitusi. Ruang subbab berikutnya ("Soal kali tetap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tambah tetap meletakkan bekal bagi seluruh rangkaian latihan substitusi. Ke depan, hasilnya diteruskan ke "Soal kali tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan substitusi dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Kumpulan latihan bertahap untuk mengasah ketangkasan substitusi mundur, maju, loncatan indeks, koefisien berubah, dan pembagian dua lengkap dengan kunci verifikasi.</p>
 
   <details>
-  <summary><h3>B. Soal kali tetap</h3></summary>
-
+  <summary><h3>A. Latihan tingkat dasar: koefisien tetap dan beban konstan</h3></summary>
+  <p><strong>Catatan:</strong> Latihan penguatan mekanisme substitusi mundur dan maju untuk bentuk a_n = r*a_{n-1} + c.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kali tetap secara tepat dalam rangkaian latihan substitusi. Pada akhir subbab, pembaca sanggup membedakan soal kali tetap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan substitusi.</p>
-
+  <p>Pembaca mampu menyelesaikan enam soal rekursi linear orde satu berkoefisien tetap dengan tepat tanpa kesalahan tanda maupun indeks.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kali tetap dalam latihan substitusi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Variasi nilai r positif bulat, negatif, dan pecahan.</li>
+    <li>Variasi nilai awal pada n_0 = 0 dan n_0 = 1.</li>
+    <li>Kasus khusus r = 1 sebagai pembanding linear.</li>
+    <li>Wajib mencantumkan uji tiga nilai awal.</li>
+    <li>Wajib menulis kerangka induksi singkat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kali tetap, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — soal kali tetap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan substitusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelompok soal tipe A mencakup relasi a_n = r*a_{n-1} + c dengan r in R dan c in R tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kali tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kali tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rumus kontrol: jika a_0 diketahui dan r != 1, hasil akhir harus berbentuk A*r^n + B dengan B = c/(1 - r) dan A = a_0 - B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan substitusi yang memuat soal kali tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada soal kali tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kali tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kali tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Selesaikan a_n = 4a_{n-1} - 3 dengan a_0 = 2. Substitusi memberi a_n = 4^n*2 - 3*(4^n - 1)/3 = 4^n + 1. Latihan: (1) a_n = 2a_{n-1} - 1, a_0 = 3; (2) a_n = (1/3)a_{n-1} + 2, a_0 = 0; (3) a_n = -a_{n-1} + 4, a_0 = 1. Kunci: (1) 2*2^n + 1 = 2^{n+1} + 1; (2) 3 - 3*(1/3)^n = 3 - 3^{1-n}; (3) 2 - (-1)^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan substitusi. Ruang subbab sebelumnya ("Soal tambah tetap") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada orde satu koefisien tetap dengan suku beban konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tambah tetap" sebagai bekal masuk; tanpa bekal itu, soal kali tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan substitusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan substitusi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan substitusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan substitusi. Ruang subbab sebelumnya ("Soal kali tetap") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kali tetap" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan substitusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan substitusi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan substitusi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan substitusi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung dari Bab 2.A-2.C dan Bab 4.A. Sumber: Epp (2020), §5.7 (Latihan); Rosen (2019), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah tanda saat c negatif (misal -3) sehingga menghasilkan 4^n - 1 alih-alih 4^n + 1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>B. Latihan tingkat menengah: suku beban bergantung n</h3></summary>
+  <p><strong>Catatan:</strong> Soal substitusi mundur untuk g(n) linear, eksponensial, dan kasus resonansi q = r.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian latihan substitusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat bentuk tertutup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengekspresikan penjumlahan sigma yang muncul dari substitusi dan menyederhanakannya menjadi bentuk tertutup bersih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam latihan substitusi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Soal berbentuk a_n = r*a_{n-1} + d*n.</li>
+    <li>Soal berbentuk a_n = r*a_{n-1} + q^n dengan q != r.</li>
+    <li>Soal resonansi a_n = r*a_{n-1} + r^n.</li>
+    <li>Uji substitusi nilai awal n = 0, 1, 2, 3.</li>
+    <li>Pemeriksaan konsistensi dengan metode faktor penjumlah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat bentuk tertutup sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (mencatat bentuk tertutup) diurai lebih dulu, sebab kekeliruan pada latihan substitusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelompok soal tipe B mencakup relasi linear orde satu berkoefisien tetap dengan g(n) bukan konstanta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat bentuk tertutup diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat bentuk tertutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>a_n = r^n * a_0 + sum_{j=0}^{n-1} r^j * g(n - j).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat bentuk tertutup dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada mencatat bentuk tertutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat bentuk tertutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat bentuk tertutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Selesaikan a_n = 2a_{n-1} + n dengan a_0 = 0. Normalisasi atau substitusi memberi a_n = 2^{n+1} - n - 2. Uji: n=0: 0, n=1: 1, n=2: 4, n=3: 11; manual: 0, 1, 4, 11. Latihan: (1) a_n = 3a_{n-1} + 2^n, a_0 = 1; (2) a_n = 3a_{n-1} + 3^n, a_0 = 2. Kunci: (1) 3^{n+1} - 2^{n+1}; (2) (n + 2)*3^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan substitusi. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada orde satu; kasus suku beban kompleks orde dua diselesaikan dengan metode Buku 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan substitusi untuk dipakai pada bab berikutnya, "Latihan penjumlahan". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat bentuk tertutup sebagai bahan mentahnya.</p>
+  <p>Penerapan gabungan Bab 2.D dan Bab 5.D. Sumber: Rosen (2019), §8.1; Graham, Knuth, &amp; Patashnik (1994), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan rumus resonansi q = r dengan bentuk pecahan q != r.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Latihan koefisien berubah dan substitusi variabel</h3></summary>
+  <p><strong>Catatan:</strong> Kumpulan soal yang melibatkan faktorial, pecahan berantai, serta transformasi logaritma atau kebalikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali transformasi paling ringkas (faktor penjumlah atau substitusi variabel) untuk soal nonlinear dan koefisien berubah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Soal berbentuk a_n = c_n*a_{n-1} yang membentuk faktorial atau pembatalan pecahan.</li>
+    <li>Soal perpangkatan a_n = a_{n-1}^p yang diselesaikan dengan logaritma.</li>
+    <li>Soal pecahan a_n = a_{n-1}/(1 + d*a_{n-1}) yang diselesaikan dengan b_n = 1/a_n.</li>
+    <li>Kewajiban membalikkan variabel ke a_n.</li>
+    <li>Validasi bahwa penyebut tidak bernilai nol.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelompok soal tipe C menguji pemilihan transformasi linearisasi atau faktor penjumlah s_n.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek bentuk -&gt; pilih b_n = phi(a_n) atau s_n = 1/prod c_k -&gt; selesaikan -&gt; kembalikan ke a_n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a_n = 2n*a_{n-1} dengan a_0 = 1, substitusi memberi a_n = 2^n * n!. Latihan: (1) a_n = a_{n-1}/(1 + 2a_{n-1}), a_0 = 1; (2) a_n = a_{n-1}^3, a_0 = 2. Kunci: (1) b_n = 1/a_n = b_{n-1} + 2, b_0 = 1 =&gt; b_n = 2n + 1 =&gt; a_n = 1/(2n + 1); (2) log_2 a_n = 3*log_2 a_{n-1} =&gt; a_n = 2^{3^n}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memuat transformasi variabel satu langkah standar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung dari Bab 2.E dan Bab 2.F. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menerapkan invers variabel sehingga jawaban berhenti di b_n.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan rekursi loncatan dan sistem kopel</h3></summary>
+  <p><strong>Catatan:</strong> Soal berindeks loncatan d = 2 dan sistem dua persamaan simetris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah relasi berloncatan menjadi kelas residu paritas dan menyatukan/mengurangkan sistem kopel 2x2.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan genap-ganjil untuk a_n = r*a_{n-2} + c.</li>
+    <li>Penyatuan solusi sebagai fungsi bercabang (piecewise).</li>
+    <li>Pembentukan S_n = a_n + b_n dan D_n = a_n - b_n pada sistem simetris.</li>
+    <li>Pemulihan a_n = (S_n + D_n)/2 dan b_n = (S_n - D_n)/2.</li>
+    <li>Uji dua nilai awal berurutan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelompok soal tipe D mencakup rekursi loncatan satu suku pendahulu dan sistem rekursi 2x2 simetris.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sub-barisan genap memakai a_0, ganjil memakai a_1; sistem simetris diuraikan lewat jumlah dan selisih.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a_n = a_{n-2} + 5, a_0 = 2, a_1 = 3: a_{2m} = 2 + 5m dan a_{2m+1} = 3 + 5m. Latihan: (1) a_n = 3a_{n-2}, a_0 = 1, a_1 = 2; (2) a_n = 2a_{n-1} + 3b_{n-1}, b_n = 3a_{n-1} + 2b_{n-1} dengan a_0 = 1, b_0 = 1. Kunci: (1) a_{2m} = 3^m, a_{2m+1} = 2*3^m; (2) S_n = 2*5^n, D_n = 0 =&gt; a_n = b_n = 5^n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada loncatan satu suku dan sistem 2x2 simetris.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung dari Bab 3.C dan Bab 3.E. Sumber: Epp (2020), §5.7; Lehman, Leighton, &amp; Meyer (2015), Ch. 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan a_0 dan a_1 ke dalam satu rumus tunggal tanpa memeriksa paritas indeks.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan rekursi pembagian dua dan induksi batas atas</h3></summary>
+  <p><strong>Catatan:</strong> Soal gabungan pembagian indeks n = 2^k dan pembuktian ketaksamaan induktif dengan konstanta c.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan solusi eksak untuk n = 2^k sekaligus membuktikan batas atas induktif untuk n sembarang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi indeks S(k) = T(2^k) pada tiga variasi biaya f(n).</li>
+    <li>Verifikasi visual menggunakan pohon rekursi tiga lapis.</li>
+    <li>Pembuktian batas atas T(n) &lt;= c*n*log_2 n atau T(n) &lt;= c*n - d.</li>
+    <li>Penetapan nilai numerik eksplisit untuk c dan n_0.</li>
+    <li>Pemeriksaan kasus n bukan pangkat dua dengan floor/ceil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelompok soal tipe E melatih keterampilan analisis algoritma bagi-dan-taklukkan menggunakan substitusi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Eksak (n = 2^k): T(n) = c_0*n^{log_2 a} + sum_{j=0}^{k-1} a^j*f(n/2^j). Ketaksamaan: pilih (c, n_0) agar basis dan induksi serempak sah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk T(n) = 2T(n/2) + 4n, T(1) = 1, n = 2^k diperoleh T(n) = n*(4*log_2 n + 1). Latihan: (1) T(n) = T(n/2) + n, T(1) = 2 (n=2^k); (2) T(n) = 4T(n/2) + n, T(1) = 1 (n=2^k). Kunci: (1) 2n (cek n=1: 2, n=2: 4, n=4: 8); (2) 2n^2 - n (cek n=1: 1, n=2: 6, n=4: 28).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk pembagian b = 2; variasi pembagian tiga atau b umum mengikuti pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung dari Bab 7 dan Bab 9.B-9.C. Sumber: Cormen et al. (2022), §4.3-4.4; Rosen (2019), §8.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan c = 0 atau lupa memeriksa kasus basis n = 2 saat muncul faktor log_2 n.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan penjumlahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui soal deret; Soal teleskop; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan penjumlahan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal deret</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal deret secara tepat dalam rangkaian latihan penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal deret — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal deret dalam latihan penjumlahan</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal deret, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (soal deret) diurai lebih dulu, sebab kekeliruan pada latihan penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal deret.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal deret, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan penjumlahan yang memuat soal deret: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada soal deret baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal deret diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal deret, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal teleskop") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal deret meletakkan bekal bagi seluruh rangkaian latihan penjumlahan. Ke depan, hasilnya diteruskan ke "Soal teleskop", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Kumpulan latihan bertahap untuk mengasah penyelesaian rekursi lewat metode penjumlahan polinomial, eksponensial, faktor penjumlah, dan teleskop.</p>
 
   <details>
-  <summary><h3>B. Soal teleskop</h3></summary>
-
+  <summary><h3>A. Latihan penjumlahan polinomial dan kombinasi linear</h3></summary>
+  <p><strong>Catatan:</strong> Soal rekursi selisih dengan suku beban berbentuk kombinasi k, k^2, dan k^3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal teleskop secara tepat dalam rangkaian latihan penjumlahan. Pada akhir subbab, pembaca sanggup membedakan soal teleskop dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan penjumlahan.</p>
-
+  <p>Pembaca mampu menerapkan identitas S_0, S_1, S_2, dan S_3 serta menyederhanakan bentuk akhir tanpa galat penyebut.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal teleskop dalam latihan penjumlahan</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Soal a_n = a_{n-1} + p(n) dengan nilai awal a_0 dan a_1.</li>
+    <li>Pemecahan linear suku demi suku.</li>
+    <li>Faktorisasi hasil akhir menjadi bentuk perkalian ringkas.</li>
+    <li>Uji konsistensi pada n = 0, 1, 2, 3.</li>
+    <li>Penggunaan derajat polinomial sebagai cek cepat (deg(a_n) = deg(g) + 1).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal teleskop sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — soal teleskop — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Latihan tipe ini menguji keterampilan menggunakan S_0(n)=n, S_1(n)=n(n+1)/2, S_2(n)=n(n+1)(2n+1)/6, dan S_3(n)=[n(n+1)/2]^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal teleskop diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal teleskop pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>a_n = a_0 + sum_{k=1}^{n} (c_0 + c_1*k + c_2*k^2 + c_3*k^3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal teleskop dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada soal teleskop, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal teleskop yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal teleskop dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + 3n^2 - n + 2, a_0 = 1: a_n = 1 + n(n+1)(2n+1)/2 - n(n+1)/2 + 2n = 1 + n^2(n+1) + 2n = n^3 + n^2 + 2n + 1. Latihan: (1) a_n = a_{n-1} + 4n - 2, a_0 = 3; (2) a_n = a_{n-1} + 6n^2, a_0 = 0. Kunci: (1) 2n^2 + 3; (2) n(n+1)(2n+1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan penjumlahan. Ruang subbab sebelumnya ("Soal deret") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk suku beban polinomial berderajat paling tinggi 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal deret" sebagai bekal masuk; tanpa bekal itu, soal teleskop kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal teleskop sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung dari Bab 5.A dan Bab 5.B. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.5; Rosen (2019), §2.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal teleskop rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan penjumlahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah mengalikan koefisien 3 dengan penyebut 6 pada S_2 sehingga menghasilkan n(n+1)(2n+1)/3 bukan /2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>B. Latihan penjumlahan suku beban eksponensial dan campuran</h3></summary>
+  <p><strong>Catatan:</strong> Soal gabungan penjumlahan geometri tergeser dan polinomial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan penjumlahan. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan penjumlahan.</p>
-
+  <p>Pembaca mampu memisahkan suku eksponensial dari polinomial serta memakai batas penjumlahan yang benar (k = 1..n).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan penjumlahan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Soal berbentuk a_n = a_{n-1} + A*c^n + B*n.</li>
+    <li>Soal dengan eksponen tergeser seperti 2^{n-1} atau 3^{n-2}.</li>
+    <li>Evaluasi tepat jumlah dimulai dari k = 1.</li>
+    <li>Penyederhanaan suku konstanta akhir.</li>
+    <li>Pengecekan nilai n = 0 dan n = 1.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Latihan ini melatih pemisahan linier antara penjumlahan geometri hingga dan penjumlahan polinomial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>sum_{k=1}^{n} c^k = c*(c^n - 1)/(c - 1) untuk c != 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan penjumlahan diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + 2^n + 2n, a_0 = 1: a_n = 1 + 2*(2^n - 1) + n(n+1) = 2^{n+1} + n^2 + n - 1. Latihan: (1) a_n = a_{n-1} + 4^{n-1} - 1, a_0 = 2; (2) a_n = a_{n-1} + 3^n + 1, a_0 = 0. Kunci: (1) 2 + (4^n - 1)/3 - n; (2) 3*(3^n - 1)/2 + n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan penjumlahan. Ruang subbab sebelumnya ("Soal teleskop") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi selisih orde satu dengan koefisien tetap 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal teleskop" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan penjumlahan dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan penjumlahan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan penjumlahan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan penjumlahan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung dari Bab 5.C. Sumber: Rosen (2019), §2.4 &amp; §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggabungkan 2^n dan 2n menjadi satu rumus deret geometri yang tidak valid.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
+  <summary><h3>C. Latihan normalisasi pembagi pangkat dan faktor penjumlah</h3></summary>
+  <p><strong>Catatan:</strong> Soal rekursi a_n = r*a_{n-1} + g(n) dan a_n = c_n*a_{n-1} + g(n) yang diselesaikan lewat reduksi ke bentuk selisih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian latihan penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan substitusi berulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung faktor penjumlah s_n, mengalikan persamaan, menjumlahkan, lalu memulihkan a_n dengan tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan substitusi berulang dalam latihan penjumlahan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembagian r^n untuk r konstan dan g(n) berbentuk n*r^n atau r^n.</li>
+    <li>Penyusunan s_n untuk koefisien rasional seperti n/(n+1) atau (n+2)/n.</li>
+    <li>Penyusunan s_n = 1/n! untuk koefisien c_n = n.</li>
+    <li>Kewajiban membagi kembali hasil jumlah dengan s_n.</li>
+    <li>Pengujian nilai awal n_0 = 0 dan tiga suku berikutnya.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan substitusi berulang, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (latihan substitusi berulang) diurai lebih dulu, sebab kekeliruan pada latihan penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Faktor penjumlah s_n memenuhi s_n*c_n = s_{n-1} sehingga ruas kiri berubah menjadi selisih murni s_n*a_n - s_{n-1}*a_{n-1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan substitusi berulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan substitusi berulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>a_n = (1/s_n) * (s_0*a_0 + sum_{k=1}^{n} s_k*g(k)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan penjumlahan yang memuat latihan substitusi berulang: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada latihan substitusi berulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan substitusi berulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan substitusi berulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = 2a_{n-1} + 2^n, a_0 = 3, bagi 2^n: a_n/2^n = a_{n-1}/2^{n-1} + 1 =&gt; a_n/2^n = n + 3 =&gt; a_n = (n + 3)*2^n. Latihan: (1) a_n = 5a_{n-1} + 5^n, a_0 = 1; (2) a_n = (n/(n+1))*a_{n-1} + 2/(n+1), a_0 = 0. Kunci: (1) (n + 1)*5^n; (2) (n+1)a_n = 2n =&gt; a_n = 2n/(n + 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi orde satu berkoefisien tak nol pada domain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung dari Bab 5.D dan Bab 5.E. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada rumus s_n*a_n dan lupa mengalikan balik dengan 1/s_n untuk mendapatkan a_n.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Latihan teleskop pecahan parsial dan rasionalisasi akar</h3></summary>
+  <p><strong>Catatan:</strong> Kumpulan soal pembatalan berantai jarak satu maupun dua langkah serta bentuk akar sekawan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian latihan penjumlahan. Pada akhir subbab, pembaca sanggup membedakan memeriksa indeks dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan penjumlahan.</p>
-
+  <p>Pembaca mampu memecah pecahan parsial dan merasionalisasi bentuk akar hingga suku tengah saling menghapus dengan bersih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam latihan penjumlahan</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pecahan parsial jarak satu: 1/((k+1)(k+2)) dan 1/((2k-1)(2k+1)).</li>
+    <li>Pecahan parsial jarak dua: 1/(k(k+2)).</li>
+    <li>Rasionalisasi sekawan: 1/(sqrt(k+1) + sqrt(k)).</li>
+    <li>Pemeriksaan sisa suku ujung awal dan akhir.</li>
+    <li>Verifikasi numerik pada n = 1, 2, 3.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa indeks dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa indeks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Latihan ini melatih manipulasi aljabar untuk menuliskan g(k) sebagai selisih h(k) - h(k-1) atau h(k) - h(k+d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa indeks bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa indeks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Teleskop jarak satu menyisakan 1 suku awal dan 1 suku akhir; jarak dua menyisakan 2 suku awal dan 2 suku akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan penjumlahan diambil kasus yang memuat memeriksa indeks, lalu memeriksa indeks dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa indeks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = a_{n-1} + 1/(n(n+1)), a_0 = 1: a_n = 1 + (1 - 1/(n+1)) = (2n+1)/(n+1). Latihan: (1) a_n = a_{n-1} + 1/((3n-2)(3n+1)), a_0 = 0; (2) a_n = a_{n-1} + 1/(sqrt(n+2) + sqrt(n+1)), a_0 = 0. Kunci: (1) (1/3)*(1 - 1/(3n+1)) = n/(3n+1); (2) sqrt(n+2) - sqrt(2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan penjumlahan. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk jumlah hingga; tidak membahas uji kekonvergenan deret tak hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan penjumlahan untuk dipakai pada bab berikutnya, "Soal cerita biaya bertingkat". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan penjumlahan dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung dari Bab 6.B, 6.D, dan 6.E. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6; Rosen (2019), §2.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor 1/3 saat memecah 1/((3k-2)(3k+1)) menjadi (1/3)*(1/(3k-2) - 1/(3k+1)).</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan teleskop faktorial dan identitas binomial</h3></summary>
+  <p><strong>Catatan:</strong> Soal pembatalan berantai menggunakan k*k!, k/(k+1)!, dan identitas segitiga Pascal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dan mengevaluasi jumlah faktorial dan binomial dalam relasi rekursi tanpa menghitung suku demi suku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan k*k! = (k+1)! - k!.</li>
+    <li>Penulisan k/(k+1)! = 1/k! - 1/(k+1)!.</li>
+    <li>Penggunaan identitas tongkat hoki sum_{k=r}^{n} C(k, r) = C(n+1, r+1).</li>
+    <li>Uji konsistensi pada n = 1, 2, 3.</li>
+    <li>Kaitan dengan penghitungan jalur pada kisi diskrit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Latihan ini memanfaatkan struktur rekursif internal dari faktorial dan koefisien binomial untuk memicu pembatalan teleskop.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>sum_{k=1}^{n} k*k! = (n+1)! - 1; sum_{k=r}^{n} C(k, r) = C(n+1, r+1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Evaluasi a_n = a_{n-1} + n/(n+1)! dengan a_0 = 0. Diperoleh a_n = sum_{k=1}^{n} (1/k! - 1/(k+1)!) = 1 - 1/(n+1)!. Latihan: (1) a_n = a_{n-1} + 2*n*n!, a_0 = 2; (2) a_n = a_{n-1} + C(n, 3), a_2 = 0 (n &gt;= 3). Kunci: (1) 2 + 2*((n+1)! - 1) = 2*(n+1)!; (2) C(n+1, 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk identitas teleskop dasar faktorial dan binomial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung dari Bab 6.C. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6 &amp; §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah batas bawah pada identitas tongkat hoki sehingga melewatkan atau menduplikasi suku C(r, r) = 1.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Soal cerita biaya bertingkat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui membaca aturan biaya; Menyusun rekursi; Menyelesaikan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita biaya bertingkat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca aturan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan biaya secara tepat dalam rangkaian soal cerita biaya bertingkat. Pada akhir subbab, pembaca sanggup membedakan membaca aturan biaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita biaya bertingkat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca aturan biaya dalam soal cerita biaya bertingkat</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca aturan biaya, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (membaca aturan biaya) diurai lebih dulu, sebab kekeliruan pada soal cerita biaya bertingkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca aturan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca aturan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita biaya bertingkat yang memuat membaca aturan biaya: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada membaca aturan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca aturan biaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca aturan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita biaya bertingkat. Ruang subbab berikutnya ("Menyusun rekursi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan biaya meletakkan bekal bagi seluruh rangkaian soal cerita biaya bertingkat. Ke depan, hasilnya diteruskan ke "Menyusun rekursi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menerapkan metode substitusi dan penjumlahan pada konteks nyata: skema tarif bertingkat, penyusutan aset, cicilan bulanan, dan biaya koordinasi tim bertingkat.</p>
 
   <details>
-  <summary><h3>B. Menyusun rekursi</h3></summary>
-
+  <summary><h3>A. Skema tarif pengiriman dan pemeliharaan bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan model biaya yang naik secara linear setiap tambahan satuan kapasitas atau usia pakai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rekursi secara tepat dalam rangkaian soal cerita biaya bertingkat. Pada akhir subbab, pembaca sanggup membedakan menyusun rekursi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita biaya bertingkat.</p>
-
+  <p>Pembaca mampu mengekstrak parameter rekursi dari deskripsi tarif bertingkat, menyelesaikannya dengan penjumlahan, dan menafsirkan hasilnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun rekursi dalam soal cerita biaya bertingkat</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemisahan biaya tetap awal C_0 dari kenaikan tarif per tingkat.</li>
+    <li>Penulisan biaya kumulatif sebagai rekursi selisih C_n = C_{n-1} + a + b*n.</li>
+    <li>Evaluasi total biaya untuk N tingkat dengan metode penjumlahan.</li>
+    <li>Perbandingan terhadap skema tarif rata (flat rate).</li>
+    <li>Penentuan titik impas (break-even) antar dua skema tarif.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun rekursi sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (menyusun rekursi) diurai lebih dulu, sebab kekeliruan pada soal cerita biaya bertingkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Biaya bertingkat linear memenuhi C_n = C_{n-1} + c_0 + d*n untuk n &gt;= 1 dengan biaya awal C_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun rekursi diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun rekursi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>C_n = C_0 + c_0*n + d*n(n+1)/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun rekursi dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada menyusun rekursi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun rekursi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun rekursi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sebuah layanan penyimpanan mengenakan biaya awal 50 ribu dan biaya tambahan tingkat ke-n sebesar 10 + 5n ribu. Maka C_n = 50 + 10n + 5n(n+1)/2. Untuk n = 4 tingkat: C_4 = 50 + 40 + 50 = 140 ribu. Latihan: Tentukan total biaya bila biaya awal 20 dan biaya tingkat ke-n adalah 4n untuk n = 5 tingkat. Kunci: C_5 = 20 + 4*(5*6/2) = 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita biaya bertingkat. Ruang subbab sebelumnya ("Membaca aturan biaya") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menyelesaikan relasi yang sudah teridentifikasi; pedoman umum perancangan model dari teks cerita kompleks menjadi milik Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan biaya" sebagai bekal masuk; tanpa bekal itu, menyusun rekursi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun rekursi sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung dari Bab 5.A-5.B dalam konteks ekonomi praktis. Sumber: Rosen (2019), §8.1; Epp (2020), §5.6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun rekursi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita biaya bertingkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan biaya tingkat terakhir dengan n alih-alih menjumlahkan seluruh tingkat dari 1 sampai n.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>B. Biaya berulang dengan bunga atau inflasi tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan model tabungan rutin dan saldo pinjaman memakai substitusi mundur deret geometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian soal cerita biaya bertingkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyelesaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung saldo akhir tabungan berkala maupun sisa pokok pinjaman setelah n periode menggunakan rumus substitusi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan dalam soal cerita biaya bertingkat</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Model tabungan rutin: B_n = (1 + i)*B_{n-1} + D.</li>
+    <li>Model cicilan pinjaman: B_n = (1 + i)*B_{n-1} - P.</li>
+    <li>Identifikasi r = 1 + i dan suku konstan +D atau -P.</li>
+    <li>Penyelesaian langsung lewat rumus deret geometri Bab 2.C.</li>
+    <li>Menghitung besar cicilan P agar saldo B_N = 0 tepat di akhir periode.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita biaya bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk suku bunga periodik i &gt; 0, saldo diskrit berkembang menurut relasi linear orde satu B_n = (1+i)*B_{n-1} + A dengan A positif untuk setoran dan negatif untuk penarikan/cicilan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>B_n = (1+i)^n * B_0 + A * [((1+i)^n - 1) / i]. Agar B_N = 0 pada pinjaman (A = -P), maka P = B_0 * i*(1+i)^N / ((1+i)^N - 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita biaya bertingkat diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tabungan awal B_0 = 1 juta dengan bunga 10% per tahun dan setoran tahunan D = 500 ribu. Setelah n = 3 tahun: B_3 = (1,1)^3 * 1 + 0,5 * ((1,1)^3 - 1)/0,1 = 1,331 + 0,5*(3,31) = 2,986 juta. Latihan: Tentukan saldo B_2 jika B_0 = 0, bunga 10% per tahun, dan setoran D = 200 ribu per tahun. Kunci: B_2 = 0,2 * ((1,1)^2 - 1)/0,1 = 0,2 * 2,1 = 420 ribu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita biaya bertingkat. Ruang subbab sebelumnya ("Menyusun rekursi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk suku bunga tetap periodik diskrit; bunga kontinu dan obligasi kompleks berada di Matematika Keuangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rekursi" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita biaya bertingkat dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi langsung Bab 2.C. Sumber: Rosen (2019), §8.1; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai persentase 10 langsung sebagai i = 10 alih-alih desimal i = 0,10.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Penyusutan bertahap dan sisa nilai aset dengan tambahan perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan nilai buku aset yang menyusut dengan rasio tetap r &lt; 1 disertai biaya pemeliharaan atau penambahan modal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita biaya bertingkat. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita biaya bertingkat.</p>
-
+  <p>Pembaca mampu menghitung nilai aset jangka panjang serta titik kesetimbangan (steady state) saat n membesar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita biaya bertingkat</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Model V_n = r*V_{n-1} + K dengan 0 &lt; r &lt; 1.</li>
+    <li>Penyelesaian eksak memakai substitusi mundur.</li>
+    <li>Interpretasi suku K/(1 - r) sebagai nilai kesetimbangan saat r^n menuju 0.</li>
+    <li>Perbandingan pengaruh nilai awal V_0 pada jangka pendek versus jangka panjang.</li>
+    <li>Penerapan pada kapasitas obat dalam darah (dosis berulang).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita biaya bertingkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sistem peluruhan-dengan-masukan konstan mengikuti V_n = r*V_{n-1} + K dengan 0 &lt; r &lt; 1 dan K &gt;= 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>V_n = r^n*V_0 + K*(1 - r^n)/(1 - r) = K/(1 - r) + (V_0 - K/(1 - r))*r^n. Limit saat n -&gt; tak hingga adalah K/(1 - r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita biaya bertingkat yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sebuah mesin kehilangan 20% nilainya tiap tahun (r = 0,8) tetapi mendapat peningkatan senilai 10 juta per tahun (K = 10). Bila V_0 = 100 juta, maka V_n = 50 + 50*(0,8)^n. Saat n = 2: 50 + 32 = 82 juta; dalam jangka panjang menuju 50 juta. Latihan: Tentukan batas jangka panjang kadar zat bila 50% tersisa tiap jam dan ditambah dosis 12 mg tiap jam. Kunci: r = 0,5, K = 12 =&gt; limit = 12/(1 - 0,5) = 24 mg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita biaya bertingkat. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada laju retensi konstan r; tidak membahas model stokastik acak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berkaitan dengan rasio pecahan Bab 2.C dan sensitivitas nilai awal Bab 10.C. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tingkat peluruhan 20% sebagai r = 0,2 padahal faktor retensi yang tersisa adalah r = 1 - 0,2 = 0,8.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Biaya koordinasi proyek berstruktur pohon</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan pembagian tugas hierarkis satu manajer ke dua tim bawahan sebagai rekursi pembagian dua T(n) = 2T(n/2) + c*n.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian soal cerita biaya bertingkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memodelkan dan menghitung total jam koordinasi proyek pada struktur organisasi biner setinggi log_2 n.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam soal cerita biaya bertingkat</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pemetaan n pekerja sebagai ukuran masalah.</li>
+    <li>Pembagian menjadi dua sub-tim berukuran n/2.</li>
+    <li>Biaya pelaporan atau penggabungan hasil sebesar c*n per tingkat.</li>
+    <li>Substitusi langsung menghasilkan c*n*log_2 n + d*n.</li>
+    <li>Dampak membandingkan struktur hierarki biner terhadap komunikasi semua-ke-semua n(n-1)/2.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — memeriksa indeks — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita biaya bertingkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya koordinasi biner mengikuti T(n) = 2T(n/2) + c*n dengan T(1) = d untuk n = 2^k.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>T(n) = n*(c*log_2 n + d).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita biaya bertingkat yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan n = 8 anggota, biaya kerja individu d = 1 jam, dan biaya rapat sinkronisasi c = 0,5 jam per orang per lapis: T(8) = 8*(0,5*3 + 1) = 20 jam. Latihan: Bandingkan total jam koordinasi untuk n = 16 anggota jika d = 1, c = 1 memakai model biner versus komunikasi berpasangan C(16, 2) = 120. Kunci: Model biner memberi 16*(4 + 1) = 80 jam (lebih hemat dari 120 jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita biaya bertingkat. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk struktur seimbang biner; kasus organisasi tak seimbang tidak dibahas secara eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita biaya bertingkat untuk dipakai pada bab berikutnya, "Membandingkan dua metode". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung dari Bab 7.B dan Bab 7.D. Sumber: Cormen et al. (2022), §4.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung tinggi pohon biner untuk n = 16 sebagai 8 (n/2) alih-alih 4 (log_2 16).</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Evaluasi biaya kumulatif perangkat bertingkat dengan diskon</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan metode penjumlahan dengan suku beban bertipe n*r^n untuk menganalisis skema harga campuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengekspresikan dan menyederhanakan total biaya bila jumlah unit bertambah linear sementara biaya per unit terdiskon persentase tetap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model suku ke-k: k unit dengan faktor diskon r^{k-1}.</li>
+    <li>Evaluasi sum_{k=1}^{n} k*r^{k-1} dengan teknik pengali (1 - r).</li>
+    <li>Verifikasi hasil untuk n = 1, 2, 3.</li>
+    <li>Penggunaan faktor penjumlah bila dirumuskan sebagai rekursi.</li>
+    <li>Interpretasi batas biaya total bila r &lt; 1 dan n sangat besar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah aritmetika-geometri berhingga didefinisikan oleh S = sum_{k=1}^{n} k*r^{k-1} untuk r != 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>S = [1 - (n+1)r^n + n*r^{n+1}] / (1 - r)^2 untuk r != 1; untuk |r| &lt; 1 dan n -&gt; tak hingga, S -&gt; 1/(1 - r)^2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk r = 1/2 dan n = 3: S = 1 + 2(1/2) + 3(1/4) = 2,75. Rumus: [1 - 4(1/8) + 3(1/16)] / (1/4) = (11/16)*4 = 2,75. Latihan: Gunakan trik pengurangan S - r*S untuk membuktikan nilai S saat r = 1/2 dan n = 4. Kunci: S = 1 + 1 + 3/4 + 4/8 = 3,25; cek rumus: [1 - 5/16 + 4/32]/(1/4) = (26/32)*4 = 3,25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada pangkat k^1 dikali geometri; deret pangkat tinggi k^m*r^k berada di lingkup fungsi pembangkit (Buku 16).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seri soal cerita Bab 14 dan memperkuat Bab 2.D serta Bab 5.C. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.3 &amp; §2.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menjumlahkan eksponen suku terakhir saat mengalikan S dengan r pada pembuktian S - r*S.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Membandingkan dua metode</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui contoh soal sama; Kelebihan masing-masing; Memilih metode; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua metode sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan secara sistematis antara substitusi berulang, normalisasi/penjumlahan, teleskop, dan tabel berdasarkan jumlah langkah, kejelasan pola, serta kerawanan galat.</p>
 
   <details>
-  <summary><h3>A. Contoh soal sama</h3></summary>
-
+  <summary><h3>A. Substitusi berulang versus pembagian faktor penjumlah</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan soal yang sama persis dengan dua metode lalu membandingkan panjang langkah dan kejelasan aljabarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal sama secara tepat dalam rangkaian membandingkan dua metode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh soal sama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menilai kapan substitusi mundur lebih cepat dan kapan faktor penjumlah lebih ringkas untuk rekursi orde satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh soal sama dalam membandingkan dua metode</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Untuk g(n) konstan, substitusi mundur dan faktor penjumlah hampir sama singkatnya.</li>
+    <li>Untuk g(n) = n*r^n, faktor penjumlah 1/r^n langsung menghancurkan faktor eksponensial sehingga jauh lebih ringkas.</li>
+    <li>Untuk koefisien berubah c_n = n/(n+1), faktor penjumlah menghindari ekspansi bertumpuk.</li>
+    <li>Keunggulan substitusi mundur dalam memberi intuisi visual bagi pemula.</li>
+    <li>Strategi verifikasi silang: selesaikan dengan satu metode, cek dengan metode kedua.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh soal sama sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (contoh soal sama) diurai lebih dulu, sebab kekeliruan pada membandingkan dua metode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Perbandingan efisiensi metode mengukur (1) jumlah baris aljabar yang diperlukan, (2) kerumitan manipulasi indeks sigma, dan (3) peluang munculnya galat distribusi atau off-by-one.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh soal sama diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh soal sama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan praktis: bila g(n) berbagi faktor eksponensial r^n (atau faktorial dengan c_n), pilih faktor penjumlah s_n; bila g(n) konstan, pilih substitusi mundur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh soal sama dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada contoh soal sama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh soal sama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh soal sama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 3a_{n-1} + 2*3^n (a_0 = 1), pembagi 3^n langsung memberi b_n = b_{n-1} + 2 =&gt; b_n = 2n + 1 =&gt; a_n = (2n + 1)*3^n dalam 3 baris. Substitusi mundur memerlukan penulisan jumlah sum_{j=0}^{n-1} 3^j*2*3^{n-j} dulu. Latihan: Selesaikan a_n = 2a_{n-1} + 3 (a_0 = 1) dengan kedua metode dan cocokkan hasilnya. Kunci: Keduanya menghasilkan a_n = 4*2^n - 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua metode. Ruang subbab berikutnya ("Kelebihan masing-masing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membandingkan teknik dalam lingkup buku ini; perbandingan dengan akar karakteristik (Buku 14) dan fungsi pembangkit (Buku 16) hanya disinggung sebagai catatan arah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh soal sama meletakkan bekal bagi seluruh rangkaian membandingkan dua metode. Ke depan, hasilnya diteruskan ke "Kelebihan masing-masing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh soal sama sebagai bahan mentahnya.</p>
-
+  <p>Menyintesis Bab 2 dan Bab 5 menjadi keterampilan memilih taktik. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai metode yang sama untuk semua soal karena kebiasaan, meski bentuk persamaan sebenarnya langsung terbuka oleh metode lain.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kelebihan masing-masing</h3></summary>
-
+  <summary><h3>B. Penjumlahan langsung versus teleskop aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penggunaan identitas S_m terhadap derivasi langsung memakai dekomposisi teleskop.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelebihan masing-masing secara tepat dalam rangkaian membandingkan dua metode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelebihan masing-masing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali kapan sebuah jumlahan harus dipecah dengan teleskop daripada dicari rumus S_m-nya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelebihan masing-masing dalam membandingkan dua metode</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Untuk suku polinomial k, k^2, k^3: identitas baku S_m tercepat.</li>
+    <li>Untuk pecahan rasional 1/(k(k+1)) atau akar: teleskop adalah satu-satunya jalan elementer.</li>
+    <li>Untuk k*k! dan C(k, r): teleskop menghasilkan bentuk satu suku tanpa sigma.</li>
+    <li>Kombinasi keduanya saat g(k) berbentuk polinomial + pecahan rasional.</li>
+    <li>Pemeriksaan ujung awal dan ujung akhir sebagai jaminan akurasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kelebihan masing-masing dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (kelebihan masing-masing) diurai lebih dulu, sebab kekeliruan pada membandingkan dua metode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dekomposisi metode memisahkan suku beban g(k) = g_pol(k) + g_tel(k) agar masing-masing ditangani oleh alat paling ringkas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kelebihan masing-masing bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kelebihan masing-masing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>a_n = a_0 + sum g_pol(k) [rumus S_m] + sum g_tel(k) [teleskop].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua metode diambil kasus yang memuat kelebihan masing-masing, lalu kelebihan masing-masing dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kelebihan masing-masing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kelebihan masing-masing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = a_{n-1} + 2n + 1/(n(n+1)) dengan a_0 = 0, pecah menjadi S_1(n) dan teleskop: a_n = n(n+1) + (1 - 1/(n+1)) = n(n+1) + n/(n+1). Latihan: Tentukan cara tercepat untuk a_n = a_{n-1} + n^2 + n*n! dengan a_0 = 0. Kunci: Gunakan S_2(n) untuk n^2 dan teleskop (k+1)!-k! untuk n*n!: a_n = n(n+1)(2n+1)/6 + (n+1)! - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua metode. Ruang subbab sebelumnya ("Contoh soal sama") dan subbab berikutnya ("Memilih metode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup integral aproksimasi Euler-Maclaurin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal sama" sebagai bekal masuk; tanpa bekal itu, kelebihan masing-masing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih metode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan dua metode dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyintesis Bab 5 dan Bab 6. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.5-2.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menjumlahkan 1/(k(k+1)) dengan memecah pembilang/penyebut secara tidak sah seperti 1/sum k(k+1).</p>
   </details>
 
   <details>
-  <summary><h3>C. Memilih metode</h3></summary>
-
+  <summary><h3>C. Substitusi mundur versus substitusi maju dalam menemukan pola</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kemudahan membaca indeks dan parameter pada ekspansi dari n ke bawah dibanding dari 0 ke atas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih metode secara tepat dalam rangkaian membandingkan dua metode. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih metode — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memilih arah ekspansi (mundur vs maju) yang paling memudahkan identifikasi pola berdasarkan bentuk g(n).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih metode dalam membandingkan dua metode</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Substitusi mundur unggul pada rekursi pembagian indeks T(n) = aT(n/2) + f(n).</li>
+    <li>Substitusi maju unggul saat g(n) sederhana dan nilai awal a_0 = 0 menyederhanakan ekspresi.</li>
+    <li>Substitusi mundur langsung menampakkan parameter k secara eksplisit.</li>
+    <li>Substitusi maju meminimalkan pecahan bertingkat saat nilai awal diberikan eksplisit.</li>
+    <li>Penggunaan keduanya bersama sebagai kontrol silang.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih metode, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — memilih metode — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua metode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arah ekspansi mundur dimulai dari n dan berhenti di n_0; arah ekspansi maju dimulai dari n_0 dan bergerak naik ke n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih metode.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih metode, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mundur: a_n -&gt; a_{n-1} -&gt; ... -&gt; a_{n_0}. Maju: a_{n_0} -&gt; a_{n_0+1} -&gt; ... -&gt; a_n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua metode yang memuat memilih metode: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada memilih metode baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih metode diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih metode, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk T(n) = 2T(n/2) + n dengan T(1) = 1, substitusi mundur dari T(n) jauh lebih jernih karena langsung menyamakan lapis biaya menjadi n + n + ... + n. Latihan: Untuk a_n = a_{n-1} + 2n - 1 dengan a_0 = 0, bandingkan hasil maju (n=1,2,3) terhadap mundur. Kunci: Maju memberi 1, 1+3=4, 1+3+5=9 (langsung terbaca n^2); mundur memberi sum_{j=1}^{n}(2j-1) = n^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua metode. Ruang subbab sebelumnya ("Kelebihan masing-masing") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi satu suku pendahulu atau pembagian simetris.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelebihan masing-masing" sebagai bekal masuk; tanpa bekal itu, memilih metode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyintesis Bab 2.A dan Bab 2.B. Sumber: Epp (2020), §5.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai substitusi maju numerik pada rekursi pembagian dua dengan nilai n besar.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Aljabar langsung versus pohon rekursi untuk pembagian indeks</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kejelasan diagram pohon rekursi terhadap ekspansi substitusi teks satu baris.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan dua metode. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua metode.</p>
-
+  <p>Pembaca mampu memanfaatkan pohon rekursi untuk memandu penulisan jumlah sigma lalu menutupnya secara aljabar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam membandingkan dua metode</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pohon rekursi mencegah galat lupa mengalikan jumlah simpul a^j.</li>
+    <li>Aljabar langsung lebih ringkas untuk kasus biner sederhana tanpa percabangan.</li>
+    <li>Pohon rekursi unggul untuk mendeteksi ketidakseimbangan kedalaman cabang.</li>
+    <li>Aljabar langsung wajib digunakan untuk menulis bukti induksi akhir.</li>
+    <li>Kombinasi efektif: gambar pohon 3 lapis -&gt; tulis sigma -&gt; buktikan induksi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua metode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Alur hibrida menggabungkan visualisasi pohon rekursi (eksplorasi biaya lapis) dan substitusi aljabar (bukti formal).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>T(n) = sum_{j=0}^{k-1} (a^j * f(n/b^j)) + a^k * T(1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua metode yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada T(n) = 3T(n/4) + c*n^2, pohon rekursi segera menunjukkan biaya lapis ke-j adalah (3/16)^j * c*n^2 sehingga jelas didominasi oleh akar. Latihan: Gambarkan secara mental 3 lapis pertama pohon untuk T(n) = 2T(n/3) + n dan tulis rasio biaya antar lapis. Kunci: Lapis 0: n; lapis 1: (2/3)n; lapis 2: (4/9)n; rasio = 2/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua metode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih metode") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi pembagian tetap; cabang tidak seragam seperti T(n/3) + T(2n/3) + n dianalisis dengan kedalaman maksimum dan minimum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih metode" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyintesis Bab 7.A dan Bab 7.D. Sumber: Cormen et al. (2022), §4.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menggambar pohon tanpa menjumlahkan dan menguji kembali rumus tertutupnya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>E. Matriks keputusan ringkas dan batas cakupan buku</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh pohon keputusan buku ini serta menunjukkan kapan pembaca perlu beralih ke Buku 14, 15, atau 16.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian membandingkan dua metode. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat bentuk tertutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih metode terbaik dalam 10 detik dan mengenali soal yang lebih tepat dibawa ke metode akar karakteristik atau fungsi pembangkit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam membandingkan dua metode</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Orde satu, koefisien 1 -&gt; Metode penjumlahan / teleskop (Bab 5–6).</li>
+    <li>Orde satu, koefisien konstan r -&gt; Substitusi mundur atau pembagi r^n (Bab 2 &amp; 5.D).</li>
+    <li>Orde satu, koefisien berubah c_n -&gt; Faktor penjumlah s_n (Bab 5.E).</li>
+    <li>Pembagian indeks T(n) = aT(n/b) + f(n) -&gt; Substitusi n = b^k &amp; pohon (Bab 7).</li>
+    <li>Kapan beralih: linear homogen orde &gt;= 2 -&gt; Buku 14; non-homogen orde &gt;= 2 -&gt; Buku 15; kombinatorika deret kuasa -&gt; Buku 16.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat bentuk tertutup sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — mencatat bentuk tertutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua metode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Matriks keputusan metode mengklasifikasikan persamaan rekursi berdasarkan orde, koefisien, dan bentuk indeks pendahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat bentuk tertutup diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat bentuk tertutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cek urutan: (1) Orde &gt; 1 koefisien tetap -&gt; rujuk Buku 14/15; (2) Pembagian indeks -&gt; Bab 7; (3) Koefisien 1 -&gt; Bab 5/6; (4) Koefisien r atau c_n -&gt; Bab 2/5.D/5.E.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat bentuk tertutup dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada mencatat bentuk tertutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat bentuk tertutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat bentuk tertutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk a_n = 5a_{n-1} - 6a_{n-2}, matriks langsung mengarahkan ke metode akar karakteristik di Buku 14 karena orde dua berkoefisien tetap. Latihan: Tentukan metode paling tepat untuk: (1) a_n = a_{n-1} + 1/(n(n+1)); (2) a_n = 2a_{n-1} + n*2^n; (3) T(n) = 2T(n/2) + n. Kunci: (1) Teleskop (Bab 6.B); (2) Pembagi 2^n (Bab 5.D); (3) Substitusi n=2^k / pohon (Bab 7).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua metode. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjadi panduan navigasi akhir buku menuju buku-buku lanjutan di rumpun 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dua metode untuk dipakai pada bab berikutnya, "Menaksir laju pertumbuhan solusi". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat bentuk tertutup sebagai bahan mentahnya.</p>
-
+  <p>Menyambung kembali Bab 1.D sekaligus membuka jembatan ke Buku 14, 15, dan 16. Sumber: Rosen (2019), §8.1-8.4; Graham, Knuth, &amp; Patashnik (1994), Ch. 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang waktu melakukan ekspansi manual panjang pada rekursi homogen orde dua berkoefisien tetap padahal akar karakteristik jauh lebih efisien.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir laju pertumbuhan solusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui bentuk tertutup diperoleh; Contoh pembanding; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir laju pertumbuhan solusi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bentuk tertutup diperoleh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk tertutup diperoleh secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Pada akhir subbab, pembaca sanggup membedakan bentuk tertutup diperoleh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir laju pertumbuhan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk tertutup diperoleh dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk tertutup diperoleh, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — bentuk tertutup diperoleh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir laju pertumbuhan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk tertutup diperoleh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk tertutup diperoleh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir laju pertumbuhan solusi yang memuat bentuk tertutup diperoleh: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada bentuk tertutup diperoleh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk tertutup diperoleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk tertutup diperoleh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir laju pertumbuhan solusi. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk tertutup diperoleh meletakkan bekal bagi seluruh rangkaian menaksir laju pertumbuhan solusi. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membahas cara membaca kecepatan tumbuh solusi bentuk tertutup (logaritmik, linear, n log n, kuadrat, eksponensial, faktorial) tanpa memerlukan analisis asimtotik formal yang berat.</p>
 
   <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Hierarki dasar laju pertumbuhan fungsi diskrit</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan enam kelas pertumbuhan yang muncul dari rekursi buku ini ke dalam satu tangga perbandingan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir laju pertumbuhan solusi.</p>
-
+  <p>Pembaca mampu mengurutkan laju pertumbuhan log n, n, n log n, n^2, 2^n, dan n! untuk nilai n besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pertumbuhan konstan (c) dan logaritmik (log_2 n) yang sangat lambat.</li>
+    <li>Pertumbuhan linear (n) dan linear-logaritmik (n log_2 n).</li>
+    <li>Pertumbuhan polinomial (n^2, n^3) dari penjumlahan suku beban polinomial.</li>
+    <li>Pertumbuhan eksponensial (2^n, 3^n) dari rekursi pengali tetap r &gt; 1.</li>
+    <li>Pertumbuhan faktorial (n!) dan pangkat ganda (a^{2^n}) yang meledak sangat cepat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir laju pertumbuhan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fungsi f tumbuh lebih cepat secara asimtotik dari g apabila rasio f(n) / g(n) membesar tanpa batas ketika n menuju tak hingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan tumbuh naik: 1 &lt;&lt; log_2 n &lt;&lt; sqrt(n) &lt;&lt; n &lt;&lt; n*log_2 n &lt;&lt; n^2 &lt;&lt; n^3 &lt;&lt; 2^n &lt;&lt; 3^n &lt;&lt; n! &lt;&lt; 2^{2^n}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir laju pertumbuhan solusi yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada n = 16: log_2 n = 4, n = 16, n*log_2 n = 64, n^2 = 256, 2^n = 65.536. Latihan: Urutkan dari paling lambat ke paling cepat untuk n besar: T_1 = n^3, T_2 = 100*n*log_2 n, T_3 = (1,5)^n, T_4 = 1000*log_2 n. Kunci: T_4, T_2, T_1, T_3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir laju pertumbuhan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk tertutup diperoleh") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan bersifat intuitif dan perbandingan rasio konkret; pembuktian formal notasi O, Omega, Theta dibahas lebih mendalam pada mata kuliah Analisis Algoritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk tertutup diperoleh" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir laju pertumbuhan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir laju pertumbuhan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir laju pertumbuhan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir laju pertumbuhan solusi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir laju pertumbuhan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan substitusi berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menaksir laju pertumbuhan solusi dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan substitusi berulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan substitusi berulang secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Pada akhir subbab, pembaca sanggup membedakan latihan substitusi berulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir laju pertumbuhan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan substitusi berulang dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan substitusi berulang sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (latihan substitusi berulang) diurai lebih dulu, sebab kekeliruan pada menaksir laju pertumbuhan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan substitusi berulang diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan substitusi berulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan substitusi berulang dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada latihan substitusi berulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan substitusi berulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan substitusi berulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir laju pertumbuhan solusi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan substitusi berulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan substitusi berulang sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan hasil eksak Bab 2, 5, dan 7 ke makna praktisnya. Sumber: Cormen et al. (2022), §3.1-3.3; Rosen (2019), §3.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan substitusi berulang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir laju pertumbuhan solusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira 1000*n selalu lebih besar dari n^2 karena tidak membandingkan melewati titik potong n = 1000.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa indeks</h3></summary>
-
+  <summary><h3>B. Membaca suku dominan pada solusi berbentuk jumlah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara mengabaikan konstanta pengali kecil dan suku berorde rendah saat menaksir besarnya a_n untuk n besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian menaksir laju pertumbuhan solusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengekstrak suku dominan dari rumus tertutup seperti 3*2^n - n^2 - 5 dan menilai kesalahan relatif bila suku kecil diabaikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam menaksir laju pertumbuhan solusi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Identifikasi suku terbesar dalam urutan hierarki Bab 16.A.</li>
+    <li>Pengamatan persentase kontribusi suku kecil pada n = 10 dan n = 20.</li>
+    <li>Peran suku dominan saat membandingkan dua solusi berbeda.</li>
+    <li>Peringatan: untuk n kecil, suku konstanta besar tetap relevan.</li>
+    <li>Pemisahan antara nilai eksak dan taksiran kasar.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa indeks, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa indeks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir laju pertumbuhan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada ekspresi a_n = u_1(n) + u_2(n) + ... + u_m(n), suku u_1(n) disebut suku dominan apabila u_j(n)/u_1(n) -&gt; 0 ketika n -&gt; tak hingga untuk semua j &gt;= 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa indeks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa indeks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Taksiran kasar: a_n ≈ u_1(n) untuk n cukup besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir laju pertumbuhan solusi yang memuat memeriksa indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada memeriksa indeks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa indeks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2*3^n - 5n - 1, untuk n = 10 suku utama 2*3^{10} = 118.098, sedangkan suku sisa -51 hanya 0,04% dari nilai total. Latihan: Tentukan suku dominan dari: (1) a_n = n^2 + 100n + 5; (2) a_n = 2n*log_2 n + 10n; (3) a_n = 2^n + n^{10}. Kunci: (1) n^2; (2) 2n*log_2 n; (3) 2^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir laju pertumbuhan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan substitusi berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk analisis tren kualitatif dan numerik sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan substitusi berulang" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir laju pertumbuhan solusi untuk dipakai pada bab berikutnya, "Gabungan substitusi dan tabel". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung dengan pemisahan residu di Bab 8.D. Sumber: Cormen et al. (2022), §3.1; Lehman, Leighton, &amp; Meyer (2015), Ch. 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa indeks ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membuang suku n pada ekspresi n*(log_2 n + 1) dan mengira suku utamanya hanya log_2 n.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Menaksir pertumbuhan langsung dari bentuk rekursi tanpa rumus eksak</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan pengamatan rasio lapis dan koefisien pengali untuk menebak apakah rekursi tumbuh linear, kuadrat, atau eksponensial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan kelas laju pertumbuhan sebuah relasi rekursi hanya dalam satu pandangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>a_n = a_{n-1} + c -&gt; linear; a_n = a_{n-1} + c*n^d -&gt; polinomial derajat d+1.</li>
+    <li>a_n = r*a_{n-1} + c (r &gt; 1) -&gt; eksponensial r^n.</li>
+    <li>a_n = r*a_{n-1} + c (0 &lt; r &lt; 1) -&gt; mendekati konstanta K/(1 - r).</li>
+    <li>T(n) = aT(n/b) + c*n^d ditentukan oleh perbandingan a versus b^d.</li>
+    <li>Berguna untuk membangun tebakan awal pada metode tebak-dan-induksi (Bab 9).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Inspeksi pertumbuhan adalah penaksiran cepat orde tumbuh solusi langsung dari struktur koefisien dan suku beban relasi rekursi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan cepat T(n) = aT(n/b) + n^d: (1) a &lt; b^d -&gt; tumbuh seperti n^d; (2) a = b^d -&gt; tumbuh seperti n^d * log_b n; (3) a &gt; b^d -&gt; tumbuh seperti n^{log_b a}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk T(n) = 4T(n/2) + n, karena a = 4 &gt; b^1 = 2, solusi tumbuh seperti n^{log_2 4} = n^2. Latihan: Taksir laju pertumbuhan untuk: (1) a_n = a_{n-1} + 3n^2; (2) T(n) = 2T(n/2) + n^2; (3) T(n) = 2T(n/2) + n. Kunci: (1) kubik (n^3); (2) kuadrat (n^2); (3) n*log_2 n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Taksiran cepat berlaku untuk fungsi polinomial dan monomial reguler; pengecekan detail tetap lewat Bab 7 dan Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan aturan rasio lapis Bab 7.B dan persiapan studi Kasus Bab 18. Sumber: Cormen et al. (2022), §4.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan a = b^d dengan a &gt; b^d sehingga kehilangan faktor logaritma pada kasus seimbang.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Dampak menggandakan ukuran masukan (n -&gt; 2n)</h3></summary>
+  <p><strong>Catatan:</strong> Uji praktis yang paling mudah dipahami untuk membaca perbedaan laju log, linear, kuadrat, dan eksponensial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi perubahan nilai solusi ketika n digandakan dari n menjadi 2n.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Logaritmik: f(2n) = f(n) + 1 (bertambah satu langkah konstan).</li>
+    <li>Linear: f(2n) = 2*f(n) (berlipat dua).</li>
+    <li>Kuadrat: f(2n) = 4*f(n) (berlipat empat).</li>
+    <li>Kubik: f(2n) = 8*f(n) (berlipat delapan).</li>
+    <li>Eksponensial 2^n: f(2n) = [f(n)]^2 (dikuadratkan!).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor penggandaan masukan untuk fungsi dominan f(n) adalah rasio atau selisih antara f(2n) dan f(n).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>log_2(2n) = log_2 n + 1; (2n)^d = 2^d * n^d; 2^{2n} = (2^n)^2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika biaya kuadrat saat n = 100 adalah 5 detik, saat n = 200 biayanya menjadi sekitar 4 * 5 = 20 detik. Jika biaya log_2 n adalah 7 langkah, saat n = 200 hanya menjadi 8 langkah. Latihan: Bila algoritma membutuhkan 10 milidetik untuk n = 1000, perkirakan waktunya untuk n = 2000 pada laju tumbuh (1) linear, (2) kubik. Kunci: (1) 20 ms; (2) 80 ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Taksiran berlaku pada suku dominan ketika suku konstanta atau berorde rendah kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani konsep matematika ke interpretasi rekayasa di Bab 14 dan Bab 18. Sumber: Rosen (2019), §3.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira laju eksponensial 2^n juga sekadar berlipat dua saat n digandakan (padahal yang berlipat dua adalah saat n bertambah 1, bukan digandakan!).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Titik potong dan perbandingan dua solusi berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan mulai nilai n berapa solusi dengan laju tumbuh lebih rendah akhirnya mengalahkan solusi yang awalnya lebih kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung atau mengestimasi titik potong n* antara dua solusi rekursi (misal n^2 vs 10n atau 2^n vs n^3).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa algoritma linear 20n bisa kalah dari kuadrat n^2 saat n &lt; 20.</li>
+    <li>Penyelesaian persamaan f(n) = g(n) secara aljabar atau tabel uji.</li>
+    <li>Pencarian bilangan bulat terkecil n* ketika f(n) &lt; g(n) mulai konsisten.</li>
+    <li>Penerapan pada pemilihan skema tarif atau algoritma sesuai ukuran masalah.</li>
+    <li>Catatan bahwa titik potong dua kurva dapat terjadi lebih dari sekali.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik potong (crossover point) antara dua barisan (f(n)) dan (g(n)) adalah bilangan bulat n* terkecil sehingga untuk semua n &gt;= n*, salah satu barisan selalu lebih kecil secara ketat dari yang lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan f(n) &lt;= g(n) dengan substitusi bertahap pada n bulat atau persamaan akar kuadrat/logaritma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Membandingkan f(n) = 2^n dan g(n) = n^3: pada n = 9, 2^9 = 512 &lt; 729 = 9^3; pada n = 10, 2^{10} = 1024 &gt; 1000 = 10^3. Jadi mulai n* = 10, 2^n selalu melampaui n^3. Latihan: Tentukan n* terkecil sehingga 2^n &gt; n^2 untuk n &gt;= 1. Kunci: Cek n=1 (2&gt;1), n=2 (4=4), n=3 (8&lt;9), n=4 (16=16), n=5 (32&gt;25). Maka mulai n* = 5, 2^n &gt; n^2 selalu berlaku.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk perbandingan fungsi eksplisit dasar hasil penyelesaian rekursi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 sebelum beralih ke gabungan substitusi dan tabel di Bab 17. Sumber: Cormen et al. (2022), §1.2; Rosen (2019), §3.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada n = 1 saat 2^1 &gt; 1^2 tanpa menyadari bahwa kurva masih bersilangan kembali di n = 2, 3, dan 4.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Gabungan substitusi dan tabel</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui membaca soal; Menyusun; Menyelesaikan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan substitusi dan tabel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan substitusi dan tabel. Pada akhir subbab, pembaca sanggup membedakan membaca soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan substitusi dan tabel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca soal dalam gabungan substitusi dan tabel</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (membaca soal) diurai lebih dulu, sebab kekeliruan pada gabungan substitusi dan tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan substitusi dan tabel diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan substitusi dan tabel. Ruang subbab berikutnya ("Menyusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan substitusi dan tabel. Ke depan, hasilnya diteruskan ke "Menyusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan substitusi dan tabel dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Mengintegrasikan alur kerja hibrida: eksplorasi tabel untuk mengendus pola, substitusi untuk melihat struktur umum, lalu induksi untuk mengunci bukti.</p>
 
   <details>
-  <summary><h3>B. Menyusun</h3></summary>
-
+  <summary><h3>A. Alur kerja lima tahap: hitung, tabelkan, duga, sederhanakan, buktikan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan SOP kerja lima langkah ketika berhadapan dengan relasi rekursi baru yang bentuknya belum dikenal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun secara tepat dalam rangkaian gabungan substitusi dan tabel. Pada akhir subbab, pembaca sanggup membedakan menyusun dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan substitusi dan tabel.</p>
-
+  <p>Pembaca mampu menjalankan alur kerja hibrida terstruktur pada soal rekursi tidak baku dari awal sampai bukti akhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun dalam gabungan substitusi dan tabel</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tahap 1: hitung 6 suku pertama secara numerik dan simbolik.</li>
+    <li>Tahap 2: susun tabel selisih, rasio, atau residu.</li>
+    <li>Tahap 3: rumuskan kandidat bentuk tertutup f(n).</li>
+    <li>Tahap 4: cocokkan dengan satu sampai dua langkah substitusi mundur.</li>
+    <li>Tahap 5: sahkan dengan bukti induksi dan audit tiga titik awal.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — menyusun — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan substitusi dan tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Alur kerja hibrida adalah strategi pemecahan masalah yang menggabungkan pengamatan data (tabel) dan penalaran struktur (substitusi + induksi) secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Siklus: Data (n=0..5) -&gt; Tabel pola -&gt; Dugaan f(n) -&gt; Uji substitusi -&gt; Bukti induksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan substitusi dan tabel yang memuat menyusun: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada menyusun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada a_n = 2a_{n-1} + 2n - 1, a_0 = 1: tabel memberi 1, 3, 9, 23, 53, 115. Residu terhadap 4*2^n tidak rapi, namun periksa selisih: Delta = 2, 6, 14, 30, 62; Delta_2 = 4, 8, 16, 32 (= 2^{n+2}!). Maka Delta = 2^{n+2} - 2, sehingga a_n = 4*2^n - 2n - 3. Uji n=0: 4-0-3=1, n=1: 8-2-3=3, n=2: 16-4-3=9, n=3: 32-6-3=23. Bukti induksi: 2(4*2^{k-1}-2(k-1)-3)+2k-1 = 4*2^k - 2k - 3. Latihan: Gunakan alur 5 tahap untuk a_n = a_{n-1} + 2n + 3, a_0 = 0. Kunci: Tabel 0, 5, 12, 21, 32 =&gt; Delta_1 = 5, 7, 9, 11 =&gt; Delta_2 = 2 (konstan) =&gt; a_n = n^2 + 4n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan substitusi dan tabel. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk rekursi satu variabel berstruktur jelas; masalah multi-suku berorde tinggi lebih baik dialihkan ke Buku 14/15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menyusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyintesis Bab 2, 8, 9, dan 10 menjadi satu disiplin kerja. Sumber: Epp (2020), §5.7; Graham, Knuth, &amp; Patashnik (1994), Ch. 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melewatkan tahap 5 (bukti induksi) karena merasa tabel sudah sangat meyakinkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>B. Menemukan rumus Josephus sederhana lewat tabel dan substitusi</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji masalah klasik Josephus (setiap orang kedua tersingkir) sebagai demonstrasi puncak kekuatan tabel + substitusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian gabungan substitusi dan tabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merekonstruksi dan membuktikan rumus tertutup Josephus J(n) = 2*l + 1 untuk n = 2^m + l menggunakan tabel nilai dan substitusi biner.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan dalam gabungan substitusi dan tabel</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menyusun tabel J(n) untuk n = 1 sampai 16.</li>
+    <li>Pengamatan pola: J(n) selalu ganjil dan reset ke 1 tepat di pangkat dua n = 2^m.</li>
+    <li>Penulisan rekursi paritas: J(2k) = 2J(k) - 1 dan J(2k+1) = 2J(k) + 1.</li>
+    <li>Rumus dugaan: tulis n = 2^m + l (0 &lt;= l &lt; 2^m), maka J(n) = 2l + 1.</li>
+    <li>Pembuktian dengan induksi kuat memisahkan kasus genap dan ganjil.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyelesaikan, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyelesaikan) diurai lebih dulu, sebab kekeliruan pada gabungan substitusi dan tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fungsi Josephus J(n) menyatakan nomor posisi terakhir yang bertahan dari n orang melingkar ketika setiap orang kedua tersingkir berurutan (J(1) = 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyelesaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyelesaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>J(2k) = 2J(k) - 1; J(2k+1) = 2J(k) + 1; solusi tertutup: J(2^m + l) = 2l + 1 untuk m &gt;= 0 dan 0 &lt;= l &lt; 2^m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan substitusi dan tabel yang memuat menyelesaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada menyelesaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyelesaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyelesaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk n = 13 = 2^3 + 5 (m = 3, l = 5), J(13) = 2(5) + 1 = 11. Cek dari J(13) = 2J(6)+1 = 2(2J(3)-1)+1 = 4J(3)-1 = 4(2J(1)+1)-1 = 4(3)-1 = 11. Latihan: Hitung J(20) dan J(31). Kunci: 20 = 16 + 4 =&gt; J(20) = 2(4)+1 = 9; 31 = 16 + 15 =&gt; J(31) = 2(15)+1 = 31.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan substitusi dan tabel. Ruang subbab sebelumnya ("Menyusun") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada langkah eliminasi k = 2; variasi Josephus umum k &gt;= 3 tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan gabungan Bab 7 (pembagian dua), Bab 8 (tabel), dan Bab 9 (induksi). Sumber: Graham, Knuth, &amp; Patashnik (1994), §1.3, hlm. 8-12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyelesaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah menetapkan m sehingga l &gt;= 2^m (misal menulis 13 = 4 + 9 alih-alih 8 + 5).</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>C. Membaca suku pengali dan pergeseran saat tabel tampak acak</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan cara memakai selisih bertingkat untuk menyingkap pola eksponensial yang bercampur polinomial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan substitusi dan tabel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengekstrak basis eksponensial r dari barisan campuran A*r^n + p(n) menggunakan tabel selisih bertingkat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan substitusi dan tabel</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ciri unik: jika a_n = A*r^n + p(n) berderajat d, maka Delta^{d+1} a_n menjadi murni eksponensial.</li>
+    <li>Penghapusan komponen polinomial dengan mengambil selisih berulang.</li>
+    <li>Penemuan basis r dari rasio baris selisih yang telah bersih.</li>
+    <li>Menghitung sisa residu a_n - A*r^n untuk menemukan p(n).</li>
+    <li>Verifikasi akhir memakai persamaan rekursi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan substitusi dan tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Operator selisih tingkat (d+1) memusnahkan seluruh polinomial berderajat &lt;= d sambil mempertahankan suku eksponensial A*r^n dengan faktor pengali (r - 1)^{d+1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jika a_n = A*r^n + c_1*n + c_0, maka Delta^2 a_n = A*(r-1)^2 * r^n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada barisan dari a_n = 2a_{n-1} - n + 1 (a_0 = 3), enam suku awalnya adalah 3, 6, 11, 20, 37, 70. Selisih pertama Delta_1 = 3, 5, 9, 17, 33; selisih kedua Delta_2 = 2, 4, 8, 16 (rasio tepat r = 2). Karena Delta_2(0) = A*(2-1)^2 = 2, diperoleh A = 2. Residu a_n - 2*2^n = 1, 2, 3, 4, 5, 6 = n + 1, sehingga a_n = 2^{n+1} + n + 1. Latihan: Jika barisan memenuhi Delta_2 = 1, 3, 9, 27, tentukan nilai r dan koefisien A untuk suku A*r^n. Kunci: r = 3, A*(3-1)^2 = 1 memberi 4A = 1, sehingga A = 1/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan substitusi dan tabel. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Memeriksa indeks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk eksponensial tunggal plus polinomial berderajat rendah (d &lt;= 2).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa indeks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Pengembangan langsung dari Bab 8.A dan Bab 8.B. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.6; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung Delta_2 saat r = 2 sehingga keliru mengira hanya Delta_1 yang bisa dipakai untuk mencari rasio.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa indeks</h3></summary>
-
+  <summary><h3>D. Rekursi terpotong dan perubahan aturan di ambang n*</h3></summary>
+  <p><strong>Catatan:</strong> Menangani rekursi yang memakai dua aturan berbeda sebelum dan sesudah ambang batas tertentu n*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa indeks secara tepat dalam rangkaian gabungan substitusi dan tabel. Pada akhir subbab, pembaca sanggup membedakan memeriksa indeks dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan substitusi dan tabel.</p>
-
+  <p>Pembaca mampu memecah domain menjadi dua segmen (tabel untuk n &lt;= n* dan substitusi bergeser untuk n &gt; n*).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa indeks dalam gabungan substitusi dan tabel</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gunakan tabel langsung untuk menghitung nilai hingga ambang a_{n*}.</li>
+    <li>Gunakan a_{n*} sebagai kondisi awal baru bagi segmen kedua.</li>
+    <li>Terapkan pergeseran indeks Bab 4.E pada domain n &gt; n*.</li>
+    <li>Gabungkan solusi sebagai fungsi bercabang (piecewise).</li>
+    <li>Periksa kontinuitas nilai tepat di batas n = n*.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa indeks sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — memeriksa indeks — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan substitusi dan tabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rekursi bersegmen memiliki aturan a_n = G_1(a_{n-1}, n) untuk n &lt;= n* dan a_n = G_2(a_{n-1}, n) untuk n &gt; n*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa indeks diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa indeks pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selesaikan segmen 1 sampai memperoleh a_{n*}; kemudian selesaikan segmen 2 dengan kondisi awal baru a_{n*}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa indeks dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa indeks, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa indeks yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa indeks dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Misalkan a_0 = 1, untuk 1 &lt;= n &lt;= 3 berlaku a_n = a_{n-1} + 2, lalu untuk n &gt;= 4 berlaku a_n = 2a_{n-1}. Tabel segmen 1: a_1=3, a_2=5, a_3=7. Segmen 2: mulai a_3 = 7, maka a_n = 7*2^{n-3} untuk n &gt;= 3. Cek n = 3: 7*1 = 7; n = 4: 7*2 = 14. Latihan: Tentukan a_n bila a_0 = 2, a_n = 2a_{n-1} untuk n &lt;= 2, dan a_n = a_{n-1} + 5 untuk n &gt;= 3. Kunci: Segmen 1 memberi a_1 = 4, a_2 = 8; segmen 2 memberi a_n = 8 + 5(n - 2) = 5n - 2 untuk n &gt;= 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan substitusi dan tabel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk dua segmen dengan satu titik pindah n* yang tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa indeks kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan substitusi dan tabel untuk dipakai pada bab berikutnya, "Kajian kasus pembelahan bakteri". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa indeks sebagai bahan mentahnya.</p>
+  <p>Penerapan gabungan Bab 4.E, Bab 8, dan Bab 10.B. Sumber: Epp (2020), §5.6-5.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan nilai awal segmen 2 memakai a_0 = 1 alih-alih nilai jembatan a_{n*}.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Menyusun lembar kerja evaluasi mandiri untuk soal tak dikenal</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan format catatan kerja ringkas satu halaman agar penyelesaian tetap rapi dan mudah diaudit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengorganisasi pemecahan soal rekursi tak dikenal ke dalam lima kotak terpisah: spesifikasi, eksplorasi, metode, bukti, dan audit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kotak 1: tulis ulang relasi, nilai awal, dan domain secara persis.</li>
+    <li>Kotak 2: hitung tabel 5–6 suku pertama tanpa menyederhanakan simbol.</li>
+    <li>Kotak 3: catat pemilihan metode dan penurunan rumus kandidat.</li>
+    <li>Kotak 4: tulis bukti induksi formal 4 baris.</li>
+    <li>Kotak 5: lakukan uji silang 3 nilai awal dan 1 substitusi umum.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lembar kerja evaluasi mandiri adalah templat terstruktur untuk mencegah galat proses saat menangani rekursi baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Format: [Relasi &amp; Domain] -&gt; [Tabel] -&gt; [Metode &amp; Penurunan] -&gt; [Induksi] -&gt; [Audit].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Terapkan templat pada a_n = 2a_{n-1} + 3, a_1 = 2: Kotak 1 (n&gt;=2, a_1=2); Kotak 2 (2, 7, 17, 37); Kotak 3 (substitusi k=n-1 -&gt; 2^{n-1}(2) + 3(2^{n-1}-1) = 5*2^{n-1} - 3); Kotak 4 (induksi); Kotak 5 (uji n=1: 5-3=2, n=2: 10-3=7, n=3: 20-3=17). Latihan: Terapkan format 5 kotak untuk menyelesaikan a_n = a_{n-1} + 2n, a_1 = 3. Kunci: a_n = 3 + sum_{k=2}^{n} 2k = 3 + n(n+1) - 2 = n^2 + n + 1 (cek: a_1=3, a_2=7, a_3=13).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Alat bantu disiplin kerja untuk seluruh materi buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca menghadapi studi kasus utuh di Bab 18. Sumber: Epp (2020), §5.7; Rosen (2019), §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan coretan eksplorasi dengan langkah pembuktian akhir sehingga alur logika sulit diikuti ulang.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus pembelahan bakteri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penyelesaian Rekursi: Substitusi dan Metode Penjumlahan" (Bidang Matematika, cabang Matematika Diskrit, kelompok 03. Rekursi dan Fungsi Pembangkit). Isi bab bergerak melalui membaca aturan pembelahan; Menyusun rekursi; Menyelesaikan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembelahan bakteri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup berjumlah enam subbab yang menerapkan seluruh perangkat substitusi, penjumlahan, tabel, dan taksiran laju pertumbuhan pada dinamika populasi pembelahan bakteri dari model ideal hingga model terbatas.</p>
 
   <details>
-  <summary><h3>A. Membaca aturan pembelahan</h3></summary>
-
+  <summary><h3>A. Model pembelahan ideal: substitusi eksponensial murni</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pertumbuhan bakteri yang membelah menjadi dua setiap siklus waktu tetap tanpa hambatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan pembelahan secara tepat dalam rangkaian kajian kasus pembelahan bakteri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca aturan pembelahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan model P_n = 2P_{n-1} dengan populasi awal P_0 serta membandingkan pengaruh perubahan P_0 terhadap waktu pencapaian ambang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca aturan pembelahan dalam kajian kasus pembelahan bakteri</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penetapan siklus waktu diskrit n sebagai banyaknya generasi.</li>
+    <li>Penyelesaian substitusi mundur menghasilkan P_n = P_0 * 2^n.</li>
+    <li>Perhitungan waktu t untuk mencapai ambang populasi M: n = ceil(log_2(M / P_0)).</li>
+    <li>Evaluasi angka konkret pada n = 10, 20, dan 30 generasi.</li>
+    <li>Catatan bahwa ukuran P_0 hanya menggeser waktu secara logaritmik.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca aturan pembelahan dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — membaca aturan pembelahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembelahan bakteri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada pembelahan biner ideal, setiap bakteri membelah tepat menjadi dua setiap satu generasi: P_n = 2P_{n-1} untuk n &gt;= 1 dengan P_0 &gt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca aturan pembelahan bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca aturan pembelahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>P_n = P_0 * 2^n. Untuk mencapai P_n &gt;= M diperlukan n &gt;= ceil(log_2(M / P_0)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembelahan bakteri diambil kasus yang memuat membaca aturan pembelahan, lalu membaca aturan pembelahan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca aturan pembelahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca aturan pembelahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika P_0 = 100 bakteri membelah setiap 20 menit, setelah 2 jam (n = 6 generasi) diperoleh P_6 = 100 * 2^6 = 6.400 bakteri. Untuk mencapai 100.000 bakteri dibutuhkan n = ceil(log_2 1000) = 10 generasi (200 menit). Latihan: Tentukan berapa generasi yang dibutuhkan agar P_0 = 50 tumbuh menjadi sedikitnya 51.200 bakteri. Kunci: 51.200/50 = 1.024 = 2^{10}, tepat n = 10 generasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembelahan bakteri. Ruang subbab berikutnya ("Menyusun rekursi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menganalisis model diskrit ideal yang diberikan; pemodelan biologis kontinu dN/dt = kN berada di Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan pembelahan meletakkan bekal bagi seluruh rangkaian kajian kasus pembelahan bakteri. Ke depan, hasilnya diteruskan ke "Menyusun rekursi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus pembelahan bakteri dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 2.A dan Bab 10.C. Sumber: Rosen (2019), §8.1; Epp (2020), §5.6-5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membaca aturan pembelahan, kekeliruan khas pembaca adalah tertukar antara membaca aturan pembelahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah menghitung banyak generasi dalam 2 jam (menulis n = 2 bukan 6 ketika satu generasi berdurasi 20 menit).</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun rekursi</h3></summary>
-
+  <summary><h3>B. Model pembelahan disertai pemanenan atau kematian tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan pengurangan konstan -K di setiap siklus untuk memodelkan pengambilan sampel atau pemberian antibiotik dosis tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rekursi secara tepat dalam rangkaian kajian kasus pembelahan bakteri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun rekursi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan P_n = 2P_{n-1} - K dan menentukan ambang kritis P_0 agar populasi tumbuh, tetap stabil, atau punah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun rekursi dalam kajian kasus pembelahan bakteri</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penyelesaian substitusi: P_n = 2^n * (P_0 - K) + K.</li>
+    <li>Tiga rezim populasi: P_0 &gt; K (tumbuh eksponensial), P_0 = K (stabil), P_0 &lt; K (menyusut menuju punah).</li>
+    <li>Perhitungan tepat generasi kepunahan ketika P_0 &lt; K.</li>
+    <li>Validasi bahwa model hanya bermakna biologis selama P_n &gt;= 0.</li>
+    <li>Penerapan prinsip sensitivitas nilai awal dari Bab 10.C.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun rekursi, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — menyusun rekursi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembelahan bakteri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Model pembelahan dengan pemanenan tetap mengikuti P_n = 2P_{n-1} - K (K &gt; 0) untuk n &gt;= 1, dengan batasan domain fisik P_n &gt;= 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun rekursi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun rekursi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>P_n = K + (P_0 - K)*2^n. Bila P_0 &lt; K, populasi mencapai nol sekitar n ≈ log_2(K / (K - P_0)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembelahan bakteri yang memuat menyusun rekursi: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada menyusun rekursi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun rekursi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun rekursi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika P_0 = 80 dan K = 100 bakteri dipanen tiap siklus, maka P_n = 100 - 20*2^n: P_1 = 60, P_2 = 20, P_3 = -60 (punah di siklus ke-3!). Jika P_0 = 100, populasi konstan 100 selamanya. Jika P_0 = 105, P_n = 100 + 5*2^n tumbuh pesat. Latihan: Tentukan nilai minimum P_0 agar populasi tidak punah bila P_n = 2P_{n-1} - 50. Kunci: P_0 &gt;= 50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembelahan bakteri. Ruang subbab sebelumnya ("Membaca aturan pembelahan") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada nilai pemanenan tetap K; variasi pemanenan proporsional r*P_{n-1} masuk ke koefisien pengali.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan pembelahan" sebagai bekal masuk; tanpa bekal itu, menyusun rekursi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 2.C dan Bab 10.C. Sumber: Rosen (2019), §8.1; Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun rekursi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melanjutkan hitungan negatif seperti P_3 = -60 sebagai jumlah bakteri fisik tanpa mencatat titik kepunahan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>C. Model pembelahan dengan persentase bertahan dan penambahan koloni</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan skenario kultur yang mengalami laju kelangsungan hidup s (0 &lt; s &lt; 1) sekaligus inokulasi baru D per siklus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus pembelahan bakteri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyelesaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung solusi tertutup dan kapasitas kesetimbangan jangka panjang dari P_n = r*P_{n-1} + D dengan 0 &lt; r &lt; 1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus pembelahan bakteri</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Misal setiap siklus 60% bertahan (r = 0,6) lalu ditambah D = 200 sel.</li>
+    <li>Penurunan P_n = D/(1 - r) + (P_0 - D/(1 - r))*r^n.</li>
+    <li>Identifikasi daya dukung efektif P* = D/(1 - r).</li>
+    <li>Analisis kecepatan pendekatan menuju P* memakai rasio r^n.</li>
+    <li>Pembandingan hasil dari dua nilai awal berbeda P_0 &lt; P* dan P_0 &gt; P*.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (menyelesaikan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembelahan bakteri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model bertahan-dan-inokulasi dinyatakan oleh P_n = r*P_{n-1} + D dengan faktor retensi bersih 0 &lt; r &lt; 1 dan laju pemasukan D &gt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>P_n = P* + (P_0 - P*)*r^n dengan P* = D/(1 - r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembelahan bakteri diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan r = 0,6, D = 200, dan P_0 = 100: titik setimbang P* = 200/0,4 = 500. Maka P_n = 500 - 400*(0,6)^n. Uji n = 1: 500 - 240 = 260 (= 0,6*100 + 200). Latihan: Tentukan titik setimbang dan P_2 bila r = 0,5, D = 120, dan P_0 = 400. Kunci: P* = 240; P_2 = 240 + 160*(0,5)^2 = 280.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembelahan bakteri. Ruang subbab sebelumnya ("Menyusun rekursi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk parameter r dan D konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rekursi" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus pembelahan bakteri dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 14.C pada biologi kultur. Sumber: Epp (2020), §5.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan persentase kematian (0,4) sebagai nilai r alih-alih persentase bertahan (0,6).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Model asupan nutrisi bertahap (suku beban linear dan eksponensial)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pertumbuhan bakteri saat jumlah koloni yang ditambahkan ke cawan meningkat setiap siklus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pembelahan bakteri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyelesaikan P_n = 2P_{n-1} + c*2^n (kasus resonansi) dan P_n = P_{n-1} + d*n (penambahan murni bertingkat) memakai faktor penjumlah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pembelahan bakteri</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kasus resonansi P_n = 2P_{n-1} + c*2^n diselesaikan lewat pembagi 2^n.</li>
+    <li>Munculnya suku n*2^n yang tumbuh lebih cepat dari eksponensial murni.</li>
+    <li>Perbandingan laju pertumbuhan P_n = P_0*2^n versus (P_0 + c*n)*2^n.</li>
+    <li>Penggunaan tabel 5 generasi pertama untuk memverifikasi pola.</li>
+    <li>Pembuktian induksi formal untuk kedua model.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembelahan bakteri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kasus penambahan beresonansi terjadi ketika laju pertumbuhan input sebanding dengan faktor pembelahan intrinsik r = 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk P_n = 2P_{n-1} + c*2^n: bagi dengan 2^n =&gt; P_n/2^n = P_{n-1}/2^{n-1} + c =&gt; P_n = (P_0 + c*n)*2^n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembelahan bakteri yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika P_0 = 10 dan pada siklus ke-n ditambahkan 5*2^n sel baru, maka P_n = (10 + 5n)*2^n. Pada n = 3: (10 + 15)*8 = 200 sel; manual: P_1 = 20+10=30, P_2 = 60+20=80, P_3 = 160+40=200. Latihan: Selesaikan P_n = 3P_{n-1} + 2*3^n dengan P_0 = 4. Kunci: P_n = (4 + 2n)*3^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembelahan bakteri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Mencatat bentuk tertutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memuat kasus resonansi orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk tertutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 5.D dan Bab 13.C. Sumber: Graham, Knuth, &amp; Patashnik (1994), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor pengali n sehingga menulis jawaban keliru (P_0 + c)*2^n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat bentuk tertutup</h3></summary>
-
+  <summary><h3>E. Model dua fase: pertumbuhan bebas lalu fase melambat (bersegmen)</h3></summary>
+  <p><strong>Catatan:</strong> Menyambungkan dua rezim pertumbuhan berbeda sebelum dan sesudah nutrisi cawan mulai terbatas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk tertutup secara tepat dalam rangkaian kajian kasus pembelahan bakteri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat bentuk tertutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memodelkan kultur dua fase menggunakan tabel hingga ambang generasi n* dan substitusi bergeser sesudah n*.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk tertutup dalam kajian kasus pembelahan bakteri</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Fase 1 (n &lt;= n*): pembelahan ideal P_n = 2P_{n-1}.</li>
+    <li>Fase 2 (n &gt; n*): melambat akibat keterbatasan ruang menjadi P_n = P_{n-1} + K.</li>
+    <li>Penggunaan P_{n*} sebagai nilai awal jembatan.</li>
+    <li>Penggabungan rumus bercabang dan pengecekan di n = n*.</li>
+    <li>Interpretasi visual perubahan kurva eksponensial ke garis lurus.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk tertutup dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — mencatat bentuk tertutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembelahan bakteri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Model populasi dua fase adalah rekursi bersegmen dengan aturan peralihan tepat pada generasi ambang n*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk tertutup bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk tertutup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk n &lt;= n*: P_n = P_0 * 2^n. Untuk n &gt;= n*: P_n = P_0*2^{n*} + K*(n - n*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembelahan bakteri diambil kasus yang memuat mencatat bentuk tertutup, lalu mencatat bentuk tertutup dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk tertutup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk tertutup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan P_0 = 10, n* = 4 generasi, dan laju tambahan fase lambat K = 50 sel/siklus: pada fase 1, P_4 = 10*16 = 160. Pada fase 2, P_n = 160 + 50(n - 4) = 50n - 40. Uji n = 4: 160; n = 5: 210; n = 6: 260. Latihan: Hitung P_8 bila P_0 = 5, n* = 3 (P_n = 2P_{n-1}), dan fase 2 mengikuti P_n = P_{n-1} + 20. Kunci: P_3 = 40; P_8 = 40 + 20*(8 - 3) = 140.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembelahan bakteri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dibatasi pada model peralihan diskrit dua segmen; persamaan logistik nonlinear kontinu tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk tertutup kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Rekursi dan Fungsi Pembangkit. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus pembelahan bakteri dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung Bab 17.D. Sumber: Epp (2020), §5.6-5.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai 50n alih-alih 50(n - 4) sehingga terjadi lonjakan artifisial 200 sel di titik peralihan n = 4.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Evaluasi akhir kajian kasus dan perbandingan laju pertumbuhan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keempat model bakteri dalam satu tabel analisis dan menyusun kesimpulan terverifikasi dengan induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan seluruh model kajian kasus (ideal, panen, retensi-inokulasi, resonansi, dua fase) pada n = 1, 5, dan 10 serta memeriksa ketepatan masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan bentuk tertutup dan orde pertumbuhan setiap model.</li>
+    <li>Penentuan kapan model ideal kehilangan validitas biologisnya.</li>
+    <li>Penggunaan uji tiga lapis Bab 10.A pada seluruh rumus model.</li>
+    <li>Penulisan rangkuman rekomendasi berdasarkan kondisi kultur.</li>
+    <li>Pengantar menuju studi lanjutan di Buku 14 (akar karakteristik), Buku 15 (non-homogen), dan Buku 16 (fungsi pembangkit).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sintesis kajian kasus menilai perbedaan nilai prediksi, batas kesetimbangan, serta kepekaan terhadap nilai awal antar berbagai variasi relasi rekursi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek komprehensif: (1) Hitung P_1, P_5, P_{10} untuk tiap model; (2) Cocokkan terhadap iterasi tabel; (3) Nyatakan orde pertumbuhan dominan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan P_0 = 100 pada n = 5: model ideal 100*2^5 = 3.200; panen K = 50 memberi 50 + 50*32 = 1.650; resonansi c = 10 memberi (100 + 50)*32 = 4.800; retensi r = 0,6 dan D = 200 memberi 500 - 400*(0,6)^5 ≈ 468,9. Latihan: Tentukan model mana yang memiliki batas atas tetap saat n membesar tanpa batas dan hitung batasnya. Kunci: Model retensi-inokulasi (r &lt; 1), dengan batas P* = D/(1 - r) = 500.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup seluruh rangkaian Blueprint Buku 13; model dua spesies atau orde dua seperti kelinci Fibonacci dirujuk ke Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis seluruh materi Bab 1 hingga Bab 17 dan membuka gerbang menuju Buku 14–16. Sumber: Rosen (2019), §8.1-8.4; Graham, Knuth, &amp; Patashnik (1994), Ch. 1-2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan model dengan satuan waktu siklus berbeda tanpa menyamakan durasi satu generasi terlebih dahulu.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Cormen, T. H., Leiserson, C. E., Rivest, R. L., &amp; Stein, C. (2022). <em>Introduction to Algorithms</em>, ed. 4. MIT Press. ISBN 978-0-262-04630-5.</li>
+  <li>Epp, S. S. (2020). <em>Discrete Mathematics with Applications</em>, ed. 5. Cengage Learning. ISBN 978-0-357-11408-7.</li>
+  <li>Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994). <em>Concrete Mathematics: A Foundation for Computer Science</em>, ed. 2. Addison-Wesley. ISBN 978-0-201-55802-9.</li>
+  <li>Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015). <em>Mathematics for Computer Science</em>. MIT OpenCourseWare (CC BY-NC-SA 3.0). https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em>, ed. 8. McGraw-Hill Education. ISBN 978-1-259-67651-2. https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf</li>
+</ul>
