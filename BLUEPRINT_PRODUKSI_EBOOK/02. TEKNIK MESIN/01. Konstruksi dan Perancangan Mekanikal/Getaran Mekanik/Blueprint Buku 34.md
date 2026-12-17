@@ -68,7 +68,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rekaman getaran pipa akibat aliran turbulen tunak selama 60 detik menunjukkan nilai RMS konsisten di tiap blok 10 detik (cirinya stasioner).</p>
+  <p>Rekaman getaran pipa akibat aliran turbulen tunak selama 60 detik menunjukkan nilai RMS konsisten di tiap blok 10 detik (cirinya stasioner). Latihan: jika μ = 0 dan x_rms = 3,5 mm/s, tentukan varians σ² (kunci: 12,25 mm²/s²).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku pada fase start-up, pengereman, atau kejut tunggal (non-stasioner).</p>
@@ -355,7 +355,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sinyal acak pita sempit berpusat di 50 Hz menunjukkan kurva autokorelasi berbentuk kosinus 50 Hz yang meluruh perlahan seiring τ membesar.</p>
+  <p>Sinyal acak pita sempit berpusat di 50 Hz menunjukkan kurva autokorelasi berbentuk kosinus 50 Hz yang meluruh perlahan seiring τ membesar. Latihan: bila R_xx(0) = 9,0 g², hitung g_rms (kunci: 3,0 g).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Disajikan konseptual tanpa pembuktian integral kompleks mendalam.</p>
@@ -790,7 +790,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada rekaman uji yang memiliki satu glitch besar, CF melesat tidak wajar sementara kurtosis berubah lebih proporsional sesuai kepadatan impuls.</p>
+  <p>Pada rekaman uji yang memiliki satu glitch besar, CF melesat tidak wajar sementara kurtosis berubah lebih proporsional sesuai kepadatan impuls. Latihan: sinus 4,0 g peak memiliki CF = 1,414; tentukan g_rms (kunci: 2,83 g).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai CF dan K sama-sama kehilangan makna bila sinyal mengalami clipping ADC.</p>
@@ -860,7 +860,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menghitung kurtosis pada rekaman pendek 200 sampel derau Gaussian dapat memberi nilai acak antara 2,2 hingga 4,5 tanpa ada cacat fisik.</p>
+  <p>Menghitung kurtosis pada rekaman pendek 200 sampel derau Gaussian dapat memberi nilai acak antara 2,2 hingga 4,5 tanpa ada cacat fisik. Latihan: untuk 10.000 sampel sinyal y dengan μ = 0, sebutkan langkah wajib sebelum pangkat 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan durasi rekaman panjang yang dibahas pada Bab 21.</p>
@@ -1511,7 +1511,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sistem berredaman kecil (ζ = 0,01, f_n = 10 Hz) yang didorong gaya 10,5 Hz mengalami denyut 0,5 Hz yang baru tenang setelah sekitar 50 detik.</p>
+  <p>Sistem berredaman kecil (ζ = 0,01, f_n = 10 Hz, ω_n = 62,83 rad/s) yang didorong gaya 10,5 Hz mengalami denyut 0,5 Hz dengan τ = 1/(ζ·ω_n) = 1,59 detik sehingga peluruhan hingga tunak (~5τ) memakan waktu sekitar 8 detik (bukan 50 detik). Latihan: hitung 5τ bila f_n = 5 Hz dan ζ = 0,02 (kunci: 7,96 s).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada sistem berredaman sedang (ζ &gt; 0,05), transien cepat menghilang sehingga beating resonan jarang terlihat.</p>
@@ -1728,7 +1728,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sinyal 2,0 mm/s (1×) + 2,0 mm/s (2×) sefasa memiliki RMS = 2,83 mm/s, namun puncak sesaatnya bisa melampaui 3,5× lebih tinggi dari satu komponen.</p>
+  <p>Sinyal 2,0 mm/s RMS (1×) + 2,0 mm/s RMS (2×) sefasa memiliki RMS gabungan √(4+4) = 2,83 mm/s RMS, sedangkan puncak masing-masing 2,83 mm/s sehingga puncak sesaat gabungan maksimum mencapai 5,66 mm/s (2× puncak satu komponen, atau 2,83× nilai RMS satu komponen). Latihan: hitung RMS dan puncak maksimum untuk 3,0 mm/s RMS (1×) + 1,0 mm/s RMS (2×) (kunci: 3,16 mm/s RMS; 5,66 mm/s puncak).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Relevan terhadap evaluasi ISO 20816 dan batas simpangan mesin.</p>
@@ -1875,7 +1875,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pegas daun kendaraan yang menyentuh bumper karet (jounce bumper) mengalami kenaikan kekakuan tajam ketika beban melewati lubang jalan.</p>
+  <p>Pegas daun kendaraan yang menyentuh bumper karet (jounce bumper) mengalami kenaikan kekakuan tajam ketika beban melewati lubang jalan. Latihan: bila F(x) = 1.000x + 5.000x³ (N), hitung F pada x = 0,1 m (kunci: 105 N).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hindari memaksa operasi tunak pada zona hardening ekstrem tanpa evaluasi lelah.</p>
@@ -1910,7 +1910,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin pengayun berayun pada sudut 45° memiliki periode lebih lama sekitar ~4% dibanding sudut kecil karena sifat softening sinus.</p>
+  <p>Mesin pengayun berayun pada sudut 45° memiliki periode lebih lama sekitar ~4% dibanding sudut kecil karena sifat softening sinus. Latihan: untuk sin(0,5) = 0,4794 vs pendekatan linier 0,5, hitung selisih pelunakan (kunci: -4,1%).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kelonggaran baut juga dapat tampak seperti softening sementara di sekitar titik nol.</p>
@@ -1945,7 +1945,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila frekuensi puncak braket karet bergeser dari 42 Hz (uji pelan) menjadi 48 Hz (uji keras), itu bukti langsung perilaku hardening.</p>
+  <p>Bila frekuensi puncak braket karet bergeser dari 42 Hz (uji pelan) menjadi 48 Hz (uji keras), itu bukti langsung perilaku hardening. Latihan: bila uji pelan f_n = 40 Hz dan uji keras f_n = 46 Hz, tentukan sifat pegas (kunci: hardening).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas pemodelan linier diuraikan lanjut pada Bab 17.</p>
@@ -1987,7 +1987,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kipas berpegas hardening yang dinaikkan putarannya pelan, amplitudo terus merangkak tinggi melampaui f₀ sebelum tiba-tiba jatuh bebas.</p>
+  <p>Pada kipas berpegas hardening yang dinaikkan putarannya pelan, amplitudo terus merangkak tinggi melampaui f₀ sebelum tiba-tiba jatuh bebas. Latihan: identifikasi arah kemiringan puncak untuk pegas α = -200 N/m³ (kunci: ke kiri).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Disajikan secara kualitatif tanpa penurunan perturbasi panjang.</p>
@@ -2022,7 +2022,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji penggetar shaker pada bantalan karet keras menunjukkan lompatan turun di 68 Hz saat sweep naik, tetapi baru melompat naik kembali di 58 Hz saat sweep turun.</p>
+  <p>Uji penggetar shaker pada bantalan karet keras menunjukkan lompatan turun di 68 Hz saat sweep naik, tetapi baru melompat naik kembali di 58 Hz saat sweep turun. Latihan: pada run-up melompat turun di 68 Hz dan coast-down naik di 58 Hz, hitung lebar pita histeresis (kunci: 10 Hz).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sistem linier selalu memberikan kurva run-up dan coast-down yang berimpit sempurna (tanpa lup).</p>
@@ -2246,7 +2246,7 @@
 
   <h4>Keterkaitan</h4>
   <p>Disebut pula pada rujukan standar ISO 20816-3.</p>
-  <p><strong>Sumber:</strong> ISO 20816-3:2022 &amp; Mobley, R. K. (2002).</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4 &amp; Mobley, R. K. (2002), An Introduction to Predictive Maintenance (Ed. 2), Bab 6.</p>
 
   </details>
 
@@ -2351,7 +2351,7 @@
 
   <h4>Keterkaitan</h4>
   <p>Menekankan disiplin pencatatan operasi Bab 24.</p>
-  <p><strong>Sumber:</strong> IEEE Std 519 / Praktik Analisis Motor VFD.</p>
+  <p><strong>Sumber:</strong> Mobley, R. K. (2002), An Introduction to Predictive Maintenance (Ed. 2), Bab 6.</p>
 
   </details>
 
@@ -2491,7 +2491,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah &#x27;puncak misterius&#x27; di 312 Hz pada rekaman pertama yang bergeser ke 318 Hz pada rekaman kedua langsung terbukti hanya gerigi acak biasa.</p>
+  <p>Sebuah &#x27;puncak misterius&#x27; di 312 Hz pada rekaman pertama yang bergeser ke 318 Hz pada rekaman kedua langsung terbukti hanya gerigi acak biasa. Latihan: bila puncak 312 Hz bergeser ke 318 Hz pada rekaman kedua, simpulkan jenisnya (kunci: gerigi acak).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terutama wajib dilakukan saat mengevaluasi pipa turbulen (Bab 14).</p>
@@ -2779,7 +2779,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Transisi dari kuadran RMS rendah/K tinggi menuju RMS tinggi/K tinggi adalah sinyal perkembangan kerusakan klasik.</p>
+  <p>Transisi dari kuadran RMS rendah/K tinggi menuju RMS tinggi/K tinggi adalah sinyal perkembangan kerusakan klasik. Latihan: tempatkan mesin ber-RMS 1,2 mm/s dan K = 6,2 ke kuadran matriks (kunci: impak awal lokal).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Diagnosis pasti komponen tetap mengikuti prosedur Buku 35.</p>
@@ -3326,7 +3326,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada getaran 100 Hz: selama T = 10 detik (1.000 siklus), puncak ekstrem ≈ 3,72σ; selama 10 jam (3,6×10⁶ siklus) naik ke ≈ 5,49σ!</p>
+  <p>Pada getaran 100 Hz: selama T = 10 detik (N = 1.000 siklus), puncak ekstrem yang diharapkan adalah 3,72 + 0,16 = 3,87σ; selama 10 jam (N = 3,6×10⁶ siklus) naik menjadi 5,49 + 0,11 = 5,60σ. Latihan: hitung CF_exp untuk f₀₊ = 50 Hz dan T = 200 detik (kunci: 4,44σ).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jangan kaget bila puncak 4,5σ muncul sesekali pada uji ketahanan durasi panjang.</p>
@@ -3510,7 +3510,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Baut kaki pompa yang longgar 0,3 mm memungkinkan pelat bergerak bebas lalu membentur mur dengan suara ketukan tajam tiap putaran.</p>
+  <p>Baut kaki pompa yang longgar 0,3 mm memungkinkan pelat bergerak bebas lalu membentur mur dengan suara ketukan tajam tiap putaran. Latihan: untuk d = 0,2 mm dan k = 50 kN/m, hitung gaya saat x = 0,5 mm (kunci: 15 N).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model eksak memerlukan simulasi numerik langkah waktu (time-stepping).</p>
@@ -4021,7 +4021,7 @@
 
   <h4>Keterkaitan</h4>
   <p>Pertimbangan kritis bagi desain braket ringan dan papan PCB.</p>
-  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Bab 8 &amp; Budynas-Nisbett, Shigley&#x27;s Mechanical Engineering Design.</p>
+  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Vibration Analysis for Electronic Equipment (Ed. 3), Bab 8 &amp; Budynas, R. G., &amp; Nisbett, J. K. (2020), Shigley&#x27;s Mechanical Engineering Design (Ed. 11), Bab 6.</p>
 
   </details>
 
@@ -4091,7 +4091,7 @@
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi konsep momen spektral Bab 5D.</p>
-  <p><strong>Sumber:</strong> Dirlik, T. (1985), PhD Thesis, University of Warwick.</p>
+  <p><strong>Sumber:</strong> Dirlik, T. (1985), Application of Computers in Fatigue Analysis (PhD Thesis, University of Warwick).</p>
 
   </details>
 
@@ -4161,7 +4161,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji jatuh telepon genggam setinggi 1 m berlangsung hanya beberapa milidetik dan wajib dievaluasi dengan percepatan puncak/SRS, bukan nilai g RMS.</p>
+  <p>Uji jatuh telepon genggam setinggi 1 m berlangsung hanya beberapa milidetik dan wajib dievaluasi dengan percepatan puncak/SRS, bukan nilai g RMS. Latihan: pulsa 5 ms dalam rekaman 10 s mengalami pengenceran faktor berapa? (kunci: 2.000×).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bila pulsa kejut berulang periodik rapat, tetap cek spektrum energi total.</p>
@@ -4595,7 +4595,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu baut pengikat motor 30 kW yang kendor dapat menaikkan getaran vertikal dari 1,5 mm/s menjadi 6,5 mm/s secara tiba-tiba saat beban berubah.</p>
+  <p>Satu baut pengikat motor 30 kW yang kendor dapat menaikkan getaran vertikal dari 1,5 mm/s menjadi 6,5 mm/s secara tiba-tiba saat beban berubah. Latihan: hitung rasio V/H bila V = 6,5 mm/s dan H = 1,8 mm/s (kunci: 3,61).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kencangkan baut dengan pola silang sesuai torsi spesifikasi.</p>
@@ -5065,7 +5065,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pompa sentrifugal, laju alir 30% di bawah BEP menaikkan lantai derau acak 5–10 dB meski tidak ada kerusakan komponen baru.</p>
+  <p>Pada pompa sentrifugal, laju alir 30% di bawah BEP menaikkan lantai derau acak 5–10 dB meski tidak ada kerusakan komponen baru. Latihan: sebutkan 3 parameter proses wajib pompa saat mengambil PSD.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lengkapi standar pencatatan Buku 33 Bab 10B.</p>
