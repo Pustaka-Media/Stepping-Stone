@@ -1,4429 +1,1227 @@
-<h1>Jalur dan Sirkuit Euler</h1>
+<h1>Derangemen dan Aplikasi Inklusi-Eksklusi</h1>
 
-<h2>Daftar Bab Buku 20</h2>
+<h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> jalur dan sirkuit Euler beserta syarat derajat genap serta masalah jembatan Königsberg; keterhubungan dasar menjadi milik Buku 19, sirkuit Hamilton menjadi milik Buku 21, pewarnaan graf menjadi milik Buku 23.</p>
+<p><strong>Batas Cakupan:</strong> derangemen (permutasi tanpa titik tetap), bilangan rencontres, polinomial benteng, masalah ménages, permanen matriks larangan, algoritma pembangkitan derangemen acak seragam, serta aplikasi prinsip inklusi-eksklusi pada surjeksi, teori bilangan, dan larangan berdampingan. Bukti dasar prinsip inklusi-eksklusi menjadi milik Buku 09, teorema binomial dan multinomial menjadi milik Buku 07–08, prinsip dan pemilihan dasar menjadi milik Buku 01–06, pembuktian bijektif umum menjadi milik Buku 11, teori fungsi pembangkit formal lengkap menjadi milik Buku 16, identitas operasi himpunan abstrak menjadi milik cabang Logika Matematika Buku 23, dan distribusi Poisson kontinu menjadi milik cabang Probabilitas Buku 03.</p>
+
+<p><strong>Standar Disiplin (01. Matematika):</strong> seluruh definisi formal, domain, notasi (<code>D_n</code>, <code>D_{n,k}</code>, <code>M_n</code>, <code>R_B(x)</code>, <code>S(m,n)</code>, <code>φ(n)</code>, <code>μ(d)</code>, <code>perm(A)</code>), contoh tandingan, dan verifikasi numerik diselaraskan dengan konvensi literatur kombinatorika akademik dan barisan OEIS A000166.</p>
+
 
 <details>
-<summary><h2>Bab 1: Gagasan jalur Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui semua sisi dilewati sekali; Contoh jembatan Königsberg; Membedakan dengan lintasan biasa; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan jalur Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Jalur Euler dan Lintasan Sisi</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka memformulasikan konsep jejak (trail), jalan (walk), dan jalur Euler pada multigraf serta pseudograf tak berarah berdasarkan kerangka Bondy dan Murty (2008). Pembahasan membedakan pengulangan simpul yang diperbolehkan dari larangan pengulangan sisi tanpa masuk ke syarat derajat penuh yang diuji pada Bab 3 dan Bab 4.</p>
   <details>
-  <summary><h3>A. Semua sisi dilewati sekali</h3></summary>
-
+  <summary><h3>A. Perjalanan menyusuri seluruh sisi tepat sekali</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini ialah definisi formal jejak penjelajah sisi dan perbedaannya dari jalan biasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan semua sisi dilewati sekali secara tepat dalam rangkaian gagasan jalur Euler. Pada akhir subbab, pembaca sanggup membedakan semua sisi dilewati sekali dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jalur Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok semua sisi dilewati sekali dalam gagasan jalur Euler</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti semua sisi dilewati sekali sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (semua sisi dilewati sekali) diurai lebih dulu, sebab kekeliruan pada gagasan jalur Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur semua sisi dilewati sekali diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi semua sisi dilewati sekali pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus semua sisi dilewati sekali dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada semua sisi dilewati sekali, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data semua sisi dilewati sekali yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang semua sisi dilewati sekali dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh jembatan Königsberg") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, semua sisi dilewati sekali meletakkan bekal bagi seluruh rangkaian gagasan jalur Euler. Ke depan, hasilnya diteruskan ke "Contoh jembatan Königsberg", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil semua sisi dilewati sekali sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menguji apakah suatu barisan simpul-sisi memenuhi syarat jejak Euler terbuka atau tertutup pada graf hingga tak berarah.</p>
+  <h4>Poin bahasan</h4><p>Urutan bergantian simpul dan sisi; ketiadaan sisi berulang; pembolehan kunjungan ulang simpul; perbedaan istilah jejak Euler (Eulerian trail) dan tur Euler (Eulerian tour) menurut Bondy &amp; Murty (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf G = (V, E), jalan W = (v_0, e_1, v_1, ..., e_k, v_k) memuat pasangan ujung {v_{i-1}, v_i} = e_i. Jalan menjadi jejak bila e_i != e_j untuk setiap i != j. Jejak disebut jejak Euler apabila himpunan {e_1, ..., e_k} sama dengan E dan panjang k = |E|. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan keabsahan jejak dilakukan tiga langkah: (1) pastikan setiap e_i menghubungkan v_{i-1} dan v_i di G; (2) pastikan kardinalitas himpunan sisi yang dilalui tepat |E|; (3) periksa kesamaan v_0 dan v_k untuk membedakan bentuk tertutup dari terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf jalur P_4 dengan simpul {a, b, c, d} dan sisi e_1=ab, e_2=bc, e_3=cd, barisan (a, e_1, b, e_2, c, e_3, d) berpanjang 3 = |E| tanpa pengulangan sisi sehingga sah sebagai jejak Euler terbuka. Latihan: uji barisan (a, b, c, b, a) pada segitiga berjajar dengan ekor ab dan simpul d terhubung ke c; tentukan apakah semua sisi terpakai tepat sekali.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada graf hingga tak berarah dengan sisi tak berbobot; pengujian keterhubungan global dibahas terpisah di Buku 19, dan bobot sisi baru muncul pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan istilah simpul, sisi, serta insidensi dari Buku 17 dan menjadi fondasi definisi sirkuit Euler pada Bab 2 serta klasifikasi derajat Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan jejak Euler dengan lintasan sederhana (simple path) sehingga keliru menolak rute yang melewati satu simpul dua kali.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh jembatan Königsberg</h3></summary>
-
+  <summary><h3>B. Hierarki jalan, jejak, lintasan, dan sirkuit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memetakan empat kelas urutan simpul-sisi agar istilah tidak tertukar sepanjang buku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jembatan Königsberg secara tepat dalam rangkaian gagasan jalur Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh jembatan Königsberg — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh jembatan Königsberg dalam gagasan jalur Euler</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jembatan Königsberg, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh jembatan Königsberg) diurai lebih dulu, sebab kekeliruan pada gagasan jalur Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jembatan Königsberg.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jembatan Königsberg, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan jalur Euler yang memuat contoh jembatan Königsberg: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada contoh jembatan Königsberg baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jembatan Königsberg diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jembatan Königsberg, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jalur Euler. Ruang subbab sebelumnya ("Semua sisi dilewati sekali") dan subbab berikutnya ("Membedakan dengan lintasan biasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Semua sisi dilewati sekali" sebagai bekal masuk; tanpa bekal itu, contoh jembatan Königsberg kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membedakan dengan lintasan biasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh jembatan Königsberg ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan barisan simpul-sisi ke dalam jalan, jejak, lintasan, sirkuit, atau siklus menggunakan kriteria keunikan simpul dan sisi.</p>
+  <h4>Poin bahasan</h4><p>Matriks kriteria buka/tutup versus simpul unik/sisi unik; notasi Diestel (2017) dibandingkan terminologi Bondy &amp; Murty (2008); alasan historis penggunaan istilah sirkuit bagi jejak tertutup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lintasan (path) melarang simpul berulang (kecuali ujung pada siklus). Sirkuit (closed trail) membolehkan simpul berulang namun melarang sisi berulang. Siklus (cycle) menutup lintasan berpanjang minimal 3 pada graf sederhana, atau 1–2 bila memuat loop maupun sisi sejajar. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan klasifikasi berurutan: cek apakah v_0 = v_k (tertutup/terbuka), cek apakah semua e_i unik (jejak/sirkuit), lalu cek apakah semua simpul internal unik (lintasan/siklus). Setiap siklus pasti sirkuit, tetapi tidak sebaliknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf kupu-kupu (bowtie) dengan dua segitiga {1,2,3} dan {1,4,5} berbagi simpul 1 memiliki barisan (1,2,3,1,4,5,1). Barisan ini tertutup dan semua 6 sisi unik sehingga merupakan sirkuit Euler, namun bukan siklus karena simpul 1 muncul di tengah. Latihan: klasifikasikan barisan (1,2,3,4,2,5) pada graf rumah berdiagonal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemetaan isomorfisme antar-graf yang melestarikan siklus (cakupan Buku 19) maupun jalur Hamilton yang fokus pada keunikan simpul (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menyambung terminologi Buku 17 dan memuluskan pemahaman perbedaan sirkuit Euler versus jejak Euler terbuka pada Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Membedakan dengan lintasan biasa</h3></summary>
-
+  <summary><h3>C. Simpul terisolasi dan komponen tak terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan konvensi matematis bagaimana simpul berderajat nol diperlakukan dalam teori Euler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan dengan lintasan biasa secara tepat dalam rangkaian gagasan jalur Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membedakan dengan lintasan biasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membedakan dengan lintasan biasa dalam gagasan jalur Euler</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membedakan dengan lintasan biasa, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — membedakan dengan lintasan biasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan jalur Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membedakan dengan lintasan biasa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membedakan dengan lintasan biasa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan jalur Euler yang memuat membedakan dengan lintasan biasa: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada membedakan dengan lintasan biasa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membedakan dengan lintasan biasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membedakan dengan lintasan biasa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jalur Euler. Ruang subbab sebelumnya ("Contoh jembatan Königsberg") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jembatan Königsberg" sebagai bekal masuk; tanpa bekal itu, membedakan dengan lintasan biasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membedakan dengan lintasan biasa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan kapan keberadaan simpul terisolasi memengaruhi atau tidak memengaruhi eksistensi jalur Euler pada suatu graf.</p>
+  <h4>Poin bahasan</h4><p>Definisi graf dengan komponen tak trivial tunggal; perbedaan antara keterhubungan graf utuh versus keterhubungan subgraf pembangun sisi; dampak simpul terisolasi pada formulasi teorema Euler di Diestel (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpul v disebut terisolasi bila deg(v) = 0. Subgraf yang diinduksi seluruh sisi G adalah G_e = (V_e, E) dengan V_e = {v in V : deg(v) &gt; 0}. Graf G disebut quasi-terhubung untuk sisi bila G_e terhubung. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat keberadaan rute Euler memeriksa keterhubungan pada G_e, bukan selalu pada seluruh V. Secara formal: jika terdapat komponen terhubung kedua yang memiliki setidaknya 1 sisi (|E(C_2)| &gt;= 1), maka tidak ada jejak Euler yang menjangkau kedua komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf G berisi segitiga K_3 pada {a,b,c} ditambah satu simpul terisolasi z memiliki G_e = K_3 yang terhubung dan berderajat genap, sehingga tetap mempunyai sirkuit Euler (a,b,c,a). Sebaliknya, gabungan disjoin K_3 dan K_2 memiliki dua komponen bersisi sehingga gagal. Latihan: uji gabungan C_4 dengan dua simpul terisolasi.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma pencarian komponen terhubung (DFS/BFS) tidak diuraikan penuh di sini karena termasuk Buku 18 dan Buku 19.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan perumusan teorema di Bab 3–5 dan menjadi syarat prapemrosesan input algoritma Fleury serta Hierholzer pada Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Peran multigraf dan loop dalam rute sisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini meluaskan konsep dari graf sederhana ke graf berjajar (multigraf) dan graf berloop (pseudograf).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan jalur Euler. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jalur Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan jalur Euler</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan jalur Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jalur Euler diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membedakan dengan lintasan biasa") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membedakan dengan lintasan biasa" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan jalur Euler dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan dua jalan sejajar dan jalan melingkar kembali ke persimpangan sama serta menghitung sumbangan derajatnya secara tepat.</p>
+  <h4>Poin bahasan</h4><p>Konvensi penamaan sisi sejajar e_1, e_2 dengan pasangan ujung identik; konvensi loop bernilai derajat 2 menurut Euler (1736/1741) dan Bondy &amp; Murty (2008); alasan graf jembatan Königsberg wajib berupa multigraf.</p>
+  <h4>Definisi &amp; notasi</h4><p>Multigraf memperbolehkan beberapa sisi berbeda menghubungkan pasangan simpul sama (sisi paralel). Pseudograf menambahkan loop, yakni sisi e dengan kedua ujung di simpul v sama. Setiap loop menyumbang +2 ke deg(v) sehingga persamaan sum_{v in V} deg(v) = 2|E| tetap berlaku. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada representasi jejak Euler dalam multigraf, notasi urutan simpul saja tidak cukup; wajib menuliskan nama sisi: (v_0, e_1, v_1, ..., e_k, v_k). Untuk loop l di v, kontribusi pada jejak adalah segmen (v, l, v) yang menghabiskan 2 kejadian insidensi pada v.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua simpul x dan y dihubungkan oleh 3 sisi paralel p, q, r memiliki deg(x) = deg(y) = 3; jejak (x, p, y, q, x, r, y) valid. Menambahkan 1 loop l di x menaikkan deg(x) menjadi 5 sehingga paritas x berubah? Tidak, karena 3+2=5 tetap ganjil! Latihan: hitung derajat semua simpul pada pseudograf dengan 2 simpul, 2 sisi paralel, dan 1 loop di masing-masing simpul.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas representasi memori matriks insidensi untuk multigraf (sudah dibahas pada Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan model jembatan Königsberg (Bab 7) dan operasi penggandaan sisi paralel (eulerisasi) pada Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Membaca kasus awal: jejak tertutup versus terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup Bab 1 membandingkan kedua bentuk rute melalui studi graf berorde kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian gagasan jalur Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam gagasan jalur Euler</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa derajat sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (latihan memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada gagasan jalur Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa derajat diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa derajat dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada latihan memeriksa derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memeriksa derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan jalur Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat merancang graf kecil berorde 3–5 yang hanya memuat jejak terbuka, yang memuat sirkuit tertutup, atau yang tidak memuat keduanya.</p>
+  <h4>Poin bahasan</h4><p>Analisis graf amplop (house graph dengan diagonal), bintang K_{1,3}, dan siklus C_4; intuisi masuk-keluar pada simpul perantara; penandaan titik awal dan akhir pada jejak terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf Eulerian memiliki sirkuit Euler (tertutup). Graf semi-Eulerian (traversable) tidak memiliki sirkuit Euler tetapi memiliki jejak Euler terbuka (dengan v_0 != v_k). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pengamatan pasangan insidensi: setiap kunjungan ke simpul perantara v != v_0, v_k menggunakan 1 sisi masuk dan 1 sisi keluar, menyumbang bilangan genap (2) ke deg(v). Hanya simpul ujung berbeda yang menyisakan 1 sisi tak berpasangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf amplop 5 simpul (persegi bawah a,b,c,d dengan dua diagonal ac, bd dan atap e terhubung ke c,d), hitung derajat: deg(a)=3, deg(b)=3, deg(c)=4, deg(d)=4, deg(e)=2. Hanya a dan b yang ganjil, sehingga dapat digambar tanpa angkat pena dari a ke b. Latihan: coba mulai dari simpul e dan catat mengapa satu sisi pasti tersisa.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian formal bahwa syarat derajat tersebut perlu sekaligus cukup ditunda ke Bab 3 dan Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan intuisi visual Bab 1 dengan kerangka formal sirkuit Euler pada Bab 2 dan teorema derajat pada Bab 3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian gagasan jalur Euler. Pada akhir subbab, pembaca sanggup membedakan menyusuri sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jalur Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam gagasan jalur Euler</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusuri sisi sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyusuri sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jalur Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusuri sisi diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusuri sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusuri sisi dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada menyusuri sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusuri sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusuri sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan jalur Euler untuk dipakai pada bab berikutnya, "Sirkuit Euler". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusuri sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Sirkuit Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui kembali ke titik awal; Contoh graf kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Sirkuit Euler dan Struktur Graf Eulerian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji sirkuit Euler sebagai jejak tertutup yang melintasi setiap sisi tepat sekali. Fokusnya pada sifat siklis (rotasi titik awal), dekomposisi menjadi siklus saling lepas sisi menurut Hierholzer (1873), dan ketiadaan jembatan pada graf Eulerian.</p>
   <details>
-  <summary><h3>A. Kembali ke titik awal</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar sirkuit Euler dan simetri titik awal</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis sifat bahwa setiap simpul pada sirkuit Euler dapat berperan sebagai titik awal sekaligus titik akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kembali ke titik awal secara tepat dalam rangkaian sirkuit Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kembali ke titik awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kembali ke titik awal dalam sirkuit Euler</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kembali ke titik awal, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (kembali ke titik awal) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kembali ke titik awal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kembali ke titik awal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit Euler yang memuat kembali ke titik awal: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada kembali ke titik awal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kembali ke titik awal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kembali ke titik awal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit Euler. Ruang subbab berikutnya ("Contoh graf kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kembali ke titik awal meletakkan bekal bagi seluruh rangkaian sirkuit Euler. Ke depan, hasilnya diteruskan ke "Contoh graf kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kembali ke titik awal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggeser (rotasi) suatu sirkuit Euler agar berawal di sembarang simpul yang dikehendaki serta membuktikan jumlah sirkuit ekivalen secara rotasi.</p>
+  <h4>Poin bahasan</h4><p>Invariansi siklis sirkuit Euler; notasi sirkuit tertutup tanpa pengulangan titik awal ganda; pembedaan sirkuit terorientasi dan tak terorientasi; rujukan Bondy &amp; Murty (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila C = (v_0, e_1, v_1, ..., e_m, v_0) adalah sirkuit Euler berpanjang m = |E|, pergeseran siklis sebesar r langkah menghasilkan C_r = (v_r, e_{r+1}, ..., v_m, e_1, ..., e_r, v_r) yang juga sirkuit Euler. (Rujukan: Hierholzer (1873), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk graf siklus C_n dengan n &gt;= 3, terdapat tepat 2n representasi urutan simpul berbeda, tetapi semuanya mewakili satu sirkuit Euler tak terarah yang sama. Pada simpul v berderajat deg(v) = 2k, simpul v muncul tepat k kali sebagai simpul perantara (atau k+1 jika menjadi ujung awal/akhir).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf oktahedron (6 simpul, semua berderajat 4, 12 sisi), setiap sirkuit Euler memuat masing-masing simpul tepat 2 kali di posisi internal. Pergeseran dari v_0 ke v_3 cukup memotong daftar di v_3 lalu menyambungkan prefiks di belakang. Latihan: tuliskan dua rotasi sirkuit berbeda untuk graf K_5 dan verifikasi kedua daftar sisi identik sebagai himpunan.</p>
+  <h4>Batas Cakupan</h4><p>Pencacahan eksak jumlah sirkuit Euler berbeda menggunakan teorema BEST hanya dibahas untuk graf berarah pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti definisi Bab 1 dan dipakai dalam langkah penggabungan siklus pada algoritma Hierholzer (Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh graf kecil</h3></summary>
-
+  <summary><h3>B. Dekomposisi siklus saling lepas sisi (Teorema Veblen)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan struktur bahwa graf berderajat genap selalu dapat dipecah menjadi gabungan siklus saling lepas sisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh graf kecil secara tepat dalam rangkaian sirkuit Euler. Pada akhir subbab, pembaca sanggup membedakan contoh graf kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh graf kecil dalam sirkuit Euler</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh graf kecil dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — contoh graf kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh graf kecil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh graf kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit Euler diambil kasus yang memuat contoh graf kecil, lalu contoh graf kecil dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh graf kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh graf kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit Euler. Ruang subbab sebelumnya ("Kembali ke titik awal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kembali ke titik awal" sebagai bekal masuk; tanpa bekal itu, contoh graf kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan sirkuit Euler dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh graf kecil, kekeliruan khas pembaca adalah tertukar antara contoh graf kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menguraikan graf Eulerian berukuran kecil hingga sedang menjadi kumpulan siklus sederhana yang tidak berbagi sisi.</p>
+  <h4>Poin bahasan</h4><p>Lemma eksistensi siklus saat derajat minimum delta(G) &gt;= 2; pernyataan Teorema Veblen (1912) dalam Diestel (2017); dampak penghapusan sisi siklus terhadap paritas derajat sisa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dekomposisi siklus (cycle decomposition) dari G adalah partisi himpunan sisi E = E(C_1) uplus E(C_2) uplus ... uplus E(C_t) sehingga setiap C_i merupakan siklus dan E(C_i) cap E(C_j) = emptyset untuk i != j. (Rujukan: Hierholzer (1873), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika setiap simpul v memiliki deg(v) genap dan C adalah siklus di G, maka pada graf sisa G' = G - E(C), derajat setiap simpul pada C turun tepat 2 sehingga deg_{G'}(v) tetap genap. Induksi pada |E| menjamin seluruh sisi habis terpartisi menjadi siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf K_5 memiliki 10 sisi dan setiap simpul berderajat 4. Hapus siklus luar C_1 = (1,2,3,4,5,1); graf sisa adalah bintang siklus dalam C_2 = (1,3,5,2,4,1) yang juga merupakan siklus berpanjang 5. Jadi K_5 = C_1 uplus C_2. Latihan: dekomposisi graf oktahedron (12 sisi) menjadi empat segitiga C_3 yang saling lepas sisi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ruang siklus biner (cycle space) atas lapangan F_2 secara aljabar linier mendalam (ranah Aljabar Linier).</p>
+  <h4>Keterkaitan</h4><p>Menjadi tulang punggung pembuktian konstruktif teorema Hierholzer (1873) di Bab 3 dan algoritma penggabungan siklus di Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Sifat bebas jembatan pada graf Eulerian</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan hubungan langsung antara keberadaan sirkuit Euler dan ketiadaan sisi pemutus (bridge).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sirkuit Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam sirkuit Euler</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit Euler diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit Euler. Ruang subbab sebelumnya ("Contoh graf kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh graf kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan sirkuit Euler dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan mengapa setiap graf Eulerian tidak memiliki jembatan serta membangun contoh tandingan bahwa konversinya salah.</p>
+  <h4>Poin bahasan</h4><p>Definisi jembatan (cut-edge) e dengan c(G-e) &gt; c(G); bukti kontradiksi menggunakan sisa sirkuit Euler; contoh tandingan graf 2-terhubung sisi yang bukan Eulerian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sisi e = uv adalah jembatan di graf terhubung G bila penghapusan e memutus G menjadi tepat dua komponen terhubung. Graf disebut bebas jembatan (bridgeless atau 2-edge-connected) bila tidak memuat satu pun jembatan. (Rujukan: Hierholzer (1873), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika G Eulerian dengan sirkuit C dan e = uv in E(G), maka C - e adalah jejak dari u ke v di G - e. Oleh karena itu u dan v tetap berada di komponen yang sama, sehingga e mustahil menjadi jembatan. Akibatnya: G Eulerian =&gt; G bebas jembatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh tandingan konvers: graf K_4 bebas jembatan (setiap sisi terletak dalam segitiga), namun setiap simpul berderajat 3 (ganjil) sehingga K_4 tidak Eulerian. Contoh lain: graf theta (dua simpul dihubungkan 3 lintasan berpanjang 2) bebas jembatan tetapi kedua simpul cabang berderajat 3. Latihan: selidiki apakah graf kubus Q_3 bebas jembatan dan apakah ia Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Uji algoritma Tarjan untuk mendeteksi jembatan dalam O(|V|+|E|) cukup dirujuk secara konseptual; rincian DFS penuh ada di Buku 19 dan Rumpun 05.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat mutlak untuk memahami aturan penghindaran jembatan pada algoritma Fleury di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira graf tanpa jembatan otomatis memiliki sirkuit Euler tanpa memeriksa paritas derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Operasi penambahan dan penghapusan simpul maupun sisi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perubahan sifat Eulerian akibat modifikasi lokal seperti subdivisi sisi dan penghapusan siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sirkuit Euler. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam sirkuit Euler</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit Euler diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan sirkuit Euler dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memprediksi apakah graf tetap Eulerian setelah dilakukan subdivisi sisi, kontraksi sisi, atau penambahan dua sisi baru.</p>
+  <h4>Poin bahasan</h4><p>Invariansi paritas pada subdivisi sisi (edge subdivision); bahaya rusaknya derajat genap akibat kontraksi; preservasi sifat Eulerian pada jumlah sisi genap yang membentuk siklus baru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Subdivisi sisi e = uv mengganti e dengan simpul baru w dan dua sisi uw, wv. Kontraksi sisi e menyatukan u dan v menjadi satu simpul baru dengan derajat baru (bila loop dihapus) deg(u)+deg(v)-2. (Rujukan: Hierholzer (1873), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Subdivisi selalu mempertahankan sifat Eulerian: deg(u) dan deg(v) tidak berubah, sementara deg(w) = 2 (genap), dan keterhubungan terjaga. Sebaliknya, penghapusan satu sisi tunggal dari graf Eulerian pasti menciptakan tepat 2 simpul ganjil (menjadi semi-Eulerian).</p>
+  <h4>Contoh &amp; latihan</h4><p>Subdivisi satu sisi pada K_3 menghasilkan C_4 (tetap Eulerian). Menghapus satu sisi dari oktahedron (semua derajat 4) menurunkan derajat kedua ujung menjadi 3 sehingga graf menjadi semi-Eulerian. Latihan: periksa apakah kontraksi satu sisi pada C_4 dan pada K_5 mempertahankan sifat Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teorema minor graf Kuratowski untuk graf planar (cakupan Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Digunakan kembali dalam analisis kasus graf peta jalan yang mengalami penutupan segmen (Bab 9) dan eulerisasi (Bab 15).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Graf Eulerian sederhana dan contoh baku berorde kecil</h3></summary>
+  <p><strong>Catatan:</strong> Mendaftar keluarga graf sederhana standar yang selalu Eulerian sebagai bank contoh terverifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian sirkuit Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusuri sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam sirkuit Euler</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyusuri sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit Euler diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit Euler untuk dipakai pada bab berikutnya, "Syarat semua derajat genap". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan sirkuit Euler dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali keluarga graf lengkap K_n, siklus C_n, bipartit lengkap K_{m,n}, dan hiperkubus Q_d yang bersifat Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Syarat n ganjil pada K_n; syarat m dan n keduanya genap pada K_{m,n}; syarat d genap pada hiperkubus Q_d; graf roda W_n dan mengapa ia tak pernah Eulerian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf k-reguler memiliki deg(v) = k untuk setiap v in V. Graf k-reguler terhubung bersifat Eulerian tepat ketika k genap. (Rujukan: Hierholzer (1873), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>K_n reguler berderajat n-1 =&gt; Eulerian iff n ganjil (n &gt;= 3, atau n=1 trivial). K_{m,n} memiliki derajat m dan n =&gt; Eulerian iff m dan n genap (m,n &gt;= 2). Hiperkubus Q_d reguler berderajat d =&gt; Eulerian iff d genap (d &gt;= 2). Graf roda W_n memiliki n simpul keliling berderajat 3 =&gt; tidak pernah Eulerian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Q_2 = C_4 (Eulerian), Q_3 = kubus 3D (deg=3, bukan Eulerian), Q_4 (16 simpul, 32 sisi, deg=4, Eulerian). K_{2,4} memiliki 6 simpul berderajat 2 atau 4 dan 8 sisi, sehingga Eulerian. Latihan: tentukan nilai n, m agar graf grid P_m times P_n menjadi Eulerian (apakah mungkin untuk m,n &gt;= 2?).</p>
+  <h4>Batas Cakupan</h4><p>Kajian graf bipartit umum dan pencocokan (matching) dibahas pada Rumpun 05 dan Bab 15 khusus T-join.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan contoh uji terpercaya bagi pembuktian Bab 3 dan latihan klasifikasi cepat di Bab 11 serta Bab 13.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Syarat semua derajat genap</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan syarat semua derajat genap sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Syarat Semua Derajat Genap (Teorema Euler–Hierholzer)</h2></summary>
+<p><strong>Catatan:</strong> Bab inti ini menyajikan pembuktian formal dua arah untuk sirkuit Euler berdasarkan Euler (1736/1741) dan Hierholzer (1873) sebagaimana diringkas Bondy &amp; Murty (2008) serta Diestel (2017). Setiap langkah pembuktian dipisah tegas antara arah perlu dan arah cukup.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Lemma jabat tangan dan konsekuensi paritas derajat</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci identitas dasar jumlah derajat sebagai alat hitung pertama dalam setiap pemeriksaan Euler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian syarat semua derajat genap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam syarat semua derajat genap</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada syarat semua derajat genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat semua derajat genap. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian syarat semua derajat genap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat semua derajat genap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan bahwa banyaknya simpul berderajat ganjil dalam sembarang multigraf hingga selalu genap.</p>
+  <h4>Poin bahasan</h4><p>Handshaking lemma sum deg(v) = 2|E|; partisi simpul V = V_genap uplus V_ganjil; mustahilnya graf memiliki tepat satu simpul ganjil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpul ganjil adalah v in V dengan deg(v) equiv 1 (mod 2). Simpul genap memenuhi deg(v) equiv 0 (mod 2). Notasi V_odd = {v : deg(v) ganjil}. (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena sum_{v in V_even} deg(v) + sum_{v in V_odd} deg(v) = 2|E| dan suku pertama serta ruas kanan bernilai genap, maka sum_{v in V_odd} deg(v) genap. Akibatnya |V_odd| selalu bilangan genap (0, 2, 4, ...).</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf dengan barisan derajat (4, 3, 3, 2, 2) memiliki sum=14 (genap) dan |V_odd|=2, sah sebagai graf. Barisan (3, 2, 2, 1, 1) memiliki sum=9 (ganjil) dan |V_odd|=3, mustahil direalisasikan sebagai multigraf. Latihan: buktikan tidak mungkin ada 7 orang yang masing-masing berjabat tangan tepat 3 kali.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teorema Havel-Hakimi untuk konstruksi graf sederhana dari barisan derajat umum (cakupan Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat langsung bagi pembuktian jumlah simpul ganjil 0 (Bab 3) dan 2 (Bab 4).</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pembuktian arah perlu: sirkuit memaksa derajat genap</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan secara ketat bahwa keberadaan sirkuit Euler mengharuskan semua derajat simpul genap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian syarat semua derajat genap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam syarat semua derajat genap</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam syarat semua derajat genap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat semua derajat genap diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat semua derajat genap. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan syarat semua derajat genap dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menulis bukti formal arah perlu tanpa celah pada simpul awal/akhir maupun loop.</p>
+  <h4>Poin bahasan</h4><p>Pasangan insidensi masuk-keluar untuk simpul internal; pasangan keluar pertama dan masuk terakhir untuk simpul v_0; pencacahan kontribusi loop sebagai 1 masuk + 1 keluar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk sirkuit Euler C = (v_0, e_1, v_1, ..., e_m, v_0), misalkan setiap sisi e_i diorientasikan sementara searah penelusuran dari v_{i-1} ke v_i. (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan orientasi sementara tersebut, setiap langkah melewati v menambah 1 ke out-degree (meninggalkan) dan 1 ke in-degree (memasuki). Untuk simpul perantara, masuk = keluar = k =&gt; deg(v) = 2k. Untuk v_0, awal menyumbang 1 keluar, akhir menyumbang 1 masuk, sehingga total juga genap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pada graf 2 simpul {a,b} dengan 2 sisi sejajar e_1, e_2 dan 1 loop l di a. Sirkuit (a, l, a, e_1, b, e_2, a) memberi pasangan (keluar, masuk) pada a: (l, l), (e_1, e_2) -&gt; deg(a)=4; pada b: (e_1 masuk, e_2 keluar) -&gt; deg(b)=2. Latihan: terapkan argumen orientasi sementara pada K_5 untuk membuktikan setiap simpul berderajat genap.</p>
+  <h4>Batas Cakupan</h4><p>Arah perlu tidak memerlukan argumen induksi; keterhubungan G_e juga otomatis terbukti karena seluruh sisi muncul dalam satu sirkuit tunggal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi setengah bagian pertama teorema Euler–Hierholzer dan meluas ke kasus terbuka di Bab 4.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Pembuktian arah cukup: konstruksi penyambungan Hierholzer</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan bukti historis Hierholzer (1873) bahwa keterhubungan sisi dan semua derajat genap menjamin sirkuit Euler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian syarat semua derajat genap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam syarat semua derajat genap</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada syarat semua derajat genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam syarat semua derajat genap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat semua derajat genap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merekonstruksi bukti eksistensi sirkuit Euler melalui argumen jejak tertutup maksimal dan penyambungan siklus.</p>
+  <h4>Poin bahasan</h4><p>Strategi bukti ekstremal (memilih sirkuit terpanjang) versus bukti konstruktif iteratif Hierholzer (1873); alasan mengapa proses tidak mungkin buntu di simpul selain v_0; peran keterhubungan dalam menjamin eksistensi simpul berbagi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jejak tertutup maksimal C adalah sirkuit di G yang tidak dapat diperpanjang dengan menyambung sirkuit non-kosong lain dari graf sisa H = G - E(C). (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika H memiliki sisi, karena G_e terhubung, terdapat simpul w in V(C) yang memiliki deg_H(w) &gt; 0. Semua simpul di H berderajat genap (setiap pengurangan siklus mengurangi derajat kelipatan 2). Berjalan dari w di H tidak akan buntu di simpul u != w (karena deg_H(u) genap menyisakan sisi keluar) dan wajib kembali ke w membentuk sirkuit D. Menyisipkan D ke C di simpul w membentuk sirkuit lebih panjang C' = C oplus_w D, kontradiksi dengan kemaksimalan C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal G adalah K_5. Mulai sirkuit C = (1,2,3,1). H = G - E(C) memuat sisa 7 sisi; simpul 1 in V(C) masih berderajat 2 di H. Dari 1 ikuti D = (1,4,2,5,3,4,5,1) di H. Sambungkan D pada posisi 1: C' = (1,4,2,5,3,4,5,1,2,3,1) sepanjang 10 sisi = |E(K_5)|. Latihan: buktikan bahwa pada kasus base |E|=0 sirkuit trivial memenuhi pernyataan.</p>
+  <h4>Batas Cakupan</h4><p>Implementasi struktur data stack/linked-list untuk kompleksitas linear O(|E|) dikerjakan terpisah pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan arah perlu dari Subbab B dan mendasari pembuktian algoritma Hierholzer serta varian berarah pada Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
+  <summary><h3>D. Keterhubungan sebagai syarat mutlak yang sering terlewat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa kondisi semua derajat genap saja belum cukup tanpa konektivitas komponen bersisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian syarat semua derajat genap. Pada akhir subbab, pembaca sanggup membedakan menuliskan rapi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam syarat semua derajat genap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam syarat semua derajat genap</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menuliskan rapi) diurai lebih dulu, sebab kekeliruan pada syarat semua derajat genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat semua derajat genap diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat semua derajat genap. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan syarat semua derajat genap dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan rapi, kekeliruan khas pembaca adalah tertukar antara menuliskan rapi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan dengan contoh tandingan bahwa derajat genap tanpa keterhubungan gagal menghasilkan sirkuit Euler.</p>
+  <h4>Poin bahasan</h4><p>Analisis graf disjoin K_3 cup K_3 dan K_3 cup C_4; perbedaan antara 'G terhubung' dengan 'G_e terhubung'; pengecekan komponen dengan DFS/BFS sebelum penarikan kesimpulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf G, syarat penuh Teorema Euler–Hierholzer adalah: (i) G_e (subgraf tanpa simpul terisolasi) terhubung, dan (ii) untuk setiap v in V, deg(v) genap. (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sirkuit C yang melalui semua sisi membentuk lintasan di antara sembarang dua simpul bersisi u, w in V_e. Bila terdapat komponen bersisi kedua yang terpisah dari u, tidak ada jalan menuju w sehingga E(C) subsetneq E.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf G = C_4 cup C_3 memiliki 7 simpul, semua berderajat 2 (genap), dan 7 sisi. Tidak mungkin satu sirkuit melintasi semua 7 sisi karena tidak ada sisi penghubung antara C_4 dan C_3. Latihan: tambahkan satu sisi penghubung antar komponen tersebut; apakah graf menjadi Eulerian? Mengapa?</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas teori keterhubungan simpul k-connected lanjutan (ranah Buku 19).</p>
+  <h4>Keterkaitan</h4><p>Menjadi checklist baris pertama pada tabel syarat Bab 11 dan audit kesalahan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa paritas derajat pada daftar derajat tanpa mengecek apakah semua simpul bersisi berada dalam satu komponen.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Konsekuensi teoretis: partisi menjadi sirkuit saling lepas</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum ekivalensi antara sifat derajat genap pada graf hingga dengan dekomposisi siklusnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian syarat semua derajat genap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat jalur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam syarat semua derajat genap</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat jalur sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (mencatat jalur) diurai lebih dulu, sebab kekeliruan pada syarat semua derajat genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat jalur diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat jalur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat jalur dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada mencatat jalur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat jalur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat jalur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam syarat semua derajat genap. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal syarat semua derajat genap untuk dipakai pada bab berikutnya, "Jalur Euler dengan dua simpul ganjil". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat jalur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat jalur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat semua derajat genap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan ekuivalensi tiga pernyataan: semua derajat genap, setiap komponen bersisi Eulerian, dan E terpartisi menjadi siklus saling lepas sisi.</p>
+  <h4>Poin bahasan</h4><p>Implikasi melingkar (1) =&gt; (2) =&gt; (3) =&gt; (1); makna graf Eulerian tak terhubung sebagai gabungan komponen Eulerian; keterkaitan dengan ruang siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf genap (even graph) adalah graf yang setiap simpulnya berderajat genap, tanpa mensyaratkan keterhubungan. (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pernyataan (1) G adalah graf genap; (2) Setiap komponen non-trivial dari G memuat sirkuit Euler; (3) E(G) dapat dipartisi menjadi siklus sederhana saling lepas sisi. Berlaku (1) &lt;=&gt; (2) &lt;=&gt; (3) untuk semua graf hingga tak berarah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf disjoin K_5 cup C_4 adalah graf genap yang terpartisi menjadi 3 siklus sederhana: dua C_5 dari K_5 dan satu C_4. Namun graf itu sendiri bukan Eulerian karena memiliki 2 komponen bersisi. Latihan: cari partisi minimum menjadi siklus sederhana bagi graf K_{4,4} (16 sisi).</p>
+  <h4>Batas Cakupan</h4><p>Masalah optimasi meminimalkan jumlah siklus dalam partisi (minimum cycle partition) bersifat lanjut dan tidak diturunkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Menutup teori derajat genap pada Bab 3 dan membuka pergeseran ke tepat dua simpul ganjil pada Bab 4.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Uji keterhubungan dan verifikasi balik bukti derajat genap</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh latihan pembuktian terpadu yang menggabungkan pengecekan paritas derajat dan keterhubungan G_e dalam satu argumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca dapat memeriksa apakah suatu klaim bukti Eulerian memuat seluruh premis yang dibutuhkan dan menambal celah argumen bila belum lengkap.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan tiga komponen bukti lengkap (paritas, keterhubungan G_e, kasus |E|=0); rujukan standar bukti di Diestel (2017) dan Bondy &amp; Murty (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Premis tersembunyi adalah syarat perlu yang dipakai tanpa dinyatakan eksplisit dalam penarikan kesimpulan teorema. (Rujukan: Euler (1736/1741), Hierholzer (1873), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap komponen C dari G_e, jumlah derajat genap hanya menjamin eksistensi sirkuit di dalam C masing-masing. Agar seluruh sisi G tercakup oleh satu sirkuit tunggal, wajib ditunjukkan |{C : |E(C)| &gt; 0}| = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf bipartit K_{2,4} (simpul {a,b} dan {1,2,3,4}), bukti lengkap berbunyi: (1) setiap simpul terhubung dari a dalam jarak maksimal 2 sehingga G_e terhubung; (2) deg(a)=deg(b)=4 dan deg(1)=deg(2)=deg(3)=deg(4)=2 (semuanya genap); maka menurut Teorema Euler–Hierholzer (Hierholzer, 1873) K_{2,4} memiliki sirkuit Euler. Latihan: lengkapi bukti serupa untuk graf oktahedron.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian algoritma konstruksi secara kode sumber.</p>
+  <h4>Keterkaitan</h4><p>Mengikat seluruh pembuktian Bab 3 sebelum memasuki kasus terbuka pada Bab 4.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Jalur Euler dengan dua simpul ganjil</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui syarat tepat dua berderajat ganjil; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jalur Euler dengan dua simpul ganjil sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Jalur Euler dengan Tepat Dua Simpul Ganjil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan syarat perlu dan cukup bagi jejak Euler terbuka (graf semi-Eulerian) menggunakan teknik reduksi ke Teorema Euler–Hierholzer lewat penambahan satu sisi bantu antara dua simpul ganjil.</p>
   <details>
-  <summary><h3>A. Syarat tepat dua berderajat ganjil</h3></summary>
-
+  <summary><h3>A. Reduksi ke sirkuit melalui penambahan sisi bantu</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan trik klasik menyambung kedua simpul ganjil agar langsung memakai hasil Bab 3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat tepat dua berderajat ganjil secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat tepat dua berderajat ganjil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok syarat tepat dua berderajat ganjil dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah syarat tepat dua berderajat ganjil, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — syarat tepat dua berderajat ganjil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler dengan dua simpul ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks syarat tepat dua berderajat ganjil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada syarat tepat dua berderajat ganjil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler dengan dua simpul ganjil yang memuat syarat tepat dua berderajat ganjil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada syarat tepat dua berderajat ganjil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada syarat tepat dua berderajat ganjil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada syarat tepat dua berderajat ganjil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler dengan dua simpul ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, syarat tepat dua berderajat ganjil meletakkan bekal bagi seluruh rangkaian jalur Euler dengan dua simpul ganjil. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada syarat tepat dua berderajat ganjil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan teorema jejak Euler terbuka dengan menambahkan dan menghapus tepat satu sisi bantu f = xy.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan graf teraugmentasi G' = G + f; pelestarian keterhubungan saat menambah sisi; pemotongan sirkuit Euler di G' menjadi jejak terbuka x -&gt; y di G.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf G disebut semi-Eulerian bila tidak memuat sirkuit Euler tetapi memuat jejak Euler terbuka dari x ke y (x != y). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Teorema: G_e terhubung memuat jejak Euler terbuka iff tepat dua simpul x, y memiliki derajat ganjil. Bukti cukup: bentuk G' = G + f dengan sisi baru f = xy (multigraf diizinkan). Kini semua simpul di G' genap dan terhubung, maka ada sirkuit Euler C' di G'. Hapus f dari C'; sisanya adalah jejak Euler di G berawal di x dan berakhir di y.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf jalur P_4 = (a,b,c,d), dua simpul ganjil adalah a dan d. Tambahkan sisi bantu f = ad sehingga terbentuk C_4 = (a,b,c,d,a). Hapus f kembali untuk memperoleh jejak (a,b,c,d). Latihan: terapkan trik sisi bantu pada graf amplop 5 simpul (Bab 1) termasuk bila sisi bantu paralel dengan sisi yang sudah ada.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengubah sifat graf sederhana menjadi syarat mutlak karena f boleh menjadi sisi sejajar (multigraf).</p>
+  <h4>Keterkaitan</h4><p>Langsung bergantung pada Teorema Euler–Hierholzer di Bab 3 dan dipakai untuk eulerisasi rute pos pada Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Penentuan titik awal dan titik akhir wajib</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa penelusuran jejak Euler terbuka harus dimulai pada salah satu simpul ganjil dan berakhir di simpul ganjil lainnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur Euler dengan dua simpul ganjil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada jalur Euler dengan dua simpul ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler dengan dua simpul ganjil yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur Euler dengan dua simpul ganjil. Ruang subbab sebelumnya ("Syarat tepat dua berderajat ganjil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat tepat dua berderajat ganjil" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan alasan matematis kegagalan penelusuran bila dimulai dari simpul berderajat genap pada graf semi-Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Analisis keseimbangan masuk-keluar untuk simpul awal, internal, dan akhir; kontradiksi saat mulai dari simpul genap; kebebasan memilih salah satu dari dua simpul ganjil sebagai titik mulai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada jejak terbuka T = (v_0, e_1, ..., e_m, v_m) dengan v_0 != v_m, pasangan simpul ujung adalah {v_0, v_m}. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap simpul internal v berbeda dari ujung mengalami jumlah masuk = keluar, sehingga deg(v) genap. Simpul awal v_0 keluar satu kali lebih banyak daripada masuk (out = in + 1), sehingga deg(v_0) = 2*in + 1 (ganjil). Simpul akhir v_m masuk satu kali lebih banyak (in = out + 1), sehingga deg(v_m) = 2*out + 1 (ganjil).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf rumah berdiagonal dengan simpul ganjil a (deg 3) dan b (deg 3), setiap rute Euler harus berawal di a dan berakhir di b, atau berawal di b dan berakhir di a. Jika mulai dari atap e (deg 2), penelusuran akan kehabisan sisi keluar di a atau b sebelum seluruh sisi terpakai. Latihan: buktikan pada graf K_4 dikurangi 1 sisi (diamond graph) bahwa rute harus menghubungkan dua simpul berderajat 3? Periksa derajatnya terlebih dahulu!</p>
+  <h4>Batas Cakupan</h4><p>Menyelesaikan kebingungan memilih simpul awal pada graf semi-Eulerian tanpa menjalankan seluruh algoritma.</p>
+  <h4>Keterkaitan</h4><p>Memandu langkah inisialisasi simpul awal algoritma Fleury dan Hierholzer untuk kasus terbuka pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira graf semi-Eulerian boleh dimulai dari simpul mana saja seperti pada sirkuit Euler.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Dekomposisi menjadi satu jejak dan siklus sisa</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan struktur internal graf semi-Eulerian sebagai gabungan satu lintasan sederhana antar simpul ganjil plus siklus-siklus genap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur Euler dengan dua simpul ganjil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler dengan dua simpul ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jalur Euler dengan dua simpul ganjil diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler dengan dua simpul ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan jalur Euler dengan dua simpul ganjil dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menguraikan graf semi-Eulerian menjadi lintasan x–y dan kumpulan siklus saling lepas sisi.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan sembarang lintasan P dari x ke y; penurunan derajat x dan y sebesar 1 menjadi genap; penerapan dekomposisi siklus Bab 2 pada G - E(P).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila P adalah lintasan dari simpul ganjil x ke y pada graf semi-Eulerian G, maka graf sisa H = G - E(P) merupakan graf genap (even graph). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada H = G - E(P), deg_H(x) = deg_G(x) - 1 (genap), deg_H(y) = deg_G(y) - 1 (genap), dan setiap simpul internal v pada P turun derajatnya sebesar 2 (tetap genap). Jadi seluruh sisi H dapat dipartisi menjadi siklus saling lepas sisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf diamond (4 simpul: a,b,c,d dengan sisi ab,ac,bc,bd,cd; deg a=2, d=2, b=3, c=3), ambil lintasan P = (b,c). Graf sisa G - {bc} membentuk siklus tunggal C = (a,b,d,c,a) berpanjang 4 dengan semua simpul berderajat 2. Latihan: coba pilih P = (b,a,c) dan uraikan sisa grafnya.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian dekomposisi untuk 2k simpul ganjil (umum) dibahas di Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat intuisi mengapa algoritma Hierholzer untuk jalur terbuka tetap berjalan linear (Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Graf semi-Eulerian dalam keluarga graf klasik</h3></summary>
+  <p><strong>Catatan:</strong> Menyurvei keluarga graf standar yang memiliki tepat dua simpul ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada jalur Euler dengan dua simpul ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler dengan dua simpul ganjil yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler dengan dua simpul ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali secara cepat parameter m, n, k yang menjadikan jalur P_n, bipartit lengkap K_{m,n}, dan graf tangga bersifat semi-Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Jalur P_n untuk semua n &gt;= 2; syarat K_{m,n} semi-Eulerian (satu parameter bernilai 2 dan parameter lain ganjil); graf bintang K_{1,2} vs K_{1,3}; analisis graf prisma.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluarga graf semi-Eulerian ditandai oleh |V_odd(G)| = 2 dan keterhubungan G_e. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk P_n (n &gt;= 2), ujung-ujungnya berderajat 1 dan simpul tengah berderajat 2, selalu semi-Eulerian. Untuk K_{m,n}: simpul ganjil muncul jika salah satu paritas ganjil; agar tepat 2 simpul ganjil, m=2 dan n ganjil (atau sebaliknya), sehingga |V_odd| = 2. Graf roda W_n (n &gt;= 3) memiliki minimal 3 simpul keliling berderajat 3, sehingga tidak pernah semi-Eulerian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf K_{2,3} memiliki 2 simpul berderajat 3 dan 3 simpul berderajat 2 -&gt; semi-Eulerian. Graf K_{2,5} juga semi-Eulerian dengan tepat 2 simpul ganjil. Sebaliknya K_{3,3} memiliki 6 simpul berderajat 3 -&gt; bukan semi-Eulerian. Latihan: periksa apakah K_4 dikurangi 1 sisi bersifat semi-Eulerian dan tentukan pasangan ujungnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kondisi Hamilton pada keluarga graf sama (milik Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Memperluas katalog contoh dari Bab 2 Subbab E menuju kasus kegagalan di Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Arah pembalikan jejak dan ketidakunikan jalur</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana satu graf semi-Eulerian sering mempunyai banyak jejak berbeda yang valid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa derajat sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler dengan dua simpul ganjil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa derajat diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa derajat dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada latihan memeriksa derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler dengan dua simpul ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memeriksa derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur Euler dengan dua simpul ganjil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan pembalikan urutan jejak dari solusi yang secara struktural berbeda.</p>
+  <h4>Poin bahasan</h4><p>Pembalikan jejak x -&gt; y menjadi y -&gt; x; kemunculan banyak solusi berbeda akibat cabang di simpul berderajat tinggi; verifikasi dua rute berbeda pada himpunan sisi sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika T = (x, e_1, v_1, ..., e_m, y) jejak Euler, maka kebalikannya T^{-1} = (y, e_m, ..., e_1, x) juga jejak Euler yang sah. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlah jejak Euler berbeda dalam graf semi-Eulerian tidak selalu satu kecuali pada graf jalur P_n atau graf dengan sedikit percabangan. Penentuan unik vs tidak unik bergantung pada jumlah cara menyusun urutan keluar dari setiap simpul berderajat &gt;= 4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf diamond (sisi ab,ac,bc,bd,cd) dengan ujung b dan c dapat dilalui lewat (b,a,c,d,b,c) maupun (b,d,c,a,b,c) — keduanya berbeda bukan hanya pembalikan. Latihan: cari seluruh jejak Euler berbeda pada graf amplop mulai dari simpul a dan akhiri di b.</p>
+  <h4>Batas Cakupan</h4><p>Formula eksak pencacahan seluruh jejak pada graf umum tidak termasuk cakupan buku tingkat dasar ini.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menghadapi keluaran non-deterministik algoritma Fleury dan Hierholzer di Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian jalur Euler dengan dua simpul ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusuri sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam jalur Euler dengan dua simpul ganjil</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusuri sisi sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada jalur Euler dengan dua simpul ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusuri sisi diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusuri sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusuri sisi dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada menyusuri sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusuri sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusuri sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur Euler dengan dua simpul ganjil. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jalur Euler dengan dua simpul ganjil untuk dipakai pada bab berikutnya, "Mengenali graf tanpa jalur Euler". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusuri sisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusuri sisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur Euler dengan dua simpul ganjil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Mengenali graf tanpa jalur Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui lebih dari dua simpul ganjil; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali graf tanpa jalur Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Mengenali Graf Tanpa Jalur Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan kondisi ketidakmungkinan eksistensi jalur maupun sirkuit Euler akibat jumlah simpul ganjil melebihi 2 atau keterputusan komponen bersisi, serta memperkenalkan teorema minimum penutup jejak (dekomposisi menjadi k = |V_odd|/2 jejak).</p>
   <details>
-  <summary><h3>A. Lebih dari dua simpul ganjil</h3></summary>
-
+  <summary><h3>A. Kegagalan akibat empat atau lebih simpul ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan alasan mengapa setiap pasangan simpul ganjil tambahan mengharuskan penarikan pena tambahan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lebih dari dua simpul ganjil secara tepat dalam rangkaian mengenali graf tanpa jalur Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lebih dari dua simpul ganjil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lebih dari dua simpul ganjil dalam mengenali graf tanpa jalur Euler</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lebih dari dua simpul ganjil, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — lebih dari dua simpul ganjil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali graf tanpa jalur Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lebih dari dua simpul ganjil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lebih dari dua simpul ganjil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali graf tanpa jalur Euler yang memuat lebih dari dua simpul ganjil: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada lebih dari dua simpul ganjil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lebih dari dua simpul ganjil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lebih dari dua simpul ganjil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengenali graf tanpa jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lebih dari dua simpul ganjil meletakkan bekal bagi seluruh rangkaian mengenali graf tanpa jalur Euler. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lebih dari dua simpul ganjil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan dengan argumen ujung-ruas mengapa graf terhubung dengan 2k simpul ganjil (k &gt;= 2) mustahil memiliki satu jejak Euler tunggal.</p>
+  <h4>Poin bahasan</h4><p>Batas maksimal 2 ujung pada satu jejak tunggal; kasus K_4 (4 simpul ganjil) dan K_{3,3} (6 simpul ganjil); penerapan pada graf Petersen (10 simpul berderajat 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu jejak hanya memiliki tepat dua ujung (atau nol bila tertutup). Jumlah simpul ganjil |V_odd| = 2k dengan k &gt;= 2 menandakan graf non-Eulerian sekaligus non-semi-Eulerian. (Rujukan: Bondy &amp; Murty (2008), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika sebuah jejak melintasi seluruh sisi G, paling banyak 2 simpul (awal dan akhir) dapat berderajat ganjil. Karena |V_odd| &gt;= 4 &gt; 2, terjadi kontradiksi langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf Petersen memiliki 10 simpul dan setiap simpul berderajat 3, sehingga |V_odd| = 10. Tidak mungkin ada sirkuit maupun jejak Euler. Latihan: tentukan nilai minimum sisi yang harus ditambahkan pada K_4 agar memiliki jejak Euler terbuka, dan agar memiliki sirkuit Euler.</p>
+  <h4>Batas Cakupan</h4><p>Optimasi pemilihan pasangan sisi tambahan terpendek (bobot minimum) ditunda ke Bab 15 (Chinese Postman Problem).</p>
+  <h4>Keterkaitan</h4><p>Menyambung Lemma Jabat Tangan (Bab 3) dan langsung menjelaskan kemustahilan Jembatan Königsberg di Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Teorema dekomposisi minimum |V_odd|/2 jejak saling lepas</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas teorema Euler ke graf dengan 2k simpul ganjil: berapa goresan pena minimum yang diperlukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian mengenali graf tanpa jalur Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam mengenali graf tanpa jalur Euler</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali graf tanpa jalur Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali graf tanpa jalur Euler yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali graf tanpa jalur Euler. Ruang subbab sebelumnya ("Lebih dari dua simpul ganjil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lebih dari dua simpul ganjil" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah minimum jejak saling lepas sisi yang menutupi seluruh sisi suatu graf terhubung non-Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Penambahan k-1 sisi bantu; penghapusan k-1 sisi bantu dari jejak/sirkuit hasil; bukti batas bawah k dan batas atas k.</p>
+  <h4>Definisi &amp; notasi</h4><p>Angka penutup jejak Euler minimum t(G) untuk graf terhubung G dengan sisi adalah banyaknya jejak saling lepas sisi paling sedikit yang gabungannya sama dengan E(G). (Rujukan: Bondy &amp; Murty (2008), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Teorema (Listing / Euler lanjutan, Bondy &amp; Murty 2008): bila G terhubung dengan 2k &gt; 0 simpul ganjil, maka E(G) dapat dipartisi menjadi tepat k jejak saling lepas sisi, dan tidak dapat lebih sedikit dari k. Bukti: tambahkan k sisi bantu memasangkan 2k simpul ganjil menjadi graf Eulerian, temukan sirkuit Euler, lalu hapus k sisi bantu sehingga sirkuit terpotong tepat menjadi k jejak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf K_4 memiliki 4 simpul ganjil (k=2), jadi butuh tepat 2 goresan pena. Tambahkan sisi bantu f_1=12 dan f_2=34, temukan sirkuit Euler pada multigraf, lalu hapus f_1 dan f_2 sehingga diperoleh pembagian sah dua jejak saling lepas sisi: (1,2,3,1,4) berpanjang 4 dan (2,4,3) berpanjang 2 (total 6 sisi = |E(K_4)|). Latihan: cari partisi 3 jejak bagi graf kubus Q_3 (8 simpul ganjil, 12 sisi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penutupan sisi oleh lintasan sederhana (path cover), melainkan oleh jejak (trail cover).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani analisis ketidakmungkinan di Bab 5 dengan proses eulerisasi di Bab 9 dan Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Keterputusan komponen bersisi pada graf dengan derajat cocok</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kegagalan tersembunyi ketika barisan derajat terlihat valid (0 atau 2 simpul ganjil) namun graf terputus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian mengenali graf tanpa jalur Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam mengenali graf tanpa jalur Euler</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali graf tanpa jalur Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenali graf tanpa jalur Euler diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengenali graf tanpa jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan mengenali graf tanpa jalur Euler dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan graf gagal karena paritas derajat dari graf gagal karena diskonektivitas komponen bersisi.</p>
+  <h4>Poin bahasan</h4><p>Kasus |V_odd|=0 terputus (C_3 cup C_4); kasus |V_odd|=2 terputus (P_3 cup C_4); pengecualian komponen berupa simpul terisolasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komponen non-trivial adalah komponen terhubung C yang memenuhi |E(C)| &gt;= 1. Graf gagal syarat konektivitas bila jumlah komponen non-trivial &gt;= 2. (Rujukan: Bondy &amp; Murty (2008), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertifikat kegagalan konektivitas cukup berupa satu partisi V_e = A uplus B (A, B != emptyset) sedemikian sehingga tidak ada sisi di E yang menghubungkan simpul di A ke simpul di B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf G = P_3 cup C_3 memiliki tepat 2 simpul ganjil (kedua ujung P_3 berderajat 1) dan 5 sisi. Walaupun |V_odd|=2, G tidak memiliki jejak Euler karena tidak ada sisi di antara komponen P_3 dan C_3. Latihan: rancang graf 8 simpul dengan tepat 2 simpul ganjil yang tetap gagal memiliki jejak Euler.</p>
+  <h4>Batas Cakupan</h4><p>Metode pencarian komponen terhubung berbasis matriks/daftar ketetanggaan dibahas pada Buku 18 dan 19.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peringatan penting bagi pembaca yang hanya mengandalkan rumus hitung derajat di Bab 11 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan graf dengan tepat dua simpul ganjil pasti memiliki jejak Euler tanpa memeriksa keterhubungan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Strategi eulerisasi minimal tanpa bobot</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan gagasan menggandakan sisi paling sedikit agar graf menjadi Eulerian atau semi-Eulerian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian mengenali graf tanpa jalur Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam mengenali graf tanpa jalur Euler</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali graf tanpa jalur Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali graf tanpa jalur Euler. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengenali graf tanpa jalur Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah minimum sisi yang perlu diduplikasi pada graf tak berbobot untuk menghilangkan simpul ganjil.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan menambah sisi baru bebas (augmentasi) versus menggandakan sisi yang sudah ada (eulerisasi); batas bawah |V_odd|/2; dampak jarak terpendek antar simpul ganjil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Eulerisasi graf terhubung G adalah penambahan sejumlah salinan sisi yang sudah ada di E sehingga multigraf G' yang terbentuk menjadi Eulerian (semua derajat genap). (Rujukan: Bondy &amp; Murty (2008), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap satu salinan sisi e = uv yang diduplikasi mengubah paritas tepat dua simpul (u dan v). Jika G memiliki 2k simpul ganjil, diperlukan paling sedikit k salinan sisi (tercapai bila seluruh simpul ganjil dapat dipasangkan secara bertetangga langsung). Bila pasangan harus dihubungkan melalui lintasan sepanjang d_i, total sisi duplikat adalah sum_{i=1}^k d_i.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf bintang K_{1,3} (pusat c berderajat 3, tiga daun x,y,z berderajat 1), terdapat 4 simpul ganjil. Menggandakan 1 sisi saja tidak cukup (tersisa 2 simpul ganjil). Untuk menjadikannya Eulerian, perlu menggandakan semua 3 sisi sehingga deg(c)=6 dan deg(daun)=2. Latihan: tentukan eulerisasi minimum untuk graf pohon T dengan 6 simpul.</p>
+  <h4>Batas Cakupan</h4><p>Masalah bobot tak seragam dan pencocokan bobot minimum (Blossom Edmonds-Johnson) dibahas terstruktur di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi aplikasi peta jalan di Bab 9, rute sapu di Bab 10, dan soal tukang pos di Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Diagram pohon keputusan klasifikasi cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur diagnostik lengkap untuk menguji sembarang graf hingga tak berarah dalam waktu O(|V|+|E|).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian mengenali graf tanpa jalur Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusuri sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam mengenali graf tanpa jalur Euler</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada mengenali graf tanpa jalur Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenali graf tanpa jalur Euler diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengenali graf tanpa jalur Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengenali graf tanpa jalur Euler untuk dipakai pada bab berikutnya, "Algoritme menemukan jalur". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan mengenali graf tanpa jalur Euler dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusuri sisi, kekeliruan khas pembaca adalah tertukar antara menyusuri sisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan graf ke dalam tiga kategori (Eulerian, semi-Eulerian, atau tidak keduanya) secara sistematis beserta bukti singkatnya.</p>
+  <h4>Poin bahasan</h4><p>Urutan cek: (1) ada sisi?, (2) keterhubungan G_e, (3) hitung |V_odd|; penyediaan sertifikat bukti (sirkuit, jejak, partisi komponen, atau daftar simpul ganjil).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sertifikat ketidakmungkinan adalah bukti ringkas yang mudah diverifikasi: daftar 4+ simpul ganjil atau sepasang simpul di komponen bersisi berbeda. (Rujukan: Bondy &amp; Murty (2008), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kompleksitas pengujian: menghitung semua deg(v) membutuhkan O(|V|+|E|); mengecek keterhubungan G_e lewat DFS/BFS membutuhkan O(|V|+|E|). Jadi masalah keputusan Eulerian berada di kelas kompleksitas P (waktu linear).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji graf grid 2x3 (6 simpul, 7 sisi): G_e terhubung; derajat simpul adalah (2,3,2,2,3,2) -&gt; |V_odd|=2 -&gt; semi-Eulerian. Uji graf grid 3x3 (9 simpul, 12 sisi): derajat sudut 2 (4 simpul), tepi 3 (4 simpul), tengah 4 (1 simpul) -&gt; |V_odd|=4 -&gt; bukan Eulerian maupun semi-Eulerian. Latihan: klasifikasikan graf prismatik segitiga (6 simpul, 9 sisi).</p>
+  <h4>Batas Cakupan</h4><p>Alur ini khusus untuk graf tak berarah; diagram versi graf berarah disusun di Bab 8 dan diringkas bersama pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Mengikat Bab 1–5 menjadi satu prosedur keputusan sebelum memasuki konstruksi rute pada Bab 6.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Algoritme menemukan jalur</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui menelusuri sisi satu per satu; Menghapus sisi terpakai; Contoh kecil; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan algoritme menemukan jalur sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Algoritma Menemukan Jalur dan Sirkuit Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah dua algoritma klasik untuk membangun rute Euler secara eksplisit: algoritma Fleury (1883) yang menghindari jembatan dan algoritma Hierholzer (1873) berbasis penyambungan siklus yang berjalan dalam waktu linear O(|E|).</p>
   <details>
-  <summary><h3>A. Menelusuri sisi satu per satu</h3></summary>
-
+  <summary><h3>A. Algoritma Fleury dan prinsip penghindaran jembatan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan langkah algoritma Fleury (1883) dengan alasan geometris mengapa jembatan wajib ditunda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri sisi satu per satu secara tepat dalam rangkaian algoritme menemukan jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menelusuri sisi satu per satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menelusuri sisi satu per satu dalam algoritme menemukan jalur</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menelusuri sisi satu per satu dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menelusuri sisi satu per satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam algoritme menemukan jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menelusuri sisi satu per satu bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menelusuri sisi satu per satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme menemukan jalur diambil kasus yang memuat menelusuri sisi satu per satu, lalu menelusuri sisi satu per satu dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menelusuri sisi satu per satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menelusuri sisi satu per satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme menemukan jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghapus sisi terpakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menelusuri sisi satu per satu meletakkan bekal bagi seluruh rangkaian algoritme menemukan jalur. Ke depan, hasilnya diteruskan ke "Menghapus sisi terpakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme menemukan jalur dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menelusuri sisi satu per satu, kekeliruan khas pembaca adalah tertukar antara menelusuri sisi satu per satu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan algoritma Fleury langkah demi langkah pada graf Eulerian maupun semi-Eulerian sambil mencatat jembatan.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan titik awal (sembarang untuk Eulerian, simpul ganjil untuk semi-Eulerian); aturan 'jangan bakar jembatan kecuali tidak ada pilihan lain'; pembaruan graf sisa setelah tiap langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada langkah berjalan di graf sisa H, sisi e insiden dengan simpul aktif u disebut aman bila e bukan jembatan di H, atau bila deg_H(u) = 1. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan Fleury (1883): (1) mulai dari u = x (simpul ganjil bila ada, atau sembarang bila semua genap); (2) bila masih ada sisi di u, pilih sisi e = uv yang bukan jembatan di H kecuali e adalah satu-satunya sisi insiden dengan u; (3) tambahkan e ke jejak, hapus e dari H (dan buang simpul terisolasi), lalu pindahkan u &lt;- v; (4) ulangi hingga E(H) kosong.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf amplop dengan simpul ganjil a dan b (persegi bawah ab,bc,cd,da, diagonal ac,bd, serta atap ce,de; deg(a)=3, deg(b)=3, deg(c)=4, deg(d)=4, deg(e)=2). Mulai a: sisi ab,ac,ad tak satu pun jembatan; pilih ab. Di b: sisa bc,bd, pilih bc. Di c: sisa ca,cd,ce; sisi ce bukan jembatan karena c tetap terhubung ke e lewat lintasan cd-de. Pilih cd, lalu da, ac, ce, ed, db berakhir di b (8 sisi lengkap). Latihan: jalankan Fleury pada graf kupu-kupu mulai dari simpul pusat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengimplementasikan struktur data dinamis lanjutan Thorup (2000) untuk jembatan; pembahasan difokuskan pada versi DFS standar.</p>
+  <h4>Keterkaitan</h4><p>Memakai konsep jembatan dari Bab 2 dan syarat titik mulai dari Bab 4 sebagai prasyarat mutlak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menghapus sisi terpakai</h3></summary>
-
+  <summary><h3>B. Pembuktian kebenaran dan kompleksitas O(|E|^2) Fleury</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa algoritma Fleury tidak pernah meninggalkan komponen terputus yang masih bersisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghapus sisi terpakai secara tepat dalam rangkaian algoritme menemukan jalur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghapus sisi terpakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghapus sisi terpakai dalam algoritme menemukan jalur</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghapus sisi terpakai dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menghapus sisi terpakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam algoritme menemukan jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghapus sisi terpakai bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghapus sisi terpakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme menemukan jalur diambil kasus yang memuat menghapus sisi terpakai, lalu menghapus sisi terpakai dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghapus sisi terpakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghapus sisi terpakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam algoritme menemukan jalur. Ruang subbab sebelumnya ("Menelusuri sisi satu per satu") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri sisi satu per satu" sebagai bekal masuk; tanpa bekal itu, menghapus sisi terpakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme menemukan jalur dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan invariansi kebenaran Fleury dan menghitung kompleksitas waktu serta ruang versi DFS standar.</p>
+  <h4>Poin bahasan</h4><p>Invariansi loop: graf sisa H selalu memiliki tepat 0 atau 2 simpul ganjil dan maksimal 1 komponen non-trivial; biaya uji jembatan per langkah O(|V|+|E|).</p>
+  <h4>Definisi &amp; notasi</h4><p>Invariansi H(t) setelah t sisi dihapus menyatakan: (i) H(t) punya tepat satu komponen bersisi; (ii) simpul aktif u_t memiliki paritas ganjil jika tujuan belum tercapai (semi-Eulerian) atau tepat dua simpul ganjil {u_0, u_t}. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap dari |E| langkah, pemeriksaan apakah sisi kandidat e merupakan jembatan menggunakan DFS/BFS membutuhkan waktu O(|V|+|E|). Dengan rata-rata konstan atau hingga |E| uji di setiap langkah, batas waktu terburuk standar adalah O(|E|^2) (atau O(|V|+|E|^2)) dengan ruang O(|V|+|E|).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada graf kupu-kupu (simpul pusat 1 menghubungkan dua segitiga 123 dan 145) di langkah 1 kita berada di 1 dan telah berjalan 1-2-3-1, maka graf sisa adalah segitiga 145 (bebas jembatan). Bila kita justru melintasi jembatan saat masih ada siklus lokal di sisi lain, komponen lama akan terputus dan tak bisa dijangkau lagi. Latihan: hitung total operasi DFS maksimum yang dilakukan Fleury versi naif pada K_7 (21 sisi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas modifikasi jembatan dinamis O(log^3 n) karena jauh melampaui tujuan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding kinerja langsung bagi algoritma Hierholzer yang linear pada Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
-
+  <summary><h3>C. Algoritma Hierholzer berbasis penyambungan siklus</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan metode iteratif penyusunan siklus dan penggabungannya menurut Hierholzer (1873).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian algoritme menemukan jalur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam algoritme menemukan jalur</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kecil, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — contoh kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme menemukan jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang algoritme menemukan jalur yang memuat contoh kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada contoh kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam algoritme menemukan jalur. Ruang subbab sebelumnya ("Menghapus sisi terpakai") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghapus sisi terpakai" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelusuri algoritma Hierholzer secara manual maupun dengan struktur tumpukan (stack) untuk menghasilkan sirkuit atau jejak Euler.</p>
+  <h4>Poin bahasan</h4><p>Konstruksi sirkuit awal; penemuan simpul pada sirkuit yang masih memiliki sisi tak terpakai; penggabungan siklus baru (splice); perluasan mudah untuk jejak terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tumpukan aktif S menyimpan jalur penelusuran maju; daftar keluaran L menyimpan simpul sirkuit secara terbalik saat tidak ada lagi sisi keluar yang belum dipakai dari simpul puncak S. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur stack Hierholzer: (1) push simpul awal ke S; (2) selama S tidak kosong, lihat u = top(S); jika u masih memiliki sisi tak terpakai e=uv, tandai e terpakai dan push v ke S; jika tidak, pop u dari S dan append u ke L; (3) balik urutan L sebagai sirkuit/jejak Euler hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf kupu-kupu {12,23,31,14,45,51}, mulai di 1: S=[1] -&gt; [1,2,3,1] -&gt; lanjut ke [1,2,3,1,4,5,1]. Di 1 habis sisi -&gt; pop 1 ke L=[1], pop 5,4,1,3,2,1. Balik L: [1,2,3,1,4,5,1] (6 sisi terpakai semua). Latihan: jalankan algoritma stack pada K_5 (10 sisi) dengan mencatat isi S dan L di setiap langkah.</p>
+  <h4>Batas Cakupan</h4><p>Penanganan daftar ketetanggaan terindeks (iterator) agar tidak memindai ulang sisi terpakai dijelaskan di Subbab D.</p>
+  <h4>Keterkaitan</h4><p>Menerjemahkan bukti eksistensi Bab 3 Subbab C menjadi prosedur komputasional konkret.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Analisis kompleksitas linear O(|V|+|E|) Hierholzer</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa algoritma Hierholzer jauh lebih efisien daripada Fleury untuk graf berskala besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian algoritme menemukan jalur. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam algoritme menemukan jalur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam algoritme menemukan jalur</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam algoritme menemukan jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme menemukan jalur diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme menemukan jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme menemukan jalur dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan batas waktu O(|V|+|E|) dan memilih struktur data yang mencegah degradasi ke O(|E|^2).</p>
+  <h4>Poin bahasan</h4><p>Penghapusan sisi O(1) dengan pointer/iterator daftar ketetanggaan dan flag edge_used; alasan setiap sisi masuk dan keluar tumpukan tepat satu kali; tabel perbandingan Fleury vs Hierholzer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada graf tak berarah, setiap sisi e diberi ID unik dan array boolean used[e]. Setiap simpul menyimpan pointer idx[v] pada daftar ketetanggaan adj[v]. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Biaya total = biaya inisialisasi O(|V|+|E|) + biaya memajukan idx[v] di seluruh simpul O(sum deg(v)) = O(2|E|) + biaya push/pop tiap sisi tepat sekali O(|E|). Maka waktu total Theta(|V|+|E|) dan memori Theta(|V|+|E|).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk graf jejaring jalan kota besar dengan |V|=10.000 simpul dan |E|=20.000 sisi, O(|E|^2) Fleury mencapai orde 4*10^8 operasi, sedangkan O(|V|+|E|) Hierholzer hanya orde 3*10^4 operasi (lebih dari 10.000 kali lebih cepat). Latihan: jelaskan mengapa penggunaan list.remove(e) pada Python/array biasa merusak jaminan O(|E|) Hierholzer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas implementasi paralel GPU atau graf eksternal di disk.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan pemilihan algoritma untuk kasus graf besar seperti perakitan DNA (Bab 9/10) dan peta jalan (Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Penyesuaian algoritma untuk kasus terbuka dan multigraf</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan rincian teknis kecil ketika Hierholzer maupun Fleury dijalankan pada multigraf berloop atau graf semi-Eulerian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian algoritme menemukan jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat jalur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam algoritme menemukan jalur</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat jalur sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat jalur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme menemukan jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat jalur diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat jalur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat jalur dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada mencatat jalur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat jalur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat jalur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam algoritme menemukan jalur. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal algoritme menemukan jalur untuk dipakai pada bab berikutnya, "Jembatan Königsberg". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat jalur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat jalur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam algoritme menemukan jalur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memodifikasi algoritma Hierholzer dan Fleury agar menangani sisi sejajar, loop, dan dua simpul ganjil tanpa bug.</p>
+  <h4>Poin bahasan</h4><p>Menandai sisi berdasarkan ID unik (bukan pasangan simpul uv); penanganan loop agar tidak dihapus dua kali; penentuan titik awal di simpul ganjil untuk kasus semi-Eulerian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf, daftar ketetanggaan menyimpan pasangan (tetangga, id_sisi). Untuk loop pada simpul v, hanya ada satu id_sisi yang harus ditandai used[id]=true sekali saat dilintasi. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika graf semi-Eulerian memiliki ujung ganjil x dan y, mulai stack Hierholzer dari x. Akibat sifat stack, penelusuran utama berakhir di y, memicu pop y terlebih dahulu sehingga setelah pembalikan L, x menjadi elemen pertama dan y menjadi elemen terakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf dengan simpul {a,b}, sisi paralel e_1=ab, e_2=ab, e_3=ab, dan loop l di a memiliki deg(a)=5, deg(b)=3 (semi-Eulerian). Dengan id_sisi, mulai di a: push b via e_1, push a via e_2, push a via l (used[l]=true), push b via e_3. Hasil balik: (a, e_1, b, e_2, a, l, a, e_3, b). Latihan: telusuri kesalahan bila penandaan dilakukan dengan pasangan (u,v) tanpa id_sisi.</p>
+  <h4>Batas Cakupan</h4><p>Graf berarah memerlukan penyesuaian derajat masuk/keluar yang akan ditangani di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bagian I teori &amp; algoritma dasar dan mempersiapkan studi historis Königsberg di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memakai visited[u][v] berbasis matriks boolean pada multigraf sehingga sisi paralel kedua terabaikan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Jembatan Königsberg</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui peta kota dan sungai; Derajat tiap simpul; Kesimpulan kemustahilan; Menilai kisahnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jembatan Königsberg sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Masalah Tujuh Jembatan Königsberg</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah makalah klasik Leonhard Euler (1736/1741), Solutio problematis ad geometriam situs pertinentis, sebagai tonggak lahirnya teori graf dan topologi sebagaimana dihimpun oleh Biggs, Lloyd, dan Wilson (1976).</p>
   <details>
-  <summary><h3>A. Peta kota dan sungai</h3></summary>
-
+  <summary><h3>A. Latar geografis Sungai Pregel dan empat wilayah daratan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan topografi historis kota Königsberg abad ke-18 ke dalam elemen abstrak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta kota dan sungai secara tepat dalam rangkaian jembatan Königsberg. Pada akhir subbab, pembaca sanggup membedakan peta kota dari sungai dan memilih pendekatan yang tepat untuk masing-masing di dalam jembatan Königsberg.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peta kota dalam jembatan Königsberg</li>
-    <li>Pokok sungai pada subbab ini</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta kota dan sungai, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — peta kota; sungai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jembatan Königsberg. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta kota dan sungai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta kota dan sungai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jembatan Königsberg yang memuat peta kota: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada peta kota dan sungai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta kota diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta kota dan sungai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jembatan Königsberg. Ruang subbab berikutnya ("Derajat tiap simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta kota dan sungai meletakkan bekal bagi seluruh rangkaian jembatan Königsberg. Ke depan, hasilnya diteruskan ke "Derajat tiap simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta kota dan sungai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menerjemahkan peta fisik pulau dan tepian Sungai Pregel menjadi empat simpul dan tujuh sisi multigraf.</p>
+  <h4>Poin bahasan</h4><p>Empat wilayah daratan: tepian utara (B), tepian selatan (C), pulau Kneiphof (A), dan pulau Lomse (D); posisi tujuh jembatan; abstraksi geometria situs Euler (1736/1741).</p>
+  <h4>Definisi &amp; notasi</h4><p>Model multigraf Königsberg K_B = (V, E) memiliki V = {A, B, C, D} dan |E| = 7: dua jembatan A–B, dua jembatan A–C, satu jembatan A–D, satu jembatan B–D, dan satu jembatan C–D. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Abstraksi Euler membuang jarak metrik, kelengkungan pantai, dan ukuran pulau; yang dipertahankan semata hubungan insidensi antara wilayah daratan dan jembatan penghubungnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dua pejalan kaki berangkat dari sudut berbeda di Pulau Kneiphof (A), keduanya tetap berada di simpul A yang sama selama tidak menyeberang jembatan. Latihan: gambar diagram multigraf K_B dari daftar insidensi dan periksa apakah terdapat sisi antara B dan C (jawab: tidak ada).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan sejarah kota pasca-Perang Dunia II (Kaliningrad) hanya disinggung singkat sebagai modifikasi jumlah jembatan di Subbab E.</p>
+  <h4>Keterkaitan</h4><p>Menjadi penerapan nyata perdana konsep multigraf dari Bab 1 Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>B. Derajat tiap simpul</h3></summary>
-
+  <summary><h3>B. Notasi kata dan metode asli Leonhard Euler (1736)</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan argumen asli Euler memakai urutan huruf wilayah tanpa menggambar graf modern.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derajat tiap simpul secara tepat dalam rangkaian jembatan Königsberg. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai derajat tiap simpul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok derajat tiap simpul dalam jembatan Königsberg</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derajat tiap simpul sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — derajat tiap simpul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jembatan Königsberg, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derajat tiap simpul diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derajat tiap simpul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derajat tiap simpul dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada derajat tiap simpul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derajat tiap simpul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derajat tiap simpul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jembatan Königsberg. Ruang subbab sebelumnya ("Peta kota dan sungai") dan subbab berikutnya ("Kesimpulan kemustahilan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta kota dan sungai" sebagai bekal masuk; tanpa bekal itu, derajat tiap simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesimpulan kemustahilan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derajat tiap simpul sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merekonstruksi tabel hitung kemunculan huruf versi Euler (1736/1741) untuk membuktikan ketidakmungkinan penyeberangan tujuh jembatan.</p>
+  <h4>Poin bahasan</h4><p>Penulisan perjalanan 7 jembatan sebagai kata sepanjang 8 huruf; hubungan antara jumlah jembatan dari wilayah X dan frekuensi huruf X dalam kata; rujukan Biggs et al. (1976).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah perjalanan melintasi tepat n jembatan direpresentasikan oleh kata berpanjang n + 1 huruf dari alfabet {A, B, C, D}. Untuk 7 jembatan, kata harus terdiri dari 8 huruf. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Euler membuktikan jika suatu wilayah memiliki b jembatan (dengan b ganjil), maka huruf wilayah tersebut harus muncul minimal (b + 1)/2 kali dalam kata penyeberangan. Untuk K_B: deg(A)=5 =&gt; minimal 3; deg(B)=3 =&gt; minimal 2; deg(C)=3 =&gt; minimal 2; deg(D)=3 =&gt; minimal 2. Total kemunculan minimal = 3 + 2 + 2 + 2 = 9 huruf, melebihi panjang kata yang tersedia yakni 8 huruf (kontradiksi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Perhatikan bahwa 9 &gt; 8 langsung mematahkan seluruh kemungkinan rute terbuka maupun tertutup tanpa perlu menguji 7! = 5040 permutasi jembatan. Latihan: terapkan rumus Euler (b+1)/2 pada kota imajiner dengan derajat wilayah (3, 3, 2, 2) dan 5 jembatan (panjang kata = 6); cek apakah batas bawahnya &lt;= 6.</p>
+  <h4>Batas Cakupan</h4><p>Euler sendiri menyatakan konversinya tanpa bukti penuh pada 1736; bukti lengkap baru diterbitkan Carl Hierholzer (1873) di Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan kesetaraan argumen asli Euler dengan teorema paritas derajat pada Bab 3–5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesimpulan kemustahilan</h3></summary>
-
+  <summary><h3>C. Verifikasi derajat simpul dalam model graf modern</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ulang derajat keempat simpul K_B dan mengujinya memakai pohon keputusan Bab 5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesimpulan kemustahilan secara tepat dalam rangkaian jembatan Königsberg. Pada akhir subbab, pembaca sanggup membedakan kesimpulan kemustahilan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jembatan Königsberg.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kesimpulan kemustahilan dalam jembatan Königsberg</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesimpulan kemustahilan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — kesimpulan kemustahilan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jembatan Königsberg, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesimpulan kemustahilan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesimpulan kemustahilan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jembatan Königsberg yang memuat kesimpulan kemustahilan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada kesimpulan kemustahilan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesimpulan kemustahilan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesimpulan kemustahilan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jembatan Königsberg. Ruang subbab sebelumnya ("Derajat tiap simpul") dan subbab berikutnya ("Menilai kisahnya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Derajat tiap simpul" sebagai bekal masuk; tanpa bekal itu, kesimpulan kemustahilan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai kisahnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuktikan ketidakmungkinan masalah jembatan Königsberg secara ringkas dalam format bukti teori graf modern.</p>
+  <h4>Poin bahasan</h4><p>Tabel derajat A, B, C, D; pengecekan jumlah derajat = 14 = 2|E|; alasan |V_odd| = 4 melanggar batas Euler maupun semi-Euler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan derajat multigraf K_B adalah (deg(A), deg(B), deg(C), deg(D)) = (5, 3, 3, 3) dengan |V_odd| = 4. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek Lemma Jabat Tangan: 5 + 3 + 3 + 3 = 14 = 2 * 7 (konsisten). Cek Teorema Bab 3 &amp; 4: karena |V_odd| = 4 != 0 dan 4 != 2, K_B tidak memiliki sirkuit Euler maupun jejak Euler terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sekalipun semua pejalan kaki mencoba memulai dari pulau utama A (derajat tertinggi 5), masih tersisa 3 simpul ganjil (B, C, D), sehingga paling sedikit dua goresan terpisah (k = 4/2 = 2) diperlukan untuk melintasi seluruh jembatan tepat sekali. Latihan: tuliskan dua jejak saling lepas sisi yang bersama-sama menutupi seluruh 7 jembatan K_B.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan arus lalu lintas kendaraan di atas jembatan.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan langsung teorema penutup minimum |V_odd|/2 jejak dari Bab 5 Subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menilai kisahnya</h3></summary>
-
+  <summary><h3>D. Modifikasi jembatan agar menjadi semi-Eulerian atau Eulerian</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perubahan topologi minimum — menambah atau meruntuhkan jembatan — agar rute Euler menjadi mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai kisahnya secara tepat dalam rangkaian jembatan Königsberg. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai kisahnya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai kisahnya dalam jembatan Königsberg</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai kisahnya, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menilai kisahnya) diurai lebih dulu, sebab kekeliruan pada jembatan Königsberg umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai kisahnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai kisahnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jembatan Königsberg yang memuat menilai kisahnya: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada menilai kisahnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai kisahnya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai kisahnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jembatan Königsberg dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kesimpulan kemustahilan") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesimpulan kemustahilan" sebagai bekal masuk; tanpa bekal itu, menilai kisahnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan semua cara menambahkan satu jembatan agar muncul jejak Euler terbuka, serta dua jembatan agar muncul sirkuit tertutup.</p>
+  <h4>Poin bahasan</h4><p>Penambahan 1 jembatan antara dua simpul ganjil (menghasilkan |V_odd|=2); penghapusan 1 jembatan (menghasilkan |V_odd|=2); penambahan 2 jembatan (menghasilkan |V_odd|=0); kondisi historis Kaliningrad modern.</p>
+  <h4>Definisi &amp; notasi</h4><p>Augmentasi minimum ke semi-Eulerian mengubah 2 simpul ganjil menjadi genap; augmentasi ke Eulerian mengubah keempat simpul ganjil menjadi genap. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Menambah satu sisi di antara pasangan {B, C} mengubah derajat menjadi (5, 4, 4, 3), menyisakan ujung ganjil A dan D (semi-Eulerian). Menambah dua jembatan saling lepas pasangan (misal B–C dan A–D) menghasilkan derajat (6, 4, 4, 4) yang seluruhnya genap (Eulerian). Menghapus satu jembatan di antara dua wilayah juga menyisakan |V_odd|=2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan menambah 1 jembatan baru e_8 antara B dan C, jejak terbuka yang valid adalah (A, B, A, C, A, D, B, e_8, C, D). Latihan: verifikasi perubahan derajat bila 1 jembatan dari A ke B diruntuhkan, lalu susun satu jejak Euler terbuka yang sah pada graf tersisa.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengkaji perubahan jumlah sisi tanpa mempertimbangkan biaya konstruksi sipil jembatan (ranah Teknik Sipil).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kasus klasik Königsberg dengan konsep eulerisasi pada Bab 5 dan Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Warisan Königsberg dan kelahiran teori graf</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan masalah Königsberg pada peta perkembangan matematika menuju topologi dan optimasi jaringan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian jembatan Königsberg. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam jembatan Königsberg</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa derajat dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (latihan memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada jembatan Königsberg umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa derajat bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jembatan Königsberg diambil kasus yang memuat latihan memeriksa derajat, lalu latihan memeriksa derajat dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jembatan Königsberg dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai kisahnya") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai kisahnya" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan jembatan Königsberg dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memeriksa derajat, kekeliruan khas pembaca adalah tertukar antara latihan memeriksa derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa masalah tujuh jembatan dianggap artikel pertama teori graf sekaligus membedakannya dari rumus polihedron Euler.</p>
+  <h4>Poin bahasan</h4><p>Karya E53 (1736/1741) sebagai awal teori graf; perbedaan topik dari rumus planar V-E+F=2 (E230/E231, 1752) di Buku 22; jembatan ke teori modern termasuk Hierholzer (1873) dan Edmonds &amp; Johnson (1973).</p>
+  <h4>Definisi &amp; notasi</h4><p>Geometria situs (geometri posisi) adalah istilah awal Euler untuk sifat-sifat ruang yang tidak bergantung pada pengukuran panjang atau sudut. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Timeline verifikasi: 1736 Euler mempresentasikan E53 (terbit 1741); 1873 Hierholzer membuktikan konvers; 1883 Fleury menyusun algoritma penghindaran jembatan; 1962 Kwan Mei-Ko merumuskan masalah tukang pos Tiongkok; 1973 Edmonds &amp; Johnson menyelesaikannya secara polinomial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan analitis: bandingkan masalah jembatan Königsberg dengan permainan klasik 'rumah tanpa angkat pena' (graf amplop). Identifikasi perbedaan paritas jumlah simpul ganjil di antara keduanya.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan rumus polihedron Euler dan graf planar secara formal berada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi historis dan menjadi transisi ke perluasan modern graf berarah di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira Euler menemukan masalah jembatan sekaligus membuktikan teorema penuh termasuk arah cukup dan rumus V-E+F=2 dalam satu makalah yang sama.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian jembatan Königsberg. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusuri sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam jembatan Königsberg</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada jembatan Königsberg umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jembatan Königsberg diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jembatan Königsberg. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jembatan Königsberg untuk dipakai pada bab berikutnya, "Jalur Euler pada graf berarah". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan jembatan Königsberg dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusuri sisi, kekeliruan khas pembaca adalah tertukar antara menyusuri sisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Jalur Euler pada graf berarah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui derajat masuk dan keluar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jalur Euler pada graf berarah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Jalur dan Sirkuit Euler pada Graf Berarah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memindahkan teori Euler ke digraf (graf berarah) D = (V, A). Syarat derajat genap digantikan oleh keseimbangan derajat masuk dan keluar, serta syarat konektivitas diperketat menjadi keterhubungan kuat pada subgraf bersisi.</p>
   <details>
-  <summary><h3>A. Derajat masuk dan keluar</h3></summary>
-
+  <summary><h3>A. Derajat masuk, derajat keluar, dan teorema sirkuit berarah</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan syarat perlu dan cukup keberadaan sirkuit Euler pada graf berarah (digraf).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derajat masuk dan keluar secara tepat dalam rangkaian jalur Euler pada graf berarah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derajat masuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok derajat masuk dalam jalur Euler pada graf berarah</li>
-    <li>Pokok keluar pada subbab ini</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derajat masuk dan keluar, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — derajat masuk; keluar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler pada graf berarah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derajat masuk dan keluar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derajat masuk dan keluar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler pada graf berarah yang memuat derajat masuk: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada derajat masuk dan keluar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derajat masuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derajat masuk dan keluar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur Euler pada graf berarah. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derajat masuk dan keluar meletakkan bekal bagi seluruh rangkaian jalur Euler pada graf berarah. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada derajat masuk dan keluar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menguji eksistensi sirkuit Euler pada digraf hingga dengan memeriksa keseimbangan derajat dan keterhubungan kuat.</p>
+  <h4>Poin bahasan</h4><p>Notasi digraf D = (V, A), in-degree deg^-(v), out-degree deg^+(v); lemma jabat tangan berarah sum deg^-(v) = sum deg^+(v) = |A|; syarat konektivitas kuat (strongly connected) pada D_e.</p>
+  <h4>Definisi &amp; notasi</h4><p>Subgraf bersisi D_e memuat semua simpul dengan deg^-(v) + deg^+(v) &gt; 0. Digraf disebut Eulerian bila memuat sirkuit berarah yang melintasi setiap busur di A tepat sekali. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Teorema (Bondy &amp; Murty, 2008): digraf D memiliki sirkuit Euler iff (1) D_e terhubung kuat (setara dengan terhubung lemah selama syarat (2) terpenuhi!), dan (2) deg^-(v) = deg^+(v) untuk setiap v in V.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada digraf berarah tiga simpul dengan busur (1-&gt;2, 2-&gt;3, 3-&gt;1), tiap simpul memiliki deg^- = deg^+ = 1 dan D_e terhubung kuat, sehingga Eulerian. Sebaliknya, dua siklus berarah disjoin (1-&gt;2-&gt;1) dan (3-&gt;4-&gt;3) memiliki deg^- = deg^+ = 1 di semua simpul tetapi tidak terhubung lemah sehingga gagal. Latihan: buktikan bahwa pada digraf terhubung lemah dengan deg^- = deg^+ di semua simpul, D pasti terhubung kuat.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma Tarjan/Kosaraju untuk mencari komponen terhubung kuat tidak diturunkan rinci di sini (ranah Buku 19 dan Rumpun 05).</p>
+  <h4>Keterkaitan</h4><p>Mengadaptasi Teorema Euler–Hierholzer Bab 3 ke lingkungan busur satu arah.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan digraf Eulerian hanya karena total derajat tak berarah deg^-(v)+deg^+(v) bernilai genap di setiap simpul.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Syarat jejak Euler terbuka pada graf berarah</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan keseimbangan asimetris yang mengizinkan penelusuran satu arah dari satu simpul sumber ke satu simpul tujuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jalur Euler pada graf berarah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam jalur Euler pada graf berarah</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur Euler pada graf berarah. Ruang subbab sebelumnya ("Derajat masuk dan keluar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Derajat masuk dan keluar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur Euler pada graf berarah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji dan mengonstruksi jejak Euler terbuka pada digraf semi-Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Pasangan unik simpul awal s (out = in + 1) dan akhir t (in = out + 1); syarat seimbang bagi semua simpul lain; pengecekan konektivitas lemah pada graf dasar tak berarah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jejak Euler berarah terbuka adalah urutan (v_0, a_1, v_1, ..., a_m, v_m) dengan v_0 != v_m yang memakai setiap busur a in A tepat sekali searah panahnya. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Teorema: digraf D memiliki jejak Euler terbuka dari s ke t iff (1) graf dasar tak berarah D_e terhubung lemah; (2) deg^+(s) - deg^-(s) = 1; (3) deg^-(t) - deg^+(t) = 1; dan (4) deg^+(v) = deg^-(v) untuk semua v != s, t. Bukti dilakukan dengan menambah satu busur bantu a* = (t -&gt; s) untuk memperoleh digraf Eulerian lalu menghapus a*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Digraf dengan busur (a-&gt;b, b-&gt;c, c-&gt;b, b-&gt;d) memiliki: a(0,1), b(2,2), c(1,1), d(1,0). Karena s=a (out-in=1), t=d (in-out=1), sisanya seimbang, dan graf dasarnya terhubung lemah, maka ada jejak Euler (a,b,c,b,d). Latihan: uji digraf dengan busur (a-&gt;b, b-&gt;c, a-&gt;c) — tentukan mana s dan mana t.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas digraf tak hingga (infinite digraphs).</p>
+  <h4>Keterkaitan</h4><p>Menyambung teknik penambahan sisi bantu Bab 4 ke kasus berarah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Adaptasi algoritma Hierholzer untuk digraf</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan algoritma tumpukan linear O(|V|+|A|) pada graf berarah tanpa perlu pengecekan jembatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jalur Euler pada graf berarah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam jalur Euler pada graf berarah</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler pada graf berarah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler pada graf berarah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur Euler pada graf berarah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menjalankan Hierholzer berarah dengan tumpukan dan memahami alasan tidak adanya variasi arah busur.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan daftar ketetanggaan keluar (out-adjacency list); tidak perlunya array edge_used karena setiap busur hanya berada di satu daftar keluar; kompleksitas O(|V|+|A|).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada representasi out-list, busur a = (u -&gt; v) hanya disimpan di out_adj[u]. Ketika diambil lewat pop/iterator, a otomatis habis dan tak dapat diakses ulang. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: mulai tumpukan S dengan simpul awal s; saat u = top(S) masih punya busur keluar belum terpakai ke v, majukan iterator dan push v ke S; bila habis, pop u dari S dan append ke L; setelah S kosong, balik daftar L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada digraf Eulerian {1-&gt;2, 2-&gt;3, 3-&gt;1, 1-&gt;4, 4-&gt;1}, mulai di 1: jalur pertama ke 2-3-1, lalu dari 1 masih ada busur ke 4-1. Stack melakukan pop berurutan dari belakang menghasilkan kebalikan L = [1, 2, 3, 1, 4, 1]. Latihan: telusuri algoritma pada digraf 4 simpul dengan 6 busur (1-&gt;2, 2-&gt;3, 3-&gt;4, 4-&gt;1, 1-&gt;3, 3-&gt;1).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas algoritma pencetakan seluruh sirkuit Euler sekaligus (kompleksitas eksponensial terhadap |A|).</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan versi tak berarah dari Bab 6 Subbab C–D ke lingkungan berarah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Graf de Bruijn dan barisan siklis biner</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan keluarga digraf Eulerian terkenal yang dipakai dalam kombinatorika dan bioinformatika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jalur Euler pada graf berarah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam jalur Euler pada graf berarah</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler pada graf berarah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membangun graf de Bruijn B(k, m) dan menggunakan sirkuit Euler-nya untuk membentuk barisan de Bruijn.</p>
+  <h4>Poin bahasan</h4><p>Simpul berupa kata panjang m-1 atas alfabet k-simbol; busur berupa kata panjang m; bukti B(k, m) selalu Eulerian; rujukan van Aardenne-Ehrenfest &amp; de Bruijn (1951).</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf de Bruijn B(2, m) atas alfabet {0, 1} memiliki 2^{m-1} simpul dan 2^m busur; terdapat busur dari u ke v bila sufiks m-2 bit dari u sama dengan prefiks m-2 bit dari v. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap simpul u di B(k, m) memiliki tepat k busur keluar (menambah satu simbol di kanan) dan tepat k busur masuk (menambah satu simbol di kiri), sehingga deg^+(u) = deg^-(u) = k. Graf juga terhubung kuat (menggeser bit satu per satu dapat mencapai sembarang kata lain dalam m-1 langkah), maka B(k, m) selalu Eulerian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk B(2, 3) (simpul 2-bit: 00, 01, 10, 11; 8 busur 3-bit), satu sirkuit Euler melintasi 00 -&gt; 00 -&gt; 01 -&gt; 11 -&gt; 11 -&gt; 10 -&gt; 01 -&gt; 10 -&gt; 00 menghasilkan barisan de Bruijn siklis 00011101 yang memuat seluruh 8 kemungkinan subkata 3-bit tepat sekali. Latihan: susun satu barisan de Bruijn B(2, 2) berpanjang 4.</p>
+  <h4>Batas Cakupan</h4><p>Penerapan lanjutan de Bruijn untuk genom panjang dipelajari terfokus pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kegunaan nyata teori sirkuit Euler berarah dan membuka pemahaman pencacahan BEST pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Pengantar Teorema BEST untuk mencacah sirkuit Euler berarah</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rumus terkenal BEST (de Bruijn, van Aardenne-Ehrenfest, Smith, Tutte) yang menghitung jumlah tepat sirkuit Euler pada digraf.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian jalur Euler pada graf berarah. Pada akhir subbab, pembaca sanggup membedakan menyusuri sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur Euler pada graf berarah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam jalur Euler pada graf berarah</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusuri sisi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyusuri sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusuri sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusuri sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler pada graf berarah yang memuat menyusuri sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada menyusuri sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusuri sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusuri sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur Euler pada graf berarah. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jalur Euler pada graf berarah untuk dipakai pada bab berikutnya, "Jalur Euler pada peta jalan". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusuri sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menggunakan rumus BEST pada digraf Eulerian berorde kecil menggunakan jumlah pohon rentang berakar.</p>
+  <h4>Poin bahasan</h4><p>Nama BEST (1951); konsep arborescence (in-tree) berakar di v; faktor faktorial derajat keluar (deg^+(u) - 1)!; hubungan dengan kofaktor matriks Laplacian berarah.</p>
+  <h4>Definisi &amp; notasi</h4><p>t_w(D) adalah banyaknya pohon rentang berarah (arborescence) yang seluruh lintasan busurnya mengarah menuju akar w in V. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Teorema BEST (van Aardenne-Ehrenfest &amp; de Bruijn, 1951): pada digraf Eulerian terhubung kuat D, banyaknya sirkuit Euler berbeda (hingga rotasi siklis) adalah ec(D) = t_w(D) * prod_{v in V} (deg^+(v) - 1)!, dan nilainya independen dari pilihan akar w.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk digraf kupu-kupu berarah (simpul pusat 1 dengan dua siklus 1-&gt;2-&gt;1 dan 1-&gt;3-&gt;1; deg^+(1)=2, deg^+(2)=1, deg^+(3)=1), t_1(D) = 1 (satu-satunya pohon masuk ke 1 ialah 2-&gt;1 dan 3-&gt;1). Maka ec(D) = 1 * (2-1)! * (1-1)! * (1-1)! = 1 sirkuit unik. Latihan: hitung ec(B(2,2)) dengan menggambar pohon masuk berakar di simpul 0.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian lengkap teorema matriks-pohon Tutte (Matrix-Tree Theorem) berada di ranah teori pohon (Rumpun 05).</p>
+  <h4>Keterkaitan</h4><p>Menjawab batas pencacahan yang ditunda dari Bab 2 dan melengkapi teori digraf Eulerian.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Kesesuaian orientasi Eulerian pada graf tak berarah genap</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan hasil balik menarik: setiap graf tak berarah genap selalu dapat diberi arah panah sehingga menjadi digraf Eulerian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengorientasikan sisi-sisi graf tak berarah Eulerian agar setiap simpul memiliki deg^- sama dengan deg^+.</p>
+  <h4>Poin bahasan</h4><p>Orientasi sirkuit tunggal dari awal ke akhir; sifat otomatis keseimbangan dan konektivitas kuat; rujukan Bondy &amp; Murty (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Orientasi Eulerian dari graf tak berarah G adalah pemberian arah pada setiap sisi e in E sehingga digraf D yang dihasilkan bersifat Eulerian. (Rujukan: van Aardenne-Ehrenfest &amp; de Bruijn (1951), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika G adalah graf tak berarah genap terhubung, ambil sirkuit Euler C = (v_0, e_1, v_1, ..., e_m, v_0) dan arahkan setiap e_i dari v_{i-1} ke v_i. Hasilnya D pasti memenuhi deg^-(v) = deg^+(v) = deg_G(v)/2 untuk semua v dan terhubung kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Orientasikan graf siklus C_4 = (1,2,3,4,1) searah jarum jam menjadi (1-&gt;2, 2-&gt;3, 3-&gt;4, 4-&gt;1); setiap simpul mempunyai deg^-=deg^+=1. Untuk K_5, ikuti satu sirkuit Euler sepanjang 10 sisi dan tandai panah berurutan untuk memperoleh turnamen Eulerian reguler berderajat masuk/keluar 2. Latihan: berikan orientasi Eulerian pada graf kupu-kupu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas orientasi asiklik (DAG) yang berlawanan sifat dengan keberadaan sirkuit.</p>
+  <h4>Keterkaitan</h4><p>Menyambung dua dunia (tak berarah Bab 3 dan berarah Bab 8) dalam satu prosedur sederhana.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Jalur Euler pada peta jalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui menyusuri semua jalan; Contoh blok perumahan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jalur Euler pada peta jalan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Jalur Euler pada Peta Jalan dan Jaringan Kota</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan teori abstrak graf ke pemodelan peta jalan perkotaan: jalan dua arah, jalan satu arah (campuran), jalan buntu, dan strategi merapikan jaringan agar efisien dilalui.</p>
   <details>
-  <summary><h3>A. Menyusuri semua jalan</h3></summary>
-
+  <summary><h3>A. Konversi peta jalan menjadi graf multigraf perkotaan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan aturan pemodelan persimpangan sebagai simpul dan ruas jalan sebagai sisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri semua jalan secara tepat dalam rangkaian jalur Euler pada peta jalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusuri semua jalan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri semua jalan dalam jalur Euler pada peta jalan</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusuri semua jalan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyusuri semua jalan) diurai lebih dulu, sebab kekeliruan pada jalur Euler pada peta jalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusuri semua jalan diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusuri semua jalan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusuri semua jalan dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada menyusuri semua jalan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusuri semua jalan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusuri semua jalan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur Euler pada peta jalan. Ruang subbab berikutnya ("Contoh blok perumahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusuri semua jalan meletakkan bekal bagi seluruh rangkaian jalur Euler pada peta jalan. Ke depan, hasilnya diteruskan ke "Contoh blok perumahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusuri semua jalan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusuri semua jalan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur Euler pada peta jalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memodelkan peta blok kota kecil menjadi graf dengan simpul persimpangan dan sisi segmen jalan secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Persimpangan &amp; ujung jalan buntu sebagai simpul; ruas antar-persimpangan sebagai sisi; penanganan jalan kembar/lingkar (multigraf/loop); jalan layang tanpa pertemuan bukan simpul.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf jalan G_J = (V, E) memetakan simpul v untuk setiap persimpangan fisik dan sisi e untuk setiap segmen jalan yang tidak terpotong persimpangan lain. (Rujukan: Edmonds &amp; Johnson (1973), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan validasi pemodelan: derajat simpul v sama dengan jumlah lengan jalan yang bertemu di persimpangan v. Persimpangan T selalu berderajat 3 (ganjil); persimpangan empat berderajat 4 (genap); ujung jalan buntu (cul-de-sac) berderajat 1 (ganjil).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah lingkungan berisi 2 blok persegi panjang berdampingan (grid 2x3: 6 persimpangan) memiliki 2 persimpangan T (derajat 3) dan 4 sudut (derajat 2). Karena |V_odd| = 2, seluruh jalan lingkungan tersebut dapat disusuri tepat sekali tanpa mengulang ruas (mulai di satu T, berakhir di T lain). Latihan: modelkan peta perumahan berbentuk angka 8 dengan satu jalan buntu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas atribut GIS, lebar jalan, maupun lampu lalu lintas.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori Bab 1–5 ke aplikasi praktis Bab 9–10.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh blok perumahan</h3></summary>
-
+  <summary><h3>B. Dampak jalan buntu dan persimpangan T pada paritas derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa desain jalan raya perumahan sering gagal memiliki sirkuit Euler murni.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh blok perumahan secara tepat dalam rangkaian jalur Euler pada peta jalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh blok perumahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh blok perumahan dalam jalur Euler pada peta jalan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh blok perumahan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh blok perumahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler pada peta jalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh blok perumahan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh blok perumahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh blok perumahan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada contoh blok perumahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh blok perumahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh blok perumahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler pada peta jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusuri semua jalan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusuri semua jalan" sebagai bekal masuk; tanpa bekal itu, contoh blok perumahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh blok perumahan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat segera menghitung batas bawah pengulangan jalan dari banyaknya ujung jalan buntu dan simpang T di suatu kawasan.</p>
+  <h4>Poin bahasan</h4><p>Setiap jalan buntu (deg=1) dan simpang T (deg=3) selalu menyumbang ke V_odd; dampak jembatan tunggal antar kawasan; aturan paritas genap total.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpul pengganggu Eulerian pada peta jalan ialah himpunan seluruh simpang berderajat ganjil (umumnya simpang T, simpang lima, dan ujung buntu). (Rujukan: Edmonds &amp; Johnson (1973), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika sebuah kawasan jalan mempunyai b ujung buntu dan t simpang T (serta tanpa simpang 5+), maka |V_odd| = b + t (wajib genap menurut Lemma Jabat Tangan). Bila b + t &gt;= 4, kendaraan wajib mengulang minimal (b + t)/2 segmen (lebih besar bila pasangan dipisah jarak jauh), atau minimal b ruas pada jalan buntu karena kendaraan wajib masuk-keluar lewat ruas buntu yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kawasan perumahan dengan 4 jalan buntu yang keluar dari satu koridor lurus memiliki b=4 ujung buntu dan t=4 simpang T (|V_odd|=8). Setiap jalan buntu pasti dilalui pulang-pergi (duplikasi 4 ruas buntu). Latihan: gambarkan peta 3x2 blok dengan 1 jalan buntu tambahan dan hitung |V_odd|.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung penjadwalan jam sibuk atau aturan larangan belok kanan (turn penalties).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan input untuk perencanaan rute penyapu jalan di Bab 10 dan tukang pos di Bab 15.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Penanganan jalan satu arah dan pengenalan graf campuran</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan situasi ketika peta kota menggabungkan jalan satu arah (busur) dan dua arah (sisi tak berarah).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jalur Euler pada peta jalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam jalur Euler pada peta jalan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler pada peta jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler pada peta jalan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur Euler pada peta jalan. Ruang subbab sebelumnya ("Contoh blok perumahan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh blok perumahan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi kapan model berubah menjadi graf campuran (mixed graph) serta membedakan kasus murni berarah vs campuran.</p>
+  <h4>Poin bahasan</h4><p>Konversi ruas dua arah menjadi pasangan dua busur berlawanan bila pembersihan wajib per lajur; kondisi keseimbangan pada graf campuran (mixed Eulerian graph); kompleksitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf campuran M = (V, E, A) memuat himpunan sisi tak berarah E dan himpunan busur berarah A sekaligus. (Rujukan: Edmonds &amp; Johnson (1973), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila setiap jalan dua arah diperlakukan sebagai dua lintasan terpisah (satu maju, satu mundur, misal penyapuan dua sisi jalan), M berubah menjadi digraf murni dan syarat Bab 8 berlaku langsung. Untuk M campuran sejati (tiap ruas dua arah cukup dilalui sekali), teorema Edmonds–Johnson (1973) mensyaratkan setiap simpul berderajat total genap dan setiap potongan S memenuhi kondisi keseimbangan aliran busur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah simpang terhubung ke 1 jalan masuk satu arah, 1 jalan keluar satu arah, dan 1 jalan dua arah. Derajat total = 3 (ganjil), sehingga sirkuit Euler mustahil. Jika jalan dua arah itu dipecah menjadi 2 busur berlawanan (lajur kiri dan kanan), maka deg^-=2 dan deg^+=2 (seimbang). Latihan: analisis sebuah blok kota yang keempat jalannya satu arah melingkar searah jarum jam dengan satu jalan potong dua arah.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma aliran jaringan (max-flow) untuk menguji kondisi potongan graf campuran tingkat lanjut tidak dijabarkan rinci di sini.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan graf tak berarah (Bab 3) dan graf berarah (Bab 8) dalam skenario nyata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Studi kasus kawasan perumahan dengan jalan berulang minimum</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan satu perhitungan pemodelan peta 8 persimpangan hingga terbentuk rute Eulerian hasil eulerisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jalur Euler pada peta jalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam jalur Euler pada peta jalan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur Euler pada peta jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler pada peta jalan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler pada peta jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memetakan, mengecek derajat, memilih pasangan duplikasi sisi terpendek, dan menuliskan sirkuit lengkap pada peta mini.</p>
+  <h4>Poin bahasan</h4><p>Langkah: daftar simpul/sisi -&gt; cek V_odd -&gt; pasangkan V_odd via lintasan terpendek -&gt; duplikasi sisi -&gt; jalankan Hierholzer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sisa jarak mati (deadhead distance) adalah total panjang segmen jalan yang dilalui ulang tanpa tujuan pelayanan baru. (Rujukan: Edmonds &amp; Johnson (1973), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Panjang tur total = sum_{e in E} w(e) + sum_{e in E_dup} w(e). Untuk meminimalkan panjang tur, kita harus meminimalkan total bobot himpunan sisi duplikat E_dup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada peta grid 2x3 (6 simpul: u1,u2,u3 baris atas; v1,v2,v3 baris bawah; jarak horizontal 100 m, vertikal 80 m), hanya u2 dan v2 yang berderajat 3 (ganjil). Lintasan terpendek antara u2 dan v2 ialah sisi vertikal langsung sepanjang 80 m. Menggandakan sisi u2-v2 menambah deadhead tepat 80 m dan menghasilkan total panjang jaringan 4 × 100 m (horizontal) + 3 × 80 m (vertikal) = 640 m, sehingga total tur optimal = 640 + 80 = 720 m. Latihan: ulangi jika jalan vertikal u2-v2 sedang ditutup (hitung jarak terpendek lewat u1-v1 atau u3-v3).</p>
+  <h4>Batas Cakupan</h4><p>Kasus dengan 4+ simpul ganjil dan jarak bobot berbeda memerlukan teori pencocokan bobot minimum (Bab 15).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan eulerisasi tanpa bobot (Bab 5) menuju perumusan penuh Chinese Postman Problem (Bab 15).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Pengaruh gangguan sementara: penutupan ruas dan perbaikan jalan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perubahan status Eulerian pada jaringan jalan ketika satu atau beberapa ruas ditutup sementara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian jalur Euler pada peta jalan. Pada akhir subbab, pembaca sanggup membedakan mencatat jalur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur Euler pada peta jalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam jalur Euler pada peta jalan</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat jalur, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — mencatat jalur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur Euler pada peta jalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat jalur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat jalur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur Euler pada peta jalan yang memuat mencatat jalur: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada mencatat jalur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat jalur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat jalur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jalur Euler pada peta jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jalur Euler pada peta jalan untuk dipakai pada bab berikutnya, "Sirkuit Euler untuk rute sapu". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi dampak penutupan ruas terhadap keterhubungan dan jumlah simpul ganjil pada rute layanan kota.</p>
+  <h4>Poin bahasan</h4><p>Penutupan 1 ruas pada jaringan Eulerian -&gt; semi-Eulerian; penutupan jembatan -&gt; terbelah menjadi dua zona; penyesuaian titik mulai kendaraan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Subgraf gangguan G' = G - F dihasilkan dengan menghapus himpunan ruas tertutup F subset E. (Rujukan: Edmonds &amp; Johnson (1973), Bondy &amp; Murty (2008)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika G Eulerian dan satu ruas e = xy ditutup tanpa memutus graf, maka derajat x dan y turun 1 menjadi ganjil sementara simpul lain tetap genap: G - e menjadi semi-Eulerian dengan ujung wajib x dan y. Bila e adalah jembatan, terbentuk 2 komponen terpisah yang harus dilayani secara independen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jaringan taman melingkar C_6 (Eulerian, mulai di gerbang mana saja). Jika 1 segmen ditutup untuk pengecatan, jaringan menjadi lintasan P_6 (semi-Eulerian) sehingga petugas harus mulai dan selesai tepat di kedua sisi barikade. Latihan: analisis dampak penutupan dua segmen yang saling bertemu di satu simpang vs dua segmen yang saling lepas pada graf C_6.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodelkan kepadatan dinamis atau kemacetan stokastik.</p>
+  <h4>Keterkaitan</h4><p>Menyambung sifat operasi penghapusan sisi di Bab 2 Subbab D ke konteks aplikasi nyata.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Sirkuit Euler untuk rute sapu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui contoh rute keliling; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit Euler untuk rute sapu sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Sirkuit Euler untuk Rute Penyapuan, Inspeksi, dan Aplikasi Modern</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas aplikasi berbasis penjelajahan sisi tepat sekali: penyapuan jalan kota, inspeksi jaringan utilitas, pemotongan laser CNC, serta perakitan fragmen DNA melalui graf de Bruijn menurut Pevzner, Tang, dan Waterman (2001).</p>
   <details>
-  <summary><h3>A. Contoh rute keliling</h3></summary>
-
+  <summary><h3>A. Perancangan rute penyapu jalan dan kendaraan pengumpul sampah</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan kebutuhan operasional kendaraan yang harus membersihkan kedua sisi atau satu poros jalan sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rute keliling secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rute keliling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rute keliling dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rute keliling sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh rute keliling) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler untuk rute sapu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rute keliling diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rute keliling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rute keliling dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada contoh rute keliling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rute keliling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rute keliling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit Euler untuk rute sapu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rute keliling meletakkan bekal bagi seluruh rangkaian sirkuit Euler untuk rute sapu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rute keliling sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rute keliling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sirkuit Euler untuk rute sapu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan kapan rute penyapuan dimodelkan sebagai graf tak berarah (1 lintasan/ruas) vs graf berarah (2 lintasan berlawanan/ruas).</p>
+  <h4>Poin bahasan</h4><p>Model satu-pass untuk jalan sempit vs dua-pass (tepi kiri &amp; kanan) untuk jalan arteri; syarat kapasitas truk; kembalinya kendaraan ke depot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Depot w_0 adalah simpul pangkal tempat kendaraan wajib berangkat dan kembali, sehingga menuntut sirkuit tertutup (bukan jejak terbuka). (Rujukan: Pevzner et al. (2001), Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada model dua-pass di mana setiap ruas dua arah e={u,v} dipecah menjadi busur (u-&gt;v) dan (v-&gt;u), setiap simpul otomatis memenuhi deg^-(v) = deg^+(v). Karena jaringan kota terhubung, digraf yang dihasilkan pasti Eulerian tanpa perlu duplikasi tambahan!</p>
+  <h4>Contoh &amp; latihan</h4><p>Koridor berbentuk pohon bintang K_{1,3} (pusat c dan 3 ujung buntu x,y,z). Secara tak berarah ia punya 4 simpul ganjil (bukan Eulerian). Dalam model penyapuan dua sisi jalan (berarah), tiap cabang punya busur masuk dan keluar sehingga deg^-(c)=deg^+(c)=3 dan deg^-(daun)=deg^+(daun)=1 -&gt; langsung punya sirkuit Euler mulai dan kembali di depot c. Latihan: tuliskan sirkuit penyapuan dua sisi untuk K_{1,3}.</p>
+  <h4>Batas Cakupan</h4><p>Pembatasan kapasitas tangki truk (Capacitated Arc Routing Problem / CARP) bersifat NP-hard dan di luar cakupan buku dasar ini.</p>
+  <h4>Keterkaitan</h4><p>Menyambung model digraf Bab 8 dan pemetaan peta jalan Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Inspeksi jaringan pipa, kabel listrik, dan jembatan</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jejak Euler untuk menjamin seluruh segmen fisik diperiksa tepat satu kali tanpa membuang jarak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit Euler untuk rute sapu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler untuk rute sapu. Ruang subbab sebelumnya ("Contoh rute keliling") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rute keliling" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat merancang jadwal inspeksi segmen utilitas memakai dekomposisi k-jejak ketika beberapa teknisi dikerahkan bersama.</p>
+  <h4>Poin bahasan</h4><p>Pemanfaatan teorema partisi |V_odd|/2 jejak untuk pembagian kerja multi-teknisi; inspeksi drone pada jalur transmisi; pengecekan kelengkapan berbasis jumlah segmen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika k teknisi boleh mulai dan berakhir di stasiun berbeda tanpa wajib kembali ke pangkal, maka partisi menjadi k jejak Euler saling lepas sisi memberikan cakupan 100% dengan nol pengulangan. (Rujukan: Pevzner et al. (2001), Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk jaringan utilitas terhubung G dengan |V_odd| = 2k, jumlah minimum teknisi yang menjamin nol jarak mati (zero deadhead) tanpa penambahan sisi adalah k. Jika hanya tersedia 1 teknisi dan wajib kembali ke pangkal, minimal diperlukan eulerisasi (Bab 5 &amp; 15).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jaringan pipa berbentuk K_4 (4 simpul katup, 6 segmen pipa; setiap simpul berderajat 3, jadi |V_odd|=4). Satu teknisi tidak dapat memeriksa seluruh 6 segmen tanpa mengulang. Dengan 2 teknisi, segmen terbagi pas: Teknisi 1 menelusuri (1-2-3-1-4) (4 segmen) dan Teknisi 2 menelusuri (2-4-3) (2 segmen), nol pengulangan. Latihan: bagi graf grid 3x3 (|V_odd|=4) menjadi 2 jejak bagi 2 inspektur.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas standar keselamatan tegangan tinggi atau metode pengujian tak merusak (ranah Kelistrikan &amp; Teknik Mesin).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teorema dekomposisi Bab 5 Subbab B secara operasional.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Jalur alat potong laser dan penggambaran plotter</h3></summary>
+  <p><strong>Catatan:</strong> Mengoptimalkan urutan pemotongan pola 2D agar jumlah pengangkatan kepala potong (pen-up travel) minimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit Euler untuk rute sapu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler untuk rute sapu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit Euler untuk rute sapu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit Euler untuk rute sapu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan pola garis 2D sebagai graf planar-sisi dan meminimalkan gerakan non-potong memakai teori Euler.</p>
+  <h4>Poin bahasan</h4><p>Segmen garis potong sebagai sisi; titik pertemuan sebagai simpul; pengangkatan kepala potong (pen-up) setara berpindah antar jejak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah minimum pengangkatan kepala potong dari suatu pola garis terhubung dengan 2k simpul ganjil adalah k-1 kali (k jejak potong). (Rujukan: Pevzner et al. (2001), Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila graf pola terdiri dari c komponen bersisi dan komponen ke-i memiliki 2k_i simpul ganjil, total goresan potong minimum adalah T = sum_{i=1}^c max(1, k_i), sehingga jumlah perpindahan pen-up minimum adalah T - 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pola desain berisi satu kotak berdiagonal penuh (K_4: k_1=2) dan satu segitiga terpisah (C_3: k_2=0). Total goresan = max(1,2) + max(1,0) = 3 goresan potong dengan minimal 2 kali pengangkatan kepala plotter. Latihan: hitung minimum pengangkatan pena untuk menggambar dua graf amplop terpisah.</p>
+  <h4>Batas Cakupan</h4><p>Optimasi urutan terbang non-potong (traveling salesman di antara titik akhir jejak) termasuk ranah Hamilton (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menyambung sifat multi-komponen Bab 1 dan Bab 5 ke aplikasi manufaktur sederhana.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
+  <summary><h3>D. Perakitan fragmen DNA melalui jalur Euler pada graf de Bruijn</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan terobosan bioinformatika Pevzner, Tang, dan Waterman (2001) yang mengubah perakitan genom dari Hamilton (NP-complete) menjadi Euler (linear).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan rapi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan rapi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menuliskan rapi) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler untuk rute sapu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan rapi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan rapi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit Euler untuk rute sapu yang memuat menuliskan rapi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menuliskan rapi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan rapi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan rapi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler untuk rute sapu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun ulang string DNA pendek dari daftar k-mer dengan membangun graf de Bruijn dan mencari jejak Euler berarah.</p>
+  <h4>Poin bahasan</h4><p>Pemecahan bacaan DNA (reads) menjadi k-mer; simpul berupa (k-1)-mer dan busur berupa k-mer; keunggulan komputasional dibanding pendekatan overlap-layout-consensus (Hamilton); rujukan Pevzner et al. (2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Spektrum k-mer adalah multihimpunan seluruh subkata berpanjang k dari urutan genom S. Graf de Bruijn D_k memiliki busur (x -&gt; y) untuk setiap k-mer dengan prefiks (k-1) berupa x dan sufiks (k-1) berupa y. (Rujukan: Pevzner et al. (2001), Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika tidak ada kesalahan sekuensing, sekuens DNA asli bersesuaian langsung dengan satu jejak Euler berarah pada D_k, yang dapat ditemukan dalam waktu linear O(|A|) menggunakan algoritma Hierholzer (Bab 8). Ini menghindari kesulitan NP-complete masalah jalur Hamilton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberikan 4-mer: {ATGC, TGCA, GCAT, CATG, ATGG}. Bentuk busur 3-mer-&gt;3-mer: ATG-&gt;TGC, TGC-&gt;GCA, GCA-&gt;CAT, CAT-&gt;ATG, ATG-&gt;TGG. Periksa derajat: TGC(1,1), GCA(1,1), CAT(1,1), ATG(1,2) [s], TGG(1,0) [t]. Jejak Euler: ATG-&gt;TGC-&gt;GCA-&gt;CAT-&gt;ATG-&gt;TGG -&gt; urutan DNA: ATGCATGG. Latihan: rakit ulang string dari daftar 3-mer {AAC, ACA, CAA, AAG, AGA}.</p>
+  <h4>Batas Cakupan</h4><p>Penanganan kesalahan pembacaan basa (error correction) dan daerah ulangan panjang (repeats) dalam genom nyata dibahas di bioinformatika lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan graf de Bruijn dan jejak Euler berarah dari Bab 8 Subbab B–D secara nyata.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Evaluasi batas model Euler pada kasus operasional nyata</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan daftar periksa kendala dunia nyata yang tidak otomatis terakomodasi model Euler murni.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit Euler untuk rute sapu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa derajat dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (latihan memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada sirkuit Euler untuk rute sapu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa derajat bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit Euler untuk rute sapu diambil kasus yang memuat latihan memeriksa derajat, lalu latihan memeriksa derajat dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler untuk rute sapu. Ruang subbab sebelumnya ("Menuliskan rapi") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan sirkuit Euler untuk rute sapu dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memeriksa derajat, kekeliruan khas pembaca adalah tertukar antara latihan memeriksa derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi kapan model Euler murni cukup dan kapan harus diperluas dengan bobot, arah, atau batasan kapasitas.</p>
+  <h4>Poin bahasan</h4><p>Kendala belok di persimpangan; kapasitas kendaraan; jendela waktu; prioritas layanan; perbedaan objektif jumlah sisi vs total jarak/biaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Validitas model adalah sejauh mana asumsi matematika graf (bobot seragam, tanpa kendala simpul/kapasitas) selaras dengan masalah lapangan. (Rujukan: Pevzner et al. (2001), Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kelayakan 4 syarat: (1) apakah setiap sisi wajib dilayani tepat sekali? (2) apakah jarak ulang seragam/diukur? (3) apakah terdapat arah satu jalur? (4) apakah ada batas kapasitas atau jam kerja? Bila syarat (2)–(4) aktif, perluas ke CPP, mixed CPP, atau CARP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pengiriman paket kurir e-commerce yang hanya mengunjungi alamat pelanggan tertentu (bukan setiap rumah di tiap jalan), masalah sebenarnya adalah kunjungan simpul (TSP/VRP, terkait Buku 21), bukan perutean sisi Euler. Latihan: klasifikasikan 3 masalah nyata (membaca meteran air tiap rumah, menyapu jalan, inspeksi gardu listrik) ke dalam masalah Euler atau bukan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas algoritma metaheuristik atau pemrograman linier bilangan bulat untuk VRP.</p>
+  <h4>Keterkaitan</h4><p>Mencegah penyalahgunaan teori Euler pada masalah berbasis simpul sebelum perbandingan formal di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan model Euler pada masalah pengiriman yang hanya membutuhkan kunjungan ke beberapa titik pelanggan (ranah Hamilton/TSP).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian sirkuit Euler untuk rute sapu. Pada akhir subbab, pembaca sanggup membedakan menyusuri sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit Euler untuk rute sapu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam sirkuit Euler untuk rute sapu</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusuri sisi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyusuri sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit Euler untuk rute sapu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusuri sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusuri sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit Euler untuk rute sapu yang memuat menyusuri sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyusuri sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusuri sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusuri sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit Euler untuk rute sapu. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit Euler untuk rute sapu untuk dipakai pada bab berikutnya, "Tabel syarat Euler". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel syarat Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui kolom jenis jalur; Kolom syarat derajat; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel syarat Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Tabel Ringkasan dan Matriks Keputusan Syarat Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh syarat keberadaan, titik awal, algoritma pilihan, dan kompleksitas dari Bab 1–8 dalam bentuk tabel referensi cepat yang operasional dan bebas ambiguitas.</p>
   <details>
-  <summary><h3>A. Kolom jenis jalur</h3></summary>
-
+  <summary><h3>A. Tabel komparatif graf tak berarah: Eulerian, semi-Eulerian, gagal</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum tiga kategori graf tak berarah berdasarkan konektivitas sisi dan jumlah simpul ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom jenis jalur secara tepat dalam rangkaian tabel syarat Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom jenis jalur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom jenis jalur dalam tabel syarat Euler</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom jenis jalur dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — kolom jenis jalur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel syarat Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom jenis jalur bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom jenis jalur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat Euler diambil kasus yang memuat kolom jenis jalur, lalu kolom jenis jalur dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom jenis jalur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom jenis jalur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel syarat Euler. Ruang subbab berikutnya ("Kolom syarat derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom jenis jalur meletakkan bekal bagi seluruh rangkaian tabel syarat Euler. Ke depan, hasilnya diteruskan ke "Kolom syarat derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel syarat Euler dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kategori, syarat titik awal/akhir, dan kebutuhan sisi bantu untuk sembarang multigraf tak berarah.</p>
+  <h4>Poin bahasan</h4><p>Kolom: Keterhubungan G_e, |V_odd|, Status, Titik awal/akhir wajib, Sisi bantu minimum ke Eulerian; rujukan Bondy &amp; Murty (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel keputusan memetakan pasangan (terhubung_G_e, |V_odd|) ke dalam kelas keluaran tunggal yang saling eksklusif dan menyeluruh. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan lengkap: (Ya, 0) =&gt; Eulerian (sembarang v_0 = v_k); (Ya, 2) =&gt; semi-Eulerian (wajib x != y in V_odd); (Ya, 2k &gt;= 4) =&gt; gagal (butuh k jejak); (Tidak, berapa pun) =&gt; gagal (cek komponen bersisi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji 3 graf sekaligus: K_5 -&gt; (Ya, 0) Eulerian; P_4 -&gt; (Ya, 2) semi-Eulerian; C_3 cup C_3 -&gt; (Tidak, 0) gagal. Latihan: lengkapi baris tabel untuk graf K_{2,4}, K_{2,5}, K_{3,3}, dan graf kupu-kupu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan simpul terisolasi sebagai komponen penghalang keterhubungan G_e.</p>
+  <h4>Keterkaitan</h4><p>Menyintesis hasil pembuktian Bab 3, Bab 4, dan Bab 5 dalam satu matriks.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom syarat derajat</h3></summary>
-
+  <summary><h3>B. Tabel komparatif graf berarah (digraf)</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan syarat sirkuit dan jejak terbuka untuk graf berarah menggunakan keseimbangan derajat masuk dan keluar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom syarat derajat secara tepat dalam rangkaian tabel syarat Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom syarat derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom syarat derajat dalam tabel syarat Euler</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom syarat derajat dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (kolom syarat derajat) diurai lebih dulu, sebab kekeliruan pada tabel syarat Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom syarat derajat bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom syarat derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat Euler diambil kasus yang memuat kolom syarat derajat, lalu kolom syarat derajat dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom syarat derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom syarat derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel syarat Euler. Ruang subbab sebelumnya ("Kolom jenis jalur") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom jenis jalur" sebagai bekal masuk; tanpa bekal itu, kolom syarat derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel syarat Euler dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom syarat derajat, kekeliruan khas pembaca adalah tertukar antara kolom syarat derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan syarat konektivitas kuat vs lemah serta nilai selisih deg^+ - deg^- pada digraf.</p>
+  <h4>Poin bahasan</h4><p>Tiga kasus digraf: Eulerian (semua selisih 0, terhubung kuat), semi-Eulerian (satu +1, satu -1, sisanya 0, terhubung lemah), dan gagal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih derajat (net degree/balance) didefinisikan sebagai b(v) = deg^+(v) - deg^-(v). Jumlah seluruh b(v) selalu nol. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Eulerian iff D_e terhubung kuat dan b(v)=0 untuk semua v. Semi-Eulerian iff graf dasar D_e terhubung lemah, ada tepat satu s dengan b(s)=+1, tepat satu t dengan b(t)=-1, dan b(v)=0 lainnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Digraf 3-simpul siklus (1-&gt;2-&gt;3-&gt;1) memiliki b=(0,0,0) dan terhubung kuat -&gt; Eulerian. Digraf (1-&gt;2, 1-&gt;3, 2-&gt;3) memiliki b=(+2, 0, -2) -&gt; gagal karena ada nilai +2 dan -2. Latihan: tentukan apakah digraf (1-&gt;2, 2-&gt;3, 3-&gt;2, 2-&gt;4) semi-Eulerian atau gagal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup matriks keseimbangan potongan untuk graf campuran sejati.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi tabel tak berarah di Subbab A menggunakan teori Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Matriks kriteria keluarga graf baku</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan daftar rumus cepat untuk mengklasifikasikan C_n, P_n, K_n, K_{m,n}, W_n, dan Q_d tanpa menghitung derajat satu per satu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel syarat Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel syarat Euler</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel syarat Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat Euler diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel syarat Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom syarat derajat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom syarat derajat" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel syarat Euler dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan status Eulerian dan semi-Eulerian keluarga graf parametrik hanya dari nilai parameternya.</p>
+  <h4>Poin bahasan</h4><p>Kondisi parameter n, m, d untuk 6 keluarga graf standar; verifikasi kasus batas n=1, n=2, m=1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi parametrik menyatakan syarat paritas bilangan bulat pada indeks keluarga graf (misal n ganjil vs genap). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ringkasan aturan parameter: C_n (n&gt;=3): selalu Eulerian. P_n (n&gt;=2): selalu semi-Eulerian. K_n: Eulerian iff n ganjil (n&gt;=3); semi-Eulerian iff n=2. K_{m,n}: Eulerian iff m,n genap; semi-Eulerian iff {m,n}={2, ganjil} atau {1,2}. W_n (n&gt;=3): tidak pernah Eulerian maupun semi-Eulerian. Q_d (d&gt;=1): Eulerian iff d genap; semi-Eulerian iff d=1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek cepat: K_{2,7} memiliki parameter {2, 7 (ganjil)} =&gt; langsung semi-Eulerian. Q_6 memiliki d=6 (genap) =&gt; langsung Eulerian. K_6 memiliki n=6 (genap &gt; 2) =&gt; langsung gagal. Latihan: buktikan mengapa roda W_n (n&gt;=3) selalu gagal (minimal 3 simpul ganjil).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk graf sederhana tanpa sisi paralel atau loop tambahan.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan jembatan verifikasi cepat bagi soal-soal Bab 13 dan Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Panduan memilih antara Fleury dan Hierholzer</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kedua algoritma konstruksi berdasarkan kemudahan peragaan manual versus efisiensi komputasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel syarat Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel syarat Euler</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel syarat Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel syarat Euler. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memilih algoritma yang sesuai dengan konteks pengerjaan (ujian kertas vs kode produksi skala besar) disertai alasannya.</p>
+  <h4>Poin bahasan</h4><p>Aspek: kompleksitas waktu, kompleksitas ruang, kebutuhan deteksi jembatan, kemudahan trace manual pada graf kecil, dan dukungan digraf.</p>
+  <h4>Definisi &amp; notasi</h4><p>Algoritma naif cocok untuk pedagogi graf kecil (|E| &lt;= 12); algoritma optimal linear wajib untuk perangkat lunak. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fleury: waktu O(|E|^2) naif, ruang O(|V|+|E|), butuh uji jembatan, cocok untuk latihan visual graf kecil. Hierholzer: waktu O(|V|+|E|), ruang O(|V|+|E|), tanpa uji jembatan, cocok untuk semua skala baik tak berarah maupun berarah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk graf dengan 100.000 sisi (perakitan DNA pendek), Fleury naif butuh ~10^{10} operasi (menit/jam), sedangkan Hierholzer hanya ~10^5 operasi (milidetik). Latihan: sebutkan satu kasus di mana Fleury tetap berguna di kelas pengantar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma jembatan dinamis beroverhead konstan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Merangkum perbandingan teknis dari Bab 6 dan Bab 8 Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Daftar periksa validasi akhir solusi rute</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun prosedur audit mandiri agar pembaca tidak pernah mengumpulkan rute yang salah hitung atau melewatkan sisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian tabel syarat Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusuri sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam tabel syarat Euler</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada tabel syarat Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat Euler diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel syarat Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel syarat Euler untuk dipakai pada bab berikutnya, "Kesalahan umum Euler". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel syarat Euler dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi keabsahan sembarang kandidat sirkuit atau jejak Euler dalam lima pemeriksaan singkat.</p>
+  <h4>Poin bahasan</h4><p>Lima cek wajib: (1) panjang rute = |E|+1 simpul, (2) setiap pasangan berurutan adalah sisi valid, (3) nol sisi duplikat, (4) v_0 = v_k untuk sirkuit, (5) seluruh sisi E tercakup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifier rute Euler bekerja dalam waktu O(|E|) dengan menandai setiap sisi yang muncul pada kandidat jawaban. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema verifikasi: inisialisasi used[e]=false untuk semua e in E; iterasi i=1..k: cek apakah e_i menghubungkan v_{i-1} dan v_i serta used[e_i]==false; set used[e_i]=true. Solusi sah iff loop tuntas, k = |E|, dan (tertutup =&gt; v_0 = v_k).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kandidat rute (1,2,3,1,4,2) pada graf K_4 (|E|=6) hanya memuat 5 sisi (panjang 6 simpul -&gt; 5 sisi &lt; 6), sehingga langsung ditolak pada cek nomor (1). Latihan: terapkan 5 cek pada kandidat (a,b,c,d,b,e,c,a) untuk graf 5 simpul dengan sisi {ab,bc,cd,db,be,ec,ca}.</p>
+  <h4>Batas Cakupan</h4><p>Pengecekan ini hanya memvalidasi jawaban untuk graf tak berbobot murni (bukan optimalitas CPP).</p>
+  <h4>Keterkaitan</h4><p>Dipakai sebagai alat uji balik wajib pada seluruh soal latihan Bab 13, 14, dan 15.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui menghitung sisi ganda sekali; Salah memeriksa derajat; Menyimpulkan tanpa pemeriksaan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Kesalahan Umum dan Jebakan Pembuktian Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab diagnostik ini mengumpulkan enam miskonsepsi paling sering dijumpai pada pembelajaran dan pembuktian teori Euler, lengkap dengan contoh tandingan (counterexample) serta perbaikan langkahnya.</p>
   <details>
-  <summary><h3>A. Menghitung sisi ganda sekali</h3></summary>
-
+  <summary><h3>A. Jebakan mengabaikan keterhubungan graf</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kekeliruan memeriksa daftar derajat saja tanpa memverifikasi konektivitas komponen bersisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisi ganda sekali secara tepat dalam rangkaian kesalahan umum Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung sisi ganda sekali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung sisi ganda sekali dalam kesalahan umum Euler</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisi ganda sekali, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menghitung sisi ganda sekali) diurai lebih dulu, sebab kekeliruan pada kesalahan umum Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisi ganda sekali.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisi ganda sekali, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum Euler yang memuat menghitung sisi ganda sekali: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada menghitung sisi ganda sekali baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisi ganda sekali diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisi ganda sekali, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum Euler. Ruang subbab berikutnya ("Salah memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung sisi ganda sekali meletakkan bekal bagi seluruh rangkaian kesalahan umum Euler. Ke depan, hasilnya diteruskan ke "Salah memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisi ganda sekali ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi bukti cacat yang melupakan syarat konektivitas serta segera membangun contoh tandingan minimal.</p>
+  <h4>Poin bahasan</h4><p>Contoh tandingan C_3 cup C_3 untuk sirkuit dan P_2 cup C_3 untuk jejak terbuka; perbaikan dengan memeriksa komponen G_e sebelum paritas derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan cukup-semu terjadi ketika syarat perlu (paritas derajat) dianggap sudah cukup tanpa menyertakan syarat keterhubungan. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pernyataan keliru: 'Semua deg(v) genap =&gt; G Eulerian.' Perbaikan eksak: 'G_e terhubung DAN semua deg(v) genap =&gt; G Eulerian.'</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf G berisi dua segitiga terpisah (6 simpul, semua berderajat 2, 6 sisi) mematahkan klaim keliru tersebut. Latihan: bangun contoh tandingan graf 5 simpul dengan tepat dua simpul ganjil yang tidak memiliki jejak Euler.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kesalahan analisis syarat dasar sebelum algoritma dijalankan.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan kembali peringatan dari Bab 3 Subbab D dan Bab 5 Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah memeriksa derajat</h3></summary>
-
+  <summary><h3>B. Tertukar antara syarat Euler dan syarat Hamilton</h3></summary>
+  <p><strong>Catatan:</strong> Membedah kebingungan klasik antara mengunjungi semua sisi tepat sekali versus mengunjungi semua simpul tepat sekali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memeriksa derajat secara tepat dalam rangkaian kesalahan umum Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah memeriksa derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memeriksa derajat dalam kesalahan umum Euler</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah memeriksa derajat dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — salah memeriksa derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah memeriksa derajat bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah memeriksa derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum Euler diambil kasus yang memuat salah memeriksa derajat, lalu salah memeriksa derajat dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah memeriksa derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah memeriksa derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum Euler. Ruang subbab sebelumnya ("Menghitung sisi ganda sekali") dan subbab berikutnya ("Menyimpulkan tanpa pemeriksaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisi ganda sekali" sebagai bekal masuk; tanpa bekal itu, salah memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tanpa pemeriksaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum Euler dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada salah memeriksa derajat, kekeliruan khas pembaca adalah tertukar antara salah memeriksa derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan contoh graf yang Eulerian tetapi tidak Hamilton, serta graf yang Hamilton tetapi tidak Eulerian.</p>
+  <h4>Poin bahasan</h4><p>Sisi vs simpul; pengulangan simpul yang legal di Euler; ketiadaan karakterisasi derajat sederhana pada Hamilton.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan pembeda adalah graf yang memenuhi tepat satu dari dua sifat (Eulerian XOR Hamilton). (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji pembeda: jika sebuah graf memuat simpul potong (cut-vertex) yang membagi dua blok bersisi, graf tidak mungkin Hamilton namun tetap bisa Eulerian (contoh kupu-kupu). Sebaliknya, graf reguler berderajat ganjil ber-siklus penuh bersifat Hamilton namun tidak Eulerian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf kupu-kupu (2 segitiga berbagi 1 simpul) bersifat Eulerian tetapi tidak Hamilton (simpul pusat wajib dilewati dua kali). Graf K_4 (derajat 3) dan kubus Q_3 (derajat 3) bersifat Hamilton tetapi tidak Eulerian. Latihan: klasifikasikan graf Petersen (10 simpul, deg=3) terhadap kedua sifat.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mendalam teorema Dirac dan Ore untuk siklus Hamilton menjadi milik Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar diagnostik sebelum perbandingan sistematis Bab 16.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan tanpa pemeriksaan</h3></summary>
-
+  <summary><h3>C. Kekeliruan menghitung kontribusi loop dan sisi sejajar</h3></summary>
+  <p><strong>Catatan:</strong> Memperbaiki salah hitung derajat pada pseudograf yang memuat sisi melingkar (loop) maupun sisi paralel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tanpa pemeriksaan secara tepat dalam rangkaian kesalahan umum Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan tanpa pemeriksaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tanpa pemeriksaan dalam kesalahan umum Euler</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tanpa pemeriksaan dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — menyimpulkan tanpa pemeriksaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tanpa pemeriksaan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tanpa pemeriksaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum Euler diambil kasus yang memuat menyimpulkan tanpa pemeriksaan, lalu menyimpulkan tanpa pemeriksaan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tanpa pemeriksaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tanpa pemeriksaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah memeriksa derajat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tanpa pemeriksaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum Euler dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tanpa pemeriksaan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tanpa pemeriksaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung derajat setiap simpul pada pseudograf tanpa melupakan sumbangan +2 dari setiap loop.</p>
+  <h4>Poin bahasan</h4><p>Mengapa 1 loop bernilai 2 (dua ujung insiden); larangan menggabungkan sisi paralel menjadi satu sisi; pelestarian Lemma Jabat Tangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada pseudograf, deg(v) = (jumlah sisi non-loop yang insiden dengan v) + 2 * (jumlah loop di v). (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Salah hitung umum: mengira loop menambah derajat +1 sehingga merusak paritas dan menghasilkan jumlah derajat ganjil (melanggar sum deg(v) = 2|E|). Perbaikan: hitung setiap pangkal busur/sisi yang keluar dari lingkaran kecil di sekitar simpul v.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah graf 1 simpul dengan 1 loop memiliki |E|=1 dan deg(v)=2 (genap), sehingga memiliki sirkuit Euler trivial (v, l, v). Jika loop salah dihitung sebagai 1, derajat menjadi ganjil (salah) dan melanggar 1 != 2*1. Latihan: hitung derajat semua simpul pada pseudograf 2 simpul, 1 sisi penghubung, 2 loop di simpul pertama, dan 1 loop di simpul kedua; cek apakah Eulerian atau semi-Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Konvensi matriks adjasensi dengan diagonal bernilai 2 untuk loop dibahas singkat sesuai Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Mengamankan akurasi pemodelan multigraf Bab 1 dan Königsberg Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Kesalahan memilih titik awal pada graf semi-Eulerian</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa memulai dari simpul genap pada graf semi-Eulerian selalu menyebabkan jalan buntu prematur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum Euler. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum Euler</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum Euler yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tanpa pemeriksaan") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tanpa pemeriksaan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menunjukkan dengan argumen masuk-keluar titik tepat tempat perjalanan gagal bila dimulai dari simpul berderajat genap.</p>
+  <h4>Poin bahasan</h4><p>Trace kegagalan pada graf amplop mulai dari simpul atap e; alasan matematis simpul ganjil wajib menjadi titik awal dan akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan dini terjadi ketika penelusuran mencapai simpul tanpa sisi tersisa padahal masih ada sisi belum terpakai di tempat lain. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika v_0 berderajat genap dan penelusuran berakhir di v_k != v_0, maka baik v_0 (out = in + 1) maupun v_k (in = out + 1) harus ganjil (kontradiksi dengan v_0 genap). Bila berakhir di v_0, v_0 genap maka kedua simpul ganjil x, y akan kekurangan pasangan insidensi sehingga tersisa sisi tak terpakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf rumah berdiagonal (ujung ganjil a,b deg=3; atap e deg=2), jika mulai dari e: e-c-d-e (kembali ke e), lalu seluruh 5 sisi bagian bawah tidak tercapai; bahkan jika lanjut e-c-a-b-c-d-b-a, sisi ed tidak pernah kembali terpakai tanpa mengulang. Latihan: periksa mengapa starting point Fleury pada P_4 tidak boleh simpul tengah b.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penelusuran ulang (backtracking) menyeluruh karena solusi tepat telah dijamin oleh teori.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan kesalahan klasik Bab 4 Subbab B dan inisialisasi Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Kesalahan melanggar aturan jembatan pada Fleury dan salah urut digraf</h3></summary>
+  <p><strong>Catatan:</strong> Mengaudit dua bug prosedural tersering: melintasi jembatan terlalu awal dan memakai arah sisi terbalik pada digraf.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian kesalahan umum Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat jalur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam kesalahan umum Euler</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat jalur sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — mencatat jalur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat jalur diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat jalur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat jalur dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada mencatat jalur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat jalur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat jalur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum Euler. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum Euler untuk dipakai pada bab berikutnya, "Latihan memeriksa Euler". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat jalur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat jalur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menemukan baris pertama yang salah pada trace algoritma Fleury atau Hierholzer berarah dan memperbaikinya.</p>
+  <h4>Poin bahasan</h4><p>Contoh trace Fleury yang gagal karena membakar jembatan; kesalahan memeriksa deg^-+deg^+ genap pada digraf alih-alih deg^- == deg^+.</p>
+  <h4>Definisi &amp; notasi</h4><p>Trace cacat ialah urutan langkah algoritma yang melanggar syarat invariansi sehingga gagal menghabiskan seluruh sisi E atau busur A. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada Fleury: sebelum menghapus e=uv, verifikasi apakah masih ada jalur u ke v tanpa e. Pada digraf: verifikasi b(v) = deg^+(v) - deg^-(v) untuk setiap simpul, bukan sekadar paritas jumlah deg^+(v) + deg^-(v).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada digraf {1-&gt;2, 2-&gt;3, 1-&gt;3}, derajat total tiap simpul adalah 2 (semua genap!), namun b(1)=+2, b(2)=0, b(3)=-2, sehingga mustahil memiliki sirkuit maupun jejak Euler berarah. Latihan: tunjukkan langkah pertama yang salah bila Fleury pada graf barbel (dua segitiga terhubung satu jembatan) langsung melintasi sisi jembatan sebelum menyelesaikan siklus segitiga pertama.</p>
+  <h4>Batas Cakupan</h4><p>Audit bug implementasi bahasa pemrograman spesifik berada di luar fokus matematika buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menghadapi latihan audit dan perbaikan pada Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap graf kupu-kupu memiliki jembatan, padahal sisi penghubung antar dua segitiga adalah simpul potong (cut-vertex), bukan sisi jembatan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan memeriksa Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui soal graf kecil; Soal graf berarah; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memeriksa Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Memeriksa Keberadaan Jalur dan Sirkuit Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab latihan diagnostik ini melatih ketepatan klasifikasi graf (Eulerian, semi-Eulerian, atau gagal) dari beragam representasi: daftar sisi, barisan derajat, matriks adjasensi, dan digraf.</p>
   <details>
-  <summary><h3>A. Soal graf kecil</h3></summary>
-
+  <summary><h3>A. Klasifikasi dari daftar sisi dan diagram graf</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca mengekstrak derajat dan konektivitas langsung dari himpunan sisi E.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal graf kecil secara tepat dalam rangkaian latihan memeriksa Euler. Pada akhir subbab, pembaca sanggup membedakan soal graf kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memeriksa Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal graf kecil dalam latihan memeriksa Euler</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal graf kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — soal graf kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal graf kecil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal graf kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa Euler diambil kasus yang memuat soal graf kecil, lalu soal graf kecil dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal graf kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal graf kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa Euler. Ruang subbab berikutnya ("Soal graf berarah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal graf kecil meletakkan bekal bagi seluruh rangkaian latihan memeriksa Euler. Ke depan, hasilnya diteruskan ke "Soal graf berarah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan memeriksa Euler dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan status Eulerian, semi-Eulerian, atau gagal dari sembarang daftar sisi multigraf tanpa harus menggambar rapi.</p>
+  <h4>Poin bahasan</h4><p>Teknik penghitungan frekuensi label simpul dalam daftar sisi; pemeriksaan keterhubungan via pelacakan komponen; penulisan bukti singkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf yang ditulis sebagai daftar pasangan sisi E, deg(v) sama dengan banyaknya kemunculan label v di seluruh pasangan sisi (loop {v,v} muncul dua kali). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek jumlah total kemunculan label simpul = 2|E|. Kemudian hitung |V_odd| dan verifikasi bahwa satu DFS mental dari simpul bersisi pertama menjangkau seluruh simpul bersisi lainnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberikan E = {ab, ac, ad, bc, bd, cd, ae, be}. Hitung frekuensi kemunculan tiap label simpul: a muncul di ab,ac,ad,ae (4); b di ab,bc,bd,be (4); c di ac,bc,cd (3); d di ad,bd,cd (3); e di ae,be (2), dengan jumlah 4+4+3+3+2=16 = 2|E|. G_e terhubung dan |V_odd|=2 (c dan d), maka semi-Eulerian. Latihan: klasifikasikan E = {12, 23, 31, 45, 56, 64, 14} (perhatikan jembatan 14!).</p>
+  <h4>Batas Cakupan</h4><p>Soal pada subbab ini tidak meminta daftar urutan penelusuran penuh (ditunda ke Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prosedur pohon keputusan Bab 5 dan tabel Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal graf berarah</h3></summary>
-
+  <summary><h3>B. Klasifikasi dari matriks adjasensi dan matriks insidensi</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembacaan derajat dan konektivitas dari representasi matriks sebagaimana dipelajari pada Buku 18.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal graf berarah secara tepat dalam rangkaian latihan memeriksa Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal graf berarah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal graf berarah dalam latihan memeriksa Euler</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal graf berarah dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — soal graf berarah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memeriksa Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal graf berarah bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal graf berarah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa Euler diambil kasus yang memuat soal graf berarah, lalu soal graf berarah dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal graf berarah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal graf berarah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa Euler. Ruang subbab sebelumnya ("Soal graf kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal graf kecil" sebagai bekal masuk; tanpa bekal itu, soal graf berarah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan memeriksa Euler dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyimpulkan paritas derajat dan status Eulerian langsung dari jumlah baris matriks adjasensi maupun insidensi.</p>
+  <h4>Poin bahasan</h4><p>Jumlah baris matriks adjasensi simetris (diagonal bernilai 2 untuk loop); jumlah baris matriks insidensi; deteksi struktur blok-diagonal (tanda graf tak terhubung).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada matriks adjasensi A multigraf tak berarah (diagonal A_{ii} = 2 * jumlah loop di v_i), derajat simpul v_i adalah sum_j A_{ij}. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika matriks A dapat dipermutasi menjadi blok-diagonal dengan dua blok non-nol terpisah, maka G_e tidak terhubung (langsung gagal). Bila terhubung, periksa paritas setiap jumlah baris sum_j A_{ij} (mod 2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal A berukuran 4x4 dengan baris: [0,1,1,1], [1,0,1,1], [1,1,0,1], [1,1,1,0] (ini K_4). Setiap jumlah baris = 3 (ganjil), sehingga |V_odd|=4 -&gt; gagal. Bila dua diagonal blok berukuran 3x3 berisi K_3 terpisah, semua jumlah baris = 2 (genap) tetapi graf terputus -&gt; gagal. Latihan: uji matriks 4x4 dengan jumlah baris [2,3,3,2] dan pastikan konektivitasnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan nilai eigen matriks adjasensi (ranah Aljabar Linier).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan keterampilan representasi matriks dari Buku 18 ke teori Euler.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Klasifikasi dari barisan derajat dan keterbatasan informasinya</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji apa yang dapat dan tidak dapat disimpulkan hanya dari barisan derajat (degree sequence).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan memeriksa Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan memeriksa Euler</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memeriksa Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa Euler diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa Euler. Ruang subbab sebelumnya ("Soal graf berarah") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal graf berarah" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan memeriksa Euler dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan kapan barisan derajat cukup untuk menolak eksistensi rute Euler versus kapan konektivitas wajib diperiksa tambahan.</p>
+  <h4>Poin bahasan</h4><p>Jika |V_odd| &gt;= 4 atau ganjil, penolakan pasti; jika |V_odd| in {0, 2}, apakah ada realisasi terhubung sekaligus realisasi tak terhubung?</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan derajat d = (d_1, ..., d_n) bersifat grafik (graphic) bila terdapat graf yang memiliki barisan derajat tersebut. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Barisan d = (2,2,2,2,2,2) dapat direalisasikan sebagai C_6 (Eulerian) sekaligus sebagai C_3 cup C_3 (bukan Eulerian). Karena itu barisan derajat dengan |V_odd| in {0,2} tidak pernah cukup untuk memastikan Eulerian tanpa info konektivitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk d = (3,3,3,3,2), total derajat = 14 (genap), |V_odd| = 4 -&gt; dipastikan tidak mungkin memiliki sirkuit maupun jejak Euler pada realisasi mana pun. Latihan: selidiki barisan d = (4,4,4,4,4) dan (2,2,2,2,1,1): tentukan mana yang selalu gagal dan mana yang bergantung konektivitas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas algoritma Havel-Hakimi penuh untuk menguji sifat grafik umum (ranah Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Memperdalam jebakan Bab 12 Subbab A melalui sudut pandang barisan derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan menentukan status graf berarah dan de Bruijn</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengujian keseimbangan deg^- dan deg^+ serta konektivitas kuat pada digraf berorde 4–6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan memeriksa Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan memeriksa Euler</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memeriksa Euler yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memeriksa Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyelesaikan soal diagnostik digraf dengan menyusun tabel (v, deg^-, deg^+, selisih) dan memeriksa komponen kuat.</p>
+  <h4>Poin bahasan</h4><p>Tabel keseimbangan busur; identifikasi simpul s dan t unik; pembedaan siklus berarah tunggal vs gabungan dua siklus disjoin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel keseimbangan memuat kolom deg^-(v), deg^+(v), dan b(v) = deg^+(v) - deg^-(v) dengan syarat cek sum b(v) = 0. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi: (a) sum deg^- == sum deg^+ == |A|; (b) hitung jumlah simpul dengan b(v) != 0; (c) periksa keterhubungan kuat (untuk sirkuit) atau lemah (untuk jejak terbuka).</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberikan digraf A = {(1,2),(2,3),(3,1),(3,4),(4,2),(2,1)}. Tabel derajat (in,out,b): 1(2,1,-1), 2(2,2,0), 3(1,2,+1), 4(1,1,0). Total masuk=6, keluar=6. Ada satu s=3 (+1) dan satu t=1 (-1), sisanya 0, dan terhubung lemah =&gt; semi-Eulerian (jejak terbuka 3-&gt;1). Latihan: uji A = {(1,2),(2,1),(3,4),(4,3),(2,3)} untuk menentukan statusnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung jumlah seluruh sirkuit via BEST pada soal cepat subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Melatih penerapan langsung tabel digraf Bab 11 Subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Soal diagnostik campuran dan penulisan sertifikat bukti</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan semua tipe representasi dalam satu paket uji terpadu disertai format bukti ringkas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian latihan memeriksa Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam latihan memeriksa Euler</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa derajat sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (latihan memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada latihan memeriksa Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa derajat diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa derajat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada latihan memeriksa derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memeriksa Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memeriksa derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan memeriksa Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan jawaban klasifikasi beserta sertifikat matematis yang dapat diverifikasi cepat oleh pemeriksa.</p>
+  <h4>Poin bahasan</h4><p>Standar penulisan bukti: 'Ya, Eulerian karena...' (sertakan sirkuit contoh), 'Tidak, gagal karena...' (sertakan 4 simpul ganjil atau dua komponen bersisi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sertifikat YA adalah rute eksplisit; sertifikat TIDAK adalah daftar pelanggaran syarat perlu (V_odd atau partisi komponen). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prinsip verifikasi asimetris: baik bukti YA maupun bukti TIDAK harus dapat dicek ulang dalam waktu O(|V|+|E|) tanpa mengulang seluruh pencarian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Paket latihan berisi 4 soal: (a) graf prisma segilima (10 simpul, deg=3 -&gt; gagal, |V_odd|=10); (b) graf bintang ganda dengan 2 pusat deg=4 dan 6 daun deg=1 -&gt; gagal; (c) graf K_{4,4} -&gt; Eulerian; (d) graf K_{2,3} ditambah 1 sisi antara dua simpul berderajat 2 -&gt; hitung derajat baru! (dua simpul naik jadi 3 -&gt; |V_odd|=4 -&gt; gagal). Latihan: susun sertifikat resmi untuk keempat soal tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi rute penuh bagi soal Eulerian/semi-Eulerian dilanjutkan pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan keputusan (decision problem) dan beralih ke latihan konstruksi (search problem) di Bab 14.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian latihan memeriksa Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusuri sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam latihan memeriksa Euler</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusuri sisi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyusuri sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusuri sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusuri sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memeriksa Euler yang memuat menyusuri sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyusuri sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusuri sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusuri sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memeriksa Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memeriksa Euler untuk dipakai pada bab berikutnya, "Latihan menemukan jalur". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan menemukan jalur</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menemukan jalur sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Latihan Menemukan Jalur dan Sirkuit Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab praktik ini menuntun pembaca membangun jejak dan sirkuit Euler secara eksplisit menggunakan algoritma Fleury dan Hierholzer pada berbagai graf tak berarah, multigraf, maupun digraf, lalu mengujinya dengan daftar periksa 5 langkah.</p>
   <details>
-  <summary><h3>A. Soal kecil</h3></summary>
-
+  <summary><h3>A. Latihan trace Fleury langkah demi langkah</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pemilihan sisi aman dan pelabelan jembatan saat menjalankan Fleury pada graf kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan menemukan jalur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kecil dalam latihan menemukan jalur</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kecil, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — soal kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menemukan jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menemukan jalur yang memuat soal kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada soal kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menemukan jalur. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan menemukan jalur. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan tabel trace (langkah, simpul aktif, sisi kandidat, status jembatan, sisi dipilih, sisa sisi) hingga selesai.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan graf barbel (dua segitiga dihubungkan jembatan), graf amplop, dan K_4 dengan satu sisi ganda; verifikasi 0 sisi tersisa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Baris trace mendokumentasikan alasan mengapa suatu sisi dihindari atau diizinkan pada iterasi tersebut. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada setiap langkah t, periksa derajat aktif deg_{H(t)}(u): bila &gt;= 2, hanya boleh memilih sisi bukan jembatan; bila = 1, sisi tunggal itu wajib diambil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf barbel: segitiga (1,2,3) terhubung ke segitiga (4,5,6) melalui sisi jembatan e = 3-4 (deg: 1=2, 2=2, 3=3, 4=3, 5=2, 6=2 -&gt; semi-Eulerian mulai dari 3). Langkah 1 di 3: kandidat 3-1, 3-2 (aman), 3-4 (JEMBATAN -&gt; tunda!). Ambil 3-1, lalu 1-2, lalu 2-3. Kini di 3 hanya tersisa 3-4 (deg_H(3)=1) -&gt; wajib ambil 3-4, lalu 4-5-6-4. Hasil: (3,1,2,3,4,5,6,4), 7 sisi lengkap. Latihan: trace Fleury pada K_5 minus 1 sisi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak dianjurkan untuk graf dengan |E| &gt; 15 secara manual tanpa perangkat lunak.</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan langsung aturan Fleury dari Bab 6 Subbab A–B.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal sedang</h3></summary>
-
+  <summary><h3>B. Latihan trace Hierholzer dengan penyambungan siklus</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penggabungan siklus sederhana saling lepas sisi menjadi satu sirkuit Euler tunggal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan menemukan jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal sedang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sedang dalam latihan menemukan jalur</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sedang dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (soal sedang) diurai lebih dulu, sebab kekeliruan pada latihan menemukan jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sedang bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menemukan jalur diambil kasus yang memuat soal sedang, lalu soal sedang dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menemukan jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan menemukan jalur dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membangun sirkuit awal, menemukan simpul cabang bersisa sisi, menyambung siklus baru, dan memverifikasi panjang total.</p>
+  <h4>Poin bahasan</h4><p>Trace graf oktahedron (6 simpul, 12 sisi), graf K_5 (5 simpul, 10 sisi), dan K_{2,4} (6 simpul, 8 sisi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi penyambungan (splice) mengganti kemunculan simpul w di sirkuit lama C dengan seluruh urutan sirkuit baru D yang berawal dan berakhir di w. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika panjang C adalah l_1 dan panjang D adalah l_2, maka panjang C' = C oplus_w D tepat l_1 + l_2. Ulangi hingga sum l_i = |E|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf K_{2,4} dengan partisi {a,b} dan {1,2,3,4} (8 sisi). Siklus awal C_1 = (a,1,b,2,a) (4 sisi). Sisa sisi di a: {a3, a4}. Ambil siklus baru D = (a,3,b,4,a) (4 sisi). Sambungkan di simpul a paling depan: (a,3,b,4,a,1,b,2,a) — 8 sisi terpakai semua. Latihan: jalankan penyambungan Hierholzer pada graf oktahedron dengan memilih segitiga sebagai siklus awal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada metode visual splice sebelum menggunakan stack formal pada Subbab C.</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan konsep dekomposisi siklus Bab 2 dan bukti Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan algoritma tumpukan (stack) Hierholzer untuk graf berarah</h3></summary>
+  <p><strong>Catatan:</strong> Melatih simulasi tepat struktur data tumpukan S dan daftar keluaran L pada digraf.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menemukan jalur. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menemukan jalur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan menemukan jalur</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan menemukan jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menemukan jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mencatat evolusi isi stack S dan list L baris demi baris tanpa melewatkan urutan pembalikan akhir.</p>
+  <h4>Poin bahasan</h4><p>Simulasi manual pada digraf 4 simpul dan 6–8 busur; penerapan pada graf de Bruijn B(2,3); cek konsistensi arah tiap busur pada hasil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan tumpukan LIFO: simpul yang terakhir masuk diproses terlebih dahulu; output dicatat hanya ketika simpul tidak lagi punya busur keluar. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap busur keluar (u -&gt; v) menghasilkan satu operasi push(v) dan nantinya satu operasi pop(v). Total operasi pop tepat |A| + 1 (termasuk simpul awal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Digraf A = {(1,2),(2,3),(3,1),(1,3),(3,2),(2,1)} (digraf simetris K_3 berarah, 6 busur). Mulai 1: S=[1]-&gt;[1,2]-&gt;[1,2,3]-&gt;[1,2,3,1]-&gt;[1,2,3,1,3]-&gt;[1,2,3,1,3,2]-&gt;[1,2,3,1,3,2,1]. Semua busur habis -&gt; pop satu per satu ke L, lalu balik: [1,2,3,1,3,2,1]. Latihan: ulangi simulasi dengan aturan selalu memilih busur ke tetangga bernomor terkecil.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penulisan kode C++/Python sintaksis penuh (ranah Ilmu Komputer).</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan langsung Bab 8 Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan konstruksi pada multigraf dan pseudograf berloop</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan rute dengan nama sisi eksplisit (v_0, e_1, v_1, ...) agar sisi sejajar dan loop tidak rancu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menemukan jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menemukan jalur</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menemukan jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menemukan jalur. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menghasilkan daftar urutan simpul-sisi unik pada multigraf dengan 2–3 sisi paralel dan beberapa loop.</p>
+  <h4>Poin bahasan</h4><p>Penandaan ID sisi e_1..e_m; penyisipan segmen loop (v, l, v); verifikasi bahwa setiap ID sisi muncul tepat sekali.</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi pasangan (v, e) mutlak diperlukan pada multigraf karena notasi simpul (a, b, a) ambigu jika ada lebih dari satu sisi antara a dan b. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Himpunan ID sisi yang muncul dalam keluaran {e_{i_1}, ..., e_{i_m}} wajib sama dengan himpunan {e_1, ..., e_m} dengan kardinalitas tepat m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Multigraf {a,b,c} dengan e_1=ab, e_2=ab, e_3=bc, e_4=ca, l_1=bb (loop di b). Derajat: a(e_1,e_2,e_4)=3; b(e_1,e_2,e_3,l_1=+2)=5; c(e_3,e_4)=2 (jumlah 10 = 2 × 5 sisi). Semi-Eulerian dari a ke b! Satu solusi: (a, e_1, b, l_1, b, e_2, a, e_4, c, e_3, b). Verifikasi: semua 5 sisi terpakai tepat sekali. Latihan: tambahkan loop l_2 di c dan susun ulang rute sah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas multigraf berbobot.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan keraguan notasi dari Bab 1 Subbab D dan Bab 6 Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Latihan menemukan seluruh rute berbeda pada graf kecil</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pemikiran kombinatorial untuk membedakan rute berbeda vs rotasi siklis atau pembalikan arah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian latihan menemukan jalur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusuri sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam latihan menemukan jalur</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada latihan menemukan jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menemukan jalur diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menemukan jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menemukan jalur untuk dipakai pada bab berikutnya, "Soal cerita rute pos". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan menemukan jalur dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenumerasi seluruh sirkuit atau jejak Euler unik pada graf berorde kecil (|E| &lt;= 7) tanpa duplikasi.</p>
+  <h4>Poin bahasan</h4><p>Pohon pelacakan kecil (decision tree) di simpul bercabang; eliminasi rute hasil rotasi/pembalikan; penghitungan manual.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua sirkuit Euler tak terarah dianggap identik jika yang satu dapat diperoleh dari yang lain lewat rotasi siklis dan/atau pembalikan arah. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktor simetri graf membantu membatasi jumlah: misal pada graf kupu-kupu (2 segitiga di pusat 1), dimulai dari pusat 1 kita dapat memilih segitiga kiri atau kanan lebih dulu dan arah orientasi masing-masing (searah atau berlawanan). Setelah mengidentifikasi rotasi siklis dan pembalikan arah, diperoleh tepat 2 sirkuit Euler tak terarah berbeda: kedua segitiga searah sama, atau keduanya berlawanan arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf diamond (sisi ab,ac,bc,bd,cd; ujung b,c), mulai di b dan akhiri di c: langkah pertama bisa ke a (wajib ke c-d-b-c), ke d (wajib ke c-a-b-c), atau langsung ke c (lalu a-b-d-c atau d-b-a-c) -&gt; tepat 4 jejak terarah dari b ke c. Latihan: hitung seluruh sirkuit Euler tak terarah berbeda pada graf K_5? (Terlalu besar untuk manual — gunakan graf theta berderajat 4 dengan 2 simpul dan 4 sisi paralel).</p>
+  <h4>Batas Cakupan</h4><p>Untuk graf besar, enumerasi menyeluruh eksponensial dan bukan tujuan algoritma praktis.</p>
+  <h4>Keterkaitan</h4><p>Menyambung Bab 2 Subbab A, Bab 4 Subbab E, dan Bab 8 Subbab E.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita rute pos</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca data jalan; Memeriksa derajat; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita rute pos sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Masalah Tukang Pos Tiongkok (Chinese Postman Problem)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan perluasan optimasi klasik dari sirkuit Euler — Chinese Postman Problem (CPP) — yang dirumuskan Kwan Mei-Ko (1962) dan diselesaikan dalam waktu polinomial oleh Edmonds dan Johnson (1973).</p>
   <details>
-  <summary><h3>A. Membaca data jalan</h3></summary>
-
+  <summary><h3>A. Perumusan masalah dan fungsi tujuan bobot minimum</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan kebutuhan tukang pos melintasi setiap jalan minimal sekali dengan total jarak terpendek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data jalan secara tepat dalam rangkaian soal cerita rute pos. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data jalan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data jalan dalam soal cerita rute pos</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data jalan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (membaca data jalan) diurai lebih dulu, sebab kekeliruan pada soal cerita rute pos umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data jalan diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data jalan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data jalan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada membaca data jalan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data jalan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data jalan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rute pos dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data jalan meletakkan bekal bagi seluruh rangkaian soal cerita rute pos. Ke depan, hasilnya diteruskan ke "Memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data jalan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data jalan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rute pos. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memformulasikan Chinese Postman Problem sebagai optimasi pemilihan sisi duplikat x_e &gt;= 0 berbiaya minimum.</p>
+  <h4>Poin bahasan</h4><p>Sejarah Kwan Mei-Ko (1962); perbedaan tur tukang pos (setiap sisi &gt;= 1 kali) dari tur Euler (tepat 1 kali); formulasi Edmonds &amp; Johnson (1973).</p>
+  <h4>Definisi &amp; notasi</h4><p>Diberikan graf terhubung G = (V, E) dengan bobot sisi tak negatif w(e) &gt;= 0, tur tukang pos adalah jalan tertutup yang melintasi setiap e in E minimal satu kali. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika setiap sisi e dilintasi (1 + x_e) kali (x_e bilangan bulat &gt;= 0), maka masalah mencari tur minimum setara dengan: minimalkan sum_{e in E} w(e) * x_e dengan kendala sum_{e insiden v} (1 + x_e) equiv 0 (mod 2) untuk setiap v in V. Setelah x_e optimal ditemukan, multigraf G' dengan (1 + x_e) salinan tiap sisi dijamin Eulerian (Edmonds &amp; Johnson, 1973).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika G sudah Eulerian (semua derajat genap), solusi optimal adalah x_e = 0 untuk semua e, dengan panjang tur tepat sum_{e in E} w(e). Bila ada simpul ganjil, total panjang = sum w(e) + bobot minimum T-join (duplikasi sisi). Latihan: tuliskan kendala paritas untuk keempat simpul pada graf K_4 berbobot.</p>
+  <h4>Batas Cakupan</h4><p>Varian kapasitasi (CARP) dan campuran (mixed CPP, NP-complete) berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan eulerisasi tanpa bobot dari Bab 5 Subbab D ke versi berbobot optimal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa derajat</h3></summary>
-
+  <summary><h3>B. Penyelesaian eksak untuk tepat dua simpul ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kasus CPP paling sederhana ketika |V_odd| = 2 yang cukup dipecahkan dengan satu lintasan terpendek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa derajat secara tepat dalam rangkaian soal cerita rute pos. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa derajat dalam soal cerita rute pos</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa derajat sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada soal cerita rute pos umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa derajat diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa derajat dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada memeriksa derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rute pos dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data jalan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data jalan" sebagai bekal masuk; tanpa bekal itu, memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa derajat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyelesaikan CPP untuk graf berbobot dengan tepat dua simpul ganjil menggunakan lintasan terpendek (Dijkstra).</p>
+  <h4>Poin bahasan</h4><p>Penggunaan lintasan terpendek x–y sebagai himpunan sisi duplikat; bukti tidak mungkin ada solusi lebih pendek; perakitan sirkuit akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika V_odd = {x, y}, maka setiap himpunan duplikasi sisi yang valid wajib memuat minimal satu lintasan dari x ke y. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Total bobot minimum CPP saat |V_odd| = 2 adalah W* = sum_{e in E} w(e) + d_G(x, y), dengan d_G(x, y) menyatakan jarak terpendek antara x dan y pada graf G.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf amplop berbobot: sisi persegi bawah ab=4, bc=3, cd=4, da=3; diagonal ac=5, bd=5; atap ce=2, de=2. Total sisi = 28. Simpul ganjil hanya a dan b (deg=3). Jarak terpendek a–b ialah sisi langsung ab=4 (lebih pendek dari a-c-b = 8). Gandakan ab -&gt; W* = 28 + 4 = 32. Latihan: bila bobot ab diubah menjadi 10 (tetap ada diagonal), berapa d_G(a,b) dan W* baru?</p>
+  <h4>Batas Cakupan</h4><p>Algoritma Dijkstra sendiri cukup dirujuk; rincian implementasinya menjadi bagian Rumpun 05 (Optimasi Graf).</p>
+  <h4>Keterkaitan</h4><p>Langsung memperluas teori semi-Eulerian Bab 4 ke optimasi biaya minimum.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Penyelesaian dengan empat simpul ganjil via pencocokan pasangan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan metode enumerasi seluruh 3 pasangan sempurna untuk |V_odd| = 4 secara langsung tanpa algoritma rumit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita rute pos. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita rute pos</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita rute pos umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita rute pos diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rute pos dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa derajat") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita rute pos dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung matriks jarak terpendek antar 4 simpul ganjil, membandingkan 3 kemungkinan pasangan sempurna, dan menentukan tur optimal.</p>
+  <h4>Poin bahasan</h4><p>Tiga partisi pasangan dari {v_1, v_2, v_3, v_4}: (12)(34), (13)(24), (14)(23); penghitungan jarak terpendek antar simpul ganjil; duplikasi lintasan pemenang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk graf lengkap abstrak K_{|V_odd|} atas simpul ganjil dengan bobot d_G(u,v), pencocokan sempurna (perfect matching) minimum memilih pasangan saling lepas yang total jaraknya paling kecil. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 2k simpul ganjil, banyaknya pencocokan sempurna adalah (2k-1)!! = 1 * 3 * 5 * ... * (2k-1). Untuk k=2 (4 simpul), hanya ada 3 pencocokan: pilih min{ d(1,2)+d(3,4), d(1,3)+d(2,4), d(1,4)+d(2,3) }.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf K_4 berbobot dengan sisi: 12=2, 34=2, 13=5, 24=5, 14=6, 23=6 (total 26). Keempat simpul ganjil. Cek 3 pasangan: (12)+(34)=2+2=4; (13)+(24)=10; (14)+(23)=12. Pemenang adalah (12)+(34) berbiaya 4. Gandakan sisi 12 dan 34 -&gt; W* = 26 + 4 = 30. Latihan: hitung W* bila sisi 12 bernilai 9 (periksa kembali apakah lintasan terpendek antara 1 dan 2 melewati simpul lain alih-alih sisi langsung 12).</p>
+  <h4>Batas Cakupan</h4><p>Untuk |V_odd| &gt;= 6, enumerasi manual (2k-1)!! tumbuh cepat; kasus umum ditangani konseptual pada Subbab D.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan kasus nyata dengan 4 simpul ganjil seperti K_4 dan grid 3x3 (Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Ide umum Edmonds–Johnson (1973) untuk banyak simpul ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan garis besar mengapa Chinese Postman Problem tak berarah tetap terpecahkan dalam waktu polinomial untuk sembarang ukuran graf.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita rute pos. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita rute pos</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rute pos. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rute pos dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rute pos. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menguraikan tiga tahap algoritma Edmonds–Johnson (1973) dan memahami perannya terhadap kompleksitas polinomial.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: hitung jarak terpendek semua pasangan simpul ganjil (Floyd-Warshall / multi-Dijkstra); Tahap 2: pencocokan sempurna bobot minimum (Blossom Edmonds); Tahap 3: duplikasi lintasan &amp; Hierholzer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep T-join untuk T = V_odd adalah himpunan sisi J subset E sedemikian sehingga simpul-simpul berderajat ganjil dalam subgraf (V, J) tepat sama dengan T. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kompleksitas: Edmonds &amp; Johnson (1973) membuktikan bahwa pencocokan bobot minimum pada graf lengkap atas V_odd (dengan bobot jarak terpendek) memberikan T-join optimal J* dalam waktu polinomial O(|V|^3). Setelah duplikasi J*, algoritma Hierholzer menuntaskan tur dalam O(|E|).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf grid 3x4 dengan 6 simpul ganjil (6 tepi), terdapat (6-1)!! = 15 pencocokan sempurna; masih cukup kecil untuk dicek terstruktur, namun pada 20 simpul ganjil terdapat 654.729.075 pasangan sehingga algoritma Blossom wajib dipakai. Latihan: mengapa dua lintasan terpendek dalam pencocokan optimal tidak pernah berbagi sisi pada bobot positif?</p>
+  <h4>Batas Cakupan</h4><p>Detail implementasi algoritma Blossom Edmonds (shrinking/expanding blossoms) merupakan topik lanjutan Rumpun 05.</p>
+  <h4>Keterkaitan</h4><p>Menutup lingkaran historis dari Euler (1736) hingga optimasi kombinatorial modern (1973).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Chinese Postman Problem pada graf berarah</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan versi berarah CPP di mana ketidakseimbangan positif dan negatif dipasangkan melalui biaya aliran minimum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian soal cerita rute pos. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat jalur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam soal cerita rute pos</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat jalur sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — mencatat jalur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rute pos. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat jalur diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat jalur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat jalur dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada mencatat jalur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat jalur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat jalur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rute pos. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita rute pos untuk dipakai pada bab berikutnya, "Membandingkan Euler dan Hamilton". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat jalur sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan pasangan sumber-kelebihan dan tujuan-kekurangan pada CPP berarah serta menyelesaikannya untuk kasus kecil.</p>
+  <h4>Poin bahasan</h4><p>Partisi simpul menjadi V^+ (deg^- &gt; deg^+, defisit keluar) dan V^- (deg^+ &gt; deg^-, defisit masuk); transportasi / min-cost flow; syarat keterhubungan kuat awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada digraf terhubung kuat D=(V,A), setiap simpul v dengan deg^-(v) - deg^+(v) = d_v &gt; 0 membutuhkan tambahan d_v busur keluar. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Total tambahan keluar selalu sama dengan total tambahan masuk: sum_{v in V^+} (deg^- - deg^+) = sum_{u in V^-} (deg^+ - deg^-). CPP berarah diselesaikan secara polinomial dengan mencari aliran biaya minimum (min-cost flow) dari V^+ menuju V^- (Edmonds &amp; Johnson, 1973).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada digraf 4 simpul dengan busur A={(1-&gt;2, w=3),(2-&gt;3, w=2),(3-&gt;4, w=4),(4-&gt;1, w=1),(1-&gt;3, w=2)}. Cek b=out-in: 1(+1), 2(0), 3(-1), 4(0). Jadi simpul 3 butuh 1 busur keluar menuju 1. Lintasan terpendek 3-&gt;1 adalah 3-&gt;4-&gt;1 (biaya 4+1=5). Duplikasi 3-&gt;4 dan 4-&gt;1 memberi total tur = 12 + 5 = 17. Latihan: periksa apakah ada jalur lebih pendek dari 3 ke 1 jika bobot 4-&gt;1 naik menjadi 8.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan graf campuran (mixed CPP) karena termasuk masalah NP-complete.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori digraf Bab 8 dengan optimasi biaya Bab 15.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Membandingkan Euler dan Hamilton</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat beda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan Euler dan Hamilton sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Membandingkan Jalur Euler dan Siklus Hamilton</h2></summary>
+<p><strong>Catatan:</strong> Bab komparatif ini menarik garis tegas antara dunia Euler (penjelajahan sisi, waktu linear, karakterisasi derajat) dan dunia Hamilton (penjelajahan simpul, NP-complete, tanpa karakterisasi derajat perlu-cukup sederhana) sebagai pengantar langsung ke Buku 21.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Definisi berdampingan: setiap sisi vs setiap simpul</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan objek yang wajib dikunjungi tepat sekali beserta aturan pengulangan yang berlawanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada membandingkan Euler dan Hamilton umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan Euler dan Hamilton yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Euler dan Hamilton dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian membandingkan Euler dan Hamilton. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membandingkan definisi formal, objek utama, dan aturan pengulangan jalur/sirkuit Euler terhadap jalur/siklus Hamilton.</p>
+  <h4>Poin bahasan</h4><p>Euler: setiap sisi tepat sekali, simpul boleh berulang; Hamilton: setiap simpul tepat sekali, sisi boleh terlewati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jejak Euler mencakup seluruh himpunan E; siklus Hamilton mencakup seluruh himpunan V dengan derajat tepat 2 pada subgraf siklusnya. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk graf G=(V,E), panjang sirkuit Euler selalu tepat |E|, sedangkan panjang siklus Hamilton selalu tepat |V|. Keduanya sama hanya ketika |E| = |V| pada graf terhubung (yaitu graf siklus C_n itu sendiri).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf lengkap K_5 (|V|=5, |E|=10), sirkuit Euler berpanjang 10 sisi, sedangkan siklus Hamilton berpanjang 5 sisi (misal 1-2-3-4-5-1, meninggalkan 5 sisi diagonal tidak dipakai). Latihan: bandingkan panjang keduanya pada graf oktahedron (|V|=6, |E|=12).</p>
+  <h4>Batas Cakupan</h4><p>Teorema syarat cukup Hamilton (Dirac, Ore) hanya disebut ringkas sebagai kontras; detail penuh milik Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Mencegah miskonsepsi Bab 12 Subbab B dan membangun jembatan ke Buku 21.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Empat kuadran klasifikasi graf terhadap Euler dan Hamilton</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan independensi kedua sifat melalui satu contoh graf nyata di setiap empat kuadran Venn.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan Euler dan Hamilton. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Euler dan Hamilton diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Euler dan Hamilton dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan Euler dan Hamilton dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyebutkan dan memverifikasi satu contoh graf untuk keempat kombinasi: (Ya, Ya), (Ya, Tidak), (Tidak, Ya), dan (Tidak, Tidak).</p>
+  <h4>Poin bahasan</h4><p>Kuadran (E+, H+): C_4, K_5; (E+, H-): kupu-kupu; (E-, H+): K_4, Q_3; (E-, H-): K_{1,3}, Petersen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Independensi logis berarti tidak ada implikasi dua arah maupun satu arah antara sifat Eulerian dan sifat Hamiltonian. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti independensi cukup memberikan 4 saksi graf: C_5 (Eulerian &amp; Hamilton); kupu-kupu (Eulerian, bukan Hamilton karena ada cut-vertex); K_4 (bukan Eulerian karena deg=3, namun Hamilton); Petersen (bukan Eulerian karena deg=3, bukan Hamilton).</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf dua segitiga terhubung satu jembatan (barbel) juga berada di kuadran (Tidak, Tidak) karena punya 2 simpul ganjil (bukan Eulerian) dan cut-vertex/jembatan (bukan Hamilton). Latihan: tempatkan K_{2,4}, K_{2,3}, W_4, dan C_6 ke dalam empat kuadran tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian mengapa graf Petersen tidak Hamiltonian menjadi latihan khusus di Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan peta visual pembeda terkuat antara Buku 20 dan Buku 21.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Perbedaan kompleksitas komputasional: P versus NP-Complete</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti jurang dramatis antara efisiensi algoritma Euler (linear) dan kebuntuan komputasi Hamilton (NP-complete).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan Euler dan Hamilton. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Euler dan Hamilton diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Euler dan Hamilton dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat beda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan Euler dan Hamilton dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan mengapa uji Eulerian selesai dalam O(|V|+|E|) sementara uji Hamiltonian tidak memiliki karakterisasi lokal cepat yang diketahui.</p>
+  <h4>Poin bahasan</h4><p>Masalah keputusan Euler di kelas P; masalah keputusan Hamilton di kelas NP-complete (Karp 1972); konsekuensi bagi ukuran graf nyata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah kelas P memiliki algoritma waktu polinomial; masalah NP-complete bersifat setidaknya sesulit seluruh masalah NP (belum ada algoritma polinomial yang diketahui). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek Eulerian = Theta(|V|+|E|) karena syaratnya lokal (derajat tiap simpul) ditambah konektivitas global. Cek Hamilton tidak dapat ditentukan hanya dari derajat atau konektivitas lokal saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf 500 simpul, algoritma Hierholzer menemukan sirkuit Euler dalam sepersekian milidetik. Pencarian siklus Hamilton eksak secara naif harus meninjau kemungkinan hingga orde (n-1)!/2 yang melampaui umur alam semesta. Latihan: sebutkan dampak praktis jurang kompleksitas ini pada perakitan genom (Bab 10 Subbab D).</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian reduksi NP-completeness (3-SAT -&gt; Hamilton) berada di bidang Ilmu Komputer (Teori Kompleksitas).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan latar belakang mengapa Pevzner et al. (2001) beralih dari Hamilton ke Euler di Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat beda</h3></summary>
-
+  <summary><h3>D. Hubungan melalui graf garis (line graph)</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan fakta matematis indah bahwa sirkuit Euler di graf G berubah menjadi siklus Hamilton di graf garis L(G).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat beda secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat beda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat beda dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat beda dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — mencatat beda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan Euler dan Hamilton, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat beda bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat beda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Euler dan Hamilton diambil kasus yang memuat mencatat beda, lalu mencatat beda dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat beda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat beda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Euler dan Hamilton dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat beda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan Euler dan Hamilton dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membangun graf garis L(G) kecil dan memverifikasi bahwa sirkuit Euler di G berkorespondensi dengan siklus Hamilton di L(G).</p>
+  <h4>Poin bahasan</h4><p>Definisi graf garis L(G) (sisi G menjadi simpul L(G)); pembuktian Euler(G) =&gt; Hamilton(L(G)); contoh tandingan konversi salah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk graf G=(V,E), graf garis L(G) memiliki himpunan simpul E, dan dua simpul e_1, e_2 bertetangga di L(G) iff keduanya berbagi satu simpul ujung di G. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika C = (e_1, e_2, ..., e_m) adalah sirkuit Euler di G, maka setiap e_i berbagi simpul dengan e_{i+1} (dan e_m dengan e_1) serta semua e_i unik, sehingga (e_1, e_2, ..., e_m, e_1) adalah siklus Hamilton di L(G). Catatan penting: konversinya SALAH!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk G = K_4 (bukan Eulerian karena deg=3), L(K_4) adalah graf oktahedron (6 simpul, deg=4) yang memiliki siklus Hamilton! Jadi L(G) Hamiltonian tidak menjamin G Eulerian. Latihan: bentuk L(P_4) dan periksa apakah jejak Euler di P_4 menjadi lintasan Hamilton di L(P_4).</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi penuh graf garis (Teorema Beineke) tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan teoritis tingkat lanjut antara Buku 20 dan Buku 21.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa derajat</h3></summary>
-
+  <summary><h3>E. Kriteria pemodelan: memilih Euler atau Hamilton pada soal cerita</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca mengenali kata kunci operasional dalam masalah nyata untuk memilih model yang benar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa derajat secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa derajat dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa derajat dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — latihan memeriksa derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan Euler dan Hamilton. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa derajat bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Euler dan Hamilton diambil kasus yang memuat latihan memeriksa derajat, lalu latihan memeriksa derajat dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan Euler dan Hamilton. Ruang subbab sebelumnya ("Mencatat beda") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat beda" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan Euler dan Hamilton dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memeriksa derajat, kekeliruan khas pembaca adalah tertukar antara latihan memeriksa derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan soal perutean sisi (Euler/CPP) dari soal kunjungan titik (Hamilton/TSP) secara akurat.</p>
+  <h4>Poin bahasan</h4><p>Kata kunci Euler: menyapu jalan, mengantar surat ke tiap rumah di sepanjang ruas, memeriksa pipa/kabel; kata kunci Hamilton: mengunjungi kota, tur wisata titik objek, distribusi paket ke pelanggan tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perutean sisi (arc routing) meminimalkan biaya penjelajahan elemen E; perutean simpul (node routing) meminimalkan biaya kunjungan elemen V. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji cepat: jika tugas mengharuskan setiap jalur penghubung (edge) dilewati secara penuh -&gt; model Euler/CPP. Jika tugas hanya mengharuskan tiap lokasi (vertex) disinggahi melalui jalur mana pun yang tersedia -&gt; model Hamilton/TSP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mobil Google Street View wajib memotret seluruh segmen jalan kota -&gt; Euler/CPP. Kurir ekspedisi yang mengunjungi 20 titik gudang antarkota lewat jalan tol bebas pilih -&gt; Hamilton/TSP. Latihan: klasifikasikan 4 masalah nyata (mengecat marka jalan, patroli perbatasan antarpos, pengecekan katup, jadwal inspeksi jembatan) dan jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas masalah gabungan (general routing problem) yang mewajibkan subset simpul sekaligus subset sisi.</p>
+  <h4>Keterkaitan</h4><p>Memastikan pembaca siap memasuki Buku 21 tanpa mencampuradukkan jenis masalah.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyusuri sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian membandingkan Euler dan Hamilton. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusuri sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam membandingkan Euler dan Hamilton</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusuri sisi sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyusuri sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan Euler dan Hamilton. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusuri sisi diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusuri sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusuri sisi dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada menyusuri sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusuri sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusuri sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan Euler dan Hamilton. Ruang subbab sebelumnya ("Latihan memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan Euler dan Hamilton untuk dipakai pada bab berikutnya, "Gabungan Euler". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusuri sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca graf; Memeriksa syarat; Menyusun jalur; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan Euler sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Sintesis Teorema dan Soal Gabungan Euler</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memadukan seluruh perangkat Buku 20 dalam soal-soal analitis gabungan: parameterisasi graf tak lengkap, penghubungan graf Eulerian dengan sifat derajat/konektivitas, dan pembuktian sifat turunan.</p>
   <details>
-  <summary><h3>A. Membaca graf</h3></summary>
-
+  <summary><h3>A. Masalah desain: membangun graf Eulerian dengan syarat tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konstruksi graf dari kendala jumlah simpul, sisi, atau barisan derajat yang diinginkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca graf secara tepat dalam rangkaian gabungan Euler. Pada akhir subbab, pembaca sanggup membedakan membaca graf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca graf dalam gabungan Euler</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca graf dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (membaca graf) diurai lebih dulu, sebab kekeliruan pada gabungan Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca graf bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca graf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan Euler diambil kasus yang memuat membaca graf, lalu membaca graf dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca graf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca graf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca graf meletakkan bekal bagi seluruh rangkaian gabungan Euler. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan Euler dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca graf, kekeliruan khas pembaca adalah tertukar antara membaca graf dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merancang contoh multigraf atau graf sederhana yang memenuhi kombinasi syarat Eulerian, semi-Eulerian, dan jumlah sisi tertentu.</p>
+  <h4>Poin bahasan</h4><p>Batas jumlah sisi minimum untuk graf Eulerian non-trivial (n &gt;= 3 =&gt; |E| &gt;= n); konstruksi graf semi-Eulerian dengan diameter tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf Eulerian minimal pada n simpul (n &gt;= 3) ialah graf sederhana Eulerian dengan jumlah sisi paling sedikit, yaitu siklus C_n (|E|=n). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap simpul bersisi pada graf sederhana Eulerian non-trivial wajib memiliki deg(v) &gt;= 2. Menurut Lemma Jabat Tangan, sum deg(v) = 2|E| &gt;= 2n =&gt; |E| &gt;= n, dengan kesamaan tercapai tepat pada C_n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rancang graf sederhana Eulerian 6 simpul dan 8 sisi yang bukan siklus: ambil K_{2,4} (6 simpul, 8 sisi, derajat: 4,4,2,2,2,2). Rancang graf sederhana Eulerian 6 simpul dengan 7 sisi: gabungkan dua siklus C_4 dan C_3 yang berbagi satu simpul (kupu-kupu asimetris: 6 simpul, 7 sisi). Latihan: apakah mungkin ada graf sederhana Eulerian 5 simpul dengan 7 sisi? Buktikan!</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengenumerasi seluruh graf tak isomorfik untuk n besar (ranah teori enumerasi lanjutan).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan pemahaman Bab 2, Bab 3, dan sifat graf sederhana Buku 17.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa syarat</h3></summary>
-
+  <summary><h3>B. Analisis parameter graf terhadap perubahan sifat Eulerian</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penentuan nilai parameter k, m, atau n agar suatu keluarga graf khusus berubah menjadi Eulerian atau semi-Eulerian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian gabungan Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat dalam gabungan Euler</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada gabungan Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan Euler. Ruang subbab sebelumnya ("Membaca graf") dan subbab berikutnya ("Menyusun jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca graf" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menurunkan syarat paritas pada parameter n, m dalam operasi hasil kali graf seperti grid P_m x P_n atau prisma C_n x K_2.</p>
+  <h4>Poin bahasan</h4><p>Analisis derajat graf grid P_m x P_n; graf prisma C_n x K_2; graf roda ganda (double wheel); graf tangga melingkar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf grid P_m x P_n (m, n &gt;= 2) memiliki 4 simpul sudut (deg=2), 2(m-2)+2(n-2) simpul tepi (deg=3), dan (m-2)(n-2) simpul dalam (deg=4). (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Banyaknya simpul ganjil pada grid P_m x P_n adalah |V_odd| = 2(m + n - 4). Syarat Eulerian: |V_odd|=0 =&gt; m+n=4 =&gt; m=n=2 (yaitu C_4). Syarat semi-Eulerian: |V_odd|=2 =&gt; m+n=5 =&gt; {m,n}={2,3}. Untuk semua grid lebih besar (m+n &gt;= 6), grid mustahil Eulerian maupun semi-Eulerian!</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf prisma C_n x K_2 selalu 3-reguler (semua 2n simpul berderajat 3), sehingga untuk setiap n &gt;= 3, |V_odd| = 2n &gt;= 6 =&gt; tidak pernah Eulerian maupun semi-Eulerian. Latihan: tentukan semua nilai (m,n) dengan m,n &gt;= 1 sehingga graf grid torus C_m x C_n bersifat Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sifat keterhubungan atau kromatik hasil kali graf secara umum.</p>
+  <h4>Keterkaitan</h4><p>Memperluas matriks keluarga graf Bab 11 Subbab C ke produk Kartesian sederhana.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyusun jalur</h3></summary>
-
+  <summary><h3>C. Teorema komplemen graf dan sifat Eulerian</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji hubungan paritas derajat antara suatu graf sederhana G dan komplemennya G^c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jalur secara tepat dalam rangkaian gabungan Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun jalur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun jalur dalam gabungan Euler</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun jalur, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyusun jalur) diurai lebih dulu, sebab kekeliruan pada gabungan Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun jalur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun jalur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan Euler yang memuat menyusun jalur: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyusun jalur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun jalur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun jalur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan Euler. Ruang subbab sebelumnya ("Memeriksa syarat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa syarat" sebagai bekal masuk; tanpa bekal itu, menyusun jalur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun jalur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan kapan komplemen dari graf reguler Eulerian juga tetap Eulerian berdasarkan paritas n.</p>
+  <h4>Poin bahasan</h4><p>Rumus derajat komplemen deg_{G^c}(v) = (n - 1) - deg_G(v); analisis n ganjil vs genap; pengecekan konektivitas komplemen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komplemen G^c dari graf sederhana G=(V,E) memiliki simpul V yang sama dan memuat tepat sisi-sisi yang tidak ada di E. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika n = |V| ganjil, maka n - 1 genap, sehingga deg_{G^c}(v) dan deg_G(v) selalu berparitas SAMA. Jadi bila G graf genap berorde ganjil, G^c pasti juga graf genap (dan Eulerian bila G^c terhubung). Sebaliknya bila n genap, paritas berbalik seluruhnya!</p>
+  <h4>Contoh &amp; latihan</h4><p>C_5 (n=5 ganjil, semua deg=2) memiliki komplemen C_5^c isomorphic C_5 (tetap Eulerian!). C_6 (n=6 genap, semua deg=2) memiliki komplemen C_6^c yang 3-reguler (semua 6 simpul ganjil -&gt; bukan Eulerian). Latihan: selidiki apakah komplemen dari graf K_3 cup K_3 bersifat Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan sifat isomorfisme komplemen (self-complementary) dirujuk kembali ke Buku 19.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep komplemen graf Buku 19 dengan paritas derajat Buku 20.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Soal pembuktian deduktif singkat seputar tur Euler</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konstruksi bukti pendek 3–6 baris menggunakan alat-alat teorema Euler dan paritas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gabungan Euler</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan Euler diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan Euler. Ruang subbab sebelumnya ("Menyusun jalur") dan subbab berikutnya ("Menyusuri sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jalur" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusuri sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan Euler dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun bukti matematis ketat untuk klaim turunan seperti tidak adanya jembatan, jumlah sisi minimum, dan partisi siklus.</p>
+  <h4>Poin bahasan</h4><p>Bukti bahwa graf Eulerian tidak memiliki simpul berderajat 1; bukti bahwa menambah satu sisi pada graf Eulerian menghasilkan semi-Eulerian; bukti graf bipartit Eulerian selalu berjumlah sisi genap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf bipartit G=(A uplus B, E) memiliki seluruh sisi menghubungkan satu simpul di A dengan satu simpul di B. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada graf bipartit Eulerian, sum_{v in A} deg(v) = |E|. Karena setiap deg(v) genap, jumlah bilangan genap pasti genap =&gt; |E| selalu bilangan genap! (Contoh: C_4 punya 4 sisi, K_{2,4} punya 8 sisi; C_3 bukan bipartit dan punya 3 sisi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Buktikan: setiap sirkuit Euler pada graf sederhana bipartit memiliki panjang genap. Bukti: setiap langkah berpindah antara partisi A dan B; untuk kembali ke partisi awal di akhir sirkuit, jumlah langkah |E| harus genap. Latihan: buktikan bahwa jika G Eulerian dan H diperoleh dengan membalik orientasi satu siklus berarah pada digraf Eulerian D, maka H tetap Eulerian.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian graf tak hingga (Erdős–Grünwald–Weiszfeld).</p>
+  <h4>Keterkaitan</h4><p>Mengasah ketajaman pembuktian matematis yang diuji di seluruh cabang Matematika Diskrit.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusuri sisi</h3></summary>
-
+  <summary><h3>E. Evaluasi mandiri lintas bab dan rubrik penilaian solusi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan paket soal evaluasi akhir komprehensif beserta rubrik penilaian ketepatan bukti, algoritma, dan perhitungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusuri sisi secara tepat dalam rangkaian gabungan Euler. Pada akhir subbab, pembaca sanggup membedakan menyusuri sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusuri sisi dalam gabungan Euler</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusuri sisi dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyusuri sisi) diurai lebih dulu, sebab kekeliruan pada gabungan Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusuri sisi bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusuri sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan Euler diambil kasus yang memuat menyusuri sisi, lalu menyusuri sisi dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusuri sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusuri sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan Euler dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusuri sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan Euler untuk dipakai pada bab berikutnya, "Kajian kasus rute penyapu jalan". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan Euler dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menilai penguasaan seluruh materi Buku 20 dari Bab 1 hingga Bab 16 secara terukur.</p>
+  <h4>Poin bahasan</h4><p>Komposisi soal: (1) uji eksistensi &amp; sertifikat, (2) trace Fleury/Hierholzer, (3) digraf &amp; de Bruijn, (4) CPP 4 simpul ganjil, (5) komparasi Euler vs Hamilton.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rubrik penilaian memuat 4 dimensi: ketepatan identifikasi syarat, kelengkapan langkah/bukti, keakuratan verifikasi akhir (daftar periksa 5 langkah), dan ketepatan terminologi. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambang ketuntasan direkomendasikan bila seluruh jawaban lulus verifikasi 0 kesalahan fatal (salah hitung paritas, lupa konektivitas, atau lupa arah busur).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh item penilaian penuh: 'Diberikan graf K_{2,3} ditambah bobot w(e)=2 untuk semua sisi kecuali satu sisi berderajat ujung 2 dan 3 berbobot 1. Tentukan status Eulerian dan hitung panjang tur CPP optimal.' Kunci ringkas: K_{2,3} semi-Eulerian (|V_odd|=2, dua simpul berderajat 3). Jarak terpendek antar kedua simpul berderajat 3 lewat sisi bobot 1 + 2 = 3 (atau 2+2=4). Total = 11 + 3 = 14. Latihan: kerjakan item serupa untuk K_4 berbobot.</p>
+  <h4>Batas Cakupan</h4><p>Kunci lengkap hanya berupa angka akhir dan poin kunci bukti untuk mendorong pengerjaan mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menghadapi studi kasus integratif penuh pada Bab 18.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus rute penyapu jalan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Jalur dan Sirkuit Euler" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca peta blok; Memeriksa derajat; Menyusun rute; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus rute penyapu jalan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Menyeluruh: Rute Penyapu Jalan Kota</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menerapkan seluruh rantai kerja Buku 20 dari awal sampai akhir pada satu jaringan jalan kota simulasi berisi 10 persimpangan dan 15 ruas jalan berbobot, mulai dari pemodelan graf hingga validasi sirkuit akhir dan audit jarak mati.</p>
   <details>
-  <summary><h3>A. Membaca peta blok</h3></summary>
-
+  <summary><h3>A. Deskripsi kawasan, pengumpulan data ruas, dan abstraksi graf</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan denah kawasan perkotaan simulasi menjadi tabel simpul, sisi, panjang meter, dan status arah jalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca peta blok secara tepat dalam rangkaian kajian kasus rute penyapu jalan. Pada akhir subbab, pembaca sanggup membedakan membaca peta blok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus rute penyapu jalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca peta blok dalam kajian kasus rute penyapu jalan</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca peta blok sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (membaca peta blok) diurai lebih dulu, sebab kekeliruan pada kajian kasus rute penyapu jalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca peta blok diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca peta blok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca peta blok dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada membaca peta blok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca peta blok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca peta blok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus rute penyapu jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca peta blok meletakkan bekal bagi seluruh rangkaian kajian kasus rute penyapu jalan. Ke depan, hasilnya diteruskan ke "Memeriksa derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca peta blok sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membangun model graf berbobot G=(V,E,w) yang tervalidasi dari deskripsi fisik 10 persimpangan dan 15 ruas jalan.</p>
+  <h4>Poin bahasan</h4><p>Penetapan depot D di persimpangan utama; pencatatan panjang tiap ruas dalam meter; verifikasi tidak ada jalan layang tanpa simpang yang salah dimodelkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dataset kasus mencakup V = {D, A, B, C, E, F, G, H, I, J} (10 persimpangan) dan 15 ruas jalan dua arah dengan panjang antara 80 m hingga 200 m (total panjang jaringan L_0 = 1.920 m). (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar cek konsistensi awal: setiap ruas mencatat dua ujung dan panjang positif w(e) &gt; 0; hitung jumlah derajat seluruh simpul dan pastikan tepat 2 * 15 = 30.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan ruas utama di sekitar Depot D: D-A (120 m), D-B (150 m), D-C (100 m), A-B (90 m), B-C (110 m). Persimpangan D terhubung 3 lengan sehingga langsung teridentifikasi sebagai simpul ganjil (deg=3). Latihan: selesaikan tabulasi sisa 10 ruas sehingga jumlah derajat tepat 30 dan seluruh kawasan terhubung.</p>
+  <h4>Batas Cakupan</h4><p>Data kawasan merupakan kasus simulasi pedagogis yang dirancang terukur agar seluruh perhitungan dapat diaudit manual.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan aturan pemodelan Bab 9 Subbab A pada dataset utuh.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa derajat</h3></summary>
-
+  <summary><h3>B. Audit konektivitas, tabel derajat, dan identifikasi V_odd</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan uji keputusan pra-optimasi untuk menentukan apakah jaringan dapat disapu tanpa pengulangan ruas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa derajat secara tepat dalam rangkaian kajian kasus rute penyapu jalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa derajat dalam kajian kasus rute penyapu jalan</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa derajat, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa derajat) diurai lebih dulu, sebab kekeliruan pada kajian kasus rute penyapu jalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus rute penyapu jalan yang memuat memeriksa derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada memeriksa derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus rute penyapu jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca peta blok") dan subbab berikutnya ("Menyusun rute") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca peta blok" sebagai bekal masuk; tanpa bekal itu, memeriksa derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun rute", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun tabel derajat lengkap, menguji konektivitas dari depot D, dan mendaftar seluruh simpul berderajat ganjil.</p>
+  <h4>Poin bahasan</h4><p>Uji BFS/DFS dari Depot D; penghitungan deg(v) per simpul; konfirmasi paritas genap total dan |V_odd| = 4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tahap diagnostik menetapkan besarnya defisit Eulerian sebelum proses optimasi jarak mati dimulai. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika terhubung dan |V_odd| = 4 (misal {D, E, G, I}), maka tidak ada sirkuit Euler murni. Karena truk penyapu wajib berangkat dan kembali ke depot D, diperlukan eulerisasi melalui pencocokan sempurna minimum atas 4 simpul ganjil tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan derajat terverifikasi: D=3, A=4, B=4, C=2, E=3, F=2, G=3, H=4, I=3, J=2 (jumlah = 30 = 2*15!). Empat simpul ganjil: {D, E, G, I}. Tidak ada jalan buntu (semua deg &gt;= 2). Latihan: jika satu ruas tambahan dibuka antara E dan G, hitung ulang |V_odd| dan jelaskan perubahannya.</p>
+  <h4>Batas Cakupan</h4><p>Audit ini mengasumsikan seluruh ruas dapat dilalui truk penyapu dengan lebar cukup.</p>
+  <h4>Keterkaitan</h4><p>Memakai pohon keputusan Bab 5 dan daftar periksa Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyusun rute</h3></summary>
-
+  <summary><h3>C. Optimasi pencocokan lintasan terpendek (Eulerisasi CPP)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak terpendek antar keempat simpul ganjil dan memilih pasangan duplikasi berbiaya paling kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rute secara tepat dalam rangkaian kajian kasus rute penyapu jalan. Pada akhir subbab, pembaca sanggup membedakan menyusun rute dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus rute penyapu jalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun rute dalam kajian kasus rute penyapu jalan</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun rute, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — menyusun rute — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus rute penyapu jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun rute.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun rute, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus rute penyapu jalan yang memuat menyusun rute: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menyusun rute baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun rute diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun rute, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus rute penyapu jalan. Ruang subbab sebelumnya ("Memeriksa derajat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa derajat" sebagai bekal masuk; tanpa bekal itu, menyusun rute kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun rute ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kaidah pencacahan penjumlahan dan perkalian bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun matriks jarak 4x4 antar {D,E,G,I}, mengevaluasi 3 pencocokan sempurna, dan menetapkan himpunan sisi duplikat optimal.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi 3 pasangan: (DE)(GI), (DG)(EI), (DI)(EG); pemilihan minimum; pembentukan multigraf Eulerian G'.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak mati (deadhead) minimum D* adalah nilai minimum dari jumlah dua lintasan terpendek yang memasangkan keempat simpul ganjil. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Misalkan jarak terpendek terukur adalah d(D,E)=160 m, d(G,I)=180 m, d(D,G)=220 m, d(E,I)=200 m, d(D,I)=250 m, d(E,G)=210 m. Bandingkan: (DE)+(GI) = 340 m; (DG)+(EI) = 420 m; (DI)+(EG) = 460 m. Pemenang optimal ialah (DE)+(GI) dengan tambahan jarak mati tepat 340 m!</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio efisiensi rute = L_0 / (L_0 + D*) = 1920 / (1920 + 340) = 1920 / 2260 approx 84,96%. Dengan menggandakan sisi-sisi di sepanjang lintasan terpendek D–E dan G–I, derajat {D, E, G, I} masing-masing naik +1 (genap) dan simpul perantara naik +2 (tetap genap). Latihan: uji bagaimana keputusan pasangan berubah jika ruas terpendek D–E sedang diperbaiki.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan jarak dua arah simetris dan tanpa penalti belok kanan/kiri.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan metode Edmonds–Johnson (1973) kasus 4 simpul ganjil dari Bab 15 Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Konstruksi sirkuit Euler final memakai Hierholzer dan verifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan belok operasional truk penyapu pada multigraf G' dan memvalidasi kelengkapannya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus rute penyapu jalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus rute penyapu jalan</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus rute penyapu jalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus rute penyapu jalan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus rute penyapu jalan. Ruang subbab sebelumnya ("Menyusun rute") dan subbab berikutnya ("Mencatat jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rute" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus rute penyapu jalan dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menjalankan algoritma Hierholzer pada multigraf G' hasil eulerisasi dan membuktikan seluruh ruas tercakup.</p>
+  <h4>Poin bahasan</h4><p>Penyusunan siklus awal dari depot D; penyambungan siklus sisa; penulisan log rute dengan ID sisi unik; audit 5 langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sirkuit operasional final memuat 15 ruas pelayanan asli ditambah k_dup ruas duplikat (deadhead) yang berawal dan berakhir tepat di depot D. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi wajib: (1) setiap dari 15 ID sisi asli muncul minimal sekali; (2) setiap ID sisi duplikat muncul tepat dua kali; (3) total panjang lintasan sama dengan L_0 + D* = 2.260 m; (4) simpul awal dan akhir sama-sama D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catat secara terpisah segmen mana yang berstatus 'sapu aktif' (kunjungan pertama tiap sisi) dan segmen mana yang berstatus 'transit deadhead' (kunjungan kedua sisi duplikat) sehingga operator dapat mematikan sikat penyapu untuk menghemat bahan bakar dan keausan. Latihan: jalankan cek apakah menukar arah sirkuit mengubah total jarak atau efisiensi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mempertimbangkan batas kapasitas tangki air/sampah (memerlukan ekstensi CARP).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan algoritma Hierholzer Bab 6 dengan daftar periksa validasi Bab 11 Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jalur</h3></summary>
-
+  <summary><h3>E. Analisis sensitivitas satu arah dan ringkasan rekomendasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi dampak apabila sebagian ruas diubah menjadi satu arah serta menyusun rekomendasi operasional akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jalur secara tepat dalam rangkaian kajian kasus rute penyapu jalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat jalur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jalur dalam kajian kasus rute penyapu jalan</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat jalur dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — mencatat jalur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus rute penyapu jalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat jalur bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat jalur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus rute penyapu jalan diambil kasus yang memuat mencatat jalur, lalu mencatat jalur dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat jalur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat jalur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus rute penyapu jalan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat jalur kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Teori Graf Dasar. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus rute penyapu jalan dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi perubahan model dari tak berarah menjadi model dua-pass berarah dan membandingkan jarak totalnya.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan skenario: satu-pass eulerisasi (2.260 m) vs dua-pass berarah penuh (2 * 1.920 m = 3.840 m); kapan dua-pass justru wajib (jalan arteri lebar); penutup dan transisi ke Buku 21.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model dua-pass berarah memecah setiap ruas dua arah menjadi dua busur berlawanan arah sehingga graf otomatis Eulerian tanpa pencocokan tambahan. (Rujukan: Kwan (1962), Edmonds &amp; Johnson (1973), Hierholzer (1873)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selisih jarak tempuh antara dua-pass dan satu-pass optimal adalah 3.840 - 2.260 = 1.580 m. Pada jalan lingkungan sempit yang dapat disapu sekali jalan, skenario satu-pass menghemat 41,1% jarak tempuh (1.580 / 3.840).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rekomendasi hibrida praktis: gunakan dua-pass untuk jalan arteri utama (lebar &gt; 7 m) dan satu-pass eulerisasi untuk gang perumahan (lebar &lt; 4 m) — inilah bentuk nyata aplikasi teori graf Euler dalam manajemen kota. Latihan: hitung total jarak rute bila tepat 4 ruas arteri wajib disapu dua arah sedangkan 11 ruas sisanya cukup satu arah.</p>
+  <h4>Batas Cakupan</h4><p>Kajian ini mengakhiri Buku 20; pembahasan kunjungan titik (Hamilton/TSP) dilanjutkan pada Buku 21 dan graf planar pada Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 18 bab Buku 20 dan menjadi jembatan transisi mulus ke Buku 21.</p>
   </details>
-
 </details>
+
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Biggs, N. L., Lloyd, E. K., &amp; Wilson, R. J. (1976). <em>Graph Theory 1736–1936</em>. Oxford University Press. (ISBN 0-19-853901-0).</li>
+  <li>Bondy, J. A., &amp; Murty, U. S. R. (2008). <em>Graph Theory</em>. Springer (Graduate Texts in Mathematics 244). DOI: 10.1007/978-1-84628-970-5.</li>
+  <li>Diestel, R. (2017). <em>Graph Theory</em> (5th ed.). Springer (Graduate Texts in Mathematics 173).</li>
+  <li>Edmonds, J., &amp; Johnson, E. L. (1973). Matching, Euler tours and the Chinese postman. <em>Mathematical Programming</em>, 5(1), 88–124.</li>
+  <li>Euler, L. (1736/1741). Solutio problematis ad geometriam situs pertinentis. <em>Commentarii Academiae Scientiarum Petropolitanae</em>, 8, 128–140 (E53; Opera Omnia Series 1, Vol. 7, pp. 1–10).</li>
+  <li>Fleury (1883). Deux problèmes de géométrie de situation. <em>Journal de mathématiques élémentaires</em>, 257–261.</li>
+  <li>Hierholzer, C. (1873). Ueber die Möglichkeit, einen Linienzug ohne Wiederholung und ohne Unterbrechung zu umfahren. <em>Mathematische Annalen</em>, 6(1), 30–32. DOI: 10.1007/BF01442866.</li>
+  <li>Kwan, M.-K. (1962). Graphic programming using odd or even points. <em>Chinese Mathematics</em>, 1, 273–277.</li>
+  <li>Pevzner, P. A., Tang, H., &amp; Waterman, M. S. (2001). An Eulerian path approach to DNA fragment assembly. <em>Proceedings of the National Academy of Sciences (PNAS)</em>, 98(17), 9748–9753. DOI: 10.1073/pnas.171285098.</li>
+  <li>van Aardenne-Ehrenfest, T., &amp; de Bruijn, N. G. (1951). Circuits and trees in oriented linear graphs. <em>Simon Stevin</em>, 28, 203–217.</li>
+</ul>
