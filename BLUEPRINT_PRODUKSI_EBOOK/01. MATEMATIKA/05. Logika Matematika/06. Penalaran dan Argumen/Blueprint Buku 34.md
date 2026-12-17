@@ -218,8 +218,7 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk \(n\) ulangan, hasil dicatat sebagai \(y_1,\ldots,y_n\); kestabilan berarti hasil tidak berubah besar tanpa pola jelas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Lakukan sedikitnya tiga ulangan awal, bandingkan rentang hasil, dan tambah ulangan bila variasi masih besar.</p>
 <h4>Contoh &amp; latihan</h4><p>Waktu pelarutan tercatat 42, 45, dan 43 detik; hitung rentangnya dan usulkan dua ulangan tambahan.</p>
-<h4>Бatas Cakupan</h4><p>Aturan tiga ulangan ialah latihan awal, bukan ukuran kecukupan statistik; penentuan formal dibahas dalam statistika.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada prosedur pengulangan dan keselarasan rancangan uji sederhana; analisis inferensi statistik lanjut dibahas di cabang Statistika.</p>
+<h4>Batas Cakupan</h4><p>Aturan tiga ulangan ialah latihan awal, bukan ukuran kecukupan statistik; penentuan formal dibahas dalam statistika.</p>
 <h4>Keterkaitan</h4><p>Pengulangan berguna setelah prosedur baku ditetapkan (Magnus dkk., 2023).</p>
 <h4>Kesalahan umum</h4><p>Menganggap hasil yang berulang selalu benar, padahal alat atau prosedur dapat memiliki bias tetap.</p>
 </details>
@@ -252,8 +251,7 @@
 <h4>Definisi &amp; notasi</h4><p>Hipotesis \(H\) selaras dengan prosedur bila hasil yang dicatat relevan untuk menilai \(H\).</p>
 <h4>Rumus &amp; prosedur</h4><p>Garisbawahi faktor dan hasil dalam hipotesis, cocokkan dengan perlakuan serta alat ukur, lalu revisi bagian yang tidak berpadanan.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika hipotesis menyatakan pupuk menambah tinggi tanaman, ukur tinggi, bukan jumlah daun; tandai dua unsur yang harus dicatat.</p>
-<h4>Бatas Cakupan</h4><p>Keselarasan tidak membuktikan hipotesis benar; evaluasi argumen lanjutan dibahas dalam buku logika dan metode ilmiah.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada prosedur pengulangan dan keselarasan rancangan uji sederhana; analisis inferensi statistik lanjut dibahas di cabang Statistika.</p>
+<h4>Batas Cakupan</h4><p>Keselarasan tidak membuktikan hipotesis benar; evaluasi argumen lanjutan dibahas dalam buku logika dan metode ilmiah.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan ini menutup perancangan sebelum data ditafsirkan (Groarke, 2020).</p>
 <h4>Kesalahan umum</h4><p>Mengumpulkan ukuran yang tidak terkait langsung dengan klaim lalu menggunakannya sebagai bukti pendukung.</p>
 </details>
@@ -600,7 +598,7 @@
 <h4>Poin bahasan</h4><ul><li>Sebaran kecil menunjukkan hasil berulang lebih berdekatan.</li><li>Pusat data dan sebaran menjawab pertanyaan yang berbeda.</li><li>Ketepatan terhadap acuan memerlukan nilai pembanding yang tepercaya.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Sebaran sederhana dapat dibandingkan melalui rentang \(R=x_{\max}-x_{\min}\); rentang lebih kecil berarti data lebih rapat pada ukuran ini.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun tiap rangkaian, hitung nilai minimum, maksimum, dan rentangnya, lalu bandingkan pusat serta sebaran secara terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p>Rangkaian A: 20,0; 20,1; 19,9 cm, sedangkan B: 19,5; 20,0; 20,5 cm; A memiliki rentang lebih kecil. Hitung rentang kedua rangkaian dan nyatakan informasi yang belum diketahui.</p>
+<h4>Contoh &amp; latihan</h4><p>Rangkaian A: 20,0; 20,1; 19,9 cm, sedangkan B: 19,5; 20,0; 20,5 cm; A memiliki rentang lebih kecil (rentang A = $20{,}1 - 19{,}9 = 0{,}2\text{ cm}$, rentang B = $20{,}5 - 19{,}5 = 1{,}0\text{ cm}$). Hitung rentang kedua rangkaian dan nyatakan informasi yang belum diketahui.</p>
 <h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada sampel kecil dan rentang; ukuran sebaran lanjutan dibahas dalam statistika.</p>
 <h4>Keterkaitan</h4><p>Kesimpulan harus sebanding dengan bukti yang tersedia, bukan melampauinya (Hansen, 2020).</p>
 <h4>Kesalahan umum</h4><p>Menyebut rangkaian dengan sebaran terkecil paling akurat tanpa membandingkannya dengan nilai acuan.</p>
