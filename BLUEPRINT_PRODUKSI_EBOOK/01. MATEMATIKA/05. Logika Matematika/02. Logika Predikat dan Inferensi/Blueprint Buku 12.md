@@ -2,4393 +2,2034 @@
 
 <h2>Daftar Bab Buku 12</h2>
 
-<p><strong>Batas Cakupan:</strong> aturan inferensi proposisional — modus ponens, modus tollens, silogisme hipotetis, disjungsi sederhana — beserta uji kevalidan argumen; falasi menjadi milik Buku 31, inferensi berkuantor menjadi milik Buku 13, anatomi argumen menjadi milik Buku 32.</p>
-
 <details>
-<summary><h2>Bab 1: Apa itu aturan inferensi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui langkah sah dari premis; Bentuk baku argumen; Lambang turunan; Contoh singkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan apa itu aturan inferensi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Hakikat Aturan Inferensi</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini mendefinisikan aturan inferensi proposisional sebagai cetakan argumen valid yang menjadi balok penyusun pembuktian deduktif tanpa harus menyusun tabel kebenaran raksasa.</p>
   <details>
-  <summary><h3>A. Langkah sah dari premis</h3></summary>
-
+  <summary><h3>A. Langkah sah dari premis menuju kesimpulan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa aturan inferensi menjamin pelestarian nilai kebenaran dari baris premis ke baris kesimpulan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah sah dari premis secara tepat dalam rangkaian apa itu aturan inferensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai langkah sah dari premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan aturan inferensi deduktif yang valid dari tebakan heuristik maupun generalisasi induktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok langkah sah dari premis dalam apa itu aturan inferensi</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konsep pelestarian kebenaran (truth preservation); efisiensi dibanding tabel kebenaran 2ⁿ baris; perbedaan validitas dan kesahihan (soundness).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah langkah sah dari premis, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — langkah sah dari premis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu aturan inferensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Aturan inferensi valid adalah bentuk argumen φ₁, …, φₖ ⊢ ψ sedemikian hingga tautologi (φ₁ ∧ … ∧ φₖ) → ψ selalu bernilai B.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks langkah sah dari premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada langkah sah dari premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Identifikasi daftar premis aktif. 2. Pastikan bentuk rumus premis cocok persis dengan pola aturan. 3. Tarik kesimpulan baru hanya bila tidak ada baris penugasan yang membuat premis B tetapi kesimpulan S.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu aturan inferensi yang memuat langkah sah dari premis: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada langkah sah dari premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada langkah sah dari premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada langkah sah dari premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk 6 variabel proposisi, tabel kebenaran butuh 2⁶ = 64 baris, sedangkan rangkaian aturan inferensi cukup 4–5 baris terarah. Latihan: Hitung jumlah baris tabel kebenaran yang dihemat ketika membuktikan argumen ber-8 variabel melalui 6 langkah aturan inferensi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam apa itu aturan inferensi. Ruang subbab berikutnya ("Bentuk baku argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuktian ulang tabel kebenaran dasar (Buku 07) maupun aturan berkuantor (Buku 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, langkah sah dari premis meletakkan bekal bagi seluruh rangkaian apa itu aturan inferensi. Ke depan, hasilnya diteruskan ke "Bentuk baku argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melanjutkan kajian validitas argumen dari Buku 07 menuju sistem deduksi formal (Rosen, 2019; Hurley &amp; Watson, 2018).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada langkah sah dari premis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap argumen valid otomatis memiliki premis yang benar secara faktual di dunia nyata.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bentuk baku argumen</h3></summary>
-
+  <summary><h3>B. Bentuk baku argumen dan notasi garis pemisah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan tata letak vertikal baku untuk menuliskan aturan inferensi agar premis dan kesimpulan langsung terbaca jelas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk baku argumen secara tepat dalam rangkaian apa itu aturan inferensi. Pada akhir subbab, pembaca sanggup membedakan bentuk baku argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam apa itu aturan inferensi.</p>
-
+  <p>Pembaca mampu menuliskan dan membaca aturan inferensi dalam format vertikal bertanda ∴ maupun format horizontal bertanda ⊢.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk baku argumen dalam apa itu aturan inferensi</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Susunan premis di atas garis horizontal; simbol 'jadi/oleh sebab itu' (∴); substitusi seragam variabel skema (p, q, r).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk baku argumen, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — bentuk baku argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu aturan inferensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Format vertikal menulis premis berbaris diikuti garis dan '∴ ψ', setara dengan notasi horizontal φ₁, φ₂ ⊢ ψ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk baku argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk baku argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis premis satu baris per rumus. 2. Tarik garis pemisah di bawah premis terakhir. 3. Cantumkan kesimpulan dengan tanda ∴ di depannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu aturan inferensi yang memuat bentuk baku argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada bentuk baku argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk baku argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk baku argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bentuk {p → q, p} ⊢ q dibaca 'jika p maka q; p; maka q'. Latihan: Ubah tiga bentuk argumen horizontal menjadi format vertikal baku dan identifikasi premis mayor, premis minor, serta kesimpulannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini apa itu aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Langkah sah dari premis") dan subbab berikutnya ("Lambang turunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aturan penggantian dua arah (rules of replacement) secara menyeluruh di luar kebutuhan pembuktian dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah sah dari premis" sebagai bekal masuk; tanpa bekal itu, bentuk baku argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lambang turunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi konvensi penulisan seragam untuk seluruh aturan pada Bab 2–9 (Copi, Cohen, &amp; Rodych, 2019; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk baku argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menuliskan tanda ∴ di belakang premis atau menukar posisi premis dan kesimpulan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Lambang turunan</h3></summary>
-
+  <summary><h3>C. Lambang turunan sintaktis versus implikasi logis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan simbol turnstile ⊢ (keterbuktian langkah), tanda ⊨ (konsekuensi semantik), dan perangkai → (kondisional dalam rumus).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lambang turunan secara tepat dalam rangkaian apa itu aturan inferensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lambang turunan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menggunakan simbol ⊢, ⊨, dan → secara tepat sesuai tingkat bahasa objek dan metabahasa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lambang turunan dalam apa itu aturan inferensi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Bahasa objek (rumus dengan →) vs metabahasa (klaim tentang rumus dengan ⊢ dan ⊨); risiko mencampuradukkan tingkat simbol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lambang turunan dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — lambang turunan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu aturan inferensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>→ adalah perangkai di dalam rumus; ⊢ menyatakan kesimpulan diturunkan secara aturan; ⊨ menyatakan konsekuensi semantik tabel kebenaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lambang turunan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lambang turunan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Periksa apakah simbol berada di dalam satu rumus tunggal (gunakan →). 2. Periksa apakah simbol memisahkan daftar premis dari kesimpulan (gunakan ⊢ atau ⊨). 3. Hindari menumpuk p ⊢ q → r tanpa kejelasan batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi apa itu aturan inferensi diambil kasus yang memuat lambang turunan, lalu lambang turunan dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lambang turunan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lambang turunan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'p → q, p ⊢ q' tepat, sedangkan '(p ⊢ q) ∧ p' cacat notasi karena ⊢ bukan perangkai Boolean. Latihan: Koreksi empat ekspresi yang menukar →, ⊢, dan ⊨.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini apa itu aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk baku argumen") dan subbab berikutnya ("Contoh singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas teorema kelengkapan (completeness) dan ketepatan (soundness) tingkat metalogika lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk baku argumen" sebagai bekal masuk; tanpa bekal itu, lambang turunan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan apa itu aturan inferensi dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga ketelitian simbol sebelum menyusun pembuktian dua kolom di Bab 12 (Klenk, 2008; Magnus et al., 2025).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada lambang turunan, kekeliruan khas pembaca adalah tertukar antara lambang turunan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap tanda → pada premis otomatis dapat diganti dengan tanda ⊢ di sembarang tempat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh singkat</h3></summary>
-
+  <summary><h3>D. Substitusi seragam pada aturan inferensi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penerapan aturan yang ditulis memakai huruf tunggal (p, q) terhadap rumus majemuk yang rumit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh singkat secara tepat dalam rangkaian apa itu aturan inferensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh singkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali pola aturan inferensi tersembunyi ketika p atau q digantikan oleh rumus majemuk seperti (A ∧ B) atau ¬C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh singkat dalam apa itu aturan inferensi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konsep variabel skema; syarat substitusi seragam di seluruh kemunculan huruf yang sama; pengutamaan perangkai utama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh singkat sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh singkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu aturan inferensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika p → q, p ⊢ q valid, maka α → β, α ⊢ β juga valid untuk sembarang rumus majemuk α dan β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh singkat diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh singkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Temukan perangkai utama pada premis majemuk. 2. Petakan subrumus kiri ke α dan kanan ke β. 3. Pastikan premis kedua tepat identik dengan α sebelum menulis β.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh singkat dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada contoh singkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh singkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh singkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dari (A ∨ B) → ¬C dan (A ∨ B), kita petakan α = (A ∨ B) dan β = ¬C sehingga sah menyimpulkan ¬C. Latihan: Terapkan substitusi seragam untuk memetakan α dan β pada tiga pasang premis majemuk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini apa itu aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lambang turunan") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk mencocokkan subrumus yang terkubur di dalam konjungsi atau disjungsi tanpa langkah pemecahan dulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lambang turunan" sebagai bekal masuk; tanpa bekal itu, contoh singkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh singkat sebagai bahan mentahnya.</p>
-
+  <p>Menjadi keterampilan kunci bagi pembuktian berantai di Bab 12–13 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh singkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam apa itu aturan inferensi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya memetakan huruf tunggal sehingga gagal mengenali modus ponens atas rumus panjang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
+  <summary><h3>E. Uji saringan awal: membedakan langkah valid dari sesat pikir</h3></summary>
+  <p><strong>Catatan:</strong> Latihan diagnostik membantu pembaca menajamkan intuisi terhadap bentuk aturan sah sebelum mempelajari tiap aturan secara mendalam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian apa itu aturan inferensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memilih aturan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyaring enam contoh langkah singkat menjadi sah atau tidak sah menggunakan uji baris tandingan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam apa itu aturan inferensi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Metode mencari satu penugasan pembuat-premis-benar-kesimpulan-salah; pembedaan kemiripan visual dari kesahihan logis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih aturan, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (latihan memilih aturan) diurai lebih dulu, sebab kekeliruan pada apa itu aturan inferensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu baris tandingan cukup untuk menggugurkan suatu calon aturan inferensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih aturan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih aturan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Asumsikan kesimpulan bernilai S. 2. Coba buat seluruh premis bernilai B dengan penugasan konsisten. 3. Jika berhasil, calon aturan ditolak; jika mentok kontradiksi, aturan valid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu aturan inferensi yang memuat latihan memilih aturan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada latihan memilih aturan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih aturan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih aturan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: {p → q, q} ⊢ p gagal karena saat p = S dan q = B, kedua premis B tetapi kesimpulan S. Latihan: Lakukan uji baris tandingan pada empat kandidat aturan sederhana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam apa itu aturan inferensi. Ruang subbab sebelumnya ("Contoh singkat") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pendalaman sesat pikir khusus mengafirmasi konsekuen dan menegasi anteseden dibahas penuh pada Bab 10–11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh singkat" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian apa itu aturan inferensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sah tidaknya langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam apa itu aturan inferensi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sah tidaknya langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa sah tidaknya langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu aturan inferensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sah tidaknya langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sah tidaknya langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu aturan inferensi yang memuat memeriksa sah tidaknya langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada memeriksa sah tidaknya langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sah tidaknya langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sah tidaknya langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam apa itu aturan inferensi. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal apa itu aturan inferensi untuk dipakai pada bab berikutnya, "Modus ponens". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 1 dan mengantarkan pembaca langsung menuju aturan paling fundamental: Modus Ponens di Bab 2 (Epp, 2020; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sah tidaknya langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerima langkah inferensi hanya karena terlihat mirip atau sering dipakai dalam percakapan sehari-hari.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Modus ponens</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui jika p maka q dan p; Menyimpulkan q; Contoh kalimat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan modus ponens sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Modus Ponens</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah secara mendalam aturan Modus Ponens (MP), mulai dari pola dasar, penerapan berantai pada rumus majemuk, hingga pengenalan syarat kecocokan anteseden.</p>
   <details>
-  <summary><h3>A. Jika p maka q dan p</h3></summary>
-
+  <summary><h3>A. Struktur premis implikasi dan penegasan anteseden</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan peran dua premis Modus Ponens: premis kondisional p → q dan premis penegas anteseden p.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jika p maka q dan p secara tepat dalam rangkaian modus ponens. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jika p maka q tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi premis kondisional, anteseden, dan konsekuen pada urutan baris yang acak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jika p maka q dalam modus ponens</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Asal istilah Latin modus ponendo ponens; sifat komutatif urutan penulisan premis (p dulu atau p → q dulu sama-sama sah).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jika p maka q dan p, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — jika p maka q — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di modus ponens, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skema MP: (p → q), p ⊢ q. Tautologi pendukung: ((p → q) ∧ p) → q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jika p maka q dan p.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jika p maka q dan p, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari satu baris premis dengan perangkai utama →. 2. Salin bagian kiri (anteseden) sebagai target pencocokan. 3. Temukan baris lain yang tepat sama dengan anteseden tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modus ponens yang memuat jika p maka q: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada jika p maka q dan p baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jika p maka q diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jika p maka q dan p, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Baris 1: Hujan → Basah; Baris 2: Hujan; maka Baris 3: Basah (MP 1, 2). Latihan: Identifikasi mana dari empat pasangan baris acak berikut yang memenuhi pola MP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modus ponens. Ruang subbab berikutnya ("Menyimpulkan q") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas eliminasi kondisional dengan asumsi sementara (conditional proof).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jika p maka q dan p meletakkan bekal bagi seluruh rangkaian modus ponens. Ke depan, hasilnya diteruskan ke "Menyimpulkan q", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyimpulkan q</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan q secara tepat dalam rangkaian modus ponens. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan q tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan q dalam modus ponens</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan q, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (menyimpulkan q) diurai lebih dulu, sebab kekeliruan pada modus ponens umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan q.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan q, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modus ponens yang memuat menyimpulkan q: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menyimpulkan q baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan q diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan q, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modus ponens. Ruang subbab sebelumnya ("Jika p maka q dan p") dan subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jika p maka q dan p" sebagai bekal masuk; tanpa bekal itu, menyimpulkan q kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian modus ponens. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kalimat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam modus ponens</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kalimat sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — contoh kalimat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di modus ponens, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kalimat diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kalimat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kalimat dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada contoh kalimat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kalimat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kalimat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modus ponens. Ruang subbab sebelumnya ("Menyimpulkan q") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan q" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kalimat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian modus ponens. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam modus ponens.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam modus ponens</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam modus ponens. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi modus ponens diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modus ponens. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan modus ponens dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian modus ponens. Pada akhir subbab, pembaca sanggup membedakan memeriksa sah tidaknya langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam modus ponens.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam modus ponens</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sah tidaknya langkah dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada modus ponens umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sah tidaknya langkah bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sah tidaknya langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi modus ponens diambil kasus yang memuat memeriksa sah tidaknya langkah, lalu memeriksa sah tidaknya langkah dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sah tidaknya langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sah tidaknya langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modus ponens. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal modus ponens untuk dipakai pada bab berikutnya, "Modus tollens". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan modus ponens dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meneruskan konsep skema aturan Bab 1D ke aturan pertama (Hurley &amp; Watson, 2018; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sah tidaknya langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa sah tidaknya langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencocokkan premis kedua dengan bagian kanan (konsekuen) alih-alih anteseden.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Penerapan Modus Ponens bertingkat pada rumus majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menjalankan MP ketika anteseden atau konsekuen berisi negasi, konjungsi, atau disjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengekstrak konsekuen utuh tanpa merusak tanda kurung maupun negasi yang menyertainya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menangani ¬A → (B ∧ C) dengan ¬A; penanganan (P ∨ Q) → R dengan (P ∨ Q); kewajiban mencocokkan bentuk secara eksak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika premis berbentuk ¬A → (B ∧ C) dan ¬A, kesimpulan sahnya adalah (B ∧ C), bukan B saja sebelum disederhanakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lindungi subrumus anteseden dan konsekuen dengan tanda kurung. 2. Periksa kecocokan karakter demi karakter antara anteseden dan premis penegas. 3. Turunkan seluruh konsekuen utuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Premis 1: (K ∧ L) → ¬M; Premis 2: K ∧ L; Kesimpulan: ¬M (MP 1, 2). Latihan: Terapkan MP pada tiga pasang premis majemuk berisi negasi ganda dan disjungsi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak melakukan penyederhanaan lanjutan atas B ∧ C sampai Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan keterampilan substitusi seragam Bab 1D sebelum masuk ke contoh verbal (Klenk, 2008; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang tanda negasi di depan konsekuen saat menyalin hasil MP.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membedah argumen verbal berpola Modus Ponens</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penerjemahan teks kebijakan, aturan sekolah, dan klaim ilmiah singkat ke dalam pola MP.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali indikator kata 'jika', 'apabila', 'kalau', dan 'setiap kali' untuk merumuskan langkah MP yang bersih.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ekstraksi proposisi anteseden dan konsekuen dari Bahasa Indonesia; penanganan kalimat terbalik ('q jika p'); pengabaian kata pengisi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kalimat 'Q terjadi apabila P terjadi' ditulis P → Q, bukan Q → P.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Temukan klausa syarat sesudah kata 'jika/apabila' sebagai p. 2. Jadikan klausa akibat sebagai q. 3. Periksa apakah fakta p ditegaskan sebagai premis kedua, lalu simpulkan q.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Kran otomatis menutup apabila tangki penuh. Tangki sekarang penuh.' → P → T, P ⊢ T (kran menutup). Latihan: Ekstrak dan simpulkan tiga argumen kebijakan perpustakaan dan keselamatan kerja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kalimat 'hanya jika' yang memiliki arah implikasi khusus (ditinjau terpisah pada Bab 10).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani bahasa alami (Buku 11) ke aturan inferensi formal (Epp, 2020; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah implikasi pada kalimat 'Lulus jika nilai ≥ 75' sehingga salah mengira Lulus → Nilai≥75.</p>
+  </details>
+  <details>
+  <summary><h3>D. Uji keabsahan penerapan MP pada langkah tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih verifikasi ketat agar tidak ada langkah keliru yang mengklaim label 'MP' padahal antesedennya tidak cocok persis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa sebuah langkah berlabel MP dan membuktikan kesahihan atau kesalahannya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cek kesamaan eksak antara anteseden dan baris rujukan; cek apakah premis implikasi terkubur dalam rumus lebih besar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MP dilarang diterapkan pada subrumus bagian dalam seperti ((p → q) ∨ r), p ⊢ q.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buka dua baris yang dirujuk label MP. 2. Pastikan baris pertama berbentuk α → β (perangkai utama →). 3. Pastikan baris kedua persis α dan baris hasil persis β.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Baris 1: (A → B) ∨ C; Baris 2: A; Klaim: B (MP 1, 2) DITOLAK karena perangkai utama baris 1 adalah ∨, bukan →. Latihan: Audit empat langkah berlabel MP untuk menemukan mana yang sah dan mana yang cacat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan perbaikan melalui aturan lain (baru dikerjakan di Bab 12–13).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegakkan disiplin audit baris yang akan dipakai pada seluruh bab berikutnya (Klenk, 2008; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan MP menembus perangkai konjungsi atau disjungsi tanpa memecahnya lebih dulu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rantai Modus Ponens dua hingga tiga tahap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab melatih penggunaan hasil MP pertama sebagai bahan bakar untuk memicu MP kedua dan ketiga secara beruntun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan derivasi linier pendek berisi 2–3 kali penerapan MP secara bernomor dan beralasan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghubungkan keluaran baris baru sebagai anteseden baris implikasi berikutnya; pelabelan nomor baris yang dirujuk.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap hasil MP pada baris k dapat dipakai ulang sebagai premis penegas pada baris k + 1, k + 2, dst.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari fakta atom yang sudah tersedia. 2. Cocokkan dengan premis implikasi yang memuat fakta itu di sisi kiri. 3. Ulangi hingga target kesimpulan tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. A → B; 2. B → C; 3. A; 4. B (MP 1,3); 5. C (MP 2,4). Latihan: Susun derivasi MP 3-tahap untuk argumen pemrosesan pesanan daring berisi 4 premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memakai aturan Silogisme Hipotetis untuk menyingkat rantai implikasi (dibahas di Bab 4).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dan mempersiapkan pasangan negasinya, Modus Tollens, di Bab 3 (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati baris antara (langsung menulis C dari A → B, B → C, A dengan label MP).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Modus tollens</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui jika p maka q dan bukan q; Menyimpulkan bukan p; Contoh kalimat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan modus tollens sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Modus Tollens</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan Modus Tollens (MT) sebagai penarikan kesimpulan mundur melalui penyangkalan konsekuen, termasuk kepekaan terhadap tanda negasi ganda.</p>
   <details>
-  <summary><h3>A. Jika p maka q dan bukan q</h3></summary>
-
+  <summary><h3>A. Pola dasar penyangkalan konsekuen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan bentuk baku Modus Tollens dan alasan semantiknya bahwa akibat yang salah mustahil berasal dari sebab yang benar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jika p maka q dan bukan q secara tepat dalam rangkaian modus tollens. Pada akhir subbab, pembaca sanggup membedakan jika p maka q dari bukan q dan memilih pendekatan yang tepat untuk masing-masing di dalam modus tollens.</p>
-
+  <p>Pembaca mampu mengenali pasangan premis kondisional dan negasi konsekuen serta menurunkan negasi anteseden secara akurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jika p maka q dalam modus tollens</li>
-    <li>Pokok bukan q pada subbab ini</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Asal istilah modus tollendo tollens; kaitan erat dengan kontraposisi (p → q ≡ ¬q → ¬p); posisi tautologi pendukung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jika p maka q dan bukan q dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (jika p maka q; bukan q) diurai lebih dulu, sebab kekeliruan pada modus tollens umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Skema MT: (p → q), ¬q ⊢ ¬p. Tautologi pendukung: ((p → q) ∧ ¬q) → ¬p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jika p maka q dan bukan q bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jika p maka q dan bukan q dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Temukan baris implikasi α → β. 2. Cari baris yang merupakan negasi dari β (yaitu ¬β). 3. Turunkan negasi dari α (yaitu ¬α).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi modus tollens diambil kasus yang memuat jika p maka q, lalu jika p maka q dan bukan q dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jika p maka q dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jika p maka q dan bukan q harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. Lampu → Listrik; 2. ¬Listrik; 3. ¬Lampu (MT 1, 2). Latihan: Tentukan kesimpulan sah dari tiga pasang premis MT sederhana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modus tollens. Ruang subbab berikutnya ("Menyimpulkan bukan p") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan hukum kontraposisi sebagai aturan penggantian terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jika p maka q dan bukan q meletakkan bekal bagi seluruh rangkaian modus tollens. Ke depan, hasilnya diteruskan ke "Menyimpulkan bukan p", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan modus tollens dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyimpulkan bukan p</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bukan p secara tepat dalam rangkaian modus tollens. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan bukan p — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan bukan p dalam modus tollens</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan bukan p dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — menyimpulkan bukan p — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam modus tollens. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bukan p bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan bukan p dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi modus tollens diambil kasus yang memuat menyimpulkan bukan p, lalu menyimpulkan bukan p dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan bukan p dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan bukan p harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini modus tollens dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jika p maka q dan bukan q") dan subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jika p maka q dan bukan q" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bukan p kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan modus tollens dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian modus tollens. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kalimat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam modus tollens</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kalimat, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — contoh kalimat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam modus tollens. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kalimat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kalimat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modus tollens yang memuat contoh kalimat: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada contoh kalimat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kalimat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kalimat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini modus tollens dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan bukan p") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bukan p" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian modus tollens. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam modus tollens</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada modus tollens umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang modus tollens yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam modus tollens. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berpasangan simetris dengan Modus Ponens Bab 2 (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan p atau q positif padahal MT selalu menambahkan satu lapisan negasi di depan anteseden.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>B. Menangani negasi pada anteseden dan konsekuen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah kasus rawan salah saat premis implikasi sudah memuat tanda negasi, seperti ¬p → q atau p → ¬q.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian modus tollens. Pada akhir subbab, pembaca sanggup membedakan menuliskan alasan tiap baris dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam modus tollens.</p>
-
+  <p>Pembaca mampu menerapkan MT tanpa kehilangan tanda negasi atau salah menghapus negasi ganda secara terburu-buru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam modus tollens</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Bentuk p → ¬q dengan q (atau ¬¬q); bentuk ¬p → q dengan ¬q menghasilkan ¬¬p; penggunaan notasi negasi ganda yang jernih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan alasan tiap baris dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (menuliskan alasan tiap baris) diurai lebih dulu, sebab kekeliruan pada modus tollens umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Secara sintaktis ketat: dari p → ¬q dan ¬¬q diperoleh ¬p; dari ¬p → q dan ¬q diperoleh ¬¬p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan alasan tiap baris bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan alasan tiap baris dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tempelkan satu simbol ¬ secara mekanis di depan seluruh α dan β tanpa menyederhanakan dulu. 2. Periksa tanda kurung pada rumus majemuk. 3. Bila menyederhanakan ¬¬p → p, tulis langkah terpisah atau catat aturan negasi ganda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi modus tollens diambil kasus yang memuat menuliskan alasan tiap baris, lalu menuliskan alasan tiap baris dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan alasan tiap baris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan alasan tiap baris harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. ¬Suhu → Beku; 2. ¬Beku; 3. ¬¬Suhu (MT 1, 2). Latihan: Terapkan MT secara ketat pada (A → ¬B), B (dengan catatan B ≡ ¬¬B) serta (¬A → ¬B), B.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam modus tollens. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulus deduksi intuisionistik yang menolak eliminasi negasi ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal modus tollens untuk dipakai pada bab berikutnya, "Silogisme hipotetis". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan modus tollens dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah error tanda negasi ganda yang sering merusak derivasi di Bab 12 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ¬(A ∧ B) dan ¬A ∧ ¬B sama saat mencocokkan negasi konsekuen.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Penerjemahan dan penalaran mundur pada argumen faktual</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menemukan penerapan Modus Tollens dalam pemecahan masalah medis, forensik, dan pemeliharaan mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah gejala negatif ('mesin tidak menyala') menjadi premis MT untuk mengeliminasi dugaan penyebab.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pola penalaran eliminasi diagnosis; indikator penyangkalan ('tidak terjadi', 'gagal', 'nihil'); verifikasi ulang implikasi awal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diagnostik MT: jika kondisi C pasti menghasilkan gejala G (C → G) dan G tidak muncul (¬G), maka C tidak terjadi (¬C).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Formalkan hubungan sebab-akibat pasti sebagai C → G. 2. Catat hasil pengamatan negatif ¬G. 3. Tarik kesimpulan eliminasi ¬C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika baterai penuh maka indikator hijau menyala. Indikator hijau tidak menyala.' → B → H, ¬H ⊢ ¬B (baterai tidak penuh). Latihan: Susun langkah MT untuk tiga kasus troubleshooting jaringan komputer dan analisis uji laboratorium.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan diagnosis probabilistik (Bayes) ketika implikasi hanya 'kemungkinan besar'.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas aplikasi verbal Bab 2C ke arah penalaran mundur (Epp, 2020; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan MT pada aturan yang bukan sebab pasti (misalnya 'biasanya menyala').</p>
+  </details>
+  <details>
+  <summary><h3>D. Membedakan Modus Tollens dari sesat pikir menegasi anteseden</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengontraskan langkah sah MT terhadap jebakan kembarannya ¬p dari p → q yang sering disangka sah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan pola {p → q, ¬q} ⊢ ¬p dari pola sesat {p → q, ¬p} ⊢ ¬q hanya dalam hitungan detik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan posisi negasi (konsekuen vs anteseden); uji baris tandingan cepat pada p = S, q = B.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MT menyangkal sisi KANAN (¬q ⊢ ¬p); menegasi anteseden menyangkal sisi KIRI (¬p ⊬ ¬q).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sorot sisi mana yang disangkal oleh premis kedua. 2. Jika sisi kanan → sah (MT). 3. Jika sisi kiri → tidak sah (tolak dan buat baris tandingan p=S, q=B).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika lulus maka senang; tidak lulus' tidak sah menyimpulkan 'tidak senang' karena bisa saja senang karena sebab lain (p=S, q=B). Latihan: Pisahkan enam argumen campuran ke kelompok MT sah atau sesat pikir.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis mendalam sesat pikir menegasi anteseden akan dirampungkan pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi peringatan preventif penting sebelum Bab 4 dan Bab 11 (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tanda negasi di premis kedua otomatis mengaktifkan MT tanpa mengecek sisinya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menggabungkan MP dan MT dalam pembuktian beralasan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab melatih penulisan bukti pendek yang memadukan satu langkah maju (MP) dan satu langkah mundur (MT).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih secara tepat apakah langkah berikutnya membutuhkan MP atau MT lalu menuliskan alasan bernomornya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan arah alur: fakta positif menggerakkan MP maju; fakta negatif menggerakkan MT mundur; verifikasi kelengkapan alasan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Format alasan baris: `k. rumus_baru (MP i, j)` atau `(MT i, j)` dengan i, j &lt; k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa seluruh fakta non-implikasi yang tersedia. 2. Gunakan fakta positif pada anteseden (MP) dan fakta negatif pada konsekuen (MT). 3. Periksa kembali apakah target sudah tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P → Q; 2. Q → R; 3. ¬R; 4. ¬Q (MT 2,3); 5. ¬P (MT 1,4). Latihan: Selesaikan dua pembuktian 5–6 baris yang mencampur MP dan MT.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menggabungkan aturan disjungsi maupun konjungsi (Bab 5–6).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan membuka jalan menuju perangkaian implikasi pada Silogisme Hipotetis di Bab 4 (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis alasan MT 2, 3 padahal yang disangkal adalah anteseden baris 2.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Silogisme hipotetis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui rantai implikasi; Menyimpulkan ujung ke ujung; Contoh tiga langkah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan silogisme hipotetis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Silogisme Hipotetis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan Silogisme Hipotetis (HS) yang menyambungkan dua atau lebih pernyataan implikasi secara transitif dari ujung awal hingga ujung akhir.</p>
   <details>
-  <summary><h3>A. Rantai implikasi</h3></summary>
-
+  <summary><h3>A. Rantai implikasi transitif dua premis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan pola Silogisme Hipotetis (HS) dan memperlihatkan mekanisme penghapusan suku jembatan tengah q.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai implikasi secara tepat dalam rangkaian silogisme hipotetis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rantai implikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengidentifikasi suku perantara yang sama di sisi konsekuen satu premis dan anteseden premis lain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rantai implikasi dalam silogisme hipotetis</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sifat transitivitas implikasi; penamaan lain 'aturan rantai' (chain rule); perbedaan hasil implikasi (p → r) dari fakta tunggal r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rantai implikasi sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — rantai implikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di silogisme hipotetis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skema HS: (p → q), (q → r) ⊢ (p → r). Tautologi pendukung: ((p → q) ∧ (q → r)) → (p → r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rantai implikasi diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rantai implikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cari dua premis implikasi. 2. Cocokkan konsekuen premis pertama dengan anteseden premis kedua sebagai jembatan. 3. Sambungkan anteseden pertama langsung ke konsekuen kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rantai implikasi dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada rantai implikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rantai implikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rantai implikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 1. Rajin → Paham; 2. Paham → SiapUjian; 3. Rajin → SiapUjian (HS 1, 2). Latihan: Temukan pasangan premis yang membentuk HS sah dari daftar lima implikasi acak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini silogisme hipotetis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyimpulkan ujung ke ujung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan hubungan ekuivalensi dua arah (bikondisional) sampai pembahasan terpadu.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rantai implikasi meletakkan bekal bagi seluruh rangkaian silogisme hipotetis. Ke depan, hasilnya diteruskan ke "Menyimpulkan ujung ke ujung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rantai implikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyimpulkan ujung ke ujung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan ujung ke ujung secara tepat dalam rangkaian silogisme hipotetis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan ujung ke ujung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan ujung ke ujung dalam silogisme hipotetis</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan ujung ke ujung sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — menyimpulkan ujung ke ujung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam silogisme hipotetis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan ujung ke ujung diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan ujung ke ujung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan ujung ke ujung dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menyimpulkan ujung ke ujung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan ujung ke ujung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan ujung ke ujung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam silogisme hipotetis. Ruang subbab sebelumnya ("Rantai implikasi") dan subbab berikutnya ("Contoh tiga langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai implikasi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan ujung ke ujung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tiga langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan ujung ke ujung sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi trio aturan kondisional bersama MP (Bab 2) dan MT (Bab 3) (Hurley &amp; Watson, 2018; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan ujung ke ujung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam silogisme hipotetis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap hasil HS adalah r (fakta mutlak) padahal hasilnya tetap berupa implikasi p → r.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh tiga langkah</h3></summary>
-
+  <summary><h3>B. Urutan premis acak dan pencocokan arah panah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menyusun ulang rantai HS ketika premis kedua (q → r) tertulis lebih dahulu daripada premis pertama (p → q).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga langkah secara tepat dalam rangkaian silogisme hipotetis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tiga langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menata rantai implikasi berdasarkan arah panah, bukan urutan nomor baris.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tiga langkah dalam silogisme hipotetis</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sifat simetris urutan premis HS; deteksi jembatan palsu (dua anteseden sama atau dua konsekuen sama).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tiga langkah dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh tiga langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam silogisme hipotetis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pasangan (q → r), (p → q) tetap sah menghasilkan p → r; sebaliknya (p → q), (p → r) tidak membentuk HS.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tiga langkah bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tiga langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gambar panah kecil di kertas buram untuk tiap premis (mis. p → q). 2. Rangkai panah searah dari kepala ke ekor. 3. Tolak pasangan yang kepalanya atau ekornya bertabrakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi silogisme hipotetis diambil kasus yang memuat contoh tiga langkah, lalu contoh tiga langkah dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tiga langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tiga langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. C → D; 2. A → C menghasilkan 3. A → D (HS 2, 1), sedangkan 1. A → B; 2. C → B tidak menghasilkan A → C. Latihan: Susun ulang empat premis acak menjadi satu rantai HS valid dan tandai satu premis pengecoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme hipotetis. Ruang subbab sebelumnya ("Menyimpulkan ujung ke ujung") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas representasi graf berarah DFS untuk ratusan implikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan ujung ke ujung" sebagai bekal masuk; tanpa bekal itu, contoh tiga langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan silogisme hipotetis dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menajamkan ketelitian arah panah sebelum masuk ke rantai panjang pada subbab C (Klenk, 2008; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh tiga langkah, kekeliruan khas pembaca adalah tertukar antara contoh tiga langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghapus dua anteseden yang sama (p → q dan p → r) seakan menjadi q → r.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Menyusun rantai HS tiga hingga empat langkah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mempraktikkan perangkaian beruntun untuk menyambungkan empat sampai lima pernyataan kondisional menjadi satu aturan ringkas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian silogisme hipotetis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan kesimpulan ujung-ke-ujung dengan mencatat setiap langkah perantara secara bernomor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam silogisme hipotetis</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Strategi penyambungan bertahap kiri-ke-kanan vs berpasangan; pencatatan rujukan baris akurat; pencegahan lompatan ilegal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam silogisme hipotetis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dari rantai p → q, q → r, r → s, s → t, diperlukan 3 penerapan HS berpasangan untuk menghasilkan p → t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Gabungkan pasangan pertama (p → q dan q → r) menjadi p → r. 2. Sambungkan hasil itu dengan r → s menjadi p → s. 3. Sambungkan lagi dengan s → t menjadi p → t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang silogisme hipotetis yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. P → Q; 2. Q → R; 3. R → S; 4. P → R (HS 1,2); 5. P → S (HS 4,3). Latihan: Buat rantai 4-premis bertema alur proses produksi pabrik hingga menghasilkan implikasi ujung awal → ujung akhir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini silogisme hipotetis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tiga langkah") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum pemangkasan siklus implikasi (p → q → p) sebagai pembuktian bikondisional penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian silogisme hipotetis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilih aturan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam silogisme hipotetis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memilih aturan sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (latihan memilih aturan) diurai lebih dulu, sebab kekeliruan pada silogisme hipotetis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memilih aturan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memilih aturan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memilih aturan dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada latihan memilih aturan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memilih aturan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memilih aturan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme hipotetis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memilih aturan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian silogisme hipotetis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sah tidaknya langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam silogisme hipotetis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sah tidaknya langkah dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada silogisme hipotetis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sah tidaknya langkah bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sah tidaknya langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi silogisme hipotetis diambil kasus yang memuat memeriksa sah tidaknya langkah, lalu memeriksa sah tidaknya langkah dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sah tidaknya langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sah tidaknya langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme hipotetis. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal silogisme hipotetis untuk dipakai pada bab berikutnya, "Silogisme disjungtif". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan silogisme hipotetis dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan disiplin langkah demi langkah yang diperiksa ketat di Bab 12 (Epp, 2020; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sah tidaknya langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa sah tidaknya langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati baris antara dengan langsung menulis p → t dari empat premis tanpa langkah perantara.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menguji perbedaan HS dari rantai fakta MP dan MT</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca memilih secara strategis apakah akan merangkai implikasi dulu (HS) atau langsung memicu fakta (MP/MT).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan dua jalur pembuktian valid (jalur HS + MP vs jalur MP beruntun) dan menilai mana yang lebih ringkas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan hasil akhir: target berbentuk p → t menuntut HS, target berbentuk fakta t menuntut MP/MT.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika tidak ada fakta atom awal p, maka satu-satunya aturan yang bisa memadukan p → q dan q → r adalah HS.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lihat bentuk target kesimpulan: bila kondisional, prioritaskan HS. 2. Bila fakta tunggal, periksa apakah premis atom sudah tersedia untuk MP/MT. 3. Tulis bukti dengan langkah paling bersih.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Target 'p → s' dari p→q, q→r, r→s diselesaikan lewat HS; target 's' bila ditambah premis 'p' dapat diselesaikan lewat 3× MP atau 2× HS + 1× MP. Latihan: Tulis kedua jalur pembuktian untuk argumen 4 premis dan bandingkan panjang barisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas strategi heuristik theorem prover otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 2, 3, dan 4 ke strategi pemilihan aturan di Bab 13 (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terjebak menunggu fakta p yang memang tidak disediakan padahal targetnya cukup implikasi p → s.</p>
+  </details>
+  <details>
+  <summary><h3>E. Aplikasi HS pada analisis kebijakan dan efek domino</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan penggunaan HS dalam mengevaluasi klaim berantai di artikel ekonomi, lingkungan, maupun debat publik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai apakah suatu rantai argumen kebijakan memiliki jembatan yang utuh atau ada satu mata rantai yang meleset.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pencarian keselarasan makna suku jembatan (pencegahan equivocation); pembedaan rantai ketat dari rantai spekulatif.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai HS sah secara logika hanya jika arti proposisi jembatan q pada premis 1 identik dengan arti q pada premis 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Formalkan setiap kalimat sebab-akibat sebagai panah. 2. Periksa setiap titik sambungan: apakah konsekuen kiri tepat sama dengan anteseden kanan? 3. Tandai mata rantai yang terputus bila ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika tarif naik maka harga barang naik; jika biaya impor naik maka laba turun.' — rantai terputus karena 'harga barang naik' ≠ 'biaya impor naik'. Latihan: Audit dua paragraf argumen efek domino kebijakan transportasi kota.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menilai kebenaran empiris prediksi ekonomi di balik masing-masing premis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa untuk analisis teks iklan dan editorial pada Bab 15 (Copi, Cohen, &amp; Rodych, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambungkan dua frasa yang terdengar mirip tetapi bermakna berbeda sebagai jembatan HS.</p>
+  </details>
+  <details>
+  <summary><h3>F. Menyaring kesalahan fatal dalam penerapan Silogisme Hipotetis</h3></summary>
+  <p><strong>Catatan:</strong> Latihan verifikasi terfokus pada empat kekeliruan khas HS: membalik hasil (r → p), membuang panah, jembatan tak cocok, dan memakai disjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi dan memperbaiki empat jenis cacat penerapan HS pada cuplikan pembuktian simulasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Audit arah panah hasil; audit perangkai utama; uji baris tandingan untuk r → p.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>HS dari p → q dan q → r menghasilkan p → r, BUKAN r → p (kesalahan konversi).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa kedua premis memakai → sebagai perangkai utama. 2. Cocokkan ekor dan kepala jembatan. 3. Pastikan hasil akhir tetap memuat → dengan urutan awal → akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 1. P → Q; 2. Q → R; mengklaim 3. R → P (HS 1, 2) salah; buktikan gagal dengan P=S, Q=S, R=B. Latihan: Perbaiki tiga cuplikan bukti HS cacat beserta penjelasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembuktian kontraposisi r → p menjadi ¬r → ¬p secara penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kelompok aturan kondisional dan mengantar ke Silogisme Disjungtif di Bab 5 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim HS menghasilkan r → p karena merasa panah dapat dibalik sesuka hati.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Silogisme disjungtif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui p atau q dan bukan p; Menyimpulkan q; Contoh kalimat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan silogisme disjungtif sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Silogisme Disjungtif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan Silogisme Disjungtif (DS) untuk memilih satu alternatif sah saat alternatif lainnya disangkal, termasuk kejelasan sifat disjungsi inklusif.</p>
   <details>
-  <summary><h3>A. P atau q dan bukan p</h3></summary>
-
+  <summary><h3>A. Pola dasar p ∨ q dengan penyangkalan salah satu sisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan prinsip dasar eliminasi alternatif pada disjungsi inklusif p ∨ q.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p atau q dan bukan p secara tepat dalam rangkaian silogisme disjungtif. Pada akhir subbab, pembaca sanggup membedakan p atau q dari bukan p dan memilih pendekatan yang tepat untuk masing-masing di dalam silogisme disjungtif.</p>
-
+  <p>Pembaca mampu menerapkan DS baik ketika premis kedua menyangkal sisi kiri (¬p) maupun sisi kanan (¬q).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok p atau q dalam silogisme disjungtif</li>
-    <li>Pokok bukan p pada subbab ini</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kesimetrisan disjungsi inklusif; alasan semantik minimal satu cabang wajib bernilai B; pembedaan dari disjungsi eksklusif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p atau q dan bukan p, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (p atau q; bukan p) diurai lebih dulu, sebab kekeliruan pada silogisme disjungtif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Skema DS: (p ∨ q), ¬p ⊢ q dan secara simetris (p ∨ q), ¬q ⊢ p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p atau q dan bukan p.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p atau q dan bukan p, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari premis berangkai utama ∨. 2. Cari premis kedua berupa negasi dari salah satu cabangnya. 3. Turunkan cabang yang tersisa secara utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang silogisme disjungtif yang memuat p atau q: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada p atau q dan bukan p baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p atau q diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p atau q dan bukan p, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. KirimEmail ∨ Telepon; 2. ¬KirimEmail; 3. Telepon (DS 1, 2). Latihan: Terapkan DS pada tiga pasang premis, termasuk satu kasus dengan cabang majemuk (A ∧ B) ∨ C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme disjungtif. Ruang subbab berikutnya ("Menyimpulkan q") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menjadikan penegasan satu sisi sebagai aturan eliminasi (karena p ∨ q inklusif).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p atau q dan bukan p meletakkan bekal bagi seluruh rangkaian silogisme disjungtif. Ke depan, hasilnya diteruskan ke "Menyimpulkan q", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyimpulkan q</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan q secara tepat dalam rangkaian silogisme disjungtif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan q — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan q dalam silogisme disjungtif</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan q sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan q — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di silogisme disjungtif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan q diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan q pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan q dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada menyimpulkan q, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan q yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan q dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini silogisme disjungtif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("P atau q dan bukan p") dan subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "P atau q dan bukan p" sebagai bekal masuk; tanpa bekal itu, menyimpulkan q kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan q sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi aturan inferensi utama di luar implikasi (Hurley &amp; Watson, 2018; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan q rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam silogisme disjungtif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap DS hanya boleh menyangkal sisi kiri dan menolak menyangkal sisi kanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kalimat</h3></summary>
-
+  <summary><h3>B. Kasus penyangkalan cabang yang sudah bernilai negatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mencegah kesalahan tanda saat premis disjungsi memuat bentuk ¬p ∨ q dan premis keduanya berupa p (atau ¬¬p).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian silogisme disjungtif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kalimat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mencocokkan negasi terhadap cabang negatif secara cermat agar tidak tersesat saat mereduksi negasi ganda.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam silogisme disjungtif</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pasangan (¬p ∨ q) dengan p (p ≡ ¬¬p); pasangan (p ∨ ¬q) dengan q; penulisan negasi eksplisit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kalimat, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh kalimat) diurai lebih dulu, sebab kekeliruan pada silogisme disjungtif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dari ¬p ∨ q dan p dapat disimpulkan q (karena p menyangkal ¬p).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kalimat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kalimat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis ulang kedua cabang secara terpisah. 2. Periksa apakah premis kedua berlawanan nilai persis dengan salah satu cabang. 3. Turunkan cabang pasangan lainnya tanpa mengubah tandanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang silogisme disjungtif yang memuat contoh kalimat: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada contoh kalimat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kalimat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kalimat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. ¬ServerAktif ∨ ModeCadangan; 2. ServerAktif; 3. ModeCadangan (DS 1, 2). Latihan: Terapkan DS pada (¬A ∨ ¬B), A serta (C ∨ ¬D), D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme disjungtif. Ruang subbab sebelumnya ("Menyimpulkan q") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas eliminasi disjungsi umum berbasis asumsi kasus (proof by cases).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan q" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian silogisme disjungtif. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam silogisme disjungtif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam silogisme disjungtif</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di silogisme disjungtif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini silogisme disjungtif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian silogisme disjungtif. Pada akhir subbab, pembaca sanggup membedakan memeriksa sah tidaknya langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam silogisme disjungtif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam silogisme disjungtif</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sah tidaknya langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada silogisme disjungtif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sah tidaknya langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sah tidaknya langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang silogisme disjungtif yang memuat memeriksa sah tidaknya langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa sah tidaknya langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sah tidaknya langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sah tidaknya langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam silogisme disjungtif. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal silogisme disjungtif untuk dipakai pada bab berikutnya, "Konjungsi dan penyederhanaan". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga konsistensi negasi seperti pada Bab 3B (Klenk, 2008; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sah tidaknya langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kevalidan berbeda dari kebenaran (sound vs valid)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencari ¬¬A secara kaku lalu bingung saat premis yang tersedia tertulis langsung A.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Bahaya sesat pikir afirmasi disjungtif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan mengapa dari p ∨ q dan p tidak sah menyimpulkan ¬q pada disjungsi inklusif logika standar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan disjungsi inklusif ('atau') dari eksklusif ('atau ... tetapi tidak keduanya') dalam argumen verbal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji baris tandingan p = B, q = B; kata penanda eksklusivitas ('pilih tepat satu', 'saling lepas'); risiko salah tafsir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada logika standar, {p ∨ q, p} ⊬ ¬q karena penugasan p = B, q = B membuat premis B tetapi kesimpulan S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa apakah kata 'atau' di soal bersifat inklusif atau dinyatakan eksklusif secara eksplisit. 2. Jika inklusif, tolak penarikan kesimpulan ¬q dari p. 3. Sertakan baris tandingan p=B, q=B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Syarat diskon: punya kartu anggota atau belanja ≥ Rp200.000. Budi punya kartu anggota.' Tidak sah menyimpulkan Budi belanja &lt; Rp200.000. Latihan: Nilai tiga argumen pilihan 'atau' apakah sah memakai DS atau termasuk afirmasi disjungtif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas operator XOR secara mendalam di luar perbandingan inklusif vs eksklusif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan disiplin batas disjungsi yang dipakai lagi pada resolusi di Bab 9 (Epp, 2020; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Secara otomatis memperlakukan setiap kata 'atau' dalam soal logika sebagai eksklusif (XOR).</p>
+  </details>
+  <details>
+  <summary><h3>D. Penerapan DS dalam argumen eliminasi sehari-hari</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penggunaan DS untuk mempersempit pilihan jadwal, rute perjalanan, atau penyebab gangguan teknis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memodelkan argumen eliminasi multi-pilihan menjadi kombinasi disjungsi dan penyangkalan beruntun.</p>
+  <h4>Poin bahasan</h4>
+  <p>Eliminasi bertahap dari 3 pilihan (A ∨ B ∨ C) ke 2 pilihan hingga 1 pilihan tunggal; penataan tanda kurung asosiatif.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan ((A ∨ B) ∨ C) dan ¬C, satu langkah DS menghasilkan (A ∨ B); tambahan ¬A menghasilkan B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftarkan seluruh kemungkinan yang diketahui sebagai disjungsi. 2. Catat bukti penyangkalan untuk tiap opsi yang gugur. 3. Terapkan DS satu per satu sampai tersisa satu kesimpulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Gangguan berasal dari modem, kabel, atau penyedia layanan. Kabel normal dan modem normal.' → ((M ∨ K) ∨ L), ¬K, ¬M ⊢ L. Latihan: Selesaikan teka-teki penentuan lokasi rapat dari 4 kemungkinan ruangan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode eliminasi Sudoku besar yang membutuhkan pencabangan rekursif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan alami ke soal cerita berantai di Bab 17 (Hurley &amp; Watson, 2018; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret dua opsi sekaligus dalam satu langkah tanpa menulis pengelompokan tanda kurung yang jelas.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengintegrasikan DS dengan MP dan MT dalam satu bukti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memadukan tiga aturan inti (MP, MT, DS) dalam pembuktian deduktif 5–7 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan urutan optimal penerapan MT, MP, dan DS untuk membuka kesimpulan tersembunyi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pola klasik: MT menghasilkan ¬p → membuka DS atas (p ∨ q) → menghasilkan q → memicu MP atas (q → r).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kesimpulan negatif dari MT langsung dapat dipakai sebagai premis penyangkal bagi DS.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pindai fakta awal yang bisa memicu MP atau MT. 2. Gunakan hasil negatif untuk memicu DS. 3. Catat setiap nomor baris rujukan di samping nama aturan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P → Q; 2. ¬Q; 3. P ∨ R; 4. R → S; 5. ¬P (MT 1,2); 6. R (DS 3,5); 7. S (MP 4,6). Latihan: Selesaikan dua pembuktian integratif 6–7 baris yang memadukan MP, MT, dan DS.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memakai aturan Konjungsi/Penyederhanaan (dibahas pada Bab 6).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dan menyiapkan aturan pasangan ∧ di Bab 6 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah merujuk urutan nomor baris pada alasan DS saat bukti sudah lebih dari lima baris.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Konjungsi dan penyederhanaan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui menambah konjungsi; Mengambil salah satu bagian; Contoh kalimat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan konjungsi dan penyederhanaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Konjungsi dan Penyederhanaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pasangan aturan untuk perangkai ∧: Konjungsi (Conj) untuk merakit dua fakta terpisah, dan Penyederhanaan (Simp) untuk memecah konjungsi menjadi komponen tunggal.</p>
   <details>
-  <summary><h3>A. Menambah konjungsi</h3></summary>
-
+  <summary><h3>A. Aturan Konjungsi (Conj) untuk menggabungkan dua baris</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membentuk satu rumus majemuk p ∧ q dari dua baris terpisah yang sama-sama sudah terbukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah konjungsi secara tepat dalam rangkaian konjungsi dan penyederhanaan. Pada akhir subbab, pembaca sanggup membedakan menambah konjungsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam konjungsi dan penyederhanaan.</p>
-
+  <p>Pembaca mampu memakai Conj guna menyusun target kesimpulan berbentuk konjungsi maupun menyediakan anteseden majemuk bagi MP.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambah konjungsi dalam konjungsi dan penyederhanaan</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Syarat kedua komponen sudah ada pada baris terpisah sebelumnya; urutan gabungan (p ∧ q vs q ∧ p) sesuai kebutuhan langkah berikut.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menambah konjungsi, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (menambah konjungsi) diurai lebih dulu, sebab kekeliruan pada konjungsi dan penyederhanaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Skema Conj: p, q ⊢ p ∧ q. Tautologi pendukung: (p ∧ q) → (p ∧ q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menambah konjungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menambah konjungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pastikan komponen p sudah terbukti pada baris i. 2. Pastikan komponen q sudah terbukti pada baris j. 3. Tulis p ∧ q dengan tanda kurung pelindung bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konjungsi dan penyederhanaan yang memuat menambah konjungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada menambah konjungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menambah konjungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menambah konjungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. A; 2. B; 3. A ∧ B (Conj 1, 2). Jika ada premis 4. (A ∧ B) → C, maka 5. C (MP 4, 3). Latihan: Gunakan Conj untuk memicu MP pada tiga pasang premis majemuk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konjungsi dan penyederhanaan. Ruang subbab berikutnya ("Mengambil salah satu bagian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengizinkan penggabungan baris di luar lingkup asumsi aktif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah konjungsi meletakkan bekal bagi seluruh rangkaian konjungsi dan penyederhanaan. Ke depan, hasilnya diteruskan ke "Mengambil salah satu bagian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengambil salah satu bagian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengambil salah satu bagian secara tepat dalam rangkaian konjungsi dan penyederhanaan. Pada akhir subbab, pembaca sanggup membedakan mengambil salah satu bagian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam konjungsi dan penyederhanaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengambil salah satu bagian dalam konjungsi dan penyederhanaan</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengambil salah satu bagian, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — mengambil salah satu bagian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konjungsi dan penyederhanaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengambil salah satu bagian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengambil salah satu bagian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konjungsi dan penyederhanaan yang memuat mengambil salah satu bagian: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada mengambil salah satu bagian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengambil salah satu bagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengambil salah satu bagian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konjungsi dan penyederhanaan. Ruang subbab sebelumnya ("Menambah konjungsi") dan subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah konjungsi" sebagai bekal masuk; tanpa bekal itu, mengambil salah satu bagian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian konjungsi dan penyederhanaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kalimat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam konjungsi dan penyederhanaan</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kalimat dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (contoh kalimat) diurai lebih dulu, sebab kekeliruan pada konjungsi dan penyederhanaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kalimat bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kalimat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konjungsi dan penyederhanaan diambil kasus yang memuat contoh kalimat, lalu contoh kalimat dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kalimat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kalimat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konjungsi dan penyederhanaan. Ruang subbab sebelumnya ("Mengambil salah satu bagian") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengambil salah satu bagian" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan konjungsi dan penyederhanaan dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alat perakit utama yang sebelumnya belum tersedia pada Bab 2–5 (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kalimat, kekeliruan khas pembaca adalah tertukar antara contoh kalimat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap A dan B di dalam satu baris terpisah otomatis bisa langsung memicu (A ∧ B) → C tanpa langkah Conj eksplisit.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Aturan Penyederhanaan (Simp) untuk mengekstrak bagian konjungsi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah cara memecah premis berbentuk p ∧ q menjadi p saja atau q saja agar komponennya bisa dipakai aturan lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian konjungsi dan penyederhanaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengekstrak sisi kiri maupun sisi kanan dari konjungsi majemuk dengan aman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam konjungsi dan penyederhanaan</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Sifat simetris Simp (pada logika klasik modern); kewajiban perangkai utama wajib ∧; perbedaan dari pemecahan ilegal disjungsi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konjungsi dan penyederhanaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skema Simp: (p ∧ q) ⊢ p dan (p ∧ q) ⊢ q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pastikan baris yang dipecah memiliki perangkai utama ∧. 2. Pilih cabang kiri atau kanan yang dibutuhkan langkah berikutnya. 3. Salin cabang terpilih utuh beserta tanda kurungnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konjungsi dan penyederhanaan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. (A → B) ∧ ¬C; 2. A → B (Simp 1); 3. ¬C (Simp 1). Latihan: Ekstrak komponen relevan dari empat premis konjungsi bertingkat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konjungsi dan penyederhanaan. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Catatan konvensi: beberapa buku lama (seperti edisi awal Copi) hanya mengizinkan Simp sisi kiri sebelum komutasi; buku ini mengikuti konvensi modern Rosen &amp; Hurley kedua sisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan konjungsi dan penyederhanaan dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi kunci pembuka premis yang terkunci di dalam konjungsi (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan Simp pada rumus disjungsi (p ∨ q ⊢ p) atau pada subrumus di dalam implikasi ((p ∧ q) → r ⊢ p).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>C. Menganalisis argumen verbal berkonjungsi dalam laporan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca mengekstrak bagian fakta penting dari kalimat majemuk bertanda 'dan', 'serta', 'tetapi', dan 'sementara'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian konjungsi dan penyederhanaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan alasan tiap baris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerjemahkan kalimat laporan padat menjadi konjungsi lalu menyederhanakannya untuk menguji kesimpulan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam konjungsi dan penyederhanaan</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemetaan kata 'tetapi/meskipun/namun' ke ∧; pemecahan klaim ganda dalam satu kalimat panjang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan alasan tiap baris, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan alasan tiap baris — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konjungsi dan penyederhanaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Baik 'A dan B' maupun 'A tetapi B' keduanya dimodelkan sebagai A ∧ B sehingga mengizinkan Simp.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan alasan tiap baris.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan alasan tiap baris, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pecah kalimat majemuk menjadi proposisi atom A dan B. 2. Tulis sebagai A ∧ B. 3. Terapkan Simp untuk memperoleh fakta yang relevan bagi aturan MP, MT, atau DS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konjungsi dan penyederhanaan yang memuat menuliskan alasan tiap baris: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada menuliskan alasan tiap baris baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan alasan tiap baris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan alasan tiap baris, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 'Stok cukup tetapi kurir terlambat. Jika stok cukup maka pesanan dikemas.' → (S ∧ T), (S → K) ⊢ K (Simp 1, MP 2,3). Latihan: Analisis tiga pernyataan laporan proyek berisi 'meskipun' dan 'serta'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konjungsi dan penyederhanaan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas nuansa pragmatis pertentangan emosi di balik kata 'tetapi'.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal konjungsi dan penyederhanaan untuk dipakai pada bab berikutnya, "Aturan penambahan disjungsi". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kemampuan bahasa alami ke penggunaan Simp (Epp, 2020; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kata 'tetapi' tidak bisa disederhanakan karena terasa seperti negasi.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Mendeteksi kesalahan penggunaan Conj dan Simp</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyoroti tiga kesalahan klasik: menyederhanakan disjungsi, menyederhanakan anteseden implikasi, dan menggabungkan variabel asing.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangkap dan menolak langkah Simp atau Conj ilegal di dalam sebuah draf pembuktian.</p>
+  <h4>Poin bahasan</h4>
+  <p>Audit perangkai utama ∧; uji baris tandingan untuk p ∨ q ⊢ p; verifikasi kedua baris sumber Conj memang sudah diturunkan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simp HANYA berlaku bila perangkai utama adalah ∧; p ∨ q ⊬ p (gagal saat p = S, q = B).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek label Simp: pastikan simbol utama baris rujukan adalah ∧. 2. Cek label Conj: pastikan kedua baris rujukan ada dan tidak memakai huruf di luar premis. 3. Tolak jika melanggar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 1. (P ∧ Q) → R menyimpulkan 2. P → R (Simp 1) SALAH secara fatal karena perangkai utama baris 1 adalah →. Latihan: Audit empat baris pembuktian yang menyelipkan Simp/Conj ilegal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aturan pelemahan kondisional di luar daftar delapan aturan baku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa menghadapi pemeriksaan deret bukti ketat pada Bab 12 dan Bab 16 (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan bagian dalam tanda kurung anteseden seakan berdiri sendiri.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pembuktian multi-aturan: MP, MT, HS, DS, Conj, dan Simp</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab menguji sintesis keenam aturan dasar yang telah dipelajari dalam satu pembuktian 7–8 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah premis konjungsi, menjalankan rantai MP/MT/DS, lalu merakit kembali hasil dengan Conj.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pola sandwich bukti: Simp di awal → deduksi inti (MP/MT/HS/DS) di tengah → Conj di akhir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap langkah wajib menyertakan nomor baris, rumus hasil, nama aturan, dan daftar nomor baris rujukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan Simp untuk membongkar seluruh premis konjungsi di awal. 2. Jalankan MP/MT/HS/DS hingga komponen target terkumpul. 3. Rakit komponen target dengan Conj.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. (P ∧ Q) ∧ (P → R); 2. R → S; Target: S ∧ Q. Bukti: 3. P ∧ Q (Simp 1); 4. P → R (Simp 1); 5. P (Simp 3); 6. Q (Simp 3); 7. R (MP 4, 5); 8. S (MP 2, 7); 9. S ∧ Q (Conj 8, 6). Latihan: Kerjakan dua pembuktian 7–9 baris dengan pola Simp–Inti–Conj yang terverifikasi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memakai aturan Penambahan Disjungsi (Bab 7), Dilema Konstruktif (Bab 8), atau Resolusi (Bab 9).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dan mengantar pembaca pada aturan Penambahan Disjungsi (Add) yang unik di Bab 7 (Rosen, 2019; Klenk, 2008).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa melakukan Simp berulang pada konjungsi bersarang (P ∧ Q) ∧ R untuk memperoleh Q.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Aturan penambahan disjungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui dari p menyimpulkan p atau q; Contoh kalimat; Memeriksa hasil; Kegunaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan penambahan disjungsi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Aturan Penambahan Disjungsi (Addition)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah aturan Penambahan Disjungsi (Add) yang sekilas tampak mengherankan karena mengizinkan kita menyambungkan sembarang proposisi baru melalui perangkai ∨.</p>
   <details>
-  <summary><h3>A. Dari p menyimpulkan p atau q</h3></summary>
-
+  <summary><h3>A. Mengapa p ⊢ p ∨ q sah secara deduktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan alasan semantis dan tabel kebenaran di balik sahnya penambahan disjungsi inklusif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dari p menyimpulkan p atau q secara tepat dalam rangkaian aturan penambahan disjungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dari p menyimpulkan p atau q tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membuktikan secara semantis bahwa setiap kali p bernilai benar, p ∨ q pasti benar apa pun nilai q.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dari p menyimpulkan p atau q dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Disjungsi inklusif (∨) cukup membutuhkan satu disjung benar; pelestarian kebenaran Add; kontras dengan disjungsi eksklusif (⊕).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dari p menyimpulkan p atau q sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — dari p menyimpulkan p atau q — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan penambahan disjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skema Add: p ⊢ p ∨ q (atau p ⊢ q ∨ p). Tautologi pendukung: p → (p ∨ q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dari p menyimpulkan p atau q diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dari p menyimpulkan p atau q pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Verifikasi bahwa rumus sumber p sudah terbukti pada baris i. 2. Pilih disjung q yang dibutuhkan target atau aturan berikutnya. 3. Tulis p ∨ q dengan alasan Add i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dari p menyimpulkan p atau q dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada dari p menyimpulkan p atau q, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dari p menyimpulkan p atau q yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dari p menyimpulkan p atau q dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dari 1. H ('Hari ini hujan') sah menyimpulkan 2. H ∨ P ('Hari ini hujan atau pasar tutup') karena nilai benar H menjamin seluruh disjungsi benar. Latihan: Tunjukkan dengan tabel 4 baris bahwa p → (p ∨ q) adalah tautologi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan penambahan disjungsi. Ruang subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk disjungsi eksklusif (XOR): p ⊬ p ⊕ q saat p = B dan q = B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dari p menyimpulkan p atau q meletakkan bekal bagi seluruh rangkaian aturan penambahan disjungsi. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dari p menyimpulkan p atau q sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian aturan penambahan disjungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kalimat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kalimat dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — contoh kalimat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan penambahan disjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kalimat bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kalimat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan penambahan disjungsi diambil kasus yang memuat contoh kalimat, lalu contoh kalimat dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kalimat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kalimat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan penambahan disjungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dari p menyimpulkan p atau q") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dari p menyimpulkan p atau q" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan penambahan disjungsi dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aturan penambahan disjungsi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan penambahan disjungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan penambahan disjungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan penambahan disjungsi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan penambahan disjungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Kegunaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kegunaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kegunaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kegunaan secara tepat dalam rangkaian aturan penambahan disjungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kegunaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kegunaan dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kegunaan sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (kegunaan) diurai lebih dulu, sebab kekeliruan pada aturan penambahan disjungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kegunaan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kegunaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kegunaan dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada kegunaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kegunaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kegunaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan penambahan disjungsi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, kegunaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kegunaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian aturan penambahan disjungsi. Pada akhir subbab, pembaca sanggup membedakan latihan memilih aturan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan penambahan disjungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memilih aturan dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (latihan memilih aturan) diurai lebih dulu, sebab kekeliruan pada aturan penambahan disjungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memilih aturan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memilih aturan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan penambahan disjungsi diambil kasus yang memuat latihan memilih aturan, lalu latihan memilih aturan dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memilih aturan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memilih aturan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan penambahan disjungsi. Ruang subbab sebelumnya ("Kegunaan") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kegunaan" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan penambahan disjungsi dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi aturan penambahan pertama yang memperkenalkan variabel baru ke dalam bukti (Rosen, 2019; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan memilih aturan, kekeliruan khas pembaca adalah tertukar antara latihan memilih aturan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira Add menghasilkan informasi faktual baru tentang q, padahal Add justru melemahkan kekuatan klaim.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
+  <summary><h3>B. Peran Add sebagai jembatan menuju MP dan DS</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperlihatkan nilai strategis Add untuk membentuk anteseden berbentuk disjungsi yang dibutuhkan premis implikasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian aturan penambahan disjungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sah tidaknya langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengenali kapan sebuah target atau premis (A ∨ B) → C menuntut penggunaan Add.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam aturan penambahan disjungsi</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Strategi kerja mundur (working backward) mencari disjungsi; pemasangan Add bersama MP, MT, dan DS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sah tidaknya langkah dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — memeriksa sah tidaknya langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan penambahan disjungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pola jembatan Add–MP: dari p dan (p ∨ q) → r, turunkan p ∨ q (Add), lalu simpulkan r (MP).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sah tidaknya langkah bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sah tidaknya langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Periksa apakah ada implikasi beranteseden disjungsi (p ∨ q) → r. 2. Cek apakah salah satu cabangnya (p atau q) sudah terbukti. 3. Bentuk p ∨ q lewat Add lalu jalankan MP.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan penambahan disjungsi diambil kasus yang memuat memeriksa sah tidaknya langkah, lalu memeriksa sah tidaknya langkah dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sah tidaknya langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sah tidaknya langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. A; 2. (A ∨ B) → C; 3. A ∨ B (Add 1); 4. C (MP 2, 3). Tanpa Add, premis 2 tidak dapat dipicu. Latihan: Selesaikan tiga bukti 4–5 baris yang membutuhkan Add untuk membuka premis implikasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan penambahan disjungsi. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum menggabungkan Add dengan Dilema Konstruktif yang dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aturan penambahan disjungsi untuk dipakai pada bab berikutnya, "Dilema konstruktif". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan penambahan disjungsi dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan aturan Add dengan keterampilan strategi pemilihan aturan di Bab 14 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sah tidaknya langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa sah tidaknya langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Berhenti di tengah bukti karena menganggap huruf B pada (A ∨ B) → C wajib dibuktikan secara terpisah.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Add untuk membentuk target kesimpulan disjungtif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menyusun kesimpulan akhir berbentuk p ∨ q bahkan ketika q tidak pernah muncul di premis mana pun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memotong jalur bukti menjadi cukup membuktikan satu sisi target lalu menutupnya dengan Add.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penerapan Add pada baris terakhir bukti; urutan kiri/kanan disjung; pembatasan hanya menambah proposisi yang relevan dengan target.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika target akhir adalah X ∨ Y, cukup buktikan X lalu terapkan Add untuk memperoleh X ∨ Y (atau buktikan Y lalu terapkan Add).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Amati bentuk target akhir. 2. Jika target berbentuk disjungsi X ∨ Y, periksa cabang mana yang lebih mudah diturunkan dari premis. 3. Setelah memperoleh satu cabang, tulis X ∨ Y dengan Add.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P → Q; 2. P; Target: Q ∨ R. Bukti: 3. Q (MP 1, 2); 4. Q ∨ R (Add 3). Latihan: Buktikan dua argumen ber-target disjungsi dengan variabel baru yang tidak tercantum di premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum De Morgan untuk membongkar negasi disjungsi (aturan ekuivalensi di luar delapan aturan inferensi dasar).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkaya keluwesan pembuktian langsung sebelum memasuki sistem lengkap Bab 12 (Copi, Cohen, &amp; Rodych, 2019; Magnus et al., 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari cara menurunkan variabel R dari premis yang sama sekali tidak menyebut R.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kesalahan umum: menyalahartikan Add sebagai konjungsi atau XOR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyoroti miskonsepsi bahwa menambahkan proposisi dengan 'atau' sama berbahayanya dengan menambahkannya dengan 'dan'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan secara tegas Add (sah untuk ∨) dari langkah ilegal penambahan ∧ maupun ⊕.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan p ⊢ p ∨ q (valid) terhadap p ⊬ p ∧ q (tidak valid) dan p ⊬ p ⊕ q (tidak valid); uji baris tandingan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Baris tandingan untuk p ⊬ p ∧ q: p = B, q = S membuat premis B tetapi konjungsi S. Baris tandingan untuk p ⊬ p ⊕ q: p = B, q = B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa perangkai pada baris berlabel Add. 2. Pastikan perangkai utama adalah ∨ inklusif. 3. Pastikan salah satu disjung persis sama dengan baris rujukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Langkah '1. A; 2. A ∧ B (Add 1)' tidak sah karena kebenaran A tidak menjamin kebenaran B. Latihan: Evaluasi lima draf langkah Add dan tandai yang melanggar jenis perangkai atau tanda kurung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas logika modal atau relevansi non-klasik yang menolak prinsip pelemahan disjungsi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa menghadapi deteksi kesalahan bukti pada Bab 16 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memberi tanda kurung ketika menerapkan Add pada rumus majemuk, misalnya dari P → Q menulis P → Q ∨ R alih-alih (P → Q) ∨ R.</p>
+  </details>
+  <details>
+  <summary><h3>E. Integrasi Add dalam bukti ber-7 hingga 8 baris</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memadukan Add dengan MP, MT, HS, DS, Conj, dan Simp pada pembuktian menengah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan pembuktian lengkap yang memerlukan Add di tengah maupun di akhir deret.</p>
+  <h4>Poin bahasan</h4>
+  <p>Identifikasi dua fungsi Add (pembuka premis dan penutup target); pelacakan baris rujukan yang rapi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap langkah Add wajib menuliskan satu nomor baris rujukan dan rumus baru dalam tanda kurung pelindung bila berisi perangkai lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ekstrak fakta tunggal dengan Simp. 2. Gunakan Add untuk memicu premis implikasi berdisjungsi. 3. Lanjutkan MP/MT/DS/Conj hingga target tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P ∧ Q; 2. (P ∨ R) → S; Target: S ∧ (Q ∨ T). Bukti: 3. P (Simp 1); 4. Q (Simp 1); 5. P ∨ R (Add 3); 6. S (MP 2, 5); 7. Q ∨ T (Add 4); 8. S ∧ (Q ∨ T) (Conj 6, 7). Latihan: Selesaikan dua pembuktian 7–8 baris berpola serupa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memakai Dilema Konstruktif (Bab 8) maupun Resolusi (Bab 9).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan membuka jalan menuju percabangan implikasi pada Bab 8 (Hurley &amp; Watson, 2018; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan cabang Q dari baris 1 sehingga gagal membentuk konjungsi target di baris akhir.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Dilema konstruktif</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui dua implikasi dan dua pilihan; Contoh kalimat; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dilema konstruktif sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Dilema Konstruktif (Constructive Dilemma)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan Dilema Konstruktif (CD), yaitu aturan inferensi bercabang yang menggabungkan dua implikasi dengan satu disjungsi atas kedua antesedennya.</p>
   <details>
-  <summary><h3>A. Dua implikasi dan dua pilihan</h3></summary>
-
+  <summary><h3>A. Struktur dan tautologi pendukung Dilema Konstruktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mekanisme CD sebagai versi ganda dari Modus Ponens yang bekerja atas dua kemungkinan paralel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua implikasi dan dua pilihan secara tepat dalam rangkaian dilema konstruktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua implikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menuliskan bentuk baku CD dan memverifikasi validitasnya melalui tautologi maupun analisis kasus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua implikasi dalam dilema konstruktif</li>
-    <li>Pokok dua pilihan pada subbab ini</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Premis konjungsi dua implikasi (p → q) ∧ (r → s) dan premis disjungsi anteseden p ∨ r; kesimpulan disjungsi konsekuen q ∨ s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua implikasi dan dua pilihan, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Istilah penyusunnya — dua implikasi; dua pilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilema konstruktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skema CD: (p → q) ∧ (r → s), p ∨ r ⊢ q ∨ s. Varian dua premis terpisah: p → q, r → s, p ∨ r ⊢ q ∨ s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua implikasi dan dua pilihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua implikasi dan dua pilihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Identifikasi dua implikasi p → q dan r → s. 2. Pastikan disjungsi p ∨ r memuat kedua anteseden. 3. Simpulkan disjungsi kedua konsekuen q ∨ s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilema konstruktif yang memuat dua implikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada dua implikasi dan dua pilihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua implikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua implikasi dan dua pilihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. (A → B) ∧ (C → D); 2. A ∨ C; 3. B ∨ D (CD 1, 2). Jika A benar maka B benar; jika C benar maka D benar; karena salah satunya benar, B ∨ D pasti benar. Latihan: Tulis skema CD untuk tiga pasang implikasi dengan rumus negasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini dilema konstruktif dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kalimat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas Dilema Destruktif (DD) sebagai aturan wajib terpisah, karena dapat diturunkan dari MT dan CD.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua implikasi dan dua pilihan meletakkan bekal bagi seluruh rangkaian dilema konstruktif. Ke depan, hasilnya diteruskan ke "Contoh kalimat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kalimat secara tepat dalam rangkaian dilema konstruktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kalimat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kalimat dalam dilema konstruktif</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kalimat, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh kalimat) diurai lebih dulu, sebab kekeliruan pada dilema konstruktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kalimat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kalimat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilema konstruktif yang memuat contoh kalimat: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada contoh kalimat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kalimat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kalimat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dilema konstruktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua implikasi dan dua pilihan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua implikasi dan dua pilihan" sebagai bekal masuk; tanpa bekal itu, contoh kalimat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dilema konstruktif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dilema konstruktif</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilema konstruktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilema konstruktif. Ruang subbab sebelumnya ("Contoh kalimat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kalimat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dilema konstruktif. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilema konstruktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dilema konstruktif</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada dilema konstruktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dilema konstruktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan pola MP (Bab 2) dan disjungsi (Bab 5) menjadi penalaran kasus ganda (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dilema konstruktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menempatkan konsekuen pada premis disjungsi lalu menyimpulkan disjungsi anteseden (kesalahan afirmasi konsekuen ganda).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
+  <summary><h3>B. Varian CD sederhana (dua implikasi berkonsekuen sama)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus khusus ketika kedua cabang implikasi mengarah pada satu kesimpulan yang sama (p → q dan r → q).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian dilema konstruktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sah tidaknya langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengenali pola 'bagaimanapun pilihannya, hasilnya tetap q' yang sering muncul dalam debat dan kebijakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam dilema konstruktif</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dari (p → q) ∧ (r → q) dan p ∨ r diperoleh q ∨ q yang ekuivalen dengan q (atau langsung dipakai pada kasus nyata).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sah tidaknya langkah dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa sah tidaknya langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilema konstruktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pola sederhana: p → q, r → q, p ∨ r ⊢ q ∨ q (idempoten setara q). Dalam standar Copi/Hurley, tulis q ∨ q pada aturan CD murni sebelum reduksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sah tidaknya langkah bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sah tidaknya langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Periksa apakah kedua implikasi memiliki konsekuen identik q. 2. Terapkan CD untuk memperoleh q ∨ q. 3. Reduksi menjadi q bila sistem mengizinkan aturan idempoten (atau tandai konvensi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dilema konstruktif diambil kasus yang memuat memeriksa sah tidaknya langkah, lalu memeriksa sah tidaknya langkah dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sah tidaknya langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sah tidaknya langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 1. (H → T) ∧ (M → T); 2. H ∨ M; 3. T ∨ T (CD 1, 2). Secara makna, T pasti terjadi baik saat H maupun saat M benar. Latihan: Formulasikan dua dilema sehari-hari yang selalu bermuara pada satu konsekuensi sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilema konstruktif. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memperluas pembahasan ke aturan ekuivalensi Tautologi (Taut: p ∨ p ⇔ p) secara mendalam karena fokus buku ini adalah aturan inferensi satu arah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dilema konstruktif untuk dipakai pada bab berikutnya, "Aturan resolusi". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan dilema konstruktif dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperlihatkan kaitan CD dengan bukti berdasarkan kasus (proof by cases) pada diskret (Rosen, 2019; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sah tidaknya langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa sah tidaknya langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung melompat dari p → q, r → q, p ∨ r ke q dalam sistem ketat yang mewajibkan langkah CD tertulis q ∨ q.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Menganalisis dilema retoris dalam diskusi dan kebijakan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca membedah argumen bercabang di pidato, rapat, atau artikel opini menggunakan CD.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan argumen 'jika A maka B, jika C maka D, padahal A atau C' menjadi kerangka CD yang teruji.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pembedaan antara validitas struktur CD dan kebenaran premis disjungtif (apakah opsi ketiga disembunyikan / false dilemma).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dilema semu (false dilemma) terjadi secara informal ketika premis p ∨ r ternyata salah karena masih ada alternatif ketiga t.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ekstrak kedua pernyataan kondisional. 2. Ekstrak pernyataan pilihan disjungtif. 3. Uji apakah struktur cocok CD (validitas), lalu periksa secara kritis apakah premis p ∨ r mencakup seluruh kenyataan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika naikkan harga, pembeli turun; jika tahan harga, margin tipis. Kita harus naikkan atau tahan harga. Jadi pembeli turun atau margin tipis.' Struktur valid secara CD, tetapi premis disjungtif dapat diuji terhadap opsi ketiga (efisiensi biaya). Latihan: Bedah dua kutipan dilema kebijakan publik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas taksonomi lengkap sesat pikir informal di luar dilema semu yang berkaitan langsung dengan premis CD.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan penalaran formal ke evaluasi argumen nyata pada Bab 15 dan Bab 18 (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak struktur logis CD hanya karena tidak menyukai pilihan di dalam premis disjungtifnya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyiapkan premis CD dengan Konjungsi (Conj)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan cara merakit dua baris implikasi terpisah menggunakan Conj agar cocok dengan format baku CD satu-baris konjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah dua implikasi terpisah (baris i dan baris j) menjadi konjungsi sebelum memanggil CD.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan konvensi Hurley (CD memakai 2 premis: (p → q) ∧ (r → s) dan p ∨ r) dibanding Rosen/Epp (CD sering ditulis 3 premis terpisah).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola perakitan: 1. p → q; 2. r → s; 3. p ∨ r; 4. (p → q) ∧ (r → s) (Conj 1, 2); 5. q ∨ s (CD 4, 3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari dua implikasi yang dibutuhkan. 2. Gabungkan keduanya dengan Conj bila format guru mensyaratkan satu premis konjungsi. 3. Panggil CD dengan rujukan baris konjungsi dan baris disjungsi anteseden.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P → Q; 2. R → S; 3. P ∨ R; 4. (P → Q) ∧ (R → S) (Conj 1, 2); 5. Q ∨ S (CD 4, 3). Latihan: Tulis ulang tiga bukti CD gaya 3-premis menjadi gaya ketat 2-premis dengan langkah Conj.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memaksakan satu notasi penulis tunggal; buku ini secara transparan mencatat konvensi 2-premis Hurley/Copi dan menyebut padanan 3-premis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aturan Conj (Bab 6) dengan ketertiban penulisan bukti formal (Bab 12) (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membungkus kedua implikasi dengan tanda kurung saat menggabungkannya: P → Q ∧ R → S tidak sah dan ambigu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Integrasi CD dengan DS, MT, dan Add</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memadukan Dilema Konstruktif dengan aturan lain untuk menuntaskan bukti 6–8 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengeksekusi CD lalu memanfaatkan hasil q ∨ s sebagai bahan bakar Silogisme Disjungtif (DS).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pola CD diikuti DS (CD menghasilkan q ∨ s, negasi ¬q memicu s); pola Add membentuk premis p ∨ r bagi CD.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kombinasi khas: CD (menghasilkan q ∨ s) + ¬q (dari MT atau premis) ⊢ s (DS).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk konjungsi implikasi bila belum tersedia. 2. Terapkan CD untuk mendapatkan disjungsi konsekuen q ∨ s. 3. Hilangkan salah satu cabang memakai DS jika negasinya tersedia.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. (P → Q) ∧ (R → S); 2. P ∨ R; 3. ¬Q; 4. S → T; Target: T. Bukti: 5. Q ∨ S (CD 1, 2); 6. S (DS 5, 3); 7. T (MP 4, 6). Latihan: Selesaikan dua pembuktian integratif 7–8 baris yang memakai CD dan DS.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memakai Aturan Resolusi yang akan dibahas di Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dan mengantar pembaca pada aturan penting ilmu komputer, Resolusi, di Bab 9 (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil CD (Q ∨ S) tidak bisa dipecah lebih lanjut meskipun ¬Q atau ¬S sudah terbukti.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Aturan resolusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui dua klausa bertentangan; Menghasilkan klausa baru; Contoh sederhana; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan resolusi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Aturan Resolusi (Resolution)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas Aturan Resolusi, fondasi penalaran otomatis dan pembuktian teorema pada ilmu komputer yang menyederhanakan dua klausa disjungtif dengan literal yang saling bertentangan.</p>
   <details>
-  <summary><h3>A. Dua klausa bertentangan</h3></summary>
-
+  <summary><h3>A. Bentuk baku Resolusi dan cara kerjanya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah bagaimana dua disjungsi yang memuat literal p dan ¬p saling meniadakan sehingga menyisakan gabungan literal sisanya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua klausa bertentangan secara tepat dalam rangkaian aturan resolusi. Pada akhir subbab, pembaca sanggup membedakan dua klausa bertentangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan resolusi.</p>
-
+  <p>Pembaca mampu mengidentifikasi pasangan literal komplementer (p dan ¬p) dan menulis resolven q ∨ r secara tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua klausa bertentangan dalam aturan resolusi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Definisi literal (variabel atau negasinya), klausa disjungtif, literal komplementer, dan resolven; tautologi pendukung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua klausa bertentangan, dibaca persis dalam pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — dua klausa bertentangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan resolusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skema Resolusi: p ∨ q, ¬p ∨ r ⊢ q ∨ r. Tautologi pendukung: ((p ∨ q) ∧ (¬p ∨ r)) → (q ∨ r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua klausa bertentangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua klausa bertentangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pastikan kedua premis berbentuk disjungsi. 2. Temukan tepat satu pasang literal yang saling meniadakan (p dan ¬p). 3. Hapus pasangan tersebut dan gabungkan seluruh literal sisanya dengan ∨.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan resolusi yang memuat dua klausa bertentangan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada dua klausa bertentangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua klausa bertentangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua klausa bertentangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. A ∨ B; 2. ¬A ∨ C; 3. B ∨ C (Res 1, 2). Jika A benar maka C benar; jika A salah maka B benar; jadi B ∨ C pasti benar. Latihan: Tentukan resolven dari empat pasang klausa disjungtif sederhana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aturan resolusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghasilkan klausa baru") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma DPLL penuh atau resolusi predikat (unifikasi Skolem).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua klausa bertentangan meletakkan bekal bagi seluruh rangkaian aturan resolusi. Ke depan, hasilnya diteruskan ke "Menghasilkan klausa baru", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghasilkan klausa baru</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghasilkan klausa baru secara tepat dalam rangkaian aturan resolusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghasilkan klausa baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghasilkan klausa baru dalam aturan resolusi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghasilkan klausa baru dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (menghasilkan klausa baru) diurai lebih dulu, sebab kekeliruan pada aturan resolusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghasilkan klausa baru bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghasilkan klausa baru dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan resolusi diambil kasus yang memuat menghasilkan klausa baru, lalu menghasilkan klausa baru dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghasilkan klausa baru dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghasilkan klausa baru harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan resolusi. Ruang subbab sebelumnya ("Dua klausa bertentangan") dan subbab berikutnya ("Contoh sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua klausa bertentangan" sebagai bekal masuk; tanpa bekal itu, menghasilkan klausa baru kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan resolusi dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sederhana secara tepat dalam rangkaian aturan resolusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sederhana dalam aturan resolusi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sederhana sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan resolusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sederhana diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sederhana dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada contoh sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan resolusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghasilkan klausa baru") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghasilkan klausa baru" sebagai bekal masuk; tanpa bekal itu, contoh sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sederhana sebagai bahan mentahnya.</p>
-
+  <p>Memperkenalkan aturan utama ilmu komputer dari sistem Rosen setelah aturan klasik Hurley (Rosen, 2019; Magnus et al., 2025).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aturan resolusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghapus dua pasang literal komplementer sekaligus dalam satu langkah (misal A ∨ B dan ¬A ∨ ¬B menghasilkan kontradiksi palsu alih-alih tautologi B ∨ ¬B atau A ∨ ¬A).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Resolusi sebagai generalisasi DS dan HS</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan keanggunan Resolusi karena dapat menyatukan Silogisme Disjungtif dan Silogisme Hipotetis dalam satu pola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aturan resolusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan bahwa DS dan HS adalah kasus khusus dari aturan Resolusi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam aturan resolusi</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hubungan DS: (p ∨ q) dan ¬p (dilihat sebagai ¬p ∨ ⊥) menghasilkan q; hubungan HS: (¬p ∨ q) dan (¬q ∨ r) menghasilkan (¬p ∨ r).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan resolusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena implikasi x → y setara dengan ¬x ∨ y, maka (p → q) ∧ (q → r) menjadi (¬p ∨ q) ∧ (¬q ∨ r) ⊢ ¬p ∨ r ≡ p → r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ubah implikasi ke bentuk disjungsi ¬x ∨ y. 2. Terapkan Resolusi pada literal komplementer q dan ¬q. 3. Kembalikan hasil ¬p ∨ r menjadi p → r bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan resolusi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. ¬P ∨ Q (ekuivalen P → Q); 2. ¬Q ∨ R (ekuivalen Q → R); 3. ¬P ∨ R (Res 1, 2), ekuivalen P → R. Latihan: Tulis ulang satu argumen HS dan satu argumen DS ke bentuk Resolusi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan resolusi. Ruang subbab sebelumnya ("Contoh sederhana") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mewajibkan hafalan aturan ekuivalensi penuh di luar konversi implikasi x → y ≡ ¬x ∨ y.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 4 (HS) dan Bab 5 (DS) ke kerangka penyederhanaan komputasional Bab 9 (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Resolusi dan Silogisme Disjungtif menghasilkan nilai kesimpulan berbeda pada pasangan klausa yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>C. Bahaya menghapus dua pasang literal sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyoroti jebakan paling fatal dalam Resolusi: menyingkirkan p/¬p DAN q/¬q dalam satu langkah tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian aturan resolusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan alasan tiap baris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mendeteksi dan menghindari resolusi ganda ilegal yang dapat melahirkan kontradiksi palsu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam aturan resolusi</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Analisis kasus (A ∨ B) dan (¬A ∨ ¬B): resolusi pada A menghasilkan B ∨ ¬B (tautologi); resolusi pada B menghasilkan A ∨ ¬A (tautologi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan alasan tiap baris sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menuliskan alasan tiap baris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan resolusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Aturan ketat: tepat SATU pasang literal komplementer dihapus per langkah Resolusi; klausa B ∨ ¬B bernilai selalu benar, bukan klausa kosong (□).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan alasan tiap baris diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan alasan tiap baris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek berapa pasang literal komplementer yang ada di antara dua klausa. 2. Jika ada lebih dari satu pasang, pilih hanya satu pasang untuk diresolusi. 3. Sisa literal lainnya tetap wajib ditulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan alasan tiap baris dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada menuliskan alasan tiap baris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan alasan tiap baris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan alasan tiap baris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dari 1. P ∨ Q dan 2. ¬P ∨ ¬Q, hasil benar hanyalah Q ∨ ¬Q (atau P ∨ ¬P), BUKAN klausa kosong (kontradiksi). Uji saat P = B, Q = S: kedua premis benar! Latihan: Uji dua pasangan klausa jebakan yang memiliki dua literal komplementer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan resolusi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik penghapusan klausa tautologis dalam optimasi solver SAT industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aturan resolusi untuk dipakai pada bab berikutnya, "Kesalahan mengafirmasi konsekuen". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan alasan tiap baris sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat ketelitian teknis sebelum membahas kesalahan umum pembuktian pada Bab 16 (Rosen, 2019; Klenk, 2008).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus P/¬P dan Q/¬Q serentak sehingga keliru mengklaim dua premis yang konsisten ternyata saling bertentangan.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Aplikasi Resolusi pada pemeriksaan konsistensi aturan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperagakan cara Resolusi mendeteksi konflik logis di antara sekumpulan syarat sistem atau aturan bisnis berbentuk klausa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rantai Resolusi untuk membuktikan bahwa seperangkat aturan tidak saling bertentangan atau justru memicu klausa kosong.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konsep klausa unit (satu literal); penurunan klausa kosong (□) dari p dan ¬p; pemodelan aturan sederhana sebagai klausa disjungtif.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika sekelompok premis dapat diresolusi hingga menurunkan dua literal berlawanan x dan ¬x, maka himpunan premis tersebut tidak konsisten (kontradiktif).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis setiap aturan ke bentuk klausa disjungtif. 2. Cari resolusi yang melibatkan klausa unit terlebih dahulu. 3. Lanjutkan hingga mencapai target atau menemukan x dan ¬x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan 1. ¬A ∨ B (Jika admin, boleh hapus); 2. ¬B (Tidak boleh hapus); 3. A (Pengguna admin). Res(1,2) → ¬A. Bertemu baris 3 (A): konflik! Sistem aturan tidak konsisten untuk pengguna tersebut. Latihan: Audit konsistensi 4 klausa aturan izin akses sederhana.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas resolusi berbasis kode Prolog atau SAT solver modern.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teori logika proposisional dengan penalaran otomatis dan kasus organisasi Bab 18 (Rosen, 2019; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan klausa unit sehingga terjebak menghasilkan klausa disjungtif panjang yang tidak menyempit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyelesaikan pembuktian pendek dengan Resolusi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab melatih penerapan Resolusi bersama aturan lain dalam pembuktian 5–7 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih kapan Resolusi lebih ringkas daripada kombinasi DS, HS, dan CD.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan panjang bukti menggunakan Resolusi dibanding rute konvensional; kombinasi Resolusi + Add/Conj.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resolusi valid langsung pada dua klausa disjungtif: p ∨ q, ¬p ∨ r ⊢ q ∨ r (serta urutan bebas di dalam disjungsi).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi dua premis disjungsi yang berbagi variabel dengan tanda negasi berlawanan. 2. Terapkan Resolusi untuk memendekkan rantai. 3. Lanjutkan dengan MP/MT/DS/Conj/Add.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P ∨ Q; 2. ¬P ∨ R; 3. ¬Q; 4. R → S; Target: S. Bukti: 5. Q ∨ R (Res 1, 2); 6. R (DS 5, 3); 7. S (MP 4, 6). Latihan: Bandingkan dua cara pembuktian (dengan Resolusi vs tanpa Resolusi) untuk soal 4 premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Setelah Bab 9, seluruh delapan/sembilan aturan inferensi inti selesai; Bab 10–11 beralih ke analisis kesalahan formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kelompok aturan valid (Bab 2–9) dan mengantar pembaca pada kesalahan formal (Bab 10–11) (Rosen, 2019; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Resolusi pada rumus konjungsi p ∧ q dan ¬p ∧ r padahal perangkai utamanya bukan disjungsi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Kesalahan mengafirmasi konsekuen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui contoh sesat; Memeriksa dengan tabel; Menyimpulkan; Cara menghindari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan mengafirmasi konsekuen sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Kesalahan Mengafirmasi Konsekuen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah sesat pikir formal paling sering terjadi dalam penalaran kondisional: Affirming the Consequent (p → q, q ⊬ p), beserta cara membuktikannya tidak valid.</p>
   <details>
-  <summary><h3>A. Contoh sesat</h3></summary>
-
+  <summary><h3>A. Pola formal dan bukti ketidakvalidan dengan baris tandingan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa membenarkan akibat q tidak pernah menjamin sebab p dalam implikasi satu arah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sesat secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sesat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali pola mengafirmasi konsekuen dan membuktikan ketidakvalidannya lewat satu baris penugasan nilai kebenaran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sesat dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Struktur salah p → q, q ⊢ p; perbandingan langsung dengan MP (sah) dan MT (sah); bukti baris tandingan tunggal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sesat dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh sesat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan mengafirmasi konsekuen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Baris tandingan baku: p = S, q = B. Hasil: p → q bernilai S → B = B, premis q bernilai B, tetapi kesimpulan p bernilai S.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sesat bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sesat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cocokkan argumen dengan skema p → q, q ⊢ p. 2. Tetapkan nilai S pada kesimpulan p dan B pada premis q. 3. Periksa bahwa p → q tetap bernilai B sehingga argumen terbukti tidak valid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan mengafirmasi konsekuen diambil kasus yang memuat contoh sesat, lalu contoh sesat dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sesat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sesat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'Jika lampu mati maka ruangan gelap. Ruangan gelap. Jadi lampu mati.' Tidak valid karena bisa saja lampu hidup tetapi gorden ditutup dan listrik lemah (atau lampu memang belum dinyalakan—bukan hanya mati listrik). Latihan: Susun baris tandingan untuk tiga argumen berbentuk p → q, q ⊢ p.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan mengafirmasi konsekuen. Ruang subbab berikutnya ("Memeriksa dengan tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penalaran abduktif/ilmiah secara filosofis sebagai metode hipotesis probabilistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sesat meletakkan bekal bagi seluruh rangkaian kesalahan mengafirmasi konsekuen. Ke depan, hasilnya diteruskan ke "Memeriksa dengan tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan mengafirmasi konsekuen dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa dengan tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan tabel secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dengan tabel dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan tabel sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (memeriksa dengan tabel) diurai lebih dulu, sebab kekeliruan pada kesalahan mengafirmasi konsekuen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan tabel diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan tabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan tabel dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada memeriksa dengan tabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan tabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan mengafirmasi konsekuen. Ruang subbab sebelumnya ("Contoh sesat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sesat" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan tabel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kesalahan mengafirmasi konsekuen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan mengafirmasi konsekuen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan mengafirmasi konsekuen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan tabel") dan subbab berikutnya ("Cara menghindari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan tabel" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara menghindari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan mengafirmasi konsekuen dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengontraskan langsung dengan Modus Ponens (Bab 2) dan menyiapkan kontras dengan Bab 11 (Epp, 2020; Hurley &amp; Watson, 2018).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai argumen valid semata-mata karena kesimpulannya kebetulan terdengar masuk akal atau benar secara faktual.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara menghindari</h3></summary>
-
+  <summary><h3>B. Mengapa implikasi satu arah tidak sama dengan bikondisional</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengungkap akar psikologis kesalahan mengafirmasi konsekuen, yakni kebiasaan manusia membaca 'jika' seolah 'jika dan hanya jika'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara menghindari secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara menghindari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan p → q (satu arah) dari p ↔ q (dua arah) dalam pernyataan sebab-akibat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara menghindari dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Syarat cukup (sufficient condition) vs syarat perlu (necessary condition); kapan pembalikan sah (hanya jika premis memang p ↔ q).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara menghindari dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — cara menghindari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan mengafirmasi konsekuen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada p → q: p cukup untuk q, q perlu untuk p. Argumen p ↔ q, q ⊢ p VALID karena p ↔ q mengandung q → p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara menghindari bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara menghindari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cek apakah premis menggunakan 'jika' (→) atau 'jika dan hanya jika' (↔). 2. Jika hanya →, jangan membalik arah panah. 3. Jika ada penyebab alternatif lain selain p, maka implikasi pasti satu arah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan mengafirmasi konsekuen diambil kasus yang memuat cara menghindari, lalu cara menghindari dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara menghindari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara menghindari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'Jika seseorang lulus ujian akhir dengan nilai A, ia lulus mata kuliah' (→), tidak berarti yang lulus mata kuliah pasti bernilai A. Bandingkan dengan definisi bilangan genap (↔). Latihan: Klasifikasikan empat aturan kampus sebagai satu arah atau bikondisional.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan mengafirmasi konsekuen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas manipulasi aljabar bikondisional penuh dari Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, cara menghindari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan mengafirmasi konsekuen dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memilih aturan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih aturan, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (latihan memilih aturan) diurai lebih dulu, sebab kekeliruan pada kesalahan mengafirmasi konsekuen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih aturan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih aturan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan mengafirmasi konsekuen yang memuat latihan memilih aturan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada latihan memilih aturan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih aturan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih aturan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan mengafirmasi konsekuen. Ruang subbab sebelumnya ("Cara menghindari") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara menghindari" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan konsep syarat cukup/perlu dengan kemampuan menilai argumen sehari-hari di Bab 15 (Copi, Cohen, &amp; Rodych, 2019; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memilih aturan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengasumsikan aturan yang disebut 'definisi kebijakan' otomatis berlaku dua arah padahal teksnya hanya menyebut 'jika... maka...'.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
+  <summary><h3>C. Mengenali mengafirmasi konsekuen di berita, iklan, dan laporan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih kepekaan pembaca menangkap penyamaran kesalahan mengafirmasi konsekuen dalam bahasa alami sehari-hari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian kesalahan mengafirmasi konsekuen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sah tidaknya langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengekstrak pola tersembunyi p → q, q ⊬ p dari klaim medis ringan, pemasaran, atau laporan kerja.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam kesalahan mengafirmasi konsekuen</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penyebab alternatif (alternative causes); penanda kalimat seperti 'terbukti', 'pasti karena', dan 'satu-satunya alasan'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sah tidaknya langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa sah tidaknya langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan mengafirmasi konsekuen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kalimat penyamar: 'Kalau produk asli, kemasannya rapi. Kemasan ini rapi, jadi pasti asli.' → A → R, R ⊬ A.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sah tidaknya langkah diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sah tidaknya langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis kalimat 'jika p maka q' dari klaim umum. 2. Identifikasi fakta pengamatan q. 3. Uji apakah penulis menyimpulkan p tanpa menutup kemungkinan penyebab alternatif lain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sah tidaknya langkah dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa sah tidaknya langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sah tidaknya langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sah tidaknya langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Jika server diretas, trafik melonjak. Trafik pagi ini melonjak. Jadi server pasti diretas.' Salah karena lonjakan trafik bisa dipicu promosi viral. Latihan: Temukan dan beri label penyebab alternatif pada tiga klaim berita/iklan fiktif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan mengafirmasi konsekuen. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis kausal statistik (korelasi vs kausalitas) di luar struktur logika proposisional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan mengafirmasi konsekuen untuk dipakai pada bab berikutnya, "Kesalahan menegasi anteseden". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sah tidaknya langkah sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembaca menghadapi audit argumen kompleks di Bab 15 dan Bab 18 (Hurley &amp; Watson, 2018; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sah tidaknya langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan mengafirmasi konsekuen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Terjebak berdebat tentang kebenaran fakta premis q, padahal kelemahan utama terletak pada struktur inferensinya.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menyamarkan mengafirmasi konsekuen dengan negasi dan 'hanya jika'</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguji ketelitian saat anteseden atau konsekuen mengandung negasi atau frasa 'hanya jika'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali pola ¬p → ¬q, ¬q ⊬ ¬p maupun variasi urutan premis terbalik sebagai kesalahan yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan 'q dulu baru p → q'; identifikasi bentuk negasi ganda atau negatif pada konsekuen.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skema tersamar: (¬A → ¬B), ¬B ⊬ ¬A tetap merupakan Affirming the Consequent (baris tandingan: A = B, B = S).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Normalisasi frasa 'p hanya jika q' menjadi p → q. 2. Lingkari literal utuh konsekuennya. 3. Jika premis kedua persis sama dengan konsekuen lalu kesimpulan mengklaim anteseden, tandai tidak valid.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Proyek disetujui hanya jika anggaran lolos. Anggaran lolos. Jadi proyek disetujui.' Normalisasi: S → L, L ⊢ S (salah! Lolos anggaran adalah syarat perlu, bukan syarat cukup). Latihan: Audit tiga argumen berisi 'hanya jika' dan negasi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas ulang aturan penerjemahan predikat Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat kewaspadaan pembaca terhadap jebakan 'hanya jika' dari Bab 2 dan Bab 3 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tanda negasi di depan konsekuen otomatis membuat argumen menjadi Modus Tollens.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan pembedaan cepat: MP, MT, atau Mengafirmasi Konsekuen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab melatih kecepatan dan akurasi dalam membedakan tiga pola implikasi yang paling sering tertukar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengklasifikasikan enam argumen campuran dalam hitungan detik beserta alasan semantisnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tabel perbandingan 3 pola (MP, MT, AC); protokol 2 pertanyaan cepat (apakah premis kedua menegaskan/menyangkal anteseden/konsekuen?).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MP: p → q, p ⊢ q (valid). MT: p → q, ¬q ⊢ ¬p (valid). AC: p → q, q ⊬ p (tidak valid).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan apakah premis kedua bicara tentang anteseden (A) atau konsekuen (K). 2. Tentukan apakah premis kedua mengafirmasi (+) atau menegasikan (−). 3. Pasangkan: A+ = MP (valid), K− = MT (valid), K+ = AC (salah).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika hujan, jalan basah. Jalan basah → hujan' (K+ = AC, salah). 'Tidak basah → tidak hujan' (K− = MT, benar). Latihan: Klasifikasikan delapan argumen pendek campuran dengan indikator A+/A−/K+/K−.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kategori A− (Menegasi Anteseden) dibahas secara khusus pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 dan melengkapi matriks 4 kombinasi implikasi bersama Bab 11 (Hurley &amp; Watson, 2018; Epp, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai pola A− dan K+ sebagai valid hanya karena terlihat simetris dengan MP dan MT.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan menegasi anteseden</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui contoh sesat; Memeriksa dengan tabel; Menyimpulkan; Cara menghindari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan menegasi anteseden sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Menegasi Anteseden</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah sesat pikir formal pasangan mengafirmasi konsekuen, yaitu Denying the Antecedent (p → q, ¬p ⊬ ¬q), serta melengkapi matriks empat pola implikasi.</p>
   <details>
-  <summary><h3>A. Contoh sesat</h3></summary>
-
+  <summary><h3>A. Pola formal dan bukti ketidakvalidan dengan baris tandingan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa gagalnya syarat p tidak otomatis menggagalkan hasil q dalam implikasi satu arah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sesat secara tepat dalam rangkaian kesalahan menegasi anteseden. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sesat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menuliskan skema Menegasi Anteseden (DA) dan membuktikan ketidakvalidannya dengan satu baris tandingan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sesat dalam kesalahan menegasi anteseden</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Skema salah p → q, ¬p ⊢ ¬q; perbandingan dengan MT (valid); makna baris tandingan p = S, q = B.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sesat sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh sesat) diurai lebih dulu, sebab kekeliruan pada kesalahan menegasi anteseden umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Baris tandingan baku DA: p = S, q = B. Premis p → q bernilai B, premis ¬p bernilai B, tetapi kesimpulan ¬q bernilai S.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sesat diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sesat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cocokkan argumen dengan pola p → q, ¬p ⊢ ¬q. 2. Tetapkan p = S agar ¬p bernilai B, dan q = B agar ¬q bernilai S. 3. Konfirmasi bahwa p → q tetap B sehingga argumen tidak valid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sesat dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada contoh sesat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sesat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sesat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Jika seseorang warga Aceh, ia warga Indonesia. Budi bukan warga Aceh. Jadi Budi bukan warga Indonesia.' Tidak valid karena Budi bisa saja warga provinsi lain. Latihan: Buat dua baris tandingan untuk argumen DA yang mengandung negasi pada p atau q.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan menegasi anteseden. Ruang subbab berikutnya ("Memeriksa dengan tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sesat pikir kausal di luar implikasi proposisional.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sesat meletakkan bekal bagi seluruh rangkaian kesalahan menegasi anteseden. Ke depan, hasilnya diteruskan ke "Memeriksa dengan tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sesat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa dengan tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan tabel secara tepat dalam rangkaian kesalahan menegasi anteseden. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dengan tabel dalam kesalahan menegasi anteseden</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan tabel dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (memeriksa dengan tabel) diurai lebih dulu, sebab kekeliruan pada kesalahan menegasi anteseden umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan tabel bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan tabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan menegasi anteseden diambil kasus yang memuat memeriksa dengan tabel, lalu memeriksa dengan tabel dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan tabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan menegasi anteseden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sesat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sesat" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan menegasi anteseden dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pasangan kesalahan formal dari Bab 10 (Epp, 2020; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan tabel, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan tabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira karena anteseden tidak terjadi, maka seluruh jalur menuju konsekuen pasti tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Kesalahan dalam penalaran aturan dan syarat alternatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas bagaimana DA muncul ketika seseorang menganggap satu jalur yang disebutkan adalah satu-satunya jalan yang sah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kesalahan menegasi anteseden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan kelemahan DA dalam konteks aturan beasiswa, tiket diskon, dan izin kerja.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kesalahan menegasi anteseden</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Multiple sufficient paths (jalur alternatif menuju q); perbedaan antara 'jika' dan 'satu-satunya syarat'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan menegasi anteseden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Secara logis, ((p ∨ r) → q) ∧ ¬p ⊬ ¬q karena jalur alternatif r masih mungkin benar dan menghasilkan q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Identifikasi syarat p yang gagal dipenuhi. 2. Cari apakah ada jalur alternatif r yang juga dapat memicu q. 3. Gunakan keberadaan r sebagai sanggahan konkret atas kesimpulan ¬q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan menegasi anteseden diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'Jika Anda membayar tunai, Anda mendapat struk. Anda tidak membayar tunai. Jadi Anda tidak mendapat struk.' Salah karena pembayaran nontunai juga menghasilkan struk. Latihan: Temukan jalur alternatif penyanggah pada tiga aturan layanan publik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan menegasi anteseden. Ruang subbab sebelumnya ("Memeriksa dengan tabel") dan subbab berikutnya ("Cara menghindari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konstruksi bikondisional lengkap yang sudah diulas di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan tabel" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara menghindari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan menegasi anteseden dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan teori syarat cukup dengan evaluasi teks kebijakan pada Bab 18 (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membaca kalimat syarat 'Jika lulus tes tertulis, kandidat dipanggil wawancara' seolah menolak jalur prestasi atau undangan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara menghindari</h3></summary>
-
+  <summary><h3>C. Hubungan antara Mengafirmasi Konsekuen dan Menegasi Anteseden</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperlihatkan bahwa AC dan DA sebenarnya adalah dua wajah dari satu kesalahan yang sama: mengira invers (¬p → ¬q) atau konvers (q → p) setara dengan p → q.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara menghindari secara tepat dalam rangkaian kesalahan menegasi anteseden. Pada akhir subbab, pembaca sanggup membedakan cara menghindari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan menegasi anteseden.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa invers dan konvers saling setara tetapi tidak setara dengan implikasi asal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara menghindari dalam kesalahan menegasi anteseden</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ekuivalensi konvers (q → p) dengan invers (¬p → ¬q) sebagai kontraposisi satu sama lain; kontras dengan p → q ≡ ¬q → ¬p.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara menghindari sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — cara menghindari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan menegasi anteseden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keluarga implikasi: Asal (p → q) ≡ Kontraposisi (¬q → ¬p) [SAH]. Konvers (q → p) ≡ Invers (¬p → ¬q) [TIDAK setara dengan asal].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara menghindari diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara menghindari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis ulang kesalahan AC memakai konvers q → p lalu MP. 2. Tulis ulang kesalahan DA memakai invers ¬p → ¬q lalu MP. 3. Tunjukkan keduanya melanggar sifat satu arah dari p → q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara menghindari dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada cara menghindari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara menghindari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara menghindari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk p → q ('Jika hujan maka basah'), konversnya ('basah → hujan') dan inversnya ('tidak hujan → tidak basah') sama-sama gagal pada baris p = S, q = B. Latihan: Tulis keempat bentuk untuk dua kalimat implikasi sehari-hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan menegasi anteseden. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas manipulasi aljabar ekuivalensi penuh (Buku 06).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, cara menghindari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara menghindari sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian kesalahan menegasi anteseden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sah tidaknya langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam kesalahan menegasi anteseden</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sah tidaknya langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan menegasi anteseden umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sah tidaknya langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sah tidaknya langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan menegasi anteseden yang memuat memeriksa sah tidaknya langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada memeriksa sah tidaknya langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sah tidaknya langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sah tidaknya langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan menegasi anteseden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara menghindari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara menghindari" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan menegasi anteseden untuk dipakai pada bab berikutnya, "Deret pembuktian formal". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan pemahaman Bab 2, 3, 10, dan 11 dalam satu peta konsep terpadu (Rosen, 2019; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sah tidaknya langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira kontraposisi (¬q → ¬p) sama salahnya dengan invers (¬p → ¬q).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Deteksi DA dalam rantai argumen multi-premis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menangkap kesalahan DA yang tersembunyi di baris tengah pembuktian panjang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit deret bukti dan menghentikan rantai langkah begitu satu langkah DA ilegal muncul.</p>
+  <h4>Poin bahasan</h4>
+  <p>Audit per baris; mengapa satu langkah tidak valid merusak jaminan deduktif seluruh baris setelahnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika baris k ditarik lewat DA dari baris i (p → q) dan j (¬p), maka seluruh klaim keturunan baris k kehilangan jaminan validitas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa setiap implikasi yang dipakai bersama negasi. 2. Pastikan negasi menyerang konsekuen (untuk MT), bukan anteseden. 3. Jika negasi menyerang anteseden, tandai DA ilegal dan hentikan audit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. A → B; 2. B → C; 3. ¬A; 4. ¬B (SALAH — DA dari 1, 3); 5. ¬C (tercemar oleh baris 4). Meski tampak seperti efek domino rapi, baris 4 tidak valid. Latihan: Temukan baris penyusup DA di dalam dua draf bukti 5–6 baris.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan menyeluruh audit kesalahan berbagai aturan dibahas lengkap di Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa menghadapi pemeriksaan formal Bab 12 dan Bab 16 (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan baris 5 ('MT' atau 'MP') dianggap benar padahal salah satu premis rujukannya hasil DA.</p>
+  </details>
+  <details>
+  <summary><h3>E. Matriks lengkap 4 pola kondisional: MP, MT, AC, DA</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab merangkum keempat pola dasar kondisional dalam satu kerangka diagnostik cepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan sembarang argumen implikasi tunggal ke salah satu dari 4 kuadran beserta status validitas dan baris tandingannya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kuadran A+ (MP, valid), K− (MT, valid), K+ (AC, tidak valid), A− (DA, tidak valid).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ringkasan baku: valid hanya A+ dan K−; tidak valid K+ dan A− (keduanya digagalkan baris p = S, q = B).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Normalisasi premis implikasi menjadi p → q. 2. Cocokkan premis kedua ke A+, A−, K+, atau K−. 3. Tulis keputusan valid atau tidak valid disertai alasan nama aturan/kesalahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Empat variasi dari 'Jika baterai penuh, indikator hijau': A+ (penuh → hijau, MP), K− (tidak hijau → tidak penuh, MT), K+ (hijau → penuh, AC), A− (tidak penuh → tidak hijau, DA). Latihan: Kerjakan 10 soal klasifikasi cepat tanpa melihat catatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kesalahan formal silogisme kategoris atau kuantor (Buku 13).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup analisis kesalahan formal (Bab 10–11) dan menyiapkan transisi penuh menuju Deret Pembuktian Formal di Bab 12 (Epp, 2020; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar menulis nama DA saat yang terjadi sebenarnya adalah AC ketika kalimat mengandung banyak kata 'tidak'.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Deret pembuktian formal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui menuliskan nomor langkah; Menuliskan alasan tiap langkah; Contoh tiga langkah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan deret pembuktian formal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Deret Pembuktian Formal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan standar penulisan pembuktian formal dua kolom: nomor baris, rumus, label aturan, daftar rujukan, dan disiplin menjaga lingkup bukti tetap ketat.</p>
   <details>
-  <summary><h3>A. Menuliskan nomor langkah</h3></summary>
-
+  <summary><h3>A. Anatomi bukti dua kolom: baris, rumus, dan alasan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan tata letak baku pembuktian deduktif agar setiap langkah dapat diverifikasi secara objektif oleh siapa pun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan nomor langkah secara tepat dalam rangkaian deret pembuktian formal. Pada akhir subbab, pembaca sanggup membedakan menuliskan nomor langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam deret pembuktian formal.</p>
-
+  <p>Pembaca mampu menulis pembuktian formal dua kolom lengkap dengan penanda premis (P) dan target kesimpulan (∴ atau /).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan nomor langkah dalam deret pembuktian formal</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kolom kiri (nomor baris + rumus proposisional); kolom kanan (nama aturan + nomor baris rujukan berurutan); penanda akhir premis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan nomor langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menuliskan nomor langkah) diurai lebih dulu, sebab kekeliruan pada deret pembuktian formal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Format baris sah: k. φ    [Nama Aturan i, j] dengan syarat setiap indeks i, j &lt; k.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan nomor langkah diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan nomor langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis seluruh premis pada baris 1 sampai m dengan keterangan Premis. 2. Catat target kesimpulan setelah tanda /. 3. Tambahkan baris baru m+1, m+2, ... dengan tepat satu aturan valid dan rujukan baris sebelumnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan nomor langkah dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada menuliskan nomor langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan nomor langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan nomor langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 1. P → Q (Premis); 2. Q → R (Premis); 3. P (Premis) / R; 4. Q (MP 1, 3); 5. R (MP 2, 4). Latihan: Rapikan dua sketsa argumen paragraf menjadi bukti dua kolom berformat baku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam deret pembuktian formal. Ruang subbab berikutnya ("Menuliskan alasan tiap langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum memperkenalkan sub-bukti asumsi sementara (Conditional Proof / Indirect Proof) karena buku ini fokus pada bukti langsung aturan inferensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuliskan nomor langkah meletakkan bekal bagi seluruh rangkaian deret pembuktian formal. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan nomor langkah sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan seluruh aturan Bab 2–9 ke dalam standar notasi formal (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan nomor langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam deret pembuktian formal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggabungkan dua langkah aturan sekaligus dalam satu nomor baris sehingga menyulitkan verifikasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menuliskan alasan tiap langkah</h3></summary>
-
+  <summary><h3>B. Syarat keabsahan setiap baris dan urutan rujukan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedah aturan disiplin penomoran: tidak boleh merujuk baris yang belum muncul, tidak boleh melompati baris, dan urutan rujukan sesuai skema.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap langkah secara tepat dalam rangkaian deret pembuktian formal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan alasan tiap langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memverifikasi keabsahan mekanis sebuah bukti layaknya seorang pemeriksa otomatis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap langkah dalam deret pembuktian formal</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Larangan rujukan maju (forward reference) dan rujukan sirkular (self-reference); konsistensi penulisan urutan baris pada MP, MT, DS, dan HS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan alasan tiap langkah dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menuliskan alasan tiap langkah) diurai lebih dulu, sebab kekeliruan pada deret pembuktian formal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Syarat validitas mekanis baris k: (a) seluruh rujukan r memenuhi 1 ≤ r &lt; k; (b) pola rumus rujukan cocok tepat dengan skema aturan; (c) hasil persis sesuai luaran skema.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan alasan tiap langkah bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan alasan tiap langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Periksa angka rujukan lebih kecil dari nomor baris sekarang. 2. Cocokkan bentuk baris rujukan terhadap template aturan. 3. Pastikan tidak ada perangkai atau tanda kurung yang hilang/berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi deret pembuktian formal diambil kasus yang memuat menuliskan alasan tiap langkah, lalu menuliskan alasan tiap langkah dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan alasan tiap langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan alasan tiap langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada baris 4 menulis 'Q (MP 4, 3)' adalah rujukan sirkular ilegal. Menulis 'MP 3, 1' pada 1. P → Q dan 3. P sebaiknya ditulis konsisten 'MP 1, 3' (baris implikasi dahulu, lalu anteseden). Latihan: Audit mekanis sebuah bukti 6 baris berisi 2 pelanggaran rujukan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam deret pembuktian formal. Ruang subbab sebelumnya ("Menuliskan nomor langkah") dan subbab berikutnya ("Contoh tiga langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuktian otomatis berbasis pohon tableau atau sequent calculus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan nomor langkah" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tiga langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan deret pembuktian formal dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempersiapkan siswa menghadapi aturan audit ketat pada Bab 13 dan Bab 16 (Klenk, 2008; Magnus et al., 2025).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan alasan tiap langkah, kekeliruan khas pembaca adalah tertukar antara menuliskan alasan tiap langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalin rumus dengan menghapus tanda kurung pelindung sehingga mengubah perangkai utama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh tiga langkah</h3></summary>
-
+  <summary><h3>C. Pola pembuktian pada satu baris utuh vs subrumus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan hukum paling keras dalam aturan inferensi: aturan inferensi (satu arah) HANYA boleh diterapkan pada seluruh baris, bukan pada potongan di dalam tanda kurung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga langkah secara tepat dalam rangkaian deret pembuktian formal. Pada akhir subbab, pembaca sanggup membedakan contoh tiga langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam deret pembuktian formal.</p>
-
+  <p>Pembaca mampu membedakan penerapan aturan inferensi yang sah (tingkat baris utama) dari substitusi subrumus yang ilegal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tiga langkah dalam deret pembuktian formal</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengertian perangkai utama (main connective); larangan memanggil MP/MT/DS/Simp di dalam anteseden atau konsekuen sebuah implikasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tiga langkah dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh tiga langkah) diurai lebih dulu, sebab kekeliruan pada deret pembuktian formal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Contoh ilegal: 1. (A ∧ B) → C ⊢ A → C (Simp 1) SALAH. Baris 1 memiliki perangkai utama →, bukan ∧.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tiga langkah bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tiga langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tentukan perangkai utama setiap baris yang akan dirujuk. 2. Pastikan perangkai utama tersebut persis sama dengan yang disyaratkan aturan (→ untuk MP/MT/HS, ∨ untuk DS/Res, ∧ untuk Simp). 3. Jangan pernah masuk ke dalam tanda kurung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi deret pembuktian formal diambil kasus yang memuat contoh tiga langkah, lalu contoh tiga langkah dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tiga langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tiga langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dari 1. P → (Q ∧ R) dan 2. P, Anda TIDAK boleh langsung menulis 3. Q (Simp 1). Anda harus menulis 3. Q ∧ R (MP 1, 2) dulu, lalu 4. Q (Simp 3). Latihan: Koreksi tiga langkah yang menerapkan aturan pada subrumus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam deret pembuktian formal. Ruang subbab sebelumnya ("Menuliskan alasan tiap langkah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapan pada subrumus hanya berlaku pada aturan ekuivalensi (replacement rules), yang di luar cakupan inti buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan alasan tiap langkah" sebagai bekal masuk; tanpa bekal itu, contoh tiga langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan deret pembuktian formal dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menegaskan disiplin formal sebelum rangkaian latihan intensif Bab 13–14 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh tiga langkah, kekeliruan khas pembaca adalah tertukar antara contoh tiga langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tergoda menerapkan Simp pada P ∧ Q yang masih terkurung di dalam ¬(P ∧ Q).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Menyusun justifikasi ringkas untuk pembaca nonteknis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menerjemahkan kembali bukti formal dua kolom yang kaku menjadi penjelasan prosa yang mengalir dan meyakinkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian deret pembuktian formal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyajikan alur logis bukti formal kepada manajer, klien, atau penguji lisan tanpa membingungkan mereka dengan simbol.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam deret pembuktian formal</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Konversi baris demi baris menjadi paragraf transisi ('karena...', 'akibatnya...', 'sehingga...'); menjaga kesetiaan logika.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di deret pembuktian formal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap kalimat kesimpulan prosa wajib berkorespondensi 1-ke-1 dengan baris deduksi di bukti formal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis bukti dua kolom terlebih dahulu hingga tuntas. 2. Kelompokkan baris premis dasar sebagai fakta pembuka. 3. Narasikan setiap baris turunan dengan kata penghubung kausal yang tepat tanpa melompati langkah penting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang deret pembuktian formal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bukti formal MP(1,3) → MT(2,4) dinarasikan: 'Karena P berlaku dan aturan 1 menyatakan P memicu Q, kita tahu Q benar. Padahal aturan 2 melarang Q terjadi jika R terjadi, sehingga dapat disimpulkan R tidak terjadi.' Latihan: Ubah satu bukti formal 6 baris menjadi ringkasan eksekutif 3 kalimat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam deret pembuktian formal. Ruang subbab sebelumnya ("Contoh tiga langkah") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas teknik presentasi visual atau penulisan retoris persuasif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjembatani notasi simbolik Bab 12 menuju analisis argumen sehari-hari (Bab 15) dan kajian kasus organisasi (Bab 18) (Epp, 2020; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meringkas terlalu agresif hingga menyelipkan asumsi baru yang tidak pernah ada di bukti formal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>E. Daftar periksa (checklist) kelayakan sebuah bukti formal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab menyajikan daftar periksa 6 butir untuk memastikan setiap pembuktian selesai, rapi, dan 100% bebas cacat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian deret pembuktian formal. Pada akhir subbab, pembaca sanggup membedakan menuliskan alasan tiap baris dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam deret pembuktian formal.</p>
-
+  <p>Pembaca mampu melakukan swa-audit mandiri sebelum menyerahkan atau menggunakan suatu pembuktian formal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam deret pembuktian formal</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Enam kriteria: (1) seluruh premis tercantum benar; (2) perangkai utama cocok aturan; (3) rujukan mundur valid; (4) tanda kurung utuh; (5) satu aturan per baris; (6) baris terakhir identik dengan target.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan alasan tiap baris sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — menuliskan alasan tiap baris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam deret pembuktian formal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bukti dianggap selesai HANYA bila baris terakhir persis sama secara sintaksis dengan target kesimpulan yang diminta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan alasan tiap baris diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan alasan tiap baris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Baca target dari atas lalu bandingkan karakter demi karakter dengan baris akhir. 2. Lakukan audit mundur dari baris akhir ke premis untuk membuang baris mati jika diperlukan. 3. Tandai setiap baris yang lolos cek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan alasan tiap baris dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada menuliskan alasan tiap baris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan alasan tiap baris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan alasan tiap baris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Target adalah Q ∧ P, tetapi baris terakhir Anda P ∧ Q. Secara ketat dalam sistem tanpa Komutasi, Anda wajib membentuk Q ∧ P dengan Conj langsung dari baris Q dan baris P. Latihan: Gunakan checklist 6 butir untuk menilai dua sampel bukti lengkap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam deret pembuktian formal. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi panjang bukti minimum secara algoritmis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal deret pembuktian formal untuk dipakai pada bab berikutnya, "Pembuktian dengan aturan inferensi". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan alasan tiap baris sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 12 dan menjadi standar evaluasi wajib bagi seluruh latihan Bab 13–18 (Klenk, 2008; Magnus et al., 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis baris terakhir sebagai sinonim atau urutan terbalik dari target lalu menganggap bukti sudah tuntas.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Pembuktian dengan aturan inferensi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui memilih aturan tepat; Contoh argumen empat premis; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembuktian dengan aturan inferensi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Pembuktian dengan Aturan Inferensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merupakan bengkel pembuktian bertingkat dari 4 baris hingga 12 baris, memadukan kesembilan aturan inferensi inti secara terstruktur.</p>
   <details>
-  <summary><h3>A. Memilih aturan tepat</h3></summary>
-
+  <summary><h3>A. Pembuktian pendek 4–5 baris (MP, MT, dan DS)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membangun refleks dasar melalui pembuktian pendek yang masing-masing hanya membutuhkan 2–3 langkah deduksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih aturan tepat secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih aturan tepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan pembuktian pendek secara cepat tanpa ragu memilih antara MP, MT, dan DS.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih aturan tepat dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengenalan cepat pola premis tunggal (atom/negasi) yang langsung memicu implikasi atau disjungsi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih aturan tepat, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (memilih aturan tepat) diurai lebih dulu, sebab kekeliruan pada pembuktian dengan aturan inferensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rantai pendek: premis pemantik + aturan primer ⊢ kesimpulan langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih aturan tepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih aturan tepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari baris premis terpendek (satu huruf atau negasinya). 2. Cocokkan baris tersebut dengan implikasi atau disjungsi. 3. Lanjutkan sampai baris target muncul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembuktian dengan aturan inferensi yang memuat memilih aturan tepat: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memilih aturan tepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih aturan tepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih aturan tepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. ¬A → B; 2. B → C; 3. ¬C; Target: A? (Catatan: butuh ¬¬A → A atau gunakan target ¬¬A: 4. ¬B (MT 2, 3); 5. ¬¬A (MT 1, 4)). Contoh tanpa DN: 1. A → B; 2. ¬B; 3. A ∨ C; Target: C. Bukti: 4. ¬A (MT 1, 2); 5. C (DS 3, 4). Latihan: Kerjakan empat bukti pendek 4–5 baris.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembuktian dengan aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh argumen empat premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan aturan Double Negation (DN) pada latihan inti agar tetap murni memakai aturan inferensi satu arah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih aturan tepat meletakkan bekal bagi seluruh rangkaian pembuktian dengan aturan inferensi. Ke depan, hasilnya diteruskan ke "Contoh argumen empat premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh argumen empat premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh argumen empat premis secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh argumen empat premis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh argumen empat premis dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh argumen empat premis, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh argumen empat premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembuktian dengan aturan inferensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh argumen empat premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh argumen empat premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembuktian dengan aturan inferensi yang memuat contoh argumen empat premis: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada contoh argumen empat premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh argumen empat premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh argumen empat premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembuktian dengan aturan inferensi. Ruang subbab sebelumnya ("Memilih aturan tepat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih aturan tepat" sebagai bekal masuk; tanpa bekal itu, contoh argumen empat premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembuktian dengan aturan inferensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembuktian dengan aturan inferensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembuktian dengan aturan inferensi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pembuktian dengan aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh argumen empat premis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh argumen empat premis" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan pembuktian dengan aturan inferensi dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pembuktian dengan aturan inferensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembuktian dengan aturan inferensi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembuktian dengan aturan inferensi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan disiplin dua kolom dari Bab 12 pada tingkat kesulitan awal (Hurley &amp; Watson, 2018; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Terlalu cepat merasa buntu hanya karena belum memeriksa seluruh pasangan baris premis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
+  <summary><h3>B. Pembuktian menengah 6–8 baris (HS, Simp, dan Conj)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menaikkan kompleksitas dengan premis konjungsi yang harus dipecah terlebih dahulu sebelum merantai HS, MP, atau MT.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilih aturan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membongkar struktur konjungsi bersarang lalu menyusun ulang target berbentuk konjungsi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Strategi bongkar-awal (Simp), rantai-tengah (HS/MP/MT), rakit-akhir (Conj).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih aturan, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (latihan memilih aturan) diurai lebih dulu, sebab kekeliruan pada pembuktian dengan aturan inferensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pola target konjungsi X ∧ Y: pisahkan menjadi dua subtujuan independen X dan Y, buktikan keduanya, lalu tutup dengan Conj.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih aturan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih aturan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Terapkan Simp pada semua premis ber-perangkai utama ∧. 2. Identifikasi komponen X dan Y dari target. 3. Buktikan masing-masing komponen lalu gabungkan dengan Conj.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembuktian dengan aturan inferensi yang memuat latihan memilih aturan: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada latihan memilih aturan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih aturan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih aturan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1. (A → B) ∧ (B → C); 2. A ∧ D; Target: C ∧ D. Bukti: 3. A → B (Simp 1); 4. B → C (Simp 1); 5. A (Simp 2); 6. D (Simp 2); 7. A → C (HS 3, 4); 8. C (MP 7, 5); 9. C ∧ D (Conj 8, 6). Latihan: Selesaikan tiga bukti 7–9 baris berpola sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembuktian dengan aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum memakai Add, CD, atau Resolusi secara bersamaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian pembuktian dengan aturan inferensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sah tidaknya langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam pembuktian dengan aturan inferensi</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sah tidaknya langkah dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada pembuktian dengan aturan inferensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sah tidaknya langkah bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sah tidaknya langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembuktian dengan aturan inferensi diambil kasus yang memuat memeriksa sah tidaknya langkah, lalu memeriksa sah tidaknya langkah dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sah tidaknya langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sah tidaknya langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pembuktian dengan aturan inferensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembuktian dengan aturan inferensi untuk dipakai pada bab berikutnya, "Latihan memilih aturan". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan pembuktian dengan aturan inferensi dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan Bab 4 (HS) dan Bab 6 (Conj/Simp) dalam satu alur kerja sistematis (Rosen, 2019; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sah tidaknya langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa sah tidaknya langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa menyimpan komponen D dari premis 2 yang sebenarnya hanya menunggu dirakit di baris terakhir.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Pembuktian dengan Add dan Dilema Konstruktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pengenalan situasi ketika sebuah bukti tampak macet dan hanya dapat dibuka dengan Add atau CD.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi kapan target disjungtif atau dua implikasi paralel mengisyaratkan pemakaian Add dan CD.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sinyal Add (target mengandung huruf baru / premis ber-anteseden disjungsi); sinyal CD (dua implikasi + disjungsi anteseden).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika huruf Q tidak ada di premis tetapi target memuat P ∨ Q, maka hampir pasti P diturunkan lalu ditutup dengan Add.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pindai target untuk huruf baru yang tidak ada di premis. 2. Jika ada, fokus buktikan bagian yang ada di premis lalu pakai Add. 3. Jika ada dua implikasi dan satu disjungsi anteseden, jalankan CD.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. (P → Q) ∧ (R → S); 2. P; Target: Q ∨ S. Bukti jalur cepat: 3. P → Q (Simp 1); 4. Q (MP 3, 2); 5. Q ∨ S (Add 4). Bandingkan dengan jalur CD bila premis kedua P ∨ R. Latihan: Tuntaskan tiga bukti yang memakai Add dan CD.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas aturan ekuivalensi distribusi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 7 (Add) dan Bab 8 (CD) dalam pembuktian ber-6–9 baris (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan CD padahal satu cabang anteseden sudah tersedia sendiri sehingga langkah jauh lebih panjang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pembuktian panjang 9–12 baris dengan semua aturan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguji ketahanan penalaran pada argumen kompleks yang memadukan MP, MT, HS, DS, Conj, Simp, Add, CD, dan Resolusi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengelola 4–5 premis sekaligus tanpa kehilangan arah tujuan akhir.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pencatatan subtujuan di kertas coretan; penomoran rapi; pemangkasan baris yang tidak terpakai setelah bukti selesai.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukti panjang tetap mematuhi syarat sama: setiap baris memakai tepat satu aturan pada perangkai utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bongkar premis konjungsi dengan Simp. 2. Turunkan seluruh fakta atom/negasi yang murah terlebih dahulu. 3. Cocokkan fakta tersebut terhadap target dengan bekerja mundur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. (A → B) ∧ (C → D); 2. A ∨ C; 3. ¬B; 4. D → (E ∧ F); Target: E ∨ G. Bukti: 5. B ∨ D (CD 1, 2); 6. D (DS 5, 3); 7. E ∧ F (MP 4, 6); 8. E (Simp 7); 9. E ∨ G (Add 8). Latihan: Selesaikan dua pembuktian 9–12 baris dengan 4–5 premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak melibatkan pembuktian kondisional (CP) atau reduktio ad absurdum (IP).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi puncak penguasaan seluruh aturan inferensi sebelum beralih ke strategi memilih aturan di Bab 14 (Rosen, 2019; Klenk, 2008).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti sebelum mengekstrak E dari E ∧ F dan menambahkan G melalui Add.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pembuktian alternatif: membandingkan dua jalur sah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperlihatkan bahwa satu argumen valid sering memiliki lebih dari satu pembuktian formal yang sama-sama sah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai efisiensi dan kejelasan di antara dua bukti berbeda untuk target yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ketidaktunggalan bukti (non-uniqueness of proofs); perbandingan jalur Resolusi vs jalur DS/HS; metrik kesederhanaan (jumlah baris).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua bukti berbeda untuk himpunan premis dan target yang sama keduanya 100% sah asalkan setiap baris valid.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buktikan satu soal menggunakan rute yang paling intuitif bagi Anda. 2. Cari rute alternatif (misal memakai HS atau Resolusi). 3. Bandingkan jumlah baris dan kemudahan pembacaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1. P → Q; 2. Q → R; 3. P; Target: R. Jalur A (MP–MP): 4. Q (MP 1, 3); 5. R (MP 2, 4). Jalur B (HS–MP): 4. P → R (HS 1, 2); 5. R (MP 4, 3). Keduanya sama panjang (5 baris) dan valid! Latihan: Buat dua bukti berbeda untuk satu argumen 4 premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema kelengkapan atau pembuktian metateori panjang optimal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih fleksibilitas berpikir sebelum sesi taktis Bab 14 (Magnus et al., 2025; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bukti yang berbeda dari kunci jawaban guru otomatis salah padahal seluruh langkahnya valid.</p>
+  </details>
+  <details>
+  <summary><h3>F. Verifikasi balik hasil pembuktian dengan pemeriksaan nilai</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab mengajarkan cara menguji hasil bukti formal dengan uji konsistensi cepat agar terhindar dari salah salin tanda atau huruf.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan pemeriksaan kilat untuk memastikan tidak ada kesalahan tersembunyi di dalam deret pembuktian panjang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji kewajaran baris akhir; pemeriksaan silang setiap rujukan nomor baris; pelacakan ketergantungan (proof tree mental).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika semua baris premis benar di bawah suatu penugasan, maka setiap baris turunan dalam bukti Anda juga wajib bernilai benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih satu penugasan yang membuat semua premis bernilai B (jika ada). 2. Evaluasi apakah setiap baris turunan Anda tetap B. 3. Jika ada baris yang mendadak bernilai S, di situlah letak cacat bukti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika baris akhir menunjukkan ¬P, sementara penugasan (P = B, Q = B, ...) ternyata membuat seluruh premis B, berarti ada langkah ilegal tersembunyi di tengah bukti. Latihan: Audit balik satu bukti 9 baris dengan melacak asal setiap baris dari target ke premis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan semantis hanya berfungsi sebagai pengecek cepat dan tidak menggantikan verifikasi sintaksis tiap baris aturan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan mengantar pembaca menuju strategi taktis memilih aturan di Bab 14 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek baris terakhir tanpa memastikan rujukan nomor baris pada langkah perantara sudah tepat.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan memilih aturan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui soal modus ponens; Soal silogisme; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memilih aturan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Latihan Memilih Aturan (Strategi Pembuktian)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan heuristic kerja maju dan kerja mundur sehingga pembaca tidak menebak-nebak aturan saat menghadapi premis padat.</p>
   <details>
-  <summary><h3>A. Soal modus ponens</h3></summary>
-
+  <summary><h3>A. Strategi kerja maju (forward chaining) dari premis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas teknik menggali seluruh kesimpulan otomatis yang murah dari premis yang tersedia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal modus ponens secara tepat dalam rangkaian latihan memilih aturan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal modus ponens dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjalankan pemindaian maju yang terstruktur untuk menghasilkan fakta baru dari premis tunggal maupun konjungsi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal modus ponens dalam latihan memilih aturan</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Urutan prioritas maju: (1) Simp pada semua konjungsi; (2) MP/MT/DS yang memakai fakta tunggal; (3) HS/CD/Res jika belum ada fakta tunggal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal modus ponens dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — soal modus ponens — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memilih aturan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fakta atom atau negasi tunggal (literal) adalah pemantik paling kuat dalam forward chaining.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal modus ponens bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal modus ponens dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Lingkari seluruh premis berbentuk konjungsi lalu pecah dengan Simp. 2. Gunakan setiap literal tunggal untuk memicu MP, MT, atau DS. 3. Tandai premis yang sudah dipakai agar tidak berputar di tempat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memilih aturan diambil kasus yang memuat soal modus ponens, lalu soal modus ponens dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal modus ponens dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal modus ponens harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dari 1. P ∧ Q; 2. P → R; 3. ¬R ∨ S; kerja maju otomatis memberi P, Q (Simp), R (MP), lalu S (DS) dalam hitungan detik. Latihan: Terapkan prioritas kerja maju pada tiga kumpulan premis acak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilih aturan. Ruang subbab berikutnya ("Soal silogisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas implementasi mesin forward chaining pada perangkat lunak berbasis aturan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal modus ponens meletakkan bekal bagi seluruh rangkaian latihan memilih aturan. Ke depan, hasilnya diteruskan ke "Soal silogisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan memilih aturan dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal silogisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal silogisme secara tepat dalam rangkaian latihan memilih aturan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal silogisme tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal silogisme dalam latihan memilih aturan</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal silogisme, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — soal silogisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih aturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal silogisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal silogisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih aturan yang memuat soal silogisme: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada soal silogisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal silogisme diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal silogisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih aturan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal modus ponens") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal modus ponens" sebagai bekal masuk; tanpa bekal itu, soal silogisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan memilih aturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan memilih aturan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih aturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilih aturan. Ruang subbab sebelumnya ("Soal silogisme") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal silogisme" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan memilih aturan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan memilih aturan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan memilih aturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih aturan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih aturan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun metode pencarian sistematis di atas penguasaan teknis Bab 13 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuang waktu merakit Conj acak sebelum memecah premis konjungsi dan implikasi yang ada.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
+  <summary><h3>B. Strategi kerja mundur (backward chaining) dari target</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih cara membaca bentuk target kesimpulan terlebih dahulu untuk menentukan aturan terakhir yang paling mungkin menghasilkannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian latihan memilih aturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sah tidaknya langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerjemahkan bentuk target (∧, ∨, →, atau atom) menjadi daftar subtujuan yang terukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam latihan memilih aturan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemetaan target ke aturan penutup: target X ∧ Y → cari X dan Y (Conj); target X ∨ Y → cari X atau Y (Add) atau pola CD/Res; target X → Y → cari rantai HS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sah tidaknya langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa sah tidaknya langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memilih aturan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pertanyaan kunci kerja mundur: 'Baris apa saja yang saya butuhkan supaya aturan X bisa mengeluarkan target saya di baris terakhir?'</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sah tidaknya langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sah tidaknya langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Amati perangkai utama target kesimpulan. 2. Tentukan aturan kandidat terakhir. 3. Mundur satu lapis: jadikan bahan aturan tersebut sebagai subtujuan baru hingga bertemu premis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih aturan yang memuat memeriksa sah tidaknya langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada memeriksa sah tidaknya langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sah tidaknya langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sah tidaknya langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Target ¬A ∧ C. Anda otomatis tahu harus mencari ¬A dan C secara terpisah. Lihat di premis di mana A muncul di anteseden implikasi (target MT) dan di mana C muncul di konsekuen/disjungsi (target MP/DS). Latihan: Buat pohon subtujuan mundur untuk tiga target majemuk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih aturan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum membahas cabang sub-bukti asumsi untuk target implikasi yang tidak dapat dicapai lewat HS.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memilih aturan untuk dipakai pada bab berikutnya, "Aturan inferensi dan argumen sehari-hari". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi pasangan pelengkap forward chaining dari Subbab A (Klenk, 2008; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sah tidaknya langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mulai menulis baris bukti acak tanpa sekali pun melirik lokasi huruf target di dalam premis.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Menggabungkan kerja maju dan kerja mundur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan metode pertemuan di tengah (meet-in-the-middle), yaitu menggali dari atas sambil menarik subtujuan dari bawah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan jembatan penghubung di antara fakta hasil kerja maju dan subtujuan hasil kerja mundur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Visualisasi dua arah; tanda panah pertemuan; pemanfaatan huruf yang muncul sekali (singleton) sebagai petunjuk arah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika suatu variabel hanya muncul di target dan tidak ada di premis mana pun, maka huruf tersebut pasti masuk melalui Add.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan 2–3 langkah maju termurah dari premis. 2. Catat 1–2 lapis mundur dari target. 3. Begitu satu rumus muncul di kedua daftar, sambungkan menjadi bukti formal berurutan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Premis memberi P dan Q; target menuntut S ∨ Z (Z tidak ada di premis). Kerja mundur menyederhanakan target menjadi S. Kerja maju mengejar S dari P, Q; begitu bertemu, tutup dengan Add Z. Latihan: Tuntaskan dua soal 8–10 baris memakai peta meet-in-the-middle.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas heuristik pencarian pohon A* atau solver SAT.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum strategi inti pembuktian manusiawi dalam logika formal (Hurley &amp; Watson, 2018; Magnus et al., 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik urutan baris hasil kerja mundur saat menuliskannya kembali menjadi bukti dua kolom maju.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel penunjuk cepat: lihat pola premis, pilih aturan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun panduan diagnostik satu halaman yang menghubungkan gejala visual premis dengan aturan inferensi terbaik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih aturan kandidat pertama dengan tepat tanpa membolak-balik seluruh definisi aturan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pencocokan pola visual: punya p &amp; p → q (MP); punya ¬q &amp; p → q (MT); punya p → q &amp; q → r (HS); punya p ∨ q &amp; ¬p (DS); punya p ∧ q (Simp); punya dua klausa p/¬p (Res).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lima pertanyaan cepat pemilih aturan: (1) Ada ∧ utama? (Simp) (2) Ada literal cocok anteseden/konsekuen/disjungsi? (MP/MT/DS) (3) Ada dua implikasi berantai? (HS) (4) Ada dua implikasi + disjungsi anteseden? (CD) (5) Ada dua disjungsi berlawanan literal? (Res).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca premis dengan lima pertanyaan berurutan. 2. Eksekusi aturan pertama yang langsung membuka jalan menuju target. 3. Ulangi sampai baris target terbentuk.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Melihat premis 1. ¬Q ∨ R dan 2. Q ∨ S langsung memicu pertanyaan 5 → Resolusi (R ∨ S). Latihan: Kerjakan kuis cepat 10 pasangan premis untuk menyebut nama aturan yang tepat tanpa menyelesaikan seluruh bukti.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan perlunya pemahaman alasan semantis tiap aturan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kartu contekan mental bagi latihan soal cerita (Bab 17) dan kasus organisasi (Bab 18) (Epp, 2020; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengandalkan hafalan bentuk visual tanpa memeriksa kesesuaian tanda kurung dan perangkai utama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengatasi kebuntuan saat pembuktian terasa macet</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memberikan empat protokol penyelamatan ketika Anda sudah menatap soal beberapa menit tanpa ide langkah berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu keluar dari kebuntuan secara terukur alih-alih menyerah atau menebak langkah ilegal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Empat cek kebuntuan: (1) cek apakah ada premis yang belum pernah dipakai; (2) cek apakah Add bisa membuka anteseden disjungtif; (3) cek apakah Conj bisa merakit anteseden konjungtif; (4) periksa ulang apakah premis memang mengandung kesalahan salin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap premis relevan pada soal latihan standar umumnya digunakan minimal satu kali; premis 'menganggur' sering kali adalah kunci pembuka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai centang di samping setiap baris premis yang sudah terpakai. 2. Fokuskan mata hanya pada baris yang belum tercentang. 3. Uji apakah Conj atau Add dapat menyesuaikan bentuk baris tersebut dengan implikasi yang ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Premis 1. (A ∧ B) → C; 2. A; 3. B; tampak tidak bisa memicu MP karena A dan B terpisah. Cek 3 (Conj) langsung membuka kebuntuan: 4. A ∧ B (Conj 2, 3); 5. C (MP 1, 4). Latihan: Buka kebuntuan pada dua soal sengaja dirancang ber-anteseden majemuk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kasus argumen yang memang tidak valid (harus disanggah dengan baris tandingan, bukan dipaksa terbukti).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 dan menjembatani pembaca menuju penerapan pada argumen sehari-hari di Bab 15 (Klenk, 2008; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa mencari bukti sah untuk argumen yang sebenarnya tidak valid tanpa pernah mengecek kemungkinan baris tandingan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Aturan inferensi dan argumen sehari-hari</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui membaca iklan; Membaca editorial; Menandai aturan; Menilai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan inferensi dan argumen sehari-hari sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Aturan Inferensi dan Argumen Sehari-hari</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membawa seluruh aturan inferensi proposisional ke ruang nyata: artikel opini, diskusi keluarga, aturan layanan, dan pernyataan publik berbahasa Indonesia.</p>
   <details>
-  <summary><h3>A. Membaca iklan</h3></summary>
-
+  <summary><h3>A. Mengekstrak premis dan kesimpulan dari paragraf alami</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menyaring kalimat fakta, syarat, dan penanda kesimpulan dari sebuah paragraf yang padat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca iklan secara tepat dalam rangkaian aturan inferensi dan argumen sehari-hari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca iklan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memisahkan premis inti, kalimat penyedap (fluff), dan kesimpulan utama sebelum memberi simbol huruf.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca iklan dalam aturan inferensi dan argumen sehari-hari</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Penanda premis ('karena', 'sebab', 'mengingat', 'jika'); penanda kesimpulan ('jadi', 'oleh karena itu', 'maka', 'akibatnya'); pembuangan kalimat pengulang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca iklan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — membaca iklan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan inferensi dan argumen sehari-hari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Standarisasi argumen: daftar bernomor premis (1, 2, ..., m) diikuti garis pemisah dan kesimpulan (∴).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca iklan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca iklan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Temukan kesimpulan utama paragraf terlebih dahulu. 2. Cari kalimat yang memberi alasan bagi kesimpulan tersebut. 3. Buang retorika emosional dan tulis ulang premis dalam kalimat baku yang konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan inferensi dan argumen sehari-hari diambil kasus yang memuat membaca iklan, lalu membaca iklan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca iklan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca iklan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dari paragraf opini 5 kalimat tentang kenaikan tarif parkir, ekstrak 3 premis inti dan 1 kesimpulan yang siap disimbolkan menjadi P → Q, ¬Q ∨ R, dst. Latihan: Standarisasi dua paragraf opini pendek berbahasa Indonesia.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan inferensi dan argumen sehari-hari. Ruang subbab berikutnya ("Membaca editorial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas penerjemahan ke rumus kuantor predikat (Buku 11).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca iklan meletakkan bekal bagi seluruh rangkaian aturan inferensi dan argumen sehari-hari. Ke depan, hasilnya diteruskan ke "Membaca editorial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan inferensi dan argumen sehari-hari dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan kemampuan analisis bahasa alami dengan kerangka pembuktian Bab 12–14 (Copi, Cohen, &amp; Rodych, 2019; Hurley &amp; Watson, 2018).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membaca iklan, kekeliruan khas pembaca adalah tertukar antara membaca iklan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalin seluruh kalimat latar belakang sebagai premis tambahan yang tidak pernah terhubung ke kesimpulan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Membaca editorial</h3></summary>
-
+  <summary><h3>B. Mengungkap premis tersirat (entimem) yang disembunyikan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa argumen sehari-hari sering tampak melompat: karena salah satu premisnya dianggap 'sudah jelas' dan tidak diucapkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca editorial secara tepat dalam rangkaian aturan inferensi dan argumen sehari-hari. Pada akhir subbab, pembaca sanggup membedakan membaca editorial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan inferensi dan argumen sehari-hari.</p>
-
+  <p>Pembaca mampu mengidentifikasi premis tersirat yang dibutuhkan agar sebuah argumen alami berubah menjadi valid secara formal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca editorial dalam aturan inferensi dan argumen sehari-hari</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Definisi entimem (argumen dengan premis tersembunyi); prinsip kemurahan hati (principle of charity) dalam rekonstruksi argumen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca editorial sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — membaca editorial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan inferensi dan argumen sehari-hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Entimem 'Hujan deras, jadi jalanan macet' menyembunyikan premis kondisional 'Jika hujan deras, maka jalanan macet' (H → M).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca editorial diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca editorial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Simbolkan premis dan kesimpulan yang tertulis. 2. Cek apakah ada celah aturan yang membuat bukti gagal. 3. Rumuskan satu premis minimal yang paling masuk akal untuk menutup celah tersebut, lalu uji apakah premis tersirat itu benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca editorial dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada membaca editorial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca editorial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca editorial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Dia tidak membawa kartu anggota, jadi tidak bisa masuk.' Premis tersirat: 'Jika tidak membawa kartu anggota, maka tidak bisa masuk' (atau versi positif dengan MT: 'Jika bisa masuk, maka membawa kartu anggota'). Latihan: Temukan premis tersirat pada tiga kutipan pernyataan publik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aturan inferensi dan argumen sehari-hari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca iklan") dan subbab berikutnya ("Menandai aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membenarkan asumsi liar yang merugikan pembicara; rekonstruksi tetap mengikuti prinsip kemurahan hati yang wajar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca iklan" sebagai bekal masuk; tanpa bekal itu, membaca editorial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca editorial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menandai aturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai aturan secara tepat dalam rangkaian aturan inferensi dan argumen sehari-hari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai aturan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai aturan dalam aturan inferensi dan argumen sehari-hari</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai aturan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menandai aturan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan inferensi dan argumen sehari-hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai aturan bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai aturan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan inferensi dan argumen sehari-hari diambil kasus yang memuat menandai aturan, lalu menandai aturan dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai aturan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai aturan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan inferensi dan argumen sehari-hari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca editorial") dan subbab berikutnya ("Menilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca editorial" sebagai bekal masuk; tanpa bekal itu, menandai aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan aturan inferensi dan argumen sehari-hari dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi keterampilan kritis utama saat mengaudit dokumen nyata di Bab 18 (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menandai aturan, kekeliruan khas pembaca adalah tertukar antara menandai aturan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mencap sebuah kalimat singkat sebagai sesat pikir tanpa mengecek apakah ada premis umum yang memang disepakati bersama.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menilai</h3></summary>
-
+  <summary><h3>C. Menguji validitas argumen alami dengan bukti formal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mempraktikkan alur lengkap: paragraf → simbolisasi → pembuktian dua kolom → penilaian valid/tidak valid.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai secara tepat dalam rangkaian aturan inferensi dan argumen sehari-hari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memutuskan secara tegas apakah sebuah argumen verbal benar-benar mengikuti premisnya secara deduktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai dalam aturan inferensi dan argumen sehari-hari</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kamus variabel yang konsisten; terjemahan perangkai ('kecuali', 'hanya jika', 'tidak kedua-duanya'); penyusunan bukti atau baris tandingan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — menilai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan inferensi dan argumen sehari-hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Terjemahan baku 'p kecuali q' umumnya dimodelkan sebagai ¬q → p (ekuivalen p ∨ q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis kamus proposisi lengkap (misal P = ..., Q = ...). 2. Terjemahkan setiap premis dan kesimpulan ke simbol. 3. Coba buktikan kesimpulan dengan aturan inferensi; jika gagal, cari baris tandingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan inferensi dan argumen sehari-hari yang memuat menilai: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada menilai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 'Aplikasi akan rilis kecuali tim menemukan bug kritis. Tim menemukan bug kritis, jadi aplikasi tidak rilis.' Hati-hati! ¬K → R hanya menjamin R saat ¬K, bukan ¬R saat K (potensi DA kecuali bermakna bikondisional). Latihan: Uji validitas dua argumen verbal yang mengandung 'kecuali' dan 'hanya jika'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan inferensi dan argumen sehari-hari. Ruang subbab sebelumnya ("Menandai aturan") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas nuansa pragmatis 'kecuali' di luar konteks logika proposisional standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai aturan" sebagai bekal masuk; tanpa bekal itu, menilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memanfaatkan kewaspadaan AC/DA dari Bab 10–11 untuk kasus berbahasa alami (Epp, 2020; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pembuatan kamus variabel sehingga makna huruf P berubah-ubah di tengah pembuktian.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>D. Membedakan argumen valid dengan argumen meyakinkan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan kembali pembedaan antara kekuatan logis (validitas dan kesahihan) dan daya tarik emosional (retorika).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian aturan inferensi dan argumen sehari-hari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan alasan tiap baris tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu tetap kritis terhadap argumen yang nadanya tegas atau memakai istilah teknis tetapi strukturnya melanggar aturan inferensi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam aturan inferensi dan argumen sehari-hari</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Perbedaan validitas (bentuk), soundness (bentuk valid + premis benar), dan persuasi emosional.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan alasan tiap baris sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menuliskan alasan tiap baris — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan inferensi dan argumen sehari-hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Argumen dapat terdengar sangat masuk akal namun tidak valid (contoh: Affirming the Consequent dengan kesimpulan kebetulan benar).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan alasan tiap baris diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan alasan tiap baris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pisahkan gaya bahasa pembicara dari isi proposisinya. 2. Uji struktur argumen terlebih dahulu (validitas). 3. Setelah valid, barulah periksa bukti faktual untuk setiap premisnya (soundness).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan alasan tiap baris dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada menuliskan alasan tiap baris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan alasan tiap baris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan alasan tiap baris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pernyataan 'Jika ekonomi membaik, penjualan naik. Penjualan kuartal ini naik, jadi ekonomi membaik' terasa meyakinkan, tetapi gagal secara struktur (AC). Latihan: Nilai dua kutipan pendek berdasarkan sumbu validitas dan kebenaran premis secara terpisah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan inferensi dan argumen sehari-hari. Ruang subbab sebelumnya ("Menilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas verifikasi fakta statistik atau jurnalisme investigatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aturan inferensi dan argumen sehari-hari untuk dipakai pada bab berikutnya, "Kesalahan umum deret pembuktian". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan alasan tiap baris sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan fondasi Bab 1 (valid vs sound) dengan aplikasi nyata di masyarakat (Hurley &amp; Watson, 2018; Copi, Cohen, &amp; Rodych, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai argumen 'sahih' hanya karena Anda setuju dengan pendapat akhir pembicara.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Studi ringkas: membedah dua utas diskusi singkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab mengaplikasikan seluruh prosedur Subbab A–D pada dua contoh dialog argumentatif singkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengekstrak, menguji, dan memberi umpan balik logis yang konstruktif atas sebuah percakapan sehari-hari.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan klaim tiap pembicara; identifikasi titik potong ketidaksepakatan (apakah beda premis atau beda langkah inferensi?).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua pihak yang berbeda kesimpulan bisa berbeda karena (a) menolak premis lawan, atau (b) menemukan langkah tidak valid pada lawan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun daftar premis dan kesimpulan untuk Pembicara 1 dan Pembicara 2. 2. Uji validitas masing-masing secara terpisah. 3. Tunjukkan dengan sopan di baris mana perbedaan atau cacat logika berada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Diskusi dua staf tentang jadwal pengiriman yang satu memakai MT valid, yang lain memakai DA tersamar. Latihan: Bedah satu dialog tim singkat lalu tulis tanggapan korektif 3 kalimat yang jelas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus organisasi berskala penuh dengan banyak premis dan notulen rapat dibahas pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dan menyiapkan transisi menuju audit kesalahan pembuktian Bab 16 (Epp, 2020; Magnus et al., 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan premis dari dua pembicara yang saling bertentangan ke dalam satu pembuktian yang sama.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Kesalahan umum deret pembuktian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui melompati langkah; Memakai aturan salah; Lupa menulis alasan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum deret pembuktian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Kesalahan Umum Deret Pembuktian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merupakan klinik audit yang membedah seluruh kesalahan teknis paling sering muncul saat mahasiswa dan praktisi menulis pembuktian formal dua kolom.</p>
   <details>
-  <summary><h3>A. Melompati langkah</h3></summary>
-
+  <summary><h3>A. Kesalahan perangkai utama dan penerapan di dalam tanda kurung</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas pelanggaran nomor satu dalam pembuktian formal: memakai aturan inferensi satu arah pada bagian dalam rumus majemuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melompati langkah secara tepat dalam rangkaian kesalahan umum deret pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok melompati langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mendeteksi dan memperbaiki setiap langkah ilegal yang memotong masuk ke dalam tanda kurung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melompati langkah dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penerapan Simp pada (A ∧ B) → C; penerapan MP di dalam konsekuen R → (P → Q); penerapan DS di dalam ¬(P ∨ Q).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melompati langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (melompati langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan umum deret pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Aturan besi: setiap aturan inferensi HANYA membaca perangkai terluar (utama) dari baris rujukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melompati langkah diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melompati langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Temukan perangkai utama baris rujukan dengan menghitung kedalaman tanda kurung. 2. Bandingkan perangkai utama tersebut dengan syarat aturan. 3. Jika tidak cocok, tolak langkah tersebut dan cari cara membongkarnya lebih dulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melompati langkah dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada melompati langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melompati langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melompati langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 1. R → (P → Q); 2. P; 3. R → Q (MP 1, 2) SALAH karena perangkai utama baris 1 adalah R → (...), bukan P → Q. Latihan: Identifikasi dan perbaiki tiga pelanggaran perangkai utama dalam satu draf bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum deret pembuktian. Ruang subbab berikutnya ("Memakai aturan salah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aturan substitusi ekuivalensi yang memang diizinkan pada subrumus.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melompati langkah meletakkan bekal bagi seluruh rangkaian kesalahan umum deret pembuktian. Ke depan, hasilnya diteruskan ke "Memakai aturan salah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melompati langkah sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan peringatan dari Bab 2–9 dan Bab 12 dalam satu sesi audit khusus (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada melompati langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum deret pembuktian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap tanda kurung hanya hiasan visual yang boleh diabaikan demi mencapai target lebih cepat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memakai aturan salah</h3></summary>
-
+  <summary><h3>B. Tertukar pasangan aturan: MP/AC, MT/DA, Simp/Disjungsi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengaudit kekeliruan akibat kemiripan visual antaraturan yang memiliki akibat logis berlawanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai aturan salah secara tepat dalam rangkaian kesalahan umum deret pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai aturan salah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menangkap pertukaran halus antara aturan valid dan pola ilegal yang sering lolos saat tergesa-gesa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai aturan salah dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Daftar pasangan tertukar: MP vs AC, MT vs DA, Simp (∧) vs pemecahan ∨, Add (∨) vs penambahan ∧, HS vs rantai terbalik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai aturan salah sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (memakai aturan salah) diurai lebih dulu, sebab kekeliruan pada kesalahan umum deret pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu langkah tertukar di tengah bukti otomatis membatalkan jaminan validitas seluruh baris setelahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai aturan salah diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memakai aturan salah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis ulang skema baku aturan yang tertulis di kolom alasan. 2. Letakkan baris rujukan persis di bawah skema baku tersebut. 3. Periksa setiap simbol dan negasi apakah cocok 100%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai aturan salah dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada memakai aturan salah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai aturan salah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai aturan salah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 1. ¬P → Q; 2. ¬Q; 3. ¬P (MT 1, 2) SALAH — seharusnya ¬¬P karena negasi dari ¬P adalah ¬¬P, bukan ¬P. Contoh lain: 1. A ∨ B; 2. A (Simp 1) SALAH. Latihan: Audit 6 baris tunggal dan beri tanda LULUS atau GAGAL beserta alasan singkat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum deret pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melompati langkah") dan subbab berikutnya ("Lupa menulis alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sesat pikir informal di luar skema aturan formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melompati langkah" sebagai bekal masuk; tanpa bekal itu, memakai aturan salah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa menulis alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai aturan salah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Lupa menulis alasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menulis alasan secara tepat dalam rangkaian kesalahan umum deret pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa menulis alasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa menulis alasan dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa menulis alasan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (lupa menulis alasan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum deret pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa menulis alasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa menulis alasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum deret pembuktian yang memuat lupa menulis alasan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada lupa menulis alasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa menulis alasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa menulis alasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum deret pembuktian. Ruang subbab sebelumnya ("Memakai aturan salah") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai aturan salah" sebagai bekal masuk; tanpa bekal itu, lupa menulis alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat akurasi sebelum menghadapi soal cerita panjang di Bab 17 (Klenk, 2008; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lupa menulis alasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya memeriksa nama aturan tanpa membandingkan tanda negasi di dalam anteseden dan konsekuen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Kesalahan tanda negasi ganda dan lingkup negasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyoroti bahaya menghilangkan ¬¬ secara diam-diam atau membaca ¬(P ∧ Q) sebagai ¬P ∧ ¬Q saat menjalankan MP, MT, atau DS.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum deret pembuktian. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum deret pembuktian.</p>
-
+  <p>Pembaca mampu menjaga keutuhan tanda negasi pada setiap langkah pembuktian ketat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbedaan ¬(P ∨ Q) vs ¬P ∨ ¬Q; penghapusan negasi ganda diam-diam dalam MT dan DS tanpa aturan DN.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum deret pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam sistem murni tanpa DN: dari ¬P dan P ∨ Q, DS menghasilkan Q; tetapi dari ¬P dan ¬P ∨ Q, DS TIDAK berlaku (butuh ¬¬P untuk menegasikan ¬P).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Perlakukan negasi dari rumus X sebagai ¬X secara utuh tanpa disederhanakan sepihak. 2. Jika X sendiri diawali negasi (misal ¬A), negasinya adalah ¬(¬A) atau ¬¬A. 3. Pastikan ruang lingkup ¬ mencakup seluruh tanda kurung yang tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum deret pembuktian yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dari 1. ¬(A ∧ B) dan 2. A, Anda TIDAK bisa menyimpulkan ¬B dengan DS karena perangkai utama baris 1 adalah ¬, bukan ∨. Latihan: Koreksi tiga kesalahan lingkup negasi di dalam bukti pendek.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum deret pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa menulis alasan") dan subbab berikutnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum De Morgan sebagai aturan resmi buku ini; cukup menegaskan bahwa ¬(A ∧ B) bukan konjungsi biasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menulis alasan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan ketelitian negasi Bab 3 (MT) dan Bab 5 (DS) dengan audit Bab 16 (Rosen, 2019; Magnus et al., 2025).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memperbaiki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membaca ¬P → Q sebagai ¬(P → Q) akibat kurangnya kebiasaan memeriksa prioritas operator.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih aturan</h3></summary>
-
+  <summary><h3>D. Kesalahan rujukan baris, lompatan langkah, dan klaim tanpa alasan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa disiplin prosedural: lupa menulis nomor baris rujukan, menggabung 2–3 aturan sekaligus, atau menulis 'jelas dari atas'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih aturan secara tepat dalam rangkaian kesalahan umum deret pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilih aturan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merapikan draf bukti yang melompat-lompat menjadi deret formal lengkap yang dapat diaudit baris demi baris.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih aturan dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jenis cacat prosedural: (1) rujukan hilang; (2) rujukan nomor salah; (3) rujukan maju; (4) langkah gabungan (misal Simp + MP sekaligus).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memilih aturan sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — latihan memilih aturan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum deret pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Standar ketat: setiap baris turunan wajib memuat tepat satu nama aturan dan jumlah rujukan yang sesuai (1 untuk Simp/Add; 2 untuk MP/MT/HS/DS/Conj/CD/Res).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memilih aturan diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memilih aturan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung jumlah angka rujukan pada setiap label aturan. 2. Verifikasi setiap angka &lt; nomor baris sekarang. 3. Pecah setiap baris yang menggabungkan lebih dari satu aturan menjadi baris-baris terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memilih aturan dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada latihan memilih aturan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memilih aturan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memilih aturan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Baris '3. R (Simp + MP 1, 2)' wajib dipecah menjadi '3. P (Simp 1)' dan '4. R (MP 2, 3)'. Latihan: Rapikan satu draf bukti 5 baris yang penuh lompatan menjadi 8 baris formal sah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum deret pembuktian. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penyingkatan bukti pada makalah riset matematika tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan memilih aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memilih aturan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian kesalahan umum deret pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sah tidaknya langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam kesalahan umum deret pembuktian</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sah tidaknya langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa sah tidaknya langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan umum deret pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sah tidaknya langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sah tidaknya langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum deret pembuktian yang memuat memeriksa sah tidaknya langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa sah tidaknya langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sah tidaknya langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sah tidaknya langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum deret pembuktian. Ruang subbab sebelumnya ("Latihan memilih aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih aturan" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum deret pembuktian untuk dipakai pada bab berikutnya, "Soal cerita berantai". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menegakkan kembali checklist formal Bab 12 (Hurley &amp; Watson, 2018; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sah tidaknya langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap lompatan langkah 'sepele' aman padahal sering menyembunyikan kekeliruan yang tidak disadari.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Klinik perbaikan menyeluruh: dari draf cacat ke bukti sah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memberikan satu paket studi audit penuh: pembaca memperbaiki sebuah draf pembuktian 10 baris yang disisipi 4 jenis kesalahan berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi seluruh cacat sintaksis dan logis sekaligus dalam satu bukti panjang lalu menulis ulang versi bersihnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Protokol audit 3 lapis: (1) lapis aturan/perangkai utama; (2) lapis negasi/tanda kurung; (3) lapis rujukan/target akhir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Urutan perbaikan dilakukan dari atas ke bawah karena memperbaiki baris k sering mengubah seluruh langkah keturunan di bawahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai setiap baris dari atas ke bawah memakai protokol 3 lapis. 2. Jika ditemukan baris cacat, perbaiki baris tersebut dahulu (atau hapus jika tidak perlu). 3. Bangun ulang langkah hingga baris akhir cocok persis dengan target.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Draf 10 baris berisi satu Simp di dalam kurung, satu DA tersembunyi, satu rujukan terbalik, dan satu langkah Add tanpa kurung pelindung diperbaiki menjadi bukti 9 baris yang 100% sah. Latihan: Audit dan tulis ulang satu draf bukti 8 baris bercacat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas audit argumen kuantor (Buku 13).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dan memperkuat ketelitian penuh sebelum masuk ke soal cerita berantai Bab 17 (Klenk, 2008; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengoreksi satu kesalahan mencolok di baris akhir lalu berhenti tanpa memeriksa baris perantara yang sebenarnya juga cacat.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Soal cerita berantai</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui membaca aturan berlapis; Menyusun rantai; Menyimpulkan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita berantai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Soal Cerita Berantai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan seluruh aturan inferensi pada teka-teki logika dan soal cerita multi-tahap dengan 5 hingga 8 pernyataan terhubung.</p>
   <details>
-  <summary><h3>A. Membaca aturan berlapis</h3></summary>
-
+  <summary><h3>A. Membangun kamus proposisi dan menjaga konsistensi nama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan langkah persiapan terpenting pada soal cerita panjang: merancang kode huruf yang unik, jelas, dan mudah diingat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan berlapis secara tepat dalam rangkaian soal cerita berantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca aturan berlapis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan 6–8 klaim berbeda dalam soal cerita tanpa mencampuradukkan negasi atau dua peristiwa yang hampir sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca aturan berlapis dalam soal cerita berantai</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penamaan huruf mnemonik (misal H = hujan, M = macet); larangan memakai huruf berbeda untuk klaim yang sama atau negasinya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca aturan berlapis, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — membaca aturan berlapis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita berantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap huruf mewakili kalimat deklaratif positif; kalimat negatif ditulis memakai simbol ¬ di depan huruf positifnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca aturan berlapis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca aturan berlapis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Baca seluruh soal cerita sekali tanpa menyimbolkan apa pun. 2. Daftarkan setiap proposisi atom positif dengan satu huruf kapital unik. 3. Tulis kembali seluruh kalimat soal memakai kamus tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita berantai yang memuat membaca aturan berlapis: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada membaca aturan berlapis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca aturan berlapis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca aturan berlapis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jangan buat A = 'server hidup' dan B = 'server mati'; cukup buat H = 'server hidup', lalu tulis 'server mati' sebagai ¬H agar aturan MP/MT/DS bisa langsung bekerja. Latihan: Susun kamus variabel dan terjemahan untuk soal cerita 6 kalimat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita berantai dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun rantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas soal cerita berkuantor 'semua/beberapa' yang menuntut predikat (Buku 11 &amp; 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan berlapis meletakkan bekal bagi seluruh rangkaian soal cerita berantai. Ke depan, hasilnya diteruskan ke "Menyusun rantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun rantai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rantai secara tepat dalam rangkaian soal cerita berantai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun rantai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun rantai dalam soal cerita berantai</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun rantai, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyusun rantai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita berantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun rantai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun rantai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita berantai yang memuat menyusun rantai: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menyusun rantai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun rantai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun rantai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita berantai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca aturan berlapis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan berlapis" sebagai bekal masuk; tanpa bekal itu, menyusun rantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan ketertiban simbolisasi dengan kesuksesan pembuktian berantai Bab 13–14 (Epp, 2020; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun rantai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat variabel terpisah untuk kalimat positif dan negatif sehingga mata tidak melihat pasangan komplementer p dan ¬p.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Rantai kondisional 5–7 premis (mode misteri/detektif)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penyelesaian teka-teki kriminal ringan atau investigasi teknis berbentuk rantai implikasi, disjungsi, dan fakta bukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita berantai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu melacak alur eliminasi tersangka atau penyebab kerusakan sistem melalui deret formal yang sah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita berantai</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Penggunaan MT dan DS untuk eliminasi kemungkinan; penyatuan dua petunjuk melalui Conj untuk memicu aturan berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita berantai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Struktur khas teka-teki: kumpulan aturan bersyarat + fakta pengamatan terbaru ⊢ fakta tersembunyi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Terjemahkan semua pernyataan aturan menjadi implikasi/disjungsi. 2. Masukkan fakta pengamatan lapangan sebagai premis literal. 3. Jalankan rantai deduksi MT/DS/MP/Conj hingga tersangka atau penyebab pasti tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Teka-teki 'Siapa mematikan alarm?' dengan 5 petunjuk (A → B, ¬C → ¬B, C → D ∨ E, ¬D, A) berhasil diselesaikan dalam 5 baris bukti formal menuju E. Latihan: Selesaikan dua soal cerita detektif 6 premis lengkap dengan bukti dua kolom.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita berantai. Ruang subbab sebelumnya ("Menyusun rantai") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teka-teki Knights and Knaves yang menuntut bikondisional penuh atau bukti kasus panjang hanya disinggung sebagai pengayaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rantai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan aturan inferensi Bab 2–9 dengan pemecahan masalah kreatif (Rosen, 2019; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita berantai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menebak jawaban dari intuisi cerita tanpa membuktikan bahwa setiap kemungkinan lain memang gugur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Soal cerita jadwal, logistik, dan prioritas tugas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memodelkan ketergantungan jadwal dan aturan penugasan menggunakan aturan inferensi proposisional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita berantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan apakah suatu rangkaian syarat pengiriman, rapat, atau pengerjaan tugas memaksa hasil tertentu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita berantai</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemetaan 'hanya boleh dilaksanakan jika...' menjadi →; penanganan syarat ganda 'jika A dan B maka C' menjadi (A ∧ B) → C.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita berantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Aturan ketergantungan ganda: (A ∧ B) → C tidak dapat dipicu sebelum kedua syarat A dan B tersedia dan digabung lewat Conj.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ubah seluruh syarat ketergantungan menjadi implikasi/disjungsi. 2. Daftar ketersediaan sumber daya sebagai fakta. 3. Uji konsekuensi logis untuk melihat tugas mana yang pasti jalan atau pasti tertunda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita berantai yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pengiriman paket ekspres 6 aturan melibatkan ketersediaan kurir, verifikasi pembayaran, dan cuaca hujan; bukti formal menunjukkan kapan paket tertunda atau wajib dialihkan. Latihan: Selesaikan dua kasus penjadwalan logistik 5–7 premis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita berantai. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sah tidaknya langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma penjadwalan CPM/PERT numerik atau optimasi waktu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sah tidaknya langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjembatani soal cerita teoretis ke skenario kerja nyata di Bab 18 (Hurley &amp; Watson, 2018; Rosen, 2019).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membalik arah 'tugas X hanya dapat dimulai jika tugas Y selesai' menjadi Y → X (salah; seharusnya X → Y).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sah tidaknya langkah</h3></summary>
-
+  <summary><h3>D. Mendeteksi kontradiksi dan ketidakmungkinan di dalam soal cerita</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan cara mengenali kapan kesaksian atau aturan dalam suatu cerita saling bertentangan sehingga tidak mungkin semuanya benar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sah tidaknya langkah secara tepat dalam rangkaian soal cerita berantai. Pada akhir subbab, pembaca sanggup membedakan memeriksa sah tidaknya langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita berantai.</p>
-
+  <p>Pembaca mampu menggunakan aturan inferensi (termasuk Resolusi) untuk menurunkan sepasang pernyataan berlawanan p dan ¬p.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sah tidaknya langkah dalam soal cerita berantai</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Konsep himpunan premis tidak konsisten; cara membuktikan salah satu saksi berbohong atau salah satu aturan tidak dapat diterapkan bersamaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sah tidaknya langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sah tidaknya langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita berantai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika deret langkah valid dari premis cerita menghasilkan baik X maupun ¬X, maka himpunan pernyataan tersebut terbukti kontradiktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sah tidaknya langkah diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sah tidaknya langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Simbolkan seluruh kesaksian/aturan sebagai premis. 2. Jalankan deduksi terarah untuk melihat apakah muncul X di satu jalur dan ¬X di jalur lain. 3. Nyatakan kontradiksi yang ditemukan beserta dua baris sumbernya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sah tidaknya langkah dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa sah tidaknya langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sah tidaknya langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sah tidaknya langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Tiga aturan proyek yang jika dijalankan bersama menghasilkan baik 'Lembur diizinkan' maupun 'Lembur dilarang' pada kondisi tenggat mendesak. Latihan: Temukan dan buktikan kontradiksi tersembunyi pada satu cerita 5 kesaksian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita berantai. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode reductio ad absurdum penuh dengan sub-bukti asumsi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sah tidaknya langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita berantai untuk dipakai pada bab berikutnya, "Kajian kasus keputusan organisasi". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sah tidaknya langkah sebagai bahan mentahnya.</p>
-
+  <p>Memanfaatkan aturan Resolusi Bab 9 dalam analisis konsistensi cerita (Rosen, 2019; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sah tidaknya langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita berantai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proposisi tertutup lawan kalimat terbuka berpredikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menyimpulkan soalnya 'salah ketik' padahal memang dirancang untuk menemukan pernyataan yang saling bertentangan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menyusun soal cerita berantai sendiri dan kunci buktinya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab mengajak pembaca beralih dari pemecah soal menjadi perancang argumen berantai yang valid dan bebas ambiguitas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis satu soal cerita 5–6 kalimat yang dapat dipecahkan secara unik dengan minimal 4 aturan inferensi berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prinsip perancangan terbalik: bangun rangka bukti formal dahulu → cek validitas setiap baris → terjemahkan menjadi cerita alami.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rancangan terbalik menjamin soal cerita pasti memiliki solusi yang sah dan tidak mengandung celah logika tersembunyi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis bukti formal valid sepanjang 5–6 baris menggunakan minimal 4 aturan berbeda. 2. Beri makna kontekstual yang realistis pada setiap huruf. 3. Ubah setiap baris premis menjadi kalimat cerita natural lalu uji pada teman.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rangka bukti 5 baris (Simp, MP, DS, Conj) diterjemahkan menjadi skenario penyiapan acara kampus 5 kalimat lengkap dengan kunci pembuktiannya. Latihan: Rancang satu soal cerita orisinal bertema lokal beserta kunci bukti dua kolom.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik penulisan soal pilihan ganda psikometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dan menyiapkan kematangan analisis untuk kajian kasus utama di Bab 18 (Epp, 2020; Hurley &amp; Watson, 2018).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis cerita panjang terlebih dahulu lalu baru menyadari kalimatnya mengandung ambiguitas sehingga sulit dibuktikan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus keputusan organisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aturan Inferensi Proposisional" (Bidang Matematika, cabang Logika Matematika, kelompok 02. Logika Predikat dan Inferensi). Isi bab bergerak melalui membaca notulen rapat; Menandai premis; Menerapkan aturan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus keputusan organisasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Keputusan Organisasi (Notulen Rapat)</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini menerapkan seluruh perangkat aturan inferensi proposisional untuk mengaudit konsistensi, keabsahan usulan, dan keputusan di dalam sebuah notulen rapat organisasi.</p>
   <details>
-  <summary><h3>A. Membaca notulen rapat</h3></summary>
-
+  <summary><h3>A. Konteks kasus: membaca dan menormalisasi notulen rapat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan dokumen kasus utama—notulen rapat evaluasi kebijakan tim—serta langkah mengubah paragraf keputusan menjadi daftar klaim terstruktur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca notulen rapat secara tepat dalam rangkaian kajian kasus keputusan organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca notulen rapat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengisolasi aturan kebijakan, fakta lapangan, dan rekomendasi tindakan dari notulen rapat yang padat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca notulen rapat dalam kajian kasus keputusan organisasi</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemisahan fakta yang disepakati, aturan bersyarat manajemen, opsi dilema, dan kesimpulan akhir rapat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca notulen rapat, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (membaca notulen rapat) diurai lebih dulu, sebab kekeliruan pada kajian kasus keputusan organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap pernyataan keputusan rapat diberi ID unik (K1, K2, ..., Km) dan dipetakan ke kamus variabel proposisional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca notulen rapat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca notulen rapat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Baca notulen secara utuh untuk memahami tujuan rapat. 2. Tandai setiap pernyataan syarat ('jika', 'hanya jika', 'kecuali') dan fakta lapangan. 3. Susun tabel kamus variabel dan daftar premis ber-ID.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus keputusan organisasi yang memuat membaca notulen rapat: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada membaca notulen rapat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca notulen rapat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca notulen rapat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Notulen rapat fiktif perusahaan logistik yang membahas pembukaan cabang baru, anggaran server, lembur staf, dan tenggat kontrak utama (8–10 klaim utama). Latihan: Buat kamus variabel lengkap dari bagian lampiran notulen rapat kedua.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus keputusan organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menandai premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup analisis keuangan kuantitatif atau manajemen risiko hukum di luar struktur logika keputusannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca notulen rapat meletakkan bekal bagi seluruh rangkaian kajian kasus keputusan organisasi. Ke depan, hasilnya diteruskan ke "Menandai premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan keterampilan ekstraksi Bab 15 dan kamus Bab 17 pada dokumen kerja nyata (Copi, Cohen, &amp; Rodych, 2019; Hurley &amp; Watson, 2018).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca notulen rapat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan komentar santai peserta rapat sebagai premis resmi kebijakan organisasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai premis</h3></summary>
-
+  <summary><h3>B. Menguji rantai keputusan dengan bukti formal dua kolom</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membuktikan konsekuensi logis dari aturan-aturan yang telah disepakati pada notulen rapat menggunakan deret formal lengkap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai premis secara tepat dalam rangkaian kajian kasus keputusan organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan kesimpulan wajib organisasi (apakah proyek berjalan, ditunda, atau dialihkan) secara transparan dan dapat dipertanggungjawabkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai premis dalam kajian kasus keputusan organisasi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penerapan MP, MT, HS, DS, Conj, Simp, Add, CD, dan Resolusi atas daftar premis ber-ID K1–Km.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai premis, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — menandai premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus keputusan organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap kesimpulan operasional wajib memiliki jejak baris bukti yang jelas sehingga dapat diperiksa ulang oleh seluruh peserta rapat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Susun premis K1–Km sebagai baris awal bukti dua kolom. 2. Uji apakah rekomendasi tertulis rapat benar-benar dapat diturunkan. 3. Catat setiap aturan inferensi yang digunakan pada tiap langkah keputusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus keputusan organisasi yang memuat menandai premis: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menandai premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dari kesepakatan 'Jika kontrak A lolos, anggaran server naik' (K1), 'Anggaran server tidak naik atau rekrutmen dibekukan' (K2), dan 'Kontrak A lolos' (K3), bukti formal 2 langkah (MP lalu DS) menurunkan 'Rekrutmen dibekukan' secara tak terelakkan. Latihan: Turunkan dua rekomendasi operasional lain dari notulen kasus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus keputusan organisasi. Ruang subbab sebelumnya ("Membaca notulen rapat") dan subbab berikutnya ("Menerapkan aturan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak melibatkan pemodelan kuantor untuk ratusan data karyawan individual (diulas pada Buku 11 &amp; 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca notulen rapat" sebagai bekal masuk; tanpa bekal itu, menandai premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menerapkan aturan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penerapan puncak seluruh aturan inferensi Bab 2–9 dan format Bab 12–13 (Rosen, 2019; Klenk, 2008).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menandai premis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerima kesimpulan akhir notulen begitu saja tanpa memverifikasi apakah ia benar-benar mengikuti kesepakatan sebelumnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menerapkan aturan</h3></summary>
-
+  <summary><h3>C. Mendeteksi sesat pikir AC/DA dan konflik aturan di notulen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengaudit titik rawan notulen rapat: rekomendasi yang diam-diam memakai Affirming the Consequent, Denying the Antecedent, atau aturan yang saling bertentangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerapkan aturan secara tepat dalam rangkaian kajian kasus keputusan organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menerapkan aturan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menemukan minimal satu cacat inferensi dan satu konflik aturan di dalam draf notulen rapat sebelum disahkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menerapkan aturan dalam kajian kasus keputusan organisasi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemeriksaan silang setiap rekomendasi terhadap pola AC/DA (Bab 10–11); pemeriksaan konsistensi menggunakan Resolusi (Bab 9).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menerapkan aturan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menerapkan aturan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus keputusan organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika dua klausa kebijakan saling meniadakan (menghasilkan X dan ¬X), maka organisasi menghadapi kebuntuan keputusan yang harus direvisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menerapkan aturan bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menerapkan aturan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Periksa setiap kalimat 'karena X tidak terjadi, maka Y batal' terhadap risiko DA. 2. Periksa setiap kalimat 'Y tercapai, jadi pasti karena X' terhadap risiko AC. 3. Jalankan cek Resolusi untuk menguji konsistensi dua divisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus keputusan organisasi diambil kasus yang memuat menerapkan aturan, lalu menerapkan aturan dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menerapkan aturan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menerapkan aturan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Catatan rapat berbunyi 'Karena tim tidak memakai vendor luar, biaya pasti aman' diidentifikasi sebagai DA apabila lembur internal juga dapat melampaui anggaran. Konflik dua divisi ditemukan lewat Resolusi pada syarat libur akhir pekan. Latihan: Audit satu halaman draf notulen kedua untuk mencari cacat AC/DA atau kontradiksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus keputusan organisasi. Ruang subbab sebelumnya ("Menandai premis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik negosiasi atau mediasi politik antarmanajer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai premis" sebagai bekal masuk; tanpa bekal itu, menerapkan aturan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus keputusan organisasi dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadukan Bab 9 (Resolusi), Bab 10 (AC), Bab 11 (DA), dan Bab 16 (Audit Bukti) dalam kasus nyata (Hurley &amp; Watson, 2018; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menerapkan aturan, kekeliruan khas pembaca adalah tertukar antara menerapkan aturan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalahkan peserta rapat secara personal alih-alih menunjukkan secara objektif garis inferensi yang cacat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Merumuskan ulang keputusan organisasi secara jelas dan valid</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penulisan ulang butir keputusan notulen rapat agar setiap syarat, pengecualian, dan akibat tidak lagi ambigu atau bertentangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus keputusan organisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun kembali kalimat kebijakan yang tahan uji logika sekaligus mudah dipahami seluruh tim.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus keputusan organisasi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penggunaan bahasa tegas 'jika dan hanya jika' saat memang dua arah; penghapusan dilema semu; eksplisitasi opsi alternatif ketiga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus keputusan organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kalimat keputusan ideal: jelas syarat cukupnya, jelas syarat perlunya, tidak bertentangan dengan keputusan lain, dan memiliki bukti jejak ke tujuan rapat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ambil setiap butir notulen yang terbukti cacat atau ambigu pada Subbab C. 2. Tulis ulang dengan menyatakan syarat eksplisit ('jika... maka...' atau 'hanya jika...'). 3. Verifikasi ulang himpunan kalimat revisi agar konsisten dan valid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus keputusan organisasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kalimat kabur 'Biaya aman kecuali ada kejadian tak terduga' direvisi menjadi syarat operasional terukur sehingga seluruh tim sepakat atas pemicu evaluasi ulang anggaran. Latihan: Revisi tiga butir keputusan rapat yang sebelumnya memicu tafsir ganda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus keputusan organisasi. Ruang subbab sebelumnya ("Menerapkan aturan") dan subbab berikutnya ("Menuliskan alasan tiap baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan tinjauan hukum formal (kontrak/perjanjian kerja).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerapkan aturan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan alasan tiap baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus keputusan organisasi dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan kemampuan analisis formal dengan keterampilan komunikasi profesional Bab 12D (Copi, Cohen, &amp; Rodych, 2019; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat kalimat kebijakan semakin berbelit-belit demi terlihat 'formal' padahal justru memunculkan ambiguitas baru.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menuliskan alasan tiap baris</h3></summary>
-
+  <summary><h3>E. Rangkuman sintesis dan jembatan ke aturan inferensi predikat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup seluruh buku merangkum sembilan aturan inferensi valid, dua sesat pikir formal utama, serta protokol pembuktian dan audit; lalu membuka pintu menuju Buku 13.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan alasan tiap baris secara tepat dalam rangkaian kajian kasus keputusan organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan alasan tiap baris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan seluruh materi Buku 12 secara utuh dan menjelaskan mengapa langkah berikutnya membutuhkan kuantor predikat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan alasan tiap baris dalam kajian kasus keputusan organisasi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Peta konsep 9 aturan valid + 2 kesalahan formal + 2 strategi (maju/mundur); batas ekspresif logika proposisional saat berhadapan dengan 'semua' dan 'beberapa'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan alasan tiap baris sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (menuliskan alasan tiap baris) diurai lebih dulu, sebab kekeliruan pada kajian kasus keputusan organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Logika proposisional hanya memanipulasi kalimat utuh (P, Q, R); argumen seperti 'Semua auditor memeriksa log. Rina adalah auditor. Maka Rina memeriksa log.' membutuhkan aturan kuantor (UI, UG, EI, EG) di Buku 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan alasan tiap baris diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan alasan tiap baris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Evaluasi diri menggunakan checklist akhir (dapatkah Anda menulis bukti 8–10 baris dengan 9 aturan, mendeteksi AC/DA, dan mengaudit notulen?). 2. Identifikasi aturan yang masih perlu dilatih ulang. 3. Lanjutkan ke Buku 13 untuk inferensi berkuantor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan alasan tiap baris dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menuliskan alasan tiap baris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan alasan tiap baris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan alasan tiap baris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Perbandingan satu argumen valid proposisional (MP: R → L, R ⊢ L) dengan satu argumen yang menuntut struktur internal predikat (∀x(A(x) → L(x)), A(r) ⊢ L(r)) sebagai jembatan mulus ke Buku 13. Latihan: Kerjakan refleksi evaluasi akhir 5 butir untuk memetakan kesiapan masuk ke Buku 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus keputusan organisasi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aturan UI, UG, EI, dan EG tidak diajarkan di buku ini dan menjadi pokok bahasan penuh Buku 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan alasan tiap baris kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Logika Predikat dan Inferensi. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan alasan tiap baris sebagai bahan mentahnya.</p>
-
+  <p>Menutup Buku 12 secara tuntas dan menyambungkannya secara presisi ke Buku 13 (Aturan Inferensi Predikat dan Argumen Berkuantor) (Magnus et al., 2025; Rosen, 2019).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyelesaikan argumen berkuantor 'semua/beberapa' hanya dengan aturan MP/MT tanpa membuka struktur predikatnya terlebih dahulu.</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Copi, I. M., Cohen, C., &amp; Rodych, V. (2019). <em>Introduction to Logic</em> (15th ed., Chapters 8–9: Symbolic Logic &amp; Methods of Deduction). New York: Routledge. ISBN 978-1-138-50086-0.</li>
+  <li>Epp, S. S. (2020). <em>Discrete Mathematics with Applications</em> (5th ed., Section 2.3: Valid and Invalid Arguments). Boston: Cengage Learning. ISBN 978-1-337-69419-3.</li>
+  <li>Hurley, P. J., &amp; Watson, L. (2018). <em>A Concise Introduction to Logic</em> (13th ed., Sections 7.1–7.2: Rules of Implication I &amp; II). Boston: Cengage Learning. ISBN 978-1-305-95809-8.</li>
+  <li>Klenk, V. (2008). <em>Understanding Symbolic Logic</em> (5th ed., Chapter 7: The Proof Method). Upper Saddle River: Pearson Prentice Hall. ISBN 978-0-13-205152-1.</li>
+  <li>Magnus, P. D., Button, T., Thomas-Bolduc, A., &amp; Zach, R. (2025). <em>forall x: Calgary — An Introduction to Formal Logic</em>. Open Logic Project (CC BY 4.0). https://forallx.openlogicproject.org/</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed., Section 1.6: Rules of Inference). New York: McGraw-Hill Education. ISBN 978-1-259-67651-2.</li>
+</ul>
