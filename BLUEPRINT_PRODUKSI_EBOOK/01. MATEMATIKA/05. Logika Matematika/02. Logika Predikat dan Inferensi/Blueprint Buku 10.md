@@ -1,2432 +1,1270 @@
 <h1>Kuantor Bersarang dan Negasi Kalimat Berkuantor</h1>
-
 <h2>Daftar Bab Buku 10</h2>
-
-<p><strong>Batas Cakupan:</strong> Buku ini membahas kuantor bersarang ($\forall x\,\forall y$, $\exists x\,\exists y$, $\forall x\,\exists y$, $\exists x\,\forall y$), pengaruh urutan kuantor terhadap nilai kebenaran, negasi kalimat berkuantor majemuk (hukum De Morgan untuk kuantor), penerjemahan kalimat bersarang, pemakaian implikasi dan konjungsi sebagai pembatas domain, domain kosong, relasi ekuivalen, pembacaan pernyataan matematis, serta kajian kasus jadwal kelas. Kuantor tunggal dasar menjadi milik <em>Buku 09</em>; aturan inferensi berkuantor (UI, UG, EI, EG) menjadi milik <em>Buku 13</em>; dan penerapan negasi pada definisi limit $\varepsilon$-$\delta$ menjadi milik cabang <em>Calculus Buku 03</em>.</p>
-
-<p><strong>Konvensi Notasi:</strong> Variabel domain ditulis $x, y, z$; domain semesta ditulis $D$ atau himpunan baku ($\mathbb{N}, \mathbb{Z}, \mathbb{R}$); predikat biner ditulis $P(x, y), Q(x, y)$. Nilai kebenaran dinyatakan dalam pasangan <strong>B</strong> (Benar) dan <strong>S</strong> (Salah).</p>
-
-<p><strong>Daftar Sumber Utama:</strong></p>
-<ul>
-  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.), Ch. 1.4–1.5. McGraw-Hill. (<a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">PDF</a>)</li>
-  <li>University of Hawaiʻi, ICS 141. <em>Section 1.5: Nested Quantifiers</em>. (<a href="http://courses.ics.hawaii.edu/ReviewICS141/morea/predicate-logic/NestedQuantifiers-QA.pdf">PDF</a>)</li>
-  <li>Piñeiro, J., Bronx Community College (CUNY). <em>Lecture 5: Nested Quantifiers</em>. (<a href="https://fsw01.bcc.cuny.edu/jorge.pineiro/Lecture%205%20Nested%20quantifiers.pdf">PDF</a>)</li>
-  <li>Nakhleh, L., Rice University. <em>COMP 182: Sets, Propositional Logic, Predicates, and Quantifiers</em>. (<a href="https://www.cs.rice.edu/~nakhleh/COMP182/Logic.pdf">PDF</a>)</li>
-  <li>Stanford Encyclopedia of Philosophy. <em>Classical Logic</em>. (<a href="https://plato.stanford.edu/entries/logic-classical/">Web</a>)</li>
-</ul>
-
+<p><strong>Batas Cakupan:</strong> Buku <em>Kuantor Bersarang dan Negasi Kalimat Berkuantor</em> membahas kuantor bersarang ($\forall x\exists y$, $\exists y\forall x$, $\forall x\forall y$, $\exists x\exists y$), pengaruh urutan kuantor terhadap makna, negasi kalimat berkuantor majemuk melalui hukum De Morgan berulang, interaksi kuantor dengan implikasi dan konjungsi, perilaku domain kosong, kuantor pada relasi ekuivalen/urutan, strategi saksi dan penyangkal dalam pembuktian singkat, serta kajian kasus aturan jadwal kelas. Kuantor dasar tunggal berada di Buku 09, aturan inferensi predikat berada di Buku 13, dan penerapan negasi definisi limit $\varepsilon$-$\delta$ berada di cabang Calculus (Buku 03).</p>
+<p><strong>Konvensi Notasi &amp; Sumber Utama:</strong> Predikat menggunakan huruf kapital $P(x), Q(x,y), R(x,y)$; domain dinyatakan secara eksplisit (mis. $\mathbb{N}, \mathbb{Z}, \mathbb{R}$); kuantor universal $\forall$ dan eksistensial $\exists$. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>, <a href="https://daiwz.net/course/logic/books/AMIL2edn.pdf">Enderton (2001)</a>, <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>, dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth &amp; Ryan (2004)</a>.</p>
 <details>
-<summary><h2>Bab 1: Kuantor bersarang</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka ini memperkenalkan konsep dua kuantor yang berada dalam cakupan satu sama lain, cara membacanya dari kiri ke kanan (luar ke dalam), serta gambaran awal perbedaan pola 'setiap-ada' dan 'ada-setiap'.</p>
-  <details>
-  <summary><h3>A. Dua kuantor berturut dalam satu predikat</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali bentuk $Q_1 x\, Q_2 y\, P(x, y)$ ketika satu kuantor terletak di dalam cakupan kuantor lain.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan kuantor dalam cakupan kuantor lain dari dua kalimat berkuantor yang terpisah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengidentifikasi kuantor luar ($Q_1 x$) dan kuantor dalam ($Q_2 y$) pada predikat dua variabel $P(x, y)$.</li>
-    <li>Memandang ekspresi dalam $\exists y\, P(x, y)$ sebagai satu fungsi proposisional baru $R(x)$.</li>
-    <li>Menghitung jumlah variabel bebas yang tersisa (harus nol agar menjadi proposisi bernilai B/S).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantor bersarang (<em>nested quantifiers</em>) terjadi apabila satu kuantor berada di dalam ruang lingkup (<em>scope</em>) kuantor lainnya, seperti $\forall x\, \exists y\, P(x, y) \equiv \forall x\, R(x)$ dengan $R(x) \equiv \exists y\, P(x, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baca: (1) identifikasi domain masing-masing variabel, (2) bungkus kuantor dalam sebagai predikat $R(x)$, (3) evaluasi kuantor luar atas $R(x)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{Z}$, kalimat $\forall x\, \exists y\, (x + y = 0)$ memiliki $R(x) \equiv \exists y\, (x + y = 0)$. Untuk $x = 7$, pilih $y = -7$ sehingga $7 + (-7) = 0$ (B). Karena tiap $x \in \mathbb{Z}$ memiliki $y = -x$, kalimat bernilai B. Latihan: Tentukan mana kuantor luar dan predikat dalam pada $\exists m\, \forall n\, (m \le n)$ di domain $\mathbb{N}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada dua kuantor berturut; penggunaan tiga kuantor atau lebih diperkenalkan sebagai perluasan pada Bab 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan materi kuantor tunggal dari Buku 09. (Sumber: Rosen 2019, Ch. 1.5; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dua kuantor berturut bekerja independen tanpa ketergantungan variabel dalam terhadap variabel luar.</p>
-  </details>
-  <details>
-  <summary><h3>B. Membaca kuantor bersarang dari luar ke dalam</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan urutan evaluasi baku dari kiri (luar) ke kanan (dalam) seperti perulangan bersarang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan makna kalimat berkuantor bersarang dengan analogi dua lapis perulangan (<em>nested loop</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyusun urutan pemilihan nilai: nilai $x$ dipilih lebih dahulu, baru nilai $y$ dipilih dengan mengetahui $x$.</li>
-    <li>Membandingkan peran dua pemain: 'Lawan' memilih variabel $\forall$ dan 'Anda' memilih variabel $\exists$.</li>
-    <li>Memastikan tanda kurung ruang lingkup terbaca jelas sebelum mengevaluasi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $Q_1 x\, Q_2 y\, P(x, y)$, pilihan nilai variabel terikat $y$ boleh bergantung pada nilai $x$ yang sudah dipilih lebih dahulu, tetapi tidak sebaliknya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ulang sebagai kalimat bertingkat: 'Untuk [kuantor luar $x$], berlaku [kuantor dalam $y$, sedemikian sehingga $P(x, y)$]'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Baca $\forall x \in \mathbb{R}\, \exists y \in \mathbb{R}\, (y^2 = x)$. Dari luar: 'Pilih sembarang $x \in \mathbb{R}$ terlebih dahulu.' Ambil $x = -4$. Dari dalam: 'Apakah ada $y \in \mathbb{R}$ dengan $y^2 = -4$?' Tidak ada, karena $y^2 \ge 0$. Jadi pernyataan bernilai S. Latihan: Evaluasi ulang kalimat yang sama bila domain diganti menjadi $x \in [0, \infty)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menggunakan interpretasi standar logika orde pertama klasik; semantik permainan formal tidak dibahas mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar perbandingan urutan kuantor di Bab 2. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membaca dari kanan ke kiri sehingga variabel yang bergantung justru dianggap dipilih lebih dahulu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Contoh awal pola setiap-ada ($\forall x\, \exists y\, P(x, y)$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali situasi di mana setiap anggota $x$ cukup memiliki pasangan $y$ sendiri yang boleh berbeda-beda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memberi contoh konkret dan membuktikan nilai kebenaran pola $\forall x\, \exists y\, P(x, y)$ pada domain bilangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan bahwa pasangan $y$ untuk $x_1$ boleh berbeda dari pasangan $y$ untuk $x_2$.</li>
-    <li>Menulis fungsi saksi $y = f(x)$ yang memenuhi $P(x, f(x))$ untuk tiap $x$.</li>
-    <li>Menguji apakah ada satu nilai $x$ yang gagal menemukan pasangan $y$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pernyataan $\forall x\, \exists y\, P(x, y)$ bernilai B jika dan hanya jika untuk setiap $x \in D$, himpunan $\{y \in D \mid P(x, y)\}$ tidak kosong.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membuktikan B, nyatakan $y$ sebagai rumus dari $x$ (misal $y = x + 1$) dan periksa $y \in D$. Untuk membuktikan S, cukup berikan satu $x_0$ yang tidak punya pasangan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{N} = \{1, 2, 3, \dots\}$, uji $\forall x\, \exists y\, (y > x)$. Untuk setiap $x \in \mathbb{N}$, pilih $y = x + 1 \in \mathbb{N}$ sehingga $x + 1 > x$ (B). Jadi pernyataan bernilai B. Latihan: Uji $\forall x \in \mathbb{Z}\, \exists y \in \mathbb{Z}\, (2y = x)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan mendalam mengenai fungsi saksi Skolem berada di luar cakupan Buku 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan langsung menuju Bab 5 (*Pola setiap ada*). (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuntut satu nilai $y$ yang sama harus cocok bagi seluruh $x$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Contoh awal pola ada-setiap ($\exists y\, \forall x\, P(x, y)$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali syarat yang jauh lebih ketat: harus ada satu nilai tunggal $y$ yang bekerja untuk semua $x$ sekaligus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi pola $\exists y\, \forall x\, P(x, y)$ dengan mencari satu saksi tunggal (<em>single witness</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan bahwa $y$ dipilih satu kali di awal sebelum $x$ berubah-ubah.</li>
-    <li>Menghubungkan contoh klasik: elemen identitas penjumlahan ($0$) dan elemen identitas perkalian ($1$).</li>
-    <li>Menguji kegagalan bila tidak ada satu konstanta pun yang berlaku universal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pernyataan $\exists y\, \forall x\, P(x, y)$ bernilai B jika dan hanya jika terdapat minimal satu konstanta $y_0 \in D$ sehingga $P(x, y_0)$ bernilai B untuk setiap $x \in D$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cari satu kandidat tetap $y_0$ (biasanya $0, 1$, atau nilai batas domain), lalu substitusikan $y_0$ dan periksa apakah predikat benar tanpa memandang $x$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{R}$, uji $\exists y\, \forall x\, (x + y = x)$. Pilih $y_0 = 0 \in \mathbb{R}$; untuk setiap $x \in \mathbb{R}$, berlaku $x + 0 = x$ (B). Jadi pernyataan bernilai B. Latihan: Uji apakah $\exists y \in \mathbb{N}\, \forall x \in \mathbb{N}\, (y \le x)$ bernilai B atau S pada $\mathbb{N} = \{1, 2, 3, \dots\}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aturan inferensi penarikan saksi (<em>existential instantiation</em>) yang berada di Buku 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan langsung menuju Bab 6 (*Pola ada setiap*). (Sumber: Rosen 2019, Ch. 1.5; Rice COMP 182).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengganti nilai $y$ setiap kali nilai $x$ diganti.</p>
-  </details>
-  <details>
-  <summary><h3>E. Ringkasan tabel empat kombinasi dua kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan kapan $\forall\forall, \forall\exists, \exists\forall, \exists\exists$ bernilai B dan kapan bernilai S.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan kriteria benar dan salah untuk keempat susunan dua kuantor pada satu predikat $P(x, y)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyusun tabel 4 baris yang memuat kalimat kondisi B dan kalimat kondisi S.</li>
-    <li>Menghubungkan setiap kolom kondisi S ke negasi logisnya sebagai pemanasan Bab 7.</li>
-    <li>Mempraktikkan keempat susunan pada domain hingga $D = \{1, 2\}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Empat pola dasar: (1) $\forall x\,\forall y\, P$: B bila semua pasangan B; (2) $\forall x\,\exists y\, P$: B bila tiap $x$ punya minimal satu $y$; (3) $\exists x\,\forall y\, P$: B bila ada satu $x$ untuk semua $y$; (4) $\exists x\,\exists y\, P$: B bila ada minimal satu pasangan $(x, y)$ yang B.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada domain hingga $D = \{a, b\}$, petakan $P(x, y)$ ke matriks $2 \times 2$: $\forall x\,\exists y$ berarti tiap baris memuat minimal satu B; $\exists y\,\forall x$ berarti ada minimal satu kolom berisi seluruh B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $P(x, y)$ di $D = \{1, 2\}$ bernilai B hanya untuk $(1, 2)$ dan $(2, 1)$. Matriks baris-kolom: baris 1 = [S, B], baris 2 = [B, S]. Maka $\forall x\,\forall y\, P$ = S, $\forall x\,\exists y\, P$ = B (tiap baris punya B), $\exists x\,\forall y\, P$ = S (tak ada baris penuh B), dan $\exists x\,\exists y\, P$ = B. Latihan: Tentukan nilai keempat pola jika $P(x, y)$ bernilai B hanya pada $(1, 1)$ dan $(1, 2)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Representasi matriks hanya dipakai untuk domain hingga kecil sebagai alat bantu intuisi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Fondasi bagi seluruh Bab 2–6 dan Bab 15. (Sumber: Rosen 2019, Ch. 1.5, Table 1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan baris 'ada satu baris penuh B' dengan 'setiap baris punya minimal satu B'.</p>
-  </details>
+<summary><h2>Bab 1: Pengenalan kuantor bersarang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pernyataan dengan dua kuantor, cara membaca lingkupnya, dan hubungan kuantor dengan variabel serta domain. Pembahasan dibatasi pada struktur dan penafsiran dasar, bukan pembuktian formal atau negasi kalimat berkuantor; rujukan umum: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Struktur dua kuantor berturut dalam satu pernyataan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan susunan dasar dua kuantor yang diterapkan secara berturut-turut pada satu predikat. Urutan simbol, variabel, dan predikat menentukan cara pernyataan dibaca serta kondisi yang harus dipenuhi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi dua kuantor, variabel yang dikenainya, dan predikat yang menjadi bagian dalam suatu pernyataan.</p>
+<h4>Poin bahasan</h4><ul><li>Bentuk umum pernyataan bersarang, misalnya $\forall x\,\exists y\,P(x,y)$ dan $\exists x\,\forall y\,P(x,y)$.</li><li>Fungsi kuantor universal ($\forall$) dan eksistensial ($\exists$) dalam menyatakan cakupan objek.</li><li>Peran urutan kuantor dan predikat dalam membentuk satu kalimat logika.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan berkuantor bersarang adalah pernyataan yang memuat lebih dari satu kuantor dengan variabel yang terikat pada predikat, seperti $\forall x\exists y\,P(x,y)$. Predikat $P(x,y)$ menyatakan sifat atau hubungan yang dinilai berdasarkan pasangan nilai bagi $x$ dan $y$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengenali strukturnya, tandai kuantor dari kiri ke kanan, catat variabel tepat setelah setiap kuantor, lalu identifikasi predikat yang berada dalam lingkup kuantor tersebut. Sebagai pola, $\forall x\exists y\,P(x,y)$ menyatakan bahwa setiap nilai $x$ harus dapat dipasangkan dengan sedikitnya satu nilai $y$ yang membuat $P(x,y)$ benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain bilangan bulat, $\forall x\exists y\,(y=x+1)$ menyatakan bahwa setiap bilangan bulat memiliki bilangan bulat berikutnya. Latihan: tandai kuantor, variabel, dan predikat dalam $\exists a\forall b\,(a\leq b)$, dengan domain bilangan bulat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan bentuk sintaksis dan makna dasar, tanpa membahas kesetaraan logis atau teknik pembuktian; pembuktian dapat dikembangkan pada bab inferensi predikat.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pengenalan predikat dan kuantor tunggal, sedangkan pemahaman struktur ini menjadi dasar pembacaan lingkup pada subbab berikutnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap dua urutan kuantor sebagai susunan yang dapat dipertukarkan tanpa mengubah makna.</p>
+</details>
+<details>
+<summary><h3>B. Aturan pembacaan lingkup (scope) dari luar ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini melatih pembacaan pernyataan bersarang dengan mengikuti urutan kuantor dari bagian terluar menuju predikat di bagian terdalam. Penentuan lingkup membantu menjelaskan nilai mana yang harus dipilih dan kapan pilihan itu dibuat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguraikan makna pernyataan dua kuantor dengan menyebutkan lingkup dan urutan pembacaannya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor terluar menentukan tuntutan awal terhadap variabel pertamanya.</li><li>Kuantor berikutnya dibaca setelah nilai variabel terluar ditetapkan atau dipertimbangkan.</li><li>Predikat di bagian terdalam dinilai setelah nilai semua variabel terkait tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lingkup kuantor adalah bagian rumus yang dikenai kuantor tersebut; dalam $\forall x(\exists y\,P(x,y))$, lingkup $\forall x$ mencakup seluruh bagian dalam tanda kurung. Kurung dapat memperjelas pengelompokan, sedangkan urutan kuantor tetap menjadi petunjuk penting tentang cara membaca pernyataan (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca $\forall x\exists y\,P(x,y)$ sebagai “untuk setiap $x$, terdapat $y$ sehingga $P(x,y)$,” kemudian periksa predikatnya. Baca $\exists x\forall y\,P(x,y)$ sebagai “terdapat $x$ sehingga untuk setiap $y$, $P(x,y)$”; penetapan $x$ terjadi sebelum tuntutan universal atas $y$ diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\forall x\exists y\,(y&gt;x)$ berarti untuk setiap bilangan bulat $x$ ada bilangan bulat $y$ yang lebih besar, misalnya $y=x+1$. Latihan: tuliskan dengan kata-kata $\exists x\forall y\,(x\geq y)$ pada domain bilangan bulat dan jelaskan urutan lingkupnya.</p>
+<h4>Batas Cakupan</h4><p>Pembacaan di sini menggunakan bentuk standar dengan dua kuantor; variasi tanda kurung yang kompleks dan evaluasi rumus bertingkat lebih panjang dibahas pada materi logika predikat lanjutan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan notasi pada Subbab A dan menyiapkan pembandingan pola universal-lalu-eksistensial serta eksistensial-lalu-universal (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membaca kuantor kedua seolah-olah berdiri sendiri dan mengabaikan nilai variabel yang sudah dikenai kuantor terluar.</p>
+</details>
+<details>
+<summary><h3>C. Contoh awal pola untuk setiap ada (∀x∃y)</h3></summary>
+<p><strong>Brief:</strong> Pola $\forall x\exists y$ menyatakan bahwa setiap objek pada domain memiliki setidaknya satu pasangan yang memenuhi hubungan tertentu. Pilihan pasangan $y$ boleh bergantung pada nilai $x$ yang sedang diperiksa.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan dan menilai satu pernyataan berpola $\forall x\exists y$ dengan menyebutkan peran masing-masing kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Makna “untuk setiap $x$” diikuti “ada $y$”.</li><li>Kemungkinan bahwa pasangan $y$ berbeda untuk nilai $x$ yang berbeda.</li><li>Pengujian pola melalui contoh konkret dan domain yang dinyatakan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\forall x\exists y\,P(x,y)$, setiap nilai $x$ dalam domain harus mempunyai sekurang-kurangnya satu nilai $y$ dalam domain sehingga $P(x,y)$ benar. Kuantor eksistensial berada di dalam lingkup kuantor universal, sehingga saksi $y$ dapat berubah mengikuti $x$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji pola ini, ambil sembarang nilai $x$ dari domain, lalu cari sedikitnya satu $y$ yang membuat predikat benar. Jika satu nilai $x$ tidak memiliki pasangan yang memenuhi predikat, pernyataan universal tersebut salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\forall x\exists y\,(x+y=0)$ benar karena untuk setiap $x$ dapat dipilih $y=-x$. Latihan: tentukan benar atau salah $\forall x\exists y\,(x&lt;y)$ pada domain bilangan asli $\{1,2,3,\ldots\}$ dan berikan pilihan $y$ yang sesuai untuk sembarang $x$.</p>
+<h4>Batas Cakupan</h4><p>Contoh berfokus pada relasi sederhana dan domain yang dinyatakan, bukan pada pembuktian umum dengan teknik formal atau pembahasan himpunan kosong.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan aturan pembacaan pada Subbab B dan menjadi pembanding langsung bagi pola $\exists x\forall y$ pada Subbab D (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menuntut satu nilai $y$ yang sama untuk semua $x$, padahal pola ini hanya mensyaratkan adanya pasangan $y$ bagi setiap $x$.</p>
+</details>
+<details>
+<summary><h3>D. Contoh awal pola ada untuk setiap (∃x∀y)</h3></summary>
+<p><strong>Brief:</strong> Pola $\exists x\forall y$ menyatakan adanya satu objek $x$ yang memenuhi hubungan dengan setiap objek $y$ dalam domain. Berbeda dari pola pada subbab sebelumnya, nilai $x$ harus dipilih sebelum semua nilai $y$ diperiksa.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menafsirkan pernyataan berpola $\exists x\forall y$ dan membedakannya dari pernyataan berpola $\forall x\exists y$.</p>
+<h4>Poin bahasan</h4><ul><li>Makna “ada $x$” yang memenuhi tuntutan untuk seluruh $y$.</li><li>Peran satu saksi tetap bagi kuantor eksistensial terluar.</li><li>Pengaruh domain terhadap kebenaran pernyataan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\exists x\forall y\,P(x,y)$, harus ada satu nilai $x$ dalam domain sehingga $P(x,y)$ benar untuk setiap nilai $y$ dalam domain. Kuantor eksistensial terluar memilih saksi yang sama untuk seluruh pemeriksaan universal (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji pola ini, cari satu kandidat $x$, lalu periksa apakah predikat berlaku bagi setiap $y$; jika setiap kandidat $x$ gagal untuk setidaknya satu $y$, pernyataan salah. Dalam $\exists x\forall y\,P(x,y)$, jangan mengganti saksi $x$ pada setiap langkah pemeriksaan $y$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, $\exists x\forall y\,(x\leq y)$ salah karena tidak ada bilangan bulat terkecil. Latihan: tentukan benar atau salah $\exists x\forall y\,(x+y=y)$ pada domain bilangan bulat dan jelaskan nilai $x$ yang diuji.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pola dan evaluasi contoh, tanpa membahas kuantor pada domain yang berubah-ubah atau teknik pembuktian formal.</p>
+<h4>Keterkaitan</h4><p>Pemahaman pola $\forall x\exists y$ menjadi pembanding, sedangkan pengamatan variabel dan domain pada subbab ini mendukung pemetaan batas domain di Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah membolehkan saksi $x$ berubah-ubah untuk setiap $y$, sehingga pola tersebut keliru dibaca seperti $\forall y\exists x$.</p>
+</details>
+<details>
+<summary><h3>E. Identifikasi variabel bebas dan terikat pada predikat majemuk</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan variabel yang berada dalam lingkup kuantor dari variabel yang belum diikat oleh kuantor. Pemeriksaan dilakukan pada rumus yang dapat memuat beberapa predikat dan penghubung logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menandai variabel bebas dan variabel terikat pada rumus predikat majemuk dengan menyertakan lingkup kuantor yang mengikatnya.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor mengikat kemunculan variabel yang berada dalam lingkupnya.</li><li>Variabel bebas adalah variabel yang kemunculannya tidak terikat oleh kuantor terkait.</li><li>Rumus majemuk dapat memiliki beberapa lingkup dan kemunculan variabel yang perlu ditelaah secara terpisah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kemunculan variabel disebut terikat jika berada dalam lingkup kuantor yang menggunakan variabel tersebut, misalnya $x$ pada $\forall x\,P(x)$. Variabel disebut bebas jika tidak diikat oleh kuantor dalam rumus, seperti $z$ pada $\forall x\,(P(x)\land Q(z))$ (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengidentifikasi variabel, tandai setiap kuantor beserta lingkupnya, lalu cocokkan nama variabel yang dikuantifikasi dengan setiap kemunculannya di dalam lingkup tersebut. Pada $\forall x\,(P(x,y)\land\exists y\,Q(x,y))$, kemunculan $x$ terikat oleh kuantor universal, sedangkan kemunculan $y$ pada $P(x,y)$ bebas dan kemunculan $y$ pada $Q(x,y)$ terikat oleh kuantor eksistensial lokal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam $\exists a\,(R(a,b)\land\forall b\,S(a,b))$, kemunculan $a$ terikat, kemunculan $b$ pada $R(a,b)$ bebas, dan kemunculan $b$ pada $S(a,b)$ terikat oleh kuantor di dalam kurung. Latihan: tandai semua kemunculan variabel bebas dan terikat pada $\forall x\,(P(x,z)\lor\exists z\,Q(x,z))$.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan ini mencakup identifikasi variabel pada rumus sederhana, bukan aturan penggantian variabel atau transformasi rumus yang memerlukan penghindaran benturan nama.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memanfaatkan pemahaman lingkup dari Subbab B dan mendukung ketelitian dalam membaca predikat serta kuantor bersarang (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan umum ialah menganggap semua kemunculan nama variabel otomatis terikat oleh kuantor terdekat tanpa memeriksa lingkupnya.</p>
+</details>
+<details>
+<summary><h3>F. Pemetaan batas domain untuk masing-masing variabel</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memetakan domain yang menjadi batas nilai bagi setiap variabel dalam pernyataan berkuantor. Domain perlu dinyatakan dengan jelas karena perubahan domain dapat mengubah nilai kebenaran suatu kalimat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mencatat domain bagi setiap variabel dan menggunakannya untuk menafsirkan satu pernyataan dengan kuantor bersarang.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menyediakan himpunan nilai yang dapat diambil oleh variabel.</li><li>Domain dapat dinyatakan secara global atau dirinci bagi variabel yang berbeda.</li><li>Nilai kebenaran kalimat kuantor ditentukan dengan memperhatikan domain dan predikat sekaligus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain suatu variabel adalah himpunan objek yang menjadi cakupan kuantornya; misalnya $\forall x\in\mathbb{Z}$ membatasi $x$ pada bilangan bulat. Jika domain variabel berbeda, penulisannya perlu menegaskan masing-masing batas, seperti $\forall x\in A\,\exists y\in B\,P(x,y)$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai rumus, tuliskan domain untuk setiap variabel, kemudian periksa kuantor dari luar ke dalam dengan hanya menggunakan nilai yang diizinkan. Contohnya, $\forall x\in\mathbb{Z}\,\exists y\in\mathbb{Z}\,(y=x+1)$ benar, sedangkan jika $y$ dibatasi pada himpunan $\{0\}$, kebenarannya tidak otomatis berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk $x\in\{1,2\}$ dan $y\in\{2,3\}$, kalimat $\forall x\exists y\,(x&lt;y)$ benar: bagi $x=1$ dapat dipilih $y=2$, sedangkan bagi $x=2$ dapat dipilih $y=3$. Latihan: untuk domain yang sama, tentukan nilai kebenaran $\exists y\forall x\,(x&lt;y)$ dan tuliskan saksi atau alasan kegagalannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada domain yang ditentukan secara eksplisit, tanpa mengembangkan pembahasan domain kosong atau semantik model secara formal.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum pengaruh urutan kuantor dari Subbab C dan D serta ketelitian variabel dari Subbab E, sebagai dasar untuk mempelajari negasi kalimat berkuantor (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menilai pernyataan hanya dari bentuk predikat tanpa memeriksa apakah nilai saksi yang diperlukan termasuk dalam domain variabelnya.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Urutan kuantor mempengaruhi arti</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji kapan dua kuantor dapat ditukar tanpa mengubah makna (sejenis) dan kapan penukaran kuantor mengubah nilai kebenaran secara drastis (berbeda jenis).</p>
-  <details>
-  <summary><h3>A. Mengapa $\forall x\, \exists y\, P(x, y)$ tidak sama dengan $\exists y\, \forall x\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan ketergantungan variabel: pada $\forall x\,\exists y$, $y$ boleh bergantung pada $x$; pada $\exists y\,\forall x$, $y$ harus konstan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan secara formal maupun dengan contoh numerik bahwa $\forall x\,\exists y\, P(x, y) \not\equiv \exists y\,\forall x\, P(x, y)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menguji predikat aritmetika $x + y = 0$ pada $\mathbb{R}$.</li>
-    <li>Menguji predikat pertidaksamaan $x < y$ pada $\mathbb{Z}$.</li>
-    <li>Menunjukkan bahwa $\exists y\,\forall x\, P(x, y)$ lebih kuat daripada $\forall x\,\exists y\, P(x, y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Implikasi satu arah selalu berlaku: $\exists y\,\forall x\, P(x, y) \to \forall x\,\exists y\, P(x, y)$ adalah valid (jika satu $y_0$ berlaku bagi semua $x$, maka tiap $x$ tinggal memakai $y_0$), tetapi konversnya tidak berlaku umum.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membedakan dua kalimat: (1) uji apakah satu konstanta $y_0$ bekerja untuk semua $x$, (2) uji apakah kita bisa menulis rumus $y = f(x)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{Z}$, $P(x, y): x < y$. Kalimat $\forall x\,\exists y\,(x < y)$ bernilai B (ambil $y = x + 1$). Namun $\exists y\,\forall x\,(x < y)$ bernilai S karena tidak ada bilangan bulat terbesar yang melampaui semua $x$ (jika diusulkan $y_0$, ambil $x = y_0$ sehingga $y_0 < y_0$ salah). Latihan: Bandingkan kedua urutan untuk $P(x, y): x \cdot y = 0$ pada $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian formal implikasi satu arah menggunakan aturan inferensi ada di Buku 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.E dan memperkuat pembedaan Bab 5 vs. Bab 6. (Sumber: Rosen 2019, Ch. 1.5; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap menukar posisi dua kuantor yang berbeda jenis hanya mengubah gaya bahasa tanpa mengubah nilai kebenaran.</p>
-  </details>
-  <details>
-  <summary><h3>B. Mengapa kuantor sejenis boleh ditukar</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan sifat komutatif pada pasangan $\forall x\,\forall y$ dan pasangan $\exists x\,\exists y$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan hukum pertukaran kuantor sejenis dengan tepat dan mengenali syaratnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan kesetaraan $\forall x\,\forall y\, P(x, y) \equiv \forall y\,\forall x\, P(x, y)$.</li>
-    <li>Menjelaskan kesetaraan $\exists x\,\exists y\, P(x, y) \equiv \exists y\,\exists x\, P(x, y)$.</li>
-    <li>Menekankan syarat penting: tidak ada kuantor jenis lain yang menyelip di antara keduanya.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hukum pertukaran kuantor sejenis berlaku apabila dua kuantor sejenis berdampingan langsung: $\forall x\,\forall y\, P(x, y) \equiv \forall y\,\forall x\, P(x, y)$ dan $\exists x\,\exists y\, P(x, y) \equiv \exists y\,\exists x\, P(x, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum menukar $Q_1 x$ dan $Q_2 y$, pastikan keduanya sama-sama $\forall$ atau sama-sama $\exists$ serta berdampingan tanpa diselipi kuantor lain.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, $\forall x\,\forall y\,(x + y = y + x)$ dan $\forall y\,\forall x\,(x + y = y + x)$ sama-sama bernilai B. Demikian pula $\exists x\,\exists y\,(x^2 + y^2 = 5)$ dan $\exists y\,\exists x\,(x^2 + y^2 = 5)$ sama-sama B (misal $x=1, y=2$). Latihan: Apakah $\forall x\,\exists y\,\forall z\, P(x, y, z)$ boleh ditukar menjadi $\forall z\,\exists y\,\forall x\, P(x, y, z)$?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada domain tetap yang tidak bergantung pada variabel luar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar Bab 3 dan Bab 4. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar $\forall x$ dan $\forall z$ melompati $\exists y$ yang berada di tengah sehingga ketergantungan $y$ terhadap $x$ dan $z$ berubah.</p>
-  </details>
-  <details>
-  <summary><h3>C. Analogi bahasa sehari-hari untuk urutan kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan kalimat seperti 'Setiap orang menyukai seseorang' dari 'Ada seseorang yang disukai semua orang'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan nuansa kalimat alami ke urutan kuantor yang tepat tanpa tertukar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menganalisis pasangan kalimat 'Setiap kota memiliki bandara' vs. 'Ada satu bandara yang berada di setiap kota'.</li>
-    <li>Menganalisis pasangan kalimat 'Setiap kunci membuka satu pintu' vs. 'Ada satu pintu yang dibuka semua kunci'.</li>
-    <li>Mengenali ambiguitas kalimat pasif dalam bahasa Indonesia.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pola alami 'Setiap $A$ [relasi] suatu $B$' biasanya bermakna $\forall x\,\exists y\, R(x, y)$, sedangkan 'Ada satu $B$ yang [relasi] oleh semua $A$' bermakna $\exists y\,\forall x\, R(x, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji apakah benda $B$ boleh berbeda-beda untuk tiap $A$ (pakai $\forall\exists$) atau wajib satu benda tunggal (pakai $\exists\forall$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal domain siswa = {Ani, Budi} dan buku = {Novel, Komik}. Jika Ani meminjam Novel dan Budi meminjam Komik, maka 'Setiap siswa meminjam suatu buku' ($\forall x\,\exists y\, P(x, y)$) bernilai B, sedangkan 'Ada satu buku yang dipinjam semua siswa' ($\exists y\,\forall x\, P(x, y)$) bernilai S. Latihan: Buatlah satu kasus nyata pada domain mahasiswa dan mata kuliah di mana $\exists y\,\forall x$ bernilai S tetapi $\forall x\,\exists y$ bernilai B!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pragmatika linguistik tingkat lanjut; fokus pada representasi logika predikat baku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan konteks translasi di Bab 8. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerjemahkan 'Semua orang memiliki ibu' sebagai $\exists y\,\forall x\, M(y, x)$ seolah semua manusia beribu satu orang yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>D. Dampak pergantian domain terhadap perbandingan urutan</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan bagaimana kalimat $\exists y\,\forall x\, P(x, y)$ bisa berubah dari S menjadi B saat domain dipersempit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi ulang pasangan urutan kuantor ketika domain diubah antara $\mathbb{N}, \mathbb{Z}, \mathbb{Q}, \mathbb{R}$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Membandingkan $\exists y\,\forall x\,(y \le x)$ pada $\mathbb{Z}$ (S) vs. $\mathbb{N} = \{1, 2, 3, \dots\}$ (B, dengan $y=1$).</li>
-    <li>Membandingkan $\forall x\,\exists y\,(x \cdot y = 1)$ pada $\mathbb{Z}$ (S) vs. $\mathbb{R} \setminus \{0\}$ (B).</li>
-    <li>Menegaskan bahwa nilai kebenaran kuantor tidak bermakna tanpa domain yang jelas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai kebenaran kalimat berkuantor bergantung pada pasangan (rumus, domain). Mengubah domain dapat mengubah hasil $\forall x\,\exists y$ maupun $\exists y\,\forall x$ secara terpisah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu tuliskan domain tepat di samping kuantor atau di awal soal sebelum mengevaluasi pasangan saksi/penyangkal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\forall x\,\exists y\,(x = 2y)$. Pada domain $\mathbb{R}$, kalimat B (pilih $y = x/2$). Pada domain $\mathbb{Z}$, kalimat S (ambil $x = 3$, tidak ada $y \in \mathbb{Z}$ dengan $2y = 3$). Latihan: Uji $\exists y\,\forall x\,(x \ge y)$ pada domain $\mathbb{N}$ dan pada domain $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya membahas domain non-kosong; kasus domain kosong diulas khusus pada Bab 11.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat kewaspadaan domain dari Buku 09 ke Bab 11. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghafal nilai kebenaran sebuah rumus tanpa memeriksa apakah saksi berada di dalam domain yang diminta.</p>
-  </details>
-  <details>
-  <summary><h3>E. Membuktikan ketidaksamaan dua urutan dengan satu model kecil</h3></summary>
-  <p><strong>Catatan:</strong> Membangun domain kecil 2 elemen sebagai cara tercepat membuktikan bahwa dua urutan kuantor tidak ekuivalen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang model hingga 2 elemen di mana $\forall x\,\exists y\, P(x, y)$ bernilai B tetapi $\exists y\,\forall x\, P(x, y)$ bernilai S.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menetapkan domain $D = \{a, b\}$ dan menentukan nilai B/S untuk 4 pasangan terurut.</li>
-    <li>Menunjukkan dengan matriks identitas bahwa $\forall x\,\exists y$ = B dan $\exists y\,\forall x$ = S.</li>
-    <li>Menyimpulkan ketidakekuivalenan logis dari satu model pembeda.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua formula logika dikatakan tidak ekuivalen ($A \not\equiv B$) bila terdapat minimal satu model (domain + tafsir predikat) yang memberi nilai B pada salah satunya dan S pada lainnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memisahkan $\forall x\,\exists y\, P(x, y)$ dan $\exists y\,\forall x\, P(x, y)$, gunakan relasi kesamaan $P(x, y) \equiv (x = y)$ pada domain $D = \{a, b\}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ambil $D = \{0, 1\}$ dan $P(x, y): (x = y)$. Pasangan benar hanya $(0, 0)$ dan $(1, 1)$. Cek $\forall x\,\exists y\,(x=y)$: untuk $0$ ada $0$, untuk $1$ ada $1$ $\to$ B. Cek $\exists y\,\forall x\,(x=y)$: jika $y=0$, gagal pada $x=1$; jika $y=1$, gagal pada $x=0$ $\to$ S. Latihan: Cari satu relasi $Q(x, y)$ pada $D = \{0, 1\}$ yang membuat keduanya bernilai B!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teori model formal tingkat lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan teknik contoh penyangkal pada Bab 14 dan Bab 16. (Sumber: Stanford Encyclopedia of Philosophy, <em>Classical Logic</em>).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membuktikan $\forall x\,\exists y\, P \not\equiv \exists y\,\forall x\, P$ menggunakan domain 1 elemen (karena pada 1 elemen keduanya selalu identik!).</p>
-  </details>
+<summary><h2>Bab 2: Pengaruh urutan kuantor terhadap makna</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana pertukaran urutan kuantor mengubah makna, kekuatan pernyataan, dan pola pemilihan saksi. Pembahasan dibatasi pada predikat dua variabel dan contoh dasar; untuk landasan kuantor, lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis makna ∀x∃y P(x,y) dengan ketergantungan saksi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menafsirkan pernyataan berkuantor universal yang diikuti kuantor eksistensial. Fokusnya ialah bahwa saksi untuk $y$ boleh dipilih setelah nilai $x$ diketahui, sehingga saksi dapat berbeda untuk nilai $x$ yang berbeda.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan makna $\forall x\exists y\,P(x,y)$ dan menentukan saksi yang sesuai untuk setiap nilai $x$ dalam suatu domain terbatas.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan pembacaan: untuk setiap $x$ dalam domain, terdapat setidaknya satu $y$ yang memenuhi $P(x,y)$.</li><li>Pilihan $y$ bergantung pada nilai $x$ yang sedang diperiksa; tidak disyaratkan satu nilai $y$ yang berlaku untuk semua $x$.</li><li>Dalam domain terbatas, kebenaran dapat diuji dengan memeriksa setiap $x$ dan mencari paling sedikit satu pasangan yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $D$ untuk kedua variabel, $\forall x\exists y\,P(x,y)$ benar jika untuk setiap $a\in D$ terdapat $b\in D$ sehingga $P(a,b)$ benar. Saksi eksistensial dapat dinyatakan sebagai fungsi pilihan $f$ dengan syarat $P(x,f(x))$ untuk setiap $x\in D$, jika pemilihan tersebut dapat dirumuskan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa pernyataan dalam urutan kuantornya: ambil sembarang $x$, lalu cari nilai $y$ yang membuat $P(x,y)$ benar. Untuk menolak pernyataan, cukup temukan satu $x$ yang tidak memiliki satu pun pasangan $y$ yang memenuhi predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan bulat dan $P(x,y)$ berupa $y=x+1$, pernyataan $\forall x\exists y\,P(x,y)$ benar: bagi setiap $x$, pilih $y=x+1$. Latihan: pada domain $\{1,2,3\}$, tentukan benar atau salahnya $\forall x\exists y\,(x+y=4)$ dan tuliskan saksi $y$ untuk setiap $x$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas keberadaan fungsi pilihan dalam konteks teori himpunan; materi lanjutan dapat dirujuk pada pembahasan kuantor dan fungsi dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan predikat menjadi prasyarat, sedangkan variasi urutan kuantor pada Subbab B dan C menjadi penerapan langsungnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap bahwa satu saksi $y$ harus berlaku bagi semua $x$, padahal tuntutan itu tidak terkandung dalam urutan $\forall x\exists y$.</p>
+</details>
+<details>
+<summary><h3>B. Analisis makna ∃y∀x P(x,y) dengan saksi tunggal seragam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan pernyataan yang terlebih dahulu memilih satu nilai $y$, kemudian menuntut agar nilai itu memenuhi predikat untuk setiap $x$. Saksi eksistensial harus tetap sama sepanjang pemeriksaan universal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan peran saksi pada $\exists y\forall x\,P(x,y)$ dari saksi pada $\forall x\exists y\,P(x,y)$ melalui contoh dan kontra contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pernyataan menyatakan adanya satu $y$ yang memenuhi $P(x,y)$ untuk semua nilai $x$ dalam domain.</li><li>Nilai $y$ dipilih sebelum semua $x$ diperiksa, sehingga tidak boleh berubah ketika $x$ berubah.</li><li>Untuk membuktikan pernyataan, tunjukkan saksi lalu verifikasi predikat untuk seluruh nilai $x$; untuk menyangkalnya, tunjukkan bahwa setiap calon saksi gagal pada suatu $x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists y\forall x\,P(x,y)$ benar pada domain $D$ jika terdapat $b\in D$ sehingga untuk setiap $a\in D$, $P(a,b)$ benar. Nilai $b$ itu merupakan saksi tunggal seragam terhadap seluruh pilihan $x$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun pembuktian dengan memilih calon $b$ terlebih dahulu, kemudian ambil sembarang $x$ dan buktikan $P(x,b)$. Dalam pemeriksaan hingga, cari satu kolom $y$ yang seluruh pasangannya terhadap baris-baris $x$ memenuhi predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan bulat dan $P(x,y)$ berupa $x+y=x$, pernyataan $\exists y\forall x\,P(x,y)$ benar dengan saksi $y=0$. Latihan: pada domain $\{1,2,3\}$, tentukan apakah $\exists y\forall x\,(x+y=4)$ benar; jika salah, tunjukkan mengapa setiap calon $y$ gagal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menelaah kuantor eksistensial dan universal pada predikat dua variabel, bukan kuantor bertingkat yang lebih panjang atau kuantor dalam bahasa formal tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Konsep saksi eksistensial melanjutkan pemahaman tentang pembuktian pernyataan berkuantor dan menjadi dasar perbandingan nilai kebenaran pada Subbab C (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah mengganti saksi $y$ ketika menemukan nilai $x$ yang tidak cocok, padahal $\exists y\forall x$ mensyaratkan satu saksi yang tetap.</p>
+</details>
+<details>
+<summary><h3>C. Perbandingan nilai kebenaran pada persamaan x + y = 0 di ℝ</h3></summary>
+<p><strong>Brief:</strong> Persamaan $x+y=0$ digunakan untuk membandingkan dua urutan kuantor pada domain bilangan real. Contoh ini memperlihatkan bahwa setiap bilangan real memiliki lawan aditif, tetapi tidak ada satu bilangan real yang menjadi lawan aditif bagi semua bilangan real.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran kedua urutan kuantor untuk $x+y=0$ di $\mathbb{R}$ dan memberikan alasan menggunakan saksi atau kontra contoh.</p>
+<h4>Poin bahasan</h4><ul><li>$\forall x\exists y\,(x+y=0)$ benar karena untuk setiap $x\in\mathbb{R}$ dapat dipilih $y=-x$.</li><li>$\exists y\forall x\,(x+y=0)$ salah karena satu nilai $y$ tidak dapat memenuhi persamaan untuk semua $x$.</li><li>Perbedaan terletak pada ketergantungan saksi: pada urutan pertama $y$ berubah mengikuti $x$, sedangkan pada urutan kedua $y$ harus tetap.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Di sini kedua kuantor berkisar pada $\mathbb{R}$ dan predikatnya adalah $P(x,y)\equiv x+y=0$. Negasi kedua bentuknya ialah $\exists x\forall y\,(x+y\ne0)$ dan $\forall y\exists x\,(x+y\ne0)$, sesuai aturan negasi kuantor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk bentuk pertama, ambil sembarang $x$ dan tetapkan $y=-x$, lalu substitusikan sehingga $x+(-x)=0$. Untuk bentuk kedua, calon saksi apa pun $y$ digagalkan dengan memilih $x=1-y$, sebab $x+y=1\ne0$.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika $x=7$, saksi bagi bentuk pertama adalah $y=-7$; jika $x=-2$, saksinya $y=2$. Latihan: tuliskan satu saksi untuk $x=3{,}5$, lalu buktikan bahwa bentuk $\exists y\forall x\,(x+y=0)$ salah dengan memilih $x$ yang bergantung pada calon saksi $y$.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menggunakan sifat dasar penjumlahan bilangan real; pembuktian aksiomatik struktur bilangan real berada di luar cakupan dan dapat dipelajari dalam buku analisis real.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan pola saksi pada Subbab A dan B serta menyiapkan pembahasan kalimat alami yang maknanya peka terhadap urutan kuantor (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering muncul ialah menyimpulkan kedua bentuk sama-sama benar karena untuk setiap $x$ memang dapat ditemukan lawannya, tanpa memeriksa tuntutan saksi tetap pada bentuk kedua.</p>
+</details>
+<details>
+<summary><h3>D. Pasangan kalimat alami yang berubah arti saat kuantor ditukar</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerjemahkan urutan kuantor ke dalam kalimat bahasa Indonesia agar perubahan makna dapat dikenali tanpa bergantung pada simbol semata. Contoh dipilih dengan domain dan relasi yang dinyatakan secara jelas untuk menghindari ambiguitas.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan dua kalimat alami yang menyatakan urutan kuantor berbeda dan menjelaskan perubahan maknanya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Pasangan bentuk umum: “Untuk setiap $x$, ada $y$ yang memenuhi $P(x,y)$” dan “Ada $y$ yang untuk setiap $x$ memenuhi $P(x,y)$”.</li><li>Contoh relasional: pada himpunan orang dan buku, “setiap orang membaca suatu buku” tidak sama dengan “ada satu buku yang dibaca setiap orang”.</li><li>Frasa seperti “suatu buku” dapat menyatakan pilihan yang berbeda bagi tiap orang atau satu buku yang sama; penulisan formal menghilangkan keraguan tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $P(x,y)$ berarti “orang $x$ membaca buku $y$”, maka bentuk pertama ialah $\forall x\exists y\,P(x,y)$ dan bentuk kedua ialah $\exists y\forall x\,P(x,y)$. Domain $x$ adalah orang yang dibahas, sedangkan domain $y$ adalah buku yang dibahas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain kedua variabel dan makna predikat, lalu terjemahkan kuantor dari kiri ke kanan. Uji apakah objek yang diperkenalkan oleh “ada” boleh berubah mengikuti objek universal; jika boleh berubah, gunakan $\forall x\exists y$, dan jika harus tetap sama, gunakan $\exists y\forall x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam sebuah kelas, “setiap siswa meminjam suatu buku” mengizinkan buku berbeda bagi siswa yang berbeda, sedangkan “ada satu buku yang dipinjam setiap siswa” menunjuk buku yang sama untuk seluruh kelas. Latihan: formalkan kedua kalimat tersebut dengan predikat $M(s,b)$, lalu jelaskan perbedaan maknanya dalam dua kalimat.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini mengandaikan domain orang dan buku telah ditentukan serta tidak membahas implikatur atau konteks pragmatik dalam percakapan sehari-hari.</p>
+<h4>Keterkaitan</h4><p>Penerjemahan ini mengandalkan pengenalan kuantor dan predikat, lalu mengantar peserta didik pada hubungan implikasi formal di Subbab E (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membaca “ada suatu buku” pada kedua kalimat sebagai buku yang sama, tanpa memperhatikan posisi kuantor eksistensial.</p>
+</details>
+<details>
+<summary><h3>E. Hubungan implikasi satu arah ∃y∀x P(x,y) → ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membuktikan bahwa pernyataan dengan saksi seragam mengimplikasikan pernyataan yang mengizinkan saksi bergantung pada $x$. Arah sebaliknya tidak berlaku secara umum, sebagaimana ditunjukkan oleh contoh persamaan pada $\mathbb{R}$.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan implikasi $\exists y\forall x\,P(x,y)\to\forall x\exists y\,P(x,y)$ dan memberikan kontra contoh untuk implikasi kebalikannya.</p>
+<h4>Poin bahasan</h4><ul><li>Jika terdapat satu $y_0$ yang memenuhi $P(x,y_0)$ untuk setiap $x$, maka untuk setiap $x$ dapat dipilih $y_0$ sebagai saksinya.</li><li>Implikasi tersebut berlaku ketika kedua bentuk memakai domain dan predikat yang sama.</li><li>Implikasi balik tidak dijamin, sebab saksi yang tersedia untuk satu $x$ mungkin berbeda dari saksi untuk $x$ yang lain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain tak kosong yang sama, $\exists y\forall x\,P(x,y)$ menyatakan adanya saksi seragam, sedangkan $\forall x\exists y\,P(x,y)$ menyatakan tersedianya saksi untuk setiap $x$. Simbol $\to$ menyatakan implikasi material: jika anteseden benar, konsekuen harus benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil saksi $y_0$ dari anteseden $\exists y\forall x\,P(x,y)$; untuk sembarang $x$, berlaku $P(x,y_0)$, sehingga saksi bagi kuantor eksistensial pada konsekuen dapat dipilih sebagai $y_0$. Untuk membantah implikasi balik, cari predikat yang membuat bentuk pertama pada pasangan urutan salah dan bentuk kedua benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk $P(x,y)\equiv x+y=0$ di $\mathbb{R}$, bentuk $\exists y\forall x\,P(x,y)$ salah, sedangkan $\forall x\exists y\,P(x,y)$ benar; karena itu pasangan ini menunjukkan bahwa implikasi kebalikan tidak berlaku umum. Latihan: tuliskan bukti formal implikasi satu arah dengan saksi $y_0$ dan gunakan persamaan tersebut sebagai kontra contoh arah balik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas implikasi antara dua pola kuantor dengan domain yang sama; perubahan domain atau predikat harus dianalisis terpisah.</p>
+<h4>Keterkaitan</h4><p>Pembuktian memakai aturan kuantor dan strategi saksi yang telah dipelajari, lalu dapat dilanjutkan ke pembuktian formal dan negasi pernyataan berkuantor (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menganggap implikasi satu arah sebagai kesetaraan, padahal saksi yang bergantung pada $x$ belum tentu dapat diganti dengan satu saksi seragam.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Kuantor universal ganda</h2></summary>
-<p><strong>Catatan:</strong> Bab ini fokus pada pola $\forall x\,\forall y\, P(x, y)$: artinya berlaku untuk seluruh pasangan $(x, y)$, metode pembuktian dengan variabel sembarang, dan cara meruntuhkannya dengan satu pasangan penyangkal.</p>
-  <details>
-  <summary><h3>A. Makna $\forall x\,\forall y\, P(x, y)$ pada seluruh pasangan</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan kuantor universal ganda sebagai pernyataan atas produk Kartesius $D_x \times D_y$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jumlah pasangan yang harus diperiksa pada domain hingga dan menafsirkan maknanya pada domain tak hingga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan hubungan $\forall x\,\forall y\, P(x, y)$ dengan seluruh anggota $D_x \times D_y$.</li>
-    <li>Membedakan pasangan $(x, y)$ dengan $x = y$ yang ikut diperiksa kecuali secara eksplisit dikecualikan.</li>
-    <li>Mengilustrasikan contoh sifat aljabar dasar seperti komutatif dan distributif.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalimat $\forall x \in D_x\, \forall y \in D_y\, P(x, y)$ bernilai B jika dan hanya jika $P(x, y)$ bernilai B untuk setiap pasangan terurut $(x, y) \in D_x \times D_y$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika domain hingga berukuran $|D_x| = m$ dan $|D_y| = n$, maka total kasus yang wajib bernilai B adalah $m \times n$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $D = \{1, 2\}$, uji $\forall x\,\forall y\,(x + y \ge 2)$. Keempat pasangan: $(1,1) \to 2 \ge 2$ (B), $(1,2) \to 3 \ge 2$ (B), $(2,1) \to 3 \ge 2$ (B), $(2,2) \to 4 \ge 2$ (B). Hasil: B. Latihan: Jika $D = \{0, 1, 2\}$, berapa banyak pasangan yang harus diuji pada $\forall x\,\forall y\,(x \cdot y \ge 0)$?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Operasi formal produk Kartesius diulas lebih lengkap pada rumpun Teori Himpunan (Buku 20).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.B tentang sifat tukar kuantor sejenis. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menguji pasangan dengan $x \neq y$ padahal rumus tidak memuat syarat $x \neq y$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Mengecualikan pasangan sama ($x \neq y$)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan implikasi sebagai pagar syarat agar sifat hanya diuji pada dua elemen berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis pernyataan 'untuk setiap dua elemen berbeda' dengan notasi $\forall x\,\forall y\,((x \neq y) \to P(x, y))$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan mengapa konjungsi $(x \neq y) \land P(x, y)$ keliru dipakai di bawah $\forall x\,\forall y$.</li>
-    <li>Menguji pasangan $(x, x)$ pada implikasi: anteseden S membuat implikasi bernilai B secara hampa.</li>
-    <li>Menerapkan pada contoh jarak dua titik berbeda.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ungkapan 'untuk setiap $x$ dan $y$ yang berbeda berlaku $P(x, y)$' ditulis $\forall x\,\forall y\,((x \neq y) \to P(x, y))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu gunakan panah $\to$ (bukan $\land$) untuk menempelkan syarat $x \neq y$ di bawah kuantor universal ganda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{R}$, jarak dua titik berbeda selalu positif: $\forall x\,\forall y\,((x \neq y) \to |x - y| > 0)$. Saat $x = y$, anteseden $(x \neq y)$ bernilai S sehingga implikasi B; saat $x \neq y$, $|x - y| > 0$ bernilai B. Latihan: Uji apakah $\forall x\,\forall y\,((x \neq y) \land |x - y| > 0)$ bernilai B atau S pada $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan implikasi dengan pembatas domain diperdalam di Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 04 (implikasi) dengan kuantor bersarang. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis $\forall x\,\forall y\,((x \neq y) \land P(x, y))$ yang langsung gugur begitu memilih $x = y$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menyusun contoh penyangkal untuk $\forall x\,\forall y\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa satu pasangan tunggal $(x_0, y_0)$ yang melanggar $P$ sudah cukup membantah seluruh klaim.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mencari dan memverifikasi satu pasangan penyangkal untuk pernyataan universal ganda yang salah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mencari pasangan khusus (nol, negatif, pecahan, atau batas domain) yang berpotensi mematahkan predikat.</li>
-    <li>Menghitung kedua sisi pertidaksamaan atau persamaan secara eksplisit untuk pasangan $(x_0, y_0)$.</li>
-    <li>Menegaskan kaitan dengan negasi $\exists x\,\exists y\,\neg P(x, y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pernyataan $\forall x\,\forall y\, P(x, y)$ bernilai S jika dan hanya jika terdapat minimal satu pasangan $(x_0, y_0) \in D_x \times D_y$ sehingga $P(x_0, y_0)$ bernilai S.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah bantahan: (1) usulkan nilai spesifik $x_0$ dan $y_0$, (2) pastikan keduanya anggota domain, (3) hitung nilai predikat hingga jelas S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\forall x \in \mathbb{R}\,\forall y \in \mathbb{R}\,((x + y)^2 = x^2 + y^2)$. Ambil $x_0 = 1, y_0 = 2 \in \mathbb{R}$. Ruas kiri: $(1 + 2)^2 = 9$. Ruas kanan: $1^2 + 2^2 = 5$. Karena $9 \neq 5$, pernyataan bernilai S. Latihan: Berikan satu pasangan penyangkal pada $\mathbb{Z}$ untuk $\forall x\,\forall y\,(x - y = y - x)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup strategi pembuktian umum dengan induksi (dibahas di rumpun 03).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan teknik bukti singkat pada Bab 16. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyanggah klaim universal ganda hanya dengan mengatakan 'tidak selalu sama' tanpa menyebut pasangan angka konkret.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pasangan variabel dengan dua domain berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Menangani $\forall x \in A\, \forall y \in B\, P(x, y)$ ketika himpunan $A$ dan $B$ tidak sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi universal ganda atas dua himpunan berbeda dengan tepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjaga asal domain tiap variabel ($x \in A$, $y \in B$) tanpa tertukar.</li>
-    <li>Menghitung kasus produk $A \times B$ yang mungkin asimetris.</li>
-    <li>Menerapkan pada contoh himpunan bilangan ganjil dan genap.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $\forall x \in A\,\forall y \in B\, P(x, y)$, penukaran menjadi $\forall y \in B\,\forall x \in A\, P(x, y)$ tetap sah selama masing-masing variabel tetap terikat ke domain asalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Labeli domain secara eksplisit tepat setelah nama variabel: $\forall x \in A\,\forall y \in B$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $A = \{2, 4, 6\}$ (genap) dan $B = \{1, 3, 5\}$ (ganjil). Uji $\forall x \in A\,\forall y \in B\,(x + y \text{ ganjil})$. Total $3 \times 3 = 9$ pasangan: misalnya $2+1=3, 4+3=7, 6+5=11$, semuanya ganjil (B). Latihan: Apakah $\forall x \in A\,\forall y \in B\,(x \cdot y \text{ genap})$ juga bernilai B?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya memakai himpunan bilangan dasar; definisi operasi himpunan formal berada di Buku 20.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca untuk studi kasus jadwal (domain dosen & ruang) di Bab 18. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar posisi $x$ dan $y$ tanpa ikut memindahkan label domain $A$ dan $B$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Sifat aljabar dan ketidaksamaan dalam bentuk $\forall x\,\forall y$</h3></summary>
-  <p><strong>Catatan:</strong> Menulis ulang aksioma dan identitas matematika populer memakai kuantor universal ganda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah kalimat sifat aljabar menjadi notasi $\forall x\,\forall y$ dan sebaliknya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Komutatif penjumlahan/perkalian: $\forall x\,\forall y\,(x + y = y + x)$.</li>
-    <li>Sifat hasil kali nol: $\forall x\,\forall y\,(xy = 0 \leftrightarrow (x = 0 \lor y = 0))$.</li>
-    <li>Menghindari pemakaian kuantor tunggal ketika ada dua huruf bebas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap identitas aljabar yang memuat dua huruf bebas $x, y$ secara implisit membawa kuantor universal ganda $\forall x\,\forall y$ di depannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi semua variabel huruf pada identitas, tentukan domainnya (misal $\mathbb{R}$), lalu tambahkan $\forall$ di depan setiap huruf.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Untuk semua bilangan real $x, y$, berlaku $|xy| = |x|\cdot|y|$' ditulis $\forall x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(|xy| = |x||y|)$. Uji cepat $x=-3, y=4$: $|-12| = 12$ dan $|-3||4| = 3 \cdot 4 = 12$ (B). Latihan: Tuliskan sifat 'kuadrat selisih sama dengan selisih kuadrat ditambah suku silang' dalam notasi $\forall x\,\forall y$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian formal aksioma lapangan real tidak dilakukan di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca untuk Bab 13 (*Membaca pernyataan matematis*). (Sumber: Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menuliskan syarat $y \neq 0$ ketika memformalkan sifat pembagian $\forall x\,\forall y\,((y \neq 0) \to (x/y) \cdot y = x)$.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas makna, pemakaian, dan pengujian pernyataan berbentuk kuantor universal ganda pada domain yang dinyatakan dengan jelas. Pembahasan dibatasi pada dua variabel terikat dan tidak mencakup kuantor eksistensial maupun negasi kuantor secara mendalam; landasan formal dapat ditinjau dalam <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Makna dan lingkup ∀x∀y P(x,y) atas domain Cartesian</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan pembacaan kuantor universal ganda sebagai syarat yang harus dipenuhi oleh setiap pasangan terurut dari dua domain. Penekanan diberikan pada lingkup kuantor, pasangan terurut, dan pentingnya menyebutkan domain sebelum menilai kebenaran pernyataan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan makna $\forall x\in A\,\forall y\in B\,P(x,y)$ dan mengidentifikasi himpunan pasangan yang harus diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Simbol $\forall x\in A\,\forall y\in B$ menyatakan bahwa syarat berlaku untuk setiap pilihan $x$ dari $A$ dan setiap pilihan $y$ dari $B$.</li><li>Pasangan yang diuji adalah seluruh unsur produk Kartesius $A\times B=\{(x,y)\mid x\in A\land y\in B\}$; urutan koordinat penting ketika predikat bergantung berbeda pada variabel pertama dan kedua.</li><li>Predikat $P(x,y)$ menjadi kalimat tertutup setelah kedua variabel terikat oleh kuantor; domain menentukan nilai yang boleh dimasukkan ke dalamnya.</li><li>Jika $A$ atau $B$ kosong, pernyataan universal atas produk tersebut benar secara vakum karena tidak ada pasangan yang melanggar predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $A$ dan $B$, $\forall x\in A\,\forall y\in B\,P(x,y)$ berarti setiap $(x,y)\in A\times B$ memenuhi $P(x,y)$. Notasi ringkas $\forall x\forall y\,P(x,y)$ hanya aman digunakan setelah domain kedua variabel diketahui dari konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah pernyataan menjadi “ambil sembarang $x\in A$ dan sembarang $y\in B$; buktikan $P(x,y)$.” Untuk menguji kebenaran pada domain berhingga, susun semua pasangan dari $A\times B$ dan evaluasi predikat pada setiap pasangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika $A=\{1,2\}$, $B=\{0,1\}$, dan $P(x,y)$ berarti $x+y\geq 1$, pasangan yang harus diuji ialah $(1,0),(1,1),(2,0),(2,1)$; semuanya memenuhi predikat. Latihan: tuliskan $A\times B$ untuk $A=\{a,b\}$ dan $B=\{1,2,3\}$, lalu tentukan apakah setiap pasangan memenuhi $x\neq y$ dengan asumsi simbol berasal dari himpunan berbeda.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas perbandingan kuantor universal dengan kuantor eksistensial secara formal; topik tersebut dirujuk ke bab kuantor campuran pada buku logika predikat.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan variabel terikat menjadi prasyarat untuk memformalkan sifat operasi pada Subbab B dan mengikuti penjelasan kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap $\forall x\forall y$ hanya meminta satu pasangan contoh, padahal setiap pasangan dalam produk domain harus memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>B. Formalisasi sifat komutatif dan asosiatif operasi bilangan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menggunakan kuantor universal ganda untuk menyatakan sifat komutatif operasi biner pada domain bilangan. Sifat asosiatif diperkenalkan sebagai perluasan pola yang melibatkan tiga variabel, agar batas penggunaan dua kuantor tetap terlihat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan sifat komutatif dengan dua kuantor universal dan membedakan jumlah variabel yang diperlukan untuk menyatakan sifat asosiatif.</p>
+<h4>Poin bahasan</h4><ul><li>Operasi biner $\star$ pada himpunan $S$ memetakan setiap pasangan unsur $S\times S$ ke suatu hasil, yakni $a\star b\in S$.</li><li>Sifat komutatif menyatakan bahwa pertukaran dua masukan tidak mengubah hasil, sedangkan domain operasi harus disebutkan.</li><li>Sifat asosiatif membandingkan dua pengelompokan tiga masukan, sehingga bentuk umumnya memerlukan kuantor untuk $x,y,z$.</li><li>Sifat suatu operasi tidak otomatis berlaku pada semua operasi atau semua domain; klaim perlu diuji terhadap definisi operasi yang diberikan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Operasi $\star$ komutatif pada $S$ jika $\forall x\in S\,\forall y\in S\;(x\star y=y\star x)$. Operasi itu asosiatif pada $S$ jika $\forall x,y,z\in S\;((x\star y)\star z=x\star(y\star z))$, yang merupakan pernyataan universal tiga variabel.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memformalkan komutativitas, tentukan dahulu $S$ dan aturan $\star$, lalu nyatakan kesamaan hasil bagi sembarang $x,y\in S$. Untuk asosiativitas, gunakan tiga variabel dan bandingkan kedua pengelompokan tanpa menukar urutan unsur.</p>
+<h4>Contoh &amp; latihan</h4><p>Penjumlahan pada bilangan bulat komutatif: untuk setiap $x,y\in\mathbb Z$, berlaku $x+y=y+x$; penjumlahan juga asosiatif, dengan pernyataan memakai $x,y,z\in\mathbb Z$. Latihan: formalkan klaim bahwa perkalian bilangan real komutatif, kemudian tentukan apakah operasi pengurangan pada $\mathbb Z$ memenuhi klaim yang sama dengan menguji satu pasangan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teori struktur aljabar atau pembuktian aksioma operasi; rincian sifat operasi dirujuk ke buku aljabar abstrak.</p>
+<h4>Keterkaitan</h4><p>Notasi produk Kartesius pada Subbab A menjadi dasar, sedangkan keterampilan menguji pasangan dari Subbab C membantu membedakan klaim yang benar dan salah (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menuliskan sifat asosiatif dengan hanya dua variabel atau menganggap pertukaran urutan sama dengan perubahan pengelompokan.</p>
+</details>
+<details>
+<summary><h3>C. Uji kebenaran ∀x∀y dengan memeriksa pasangan kritis</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyusun strategi pemeriksaan pernyataan universal ganda dengan memanfaatkan struktur domain dan predikat. Untuk domain berhingga, semua pasangan dapat diperiksa; untuk domain tak berhingga, pasangan kritis membantu menemukan pola atau calon penyangkal, tetapi tidak menggantikan pembuktian umum.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memilih strategi pengujian yang tepat dan menjelaskan batas kesimpulan dari pemeriksaan pasangan pada domain berhingga maupun tak berhingga.</p>
+<h4>Poin bahasan</h4><ul><li>Pada domain berhingga, kebenaran universal ditentukan dengan memeriksa seluruh pasangan dalam $A\times B$, bukan hanya pasangan yang tampak representatif.</li><li>Pada domain tak berhingga, pasangan khusus dapat menguji klaim dan membantahnya, tetapi beberapa contoh yang berhasil tidak membuktikan klaim untuk semua pasangan.</li><li>Pasangan kritis dipilih berdasarkan bentuk predikat, misalnya nilai batas, unsur nol, unsur negatif, pasangan sama, atau pasangan dengan urutan dibalik.</li><li>Jika predikat berupa ketaksamaan, periksa nilai ekstrem atau kasus kesamaan; jika berupa kesamaan aljabar, sederhanakan kedua sisi untuk sembarang variabel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan kritis adalah pasangan $(x,y)$ yang dipilih untuk menyingkap kemungkinan kegagalan atau pola pada $P(x,y)$; istilah ini merupakan strategi pemeriksaan, bukan pengganti definisi kuantor. Untuk domain tak berhingga, pembuktian $\forall x\forall y\,P(x,y)$ tetap harus mencakup argumen yang berlaku bagi sembarang pasangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain dan bentuk predikat, lalu pilih metode: enumerasi lengkap untuk domain berhingga; pembuktian umum untuk klaim benar pada domain tak berhingga; atau pencarian pasangan yang membuat $P(x,y)$ salah untuk menguji klaim. Catat secara eksplisit apakah hasilnya merupakan bukti, pengujian terbatas, atau sanggahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim $\forall x,y\in\mathbb Z\;(x+y\geq x)$ gagal pada pasangan kritis $(0,-1)$ karena $-1\not\geq 0$; satu kegagalan cukup untuk menolak klaim. Latihan: uji klaim $\forall x,y\in\{1,2,3\}\;(x+y\leq 6)$ dengan enumerasi atau alasan yang mencakup seluruh pasangan, lalu nyatakan jumlah pasangan yang diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas optimasi algoritme untuk pencarian pasangan pada domain besar atau tak berhingga; pembahasan algoritmik dirujuk ke materi komputasi diskret.</p>
+<h4>Keterkaitan</h4><p>Daftar pasangan pada Subbab A dan formulasi sifat pada Subbab B menjadi prasyarat untuk memilih pemeriksaan yang efisien; prinsip pembuktian umum terkait dengan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan utama ialah menyimpulkan bahwa pernyataan universal benar setelah beberapa pasangan contoh berhasil, meskipun domainnya tak berhingga atau belum seluruhnya diperiksa.</p>
+</details>
+<details>
+<summary><h3>D. Hukum pertukaran urutan (∀x∀y P(x,y)) ≡ (∀y∀x P(x,y))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membahas bahwa dua kuantor universal sejenis dapat dipertukarkan urutannya tanpa mengubah makna, selama domain dan lingkup variabel tetap sama. Hukum ini dibedakan dari pertukaran kuantor yang jenisnya berbeda, yang pada umumnya tidak sah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dan menggunakan kesetaraan $\forall x\forall y\,P(x,y)\equiv\forall y\forall x\,P(x,y)$ pada domain yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Kedua urutan menuntut $P(x,y)$ benar untuk setiap pasangan yang diizinkan oleh domainnya.</li><li>Secara semantik, urutan pemeriksaan atas semua pasangan tidak mengubah himpunan pasangan yang harus memenuhi predikat.</li><li>Kesetaraan berlaku jika variabel terikat dan domain tetap terjaga; notasi dengan domain berbeda harus ditulis eksplisit.</li><li>Kesetaraan ini tidak berarti semua urutan kuantor dapat ditukar, khususnya ketika kuantor universal dan eksistensial bercampur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain tetap $A$ dan $B$, $\forall x\in A\,\forall y\in B\,P(x,y)$ setara dengan $\forall y\in B\,\forall x\in A\,P(x,y)$. Keduanya menyatakan bahwa setiap unsur produk $A\times B$ memenuhi $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan arah pertama, ambil sembarang $y\in B$, lalu sembarang $x\in A$; gunakan asumsi universal untuk memperoleh $P(x,y)$. Arah sebaliknya diperoleh dengan urutan pemilihan yang dibalik, tetap memakai pasangan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bilangan bulat, $\forall x\in\mathbb Z\,\forall y\in\mathbb Z\;(x+y=y+x)$ tetap setara ketika urutan kuantornya dibalik, karena kedua bentuk mencakup semua pasangan bilangan bulat. Latihan: tulis kedua urutan kuantor untuk $x\in\{1,2\}$ dan $y\in\{a,b\}$, lalu jelaskan mengapa himpunan pasangan yang tercakup tidak berubah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya membuktikan pertukaran dua kuantor universal dengan domain tetap; pertukaran kuantor campuran dan perubahan lingkup variabel dibahas pada materi negasi serta kuantor campuran.</p>
+<h4>Keterkaitan</h4><p>Konsep domain Cartesian dari Subbab A memberi dasar semantik hukum ini, sedangkan pembedaan lingkup kuantor sejalan dengan pembahasan formal Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menggeneralisasi hukum pertukaran dua kuantor universal menjadi izin untuk menukar sembarang kuantor tanpa memeriksa jenis dan domainnya.</p>
+</details>
+<details>
+<summary><h3>E. Penyangkal tunggal (x₀, y₀) untuk menggugurkan ∀x∀y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa satu pasangan yang memenuhi domain tetapi membuat predikat salah sudah cukup untuk menggugurkan pernyataan universal ganda. Pasangan tersebut berfungsi sebagai saksi kegagalan, bukan sebagai bukti bahwa semua pasangan gagal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membantah pernyataan $\forall x\in A\,\forall y\in B\,P(x,y)$ dengan menyajikan satu pasangan $\,(x_0,y_0)\in A\times B\,$ yang membuat $P(x_0,y_0)$ salah.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi dari klaim universal ganda memiliki bentuk $\exists x\in A\,\exists y\in B\,\neg P(x,y)$.</li><li>Penyangkal harus berasal dari domain yang dinyatakan; pasangan di luar domain tidak membantah klaim tersebut.</li><li>Langkah pemeriksaan meliputi substitusi nilai, evaluasi predikat, dan penjelasan kontradiksi terhadap klaim universal.</li><li>Satu penyangkal menggugurkan klaim, tetapi tidak menentukan apakah predikat salah pada satu, beberapa, atau hampir semua pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan $(x_0,y_0)$ disebut penyangkal bagi $\forall x\in A\,\forall y\in B\,P(x,y)$ jika $x_0\in A$, $y_0\in B$, dan $\neg P(x_0,y_0)$ benar. Secara logis, negasinya ialah $\neg(\forall x\in A\,\forall y\in B\,P(x,y))\equiv\exists x\in A\,\exists y\in B\,\neg P(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis klaim beserta domain, cari nilai yang berpeluang melanggar hubungan dalam $P$, lalu substitusikan pasangan calon tersebut. Verifikasi keanggotaan domain dan tunjukkan bahwa hasil substitusi membuat $P$ salah; jika salah satu syarat itu tidak terpenuhi, pasangan tersebut bukan penyangkal yang sah.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim $\forall x,y\in\mathbb R\;(x^2+y^2&gt;0)$ salah karena $(x_0,y_0)=(0,0)$ berada dalam $\mathbb R^2$ dan menghasilkan $0&gt;0$, yang salah. Latihan: bantah klaim $\forall x,y\in\mathbb Z\;(x-y\geq 0)$ dengan satu pasangan, lalu tuliskan negasi klaim menggunakan kuantor eksistensial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada penyangkal untuk dua kuantor universal dan tidak membahas strategi pembuktian eksistensial selain bentuk negasi yang diperlukan.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain pada Subbab A dan pemeriksaan pasangan kritis pada Subbab C mendukung pencarian penyangkal; kaidah pembuktian dan sanggahan juga dibahas oleh Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah memberikan pasangan yang membuat $P$ benar, atau pasangan di luar domain, lalu menyebutnya sebagai penyangkal bagi klaim universal.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Kuantor eksistensial ganda</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas pola $\exists x\,\exists y\, P(x, y)$: syarat minimal satu pasangan saksi, perbedaan dengan syarat dua objek berbeda ($x \neq y$), penukaran urutan sejenis, dan cara membuktikan nilai salahnya.</p>
-  <details>
-  <summary><h3>A. Makna $\exists x\,\exists y\, P(x, y)$ sebagai keberadaan pasangan</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan eksistensial ganda sebagai 'ada minimal satu pasangan $(x, y)$ yang memenuhi predikat'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan nilai B sebuah kalimat $\exists x\,\exists y\, P(x, y)$ cukup dengan satu pasangan angka valid.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan bahwa $x$ dan $y$ boleh bernilai sama kecuali ada syarat $x \neq y$.</li>
-    <li>Menekankan bahwa satu saksi pasangan sudah menyelesaikan pembuktian B.</li>
-    <li>Menghubungkan dengan sifat pertukaran $\exists x\,\exists y\, P \equiv \exists y\,\exists x\, P$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalimat $\exists x \in D_x\,\exists y \in D_y\, P(x, y)$ bernilai B jika dan hanya jika terdapat minimal satu pasangan $(x_0, y_0) \in D_x \times D_y$ sehingga $P(x_0, y_0)$ bernilai B.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membuktikan B: sebutkan $x_0$ dan $y_0$, pastikan keduanya anggota domain, lalu verifikasi kebenaran $P(x_0, y_0)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{Z}$, uji $\exists x\,\exists y\,(x^2 + y^2 = 13)$. Pilih $x_0 = 2, y_0 = 3 \in \mathbb{Z}$. Hitung $2^2 + 3^2 = 4 + 9 = 13$ (B). Jadi pernyataan bernilai B. Latihan: Cari satu pasangan $(x_0, y_0) \in \mathbb{Z}^+$ yang memenuhi $\exists x\,\exists y\,(x^2 - y^2 = 15)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada verifikasi keberadaan; algoritma sistematis mencari akar persamaan Diophantine di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.B tentang sifat tukar kuantor sejenis. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jika $x_0$ dan $y_0$ sama (misal $x_0 = y_0 = 0$), pasangan tersebut tidak sah padahal syarat $x \neq y$ tidak ditulis.</p>
-  </details>
-  <details>
-  <summary><h3>B. Syarat dua objek berbeda pada $\exists x\,\exists y$</h3></summary>
-  <p><strong>Catatan:</strong> Menekankan pemakaian konjungsi $\land$ (bukan implikasi $\to$) untuk membatasi kuantor eksistensial.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan kalimat 'terdapat dua bilangan berbeda sedemikian sehingga...' menjadi $\exists x\,\exists y\,((x \neq y) \land P(x, y))$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan bahaya menulis $\exists x\,\exists y\,((x \neq y) \to P(x, y))$ (otomatis B jika $x = y$!).</li>
-    <li>Menguji pasangan saksi pada syarat $x \neq y$ dan predikat $P(x, y)$ sekaligus.</li>
-    <li>Menerapkan pada klaim 'minimal ada dua solusi berbeda'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ungkapan 'ada dua elemen berbeda yang memenuhi $P$' ditulis $\exists x\,\exists y\,((x \neq y) \land P(x, y))$ (untuk satu properti: $(x \neq y) \land P(x) \land P(y)$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan operator $\land$ untuk memasang pembatas di dalam cakupan $\exists$; periksa kedua syarat (berbeda dan memenuhi $P$) pada saksi Anda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Ada dua bilangan bulat berbeda yang kuadratnya sama' ditulis $\exists x \in \mathbb{Z}\,\exists y \in \mathbb{Z}\,((x \neq y) \land (x^2 = y^2))$. Pilih $x_0 = 5, y_0 = -5$: benar $5 \neq -5$ dan $25 = 25$ (B). Latihan: Mengapa $\exists x \in \mathbb{R}\,\exists y \in \mathbb{R}\,((x \neq y) \to (x^2 + y^2 < 0))$ bernilai B secara menyesatkan?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan umum kuantor dengan implikasi vs. konjungsi dilanjutkan pada Bab 9 dan Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pasangan kontras bagi Bab 3.B. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai tanda panah $\to$ di dalam $\exists$ sehingga pasangan $(x, x)$ membuat kalimat bernilai B secara palsu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Membuktikan $\exists x\,\exists y\, P(x, y)$ bernilai salah</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa menyangkal eksistensial ganda menuntut pembuktian atas seluruh pasangan $(x, y)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa satu contoh gagal tidak cukup untuk membantah $\exists x\,\exists y\, P(x, y)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menghubungkan negasi $\neg(\exists x\,\exists y\, P) \equiv \forall x\,\forall y\,\neg P$.</li>
-    <li>Menggunakan sifat paritas, tanda positif/negatif, atau batas nilai untuk menyingkirkan semua pasangan sekaligus.</li>
-    <li>Memverifikasi domain hingga kecil dengan memeriksa seluruh pasangan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pernyataan $\exists x\,\exists y\, P(x, y)$ bernilai S jika dan hanya jika $P(x, y)$ bernilai S untuk setiap pasangan $(x, y) \in D_x \times D_y$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan argumen umum (seperti $x^2 \ge 0$ untuk semua $x \in \mathbb{R}$) atau tabel penuh bila domain hingga kecil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\exists x \in \mathbb{R}\,\exists y \in \mathbb{R}\,(x^2 + y^2 = -1)$. Karena untuk setiap $x, y \in \mathbb{R}$ berlaku $x^2 \ge 0$ dan $y^2 \ge 0$, maka $x^2 + y^2 \ge 0 > -1$. Tidak ada pasangan yang memenuhi; pernyataan bernilai S. Latihan: Buktikan bahwa $\exists x \in \mathbb{Z}\,\exists y \in \mathbb{Z}\,(2x + 4y = 7)$ bernilai S menggunakan argumen genap/ganjil!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti ketidakmungkinan berlanjut ke Bab 16; metode bukti formal lanjutan di rumpun 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 3.C (membantah universal ganda). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menguji $(1, 1)$ lalu gagal dan langsung menyimpulkan tidak ada pasangan sama sekali.</p>
-  </details>
-  <details>
-  <summary><h3>D. Eksistensial ganda pada domain dua himpunan berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Mencari pasangan saksi $(x, y)$ dengan $x \in A$ dan $y \in B$ yang memenuhi syarat bersama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi keberadaan pasangan lintas-himpunan seperti penjumlahan bilangan prima dan komposit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Memastikan $x_0$ benar-benar berasal dari $A$ dan $y_0$ dari $B$.</li>
-    <li>Menghindari pertukaran pasangan yang melanggar keanggotaan himpunan.</li>
-    <li>Menerapkan pada masalah pasangan sederhana (ukuran, jadwal, nilai).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $\exists x \in A\,\exists y \in B\, P(x, y)$, pasangan saksi wajib memenuhi $(x_0, y_0) \in A \times B$ serta $P(x_0, y_0) = \text{B}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar kandidat kecil dari $A$, lalu cari pasangan yang cocok di $B$ hingga satu kecocokan ditemukan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $A = \{3, 5, 7\}$ dan $B = \{4, 9, 12\}$. Uji $\exists x \in A\,\exists y \in B\,(x \mid y)$. Pilih $x_0 = 3 \in A$ dan $y_0 = 12 \in B$; karena $12 = 3 \times 4$, maka $3 \mid 12$ (B). Latihan: Dengan $A, B$ yang sama, uji $\exists x \in A\,\exists y \in B\,(x + y = 10)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pencocokan graf bipartit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 3.D dan membantu pemahaman Bab 18. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil saksi $(4, 12)$ padahal $4 \notin A$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Menyatakan 'tepat satu' vs. 'minimal dua' dengan $\exists x\,\exists y$</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali cara klasik menuliskan jumlah saksi menggunakan kuantor eksistensial ganda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan pernyataan 'minimal dua', 'paling banyak satu', dan 'tepat satu' menggunakan $\exists$ dan $\forall$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>'Minimal dua': $\exists x\,\exists y\,((x \neq y) \land P(x) \land P(y))$.</li>
-    <li>'Paling banyak satu': $\forall x\,\forall y\,((P(x) \land P(y)) \to x = y)$.</li>
-    <li>'Tepat satu' ($\exists!x\, P(x)$): gabungan minimal satu dan paling banyak satu.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keunikan $\exists! x\, P(x)$ dapat diuraikan menjadi $\exists x\,(P(x) \land \forall y\,(P(y) \to y = x))$, sedangkan 'minimal dua' memakai $\exists x\,\exists y\,((x \neq y) \land P(x) \land P(y))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi frasa jumlah ('setidaknya dua', 'tepat satu', 'tidak lebih dari satu') sebelum memilih $\exists\exists$ atau $\forall\forall$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{Z}$, 'ada minimal dua akar persamaan $x^2 = 9$' adalah $\exists x\,\exists y\,((x \neq y) \land x^2 = 9 \land y^2 = 9)$. Saksi: $x = 3, y = -3$ (B). Latihan: Tuliskan 'ada tepat satu bilangan bulat $x$ sehingga $2x = 6$' dalam bentuk $\exists x\,(P(x) \land \forall y\,(P(y) \to y = x))$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Notasi $\exists!x$ sudah dikenalkan di Buku 09; di sini difokuskan pada ekspansi dua kuantornya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan Buku 09 dengan pola bersarang pada Bab 12 dan Bab 13. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'ada minimal dua' hanya dengan $\exists x\,\exists y\,(P(x) \land P(y))$ tanpa syarat $x \neq y$.</p>
-  </details>
-  <details>
-  <summary><h3>F. Latihan terpadu: membedakan $\forall\forall$ dan $\exists\exists$ pada satu tabel</h3></summary>
-  <p><strong>Catatan:</strong> Menguji pemahaman komparatif kedua pola sejenis pada domain kecil yang sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi pasangan $\forall\forall$ dan $\exists\exists$ pada matriks kebenaran $3 \times 3$ secara cepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menandai apakah seluruh sel matriks B ($\forall\forall$).</li>
-    <li>Menandai apakah minimal satu sel matriks B ($\exists\exists$).</li>
-    <li>Mengidentifikasi bahwa $\forall\forall$ benar otomatis memaksa $\exists\exists$ benar pada domain tak kosong.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada domain tak kosong $D$, selalu berlaku $\forall x\,\forall y\, P(x, y) \to \exists x\,\exists y\, P(x, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa diagonal, baris, dan kolom: satu sel S langsung mematikan $\forall\forall$; satu sel B langsung mengesahkan $\exists\exists$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $D = \{1, 2, 3\}$, definisikan $P(x, y): (x + y = 4)$. Pasangan B: $(1,3), (2,2), (3,1)$. Maka $\exists x\,\exists y\, P(x, y)$ = B (ada 3 sel B), tetapi $\forall x\,\forall y\, P(x, y)$ = S (misal $(1,1)$ memberi $2 \neq 4$). Latihan: Uji kedua kalimat untuk $Q(x, y): (x \cdot y \le 9)$ pada $D = \{1, 2, 3\}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada domain hingga kecil agar seluruh sel dapat diperiksa manual.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup blok kuantor sejenis (Bab 3–4) sebelum masuk kuantor campuran (Bab 5–6). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jika ada beberapa sel B sekaligus beberapa sel S maka $\exists\exists$ bernilai S.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas makna, pembuktian, dan evaluasi pernyataan dengan dua kuantor eksistensial, termasuk pembatasan domain dan relasi antarkomponen. Pembahasan berfokus pada logika predikat dasar; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> menjadi rujukan utama notasi dan kuantor.</p>
+<details>
+<summary><h3>A. Makna dan lingkup ∃x∃y P(x,y) pada domain gabungan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan cara membaca kuantor eksistensial ganda serta makna domain ketika variabel dapat mengambil nilai dari gabungan beberapa himpunan. Fokusnya adalah menentukan apakah ada setidaknya satu pasangan berurutan yang membuat predikat benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menafsirkan ∃x∃y P(x,y) pada domain gabungan dan menyebutkan syarat kebenarannya dengan tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor eksistensial menyatakan adanya paling sedikit satu nilai yang memenuhi predikat.</li><li>Urutan kuantor dibaca: pilih nilai x terlebih dahulu, lalu cari nilai y yang sesuai untuk nilai x tersebut.</li><li>Jika domainnya D = A ∪ B, setiap variabel dapat mengambil nilai dari seluruh anggota D, kecuali predikat atau notasi domain memberi batas tambahan.</li><li>Pasangan yang dicari adalah pasangan berurutan (x,y); urutan komponen dapat berpengaruh pada P.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan ∃x∃y P(x,y) benar pada domain D jika terdapat x₀ ∈ D dan y₀ ∈ D sehingga P(x₀,y₀) benar. Jika kedua variabel memiliki domain berbeda, batasnya ditulis eksplisit, misalnya ∃x ∈ A ∃y ∈ B P(x,y).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk domain gabungan D = A ∪ B, tafsirkan pernyataan sebagai $(\exists x \in D)(\exists y \in D)\,P(x,y)$. Periksa pasangan dari D × D dan berhenti ketika menemukan satu pasangan yang memenuhi; jika semua pasangan telah diperiksa tanpa hasil, pernyataan itu salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan D = {−1, 0, 2} dan P(x,y) menyatakan x &lt; y. Pasangan (−1,0) membuktikan bahwa ∃x∃y P(x,y) benar. Latihan: untuk D = {−2, 1, 3}, tentukan nilai kebenaran ∃x∃y (x + y = 0) dan tuliskan pasangan saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kuantor dengan domain bertipe kompleks atau kuantifikasi atas himpunan; pembatasan domain formal dapat diperdalam pada bab logika predikat di Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang predikat satu dan dua variabel menjadi prasyarat, sedangkan pembuktian dengan saksi pada subbab C menerapkan makna eksistensi ini; lihat Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap x dan y harus berasal dari bagian domain yang berbeda, padahal pada D = A ∪ B keduanya dapat berasal dari A, dari B, atau dari bagian mana pun dalam D.</p>
+</details>
+<details>
+<summary><h3>B. Contoh keberadaan pasangan bilangan bulat berjumlah tertentu</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menggunakan persamaan jumlah untuk menunjukkan bagaimana klaim eksistensi ganda diterjemahkan menjadi pencarian pasangan bilangan bulat. Contoh menekankan bahwa nilai target dan domain harus dibaca bersama agar klaim dapat dinilai secara benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memeriksa klaim ∃x∃y dalam domain bilangan bulat dengan menemukan pasangan yang jumlahnya sama dengan bilangan target.</p>
+<h4>Poin bahasan</h4><ul><li>Predikat penjumlahan dapat ditulis P(x,y): x + y = n.</li><li>Untuk setiap bilangan bulat n, pasangan (0,n) merupakan calon saksi jika kedua komponennya berada dalam domain.</li><li>Keberadaan saksi membuktikan klaim eksistensial, tetapi tidak menyatakan bahwa pasangan itu satu-satunya.</li><li>Jika domain dibatasi, pasangan yang memenuhi persamaan di luar domain tidak dapat digunakan sebagai saksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain ℤ, pernyataan $(\exists x \in \mathbb{Z})(\exists y \in \mathbb{Z})(x+y=n)$ menyatakan bahwa ada bilangan bulat x dan y yang jumlahnya n. Parameter n dianggap bilangan bulat tetap, bukan variabel yang turut dikuantifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan klaim bagi suatu n ∈ ℤ, pilih x₀ = 0 dan y₀ = n, lalu verifikasi x₀,y₀ ∈ ℤ serta x₀ + y₀ = n. Jika domainnya bukan ℤ, periksa keanggotaan kedua saksi sebelum menyimpulkan klaim benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Di ℤ, untuk n = 7, pasangan (2,5) memenuhi 2 + 5 = 7 sehingga klaim eksistensial benar. Latihan: tentukan satu pasangan bilangan bulat yang jumlahnya −4 dan verifikasi kedua syarat keanggotaannya.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya membahas keberadaan pasangan yang memenuhi persamaan jumlah, bukan banyaknya representasi atau sifat pembagian bilangan; pembahasan teori bilangan berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan tafsir kuantor dan domain, sedangkan subbab C menjelaskan cara menyajikan pasangan yang ditemukan sebagai saksi formal; lihat Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya adalah menyajikan pasangan yang jumlahnya benar tetapi salah satu anggotanya tidak termasuk domain yang ditetapkan.</p>
+</details>
+<details>
+<summary><h3>C. Pembuktian eksistensi ganda dengan menampilkan saksi (x₀, y₀)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyusun pembuktian langsung untuk pernyataan berkuantor eksistensial ganda. Strateginya adalah memberikan dua objek konkret dalam domain, kemudian memeriksa bahwa predikat berlaku untuk pasangan tersebut.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menulis pembuktian ∃x∃y P(x,y) dengan memilih dan memverifikasi saksi x₀ serta y₀.</p>
+<h4>Poin bahasan</h4><ul><li>Bukti eksistensi memerlukan saksi yang benar-benar berada dalam domain yang dinyatakan.</li><li>Predikat harus diperiksa pada pasangan saksi yang sama, yakni P(x₀,y₀).</li><li>Langkah substitusi dan perhitungan perlu ditampilkan agar pemenuhan predikat dapat dinilai.</li><li>Satu pasangan saksi sudah cukup untuk membuktikan pernyataan eksistensial, tanpa perlu mencantumkan semua pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan (x₀,y₀) disebut saksi bagi ∃x∃y P(x,y) jika x₀ dan y₀ berada dalam domain masing-masing serta P(x₀,y₀) benar. Indeks 0 pada x₀ dan y₀ menandai nilai tertentu, bukan operasi atau kuantor tambahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun bukti dengan urutan: nyatakan x₀ dan y₀; pastikan keduanya berada dalam domain; substitusikan ke P; lalu simpulkan ∃x∃y P(x,y). Secara skematis, $x_0 \in D,\ y_0 \in D,\ P(x_0,y_0) \Rightarrow (\exists x \in D)(\exists y \in D)P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain ℤ dan predikat x + y = 10, ambil x₀ = 4 dan y₀ = 6. Keduanya bilangan bulat dan 4 + 6 = 10, sehingga pasangan tersebut menjadi saksi. Latihan: buktikan ∃x∃y (xy = 12) pada ℤ dengan menuliskan saksi dan verifikasi substitusinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembuktian langsung dengan saksi, bukan pembuktian eksistensi melalui kontradiksi atau konstruksi tak hingga yang lebih lanjut.</p>
+<h4>Keterkaitan</h4><p>Contoh persamaan jumlah pada subbab B menyediakan konteks pemilihan saksi, sedangkan Velleman (2019) membahas strategi pembuktian eksistensi dan penyajian alasan secara tertib.</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menyatakan “ada pasangan” tanpa menunjukkan nilai saksi atau tanpa membuktikan bahwa pasangan itu memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>D. Hukum pertukaran urutan (∃x∃y P(x,y)) ≡ (∃y∃x P(x,y))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa dua kuantor eksistensial dengan domain yang sama dapat dipertukarkan urutannya tanpa mengubah nilai kebenaran. Kesetaraan ini bergantung pada konsistensi lingkup predikat dan domain variabel.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dan menggunakan kesetaraan urutan dua kuantor eksistensial pada predikat yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Kedua bentuk menyatakan keberadaan suatu pasangan yang memenuhi P.</li><li>Jika x₀ dan y₀ menjadi saksi bentuk pertama, pasangan yang sama membuktikan bentuk kedua.</li><li>Pertukaran kuantor tidak mengizinkan pertukaran argumen di dalam predikat: P(x,y) tetap berbeda dari P(y,x) secara umum.</li><li>Kesetaraan berlaku ketika domain variabel dan konteks penafsiran dijaga sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain yang sama, $(\exists x)(\exists y)P(x,y) \equiv (\exists y)(\exists x)P(x,y)$. Kedua ruas mengkuantifikasi pasangan nilai yang sama, meskipun urutan pengenalan variabel dalam kalimat berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan arah kiri ke kanan, ambil saksi x₀,y₀ dari ruas kiri dan gunakan y₀,x₀ sebagai nilai yang memenuhi urutan kuantor ruas kanan, dengan predikat tetap P(x₀,y₀). Arah sebaliknya dibuktikan dengan cara yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℤ, pernyataan ∃x∃y (x + y = 3) dan ∃y∃x (x + y = 3) sama-sama benar; saksi x = 1 dan y = 2 memenuhi keduanya. Latihan: jelaskan mengapa dua bentuk tersebut ekuivalen untuk predikat P(x,y) pada domain D yang sama.</p>
+<h4>Batas Cakupan</h4><p>Hukum ini tidak menyatakan bahwa setiap pasangan predikat dapat ditukar argumennya, dan tidak membahas pertukaran kuantor eksistensial dengan kuantor universal.</p>
+<h4>Keterkaitan</h4><p>Pembuktian saksi pada subbab C menjadi dasar argumen kesetaraan ini; Rosen (2019) membahas aturan dasar kuantor dalam logika predikat.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah mengubah ∃x∃y P(x,y) menjadi ∃y∃x P(y,x), padahal perubahan terakhir juga menukar posisi argumen predikat.</p>
+</details>
+<details>
+<summary><h3>E. Perbedaan ∃x∃y dengan syarat keunikan atau ketidaksamaan x ≠ y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan keberadaan dua nilai yang memenuhi predikat dari tuntutan bahwa nilainya berbeda atau bahwa pasangan yang memenuhi bersifat unik. Perbedaan tersebut dinyatakan melalui kondisi tambahan, bukan dianggap otomatis dari dua variabel.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan klaim eksistensi biasa dari klaim eksistensi dengan syarat x ≠ y dan klaim keunikan.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam ∃x∃y P(x,y), nilai x dan y boleh sama jika domain dan predikat mengizinkannya.</li><li>Ketidaksamaan ditulis secara eksplisit, misalnya ∃x∃y (P(x,y) ∧ x ≠ y).</li><li>Keberadaan setidaknya satu pasangan tidak menyatakan bahwa hanya ada satu pasangan.</li><li>Keunikan menyatakan adanya objek atau pasangan yang memenuhi dan bahwa semua yang memenuhi harus sama dengannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $(\exists x)(\exists y)(P(x,y)\land x\ne y)$ menambahkan tuntutan bahwa kedua nilai berbeda. Untuk menyatakan pasangan unik, salah satu bentuknya ialah $\exists x\exists y\,[P(x,y)\land \forall u\forall v(P(u,v)\rightarrow (u=x\land v=y))]$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi terlebih dahulu apakah ada pasangan yang memenuhi P; setelah itu, periksa secara terpisah x ≠ y atau syarat keunikan yang ditambahkan. Untuk keunikan, pastikan ada saksi dan buktikan bahwa setiap pasangan lain yang memenuhi P sama dengan saksi tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℤ, ∃x∃y (x = y) benar dengan x = y = 0, tetapi ∃x∃y (x = y ∧ x ≠ y) salah karena kedua syarat bertentangan. Latihan: tentukan apakah ada pasangan bilangan bulat berbeda yang jumlahnya 5, lalu tuliskan satu saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya memperkenalkan bentuk dasar ketidaksamaan dan keunikan pasangan, bukan teori identitas objek atau analisis keunikan dalam struktur matematika lanjut.</p>
+<h4>Keterkaitan</h4><p>Makna saksi dari subbab C diperlukan untuk klaim keberadaan, sedangkan Velleman (2019) memberi landasan untuk membedakan pembuktian eksistensi dan keunikan.</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap penggunaan huruf x dan y dengan sendirinya memaksa x ≠ y atau menjadikan pasangan yang memenuhi P unik.</p>
+</details>
+<details>
+<summary><h3>F. Evaluasi ∃x∃y pada domain terbatas dan matriks relasi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyajikan cara mekanis mengevaluasi kuantor eksistensial ganda pada domain berhingga dengan mendaftarkan seluruh pasangan atau menggunakan matriks relasi. Metode ini membantu memastikan tidak ada pasangan dalam domain yang terlewat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran ∃x∃y P(x,y) pada domain terbatas dengan daftar pasangan atau matriks relasi.</p>
+<h4>Poin bahasan</h4><ul><li>Jika domain D memiliki n anggota, pasangan yang perlu diperiksa adalah anggota D × D, sebanyak n² pasangan.</li><li>Setiap entri matriks relasi menunjukkan apakah P berlaku untuk pasangan baris dan kolom yang bersesuaian.</li><li>Klaim eksistensial benar jika sedikitnya satu entri bernilai benar; seluruh entri salah berarti klaim salah.</li><li>Untuk domain variabel berbeda, matriks memiliki baris dari domain x dan kolom dari domain y.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk D = {d₁,…,dₙ}, matriks relasi M memiliki entri $M_{ij}=1$ jika P(dᵢ,dⱼ) benar dan $M_{ij}=0$ jika salah. Pernyataan ∃x∃y P(x,y) benar tepat ketika matriks memiliki setidaknya satu entri 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan urutan anggota domain pada baris dan kolom; evaluasi P untuk setiap pasangan; isikan 1 atau 0; lalu periksa apakah terdapat entri 1. Jika ada, laporkan koordinatnya sebagai saksi; jika tidak, simpulkan pernyataan salah pada domain tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil D = {0,1} dan P(x,y): x + y = 1. Dengan urutan baris dan kolom 0,1, matriksnya adalah [[0,1],[1,0]], sehingga pernyataan benar dan (0,1) merupakan saksi. Latihan: buat matriks untuk D = {1,2,3} dan P(x,y): x &lt; y, kemudian tentukan nilai kebenaran kuantor gandanya.</p>
+<h4>Batas Cakupan</h4><p>Metode matriks di sini berlaku untuk domain berhingga; evaluasi domain tak hingga memerlukan argumen matematis lain, bukan pemeriksaan seluruh pasangan satu per satu.</p>
+<h4>Keterkaitan</h4><p>Subbab A menjelaskan domain dan pasangan, sedangkan prosedur matriks memperluas evaluasi menjadi pemeriksaan sistematis; Huth &amp; Ryan (2004) membahas relasi dan interpretasi logika dalam konteks formal.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah membaca entri matriks tanpa menjaga kesesuaian antara indeks baris, indeks kolom, dan urutan argumen P(x,y).</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Pola setiap ada</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas mendalam pola $\forall x\,\exists y\, P(x, y)$: bagaimana $y$ dapat berubah mengikuti $x$, cara membangun fungsi saksi, serta cara membantahnya dengan menemukan satu $x_0$ buntu.</p>
-  <details>
-  <summary><h3>A. Memahami ketergantungan $y$ terhadap $x$ pada $\forall x\,\exists y$</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa dalam $\forall x\,\exists y\, P(x, y)$, pilihan $y$ boleh ditulis sebagai fungsi $y = f(x)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan nilai saksi $y$ dalam bentuk rumus dari $x$ untuk membuktikan klaim setiap-ada.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan bahwa setelah $x$ ditetapkan, masalah berubah menjadi kuantor eksistensial tunggal $\exists y\, P(x, y)$.</li>
-    <li>Menulis fungsi eksplisit seperti $y = -x$, $y = 1/x$, atau $y = x/2$.</li>
-    <li>Memeriksa bahwa $f(x)$ selalu jatuh kembali ke dalam domain yang diminta.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Strategi saksi untuk $\forall x \in D_x\,\exists y \in D_y\, P(x, y)$: tentukan aturan $y = f(x)$ sehingga untuk setiap $x \in D_x$ berlaku $f(x) \in D_y$ dan $P(x, f(x))$ bernilai B.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) tulis 'Ambil sembarang $x \in D_x$', (2) susun rumus $y$ dalam $x$, (3) cek $y \in D_y$, (4) substitusikan ke $P(x, y)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, buktikan $\forall x\,\exists y\,(x + y = 5)$. Ambil sembarang $x \in \mathbb{R}$; pilih $y = 5 - x \in \mathbb{R}$. Maka $x + y = x + (5 - x) = 5$ (B). Jadi pernyataan bernilai B. Latihan: Buktikan $\forall x \in \mathbb{Q}\,\exists y \in \mathbb{Q}\,(2y - x = 1)$ dengan menentukan rumus $y$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aksioma pemilihan (<em>axiom of choice</em>) untuk konstruksi tak hingga.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.C dan Bab 2.A. (Sumber: Rosen 2019, Ch. 1.5; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis $y = 1/x$ pada domain $\mathbb{R}$ tanpa menyadari pembagian dengan nol gagal saat $x = 0$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Ketika kasus $x$ perlu dipecah (definisi per cabang)</h3></summary>
-  <p><strong>Catatan:</strong> Memilih saksi $y$ yang berbeda rumusnya untuk kondisi $x$ yang berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun saksi per cabang untuk membuktikan $\forall x\,\exists y\, P(x, y)$ ketika satu rumus tunggal tidak cukup.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menangani kasus khusus seperti $x = 0$ atau $x < 0$ secara terpisah.</li>
-    <li>Memastikan semua cabang saling melengkapi (mencakup seluruh domain $D_x$).</li>
-    <li>Memverifikasi kedua cabang memenuhi predikat akhir.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Saksi $y = f(x)$ tidak harus berupa satu rumus aljabar tunggal; ia boleh didefinisikan secara sepotong-sepotong (<em>piecewise</em>) asalkan setiap $x \in D_x$ masuk ke salah satu cabang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi domain $D_x$ menjadi kasus-kasus (misal $x \ge 0$ dan $x < 0$), lalu berikan satu saksi $y$ sah pada tiap kasus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, uji $\forall x\,\exists y\,(x \cdot y = |x|)$. Jika $x \ge 0$, pilih $y = 1$ (maka $x \cdot 1 = x = |x|$). Jika $x < 0$, pilih $y = -1$ (maka $x \cdot (-1) = -x = |x|$). Keduanya di $\mathbb{R}$, sehingga pernyataan bernilai B. Latihan: Cari saksi per cabang pada $\mathbb{Z}$ untuk $\forall x\,\exists y\,(|x - y| = 1)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya memakai pemecahan kasus sederhana (2–3 cabang).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan strategi bukti di Bab 16. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek kasus batas $x = 0$ ketika membagi kasus menjadi $x > 0$ dan $x < 0$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Membantah pola $\forall x\,\exists y\, P(x, y)$ dengan satu $x_0$ buntu</h3></summary>
-  <p><strong>Catatan:</strong> Menemukan tepat satu nilai $x_0$ yang tidak memiliki pasangan $y$ sama sekali di domain.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan nilai S bagi kalimat $\forall x\,\exists y\, P(x, y)$ melalui argumen umum terhadap $y$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menurunkan bentuk bantahan $\exists x\,\forall y\,\neg P(x, y)$.</li>
-    <li>Memilih $x_0$ yang ekstrem (misal $0$, bilangan ganjil, atau bilangan negatif).</li>
-    <li>Menunjukkan bahwa tak satu pun $y$ dalam domain dapat memuaskan $P(x_0, y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalimat $\forall x\,\exists y\, P(x, y)$ bernilai S jika dan hanya jika ada satu $x_0 \in D_x$ sehingga untuk seluruh $y \in D_y$ berlaku $\neg P(x_0, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah bantahan: (1) tetapkan satu angka $x_0 \in D_x$, (2) substitusikan $x_0$ ke $P$, (3) buktikan persamaan/pertidaksamaan sisa mustahil bagi semua $y \in D_y$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\forall x \in \mathbb{R}\,\exists y \in \mathbb{R}\,(x \cdot y = 1)$. Pilih $x_0 = 0 \in \mathbb{R}$. Untuk setiap $y \in \mathbb{R}$, diperoleh $0 \cdot y = 0 \neq 1$. Maka tidak ada $y$ yang cocok untuk $x_0 = 0$; pernyataan bernilai S. Latihan: Bantah $\forall x \in \mathbb{N}\,\exists y \in \mathbb{N}\,(y < x)$ pada $\mathbb{N} = \{1, 2, 3, \dots\}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup bukti non-konstruktif lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pengantar langsung bagi Bab 7 (negasi kuantor bersarang). (Sumber: Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membantah dengan memilih pasangan $(x_0, y_0)$ saja tanpa membuktikan tidak ada $y$ lain yang berhasil.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pola setiap-ada pada relasi invers dan pasangan grafis</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan $\forall x\,\exists y\, P(x, y)$ dengan syarat 'setiap baris matriks/graf memiliki minimal satu keluaran'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengecek apakah sebuah relasi memenuhi sifat total (setiap input punya minimal satu pasangan).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menafsirkan pasangan pada diagram panah: setiap titik di kiri punya minimal satu panah keluar.</li>
-    <li>Menghubungkan dengan syarat fungsi (tiap $x$ punya tepat satu $y$).</li>
-    <li>Mendeteksi titik 'buntu' tanpa panah keluar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Secara relasional, $\forall x \in A\,\exists y \in B\, R(x, y)$ menyatakan bahwa domain efektif relasi $R$ mencakup seluruh himpunan $A$ (tidak ada $x \in A$ yang terisolasi).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada daftar pasangan terurut $R \subseteq A \times B$, periksa apakah seluruh elemen $A$ muncul minimal satu kali sebagai komponen pertama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $A = \{1, 2, 3\}, B = \{a, b\}$ dan $R = \{(1, a), (2, b), (3, a)\}$. Komponen pertama yang muncul adalah $\{1, 2, 3\} = A$, maka $\forall x \in A\,\exists y \in B\, R(x, y)$ bernilai B. Jika $(3, a)$ dihapus, maka $x_0 = 3$ buntu sehingga bernilai S. Latihan: Uji relasi $S = \{(1, b), (1, a), (2, b)\}$ pada $A, B$ yang sama!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konsep formal fungsi injektif/surjektif dibahas penuh di rumpun Teori Himpunan (Buku 22–23).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvisualisasikan Bab 5 sebelum masuk Bab 6. (Sumber: Rice COMP 182).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tertukar memeriksa komponen kedua ($B$) alih-alih komponen pertama ($A$).</p>
-  </details>
-  <details>
-  <summary><h3>E. Aplikasi cepat pola setiap-ada pada kalimat definisi dasar</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali pola 'setiap bilangan bulat positif memiliki...' atau 'setiap simpul terhubung ke...' sebagai $\forall\exists$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi pernyataan eksistensi bergantung menjadi rumus $\forall x\,\exists y$ yang rapi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengidentifikasi 'setiap $x$ memiliki invers aditif' sebagai $\forall x\,\exists y\,(x + y = 0)$.</li>
-    <li>Mengidentifikasi 'tidak ada bilangan bulat terbesar' sebagai $\forall x\,\exists y\,(y > x)$.</li>
-    <li>Mengidentifikasi 'setiap bilangan real positif punya akar kuadrat' sebagai $\forall x > 0\,\exists y\,(y^2 = x)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Banyak pernyataan 'tidak ada nilai terbesar/terkecil' ekuivalen dengan pernyataan $\forall x\,\exists y$ (untuk setiap kandidat, selalu ada yang lebih besar/kecil).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah kalimat 'tidak ada batas maksimum di $D$' menjadi 'untuk setiap $x \in D$, ada $y \in D$ sehingga $y > x$'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Tidak ada bilangan prima terbesar' bermakna $\forall x \in \mathbb{P}\,\exists y \in \mathbb{P}\,(y > x)$, yang berbeda makna dari $\exists y \in \mathbb{P}\,\forall x \in \mathbb{P}\,(y > x)$ (mustahil). Latihan: Terjemahkan 'Setiap bilangan genap dapat ditulis sebagai dua kali suatu bilangan bulat' ke notasi $\forall\exists$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti Euclid mengenai ketakterhinggaan prima menjadi ranah rumpun 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan menuju Bab 8 (*Menerjemahkan kalimat kompleks*). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan pembatas $x > 0$ dengan konjungsi alih-alih implikasi di dalam $\forall x$.</p>
-  </details>
+<summary><h2>Bab 5: Pola setiap-ada (∀∃)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, membangun, dan memeriksa pernyataan berbentuk “untuk setiap pilihan ada pilihan yang memenuhi”, dengan perhatian pada ketergantungan saksi terhadap pilihan pertama. Pembahasan dibatasi pada kuantor predikat dan contoh elementer; landasan notasi dapat ditinjau pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis pola ∀x∃y pada contoh teman sekelas dan email</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan urutan kuantor pada situasi sosial sederhana. Pembaca berlatih menentukan domain, predikat, serta makna saksi tanpa mengubah pernyataan menjadi klaim yang lebih kuat atau lebih lemah.</p>
+<h4>Tujuan</h4><p>Peserta dapat menerjemahkan satu kalimat tentang teman sekelas dan email ke bentuk $\forall x\exists y\,P(x,y)$ serta menjelaskan arti setiap variabelnya.</p>
+<h4>Poin bahasan</h4><ul><li>Menetapkan domain $x$ sebagai semua siswa dalam satu kelas dan domain $y$ sebagai siswa dalam kelas yang sama.</li><li>Menentukan predikat, misalnya $P(x,y)$ berarti “siswa $x$ pernah mengirim email kepada siswa $y$”.</li><li>Membaca “setiap siswa mengirim email kepada setidaknya satu teman sekelas” sebagai tuntutan saksi $y$ untuk masing-masing $x$.</li><li>Membedakan “setidaknya satu” dari “tepat satu” dan memastikan apakah relasi teman sekelas mengizinkan $y=x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain siswa dalam kelas dan predikat $T(x,y)$ yang menyatakan bahwa $y$ adalah teman sekelas $x$, kalimat tersebut dapat ditulis $\forall x\exists y\,[T(x,y)\land E(x,y)]$, dengan $E(x,y)$ berarti $x$ mengirim email kepada $y$. Penempatan $\exists y$ setelah $\forall x$ berarti siswa yang menerima email boleh berbeda untuk siswa yang berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain, definisikan predikat, lalu uji urutan baca: ambil sembarang siswa $x$ dan cari sedikitnya satu siswa $y$ yang memenuhi predikat. Jika ada syarat “teman sekelas”, masukkan syarat itu ke dalam predikat, bukan menganggapnya otomatis benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: di kelas, Rani mengirim email kepada Dita, sedangkan Bima mengirim email kepada Rani; kedua siswa dapat memiliki saksi penerima berbeda. Latihan: tulis simbolik “setiap siswa memiliki setidaknya satu teman sekelas yang pernah membalas emailnya”, lalu jelaskan arti $x$, $y$, dan predikatnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas privasi, jaringan email, atau kebenaran faktual data; negasi kuantor dibahas pada bab khusus negasi kalimat berkuantor.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan predikat menjadi prasyarat untuk memilih saksi secara terencana pada subbab B, sejalan dengan pembahasan kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah membaca $\forall x\exists y$ seolah-olah satu penerima email yang sama wajib berlaku bagi seluruh siswa.</p>
+</details>
+<details>
+<summary><h3>B. Memilih saksi y yang bergantung pada x (fungsi saksi y = f(x))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menempatkan saksi sebagai pilihan yang dapat berubah mengikuti nilai $x$. Gagasan fungsi saksi membantu menuliskan prosedur yang membuktikan bahwa setiap pilihan awal memiliki pasangan yang memenuhi predikat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menentukan fungsi $f$ yang memenuhi $P(x,f(x))$ untuk setiap $x$ pada domain yang diberikan, atau menunjukkan mengapa kandidat fungsi gagal.</p>
+<h4>Poin bahasan</h4><ul><li>Makna konstruktif dari $\forall x\exists y\,P(x,y)$: setelah $x$ ditentukan, cari satu nilai $y$ yang sesuai.</li><li>Fungsi saksi $f$ sebagai aturan yang memilih saksi, bukan sebagai syarat bahwa semua saksi harus memiliki bentuk fungsi tertentu.</li><li>Pemeriksaan domain dan kodomain agar $f(x)$ selalu merupakan nilai yang diizinkan.</li><li>Perbedaan antara memberi prosedur saksi dan sekadar mengulang bahwa “ada” saksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Fungsi saksi $f:X\to Y$ untuk predikat $P$ memenuhi $\forall x\in X,\ P(x,f(x))$. Jika fungsi seperti itu ditemukan, setiap $x$ memperoleh saksi konkret; untuk domain yang dibahas, pembuktian tetap perlu memeriksa bahwa rumus $f$ terdefinisi dan predikatnya benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil $x$ sembarang, usulkan aturan $y=f(x)$, substitusikan ke $P(x,y)$, lalu sederhanakan sampai kebenarannya terlihat untuk semua $x$ dalam domain. Jika pemeriksaan gagal pada suatu nilai, revisi aturan atau batasi domain sesuai pernyataan yang hendak dibuktikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk $P(x,y): y&gt;x$ pada bilangan real, pilih $f(x)=x+1$; sebab $x+1&gt;x$ berlaku untuk setiap real $x$. Latihan: untuk $P(n,m):m&gt;n$ dengan $n,m$ bilangan bulat, berikan fungsi saksi $f(n)$ dan buktikan ketaksamaan yang dihasilkan.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya adalah predikat elementer dengan saksi yang dapat dituliskan, bukan teori formal tentang pemilihan saksi pada himpunan tanpa aturan eksplisit.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan urutan kuantor dari subbab A dan menyiapkan penggunaan invers sebagai fungsi saksi pada subbab C, sesuai strategi pembuktian dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memilih $y$ berdasarkan $x$ tetapi tidak memeriksa bahwa rumus pilihan tersebut memenuhi predikat untuk setiap nilai dalam domain.</p>
+</details>
+<details>
+<summary><h3>C. Contoh invers aditif dan multiplikatif pada bilangan real</h3></summary>
+<p><strong>Brief:</strong> Invers memberikan contoh jelas tentang saksi yang bergantung pada nilai awal. Syarat domain diperhatikan secara khusus karena setiap real memiliki invers aditif, tetapi tidak setiap real memiliki invers multiplikatif di dalam bilangan real.</p>
+<h4>Tujuan</h4><p>Peserta dapat menuliskan pernyataan kuantor untuk invers aditif dan invers multiplikatif serta menentukan domain yang membuat masing-masing pernyataan benar.</p>
+<h4>Poin bahasan</h4><ul><li>Invers aditif $y=-x$ memenuhi persamaan $x+y=0$ bagi setiap $x\in\mathbb R$.</li><li>Invers multiplikatif $y=1/x$ memenuhi $xy=1$ hanya jika $x\ne0$.</li><li>Perbandingan kuantor: $\forall x\in\mathbb R\,\exists y\in\mathbb R$ untuk penjumlahan dan $\forall x\in\mathbb R\setminus\{0\}\,\exists y\in\mathbb R$ untuk perkalian.</li><li>Peran pengecualian nol sebagai pembatas domain, bukan sebagai pengecualian yang boleh diabaikan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap $x\in\mathbb R$, berlaku $\exists y\in\mathbb R\,(x+y=0)$ dengan saksi $y=-x$. Untuk setiap $x\in\mathbb R\setminus\{0\}$, berlaku $\exists y\in\mathbb R\,(xy=1)$ dengan saksi $y=1/x$; pernyataan kedua tidak berlaku jika domain $x$ memasukkan nol.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk persamaan aditif, isolasi $y$ dari $x+y=0$ sehingga diperoleh $y=-x$, lalu substitusikan kembali. Untuk persamaan multiplikatif, isolasi $y$ dari $xy=1$ dengan membagi oleh $x$ hanya setelah syarat $x\ne0$ dinyatakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $x=-4$, saksi aditifnya $y=4$ dan saksi multiplikatifnya $y=-1/4$; keduanya membuat persamaan masing-masing terpenuhi. Latihan: tulis dua pernyataan berkuantor tersebut, kemudian jelaskan dengan satu substitusi mengapa tidak ada $y\in\mathbb R$ yang memenuhi $0\cdot y=1$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas invers pada struktur aljabar selain bilangan real atau sifat operasi yang lebih lanjut.</p>
+<h4>Keterkaitan</h4><p>Contoh ini menggunakan fungsi saksi pada subbab B dan memperlihatkan pentingnya pemeriksaan domain sebagaimana penalaran predikat dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyatakan $\forall x\in\mathbb R\,\exists y\in\mathbb R\,(xy=1)$ tanpa mengecualikan $x=0$.</p>
+</details>
+<details>
+<summary><h3>D. Strategi verifikasi permainan dua pemain untuk ∀x∃y</h3></summary>
+<p><strong>Brief:</strong> Urutan kuantor dapat divisualisasikan sebagai permainan pilihan: pemain pertama menentukan $x$, kemudian pemain kedua menanggapi dengan $y$. Cara ini menolong pembaca memahami mengapa pilihan kedua harus dapat merespons pilihan pertama.</p>
+<h4>Tujuan</h4><p>Peserta dapat memeriksa pernyataan $\forall x\exists y\,P(x,y)$ dengan menjelaskan pilihan kedua sebagai respons terhadap pilihan pertama dan memverifikasi predikat pada hasilnya.</p>
+<h4>Poin bahasan</h4><ul><li>Aturan giliran: pemain pertama memilih suatu $x$ dari domain, lalu pemain kedua memilih $y$ dari domain yang ditentukan.</li><li>Kondisi menang bagi pemain kedua adalah $P(x,y)$ benar setelah kedua pilihan dibuat.</li><li>Strategi respons dapat dinyatakan sebagai $y=f(x)$, tetapi tidak harus berupa rumus sederhana jika domainnya kecil dan pilihan dapat dijelaskan satu per satu.</li><li>Untuk membantah klaim universal, cari satu pilihan $x$ yang tidak memiliki respons $y$ yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam permainan verifikasi untuk $\forall x\in X\,\exists y\in Y\,P(x,y)$, pemain pertama mengajukan sembarang $x\in X$ dan pemain kedua harus menghasilkan $y\in Y$ sehingga $P(x,y)$ benar. Permainan ini adalah alat penjelas urutan kuantor, bukan pengganti definisi formal atau bukti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan domain dan aturan menang, pilih $x$ tanpa membatasi pilihan pemain pertama, lalu berikan respons $y$ dan uji $P(x,y)$. Agar klaim terbukti, respons harus berhasil untuk setiap $x$; satu kegagalan yang sah cukup untuk menunjukkan klaim tidak benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain real dengan $P(x,y):y&gt;x$, pemain kedua dapat menjawab setiap $x$ dengan $y=x+1$, sehingga syarat menang terpenuhi. Latihan: untuk domain $X=Y=\{0,1\}$ dan $P(x,y):x\ne y$, tulis respons pemain kedua untuk setiap pilihan $x$ dan verifikasi kedua kemungkinan.</p>
+<h4>Batas Cakupan</h4><p>Permainan hanya dipakai sebagai model penalaran untuk satu blok kuantor; tidak dibahas strategi permainan berurutan dengan banyak putaran atau informasi tersembunyi.</p>
+<h4>Keterkaitan</h4><p>Model ini menghubungkan fungsi saksi pada subbab B dengan pemeriksaan kasus terbatas, sejalan dengan penggunaan logika dalam pemodelan yang dibahas Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menguji hanya satu pilihan $x$ lalu menyimpulkan bahwa strategi pemain kedua berhasil untuk seluruh domain.</p>
+</details>
+<details>
+<summary><h3>E. Membedakan keberhasilan saksi bergantung x vs saksi tetap</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan $\forall x\exists y$ dengan $\exists y\forall x$. Perbedaan posisi kuantor menentukan apakah saksi boleh berubah bersama $x$ atau harus satu nilai yang sama untuk semua $x$.</p>
+<h4>Tujuan</h4><p>Peserta dapat membedakan saksi yang bergantung pada $x$ dari saksi tetap dan menguji perbedaan itu melalui contoh serta kontra-contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pada $\forall x\exists y\,P(x,y)$, nilai $y$ boleh dipilih ulang setelah $x$ diketahui.</li><li>Pada $\exists y\forall x\,P(x,y)$, satu nilai $y$ harus bekerja untuk seluruh nilai $x$.</li><li>Implikasi $\exists y\forall x\,P(x,y)\Rightarrow\forall x\exists y\,P(x,y)$ berlaku pada domain yang sama, tetapi arah sebaliknya umumnya tidak berlaku.</li><li>Urutan kuantor harus dipertahankan saat menerjemahkan kalimat dan saat menyusun bukti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam $\forall x\exists y\,P(x,y)$, saksi dapat ditulis sebagai $y=f(x)$ jika tersedia aturan yang sesuai. Dalam $\exists y\forall x\,P(x,y)$, syaratnya adalah terdapat satu konstanta $c$ sehingga $P(x,c)$ benar untuk setiap $x$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji bentuk pertama, tetapkan $x$ sembarang lalu cari saksi yang mungkin bergantung padanya; untuk bentuk kedua, cari satu kandidat $c$ dan buktikan $P(x,c)$ bagi semua $x$. Untuk menunjukkan kedua bentuk tidak setara, berikan predikat dan domain yang membuat bentuk pertama benar tetapi bentuk kedua salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pada domain real: $\forall x\exists y\,(y=x+1)$ benar dengan saksi $y=x+1$, tetapi $\exists y\forall x\,(y=x+1)$ salah karena satu bilangan tetap tidak dapat sama dengan $x+1$ untuk semua real $x$. Latihan: gunakan domain $\{0,1\}$ dan predikat $P(x,y):y=x$ untuk menentukan kebenaran kedua susunan kuantor tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membandingkan dua susunan kuantor eksistensial-universal, tanpa mengulas seluruh hukum ekuivalensi atau negasi kuantor.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini merangkum pola saksi pada subbab A–D dan menjadi landasan membaca urutan kuantor dalam pembuktian, sebagaimana ditekankan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap bahwa kebenaran $\forall x\exists y\,P(x,y)$ otomatis menyediakan satu saksi tetap yang memenuhi $\exists y\forall x\,P(x,y)$.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pola ada setiap</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas mendalam pola $\exists x\,\forall y\, P(x, y)$: kekuatan satu saksi tunggal yang bekerja untuk semua $y$, contoh elemen identitas/nol/minimum, serta strategi membuktikan ketidakadaan saksi tunggal.</p>
-  <details>
-  <summary><h3>A. Mencari satu saksi tunggal $x_0$ yang berlaku untuk semua $y$</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa $x_0$ harus ditetapkan satu kali sebelum $y$ bervariasi di seluruh domain.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan nilai B bagi pernyataan $\exists x\,\forall y\, P(x, y)$ menggunakan satu konstanta tetap.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan urutan pilih: $x_0$ tidak boleh mengandung huruf $y$.</li>
-    <li>Mengenali kandidat favorit: $0$, $1$, $-1$, atau elemen batas terkecil/terbesar.</li>
-    <li>Menyederhanakan $P(x_0, y)$ untuk menunjukkan hasil B bagi setiap $y$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalimat $\exists x \in D_x\,\forall y \in D_y\, P(x, y)$ bernilai B jika dan hanya jika terdapat satu konstanta tetap $x_0 \in D_x$ sehingga untuk seluruh $y \in D_y$ berlaku $P(x_0, y) = \text{B}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis: 'Pilih $x_0 = c \in D_x$. Ambil sembarang $y \in D_y$. Substitusikan $x_0 = c$ ke dalam $P(x_0, y)$ dan tunjukkan hasilnya selalu benar.'</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, uji $\exists x\,\forall y\,(x \cdot y = x)$. Pilih $x_0 = 0 \in \mathbb{R}$. Untuk setiap $y \in \mathbb{R}$, diperoleh $0 \cdot y = 0 = x_0$ (B). Jadi pernyataan bernilai B. Latihan: Cari saksi tunggal $x_0$ pada $\mathbb{R}$ untuk $\exists x\,\forall y\,(x \cdot y = y)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian menggunakan aturan inferensi eksistensial ada di Buku 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pasangan kontras langsung bagi Bab 5. (Sumber: Rosen 2019, Ch. 1.5; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengusulkan saksi yang bergantung pada $y$ (misal 'pilih $x = -y$') padahal $x$ harus dipilih sebelum $y$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Elemen identitas dan penyerap sebagai contoh klasik $\exists\forall$</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan sifat aljabar elemen nol, satu, dan minimum himpunan dengan bentuk $\exists x\,\forall y$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan peran elemen identitas, elemen penyerap, dan elemen batas bawah dalam notasi $\exists\forall$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Identitas tambah: $\exists e \in \mathbb{Z}\,\forall x \in \mathbb{Z}\,(x + e = x)$ dengan saksi $e = 0$.</li>
-    <li>Identitas kali: $\exists e \in \mathbb{R}\,\forall x \in \mathbb{R}\,(x \cdot e = x)$ dengan saksi $e = 1$.</li>
-    <li>Elemen terkecil: $\exists m \in \mathbb{N}\,\forall n \in \mathbb{N}\,(m \le n)$ dengan saksi $m = 1$ (pada $\mathbb{N}=\{1,2,3,\dots\}$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu elemen $c \in D$ disebut elemen batas bawah universal terhadap relasi $\le$ bila memenuhi $\forall y \in D\,(c \le y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cocokkan pernyataan dengan tiga pola klasik: penjumlahan ($e=0$), perkalian ($e=1$ atau penyerap $z=0$), serta urutan ($\min$/$\max$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $D = \{2, 4, 6, 8, 10\}$, uji $\exists d \in D\,\forall n \in D\,(d \mid n)$. Pilih $d = 2 \in D$; semua anggota $D$ adalah kelipatan $2$ ($2\mid 2, 2\mid 4, \dots, 2\mid 10$), sehingga bernilai B. Latihan: Jika $D$ ditambah angka $9$, apakah $\exists d \in D\,\forall n \in D\,(d \mid n)$ masih bernilai B?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak masuk ke aksioma grup/ring abstrak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 6 dengan materi Bab 3.E dan Bab 13. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap bilangan positif punya elemen terkecil pada $\mathbb{R}^+ = (0, \infty)$ padahal $0 \notin \mathbb{R}^+$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Membantah $\exists x\,\forall y\, P(x, y)$: setiap $x$ memiliki $y$ penggagalan</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan mengapa bantahan terhadap $\exists\forall$ justru berbentuk $\forall x\,\exists y\,\neg P(x, y)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan nilai S bagi kalimat $\exists x\,\forall y\, P(x, y)$ dengan memberi rumus penggagalan $y = g(x)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menurunkan negasi $\neg(\exists x\,\forall y\, P) \equiv \forall x\,\exists y\,\neg P$.</li>
-    <li>Memilih $y$ yang bergantung pada kandidat $x$ untuk meruntuhkan klaim universal.</li>
-    <li>Menguji argumen umum agar tidak ada satu pun $x$ yang lolos.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalimat $\exists x\,\forall y\, P(x, y)$ bernilai S jika dan hanya jika untuk sembarang $x \in D_x$, dapat ditemukan minimal satu $y = g(x) \in D_y$ sehingga $P(x, g(x))$ bernilai S.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah bantahan: tulis 'Andaikan ada sembarang $x \in D_x$. Pilih $y = g(x)$ (misal $x+1$ atau $x-1$). Tunjukkan $P(x, g(x))$ bernilai S.'</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\exists x \in \mathbb{Z}\,\forall y \in \mathbb{Z}\,(x \le y)$. Ambil sembarang $x \in \mathbb{Z}$; pilih $y = x - 1 \in \mathbb{Z}$. Maka $x \le x - 1$ bernilai S. Jadi tak ada bilangan bulat terkecil; pernyataan bernilai S. Latihan: Bantah $\exists x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(x + y = y + 1)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembuktian kontradiksi formal bertingkat (rumpun 03).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan strategi negasi pada Bab 7 dan Bab 16. (Sumber: Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menguji $x = 0$ dan $x = 1$, gagal menemukan $y$ yang cocok, lalu menyimpulkan tak ada $x$ lain yang berhasil.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pola ada-setiap dalam matriks dan graf sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Membaca $\exists x\,\forall y\, P(x, y)$ sebagai keberadaan 'satu baris penuh bernilai B' pada tabel relasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa klaim ada-setiap secara visual pada matriks relasi berukuran hingga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Memindai baris demi baris untuk mencari satu baris tanpa satu pun nilai S.</li>
-    <li>Membedakan dengan $\exists y\,\forall x$ yang mencari satu kolom penuh bernilai B.</li>
-    <li>Menghubungkan dengan simpul pusat (<em>universal hub</em>) pada graf berarah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada matriks kebenaran relasi $R(x, y)$ dengan baris $x$ dan kolom $y$, $\exists x\,\forall y\, R(x, y)$ bernilai B jika dan hanya jika ada minimal satu baris yang seluruh entrinya bernilai B.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa baris pertama; segera berhenti dan nyatakan B bila satu baris penuh B. Bila semua baris punya minimal satu S, nyatakan S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal domain $D = \{1, 2, 3\}$ dan $R(x, y): (x \ge y)$. Baris 1: [B, S, S]; Baris 2: [B, B, S]; Baris 3: [B, B, B]. Karena Baris 3 penuh B, $\exists x\,\forall y\,(x \ge y)$ bernilai B (saksi $x = 3$). Latihan: Dengan matriks yang sama, tentukan apakah $\exists y\,\forall x\,(x \ge y)$ juga bernilai B (cari kolom penuh B)!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma graf tingkat lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pasangan visual bagi Bab 5.D. (Sumber: Rice COMP 182).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar arah pembacaan baris dan kolom sehingga salah menentukan saksi $x$ vs. $y$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Implikasi satu arah $\exists x\,\forall y\, P(x, y) \to \forall y\,\exists x\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan secara intuitif bahwa jika ada satu kunci induk untuk semua pintu, maka setiap pintu punya minimal satu kunci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan arah implikasi yang valid saat urutan $\exists$ dan $\forall$ dibalik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menguji keabsahan $\exists x\,\forall y\, P(x, y) \to \forall y\,\exists x\, P(x, y)$ pada domain tak kosong.</li>
-    <li>Menjelaskan mengapa saksi universal $x_0$ bisa dipakai kembali untuk tiap $y$.</li>
-    <li>Menegaskan kembali konversnya $\forall y\,\exists x\, P(x, y) \to \exists x\,\forall y\, P(x, y)$ tidak valid.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika $\exists x\,\forall y\, P(x, y)$ bernilai B dengan saksi $x_0$, maka untuk setiap $y$ kita cukup memilih $x = x_0$, sehingga $\forall y\,\exists x\, P(x, y)$ pasti bernilai B.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ingat tangga kekuatan: $\forall\forall \implies \exists\forall \implies \forall\exists \implies \exists\exists$ (pada domain tak kosong).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain manusia dan bahasa, bila 'Ada satu bahasa yang dikuasai semua orang' (B, misal bahasa isyarat universal tertentu $x_0$), maka otomatis 'Setiap orang menguasai minimal satu bahasa' (B, cukup pilih $x_0$). Sebaliknya, setiap orang menguasai suatu bahasa tidak menjamin ada satu bahasa yang dikuasai semua orang. Latihan: Susun contoh serupa untuk domain bilangan dan faktor pembagi!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Derivasi formal memakai aturan inferensi UI/UG/EI/EG berada di Buku 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh perbandingan Bab 2, Bab 5, dan Bab 6. (Sumber: Rosen 2019, Ch. 1.5; SEP Classical Logic).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membalik arah implikasi sehingga mengira $\forall y\,\exists x\, P$ otomatis menyiratkan $\exists x\,\forall y\, P$.</p>
-  </details>
+<summary><h2>Bab 6: Pola ada-setiap (∃∀)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pernyataan yang menyatakan adanya satu objek tetap dengan sifat yang berlaku untuk setiap objek dalam domain. Fokusnya ialah urutan kuantor, ketergantungan saksi, dan pembandingan dengan pola ∀x∃y; pembuktian formal yang lebih luas dibahas dalam materi logika predikat. Rujukan pengantar: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Analisis pola ∃y∀x pada contoh satu mentor untuk semua siswa</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan cara membaca pola ∃y∀x melalui pernyataan tentang mentor dan siswa, dengan memperjelas siapa yang dipilih terlebih dahulu serta sifat yang harus dipenuhi. Bentuk ini menuntut satu orang yang sama menjadi mentor bagi setiap siswa dalam domain, bukan sekadar setiap siswa memiliki mentor masing-masing (Rosen, 2019; Velleman, 2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan kalimat “ada seorang mentor yang membimbing semua siswa” ke dalam notasi predikat dan menjelaskan peran kedua kuantor dengan benar.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan domain bagi variabel x sebagai siswa dan bagi y sebagai orang yang mungkin menjadi mentor.</li><li>Gunakan predikat M(y,x) untuk menyatakan “y adalah mentor bagi x”.</li><li>Bedakan klaim satu mentor bersama dari klaim bahwa tiap siswa mempunyai mentor, termasuk kemungkinan mentornya berbeda-beda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika domain x adalah himpunan siswa dan domain y adalah himpunan calon mentor, kalimat tersebut ditulis $\exists y\,\forall x\,M(y,x)$. Kuantor $\exists y$ memilih satu nilai y, lalu kuantor $\forall x$ menyatakan bahwa nilai y yang sama memenuhi M(y,x) untuk setiap siswa (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menerjemahkan kalimat, tentukan domain dan predikatnya, identifikasi objek yang harus ada, lalu letakkan kuantor eksistensial sebelum kuantor universal: $\exists y\,\forall x\,M(y,x)$. Uji maknanya dengan mempertahankan satu nilai y saat x diganti oleh setiap anggota domain siswa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam kelompok berisi siswa Sari dan Bima, pernyataan menyebutkan bahwa Pak Arif membimbing keduanya dapat ditulis $M(\text{Arif},\text{Sari})\land M(\text{Arif},\text{Bima})$; untuk semua siswa dalam kelompok, bentuk umumnya ialah $\exists y\,\forall x\,M(y,x)$. Latihan: tulis pernyataan “ada satu tutor yang mengajar setiap peserta dalam kelas” memakai predikat T(y,x), lalu jelaskan arti masing-masing kuantor dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menafsirkan pola kuantor dalam konteks sederhana dan tidak membahas cara membuktikan bahwa seorang mentor benar-benar memenuhi syarat; pembuktian predikat lebih lanjut dapat dipelajari melalui Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman domain, predikat, serta kuantor eksistensial dan universal; gagasan saksi tetap diteruskan pada Subbab B dan dibandingkan dengan urutan kuantor lain pada Subbab D (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah mengubah $\exists y\,\forall x\,M(y,x)$ menjadi “setiap siswa mempunyai mentor” tanpa mempertahankan satu mentor y yang sama untuk seluruh siswa.</p>
+</details>
+<details>
+<summary><h3>B. Mengidentifikasi saksi universal tunggal yang tidak bergantung x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memusatkan perhatian pada saksi bagi kuantor eksistensial dalam pola ∃y∀x. Saksi harus dipilih tanpa menunggu nilai x, kemudian harus berhasil untuk seluruh x yang termasuk dalam domain (Enderton, 2001; Velleman, 2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menunjuk kandidat saksi y dan memeriksa bahwa kandidat tersebut tidak berubah ketika x mengambil setiap nilai dalam domain.</p>
+<h4>Poin bahasan</h4><ul><li>Makna saksi eksistensial sebagai satu objek yang memenuhi persyaratan.</li><li>Urutan pemeriksaan: tetapkan y lebih dahulu, kemudian uji seluruh nilai x.</li><li>Perbedaan antara menemukan satu saksi yang seragam dan memilih saksi baru untuk setiap nilai x.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam $\exists y\,\forall x\,P(x,y)$, saksi ialah objek tertentu $c$ dari domain y yang membuat $\forall x\,P(x,c)$ benar. Karena c ditetapkan sebelum x diperiksa, c tidak boleh dipilih ulang sebagai fungsi dari x dalam pembuktian pola ini (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan $\exists y\,\forall x\,P(x,y)$, pilih kandidat c, lalu buktikan $P(x,c)$ untuk x sebarang dalam domain. Untuk menolak pernyataan itu, tunjukkan bahwa setiap kandidat c gagal pada setidaknya satu nilai x, yakni $\forall c\,\exists x\,\neg P(x,c)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, untuk pernyataan $\exists y\,\forall x\,(x+y=x)$, pilih $y=0$; hukum identitas penjumlahan memastikan persamaan berlaku bagi setiap bilangan bulat x. Latihan: untuk $P(x,y)$ yang berarti $x\leq y$ pada bilangan bulat, tentukan apakah $\exists y\,\forall x\,P(x,y)$ benar, lalu berikan saksi atau alasan penyangkal yang berlaku untuk setiap kandidat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi dan pemeriksaan saksi, bukan teknik umum untuk menyelesaikan semua persamaan atau ketaksamaan; metode pembuktian yang lebih beragam dirujuk dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan pola yang dikenalkan pada Subbab A dan menyiapkan pembahasan contoh saksi identitas pada Subbab C serta kegagalan saksi yang berubah pada Subbab E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyatakan saksi c telah ditemukan setelah hanya memeriksa beberapa nilai x, padahal tuntutan $\forall x$ mencakup seluruh domain.</p>
+</details>
+<details>
+<summary><h3>C. Contoh elemen identitas (0 dan 1) dalam aljabar dasar</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menunjukkan bagaimana elemen identitas dapat menjadi saksi tetap untuk pernyataan berpola ∃y∀x. Bilangan nol dan satu memberi contoh yang berbeda karena masing-masing berhubungan dengan operasi penjumlahan dan perkalian (Rosen, 2019; Enderton, 2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan dua pernyataan eksistensial-universal tentang elemen identitas, menyebutkan saksinya, dan menentukan domain serta operasinya.</p>
+<h4>Poin bahasan</h4><ul><li>Nol sebagai identitas penjumlahan pada bilangan bulat, rasional, atau real.</li><li>Satu sebagai identitas perkalian pada bilangan bulat, rasional, atau real.</li><li>Pentingnya menyebutkan himpunan dan operasi agar makna identitas tidak kabur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain bilangan yang memuat 0 dan operasi penjumlahan, identitas aditif memenuhi $\forall x\,(x+0=x)$; hal ini dapat ditulis $\exists y\,\forall x\,(x+y=x)$ dengan saksi $y=0$. Untuk perkalian, identitas multiplikatif memenuhi $\forall x\,(x\cdot1=x)$, sehingga $\exists y\,\forall x\,(x\cdot y=x)$ memiliki saksi $y=1$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan domain D dan operasi yang digunakan, lalu pilih elemen kandidat e dan uji persamaan identitas untuk setiap x dalam D: penjumlahan memakai $x+e=x$, sedangkan perkalian memakai $x\cdot e=x$. Penulisan kuantornya adalah $\exists e\in D\,\forall x\in D\,P(x,e)$, dengan P menyatakan persamaan yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan real, $y=0$ memenuhi $x+y=x$ untuk setiap real x; pada domain yang sama, $y=1$ memenuhi $x\cdot y=x$ untuk setiap real x. Latihan: nyatakan domain bilangan bulat dan predikat yang tepat untuk kedua klaim tersebut, lalu tuliskan satu saksi bagi masing-masing klaim.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menggunakan hukum identitas yang dikenal dalam aljabar dasar dan tidak membahas struktur aljabar abstrak atau pembuktian keunikan identitas; topik tersebut berada di luar cakupan bab ini (Rosen, 2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman operasi dasar dan kuantor; contoh ini menerapkan saksi tetap dari Subbab B dan membantu membandingkan urutan kuantor pada Subbab D (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menghilangkan domain atau mengganti operasi tanpa mengubah identitas yang dipakai, misalnya menganggap 0 sebagai identitas perkalian.</p>
+</details>
+<details>
+<summary><h3>D. Perbandingan kekuatan logis ∃y∀x terhadap ∀x∃y</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan dua urutan kuantor yang sering tertukar, yaitu $\exists y\,\forall x$ dan $\forall x\,\exists y$. Pada domain tak kosong, pola pertama mengimplikasikan pola kedua, tetapi arah sebaliknya tidak berlaku secara umum (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan arah implikasi antara kedua pola kuantor dan memberikan contoh yang menunjukkan bahwa kebalikannya tidak selalu benar.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam $\exists y\,\forall x\,P(x,y)$, satu y memenuhi P untuk seluruh x.</li><li>Dalam $\forall x\,\exists y\,P(x,y)$, y boleh dipilih berbeda untuk setiap x.</li><li>Implikasi satu arah serta contoh yang menyangkal implikasi sebaliknya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika domain y tidak kosong, $\exists y\,\forall x\,P(x,y)$ mengakibatkan $\forall x\,\exists y\,P(x,y)$: saksi y yang sama dapat digunakan untuk setiap x. Namun, $\forall x\,\exists y\,P(x,y)$ tidak menjamin adanya satu y yang bekerja untuk seluruh x (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji klaim pembalikan, gunakan predikat $P(x,y)$ yang bergantung pada hubungan antara x dan y. Pada domain berisi paling sedikit dua objek, ambil $P(x,y)$ sebagai $x=y$: untuk setiap x ada y, yaitu y=x, tetapi tidak ada satu y yang sama dengan semua x.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika domainnya $\{a,b\}$ dan $P(x,y)$ berarti $x=y$, maka $\forall x\,\exists y\,P(x,y)$ benar dengan memilih y=a saat x=a dan y=b saat x=b; sedangkan $\exists y\,\forall x\,P(x,y)$ salah. Latihan: buat tabel kebenaran nilai P untuk pasangan dari $\{a,b\}$ pada contoh tersebut, lalu simpulkan mengapa hanya satu urutan kuantor yang benar.</p>
+<h4>Batas Cakupan</h4><p>Pembandingan ini dibatasi pada makna dan implikasi kedua susunan kuantor, tanpa mengulas kuantor pada domain kosong atau semantik formal yang lebih luas; pembahasan lanjutan tersedia dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Subbab ini bertumpu pada pembacaan pola ∃y∀x di Subbab A dan konsep saksi di Subbab B, lalu menjadi dasar untuk mengenali kesalahan pada Subbab E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap pergantian urutan kuantor tidak mengubah makna, padahal $\exists y\,\forall x$ meminta saksi seragam sementara $\forall x\,\exists y$ mengizinkan saksi berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Kegagalan pembuktian ∃y∀x bila saksi ikut berubah bersama x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengidentifikasi kesalahan pembuktian ketika seseorang memilih y setelah mengetahui x, lalu menggunakan pilihan yang berubah-ubah itu untuk menyimpulkan $\exists y\,\forall x$. Langkah tersebut hanya mendukung pola $\forall x\,\exists y$ dan tidak membuktikan adanya satu saksi universal (Velleman, 2019; Enderton, 2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menemukan pergantian saksi yang tidak sah dalam argumen dan menjelaskan pola kuantor yang sebenarnya didukung oleh argumen itu.</p>
+<h4>Poin bahasan</h4><ul><li>Perbedaan antara menetapkan y sebelum x dan memilih y berdasarkan x.</li><li>Contoh saksi yang bergantung pada x, misalnya $y=x$.</li><li>Cara menguji klaim saksi tunggal dengan mencari nilai x yang menggagalkan setiap kandidat y.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pembuktian $\exists y\,\forall x\,P(x,y)$ harus menetapkan satu kandidat c dan membuktikan $\forall x\,P(x,c)$. Jika langkahnya justru memilih $y=x$ untuk setiap x, bentuk yang dibuktikan adalah $\forall x\,\exists y\,P(x,y)$, bukan klaim dengan satu y tetap (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa argumen dengan menandai saat saksi y dipilih: jika pilihan itu bergantung pada x, jangan simpulkan $\exists y\,\forall x$. Untuk menyangkal simpulan tersebut, tunjukkan bahwa setiap calon y memiliki suatu nilai x dengan $\neg P(x,y)$, yakni $\forall y\,\exists x\,\neg P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada bilangan bulat, untuk $P(x,y)$ yang berarti $x=y$, memilih $y=x$ membuktikan $\forall x\,\exists y\,(x=y)$; pilihan itu tidak membuktikan $\exists y\,\forall x\,(x=y)$, sebab untuk setiap bilangan tetap y ada bilangan x yang berbeda darinya. Latihan: periksa argumen “untuk setiap bilangan bulat x, pilih y=x; jadi ada bilangan y yang sama dengan setiap x”, lalu tunjukkan tepatnya di mana pilihan saksi berubah dan tuliskan bentuk kuantor yang sah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi analisis pada ketergantungan saksi dalam argumen kuantor dan tidak membahas strategi pembuktian fungsi atau konstruksi saksi secara umum; materi pembuktian formal dapat dirujuk ke Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum konsep saksi tetap pada Subbab B dan perbedaan urutan kuantor pada Subbab D, dengan penekanan pada pemeriksaan ketelitian argumen (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang menjadi fokus ialah memakai saksi $y=x$ untuk setiap x, kemudian menyebutnya sebagai satu nilai y yang berlaku untuk semua x.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Negasi kuantor bersarang</h2></summary>
-<p><strong>Catatan:</strong> Bab inti ini membahas hukum De Morgan untuk kuantor ($\neg\forall x \equiv \exists x\,\neg$ dan $\neg\exists x \equiv \forall x\,\neg$) saat didorong melewati beberapa lapis kuantor secara berurutan dari kiri ke kanan tanpa mengubah urutan variabel.</p>
-  <details>
-  <summary><h3>A. Mendorong negasi satu lapis demi satu lapis</h3></summary>
-  <p><strong>Catatan:</strong> Aturan emas: setiap kali $\neg$ melewati satu kuantor, kuantor itu dibalik ($\forall \leftrightarrow \exists$) dan urutan variabel tetap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan negasi bentuk dua maupun tiga kuantor secara bertahap tanpa melompati satu langkah pun.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x\,\exists y\, P(x, y)) \equiv \exists x\,\neg(\exists y\, P(x, y)) \equiv \exists x\,\forall y\,\neg P(x, y)$.</li>
-    <li>$\neg(\exists x\,\forall y\, P(x, y)) \equiv \forall x\,\neg(\forall y\, P(x, y)) \equiv \forall x\,\exists y\,\neg P(x, y)$.</li>
-    <li>$\neg(\forall x\,\forall y\, P(x, y)) \equiv \exists x\,\exists y\,\neg P(x, y)$ dan $\neg(\exists x\,\exists y\, P(x, y)) \equiv \forall x\,\forall y\,\neg P(x, y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hukum De Morgan tergeneralisasi untuk kuantor menyatakan bahwa tanda $\neg$ dapat digeser ke kanan melewati tiap kuantor dengan membalik jenis kuantornya sambil mempertahankan urutan variabel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 3 langkah: (1) geser $\neg$ melewati kuantor paling kiri sambil membaliknya, (2) ulangi untuk kuantor berikutnya hingga $\neg$ tepat berada di depan predikat, (3) sederhanakan $\neg P$ memakai hukum logika proposisional.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $\forall x\,\exists y\,(x + y = 0)$ pada $\mathbb{Z}$. Langkah 1: $\exists x\,\neg\exists y\,(x + y = 0)$. Langkah 2: $\exists x\,\forall y\,\neg(x + y = 0)$. Langkah 3: $\exists x\,\forall y\,(x + y \neq 0)$. Karena kalimat awal B, negasinya pasti S. Latihan: Negasikan $\exists x\,\forall y\,\exists z\,(x < y < z)$ langkah demi langkah!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bentuk normal preneks secara umum.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas hukum De Morgan dari Buku 03 dan Buku 09. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya membalik kuantor terluar lalu lupa membalik kuantor di dalamnya.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menjaga urutan variabel tetap saat menegasi</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan mengapa menegasi $\forall x\,\exists y\, P(x, y)$ menghasilkan $\exists x\,\forall y\,\neg P(x, y)$, bukan $\forall y\,\exists x\,\neg P(x, y)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan secara numerik bahaya menukar urutan variabel ketika membalik kuantor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Membandingkan $\exists x\,\forall y\,\neg P(x, y)$ vs. $\forall y\,\exists x\,\neg P(x, y)$.</li>
-    <li>Menunjukkan bahwa keduanya tidak ekuivalen meski sama-sama memuat $\exists$ dan $\forall$.</li>
-    <li>Mengingatkan bahwa urutan variabel hanya boleh ditukar setelah negasi selesai jika kuantornya sejenis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Operasi negasi hanya membalik jenis kuantor ($\forall \leftrightarrow \exists$) pada posisinya masing-masing; ia tidak pernah memindah posisi variabel $x$ dan $y$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Salin nama variabel tepat di bawah posisi aslinya saat mengganti simbol $\forall$ menjadi $\exists$ atau sebaliknya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, kalimat $S: \forall x\,\exists y\,(x + y = 0)$ bernilai B, sehingga $\neg S$ wajib S. Negasi benar: $\exists x\,\forall y\,(x + y \neq 0)$ (S). Bandingkan dengan bentuk salah $\forall y\,\exists x\,(x + y \neq 0)$: untuk sembarang $y$, ambil $x = 1 - y$ sehingga $x + y = 1 \neq 0$ (B — bertentangan!). Latihan: Tunjukkan bahwa $\neg(\exists x\,\forall y\,(x \le y))$ pada $\mathbb{N}$ tidak sama dengan $\exists y\,\forall x\,(x > y)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada ketepatan sintaksis dan verifikasi model kecil.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2 (*Urutan kuantor*) dengan Bab 7.A. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar posisi $x$ dan $y$ bersamaan dengan membalik kuantor sehingga menghasilkan kalimat yang bernilai sama dengan kalimat aslinya.</p>
-  </details>
-  <details>
-  <summary><h3>C. Negasi predikat majemuk di dalam kuantor bersarang</h3></summary>
-  <p><strong>Catatan:</strong> Menangani kasus ketika $\neg$ sampai di predikat yang mengandung $\land$, $\lor$, $\to$, atau $\leftrightarrow$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendorong negasi hingga menempel hanya pada predikat atomik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menggunakan $\neg(A \land B) \equiv \neg A \lor \neg B$ dan $\neg(A \lor B) \equiv \neg A \land \neg B$.</li>
-    <li>Menggunakan $\neg(A \to B) \equiv A \land \neg B$ (sangat penting pada kuantor universal!).</li>
-    <li>Menggunakan negasi ganda $\neg\neg P \equiv P$ untuk merapikan ekspresi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu ekspresi dikatakan dalam bentuk negasi terdorong penuh apabila tidak ada tanda $\neg$ yang berada di luar kuantor maupun di luar penghubung majemuk ($\land, \lor, \to, \leftrightarrow$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah seluruh kuantor dibalik, terapkan hukum De Morgan proposisional dan hukum negasi implikasi dari dalam tanda kurung terdalam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $\forall x\,\exists y\,((x \neq 0) \to (xy = 1))$. Geser $\neg$: $\exists x\,\forall y\,\neg((x \neq 0) \to (xy = 1))$. Terapkan negasi implikasi: $\exists x\,\forall y\,((x \neq 0) \land (xy \neq 1))$. Latihan: Dorong negasi hingga paling dalam pada $\neg(\exists x\,\forall y\,(P(x, y) \land \neg Q(x, y)))$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pendalaman khusus negasi kuantor berimplikasi dilanjutkan di Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Buku 03, Buku 04, dan Bab 7.A. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah $\neg(A \to B)$ menjadi $\neg A \to \neg B$ atau $A \to \neg B$ di dalam kuantor.</p>
-  </details>
-  <details>
-  <summary><h3>D. Membaca negasi kalimat berkuantor dalam bahasa Indonesia alami</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah hasil negasi simbolik kembali ke kalimat bahasa Indonesia yang luwes dan bebas janggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan negasi seperti 'tidak benar bahwa setiap siswa menyukai semua pelajaran' menjadi kalimat positif setara.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menghindari kalimat kaku 'Untuk setiap $x$, tidak benar bahwa...'.</li>
-    <li>Mengubah 'Tidak semua $x$ memiliki $y$' menjadi 'Ada $x$ yang tidak memiliki $y$ sama sekali'.</li>
-    <li>Mengubah 'Tidak ada $x$ yang berlaku untuk semua $y$' menjadi 'Untuk setiap $x$, ada $y$ yang gagal'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk negatif alami 'tidak ada satu pun $x$ sehingga ...' ekuivalen dengan $\neg\exists x\,(\dots) \equiv \forall x\,\neg(\dots)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah kalimat asli ke simbol $\to$ dorong $\neg$ ke predikat atomik $\to$ baca kembali simbol baru dalam bahasa sehari-hari.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan 'Setiap pelanggan menerima diskon pada semua produk.' Simbol: $\forall c\,\forall p\, D(c, p)$. Negasi: $\exists c\,\exists p\,\neg D(c, p)$. Bahasa alami: 'Ada setidaknya satu pelanggan yang tidak menerima diskon pada setidaknya satu produk.' Latihan: Tuliskan negasi alami dari 'Ada seorang dosen yang mengajar seluruh kelas'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada ketepatan logis terjemahan, bukan gaya sastra.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan latihan Bab 15 (*Latihan negasi berkuantor*). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'Tidak ada pelanggan yang menerima diskon pada produk mana pun' (itu $\forall\forall\neg$, bukan $\exists\exists\neg$).</p>
-  </details>
-  <details>
-  <summary><h3>E. Negasi berurutan dengan pertidaksamaan rantai ($x < z < y$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengurai pertidaksamaan ganda menjadi konjungsi sebelum menegasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menegasikan pernyataan kerapatan bilangan atau kisaran nilai tanpa salah membalik tanda.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Memecah $x < z < y$ menjadi $(x < z) \land (z < y)$.</li>
-    <li>Mengingat $\neg(a < b) \equiv (a \ge b)$ dan $\neg(a \le b) \equiv (a > b)$.</li>
-    <li>Menerapkan hukum De Morgan: $\neg(x < z < y) \equiv (z \le x) \lor (z \ge y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Negasi dari pertidaksamaan rantai $a < b < c$ bukanlah $a \ge b \ge c$, melainkan disjungsi $(b \le a) \lor (b \ge c)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) tulis ulang rantai menjadi konjungsi dua pertidaksamaan, (2) balik seluruh kuantor, (3) terapkan $\neg(A \land B) \equiv \neg A \lor \neg B$, (4) balik tiap tanda ketaksamaan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sifat kerapatan bilangan rasional berbunyi $\forall x\,\forall y\,((x < y) \to \exists z\,(x < z \land z < y))$. Negasinya: $\exists x\,\exists y\,((x < y) \land \forall z\,(z \le x \lor z \ge y))$ — artinya ada dua bilangan $x < y$ tanpa satu pun bilangan $z$ di antara keduanya (benar di $\mathbb{Z}$ misal $x=1, y=2$, salah di $\mathbb{Q}$). Latihan: Negasikan $\forall x\,\exists y\,(0 \le y \le x)$ pada $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Negasi definisi limit $\varepsilon$-$\delta$ diulas penuh di cabang Calculus Buku 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan langsung menuju Bab 13 dan cabang Calculus Buku 03. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menegasi $x < z < y$ menjadi $x \ge z \ge y$ yang jauh lebih sempit daripada disjungsi yang benar.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas cara meniadakan kalimat yang memuat beberapa kuantor dengan mempertahankan urutan kuantor dan cakupan predikatnya. Pembahasan berfokus pada logika predikat klasik; penerapan pada domain atau teori matematika tertentu hanya digunakan sebagai ilustrasi. Rujukan umum: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Hukum De Morgan berulang untuk mendorong negasi dari luar ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menata prosedur untuk memindahkan negasi yang berada di depan kalimat berkuantor ke bagian dalam, satu kuantor pada satu langkah. Setiap perpindahan menukar kuantor universal dengan kuantor eksistensial atau sebaliknya, sedangkan negasi tetap diteruskan sampai mencapai predikat. Penerapan berulang diperlukan ketika kuantor bersarang lebih dari satu; urutan kuantor hasilnya tidak boleh diubah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengubah negasi kalimat dengan sedikitnya dua kuantor menjadi bentuk yang negasinya hanya berada pada predikat, dengan urutan kuantor yang benar.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: negasi dari pernyataan universal menjadi pernyataan eksistensial dengan predikat ternegasi, dan sebaliknya.</li><li>Pengulangan hukum dari kuantor terluar menuju kuantor terdalam tanpa melompati bagian kalimat.</li><li>Perbedaan antara mendorong negasi melalui kuantor dan menukar urutan kuantor; kedua operasi tersebut tidak setara.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk predikat $Q(x)$, berlaku $\neg\forall x\,Q(x)\equiv\exists x\,\neg Q(x)$ dan $\neg\exists x\,Q(x)\equiv\forall x\,\neg Q(x)$. Kesetaraan ini berlaku dengan domain pembicaraan yang sama pada kedua sisi; simbol $\equiv$ menyatakan kesetaraan logis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dari negasi terluar, tukar kuantor yang langsung dicakupnya, lalu teruskan negasi ke isi kuantor; ulangi sampai negasi mencapai predikat. Contohnya, $\neg\forall x\exists y\,P(x,y)\equiv\exists x\neg\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi “untuk setiap bilangan bulat $x$ ada bilangan bulat $y$ dengan $x&lt;y$” ialah “ada bilangan bulat $x$ sehingga untuk setiap bilangan bulat $y$, $x\ge y$.” Latihan: negasikan $\exists a\forall b\exists c\,R(a,b,c)$ hingga negasi hanya berada pada predikat, lalu tulis urutan kuantor hasilnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ekuivalensi yang bergantung pada sifat khusus domain, seperti domain kosong; pembahasan lebih lanjut dapat merujuk pada logika predikat dalam Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Hukum dasar negasi kuantor menjadi prasyarat bagi derivasi pada Subbab B dan penerapan berulang pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik yang perlu dihindari ialah menukar kuantor tanpa meneruskan negasi ke bagian dalam, misalnya menulis $\neg\forall x\,Q(x)\equiv\exists x\,Q(x)$.</p>
+</details>
+<details>
+<summary><h3>B. Derivasi ¬∀x∃y P(x,y) ≡ ∃x∀y ¬P(x,y) secara langkah demi langkah</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menurunkan kesetaraan yang menjadi pola penting untuk negasi dua kuantor bersarang. Derivasi ditulis dalam beberapa baris agar cakupan setiap negasi terlihat dan setiap pemakaian hukum dapat diperiksa. Fokusnya bukan sekadar menghafal bentuk akhir, melainkan memahami alasan perubahan kuantor pada tiap tahap.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan dua tahap transformasi dari $\neg\forall x\exists y\,P(x,y)$ menjadi $\exists x\forall y\,\neg P(x,y)$ dengan menyebut hukum yang digunakan pada masing-masing tahap.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi awal mencakup seluruh kalimat $\forall x\exists y\,P(x,y)$.</li><li>Tahap pertama menerapkan hukum negasi kuantor pada $\forall x$ dan menghasilkan $\exists x$.</li><li>Tahap kedua menerapkan hukum yang sama pada $\exists y$, sehingga hasilnya memuat $\forall y$ dan predikat ternegasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anggap $P(x,y)$ adalah predikat dengan variabel $x$ dan $y$ terikat oleh kuantor yang ditampilkan, serta kuantor masing-masing mencakup seluruh bagian di sebelah kanannya. Kesetaraan pada subbab ini merupakan kesetaraan logis untuk domain yang ditetapkan, bukan pernyataan bahwa nilai $x$ dan $y$ harus sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Derivasinya ialah $\neg\forall x\exists y\,P(x,y)\equiv\exists x\,\neg\exists y\,P(x,y)$, dengan hukum negasi kuantor universal; kemudian $\exists x\,\neg\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$, dengan hukum negasi kuantor eksistensial. Kuantor $x$ tetap berada di luar karena negasi pada langkah kedua hanya bekerja di dalam cakupan $\exists x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap orang memiliki seseorang yang dipercaya” dinegasikan menjadi “ada seseorang yang tidak mempercayai siapa pun,” apabila predikat $P(x,y)$ berarti “$x$ mempercayai $y$” dan domainnya orang yang dibahas. Latihan: tuliskan derivasi setara untuk $\neg\exists m\forall n\,S(m,n)$ dan beri nama hukum pada setiap baris.</p>
+<h4>Batas Cakupan</h4><p>Derivasi ini tidak menentukan benar atau salahnya predikat $P$ pada suatu model; evaluasi model dan pembuktian formal yang lebih luas dapat dipelajari melalui Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Penguasaan aturan pada Subbab A menjadi prasyarat, sedangkan bentuk dua kuantor ini menjadi pola dasar untuk latihan bertingkat pada Subbab E (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah $\exists y$ menjadi $\forall y$ pada langkah pertama, padahal perubahan itu baru dilakukan setelah negasi mencapai kuantor $y$.</p>
+</details>
+<details>
+<summary><h3>C. Negasi tiga kuantor berturut dengan konjungsi dan disjungsi</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan hukum negasi berulang pada kalimat dengan tiga kuantor berturut, lalu menghubungkannya dengan negasi konjungsi dan disjungsi. Contoh-contoh disusun agar peserta didik membedakan perubahan kuantor dari perubahan konektor logika. Hukum De Morgan untuk konektor diterapkan setelah atau sebelum negasi kuantor sesuai dengan struktur kalimat, bukan berdasarkan urutan kata dalam bahasa sehari-hari.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan satu kalimat dengan tiga kuantor dan konjungsi atau disjungsi, kemudian menghasilkan bentuk tanpa negasi di depan kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap kuantor yang dilewati negasi bertukar jenis, sedangkan urutan kuantor tetap.</li><li>Negasi konjungsi memenuhi $\neg(A\land B)\equiv\neg A\lor\neg B$, sedangkan negasi disjungsi memenuhi $\neg(A\lor B)\equiv\neg A\land\neg B$.</li><li>Jika konektor berada di dalam cakupan kuantor, negasi diteruskan melalui kuantor terlebih dahulu atau ditata berdasarkan cakupan yang sama secara konsisten.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $\land$ berarti “dan”, sedangkan $\lor$ berarti “atau” inklusif, yaitu sedikitnya salah satu bagian benar. Dalam $\forall x\exists y\forall z\,(A(x,y)\land B(y,z))$, ketiga kuantor mencakup seluruh konjungsi di dalam tanda kurung.</p>
+<h4>Rumus &amp; prosedur</h4><p>Contoh: $\neg\forall x\exists y\forall z\,(A(x,y)\land B(y,z))\equiv\exists x\forall y\exists z\,\neg(A(x,y)\land B(y,z))\equiv\exists x\forall y\exists z\,(\neg A(x,y)\lor\neg B(y,z))$. Pada tahap pertama, ketiga kuantor bertukar jenis dan urutannya tidak berubah; pada tahap kedua, hukum De Morgan mengubah konjungsi menjadi disjungsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi kalimat “untuk setiap kelas tersedia siswa yang hadir pada setiap kegiatan dan mengumpulkan laporan” menghasilkan “ada kelas sehingga untuk setiap siswa ada kegiatan ketika siswa itu tidak hadir atau tidak mengumpulkan laporan,” dengan predikat disesuaikan pada domain yang dimaksud. Latihan: negasikan $\neg\exists x\forall y\exists z\,(R(x,y)\lor S(y,z))$ hingga tidak ada negasi di depan kuantor, dan ubah konektor sesuai hukum De Morgan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas konversi ke bentuk normal preneks atau penyederhanaan seluruh formula; materi bentuk normal dapat dipelajari pada pembahasan logika simbolik yang lebih lanjut (Huth &amp; Ryan, 2004).</p>
+<h4>Keterkaitan</h4><p>Hukum kuantor pada Subbab A dan hukum De Morgan untuk proposisi merupakan prasyarat bagi latihan gabungan ini (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah membalik urutan kuantor saat menegasikan formula, misalnya mengubah $\forall x\exists y\forall z$ menjadi $\exists z\forall y\exists x$.</p>
+</details>
+<details>
+<summary><h3>D. Menyederhanakan negasi di dalam predikat matematika (≤, =, ≠)</h3></summary>
+<p><strong>Brief:</strong> Setelah negasi berhasil didorong melewati kuantor, hasilnya dapat memuat negasi pada predikat yang menggunakan relasi matematika. Subbab ini mengubah negasi tersebut menjadi relasi yang ekuivalen agar kalimat lebih mudah dibaca, tanpa mengubah makna maupun domain. Kesetaraan yang dipakai, seperti $\neg(a\le b)\equiv a&gt;b$, berlaku pada bilangan dengan urutan biasa dan tidak boleh diterapkan begitu saja pada relasi yang tidak memiliki sifat yang sama.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyederhanakan negasi predikat yang memuat $\le$, $=$, atau $\ne$ serta menyatakan asumsi domain bilangan yang diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk bilangan real, negasi $a\le b$ setara dengan $a&gt;b$, dan negasi $a\ge b$ setara dengan $a&lt;b$.</li><li>Negasi kesamaan $a=b$ setara dengan ketidaksamaan $a\ne b$, sedangkan negasi $a\ne b$ setara dengan $a=b$.</li><li>Kesetaraan predikat harus diterapkan sesudah memperhatikan cakupan variabel dan domainnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $=$ menyatakan kesamaan nilai, $\,\ne$ menyatakan ketidaksamaan, dan $\le$ menyatakan “kurang dari atau sama dengan”. Untuk bilangan real, tepat satu dari $a&lt;b$, $a=b$, atau $a&gt;b$ berlaku, sehingga negasi relasi urutan dapat ditulis kembali dalam bentuk relasi yang baku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg(a\le b)\equiv a&gt;b$, $\neg(a=b)\equiv a\ne b$, dan $\neg(a\ne b)\equiv a=b$. Contohnya, $\neg\forall x\exists y\,(x\le y)\equiv\exists x\forall y\,\neg(x\le y)\equiv\exists x\forall y\,(x&gt;y)$, untuk domain bilangan real.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap bilangan real memiliki bilangan real yang tidak lebih kecil darinya” memiliki negasi “ada bilangan real yang lebih besar daripada setiap bilangan real,” yakni bentuk yang dihasilkan oleh rumus di atas; untuk domain semua bilangan real, kalimat hasil itu salah. Latihan: sederhanakan $\neg\exists a\forall b\,(a=b\lor b\le 0)$ dengan mendorong negasi ke predikat dan menggunakan relasi yang tidak memuat negasi.</p>
+<h4>Batas Cakupan</h4><p>Kesetaraan urutan di sini dibatasi pada bilangan berurutan biasa dan tidak membahas relasi parsial atau aljabar abstrak; sifat domain perlu diperiksa sebelum menyederhanakan predikat (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil transformasi pada Subbab B dan menyiapkan pembacaan makna kalimat pada Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menulis $\neg(a\le b)\equiv a\ge b$, padahal pada bilangan berurutan biasa negasinya adalah $a&gt;b$.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menegasikan kalimat bersarang hingga bebas negasi di depan kuantor</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyediakan latihan terukur untuk melatih urutan kerja: mengenali cakupan, menukar kuantor, menerapkan hukum De Morgan, lalu merapikan negasi predikat. Sasaran bentuk akhir ialah formula yang tidak memiliki negasi tepat sebelum kuantor; negasi pada atom atau predikat masih dapat muncul sebelum kemudian disederhanakan. Jawaban dinilai dari kesetaraan logis dan ketepatan cakupan, bukan dari kemiripan redaksi semata.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyelesaikan sedikitnya empat dari lima latihan dengan urutan kuantor, konektor, dan negasi predikat yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Menandai negasi terluar serta bagian kalimat yang dicakup setiap kuantor.</li><li>Menerapkan hukum negasi kuantor berulang kali tanpa menukar urutan variabel.</li><li>Menyederhanakan relasi dalam predikat hanya setelah negasi mencapai predikat tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>“Bebas negasi di depan kuantor” berarti bentuk akhir tidak memuat pola $\neg\forall x$ atau $\neg\exists x$; negasi atom seperti $\neg P(x)$ masih diperbolehkan. Jika diminta bentuk tanpa simbol negasi sama sekali pada relasi tertentu, gunakan ekuivalensi predikat yang berlaku pada domain soal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan dalam empat tahap: kurungilah cakupan formula, tukar tiap kuantor yang dilewati negasi, dorong negasi melalui konektor dengan hukum De Morgan, lalu sederhanakan predikat bila relasi dan domainnya mengizinkan. Sebagai pola, $\neg\exists x\forall y\,(P(x,y)\land Q(y))\equiv\forall x\exists y\,(\neg P(x,y)\lor\neg Q(y))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $\neg\forall r\exists s\,(r=s\lor r\le s)$ menjadi $\exists r\forall s\,(\neg(r=s)\land\neg(r\le s))$, lalu untuk bilangan real menjadi $\exists r\forall s\,(r\ne s\land r&gt;s)$. Latihan terukur: negasikan masing-masing formula berikut sampai tidak ada negasi di depan kuantor: (1) $\neg\forall u\exists v\,T(u,v)$; (2) $\neg\exists u\forall v\,(T(u,v)\lor W(v))$; (3) $\neg\forall u\exists v\forall w\,(M(u,v)\land N(v,w))$; (4) $\neg\exists u\forall v\exists w\,(u\le v\lor w=u)$; (5) $\neg\forall p\exists q\,(p\ne q\land L(p,q))$. Untuk nomor (4) dan (5), anggap variabel mengambil nilai bilangan real.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyediakan pembahasan algoritme otomatis atau pembuktian kelengkapan sistem formal; latihan pembuktian dan simbolisasi lebih lanjut dapat merujuk pada Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Latihan menggabungkan prosedur Subbab A–D dan menjadi persiapan untuk memeriksa ketepatan makna dalam bahasa Indonesia pada Subbab F (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah menyederhanakan relasi sebelum memastikan negasi telah melewati seluruh kuantor dan konektor yang berada dalam cakupannya.</p>
+</details>
+<details>
+<summary><h3>F. Verifikasi makna kalimat hasil negasi dalam bahasa Indonesia baku</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memeriksa apakah kalimat bahasa Indonesia yang dibentuk dari hasil negasi benar-benar menyatakan kondisi yang berlawanan dengan kalimat semula. Terjemahan perlu mempertahankan domain, urutan kuantor, dan hubungan antarkondisi. Pemeriksaan dapat dilakukan dengan membaca kuantor satu per satu dan menguji contoh sederhana yang sesuai dengan konteks, bukan dengan mengandalkan perubahan kata “semua” menjadi “ada” saja.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan terjemahan baku bagi satu kalimat bersarang dan negasinya, lalu membuktikan kesesuaian makna dengan menelusuri kuantor serta predikat.</p>
+<h4>Poin bahasan</h4><ul><li>“Untuk setiap” dipadankan dengan kuantor universal dan “ada” atau “terdapat” dengan kuantor eksistensial.</li><li>Negasi pernyataan universal diungkapkan sebagai adanya satu contoh yang gagal memenuhi syarat, sedangkan negasi pernyataan eksistensial menyatakan bahwa semua objek gagal memenuhi syarat.</li><li>Negasi konjungsi dan disjungsi diterjemahkan dengan mempertahankan hubungan “atau” dan “dan” yang sesuai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Terjemahan yang setia mempertahankan siapa atau apa yang dipilih oleh setiap kuantor serta kondisi yang harus dipenuhi oleh objek tersebut. Dalam bahasa Indonesia, “setiap” tidak boleh dihilangkan apabila kuantor universal masih ada; kata “tidak” juga harus ditempatkan pada kondisi yang benar-benar dinegasikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memverifikasi $\neg\forall x\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$, bacalah sisi kiri sebagai “tidak benar bahwa setiap $x$ memiliki suatu $y$ yang memenuhi $P$” dan sisi kanan sebagai “ada $x$ sehingga setiap $y$ tidak memenuhi $P$.” Cocokkan kedua bacaan dengan pola kegagalan: satu objek $x$ menjadi saksi bahwa tidak ada pilihan $y$ yang berhasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $P(x,y)$ berarti “siswa $x$ menyelesaikan soal $y$”, maka $\forall x\exists y\,P(x,y)$ berarti setiap siswa menyelesaikan setidaknya satu soal; negasinya ialah ada seorang siswa yang tidak menyelesaikan satu pun soal. Latihan terukur: terjemahkan $\neg\exists x\forall y\,(R(x,y)\land S(y))$ ke dalam bahasa Indonesia baku, kemudian tulis bentuk ekuivalennya tanpa negasi di depan kuantor dan jelaskan perubahan “dan” menjadi “atau”.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas ketepatan semantik kalimat, bukan analisis gaya bahasa atau penentuan kebenaran faktual suatu pernyataan; evaluasi formal lebih lanjut dapat merujuk pada teori model (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Kemampuan membaca kuantor dan negasi yang dibangun pada Subbab A–E menjadi prasyarat verifikasi, sedangkan penerapan berikutnya dapat mencakup penerjemahan argumen dan pemeriksaan validitas (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menerjemahkan $\exists x\forall y\,\neg P(x,y)$ sebagai “setiap $x$ memiliki suatu $y$ yang tidak memenuhi $P$,” sehingga urutan dan kekuatan kuantornya berubah.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Menerjemahkan kalimat kompleks</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih konversi dua arah antara kalimat bahasa alami bertingkat (dua atau lebih objek) dan notasi logika predikat berkuantor bersarang.</p>
-  <details>
-  <summary><h3>A. Langkah sistematis menerjemahkan kalimat ke kuantor bersarang</h3></summary>
-  <p><strong>Catatan:</strong> Memilih domain, mendefinisikan predikat biner, mendeteksi jumlah variabel, lalu menyusun urutan kuantor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan kalimat Indonesia berstruktur dua variabel ke simbol predikat tanpa kehilangan syarat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menetapkan domain eksplisit untuk setiap jenis objek.</li>
-    <li>Mendefinisikan predikat sederhana (misal $K(x, y)$: '$x$ mengenal $y$').</li>
-    <li>Mengecek kata kuantor ('setiap', 'beberapa', 'tidak ada', 'kecuali', 'lainnya').</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu kalimat alami dengan $k$ kata kuantor berbeda umumnya membutuhkan $k$ variabel terikat yang ditempatkan dari luar ke dalam sesuai ketergantungan objeknya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) tulis domain, (2) daftar predikat, (3) tandai objek yang bebas berubah vs. bergantung, (4) terjemahkan ulang simbol ke kalimat untuk uji balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Setiap karyawan mengirim laporan kepada setidaknya satu manajer.' Domain: $K$ (karyawan), $M$ (manajer); $L(x, y)$: '$x$ mengirim laporan ke $y$'. Rumus: $\forall x \in K\,\exists y \in M\, L(x, y)$. Uji balik: untuk setiap karyawan $x$, ada manajer $y$ yang dikirimi laporan oleh $x$. Latihan: Terjemahkan 'Ada satu manajer yang menerima laporan dari semua karyawan'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemrosesan bahasa alami otomatis (NLP).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.C dan Bab 5–6. (Sumber: Rosen 2019, Ch. 1.5, Example 5–10).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggabungkan dua hal berbeda ke dalam satu predikat tunggal sehingga relasi antar-variabel hilang.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menangani frasa 'seseorang lainnya' ($x \neq y$) dan 'dirinya sendiri' ($x = y$)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan kalimat yang mengizinkan relasi refleksif dari yang melarangnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyisipkan syarat $x \neq y$ dengan operator yang tepat ($\to$ untuk $\forall$, $\land$ untuk $\exists$).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>'Semua orang menghargai diri sendiri': $\forall x\, H(x, x)$.</li>
-    <li>'Semua orang menghargai orang lain': $\forall x\,\forall y\,((x \neq y) \to H(x, y))$.</li>
-    <li>'Ada orang yang hanya menghargai dirinya sendiri': $\exists x\,(H(x, x) \land \forall y\,((y \neq x) \to \neg H(x, y)))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kata 'lain' atau 'berbeda' menuntut predikat ketaksamaan $x \neq y$ antara dua variabel terikat dari domain yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah pelaku boleh merujuk ke dirinya sendiri; bila tidak boleh, tambahkan syarat $x \neq y$ dengan $\to$ di bawah $\forall$ atau $\land$ di bawah $\exists$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Ada mahasiswa yang pernah mengirim surel ke mahasiswa lain.' Rumus: $\exists x\,\exists y\,((x \neq y) \land E(x, y))$. Sedangkan 'Setiap mahasiswa menerima surel dari semua mahasiswa lain': $\forall x\,\forall y\,((x \neq y) \to E(y, x))$. Latihan: Terjemahkan 'Ada mahasiswa yang tidak pernah mengirim surel kepada siapa pun selain dirinya sendiri'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada relasi biner sederhana.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memadukan Bab 3.B dan Bab 4.B ke dalam konteks bahasa alami. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membalik urutan argumen $(y, x)$ vs. $(x, y)$ saat menerjemahkan kalimat pasif ('menerima dari').</p>
-  </details>
-  <details>
-  <summary><h3>C. Menerjemahkan kata 'tidak ada', 'tidak semua', dan 'hanya'</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi jebakan negasi terselubung dalam kalimat dua kuantor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan 'tidak ada orang yang mengenal semua orang' dari 'semua orang tidak mengenal siapa pun'.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>'Tidak ada $x$ yang memenuhi semua $y$': $\neg\exists x\,\forall y\, P(x, y) \equiv \forall x\,\exists y\,\neg P(x, y)$.</li>
-    <li>'Tidak semua $x$ memenuhi beberapa $y$': $\neg\forall x\,\exists y\, P(x, y) \equiv \exists x\,\forall y\,\neg P(x, y)$.</li>
-    <li>'$x$ hanya menyukai $y$': $\forall z\,(S(x, z) \to z = y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kata 'tidak ada' di awal kalimat setara dengan $\neg\exists$; kata 'tidak semua' setara dengan $\neg\forall$; kata 'hanya $y_0$' membatasi seluruh objek lain dengan implikasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah kalimat berawalan 'tidak ada' atau 'tidak semua' ke bentuk $\neg(\dots)$ terlebih dahulu, baru dorong negasinya ke dalam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Tidak ada siswa yang lulus semua mata kuliah.' Rumus awal: $\neg\exists s\,\forall m\, L(s, m)$. Dorong negasi: $\forall s\,\exists m\,\neg L(s, m)$ ('setiap siswa gagal minimal satu mata kuliah'). Latihan: Terjemahkan 'Tidak semua dosen mengampu seluruh mata kuliah pilihan' dalam dua bentuk ekuivalen!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada terjemahan logika predikat orde pertama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat Bab 7.D. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerjemahkan 'tidak ada yang mengenal semua orang' sebagai $\forall x\,\forall y\,\neg K(x, y)$ (terlalu kuat).</p>
-  </details>
-  <details>
-  <summary><h3>D. Menerjemahkan kalimat bersarang tiga lapis</h3></summary>
-  <p><strong>Catatan:</strong> Menangani kalimat seperti 'Ada dua orang berbeda yang memiliki tepat satu teman yang sama'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun ekspresi tiga variabel $x, y, z$ dengan tanda kurung ruang lingkup yang rapi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menandai tiap kata benda baru dengan huruf variabel berbeda ($x, y, z$).</li>
-    <li>Menggunakan dua kuantor $\exists x\,\exists y$ diikuti syarat $x \neq y$ dan satu kuantor dalam untuk $z$.</li>
-    <li>Menguji balik hasil simbolik menjadi kalimat biasa.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Saat menerjemahkan kalimat tiga objek, pastikan setiap variabel bebas di predikat terdalam terikat oleh tepat satu kuantor di sebelah kirinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun dari luar ke dalam: tulis pasangan objek pertama, tulis hubungannya, lalu tempelkan kuantor ketiga untuk syarat bersama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Setiap dua siswa berbeda memiliki setidaknya satu kelas yang sama' (domain siswa & kelas; $M(s, c)$: '$s$ mengambil kelas $c$'). Rumus: $\forall s_1\,\forall s_2\,((s_1 \neq s_2) \to \exists c\,(M(s_1, c) \land M(s_2, c)))$. Latihan: Terjemahkan 'Ada satu kelas yang diambil oleh tepat dua siswa' menggunakan tiga variabel atau syarat keunikan!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada maksimal tiga variabel terikat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca untuk Bab 13 dan Bab 17. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kembali huruf variabel $x$ di dalam cakupan $x$ (penimpaan/<em>shadowing</em> variabel yang membingungkan).</p>
-  </details>
-  <details>
-  <summary><h3>E. Menerjemahkan balik simbol logika ke kalimat Indonesia ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah rumus simbolik kaku menjadi kalimat alami yang langsung dapat dipahami orang awam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca rumus berkuantor bersarang dan merangkum intinya dalam satu kalimat jernih.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengelompokkan pola $\forall x\,\exists y$ sebagai 'setiap ... memiliki ...'.</li>
-    <li>Mengenali pola $\exists x\,\forall y\,(x \neq y \to \neg R(x, y))$ sebagai 'ada yang terisolasi / tidak berhubungan dengan siapa pun'.</li>
-    <li>Menghapus ungkapan huruf $x, y$ dari kalimat hasil akhir.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Terjemahan balik yang baik menghilangkan seluruh huruf variabel sementara ($x, y, z$) tanpa mengubah satu pun hubungan ketergantungan kuantornya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca terlebih dahulu terjemahan harfiah dengan huruf variabel, lalu rapikan kata benda dan kata kerja agar tidak ada huruf tersisa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Diberikan $S(x, y)$: '$x$ telah mengunjungi situs $y$'. Terjemahkan $\exists x\,\forall y\,((x \neq \text{Budi}) \land (S(\text{Budi}, y) \to S(x, y)))$. Harfiah: ada orang $x$ selain Budi sehingga setiap situs yang dikunjungi Budi juga dikunjungi $x$. Alami: 'Ada orang lain selain Budi yang telah mengunjungi semua situs yang pernah dikunjungi Budi.' Latihan: Terjemahkan balik $\exists y\,\forall x\,(S(x, y))$ dalam satu kalimat ringkas!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas stilistika penulisan panjang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi translasi maju di Bab 8.A–D. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mempertahankan kata 'untuk setiap $x$' dalam kalimat akhir sehingga pembaca awam bingung.</p>
-  </details>
+<summary><h2>Bab 8: Menerjemahkan kalimat kompleks ke kuantor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah kalimat bahasa Indonesia yang memuat beberapa syarat, relasi, dan petunjuk kuantitas menjadi rumus logika predikat yang lingkupnya jelas. Pembahasan dibatasi pada penerjemahan dan pemeriksaan notasi, bukan pembuktian formal atau analisis tata bahasa secara umum; landasan tentang kuantor dan predikat dapat ditelusuri pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Memecah kalimat majemuk menjadi predikat atomik dan relasi</h3></summary>
+<p><strong>Brief:</strong> Kalimat kompleks sebaiknya tidak langsung diterjemahkan sebagai satu kesatuan. Uraikan terlebih dahulu siapa atau apa yang dibicarakan, sifat yang dinyatakan, hubungan antarbenda, dan penghubung logis di antara bagian-bagiannya. Pemecahan ini menghasilkan komponen yang dapat diuji satu per satu dan mengurangi risiko menyamakan relasi dengan predikat satu tempat.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menguraikan sedikitnya empat kalimat majemuk menjadi daftar predikat atomik, relasi, dan penghubung logis yang sesuai sebelum menuliskan rumus berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan domain pembicaraan dan rujukan setiap variabel sebelum memberi simbol pada kalimat.</li><li>Kenali predikat satu tempat, misalnya $M(x)$ untuk “$x$ adalah mahasiswa”, dan relasi dua tempat, misalnya $L(x,y)$ untuk “$x$ meminjam buku $y$”.</li><li>Pisahkan klausa yang dihubungkan oleh “dan”, “atau”, “jika ... maka ...”, atau “tidak”; penghubung tersebut menjadi operator logis, bukan bagian dari nama predikat.</li><li>Bedakan sifat suatu objek dari hubungan antardua objek: “rajin” dapat menjadi $R(x)$, sedangkan “membantu” dapat menjadi $B(x,y)$.</li><li>Susun kamus simbol singkat yang menyatakan domain dan arti setiap predikat atau relasi, agar simbol tetap konsisten sepanjang penerjemahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Predikat atomik menyatakan sifat objek, sedangkan relasi menyatakan hubungan yang melibatkan satu atau lebih objek. Jika domainnya mahasiswa dan buku, $M(x)$ dapat berarti “$x$ adalah mahasiswa” dan $P(x,b)$ berarti “$x$ membaca buku $b$”; argumen relasi harus ditulis dalam urutan yang telah ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedurnya: tetapkan domain, tandai setiap frasa yang menyatakan sifat atau hubungan, beri simbol dan urutan argumen, lalu tandai penghubung antarklausa. Contohnya, “Setiap mahasiswa yang meminjam buku mengembalikannya” dapat dipecah menjadi $M(x)$, $B(x,y)$, dan $K(x,y)$, sebelum dibentuk sebagai $\forall x\forall y((M(x)\land B(x,y))\to K(x,y))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: untuk domain orang dan buku, “Nina meminjam buku yang dibaca Rudi” memuat dua nama, satu relasi peminjaman, dan satu relasi membaca; bentuk atomiknya ialah $Pinjam(n,b)$ dan $Baca(r,b)$. Latihan: urai “Setiap siswa yang mengikuti klub sains mengenal setidaknya satu peneliti” menjadi kamus simbol dan daftar klausa; hasil dinilai benar bila domain, tiga predikat/relasi, serta hubungan logisnya dicantumkan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mengurai komponen kalimat dan belum menetapkan cakupan kuantor secara rinci; pembahasan kuantor berurutan dirujuk pada Rosen (2019) dan Enderton (2001).</p>
+<h4>Keterkaitan</h4><p>Pemahaman predikat, relasi, dan penghubung logis menjadi prasyarat; hasil penguraian dipakai dalam Subbab B untuk memilih kuantor dan dalam Subbab C untuk menata lingkupnya (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menulis “membantu” sebagai predikat satu tempat, padahal kalimat “A membantu B” menyatakan relasi dengan dua argumen dan urutannya bermakna.</p>
+</details>
+<details>
+<summary><h3>B. Menandai petunjuk linguistik kuantor ('setiap', 'beberapa', 'tidak semua', 'hanya')</h3></summary>
+<p><strong>Brief:</strong> Kata kuantitas dalam kalimat sehari-hari memberi petunjuk tentang kuantor, tetapi bentuk permukaannya tidak selalu sama dengan bentuk rumus yang paling jelas. Penerjemah perlu mengenali makna kata, menentukan kelompok yang dibicarakan, lalu memeriksa apakah hubungan antarkelompok dinyatakan sebagai implikasi, konjungsi, atau negasi.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menerjemahkan kalimat yang mengandung “setiap”, “beberapa”, “tidak semua”, dan “hanya” ke notasi kuantor dengan domain serta pola logis yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>“Setiap” atau “semua” umumnya menyatakan universal: semua objek dalam kelompok sasaran memenuhi syarat tertentu.</li><li>“Beberapa” dalam latihan logika biasanya menyatakan keberadaan sekurang-kurangnya satu objek; kata ini tidak dengan sendirinya berarti “beberapa tetapi tidak semua”.</li><li>“Tidak semua” menyangkal klaim universal dan setara dengan menyatakan adanya objek yang tidak memenuhi sifat tersebut.</li><li>“Hanya A yang B” menegaskan bahwa setiap objek yang B termasuk A; frasa “hanya” menentukan arah implikasi yang perlu diuji.</li><li>Frasa pembatas seperti “setiap siswa yang hadir” dapat menjadi anteseden implikasi atau bagian dari konjungsi di bawah kuantor eksistensial.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk predikat $S(x)$ dan $L(x)$, “setiap $S$ adalah $L$” ditulis $\forall x(S(x)\to L(x))$, sedangkan “beberapa $S$ adalah $L$” ditulis $\exists x(S(x)\land L(x))$. Negasi klaim universal memenuhi $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai kata kuantitas, tetapkan domain, dan identifikasi kelompok sasaran serta klaim tentang kelompok itu; kemudian pilih kuantor dan penghubung. Misalnya, “Tidak semua anggota hadir” menjadi $\neg\forall x(A(x)\to H(x))$, atau bentuk setaranya $\exists x(A(x)\land\neg H(x))$; “Hanya anggota yang hadir mendapat sertifikat” berarti $\forall x(C(x)\to A(x))$, bukan arah sebaliknya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Beberapa siswa membaca setiap buku wajib” dapat ditulis $\exists x(S(x)\land\forall y(W(y)\to B(x,y)))$, dengan $S$ berarti siswa, $W$ buku wajib, dan $B$ relasi membaca. Latihan: tuliskan “Tidak semua peserta mengumpulkan tugas” dan “Hanya peserta terdaftar yang boleh masuk”; gunakan dua predikat yang didefinisikan dan nyatakan arah implikasi pada kalimat kedua.</p>
+<h4>Batas Cakupan</h4><p>Makna “beberapa” di sini mengikuti penggunaan logika standar sebagai “setidaknya satu”; pemakaian percakapan yang mengisyaratkan “tidak semua” tidak dibahas sebagai implikatur bahasa.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil pemecahan predikat pada Subbab A dan menyiapkan penataan cakupan pada Subbab C; perbedaan universal, eksistensial, dan negasinya dibahas dalam Rosen (2019) serta Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik yang perlu dihindari ialah menerjemahkan “hanya siswa yang lulus mendapat sertifikat” sebagai “semua siswa yang mendapat sertifikat lulus” tanpa memeriksa arah implikasi dan kesetaraan maknanya.</p>
+</details>
+<details>
+<summary><h3>C. Aturan penempatan tanda kurung dan lingkup variabel yang aman</h3></summary>
+<p><strong>Brief:</strong> Kuantor tidak hanya menyatakan banyaknya objek, tetapi juga membatasi bagian rumus yang menjadi cakupannya. Tanda kurung memperlihatkan struktur tersebut, sedangkan penggunaan variabel yang terikat dan bebas secara tertib membantu mencegah perubahan makna ketika kuantor dipindahkan atau urutannya diubah.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menambahkan tanda kurung pada rumus berkuantor dan mengidentifikasi variabel terikat serta bebas pada sekurang-kurangnya empat contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor mengikat variabel pada rumus yang berada dalam lingkupnya; batas lingkup harus terlihat jelas pada penulisan.</li><li>Gunakan tanda kurung untuk mengelompokkan bagian yang menjadi isi kuantor, khususnya jika rumus memuat negasi, konjungsi, atau implikasi.</li><li>Variabel terikat muncul di dalam lingkup kuantor yang mengikatnya, sedangkan variabel bebas tidak terikat oleh kuantor mana pun pada rumus tersebut.</li><li>Penggantian nama variabel terikat boleh dilakukan jika tidak menimbulkan benturan dengan variabel lain; penggantian itu tidak mengubah makna.</li><li>Urutan kuantor berbeda jenis umumnya penting: $\forall x\exists y\,R(x,y)$ tidak serta-merta sama dengan $\exists y\forall x\,R(x,y)$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lingkup kuantor adalah bagian rumus tempat kuantor tersebut mengikat variabelnya. Dalam $\forall x(P(x)\to\exists y\,R(x,y))$, $x$ dan $y$ terikat, sedangkan jika rumus memuat $z$ yang tidak dikuantifikasi, $z$ tetap bebas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menulis dengan aman, tentukan terlebih dahulu bagian yang dikuantifikasi, letakkan tanda kurung di sekeliling bagian itu, lalu periksa bahwa setiap kemunculan variabel yang dimaksud berada di dalam lingkup pengikatnya. Contoh: “Setiap pelanggan memilih produk” ditulis $\forall x(C(x)\to\exists y(P(y)\land Pilih(x,y)))$; kuantor $\exists y$ hanya menuntut produk untuk tiap pelanggan, bukan satu produk yang sama bagi semua pelanggan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Setiap teknisi memeriksa suatu mesin” menjadi $\forall x(T(x)\to\exists y(M(y)\land Periksa(x,y)))$. Latihan: tulis dengan tanda kurung eksplisit dua rumus untuk “setiap kelas memiliki seorang ketua”, satu dengan ketua yang boleh berbeda antarkelas dan satu dengan ketua yang sama untuk semua kelas; jelaskan perbedaan lingkup kuantornya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada lingkup dan keterikatan variabel dalam rumus predikat; aturan formal untuk substitusi dan pembuktian tidak dikembangkan di sini.</p>
+<h4>Keterkaitan</h4><p>Penguasaan notasi predikat dari Subbab A dan petunjuk kuantor dari Subbab B menjadi prasyarat; pengaruh urutan kuantor terhadap makna dijelaskan dalam Enderton (2001) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang paling berdampak ialah menukar $\forall x\exists y\,R(x,y)$ dengan $\exists y\forall x\,R(x,y)$, sehingga “masing-masing mempunyai pasangan” berubah menjadi “ada satu pasangan untuk semuanya”.</p>
+</details>
+<details>
+<summary><h3>D. Penanganan frasa pengecualian ('semua kecuali') dan negasi tersembunyi</h3></summary>
+<p><strong>Brief:</strong> Frasa pengecualian sering memuat klaim umum sekaligus satu kelompok yang dikecualikan. Sementara itu, ungkapan seperti “tidak seorang pun”, “bukan setiap”, atau “selain” dapat menyamarkan negasi dan kuantor yang sebenarnya; keduanya perlu diurai sebelum diterjemahkan.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengubah sekurang-kurangnya tiga kalimat pengecualian atau negasi tersembunyi menjadi rumus yang menyatakan cakupan dan pengecualiannya secara eksplisit.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk “semua anggota kecuali anggota tertentu memenuhi sifat”, pisahkan klaim bagi anggota yang bukan pengecualian dari klaim tentang pengecualian.</li><li>Jika kelompok pengecualian dinyatakan sebagai predikat $E(x)$, kelompok yang tetap dikenai aturan dapat ditulis sebagai $A(x)\land\neg E(x)$.</li><li>Pastikan apakah pengecualian berarti objek tertentu tidak memenuhi aturan, tidak termasuk kelompok sasaran, atau hanya dikecualikan dari pernyataan yang sedang dibuat.</li><li>Kenali ungkapan negatif dan terjemahkan kuantor beserta negasinya secara utuh, bukan dengan menempelkan tanda negasi pada predikat yang keliru.</li><li>Bedakan “tidak ada $A$ yang $B$” dari “tidak semua $A$ adalah $B$”; yang pertama menyangkal keberadaan, sedangkan yang kedua menyatakan adanya pengecualian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $A(x)$ berarti “$x$ anggota” dan $E(x)$ berarti “$x$ dikecualikan”, aturan bagi anggota selain pengecualian dapat ditulis $\forall x((A(x)\land\neg E(x))\to R(x))$. “Tidak ada anggota yang hadir” ditulis $\neg\exists x(A(x)\land H(x))$, setara dengan $\forall x(A(x)\to\neg H(x))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi dulu kelompok yang dikenai aturan, nyatakan pengecualian sebagai predikat atau nama objek, lalu tulis klaim utama dengan syarat “bukan pengecualian”; setelah itu terjemahkan kalimat tentang pengecualian secara terpisah jika memang dinyatakan. Contoh: “Semua pengiriman kecuali yang rusak tiba tepat waktu” dapat ditulis $\forall x((K(x)\land\neg R(x))\to T(x))$; kalimat itu sendiri tidak menyatakan apakah pengiriman rusak terlambat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “Semua pintu kecuali pintu darurat dikunci” dapat dinyatakan $\forall x((P(x)\land x\ne d)\to K(x))$, dengan $d$ pintu darurat; rumus tersebut tidak menyatakan status kunci pintu darurat. Latihan: terjemahkan “Tidak ada peserta yang tidak membawa kartu” dan “Semua laporan kecuali laporan akhir sudah diperiksa”; tuliskan satu kalimat verbal yang secara eksplisit menjelaskan hal yang belum dipastikan oleh rumus kedua.</p>
+<h4>Batas Cakupan</h4><p>Rumus “semua kecuali” dibatasi pada pengecualian yang dapat dinyatakan dengan predikat atau objek tertentu; pengecualian bertingkat dalam bahasa hukum atau kontrak memerlukan konteks tambahan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memanfaatkan aturan negasi kuantor pada Subbab B dan tanda kurung pada Subbab C; bentuk negasi dan implikasinya sejalan dengan pembahasan logika predikat oleh Rosen (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan bahwa objek yang dikecualikan pasti memiliki sifat kebalikan, padahal kalimat “semua kecuali $d$ memenuhi $R$” hanya membatasi klaim dan tidak menetapkan apakah $d$ memenuhi $\neg R$.</p>
+</details>
+<details>
+<summary><h3>E. Uji balik notasi simbolik ke kalimat verbal untuk mengecek ambiguitas</h3></summary>
+<p><strong>Brief:</strong> Penerjemahan belum selesai ketika rumus sudah ditulis. Rumus perlu dibaca kembali dalam bahasa biasa untuk memastikan bahwa domain, arah relasi, negasi, dan urutan kuantor sesuai dengan maksud awal; pembacaan balik ini juga membantu menemukan bagian kalimat yang masih memiliki lebih dari satu tafsir.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu membaca kembali rumus kuantor menjadi kalimat verbal dan menunjukkan sedikitnya satu sumber ambiguitas atau perbedaan makna pada tiga pasangan contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Jelaskan predikat dan domain sebelum membaca rumus, agar setiap variabel memiliki rujukan yang tegas.</li><li>Baca kuantor dari cakupan terluarnya, kemudian uraikan isi lingkupnya tanpa menghilangkan syarat atau negasi.</li><li>Periksa apakah relasi berurutan, seperti “mengajar” atau “lebih besar dari”, dibaca dengan subjek dan objek yang benar.</li><li>Uji apakah kalimat verbal hasil pembacaan balik menyatakan “setiap”, “ada”, “tidak ada”, atau “tidak semua” secara tepat.</li><li>Jika rumus dapat dibaca dalam lebih dari satu cara, tambahkan tanda kurung atau definisi domain, kemudian bandingkan dengan kalimat sumber.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji balik adalah prosedur membaca rumus simbolik menjadi kalimat verbal berdasarkan kamus predikat, domain, dan tanda kurung yang sudah ditetapkan. Sebagai contoh, $\forall x(S(x)\to\exists y(B(y)\land P(x,y)))$ dibaca: “Setiap siswa membaca setidaknya satu buku.”</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan empat pemeriksaan: sebutkan domain; baca kuantor luar; baca seluruh syarat di dalam lingkupnya; lalu bandingkan kalimat hasilnya dengan maksud awal. Misalnya, $\exists y\forall x(S(x)\to P(x,y))$ berarti ada sebuah buku yang dibaca setiap siswa, berbeda dari “setiap siswa membaca suatu buku”, yaitu $\forall x(S(x)\to\exists y(B(y)\land P(x,y)))$; kedua rumus dapat dibedakan dengan menambahkan $B(y)$ pada rumus pertama bila domainnya tidak hanya buku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: $\forall x(A(x)\to\exists y(B(y)\land L(x,y)))$ berarti setiap anggota memiliki setidaknya satu buku yang dipinjam, tetapi tidak harus buku yang sama. Latihan: terjemahkan dua rumus dengan urutan kuantor yang berbeda pada contoh tersebut ke dalam kalimat verbal, lalu tulis satu skenario sederhana yang membedakan maknanya; jawaban harus menyebutkan cakupan setiap kuantor.</p>
+<h4>Batas Cakupan</h4><p>Uji balik memeriksa kesesuaian makna dan keterbacaan notasi, tetapi tidak membuktikan bahwa klaim dalam rumus benar pada suatu model atau situasi nyata.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan pemecahan klausa, petunjuk kuantor, lingkup, dan negasi dari Subbab A–D; pembacaan formula dan penggunaan simbol secara cermat terkait dengan Velleman (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membaca $\forall x\exists y$ seolah-olah sama dengan $\exists y\forall x$ dan tidak menyebutkan apakah objek yang memenuhi relasi boleh berbeda untuk setiap $x$.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Kuantor dengan implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkhususkan diri pada pasangan alami $\forall x\,(P(x) \to Q(x))$ dan versi bersarangnya, mengapa implikasi adalah pembatas domain baku bagi kuantor universal, serta bentuk negasinya yang berubah menjadi konjungsi.</p>
-  <details>
-  <summary><h3>A. Mengapa kuantor universal berpasangan dengan implikasi ($\forall\to$)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bahwa 'Setiap $A$ adalah $B$' berarti 'Untuk semua $x$ di semesta, jika $x$ memenuhi $A$ maka $x$ memenuhi $B$'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih operator $\to$ secara konsisten ketika membatasi domain di bawah $\forall$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan bahwa untuk $x$ yang bukan $A$, anteseden bernilai S sehingga implikasi bernilai B secara hampa.</li>
-    <li>Menjelaskan efek buruk bila memakai $\land$: menuntut seluruh anggota semesta harus berupa $A$ sekaligus $B$.</li>
-    <li>Menerapkan pada domain dua variabel: $\forall x\,\forall y\,(A(x, y) \to B(x, y))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk baku pembatasan domain universal: 'Untuk setiap $x$ yang memenuhi $P(x)$, berlaku $Q(x)$' ditulis $\forall x\,(P(x) \to Q(x))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji pilihan operator dengan memilih satu objek $x_0$ di luar kategori $P$: jika ia seharusnya tidak menggugurkan klaim, wajib pakai $\to$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Domain seluruh manusia; $M(x)$: '$x$ mahasiswa', $K(x)$: '$x$ punya kartu perpustakaan'. Kalimat 'Semua mahasiswa punya kartu perpustakaan' ditulis $\forall x\,(M(x) \to K(x))$. Seorang dosen ($M=\text{S}$) tidak menggugurkan aturan karena $\text{S} \to K$ bernilai B. Latihan: Mengapa $\forall x\,(M(x) \land K(x))$ salah bila ada satu saja dosen di domain?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan implikasi dasar (tabel kebenaran) sudah tuntas di Buku 04.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas materi Buku 04 dan Buku 09 ke kuantor bersarang. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'Semua mahasiswa punya kartu' menjadi $\forall x\,(M(x) \land K(x))$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Implikasi bersarang dengan kuantor di dalam konsekuen</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis struktur $\forall x\,(P(x) \to \exists y\, R(x, y))$ dan syarat domain bersarang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca dan mengevaluasi kalimat di mana kuantor kedua muncul sesudah tanda panah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contoh klasik: 'Setiap bilangan real tak nol memiliki invers perkalian' $\equiv \forall x\,((x \neq 0) \to \exists y\,(x \cdot y = 1))$.</li>
-    <li>Menjelaskan bahwa $x = 0$ tidak mematahkan klaim karena anteseden $(0 \neq 0)$ bernilai S.</li>
-    <li>Membandingkan dengan penulisan domain terbatas $\forall x \neq 0\,\exists y\,(x \cdot y = 1)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumus $\forall x\,(P(x) \to \exists y\, R(x, y))$ ekuivalen dengan $\forall x\,\exists y\,(P(x) \to R(x, y))$ pada domain tak kosong (karena $y$ tidak muncul bebas di $P(x)$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi dari luar: hanya fokus pada objek $x$ yang memenuhi $P(x)$, lalu temukan pasangan $y$ yang memuaskan $R(x, y)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{R}$, uji $\forall x\,((x > 0) \to \exists y\,(y^2 = x))$. Saat $x = -9$, anteseden S $\to$ implikasi B. Saat $x = 9$, pilih $y = 3$ sehingga $3^2 = 9$ (B). Jadi seluruh pernyataan bernilai B. Latihan: Uji $\forall x \in \mathbb{Z}\,((x \text{ genap}) \to \exists y \in \mathbb{Z}\,(x = 2y))$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teori pembuktian preneks formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 5.E dan Bab 9.A. (Sumber: Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira keberadaan invers pada $x \neq 0$ juga menuntut $x = 0$ harus punya invers.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menegasikan kuantor bersarang berimplikasi ($\neg(\forall\to) \equiv \exists\land\neg$)</h3></summary>
-  <p><strong>Catatan:</strong> Menekankan bahwa tanda panah $\to$ lenyap saat dinegasikan dan berubah menjadi konjungsi $\land$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan negasi pernyataan bersyarat berkuantor dengan benar tanpa meninggalkan panah $\to$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x\,(P(x) \to Q(x))) \equiv \exists x\,(P(x) \land \neg Q(x))$.</li>
-    <li>$\neg(\forall x\,\forall y\,(P(x, y) \to Q(x, y))) \equiv \exists x\,\exists y\,(P(x, y) \land \neg Q(x, y))$.</li>
-    <li>$\neg(\forall x\,(P(x) \to \exists y\, R(x, y))) \equiv \exists x\,(P(x) \land \forall y\,\neg R(x, y))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Negasi dari klaim universal bersyarat 'setiap yang memenuhi syarat $P$ pasti memenuhi $Q$' adalah satu contoh penyangkal nyata yang memenuhi $P$ sekaligus melanggar $Q$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) balik semua kuantor di luar panah, (2) ubah $\to$ menjadi $\land$, (3) biarkan anteseden tetap positif dan negasikan konsekuennya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan 'Setiap bilangan prima lebih besar dari 2 adalah ganjil': $\forall n\,((P(n) \land n > 2) \to G(n))$. Hasil: $\exists n\,(P(n) \land n > 2 \land \neg G(n))$ ('ada bilangan prima lebih besar dari 2 yang tidak ganjil'). Latihan: Negasikan $\forall x\,\forall y\,((x < y) \to \exists z\,(x < z < y))$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dasar hukum $\neg(p \to q) \equiv p \land \neg q$ sudah diturunkan di Buku 04 Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Buku 04 dan Bab 7.C. (Sumber: Rosen 2019, Ch. 1.5; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis negasi sebagai $\exists x\,(P(x) \to \neg Q(x))$ yang bernilai B secara palsu begitu ada satu objek yang bukan $P$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menghindari salah ketik pembatas pada $\forall x \in A$</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa pembatas himpunan pada $\forall x \in A\, P(x)$ tidak ikut dibalik menjadi $x \notin A$ saat dinegasikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menegasi kuantor berdomain terbatas tanpa membalik kondisi domainnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x > 0\, P(x)) \equiv \exists x > 0\,\neg P(x)$, bukan $\exists x \le 0\,\neg P(x)$.</li>
-    <li>$\neg(\forall x \in \mathbb{N}\,\exists y > x\, R(x, y)) \equiv \exists x \in \mathbb{N}\,\forall y > x\,\neg R(x, y)$.</li>
-    <li>Menjelaskan alasannya: tulis ulang $\forall x > 0\, P(x)$ sebagai $\forall x\,((x > 0) \to P(x))$ lalu negasikan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembatas yang menempel pada kuantor ($\forall x \in S$ atau $\exists y > 0$) menyatakan semesta pencarian variabel; ia tetap utuh ketika kuantor dibalik oleh negasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika ragu, bongkar pembatas menjadi implikasi (untuk $\forall$) atau konjungsi (untuk $\exists$), negasikan, lalu bungkus kembali ke bentuk berdomain terbatas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasi $\forall x > 0\,\exists y > 0\,(y < x)$ adalah $\exists x > 0\,\forall y > 0\,(y \ge x)$. Bukti pembongkaran: $\neg\forall x\,(x>0 \to \exists y\,(y>0 \land y<x)) \equiv \exists x\,(x>0 \land \forall y\,(y>0 \to y \ge x))$. Latihan: Negasikan $\forall x \ge 1\,\exists y \le 0\,(x + y = 0)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penerapan penuh pada definisi limit $\varepsilon$-$\delta$ menjadi cakupan cabang Calculus Buku 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan penting bagi Bab 14 (kesalahan umum) dan Bab 15 (latihan negasi). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ikut membalik $x > 0$ menjadi $x \le 0$ saat mendorong negasi melewati $\forall x > 0$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Implikasi berkuantor pada syarat dua variabel (definisi sifat)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis bentuk $\forall x\,\forall y\,(R(x, y) \to R(y, x))$ dan $\forall x\,\forall y\,\forall z\,((R(x, y) \land R(y, z)) \to R(x, z))$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca dan menegasikan pola definisi sifat relasi dasar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat simetri: $\forall x\,\forall y\,(R(x, y) \to R(y, x))$. Negasi: $\exists x\,\exists y\,(R(x, y) \land \neg R(y, x))$.</li>
-    <li>Sifat transitif: $\forall x\,\forall y\,\forall z\,((R(x, y) \land R(y, z)) \to R(x, z))$. Negasi: $\exists x\,\exists y\,\exists z\,(R(x, y) \land R(y, z) \land \neg R(x, z))$.</li>
-    <li>Menguji contoh penyangkal non-simetri pada relasi '$x < y$'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk membuktikan sebuah relasi tidak simetris atau tidak transitif, cukup berikan satu pasangan atau tripel penyangkal yang membuat anteseden implikasi B dan konsekuennya S.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis dulu definisi sifat memakai $\forall$ dan $\to$; untuk menguji kegagalan, pakai negasinya yang berupa $\exists$ dan $\land$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Relasi '$x \mid y$' (habis membagi) pada $\mathbb{N}$ tidak simetris karena ada $x = 2, y = 6$ sehingga $2 \mid 6$ (B) dan $6 \nmid 2$ (B). Latihan: Tunjukkan bahwa relasi '$x \neq y$' pada $\mathbb{Z}$ tidak transitif dengan mencari satu tripel $(x, y, z)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Relasi ekuivalen lengkap diulas khusus pada Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pengantar langsung bagi Bab 12 (*Kuantor pada relasi ekuivalen*). (Sumber: Rosen 2019, Ch. 1.5; Ch. 9.1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut relasi 'tidak simetris' seolah berarti 'selalu searah' (asimetris), padahal cukup ada satu pasangan yang gagal dibalik.</p>
-  </details>
+<summary><h2>Bab 9: Kuantor bersarang dengan implikasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menilai, dan menegasikan pernyataan berbentuk kuantor universal dengan implikasi, termasuk kondisi ketika anteseden tidak dipenuhi oleh unsur mana pun. Pembahasan mengasumsikan domain tidak kosong, kecuali saat kekosongan himpunan pemenuh syarat dibahas secara khusus; lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengapa kuantor universal lazim dipasangkan dengan implikasi (∀x(P(x) → Q(x)))</h3></summary>
+<p><strong>Brief:</strong> Bentuk ini menyatakan bahwa setiap objek yang memenuhi syarat P juga memenuhi syarat Q. Implikasi berfungsi membatasi tuntutan universal pada objek yang relevan: objek di luar P tidak harus memenuhi Q. Karena itu, bentuk tersebut lazim dipakai untuk menyatakan sifat semua anggota suatu kelompok tanpa menganggap bahwa setiap anggota domain termasuk ke dalam kelompok itu.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan sedikitnya dua kalimat berpola “setiap P adalah Q” ke dalam simbol kuantor dan implikasi dengan menentukan domain serta predikatnya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Peran domain sebagai kumpulan seluruh objek yang mungkin menjadi nilai x.</li><li>Perbedaan predikat P sebagai syarat keanggotaan dan Q sebagai sifat yang dituntut.</li><li>Makna implikasi material: P(x) → Q(x) bernilai salah hanya ketika P(x) benar dan Q(x) salah.</li><li>Perbedaan “setiap P adalah Q” dari “setiap objek adalah Q”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain D, rumus $\forall x(P(x)\to Q(x))$ berarti bahwa bagi setiap $x\in D$, jika $P(x)$ benar, maka $Q(x)$ benar. Rumus ini setara dengan pernyataan bahwa semua anggota himpunan yang memenuhi P juga memenuhi Q, atau $P\subseteq Q$ jika P dan Q dipandang sebagai himpunan bagian dari D (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu domain, lalu tetapkan P sebagai syarat yang mengikuti kata “yang” atau “jika”, dan Q sebagai sifat yang dinyatakan bagi objek bersyarat itu. Periksa kasus P salah: implikasi tetap benar, sehingga tidak ada tuntutan agar Q benar bagi objek yang tidak memenuhi P.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam domain semua kendaraan, “setiap sepeda memiliki roda” dapat ditulis $\forall x(\operatorname{Sepeda}(x)\to\operatorname{MemilikiRoda}(x))$; kalimat itu tidak menyatakan bahwa setiap kendaraan adalah sepeda. Latihan: tulis “setiap persegi adalah segi empat” dengan domain semua bangun datar, lalu tandai predikat P dan Q.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembacaan kuantor universal tunggal dan tidak mengembangkan aturan inferensi formal; pembuktian dengan kuantor dibahas lebih lanjut dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain, predikat, dan implikasi menjadi prasyarat untuk contoh bilangan pada Subbab B serta negasi pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah membaca $\forall x(P(x)\to Q(x))$ sebagai $\forall xQ(x)$, sehingga syarat P yang membatasi pernyataan hilang.</p>
+</details>
+<details>
+<summary><h3>B. Contoh bilangan asli, prima, dan genap dengan syarat bersarang</h3></summary>
+<p><strong>Brief:</strong> Predikat bilangan memudahkan peserta didik melihat bahwa implikasi menghubungkan syarat awal dan kesimpulan, sedangkan kuantor menentukan cakupan keduanya. Contoh juga menunjukkan pentingnya menyebut domain dan definisi istilah, terutama ketika predikat bertingkat atau satu sifat menjadi syarat bagi sifat berikutnya.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memformalkan dan menguji kebenaran sedikitnya dua pernyataan tentang bilangan asli, bilangan prima, atau bilangan genap menggunakan kuantor universal dan implikasi.</p>
+<h4>Poin bahasan</h4><ul><li>Menetapkan domain bilangan asli, misalnya $\mathbb N=\{1,2,3,\ldots\}$, sebelum menafsirkan kuantor.</li><li>Menggunakan predikat $\operatorname{Prima}(x)$ dan $\operatorname{Genap}(x)$ sebagai syarat atau kesimpulan.</li><li>Membedakan “semua bilangan prima genap” dari “semua bilangan prima yang genap memiliki sifat tertentu”.</li><li>Menguji pernyataan universal dengan mencari satu contoh penyangkal yang memenuhi anteseden tetapi menggagalkan konsekuen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $\mathbb N$, $\forall x(\operatorname{Prima}(x)\to\operatorname{Genap}(x))$ menyatakan bahwa setiap bilangan asli yang prima adalah genap. Sebaliknya, $\forall x((\operatorname{Prima}(x)\land\operatorname{Genap}(x))\to Q(x))$ hanya menuntut Q dari bilangan yang sekaligus prima dan genap (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa $\forall x(P(x)\to Q(x))$, cari x yang memenuhi P lalu periksa Q; cukup satu x dengan P benar dan Q salah untuk membantahnya. Misalnya, 3 adalah bilangan asli dan prima, tetapi bukan genap, sehingga 3 menjadi penyangkal bagi klaim bahwa semua bilangan prima genap.</p>
+<h4>Contoh &amp; latihan</h4><p>“Setiap bilangan asli yang genap lebih besar dari 1 dapat ditulis sebagai bilangan genap” dapat diformalkan sebagai $\forall x((x\in\mathbb N\land x>1\land\operatorname{Genap}(x))\to\operatorname{Genap}(x))$, sebuah pernyataan benar karena kesimpulannya merupakan bagian dari syarat. Latihan: tulis “setiap bilangan asli prima yang lebih besar dari 2 adalah ganjil”, kemudian uji kebenarannya dengan definisi prima dan ganjil.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak membuktikan teorema tentang distribusi bilangan prima; pembuktian sifat bilangan memerlukan materi teori bilangan tersendiri.</p>
+<h4>Keterkaitan</h4><p>Contoh bilangan menyediakan bahan untuk menguji bentuk negasi pada Subbab C dan menerapkan representasi simbolik yang dibahas Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap satu contoh yang memenuhi P dan Q sudah membuktikan pernyataan universal, padahal semua objek yang memenuhi P harus diperiksa atau dibuktikan.</p>
+</details>
+<details>
+<summary><h3>C. Negasi ∀x(P(x) → Q(x)) menjadi ∃x(P(x) ∧ ¬Q(x))</h3></summary>
+<p><strong>Brief:</strong> Negasi pernyataan universal menyatakan adanya sedikitnya satu pengecualian. Untuk bentuk bersyarat, pengecualian itu harus memenuhi syarat P sekaligus gagal memenuhi Q; objek yang tidak memenuhi P bukan contoh penyangkal. Langkah ini menghasilkan bentuk yang berguna untuk membantah klaim “setiap P adalah Q”.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan tiga pernyataan universal berbentuk implikasi dengan mengubah kuantor, menegasikan implikasi, dan menyederhanakan hasil menjadi konjungsi.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: $\neg\forall x\,R(x)\equiv\exists x\,\neg R(x)$.</li><li>Hukum negasi implikasi: $\neg(P\to Q)\equiv P\land\neg Q$.</li><li>Makna saksi atau contoh penyangkal yang harus memenuhi anteseden.</li><li>Perbedaan eksistensi satu penyangkal dari pernyataan bahwa semua objek gagal memenuhi Q.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain yang sama, $\neg\forall x(P(x)\to Q(x))\equiv\exists x\,\neg(P(x)\to Q(x))\equiv\exists x(P(x)\land\neg Q(x))$. Ekuivalensi itu menyatakan bahwa klaim universal salah tepat ketika ada objek yang memenuhi P tetapi tidak memenuhi Q (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Negasikan kuantor universal menjadi kuantor eksistensial, lalu negasikan seluruh implikasi di dalamnya. Gunakan $\neg(A\to B)\equiv A\land\neg B$; jangan menegasikan A, sebab implikasi justru salah ketika A benar dan B salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Negasi “setiap bilangan prima adalah genap” ialah “ada bilangan prima yang tidak genap”, yakni $\exists x(\operatorname{Prima}(x)\land\neg\operatorname{Genap}(x))$ pada domain bilangan asli; bilangan 3 menjadi saksi. Latihan: nyatakan negasi simbolik dan verbal dari “setiap anggota klub yang hadir membawa kartu anggota”.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada negasi kuantor universal dengan implikasi dan tidak membahas transformasi seluruh bentuk logika predikat.</p>
+<h4>Keterkaitan</h4><p>Kemampuan menentukan contoh penyangkal pada Subbab B menjadi prasyarat intuitif bagi aturan negasi ini, yang juga digunakan dalam pembuktian dengan kontraposisi dan kontradiksi (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menulis $\exists x(\neg P(x)\land Q(x))$, padahal bentuk itu tidak menyatakan kegagalan implikasi $P(x)\to Q(x)$.</p>
+</details>
+<details>
+<summary><h3>D. Kesalahan mengganti implikasi dengan konjungsi di bawah ∀x</h3></summary>
+<p><strong>Brief:</strong> Mengganti implikasi dengan konjungsi mengubah makna pernyataan secara mendasar. Pada $\forall x(P(x)\to Q(x))$, objek yang tidak memenuhi P tidak menimbulkan masalah; pada $\forall x(P(x)\land Q(x))$, setiap objek di domain wajib memenuhi kedua predikat. Perbedaan ini penting ketika menerjemahkan kalimat bahasa sehari-hari dan saat memeriksa kebenaran.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan kedua bentuk tersebut dan menunjukkan, melalui satu domain serta satu objek, mengapa keduanya tidak ekuivalen secara umum.</p>
+<h4>Poin bahasan</h4><ul><li>Implikasi sebagai hubungan syarat dan akibat, bukan pernyataan bahwa kedua predikat selalu benar.</li><li>Konjungsi sebagai tuntutan bahwa kedua predikat benar pada objek yang sama.</li><li>Peran objek di luar himpunan pemenuh P dalam menilai kedua bentuk.</li><li>Penggunaan tabel kebenaran atau penugasan nilai predikat untuk membandingkan rumus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>$\forall x(P(x)\to Q(x))$ menyatakan inklusi himpunan pemenuh P ke dalam himpunan pemenuh Q; $\forall x(P(x)\land Q(x))$ menyatakan bahwa semua objek berada dalam irisan kedua himpunan. Karena cakupan tuntutannya berbeda, bentuk kedua umumnya lebih kuat dan tidak dapat menggantikan bentuk pertama (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk dengan mencari objek yang membuat P salah: implikasi tetap benar untuk objek itu, tetapi konjungsi salah. Sebagai pembanding, jika P salah dan Q salah pada suatu objek, $P\to Q$ benar sedangkan $P\land Q$ salah; satu penugasan ini cukup membuktikan bahwa kedua rumus tidak ekuivalen.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam domain semua bilangan asli, klaim “setiap bilangan prima lebih besar dari 1” ditulis $\forall x(\operatorname{Prima}(x)\to x>1)$. Menggantinya dengan $\forall x(\operatorname{Prima}(x)\land x>1)$ keliru karena bilangan 1 bukan prima dan tidak lebih besar dari 1, sehingga konjungsi universal itu salah. Latihan: berikan satu objek dalam domain semua kendaraan yang membedakan “setiap sepeda memiliki roda” dari konjungsinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menelaah kekeliruan substitusi implikasi dan konjungsi, bukan semua kemungkinan ekuivalensi logis antara rumus berkuantor.</p>
+<h4>Keterkaitan</h4><p>Materi tentang makna implikasi pada Subbab A dan negasinya pada Subbab C menjadi bekal untuk mengenali kesalahan ini (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menulis $\forall x(P(x)\land Q(x))$ hanya karena kalimat menyebut dua sifat, tanpa memeriksa apakah Q dituntut dari seluruh domain atau hanya dari objek yang memenuhi P.</p>
+</details>
+<details>
+<summary><h3>E. Aturan pemindahan kuantor nol (null quantification) pada implikasi</h3></summary>
+<p><strong>Brief:</strong> Kuantifikasi nol terjadi ketika variabel yang dikuantifikasi tidak muncul bebas pada salah satu bagian rumus. Pemindahan kuantor dalam kondisi ini memerlukan perhatian pada posisi bagian yang tidak bergantung pada variabel, serta pada asumsi bahwa domain tidak kosong. Secara terpisah, jika tidak ada objek yang memenuhi anteseden, implikasi universal bernilai benar secara vakum.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengenali variabel yang tidak bebas pada salah satu sisi implikasi dan menerapkan ekuivalensi pemindahan kuantor yang sah dengan menyebutkan syarat domainnya.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel bebas dan variabel terikat: kemunculan variabel yang berada dalam cakupan kuantor tidak dihitung sebagai kemunculan bebas.</li><li>Jika x tidak bebas pada A, maka $\forall x(A\to B)$ dapat ditulis ulang sebagai $A\to\forall xB$ pada domain tak kosong.</li><li>Jika x tidak bebas pada B, bentuk yang sesuai ialah $\forall x(A\to B)\equiv(\exists xA)\to B$ pada domain tak kosong.</li><li>Jika tidak ada x yang memenuhi A, maka $\forall x(A\to B)$ benar tanpa memerlukan B benar bagi objek mana pun.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>“Kuantifikasi nol” di sini berarti variabel x tidak muncul bebas dalam bagian rumus yang diperiksa; bukan berarti kuantornya otomatis boleh dihapus tanpa syarat. Dalam logika predikat standar dengan domain tak kosong, $\forall x(A\to B)\equiv A\to\forall xB$ jika x tidak bebas dalam A, sedangkan $\forall x(A\to B)\equiv(\exists xA)\to B$ jika x tidak bebas dalam B (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kemunculan bebas x terlebih dahulu, lalu gunakan ekuivalensi yang cocok dengan sisi yang tidak bergantung pada x; pastikan tidak ada variabel terikat yang ikut tertangkap saat pemindahan. Untuk domain kosong, ekuivalensi yang ditulis di atas tidak berlaku secara umum, sehingga asumsi domain tak kosong harus dipertahankan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk domain bilangan asli, jika A adalah kalimat tetap “hari ini hujan” dan B(x) berarti “x lebih besar dari 0”, maka $\forall x(A\to B(x))\equiv A\to\forall xB(x)$; karena semua bilangan asli positif, kedua sisi benar. Latihan: untuk kalimat tetap C dan predikat R(x), tulis bentuk ekuivalen $\forall x(R(x)\to C)$, lalu jelaskan mengapa kemunculan $\exists xR(x)$ diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Aturan ini dibahas untuk implikasi dalam logika klasik ber-domain tak kosong; pembahasan semantik domain kosong dan sistem logika alternatif berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Materi variabel terikat dan bebas menjadi prasyarat, sedangkan perhatian pada syarat ekuivalensi mendukung pembacaan rumus formal yang lebih lanjut (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah memindahkan $\forall x$ melewati implikasi tanpa memeriksa apakah x bebas pada anteseden atau konsekuen, atau mengabaikan asumsi domain tak kosong.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Kuantor dengan konjungsi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkhususkan diri pada pasangan alami $\exists x\,(P(x) \land Q(x))$ dan distribusi kuantor terhadap konjungsi maupun disjungsi: mana yang ekuivalen dan mana yang hanya berlaku satu arah.</p>
-  <details>
-  <summary><h3>A. Mengapa kuantor eksistensial berpasangan dengan konjungsi ($\exists\land$)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa 'Ada $A$ yang merupakan $B$' menuntut satu objek saksi yang memenuhi kedua predikat sekaligus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih operator $\land$ secara konsisten ketika membatasi domain di bawah $\exists$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan bahwa $\exists x\,(P(x) \land Q(x))$ bernilai B hanya bila ada saksi $x_0$ dengan $P(x_0)=\text{B}$ dan $Q(x_0)=\text{B}$.</li>
-    <li>Menunjukkan jebakan fatal bila memakai $\to$ di bawah $\exists$: objek di luar $P$ otomatis membuat implikasi bernilai B.</li>
-    <li>Menerapkan pada domain dua variabel: $\exists x\,\exists y\,(P(x, y) \land Q(x, y))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk baku pembatasan domain eksistensial: 'Ada $x$ di kategori $P$ yang memenuhi $Q$' ditulis $\exists x\,(P(x) \land Q(x))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika satu objek yang tidak termasuk kategori $P$ tidak boleh dianggap sebagai saksi sah, wajib gunakan $\land$ (bukan $\to$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Domain $\mathbb{Z}$; $P(x)$: '$x$ prima', $G(x)$: '$x$ genap'. 'Ada bilangan prima yang genap' ditulis $\exists x\,(P(x) \land G(x))$, bernilai B dengan saksi $x_0 = 2$. Bandingkan dengan $\exists x\,(P(x) \to G(x))$ yang bernilai B secara menyesatkan lewat $x = 4$ (bukan prima!). Latihan: Terjemahkan 'Ada bilangan bulat negatif yang kuadratnya lebih kecil dari $10$' memakai $\exists\land$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pasangan kontras bagi Bab 9.A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat Buku 09 dan Bab 4.B. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'Ada siswa yang rajin' sebagai $\exists x\,(\text{Siswa}(x) \to \text{Rajin}(x))$ yang langsung benar cukup dengan menemukan satu kursi kayu!</p>
-  </details>
-  <details>
-  <summary><h3>B. Distribusi $\forall$ terhadap konjungsi ($\forall(P \land Q) \equiv \forall P \land \forall Q$)</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan bahwa kuantor universal dapat didistribusikan secara penuh ke dalam operator $\land$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memecah satu kalimat $\forall x\,(P(x) \land Q(x))$ menjadi dua klaim universal terpisah dan sebaliknya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjelaskan kesetaraan $\forall x\,(P(x) \land Q(x)) \equiv \forall x\, P(x) \land \forall x\, Q(x)$.</li>
-    <li>Memperluas ke dua kuantor: $\forall x\,\forall y\,(P(x, y) \land Q(x, y)) \equiv \forall x\,\forall y\, P(x, y) \land \forall x\,\forall y\, Q(x, y)$.</li>
-    <li>Mencatat bahwa variabel $x$ pada kedua suku terpisah bersifat lokal (terikat masing-masing).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantor universal $\forall$ bersifat distributif terhadap konjungsi $\land$: setiap $x$ memenuhi $P$ dan $Q$ jika dan hanya jika setiap $x$ memenuhi $P$ sekaligus setiap $x$ memenuhi $Q$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pecah atau gabungkan dua klaim $\forall x$ yang berada di domain yang sama dengan tanda $\land$ tanpa ragu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{R}$, $\forall x\,(x^2 \ge 0 \land |x| \ge 0)$ ekuivalen dengan $(\forall x\,(x^2 \ge 0)) \land (\forall x\,(|x| \ge 0))$; keduanya B sehingga gabungannya B. Latihan: Pecah $\forall x \in \mathbb{Z}\,((x \text{ genap}) \to (2 \mid x \land x^2 \text{ genap}))$ menjadi konjungsi dua implikasi universal!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas distribusi $\forall$ terhadap $\lor$ sebagai ekuivalensi (dibahas di Subbab D).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan hukum distributif pada Buku 03 ke tingkat predikat. (Sumber: Rosen 2019, Ch. 1.4, Ex. 18).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira aturan yang sama otomatis berlaku untuk $\exists$ dan $\land$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Mengapa $\exists(P \land Q)$ TIDAK ekuivalen dengan $\exists P \land \exists Q$</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa saksi untuk $P$ dan saksi untuk $Q$ bisa merupakan dua objek yang berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memberikan contoh penyangkal terhadap pemisahan keliru $\exists x\,(P(x) \land Q(x)) \not\equiv \exists x\, P(x) \land \exists x\, Q(x)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Implikasi valid hanya satu arah: $\exists x\,(P(x) \land Q(x)) \to (\exists x\, P(x) \land \exists x\, Q(x))$.</li>
-    <li>Konversnya salah: ada bilangan genap dan ada bilangan ganjil tidak berarti ada bilangan yang genap sekaligus ganjil.</li>
-    <li>Menyarankan mengganti nama variabel menjadi $\exists x\, P(x) \land \exists y\, Q(y)$ bila saksinya boleh berbeda.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuantor eksistensial $\exists$ tidak distributif terhadap konjungsi $\land$; memisahkan keduanya memperlemah syarat karena mengizinkan dua saksi terpisah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah kedua sifat wajib dimiliki oleh satu objek tunggal yang sama (pakai $\exists x\,(P(x) \land Q(x))$) atau boleh objek berbeda (pakai $\exists x\, P(x) \land \exists y\, Q(y)$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain $\mathbb{Z}$, $P(x)$: '$x > 10$', $Q(x)$: '$x < 5$'. Jelas $\exists x\, P(x)$ = B (misal $x=12$) dan $\exists x\, Q(x)$ = B (misal $x=3$), sehingga $\exists x\, P(x) \land \exists x\, Q(x)$ = B. Namun $\exists x\,(x > 10 \land x < 5)$ = S karena tidak ada bilangan tunggal yang memenuhi keduanya. Latihan: Cari satu contoh serupa pada domain mahasiswa dan predikat 'tinggi $> 180$ cm' vs. 'tinggi $< 150$ cm'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aturan skolemisasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 10.B. (Sumber: Rice COMP 182).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memecah $\exists x\,(P(x) \land Q(x))$ menjadi $\exists x\, P(x) \land \exists x\, Q(x)$ saat menyederhanakan rumus.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan cepat: $\forall$ dengan $\lor$ dan $\exists$ dengan $\lor$</h3></summary>
-  <p><strong>Catatan:</strong> Melengkapi tabel distribusi kuantor dengan operator disjungsi agar pola simetris utuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan empat hubungan distribusi utama antara $\{\forall, \exists\}$ dan $\{\land, \lor\}$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\exists x\,(P(x) \lor Q(x)) \equiv \exists x\, P(x) \lor \exists x\, Q(x)$ (ekuivalen penuh!).</li>
-    <li>$\forall x\, P(x) \lor \forall x\, Q(x) \to \forall x\,(P(x) \lor Q(x))$ (hanya satu arah!).</li>
-    <li>Merangkum tabel $2 \times 2$: $\forall$ menyatu dengan $\land$, sedangkan $\exists$ menyatu dengan $\lor$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ringkasan distribusi: $\forall$ terdistribusi penuh atas $\land$ (satu arah atas $\lor$); $\exists$ terdistribusi penuh atas $\lor$ (satu arah atas $\land$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ingat analogi: $\forall$ seperti konjungsi raksasa ($P(a)\land P(b)\land\dots$), $\exists$ seperti disjungsi raksasa ($P(a)\lor P(b)\lor\dots$). Operator sejenis selalu bebas didistribusikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\mathbb{Z}$, setiap bilangan bulat adalah genap atau ganjil: $\forall x\,(\text{Genap}(x) \lor \text{Ganjil}(x))$ bernilai B. Namun $(\forall x\,\text{Genap}(x)) \lor (\forall x\,\text{Ganjil}(x))$ bernilai $\text{S} \lor \text{S} = \text{S}$. Latihan: Uji kebenaran dua sisi untuk $\exists x\,(x^2 = 1 \lor x^2 = 4)$ pada $\mathbb{Z}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas manipulasi aljabar Boolean tak hingga.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 10.B–C menjadi satu peta utuh. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka $\forall x\,(P(x) \lor Q(x)) \equiv \forall x\, P(x) \lor \forall x\, Q(x)$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Negasi kuantor eksistensial berkonjungsi ($\neg(\exists\land) \equiv \forall\lor\neg$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan bentuk negasi dari 'Ada $x$ yang memenuhi $P$ dan $Q$' menjadi kalimat universal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah $\neg\exists x\,(P(x) \land Q(x))$ menjadi dua bentuk setara: $\forall x\,(\neg P(x) \lor \neg Q(x))$ dan $\forall x\,(P(x) \to \neg Q(x))$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mendorong negasi: $\neg\exists x\,(P(x) \land Q(x)) \equiv \forall x\,\neg(P(x) \land Q(x)) \equiv \forall x\,(\neg P(x) \lor \neg Q(x))$.</li>
-    <li>Mengubah disjungsi ke implikasi: $\forall x\,(P(x) \to \neg Q(x))$.</li>
-    <li>Membaca maknanya: 'Tidak ada $P$ yang $Q$' sama dengan 'Setiap $P$ bukan $Q$'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua bentuk setara negasi eksistensial berkonjungsi: $\neg\exists x\,(P(x) \land Q(x)) \equiv \forall x\,(\neg P(x) \lor \neg Q(x)) \equiv \forall x\,(P(x) \to \neg Q(x))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dorong $\neg$ melewati $\exists$, terapkan De Morgan pada $\land$, lalu ubah $\neg P \lor \neg Q$ menjadi $P \to \neg Q$ bila ingin dibaca dalam kalimat 'Setiap $P$ tidak $Q$'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasi 'Ada segitiga siku-siku yang memiliki sudut tumpul' adalah 'Setiap segitiga siku-siku tidak memiliki sudut tumpul' ($\forall t\,(\text{Siku}(t) \to \neg\text{Tumpul}(t))$). Latihan: Tuliskan dua bentuk negasi simbolik dari $\exists x\,\exists y\,(x \neq y \land x + y = 0 \land x > 0 \land y > 0)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada kesetaraan logis tanpa derivasi tabel kebenaran panjang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi cermin langsung bagi Bab 9.C. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah $\neg\exists x\,(P(x) \land Q(x))$ menjadi $\forall x\,(\neg P(x) \land \neg Q(x))$ (lupa mengubah $\land$ menjadi $\lor$).</p>
-  </details>
-  <details>
-  <summary><h3>F. Latihan memadukan $\forall\to$ dan $\exists\land$ dalam satu kalimat</h3></summary>
-  <p><strong>Catatan:</strong> Menangani kalimat campuran seperti 'Setiap bilangan genap adalah jumlah dua bilangan ganjil'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis ekspresi bersarang yang memadukan $\forall\to$ di luar dan $\exists\land$ di dalam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lapis luar (universal): $\forall n\,(\text{Genap}(n) \to \dots)$.</li>
-    <li>Lapis dalam (eksistensial): $\exists a\,\exists b\,(\text{Ganjil}(a) \land \text{Ganjil}(b) \land n = a + b)$.</li>
-    <li>Menegasikan seluruh kalimat untuk melihat apa yang diperlukan jika klaim salah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada kalimat bersarang campuran, pembatas variabel $\forall$ selalu memakai $\to$, sedangkan pembatas variabel $\exists$ selalu memakai $\land$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun lapis luar lebih dulu menggunakan $\to$, lalu bangun lapis dalam di dalam konsekuen menggunakan $\land$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Setiap bilangan bulat positif lebih dari 1 memiliki pembagi prima.' Rumus: $\forall n \in \mathbb{Z}\,((n > 1) \to \exists p\,(\text{Prima}(p) \land p \mid n))$. Negasi: $\exists n \in \mathbb{Z}\,((n > 1) \land \forall p\,(\text{Prima}(p) \to p \nmid n))$. Latihan: Uji apakah $n = 15$ memenuhi klaim tersebut dengan menyebut saksi $p$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membuktikan teorema fundamental aritmetika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup blok operator campuran (Bab 9–10). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar tanda $\to$ dan $\land$ di antara kedua lapis kuantor.</p>
-  </details>
+<summary><h2>Bab 10: Kuantor bersarang dengan konjungsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menguji, dan menegasikan pernyataan berbentuk eksistensial dengan konjungsi, serta membandingkannya dengan pola universal-implikasi. Pembahasan dibatasi pada logika predikat dasar dan tidak mencakup pembuktian formal lanjutan. Landasan pembacaan kuantor dan penghubung logis dirujuk pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengapa kuantor eksistensial lazim dipasangkan dengan konjungsi (∃x(P(x) ∧ Q(x)))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan bentuk yang menyatakan keberadaan satu objek yang memenuhi dua syarat sekaligus. Kedua predikat harus benar untuk objek yang sama; menemukan objek yang memenuhi hanya salah satu syarat belum cukup.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan kalimat “ada objek yang memiliki sifat P dan Q” ke bentuk $\exists x(P(x)\land Q(x))$ serta menjelaskan peran konjungsinya.</p>
+<h4>Poin bahasan</h4><ul><li>Kuantor $\exists x$ menyatakan bahwa sekurang-kurangnya satu anggota domain menjadi saksi.</li><li>Konjungsi $\land$ mengharuskan $P(x)$ dan $Q(x)$ benar bersamaan pada saksi yang sama.</li><li>Nilai kebenaran kalimat bergantung pada domain pembicaraan dan penafsiran setiap predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $D$, $\exists x(P(x)\land Q(x))$ benar tepat ketika terdapat $a\in D$ sehingga $P(a)$ dan $Q(a)$ keduanya benar. Simbol $x$ terikat oleh kuantor, sedangkan $P$ dan $Q$ menyatakan sifat yang diuji pada objek tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa bentuk ini, tentukan domain, cari kandidat $a$, lalu uji $P(a)$ dan $Q(a)$ secara terpisah; pernyataan benar jika sekurang-kurangnya satu kandidat lolos kedua uji. Rosen (2019) membahas kuantor eksistensial sebagai klaim keberadaan dan konjungsi sebagai pemenuhan dua klaim sekaligus.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan domain bilangan bulat, “ada bilangan yang positif dan genap” ditulis $\exists x(x&gt;0\land 2\mid x)$; bilangan $2$ menjadi saksi. Latihan: tentukan nilai kebenaran $\exists x(x&lt;0\land 3\mid x)$ pada domain bilangan bulat dan berikan satu saksi jika benar.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas satu variabel terikat dan dua predikat, bukan kuantor berurutan dengan domain berbeda atau relasi yang melibatkan beberapa variabel bebas.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang proposisi majemuk menjadi prasyarat, sedangkan subbab B menerapkan pola ini pada bilangan prima dan genap (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap dua objek berbeda boleh masing-masing memenuhi satu predikat, padahal kedua syarat harus dipenuhi oleh saksi yang sama.</p>
+</details>
+<details>
+<summary><h3>B. Contoh bilangan prima dan genap pada pernyataan eksistensial bersarang</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memakai predikat “prima” dan “genap” untuk memperjelas cara menemukan atau menolak saksi bagi konjungsi eksistensial. Contoh juga menekankan bahwa hasil pengujian harus dibaca relatif terhadap domain yang ditetapkan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menilai $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$ pada domain bilangan asli dengan menyebutkan saksi atau alasan bahwa saksi tidak ada.</p>
+<h4>Poin bahasan</h4><ul><li>Bilangan prima adalah bilangan asli lebih dari satu yang memiliki tepat dua pembagi positif.</li><li>Bilangan genap adalah bilangan bulat yang habis dibagi dua.</li><li>Bilangan $2$ memenuhi kedua predikat, sehingga menjadi saksi bagi pernyataan eksistensial tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $\mathbb{N}$, $\operatorname{Prima}(x)$ menyatakan bahwa $x$ prima dan $\operatorname{Genap}(x)$ menyatakan bahwa $2\mid x$. Maka $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$ menyatakan keberadaan bilangan asli yang prima sekaligus genap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kandidat $x=2$: $\operatorname{Prima}(2)$ benar dan $\operatorname{Genap}(2)$ benar, sehingga konjungsi benar dan kuantor eksistensial terpenuhi. Tidak perlu memeriksa semua bilangan setelah satu saksi sah ditemukan; cara membaca saksi ini selaras dengan pembahasan kuantor oleh Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kalimat “ada bilangan asli yang prima dan genap” benar dengan saksi $2$. Latihan: uji $\exists x(\operatorname{Prima}(x)\land x&gt;2)$ pada domain bilangan asli; tuliskan satu nilai yang dapat menjadi saksi dan verifikasi kedua syaratnya.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya menetapkan benar atau salah pada domain bilangan asli dan tidak membuktikan teorema umum tentang sebaran bilangan prima.</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan pola simboliknya, sedangkan subbab C mengubah contoh serupa menjadi bentuk negasi (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa semua bilangan prima genap hanya karena $2$ adalah bilangan prima genap; kuantor eksistensial menyatakan keberadaan, bukan keumuman.</p>
+</details>
+<details>
+<summary><h3>C. Negasi ∃x(P(x) ∧ Q(x)) menjadi ∀x(¬P(x) ∨ ¬Q(x))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menurunkan bentuk negasi pernyataan eksistensial yang memuat konjungsi. Perubahan kuantor dan penghubung harus dilakukan secara serentak agar hasilnya setara dengan penyangkalan kalimat semula.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan $\exists x(P(x)\land Q(x))$ menjadi $\forall x(\neg P(x)\lor\neg Q(x))$ dan menjelaskan makna hasilnya dalam bahasa sehari-hari.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor eksistensial mengubah $\exists$ menjadi $\forall$.</li><li>Hukum De Morgan mengubah negasi konjungsi menjadi disjungsi negasi.</li><li>Hasil negasi menyatakan bahwa setiap objek gagal memenuhi setidaknya satu dari dua syarat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap domain, berlaku $\neg\exists x(P(x)\land Q(x))\equiv\forall x\neg(P(x)\land Q(x))\equiv\forall x(\neg P(x)\lor\neg Q(x))$. Kesetaraan ini menyatakan kondisi yang tepat untuk menyangkal keberadaan saksi yang memenuhi kedua predikat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menempatkan negasi di depan kuantor, tukar $\exists$ menjadi $\forall$, lalu dorong negasi ke dalam kurung memakai hukum De Morgan: $\neg(A\land B)\equiv\neg A\lor\neg B$. Enderton (2001) membahas hubungan kuantor dan negasi sebagai aturan kesetaraan dalam logika predikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Negasi “ada bilangan asli yang prima dan genap” ialah “setiap bilangan asli tidak prima atau tidak genap”; karena $2$ memenuhi keduanya, negasi ini salah. Latihan: tuliskan negasi $\exists x(\operatorname{Bulat}(x)\land x&gt;5)$ tanpa memakai simbol negasi di luar predikat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas negasi satu kuantor dengan konjungsi dua predikat, bukan negasi formula yang memuat beberapa kuantor bersarang.</p>
+<h4>Keterkaitan</h4><p>Pemahaman hukum De Morgan menjadi prasyarat, sementara perbandingan kuantor dan penghubung dilanjutkan pada subbab F (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah konjungsi menjadi disjungsi tetapi membiarkan $\exists$ tetap, atau menulis $\neg P(x)\land\neg Q(x)$ yang terlalu kuat.</p>
+</details>
+<details>
+<summary><h3>D. Kesalahan mengganti konjungsi dengan implikasi di bawah ∃x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguji perbedaan antara keberadaan objek yang memenuhi dua sifat sekaligus dan keberadaan objek yang memenuhi sebuah implikasi. Kedua bentuk tampak serupa, tetapi dapat memiliki nilai kebenaran berbeda karena implikasi bernilai benar ketika antesedennya salah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan $\exists x(P(x)\land Q(x))$ dari $\exists x(P(x)\to Q(x))$ melalui penentuan nilai kebenaran pada domain dan predikat yang diberikan.</p>
+<h4>Poin bahasan</h4><ul><li>Konjungsi menuntut $P(a)$ dan $Q(a)$ benar pada saksi yang sama.</li><li>Implikasi $P(a)\to Q(a)$ salah hanya ketika $P(a)$ benar dan $Q(a)$ salah.</li><li>Jika ada objek yang membuat $P(a)$ salah, objek itu dapat membuat implikasi benar tanpa memenuhi kedua sifat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Formula $\exists x(P(x)\land Q(x))$ mencari objek yang benar-benar memiliki kedua sifat. Sebaliknya, $\exists x(P(x)\to Q(x))$ mencari objek yang implikasinya benar, termasuk objek yang tidak memenuhi anteseden $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membandingkannya, buat tabel nilai $P(a)$ dan $Q(a)$ bagi kandidat, lalu hitung $P(a)\land Q(a)$ dan $P(a)\to Q(a)$ secara terpisah. Misalnya, pada domain $\{1,2\}$ dengan $P(x)$ berarti $x=1$ dan $Q(x)$ berarti $x=2$, konjungsi eksistensial salah, tetapi implikasi eksistensial benar karena $x=2$ membuat anteseden salah; perbedaan ini sejalan dengan analisis formula pada Rosen (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tersebut menunjukkan bahwa objek $2$ bukan saksi konjungsi, tetapi merupakan saksi implikasi. Latihan: pada domain $\{a,b\}$, tetapkan $P(a)$ benar, $Q(a)$ salah, $P(b)$ benar, dan $Q(b)$ benar; tentukan nilai kedua formula dan sebutkan saksinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membandingkan konjungsi dan implikasi di bawah kuantor eksistensial tanpa membahas ekuivalensi logis yang lebih kompleks.</p>
+<h4>Keterkaitan</h4><p>Konsep saksi dari subbab A menjadi prasyarat, sedangkan subbab F merangkum kontras pola eksistensial dan universal (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menggunakan $\exists x(P(x)\to Q(x))$ untuk menerjemahkan “ada objek yang memiliki sifat P dan Q”, sebab implikasi dapat benar hanya karena $P(x)$ salah.</p>
+</details>
+<details>
+<summary><h3>E. Menguji kalimat eksistensial dengan dua variabel bersyarat</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengembangkan pengujian saksi ketika syarat melibatkan dua variabel, misalnya satu objek dipilih dan objek lain dinyatakan ada dengan ketentuan tertentu. Urutan kuantor dan cakupan variabel harus dibaca dengan cermat agar hubungan antarkuantitas tidak berubah.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji kebenaran formula $\exists x\exists y(P(x)\land R(x,y))$ pada domain hingga dengan memeriksa pasangan berurutan yang memenuhi kedua syarat.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel $x$ dan $y$ dapat merujuk pada objek berbeda atau objek yang sama, sesuai syarat formula.</li><li>Predikat $R(x,y)$ menghubungkan pasangan, sehingga pemeriksaan harus mempertahankan urutan argumen.</li><li>Untuk $\exists x\exists y$, diperlukan setidaknya satu pasangan $(a,b)$ yang memenuhi keseluruhan formula.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Formula $\exists x\exists y(P(x)\land R(x,y))$ berarti ada $a$ dan ada $b$ dalam domain sehingga $P(a)$ dan $R(a,b)$ benar. Jika terdapat ketentuan tambahan pada $y$, seperti $S(y)$, syarat itu dapat ditulis sebagai konjungsi: $\exists x\exists y(P(x)\land S(y)\land R(x,y))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar pasangan $(a,b)$ dalam domain; untuk tiap pasangan, uji semua konjungsi dengan nilai $x=a$ dan $y=b$, lalu berhenti jika ditemukan pasangan yang memenuhi. Sebagai contoh, pada domain $\{1,2,3\}$, formula $\exists x\exists y(x&lt;y\land y=3)$ benar dengan pasangan $(1,3)$; pemeriksaan pasangan konkret sesuai pendekatan evaluasi formula yang dipaparkan Huth &amp; Ryan (2004).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “ada bilangan yang lebih kecil daripada bilangan tiga” dinyatakan $\exists x\exists y(x&lt;y\land y=3)$ pada domain $\{1,2,3\}$. Latihan: pada domain yang sama, tentukan kebenaran $\exists x\exists y(x=2\land x&lt;y\land y=3)$ dan tuliskan pasangan saksi jika ada.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memakai domain hingga dan dua variabel eksistensial, tanpa membahas domain tak hingga atau perubahan makna akibat pertukaran kuantor.</p>
+<h4>Keterkaitan</h4><p>Pola konjungsi dari subbab A menjadi prasyarat, sedangkan pembacaan urutan kuantor dapat dilanjutkan melalui materi logika predikat dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menguji $P(a)$ dan $R(c,b)$ dengan nilai variabel yang tidak konsisten seolah-olah keduanya memakai saksi $x$ yang sama.</p>
+</details>
+<details>
+<summary><h3>F. Pembandingan langsung pola ∀-implikasi vs ∃-konjungsi</h3></summary>
+<p><strong>Brief:</strong> Subbab penutup membandingkan dua pola yang lazim dipakai untuk menerjemahkan pernyataan tentang semua objek yang memenuhi syarat dan pernyataan tentang satu objek yang memenuhi dua syarat. Perbedaan kuantor dan penghubung menentukan apakah objek di luar syarat awal diabaikan atau justru dapat menjadi saksi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat memilih antara $\forall x(P(x)\to Q(x))$ dan $\exists x(P(x)\land Q(x))$ berdasarkan kalimat bahasa Indonesia serta menjelaskan perbedaan maknanya.</p>
+<h4>Poin bahasan</h4><ul><li>Universal-implikasi menyatakan bahwa setiap objek yang memenuhi $P$ juga memenuhi $Q$.</li><li>Eksistensial-konjungsi menyatakan bahwa ada objek yang memenuhi $P$ dan $Q$ sekaligus.</li><li>Jika tidak ada objek yang memenuhi $P$, universal-implikasi tetap benar, sedangkan eksistensial-konjungsi salah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>$\forall x(P(x)\to Q(x))$ setara dengan menyatakan tidak ada objek yang memenuhi $P(x)\land\neg Q(x)$. Sebaliknya, $\exists x(P(x)\land Q(x))$ menyatakan terdapat satu objek yang memenuhi kedua predikat; kedua formula tidak saling dapat dipertukarkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menerjemahkan kalimat, kenali dahulu apakah subjeknya “semua objek yang P” atau “ada objek yang P”, lalu tentukan apakah Q merupakan akibat dari P atau syarat kedua yang harus dipenuhi. Contoh: “setiap bilangan prima yang lebih besar dari dua adalah ganjil” berbentuk $\forall x((\operatorname{Prima}(x)\land x&gt;2)\to\operatorname{Ganjil}(x))$, sedangkan “ada bilangan prima yang genap” berbentuk $\exists x(\operatorname{Prima}(x)\land\operatorname{Genap}(x))$; pembedaan terjemahan ini dibahas dalam Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pada bilangan asli: pernyataan universal pertama benar, dan pernyataan eksistensial kedua juga benar dengan saksi $2$, tetapi keduanya menyatakan hal yang berbeda. Latihan: formalkan “setiap siswa yang mengumpulkan tugas memperoleh nilai” dan “ada siswa yang mengumpulkan tugas dan memperoleh nilai”, lalu jelaskan perbedaan syarat kebenarannya.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada pola satu variabel dengan predikat dan domain yang dinyatakan jelas, bukan inferensi dengan banyak premis.</p>
+<h4>Keterkaitan</h4><p>Subbab D menjelaskan risiko implikasi di bawah $\exists$, sedangkan pembahasan kuantor dan terjemahan kalimat dapat diperluas melalui Rosen (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Jangan memilih penghubung hanya berdasarkan kemiripan kata “dan” atau “jika”; tentukan terlebih dahulu apakah kalimat menyatakan keberadaan saksi atau aturan yang berlaku bagi semua objek.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Domain kosong dan kebenaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji perilaku kuantor tunggal maupun bersarang ketika domain semesta bernilai kosong ($D = \emptyset$): mengapa $\forall x\, P(x)$ bernilai B secara hampa, mengapa $\exists x\, P(x)$ bernilai S, serta bagaimana kombinasi bersarang dihitung.</p>
-  <details>
-  <summary><h3>A. Nilai kebenaran $\forall x\, P(x)$ dan $\exists x\, P(x)$ pada domain kosong</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan aturan baku logika klasik ketika $D = \emptyset$ tidak memiliki satu pun anggota.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan dan menjelaskan alasan nilai B untuk $\forall$ dan S untuk $\exists$ pada himpunan kosong.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\forall x \in \emptyset\, P(x)$ bernilai B karena tidak ada contoh penyangkal di $\emptyset$.</li>
-    <li>$\exists x \in \emptyset\, P(x)$ bernilai S karena tidak ada saksi di $\emptyset$.</li>
-    <li>Menghubungkan dengan sifat konsisten negasi: $\neg\forall x \in \emptyset\, P(x) \equiv \exists x \in \emptyset\,\neg P(x) = \text{S}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada domain kosong $D = \emptyset$, setiap kalimat universal $\forall x \in D\, P(x)$ bernilai B secara hampa (<em>vacuously true</em>), sedangkan setiap kalimat eksistensial $\exists x \in D\, P(x)$ bernilai S.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengevaluasi kuantor tunggal pada $\emptyset$, langsung lihat jenis kuantor terluarnya: $\forall \to \text{B}$, $\exists \to \text{S}$, tanpa mempedulikan isi predikat $P(x)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $D = \{n \in \mathbb{N} \mid n < 0\} = \emptyset$. Kalimat $\forall x \in D\,(x^2 = -5)$ bernilai B (tak ada anggota $D$ yang melanggar), sedangkan $\exists x \in D\,(x = x)$ bernilai S (tak ada anggota $D$ yang bisa dipilih sebagai saksi). Latihan: Tentukan nilai $\forall x \in \emptyset\,(x \neq x)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas logika bebas (<em>free logic</em>) yang mengizinkan istilah tanpa rujukan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas konsep benar secara hampa dari Buku 04 Bab 3 ke ranah kuantor. (Sumber: SEP Classical Logic; Rosen 2019, Ch. 1.4).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $\forall x \in \emptyset\,(x = x)$ bernilai S karena tidak ada objek untuk dibandingkan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kuantor bersarang pada dua domain kosong ($\emptyset \times \emptyset$)</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan aturan domain kosong dari luar ke dalam pada keempat kombinasi $\forall\forall, \forall\exists, \exists\forall, \exists\exists$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi keempat susunan dua kuantor ketika $D_x = D_y = \emptyset$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\forall x \in \emptyset\,\forall y \in \emptyset\, P(x, y)$ = B.</li>
-    <li>$\forall x \in \emptyset\,\exists y \in \emptyset\, P(x, y)$ = B (kuantor luar $\forall$ di $\emptyset$ langsung B!).</li>
-    <li>$\exists x \in \emptyset\,\forall y \in \emptyset\, P(x, y)$ = S dan $\exists x \in \emptyset\,\exists y \in \emptyset\, P(x, y)$ = S.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada domain kosong $D = \emptyset$, nilai kebenaran kalimat $Q_1 x \in \emptyset\, Q_2 y \in \emptyset\, P(x, y)$ ditentukan sepenuhnya oleh kuantor terluar $Q_1$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi dari paling kiri: jika kuantor terluar adalah $\forall$ atas $\emptyset$, berhenti dan tulis B; jika $\exists$ atas $\emptyset$, berhenti dan tulis S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $D = \emptyset$ dan $P(x, y): (x < y)$. Maka $\forall x \in D\,\exists y \in D\,(x < y)$ bernilai B karena tak ada satu pun $x \in D$ yang bisa gagal mencari pasangan $y$. Sebaliknya $\exists x \in D\,\forall y \in D\,(x < y)$ bernilai S karena tak ada $x$ di $D$. Latihan: Periksa konsistensi negasi dari $\forall x \in \emptyset\,\exists y \in \emptyset\, P(x, y)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menggunakan domain kosong sebagai uji batas logika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 11.A dengan struktur luar-ke-dalam di Bab 1.B. (Sumber: SEP Classical Logic).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengevaluasi $\exists y \in \emptyset$ menjadi S lebih dulu lalu menyimpulkan $\forall x \in \emptyset\,\text{S}$ bernilai S (salah!).</p>
-  </details>
-  <details>
-  <summary><h3>C. Satu domain non-kosong dan satu domain kosong</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kasus asimetris $D_x \neq \emptyset, D_y = \emptyset$ dan sebaliknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan nilai kebenaran $\forall x \in A\,\exists y \in \emptyset\, P(x, y)$ dari $\forall x \in \emptyset\,\exists y \in A\, P(x, y)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika $A = \{1, 2\}$ dan $B = \emptyset$: $\forall x \in A\,\exists y \in B\, P(x, y)$ = S (karena $x=1$ tidak menemukan saksi di $\emptyset$).</li>
-    <li>Jika $A = \emptyset$ dan $B = \{1, 2\}$: $\forall x \in A\,\exists y \in B\, P(x, y)$ = B (tidak ada $x$ yang gagal).</li>
-    <li>$\exists x \in \emptyset\,\forall y \in B\, P(x, y)$ = S, tetapi $\exists x \in B\,\forall y \in \emptyset\, P(x, y)$ = B.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketika hanya satu domain yang kosong, kuantor dalam atas $\emptyset$ berubah menjadi konstanta logis (B untuk $\forall y \in \emptyset$, S untuk $\exists y \in \emptyset$) yang kemudian dievaluasi oleh kuantor luar atas himpunan non-kosong.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan dari dalam bila domain luar tidak kosong: ganti $\forall y \in \emptyset\,(\dots)$ menjadi B dan $\exists y \in \emptyset\,(\dots)$ menjadi S, lalu evaluasi kuantor luarnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal $A = \{5\}$ dan $B = \emptyset$. Evaluasi $\exists x \in A\,\forall y \in B\,(x > y)$: bagian dalam $\forall y \in \emptyset\,(x > y)$ bernilai B; lalu $\exists x \in \{5\}\,\text{B}$ bernilai B (saksi $x=5$). Namun $\forall x \in A\,\exists y \in B\,(x > y)$ memberi $\forall x \in \{5\}\,\text{S} = \text{S}$. Latihan: Tentukan nilai $\forall y \in \emptyset\,\exists x \in \{5\}\,(x > y)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas implikasi sintaksis logika orde pertama bebas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menegaskan kembali pentingnya urutan evaluasi luar-ke-dalam di Bab 1–2. (Sumber: SEP Classical Logic).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamaratakan bahwa asal ada satu domain kosong, seluruh rumus otomatis bernilai B.</p>
-  </details>
-  <details>
-  <summary><h3>D. Mengapa aturan $\forall x\, P(x) \to \exists x\, P(x)$ gagal di domain kosong</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan syarat 'domain tidak kosong' pada hukum inferensi logika klasik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan secara ringkas mengapa $\forall x\, P(x)$ tidak menyiratkan $\exists x\, P(x)$ bila $D = \emptyset$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di $D = \emptyset$: anteseden $\forall x\, P(x)$ bernilai B, konsekuen $\exists x\, P(x)$ bernilai S.</li>
-    <li>Implikasi $\text{B} \to \text{S}$ bernilai S.</li>
-    <li>Mengapa buku teks standar mengasumsikan domain semesta selalu tidak kosong ($D \neq \emptyset$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hukum penurunan $\forall x\, P(x) \to \exists x\, P(x)$ dan $\exists x\,\forall y\, P(x, y) \to \forall y\,\exists x\, P(x, y)$ mensyaratkan domain tidak kosong (pada $\emptyset$, $\forall\exists$ = B sementara $\exists\forall$ = S).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu periksa apakah asumsi $D \neq \emptyset$ tertulis di awal soal sebelum menerapkan penurunan dari $\forall$ ke $\exists$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $\forall x \in \emptyset\,\forall y \in \emptyset\, P(x, y) \to \exists x \in \emptyset\,\exists y \in \emptyset\, P(x, y)$. Ruas kiri bernilai B, ruas kanan bernilai S, sehingga implikasi bernilai $\text{B} \to \text{S} = \text{S}$. Latihan: Uji apakah $\exists x \in \emptyset\,\forall y \in \emptyset\, P(x, y) \to \forall y \in \emptyset\,\exists x \in \emptyset\, P(x, y)$ tetap bernilai B pada domain kosong!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aturan inferensi formal di Buku 13 mengadopsi asumsi baku $D \neq \emptyset$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi catatan pengaman bagi Bab 6.E dan Buku 13. (Sumber: SEP Classical Logic).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan argumen 'ambil satu $x_0$ di domain' saat domain belum dijamin tidak kosong.</p>
-  </details>
-  <details>
-  <summary><h3>E. Aplikasi praktis: aturan 'tidak ada pelanggar' pada daftar kosong</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan kebenaran hampa domain kosong dengan pemrograman dasar dan audit data.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memahami perilaku fungsi pengecekan `all([]) == True` dan `any([]) == False` dari sudut pandang logika.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyamakan `all(predikat, koleksi)` dengan $\forall x \in \text{koleksi}\, P(x)$.</li>
-    <li>Menyamakan `any(predikat, koleksi)` dengan $\exists x \in \text{koleksi}\, P(x)$.</li>
-    <li>Menerapkan pada contoh audit daftar tugas yang sudah kosong.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Secara komputasional, kuantor universal atas himpunan kosong mengembalikan `True` (identitas operasi AND), sedangkan kuantor eksistensial mengembalikan `False` (identitas operasi OR).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika daftar bernilai kosong: tanyakan 'apakah ada item yang melanggar?' (tidak $\to \forall$ = B) dan 'apakah ada item yang cocok?' (tidak $\to \exists$ = S).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sistem akademik memeriksa syarat 'semua nilai yang belum lulus sudah mengikuti remedial'. Jika seorang siswa tidak punya nilai yang belum lulus (himpunan kosong $\emptyset$), maka sistem mengembalikan B (lulus syarat). Latihan: Jika syarat diganti 'ada minimal satu nilai yang sudah diremedial', apa keluarannya bagi siswa tanpa nilai gagal?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menulis kode bahasa pemrograman kompleks; hanya konsep Boolean.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani teori domain kosong ke konteks praktis Bab 18. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap `all([])` seharusnya mengembalikan `False` karena 'tidak ada yang diperiksa'.</p>
-  </details>
+<summary><h2>Bab 11: Domain kosong dan kebenaran hampa</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penilaian kuantor ketika domain variabel tidak memiliki anggota, serta membedakan domain kosong dari predikat yang tidak dipenuhi oleh anggota domain. Pembahasan juga menegaskan perbedaan antara semantik yang mengizinkan domain kosong dan konvensi logika orde pertama klasik yang mensyaratkan domain tak kosong. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Nilai benar hampa (vacuously true) kuantor universal pada domain kosong</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menguraikan alasan semantis bahwa pernyataan universal bernilai benar pada domain kosong, bukan karena terdapat objek yang memenuhi predikat, melainkan karena tidak ada anggota domain yang dapat menjadi contoh penyangkal. Pemahaman ini penting agar pembaca tidak menyamakan “semua anggota memenuhi” dengan “ada anggota yang memenuhi”.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan nilai kebenaran $\forall x\in D\,P(x)$ ketika $D=\varnothing$ dan menjelaskan alasannya melalui definisi kuantor universal.</p>
+<h4>Poin bahasan</h4><ul><li>Makna universal sebagai tuntutan bahwa setiap anggota domain memenuhi predikat.</li><li>Hubungan nilai benar universal dengan ketiadaan contoh tandingan.</li><li>Perbedaan antara kebenaran hampa dan keberadaan objek yang memenuhi predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain $D$, $\forall x\in D\,P(x)$ benar tepat ketika tidak ada $a\in D$ yang membuat $P(a)$ salah. Jika $D=\varnothing$, tidak ada anggota yang dapat menjadi contoh tandingan, sehingga pernyataan universal tersebut bernilai benar secara hampa (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan ekuivalensi $\forall x\in D\,P(x)\equiv\neg\exists x\in D\,\neg P(x)$. Saat $D=\varnothing$, periksa bahwa $\exists x\in D\,\neg P(x)$ salah karena tidak ada saksi; negasinya, yakni pernyataan universal, benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika $D$ adalah himpunan siswa yang hadir di ruangan kosong, pernyataan “setiap siswa di $D$ membawa kartu” benar secara hampa; ini tidak menyatakan bahwa ada siswa yang membawa kartu. Latihan: tentukan nilai kebenaran “setiap bilangan dalam $D$ genap” untuk $D=\varnothing$, lalu tuliskan alasan dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kuantor universal pada domain kosong, bukan kuantifikasi atas domain tak kosong atau penentuan apakah domain tertentu layak dalam suatu model.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengertian domain dan kuantor universal; pembahasan ini menjadi dasar untuk membandingkan kuantor eksistensial pada Subbab B (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyimpulkan bahwa pernyataan universal yang benar selalu menjamin adanya anggota domain yang memenuhi predikat.</p>
+</details>
+<details>
+<summary><h3>B. Nilai salah kuantor eksistensial pada domain kosong</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bahwa kuantor eksistensial memerlukan saksi di dalam domain. Karena domain kosong tidak menyediakan anggota, tidak ada objek yang dapat membuktikan pernyataan eksistensial, apa pun predikat yang digunakan. Penjelasan ini melengkapi gagasan kebenaran hampa pada kuantor universal.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan nilai kebenaran $\exists x\in D\,P(x)$ untuk $D=\varnothing$ dan mengidentifikasi syarat saksi bagi pernyataan eksistensial.</p>
+<h4>Poin bahasan</h4><ul><li>Makna eksistensial sebagai klaim adanya sekurang-kurangnya satu anggota yang memenuhi predikat.</li><li>Peran saksi dan keharusan saksi berasal dari domain yang ditetapkan.</li><li>Perbedaan antara tidak adanya saksi karena domain kosong dan kegagalan predikat pada domain tak kosong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists x\in D\,P(x)$ benar jika dan hanya jika terdapat sedikitnya satu $a\in D$ sehingga $P(a)$ benar. Jika $D=\varnothing$, tidak ada $a$ yang dapat menjadi saksi, sehingga pernyataan eksistensial bernilai salah (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan kesetaraan $\exists x\in D\,P(x)\equiv\neg\forall x\in D\,\neg P(x)$. Untuk domain kosong, kuantor universal di ruas kanan bernilai benar secara hampa, sehingga negasinya—dan pernyataan eksistensial semula—bernilai salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “ada anggota dalam himpunan kosong yang merupakan bilangan genap” bernilai salah karena himpunan tersebut tidak memiliki anggota yang dapat menjadi saksi. Latihan: untuk $D=\varnothing$, nilai kebenaran $\exists x\in D\,(x&gt;0)$ dan tuliskan syarat yang gagal dipenuhi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pencarian solusi eksistensial pada domain tak kosong atau prosedur komputasi untuk menemukan saksi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah definisi kuantor eksistensial; hasilnya digunakan bersama Subbab A untuk memahami hukum negasi kuantor pada Subbab E (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap predikat yang “tidak terbukti salah” sudah cukup untuk menyatakan ada objek yang memenuhinya.</p>
+</details>
+<details>
+<summary><h3>C. Contoh domain himpunan solusi kosong dalam persamaan real</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan gagasan domain kosong pada himpunan solusi persamaan dalam bilangan real. Himpunan solusi yang kosong dapat muncul ketika persamaan tidak memiliki penyelesaian real; hal ini berbeda dari domain awal $\mathbb{R}$ yang tetap tidak kosong. Kuantifikasi atas himpunan solusi tersebut menghasilkan nilai universal dan eksistensial yang dapat dianalisis dengan definisi pada dua subbab sebelumnya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membuktikan bahwa suatu persamaan real tidak memiliki solusi dan menentukan nilai kebenaran klaim universal serta eksistensial yang domainnya adalah himpunan solusi tersebut.</p>
+<h4>Poin bahasan</h4><ul><li>Perbedaan domain awal bilangan real dengan himpunan solusi persamaan.</li><li>Penentuan himpunan solusi persamaan yang tidak dapat dipenuhi di $\mathbb{R}$.</li><li>Penilaian kuantor setelah domain dibatasi pada himpunan solusi yang kosong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk persamaan $f(x)=g(x)$ dalam $\mathbb{R}$, himpunan solusinya dapat ditulis $S=\{x\in\mathbb{R}:f(x)=g(x)\}$. Jika tidak ada bilangan real yang memenuhi persamaan, maka $S=\varnothing$; kuantor yang dibatasi pada $S$ dinilai berdasarkan anggota $S$, bukan seluruh $\mathbb{R}$ (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk persamaan $x^2+1=0$, setiap $x\in\mathbb{R}$ memenuhi $x^2\geq 0$, sehingga $x^2+1\geq1$ dan tidak mungkin sama dengan nol; jadi $S=\varnothing$. Setelah itu, $\forall x\in S\,P(x)$ benar secara hampa, sedangkan $\exists x\in S\,P(x)$ salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dengan $S=\{x\in\mathbb{R}:x^2+1=0\}$, pernyataan “setiap $x\in S$ memenuhi $x&gt;0$” benar secara hampa, sedangkan “ada $x\in S$ yang memenuhi $x&gt;0$” salah. Latihan: tunjukkan bahwa $T=\{x\in\mathbb{R}:x^2+4=0\}$ kosong dan tentukan nilai kedua bentuk kuantor untuk predikat $P(x):x&lt;0$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menggunakan contoh persamaan real tanpa mengulas metode umum menyelesaikan persamaan polinomial atau bilangan kompleks.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah himpunan solusi dan kuantor terbatas; contoh ini menghubungkan kebenaran hampa pada Subbab A–B dengan pembahasan domain formal pada Subbab D (Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menyebut $\mathbb{R}$ sebagai domain kosong hanya karena persamaan yang sedang dikaji tidak memiliki solusi real.</p>
+</details>
+<details>
+<summary><h3>D. Konvensi domain tak kosong pada logika orde pertama klasik</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan semantik yang mengizinkan domain kosong dari konvensi standar logika orde pertama klasik, yang biasanya mensyaratkan domain berisi setidaknya satu objek. Pembatasan tersebut bukan hasil dari definisi kebenaran hampa, melainkan pilihan dalam penetapan semantik. Karena itu, pembaca perlu memeriksa konvensi yang digunakan sebelum menilai formula atau menerapkan teorema.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan perbedaan domain kosong dan domain tak kosong serta menyatakan dampak konvensi domain tak kosong bagi penilaian formula.</p>
+<h4>Poin bahasan</h4><ul><li>Domain sebagai kumpulan objek yang menjadi nilai variabel.</li><li>Konvensi umum domain tak kosong dalam semantik logika orde pertama klasik.</li><li>Perbedaan antara aturan semantik dan konsekuensi formula pada domain tertentu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Struktur atau model memiliki domain $D$ sebagai tempat variabel mengambil nilai. Dalam konvensi standar yang dibahas di sini, disyaratkan $D\neq\varnothing$; semantik yang mengizinkan $D=\varnothing$ merupakan pilihan berbeda yang harus dinyatakan secara eksplisit (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai formula, tetapkan apakah struktur harus memenuhi $D\neq\varnothing$. Jika konvensi tak kosong berlaku, formula yang bergantung pada adanya setidaknya satu objek dapat memperoleh jaminan tambahan; jika domain kosong diizinkan, uji formula langsung berdasarkan definisi kuantor pada domain tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada domain tak kosong, $\exists x\,(x=x)$ benar karena objek mana pun menjadi saksi; pada domain kosong, formula itu salah karena tidak ada saksi. Latihan: nyatakan nilai formula tersebut pada kedua jenis domain dan sebutkan konvensi mana yang lazim dipakai dalam logika orde pertama klasik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada konvensi semantik dan tidak mengembangkan sistem pembuktian formal atau variasi semantik lain.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman model, domain, dan kuantor; pembedaan ini diperlukan untuk menafsirkan implikasi pada Subbab E (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap bahwa karena domain kosong lazimnya dikecualikan dalam satu konvensi, maka penilaian kuantor pada domain kosong tidak dapat didefinisikan.</p>
+</details>
+<details>
+<summary><h3>E. Dampak domain kosong terhadap hukum negasi dan implikasi ∀x→∃x</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memeriksa hukum negasi kuantor dan implikasi dari pernyataan universal menuju pernyataan eksistensial ketika domain kosong diizinkan. Hukum negasi tetap berlaku karena mencerminkan hubungan logis antara kuantor dan negasi; sebaliknya, implikasi dari universal ke eksistensial memerlukan domain tak kosong. Bagian ini membedakan hukum yang berlaku untuk setiap domain dari pernyataan yang bergantung pada keberadaan anggota domain.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan dua hukum negasi kuantor dan menentukan mengapa $\forall x\,P(x)\to\exists x\,P(x)$ gagal pada domain kosong tetapi berlaku pada domain tak kosong.</p>
+<h4>Poin bahasan</h4><ul><li>Kesetaraan $\neg\forall x\,P(x)$ dengan $\exists x\,\neg P(x)$.</li><li>Kesetaraan $\neg\exists x\,P(x)$ dengan $\forall x\,\neg P(x)$.</li><li>Ketergantungan implikasi universal-ke-eksistensial pada adanya sekurang-kurangnya satu anggota domain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain yang sama, berlaku $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$ dan $\neg\exists x\,P(x)\equiv\forall x\,\neg P(x)$. Implikasi $\forall x\,P(x)\to\exists x\,P(x)$ berbeda: pada domain kosong antesedennya benar secara hampa, sedangkan konsekuennya salah (Rosen, 2019; Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji implikasi, periksa kedua sisi secara terpisah: jika $D=\varnothing$, maka $\forall x\in D\,P(x)=\text{benar}$ dan $\exists x\in D\,P(x)=\text{salah}$, sehingga implikasinya salah. Jika $D\neq\varnothing$ dan semua anggota memenuhi $P$, pilih salah satu anggota sebagai saksi; konsekuen eksistensial benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada $D=\varnothing$, “semua anggota $D$ genap” benar, tetapi “ada anggota $D$ yang genap” salah; jadi implikasi antara kedua klaim itu salah. Latihan: verifikasi kedua hukum negasi untuk domain kosong dengan mengambil $P(x):x&gt;0$, lalu tentukan nilai implikasi universal-ke-eksistensial.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas generalisasi dengan asumsi keberadaan eksplisit, seperti $(\exists x\,x=x)\to(\forall x\,P(x)\to\exists x\,P(x))$.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah nilai kuantor pada Subbab A–B dan konvensi domain pada Subbab D; topik lanjutan yang relevan ialah hukum ekuivalensi kuantor dan validitas argumen (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap semua hukum kuantor gagal pada domain kosong, padahal hukum negasi tetap berlaku dan yang gagal adalah implikasi yang membutuhkan saksi.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Kuantor pada relasi ekuivalen</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan kuantor bersarang untuk membaca, menguji, dan menegasikan tiga aksioma klasik relasi ekuivalen: refleksif, simetris, dan transitif.</p>
-  <details>
-  <summary><h3>A. Sifat refleksif ($\forall x\, R(x, x)$) dan cara membantahnya</h3></summary>
-  <p><strong>Catatan:</strong> Menulis dan menguji apakah setiap elemen berhubungan dengan dirinya sendiri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi sifat refleksif pada relasi angka maupun graf kecil serta menemukan satu penyangkal bila gagal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi simbolik: $\forall x \in D\, R(x, x)$.</li>
-    <li>Negasi (tidak refleksif): $\exists x \in D\,\neg R(x, x)$.</li>
-    <li>Membedakan tidak refleksif dari irrefleksif ($\forall x\,\neg R(x, x)$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi $R$ pada himpunan $D$ disebut refleksif apabila untuk setiap $x \in D$, pasangan $(x, x)$ termasuk dalam $R$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa diagonal utama matriks relasi atau uji langsung dengan mengganti $y$ menjadi $x$ pada rumus $R(x, y)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Relasi '$x \le y$' pada $\mathbb{Z}$ bersifat refleksif karena untuk setiap $x \in \mathbb{Z}$ berlaku $x \le x$ (B). Relasi '$x < y$' tidak refleksif (misal $x = 3$, $3 < 3$ bernilai S). Latihan: Uji sifat refleksif relasi '$x + y$ genap' pada $\mathbb{Z}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan partisi kelas ekuivalen secara penuh berada di rumpun Teori Himpunan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 9.E ke tiga aksioma utuh. (Sumber: Rosen 2019, Ch. 9.1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap satu elemen $a$ yang memenuhi $R(a, a)$ sudah cukup untuk menyebut relasi refleksif.</p>
-  </details>
-  <details>
-  <summary><h3>B. Sifat simetris ($\forall x\,\forall y\,(R(x, y) \to R(y, x))$) dan negasinya</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kuantor universal ganda berimplikasi untuk sifat bolak-balik relasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan kesimetrisan relasi maupun membantahnya dengan satu pasangan $(x_0, y_0)$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi: $\forall x\,\forall y\,(R(x, y) \to R(y, x))$.</li>
-    <li>Negasi: $\exists x\,\exists y\,(R(x, y) \land \neg R(y, x))$.</li>
-    <li>Contoh matriks simetris: entri $(i, j)$ sama dengan $(j, i)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi $R$ pada $D$ disebut simetris apabila setiap kali $(x, y) \in R$, pasangan kebalikannya $(y, x)$ juga berada di $R$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Asumsikan $R(x, y)$ benar, lalu turunkan bahwa $R(y, x)$ pasti benar; jika gagal, tunjukkan pasangan konkret $(x_0, y_0)$ di mana $(x_0, y_0) \in R$ tetapi $(y_0, x_0) \notin R$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Relasi '$x \equiv y \pmod 3$' pada $\mathbb{Z}$ simetris: jika $3 \mid (x - y)$, maka $3 \mid (y - x)$ karena $y - x = -(x - y)$ (B). Sebaliknya relasi '$x$ lebih tua dari $y$' tidak simetris (jika Ani lebih tua dari Budi, Budi tidak lebih tua dari Ani). Latihan: Uji sifat simetris relasi '$xy \ge 0$' pada $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penutupan simetris (<em>symmetric closure</em>).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3.B dan Bab 9.E. (Sumber: Rosen 2019, Ch. 9.1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memeriksa hanya kasus $x = y$ (diagonal) lalu menyimpulkan relasi simetris.</p>
-  </details>
-  <details>
-  <summary><h3>C. Sifat transitif ($\forall x\,\forall y\,\forall z\,((R(x, y) \land R(y, z)) \to R(x, z))$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengelola tiga kuantor universal berturut untuk menguji rantai penghubung dua langkah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan transitivitas relasi dan mencari tripel penyangkal $(x_0, y_0, z_0)$ saat gagal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi tiga variabel: $\forall x\,\forall y\,\forall z\,((R(x, y) \land R(y, z)) \to R(x, z))$.</li>
-    <li>Negasi: $\exists x\,\exists y\,\exists z\,(R(x, y) \land R(y, z) \land \neg R(x, z))$.</li>
-    <li>Catatan penting: tripel dengan $x = z$ ikut tercakup jika $R(x, y)$ dan $R(y, x)$ benar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi $R$ bersifat transitif apabila tidak ada satu pun jalan dua langkah $(x, y) \in R, (y, z) \in R$ yang tidak memiliki jalan pintas $(x, z) \in R$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil sembarang $x, y, z$ dengan $R(x, y)$ dan $R(y, z)$ benar, lalu buktikan $R(x, z)$ benar. Jika gagal, tulis eksplisit tripel $(x_0, y_0, z_0)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Relasi '$|x - y| \le 1$' pada $\mathbb{Z}$ tidak transitif. Ambil tripel $(x_0, y_0, z_0) = (1, 2, 3)$: $|1-2|=1 \le 1$ (B) dan $|2-3|=1 \le 1$ (B), tetapi $|1-3|=2 \not\le 1$ (S). Latihan: Buktikan bahwa relasi '$x$ habis membagi $y$' pada $\mathbb{Z}^+$ bersifat transitif!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma Warshall untuk <em>transitive closure</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung tiga kuantor universal di Bab 8.D. (Sumber: Rosen 2019, Ch. 9.1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek kasus $x = z$ pada relasi hingga kecil seperti $R = \{(1, 2), (2, 1)\}$ (butuh $(1, 1)$ dan $(2, 2)$ agar transitif).</p>
-  </details>
-  <details>
-  <summary><h3>D. Menggabungkan tiga syarat menjadi satu definisi relasi ekuivalen</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun konjungsi dari tiga kalimat berkuantor dan menegasikannya secara tepat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan syarat 'bukan relasi ekuivalen' sebagai disjungsi dari kegagalan salah satu aksioma.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ekuivalen $\equiv$ Refleksif $\land$ Simetris $\land$ Transitif.</li>
-    <li>Bukan ekuivalen $\equiv$ ($\neg$Refleksif) $\lor$ ($\neg$Simetris) $\lor$ ($\neg$Transitif).</li>
-    <li>Cukup meruntuhkan satu aksioma untuk membuktikan suatu relasi bukan ekuivalen.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk membuktikan $R$ adalah relasi ekuivalen, ketiga aksioma wajib dibuktikan B. Untuk membantahnya, cukup tunjukkan satu contoh penyangkal pada salah satu aksioma.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji berurutan dari yang paling cepat: refleksif (1 variabel) $\to$ simetris (2 variabel) $\to$ transitif (3 variabel). Segera berhenti bila satu gagal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Relasi '$x - y$ genap' pada $\mathbb{Z}$ adalah ekuivalen: refleksif ($x-x=0$ genap), simetris (jika $x-y=2k$ maka $y-x=-2k$ genap), dan transitif (jika $x-y=2k, y-z=2m$ maka $x-z=2(k+m)$ genap). Latihan: Tunjukkan aksioma mana yang pertama kali gagal pada relasi '$x \cdot y > 0$' di $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teorema fundamental partisi relasi ekuivalen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 12.A–C dan hukum De Morgan dari Buku 03. (Sumber: Rosen 2019, Ch. 9.1; 9.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira untuk membuktikan 'bukan relasi ekuivalen' harus menggagalkan ketiga aksioma sekaligus.</p>
-  </details>
-  <details>
-  <summary><h3>E. Jebakan klasik: 'bukti' refleksif dari simetris + transitif</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa tidak semua relasi simetris dan transitif otomatis refleksif (unsur terisolasi!).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan cacat argumen 'karena $R(x, y) \to R(y, x)$, pakai transitif maka $R(x, x)$' menggunakan kuantor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Argumen salah itu hanya membuktikan: $\forall x\,(\exists y\, R(x, y) \to R(x, x))$.</li>
-    <li>Jika ada elemen $x_0$ tanpa satu pun pasangan $y$, maka $R(x_0, x_0)$ tidak wajib benar.</li>
-    <li>Contoh penyangkal: $D = \{1, 2\}$ dan $R = \{(1, 1)\}$ (simetris & transitif, tapi tidak refleksif).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Implikasi $(\text{Simetris} \land \text{Transitif}) \to \text{Refleksif}$ bernilai S; ia baru sah bila ditambah syarat $\forall x\,\exists y\, R(x, y)$ (setiap elemen terhubung ke minimal satu elemen).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah variabel $y$ yang dipakai pada langkah 'ambil $y$ sehingga $R(x, y)$' benar-benar dijamin ada.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $D = \{a, b\}$, relasi kosong $R = \emptyset$ bersifat simetris (B secara hampa) dan transitif (B secara hampa), tetapi tidak refleksif karena $(a, a) \notin R$. Latihan: Tambahkan satu pasangan pada $R = \{(1, 1)\}$ di $D = \{1, 2\}$ agar relasi menjadi ekuivalen!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh tingkat menengah sebagai puncak literasi kuantor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 5, Bab 11, dan Bab 12.A–C. (Sumber: Rosen 2019, Ch. 9.1, Exercise 31).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Diam-diam mengasumsikan $\forall x\,\exists y\, R(x, y)$ padahal tidak tertulis di definisi.</p>
-  </details>
+<summary><h2>Bab 12: Kuantor bersarang pada relasi ekuivalen dan urutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menguji, dan menegasikan sifat refleksif, simetris, antisimetris, serta transitif pada relasi. Pembahasan dibatasi pada definisi dan contoh dasar; pembuktian mendalam tentang kelas ekuivalensi dan struktur urutan dibahas dalam materi lanjutan. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Sifat refleksif ∀x R(x,x) dan contoh kesamaan bilangan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperkenalkan refleksivitas sebagai sifat yang mengharuskan setiap anggota domain berelasi dengan dirinya sendiri. Fokusnya ialah membaca kuantor universal dan menguji sifat tersebut pada relasi kesamaan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyatakan dan menguji refleksivitas suatu relasi pada domain tertentu menggunakan definisi berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menentukan anggota yang harus diperiksa oleh kuantor universal.</li><li>Relasi refleksif memenuhi pasangan diagonal untuk setiap anggota domain.</li><li>Kesamaan bilangan merupakan contoh relasi refleksif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi biner $R$ pada himpunan $A$ disebut refleksif jika $\forall x\in A,\ R(x,x)$. Notasi $R(x,y)$ berarti bahwa pasangan berurutan $(x,y)$ termasuk dalam relasi $R$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji refleksivitas, tetapkan domain $A$, lalu periksa apakah $R(a,a)$ benar bagi setiap $a\in A$. Jika ditemukan satu $a$ yang membuat $R(a,a)$ salah, relasi itu tidak refleksif; jika tidak, sifat refleksif terpenuhi. Definisi relasi dan kuantor ini sejalan dengan Rosen (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bilangan bulat, relasi kesamaan $R(x,y)\iff x=y$ refleksif karena setiap bilangan bulat memenuhi $x=x$. Latihan: tentukan apakah relasi $R(x,y)\iff x\le y$ pada $\mathbb{Z}$ refleksif, lalu tuliskan alasan berdasarkan definisi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian refleksivitas melalui induksi atau penerapannya pada struktur aljabar.</p>
+<h4>Keterkaitan</h4><p>Pemahaman domain dan kuantor universal menjadi prasyarat untuk menguji simetri dan transitivitas; pembahasan definisi relasi dapat dilanjutkan melalui Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menguji $R(x,x)$ hanya pada beberapa contoh, lalu menyimpulkan sifat universal tanpa alasan untuk seluruh domain.</p>
+</details>
+<details>
+<summary><h3>B. Sifat simetris ∀x∀y(R(x,y) → R(y,x)) dan antisimetris</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membandingkan simetri dan antisimetris melalui arah pasangan dalam suatu relasi. Perbedaan kedua sifat tersebut penting karena keduanya tidak sekadar merupakan lawan satu sama lain.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membedakan relasi simetris dan antisimetris serta menguji keduanya dengan definisi berkuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Simetri menuntut pembalikan setiap pasangan yang berelasi.</li><li>Antisimetris membatasi pasangan dua arah pada keadaan kedua unsur sama.</li><li>Contoh tandingan dapat menunjukkan kegagalan salah satu sifat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $R$ pada $A$ simetris jika $\forall x\in A\,\forall y\in A,\ (R(x,y)\to R(y,x))$. Relasi itu antisimetris jika $\forall x,y\in A,\ ((R(x,y)\land R(y,x))\to x=y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji simetri, ambil pasangan sembarang yang memenuhi $R(x,y)$ dan periksa apakah $R(y,x)$ juga berlaku. Untuk menguji antisimetris, cari apakah dua arah $R(x,y)$ dan $R(y,x)$ dapat berlaku saat $x\ne y$; jika dapat, relasi tidak antisimetris. Pembedaan sifat relasi ini dibahas oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Relasi kesamaan pada bilangan bulat simetris sekaligus antisimetris: kesamaan dapat dibalik, dan jika $x=y$ serta $y=x$, tentu $x=y$. Latihan: pada $\mathbb{Z}$, uji simetri dan antisimetris relasi $x\le y$ dengan masing-masing definisi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan relasi ekuivalensi atau relasi urutan parsial sebagai struktur lengkap.</p>
+<h4>Keterkaitan</h4><p>Penguasaan implikasi dan konjungsi menjadi prasyarat untuk membaca kedua definisi; pembuktian pernyataan berkuantor dapat ditelaah dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menganggap antisimetris berarti “tidak simetris”, padahal kedua sifat dapat berlaku bersamaan, misalnya pada relasi kesamaan.</p>
+</details>
+<details>
+<summary><h3>C. Sifat transitif ∀x∀y∀z((R(x,y) ∧ R(y,z)) → R(x,z))</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menjelaskan bagaimana relasi antara dua pasangan yang bertaut menghasilkan relasi antara unsur pertama dan terakhir. Kuantor pada tiga variabel menegaskan bahwa syarat harus berlaku untuk setiap pilihan unsur dalam domain.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji transitivitas relasi dengan menilai pasangan premis dan kesimpulan pada definisi formalnya.</p>
+<h4>Poin bahasan</h4><ul><li>Transitivitas menghubungkan $x$ dengan $z$ melalui unsur perantara $y$.</li><li>Implikasi bernilai salah hanya ketika kedua premis benar dan kesimpulan salah.</li><li>Satu rangkaian pasangan yang melanggar implikasi cukup menjadi penyangkal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relasi $R$ pada $A$ transitif jika $\forall x,y,z\in A,\ ((R(x,y)\land R(y,z))\to R(x,z))$. Unsur $y$ berperan sebagai perantara; variabel itu juga diambil dari domain $A$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah ada $x,y,z$ sehingga $R(x,y)$ dan $R(y,z)$ benar, tetapi $R(x,z)$ salah. Jika rangkaian seperti itu ditemukan, relasi tidak transitif; untuk membuktikan sifat transitif, tunjukkan bahwa premis mengakibatkan kesimpulan bagi unsur sembarang. Pola pembuktian ini selaras dengan Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Relasi $\le$ pada bilangan bulat transitif: jika $x\le y$ dan $y\le z$, maka $x\le z$. Latihan: tentukan apakah relasi $R$ pada bilangan bulat yang didefinisikan oleh $R(x,y)\iff y=x+1$ transitif; jika tidak, berikan satu rangkaian penyangkal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada pengujian definisi, bukan pada transitivitas komposisi relasi atau graf berarah.</p>
+<h4>Keterkaitan</h4><p>Pemahaman implikasi dan kuantor universal mendukung pembuktian sifat ini; relasi dan teknik pembuktiannya dapat diperdalam melalui Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering muncul ialah menyimpulkan transitivitas hanya dari satu rantai yang berhasil, tanpa memeriksa kemungkinan seluruh pilihan $x,y,z$.</p>
+</details>
+<details>
+<summary><h3>D. Negasi sifat refleksif, simetris, dan transitif untuk mencari penyangkal</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengubah pernyataan sifat relasi menjadi bentuk negasinya agar kegagalan sifat dapat diuji secara sistematis. Negasi kuantor universal menghasilkan saksi, yaitu unsur atau rangkaian unsur tertentu yang menyangkal pernyataan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan negasi refleksivitas, simetri, dan transitivitas serta menentukan bentuk penyangkal yang diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor universal mengubah $\forall$ menjadi $\exists$.</li><li>Negasi implikasi berbentuk premis benar dan kesimpulan salah.</li><li>Penyangkal harus memenuhi seluruh syarat dalam bentuk negasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi refleksivitas adalah $\exists x\in A,\ \neg R(x,x)$. Negasi simetri adalah $\exists x,y\in A,\ R(x,y)\land\neg R(y,x)$, sedangkan negasi transitivitas adalah $\exists x,y,z\in A,\ R(x,y)\land R(y,z)\land\neg R(x,z)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mencari penyangkal, ubah setiap kuantor universal menjadi eksistensial, lalu negasikan kesimpulan implikasi sambil mempertahankan premisnya. Contohnya, kegagalan antisimetris dinyatakan oleh $\exists x,y\in A,\ R(x,y)\land R(y,x)\land x\ne y$; teliti apakah unsur yang dipilih memenuhi semua bagian konjungsi. Aturan negasi kuantor dan implikasi ini dibahas oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada $\mathbb{Z}$, relasi $R(x,y)\iff y=x+1$ tidak refleksif: untuk setiap $x$, $R(x,x)$ salah, sehingga satu pilihan seperti $x=0$ menjadi penyangkal. Latihan: tuliskan negasi pernyataan “$R$ transitif” dan tentukan unsur penyangkal untuk relasi $y=x+1$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas strategi pencarian penyangkal melalui komputasi atau pembuktian sifat relasi pada domain tak hingga secara menyeluruh.</p>
+<h4>Keterkaitan</h4><p>Aturan negasi kuantor dan implikasi merupakan prasyarat; penggunaannya dalam pembuktian dapat dilanjutkan dengan Enderton (2001) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menegasikan implikasi dengan menegasikan premis, padahal implikasi salah ketika premis benar dan kesimpulan salah.</p>
+</details>
+<details>
+<summary><h3>E. Contoh uji relasi kongruensi modulo dan ketaksamaan ≤</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menerapkan definisi sifat relasi pada kongruensi modulo dan ketaksamaan $\le$. Kedua contoh memperlihatkan bagaimana domain, rumus relasi, serta sifat yang diuji menentukan kesimpulan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menguji refleksivitas, simetri, antisimetris, dan transitivitas pada kongruensi modulo serta $\le$ dengan menyebutkan definisi atau penyangkal yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Kongruensi modulo $n$ menyatakan bahwa selisih dua bilangan habis dibagi $n$.</li><li>Kongruensi modulo pada bilangan bulat bersifat refleksif, simetris, dan transitif.</li><li>Ketaksamaan $\le$ pada bilangan bulat bersifat refleksif, antisimetris, dan transitif, tetapi tidak simetris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat $n\ge 1$, $a\equiv b\pmod n$ berarti $n\mid(a-b)$. Pada domain $\mathbb{Z}$, $a\le b$ menyatakan bahwa $a$ tidak lebih besar daripada $b$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kongruensi, gunakan fakta bahwa $a-a=0$ habis dibagi $n$, pembalikan selisih mengubah tanda, dan jumlah dua kelipatan $n$ tetap kelipatan $n$. Untuk $\le$, gunakan sifat urutan bilangan bulat; kegagalan simetri ditunjukkan oleh $1\le2$ tetapi $2\le1$ salah. Rosen (2019) membahas sifat relasi yang menjadi dasar pengujian ini.</p>
+<h4>Contoh &amp; latihan</h4><p>Modulo $5$, $12\equiv2\pmod5$ karena $12-2=10$ habis dibagi $5$; hubungan ini dapat dibalik dan dirangkai melalui penjumlahan selisih yang habis dibagi $5$. Latihan: untuk relasi kongruensi modulo $4$ pada $\mathbb{Z}$, uji refleksivitas, simetri, dan transitivitas; kemudian uji antisimetris dengan pasangan berbeda yang kongruen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembentukan kelas sisa, operasi pada gelanggang hasil bagi, atau pembuktian formal seluruh sifat aritmetika yang digunakan.</p>
+<h4>Keterkaitan</h4><p>Pemahaman pembagian dan kelipatan menjadi prasyarat bagi kongruensi; hasil pengujian dapat menjadi pengantar relasi ekuivalen dan urutan dalam Rosen (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyamakan sifat simetris dengan antisimetris atau menganggap kongruensi modulo selalu antisimetris pada bilangan bulat.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Membaca pernyataan matematis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih membaca dan membedah definisi serta teorema matematika populer yang memuat 2 hingga 3 kuantor bersarang (batas himpunan, kelipatan, fungsi konstan/naik, kerapatan bilangan) — tanpa masuk ke penerapan limit $\varepsilon$-$\delta$ yang menjadi milik cabang Calculus Buku 03.</p>
-  <details>
-  <summary><h3>A. Membaca definisi fungsi injektif (satu-ke-satu) dan surjektif (pada)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan struktur $\forall\forall\to$ pada injektif vs. $\forall\exists$ pada surjektif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis definisi serta negasi injektif dan surjektif dengan tepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Injektif: $\forall x_1\,\forall x_2\,(f(x_1) = f(x_2) \to x_1 = x_2)$. Negasi: $\exists x_1\,\exists x_2\,(f(x_1) = f(x_2) \land x_1 \neq x_2)$.</li>
-    <li>Surjektif ($f: A \to B$): $\forall y \in B\,\exists x \in A\,(f(x) = y)$. Negasi: $\exists y \in B\,\forall x \in A\,(f(x) \neq y)$.</li>
-    <li>Membedakan bukti 'gagal injektif' (2 input sama output) dari 'gagal surjektif' (1 output tanpa input).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi $f: A \to B$ disebut injektif bila setiap pasangan input berbeda menghasilkan output berbeda, dan surjektif bila setiap anggota kodomain $B$ menjadi output minimal satu anggota domain $A$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membantah injektif, cari dua angka $x_1 \neq x_2$ dengan $f(x_1) = f(x_2)$. Untuk membantah surjektif, cari satu $y_0 \in B$ yang tak punya prapeta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji $f: \mathbb{R} \to \mathbb{R}$ dengan $f(x) = x^2$. Tidak injektif: $x_1 = 2, x_2 = -2$ memberi $f(2)=f(-2)=4$. Tidak surjektif: pilih $y_0 = -1 \in \mathbb{R}$; tak ada $x \in \mathbb{R}$ dengan $x^2 = -1$. Latihan: Tentukan apakah $g: \mathbb{Z} \to \mathbb{Z}$, $g(x) = 2x$ bersifat injektif dan/atau surjektif!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sifat fungsi lanjutan (komposisi, invers, bijektif) dibahas penuh pada Buku 22–23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 3, Bab 5, Bab 7, dan Bab 9. (Sumber: Rosen 2019, Ch. 2.3).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengacaukan kodomain $B$ dengan daerah hasil sehingga mengira $f(x) = x^2$ selalu surjektif.</p>
-  </details>
-  <details>
-  <summary><h3>B. Membaca definisi himpunan terbatas di atas dan elemen maksimum</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan $\exists M\,\forall x\,(x \le M)$ (terbatas di atas) dengan $\exists M \in S\,\forall x \in S\,(x \le M)$ (memiliki maksimum).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan batas atas yang boleh berada di luar himpunan dari maksimum yang wajib di dalam himpunan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Terbatas di atas di $\mathbb{R}$: $\exists M \in \mathbb{R}\,\forall x \in S\,(x \le M)$.</li>
-    <li>Memiliki maksimum: $\exists M \in S\,\forall x \in S\,(x \le M)$.</li>
-    <li>Negasi terbatas di atas: $\forall M \in \mathbb{R}\,\exists x \in S\,(x > M)$ (tidak terbatas di atas).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbedaan kuantor antara $M \in \mathbb{R}$ dan $M \in S$ menentukan apakah himpunan terbuka seperti $(0, 1)$ terbatas (ya, $M=1$) atau memiliki maksimum (tidak).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa domain variabel $M$ tepat setelah tanda $\exists$: apakah wajib anggota $S$ atau boleh sembarang anggota semesta $\mathbb{R}$?</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $S = (0, 1) \subset \mathbb{R}$, $\exists M \in \mathbb{R}\,\forall x \in S\,(x \le M)$ bernilai B (pilih $M = 1$). Namun $\exists M \in S\,\forall x \in S\,(x \le M)$ bernilai S karena untuk setiap $M \in (0, 1)$, pilih $x = (M+1)/2 \in (0, 1)$ sehingga $x > M$. Latihan: Tulis negasi 'terbatas di bawah' untuk $S \subseteq \mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aksioma kelengkapan supremum secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 6 (*Pola ada setiap*). (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap himpunan terbatas di atas pasti memiliki elemen terbesar di dalam himpunan itu sendiri.</p>
-  </details>
-  <details>
-  <summary><h3>C. Membaca definisi keterbagian dan kelipatan persekutuan</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali pola $\exists k$ di dalam pernyataan teori bilangan dasar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan 'setiap kelipatan 6 adalah kelipatan 3' dan 'bilangan ganjil' menjadi kuantor bersarang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi $a \mid b$: $\exists k \in \mathbb{Z}\,(b = a \cdot k)$.</li>
-    <li>'$n$ adalah kelipatan persekutuan dari $a$ dan $b$': $\exists k_1 \in \mathbb{Z}\,(n = a k_1) \land \exists k_2 \in \mathbb{Z}\,(n = b k_2)$.</li>
-    <li>Nama variabel pengali $k_1$ dan $k_2$ wajib dibedakan!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketika dua kondisi eksistensi muncul dalam satu definisi, setiap klaim harus memiliki variabel pengali terpisah ($k_1, k_2$) agar tidak memaksa nilai pengali yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ganti setiap kalimat '$a$ membagi $b$' dengan '$\exists k \in \mathbb{Z}\,(b = ak)$' memakai huruf $k$ baru yang belum terpakai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jika $a \mid b$ dan $a \mid c$, maka $a \mid (b + c)$' ditulis $\forall a\,\forall b\,\forall c\,((\exists k_1\,(b = ak_1) \land \exists k_2\,(c = ak_2)) \to \exists k_3\,(b+c = ak_3))$. Saksi penutupnya jelas: $k_3 = k_1 + k_2 \in \mathbb{Z}$. Latihan: Tulis definisi 'bilangan bulat $a$ dan $b$ memiliki faktor persekutuan lebih dari 1' memakai kuantor!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teorema Euclid dan FPB penuh berada pada cabang Teori Bilangan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 10.C (saksi berbeda) ke matematika sekolah. (Sumber: Rosen 2019, Ch. 4.1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai satu huruf $k$ yang sama untuk $b = ak$ dan $c = ak$, seolah memaksa $b = c$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Membaca definisi fungsi naik dan fungsi konstan</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan struktur $\forall x_1\,\forall x_2$ pada sifat global fungsi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis definisi serta negasi fungsi naik tegas dan fungsi konstan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Naik tegas: $\forall x_1\,\forall x_2\,(x_1 < x_2 \to f(x_1) < f(x_2))$.</li>
-    <li>Konstan: $\exists c\,\forall x\,(f(x) = c)$ (setara dengan $\forall x_1\,\forall x_2\,(f(x_1) = f(x_2))$).</li>
-    <li>Negasi konstan: $\exists x_1\,\exists x_2\,(f(x_1) \neq f(x_2))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyatakan fungsi konstan dapat memakai dua pola ekuivalen: $\exists c\,\forall x\,(f(x) = c)$ atau $\forall x_1\,\forall x_2\,(f(x_1) = f(x_2))$ (pada domain tak kosong).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan definisi dua titik ($x_1, x_2$) untuk membantah konstan atau naik tegas dengan cepat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji apakah $f(x) = x^2$ naik tegas pada $\mathbb{R}$. Ambil $x_1 = -2, x_2 = 1$: benar $-2 < 1$, tetapi $f(-2) = 4$ dan $f(1) = 1$, sehingga $f(-2) < f(1)$ salah. Jadi $f$ tidak naik tegas. Latihan: Tuliskan definisi simbolik untuk 'fungsi $f$ turun lemah (tak naik)'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memakai turunan kalkulus $f'(x)$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3 dan Bab 9. (Sumber: Rosen 2019, Ch. 1.5; Ch. 2.3).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis fungsi konstan sebagai $\forall x\,\exists c\,(f(x) = c)$ (itu selalu benar untuk semua fungsi, cukup pilih $c = f(x)$!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Jembatan singkat menuju negasi pernyataan analisis ($\forall\exists\forall$)</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan pola umum tiga lapis $\forall\varepsilon\,\exists\delta\,\forall x\,(P \to Q)$ sebagai latihan pembacaan sintaksis murni.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguraikan struktur luar-ke-dalam dan bentuk negasi sintaksis dari pola tiga kuantor $\forall\exists\forall$ tanpa masuk ke teori limit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Struktur pola: $\forall a\,\exists b\,\forall c\,(A(a, b, c) \to B(a, b, c))$.</li>
-    <li>Langkah negasi: balik ketiga kuantor ($\exists a\,\forall b\,\exists c$), ubah $\to$ menjadi $\land$, dan negasikan $B$.</li>
-    <li>Hasil: $\exists a\,\forall b\,\exists c\,(A(a, b, c) \land \neg B(a, b, c))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap pernyataan berbentuk $\forall a > 0\,\exists b > 0\,\forall c\,(A \to B)$ memiliki negasi sintaksis baku $\exists a > 0\,\forall b > 0\,\exists c\,(A \land \neg B)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan aturan Bab 7.A dan Bab 9.C secara mekanis sambil mempertahankan seluruh pembatas ($>0$) tetap positif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan pola sintaksis $\forall a > 0\,\exists b > 0\,\forall c\,(c > b \to |f(c) - L| < a)$. Hasilnya: $\exists a > 0\,\forall b > 0\,\exists c\,(c > b \land |f(c) - L| \ge a)$. Latihan: Identifikasi mana variabel yang boleh bergantung pada $a$ dan $b$ pada pernyataan tersebut!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sesuai Batas Cakupan, penerapan mendalam negasi definisi limit $\varepsilon$-$\delta$ berada pada cabang <em>Calculus Buku 03</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan lintas-cabang menuju Calculus Buku 03. (Sumber: Piñeiro, Lecture 5; Rosen 2019, Ch. 1.5, Example 16).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menegasi pembatas $a > 0$ menjadi $a \le 0$ atau meninggalkan tanda panah $\to$ di dalam negasi.</p>
-  </details>
+<summary><h2>Bab 13: Membaca pernyataan matematis berkuantor ganda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca mengurai pernyataan dengan dua atau lebih kuantor, termasuk kuantor yang maknanya bergantung pada variabel sebelumnya. Pembahasan berfokus pada pembacaan, translasi, dan evaluasi; rujukan pengantar utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Teknik menandai kuantor luar, tengah, dan syarat dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyajikan cara praktis membaca pernyataan berkuantor dari lingkup terluar menuju bagian terdalam. Penandaan membantu pembaca mengetahui variabel mana yang dipilih lebih dahulu, syarat apa yang membatasi pilihan, dan kesimpulan apa yang harus berlaku.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menandai kuantor luar, kuantor berikutnya, syarat, dan predikat akhir pada sedikitnya empat dari lima pernyataan berkuantor ganda dengan tepat.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Lingkup kuantor ditentukan oleh tanda kurung dan struktur rumus, bukan semata-mata oleh urutan kata dalam kalimat.</li>
+<li>Kuantor luar menetapkan pilihan awal; kuantor di dalam lingkupnya dapat memiliki pilihan yang bergantung pada nilai variabel luar.</li>
+<li>Implikasi sering menyatakan syarat pada anteseden, sedangkan konjungsi sering menggabungkan tuntutan yang harus dipenuhi bersama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Pada $\forall x\in A\,\exists y\in B\,R(x,y)$, $x$ dipilih lebih dahulu dan untuk setiap pilihan $x$ harus ada pilihan $y$ yang memenuhi $R$. Kuantor $\exists y$ berada di dalam lingkup $\forall x$, sehingga $y$ boleh berbeda untuk nilai $x$ yang berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi kuantor pertama, beri kotak pada domain setiap variabel, lalu tandai predikat yang berada dalam lingkup kuantor tersebut. Untuk rumus berbentuk $\forall x\in A\,(P(x)\to \exists y\in B\,Q(x,y))$, baca berturut-turut “ambil sembarang $x$”, “jika $P(x)$”, lalu “carilah $y$ sehingga $Q(x,y)$”.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Setiap bilangan bulat memiliki bilangan bulat yang lebih besar” ditulis $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m&gt;n)$; untuk $n$ tertentu, pilihan $m=n+1$ memenuhi tuntutan. Latihan: tandai kuantor, syarat, dan predikat akhir dalam “Untuk setiap bilangan bulat genap $n$, terdapat bilangan bulat $k$ sehingga $n=2k$”; tuliskan empat bagian yang diminta.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pembacaan struktur dan lingkup kuantor, bukan pembuktian formal lengkap atau aturan inferensi; pembuktian dapat dipelajari lebih lanjut dalam buku logika predikat.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman predikat, domain, dan kuantor tunggal; keterampilan ini menjadi dasar untuk membaca definisi pada Subbab B dan negasi pada bab berikutnya (Rosen, 2019; Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap pilihan variabel setelah kuantor eksistensial harus sama untuk semua nilai variabel yang telah dipilih sebelumnya.</p>
+</details>
+<details>
+<summary><h3>B. Membaca struktur definisi batas atas terkecil dan fungsi injektif</h3></summary>
+<p><strong>Brief:</strong> Definisi batas atas terkecil dan fungsi injektif memperlihatkan bagaimana kuantor menyatakan syarat yang perlu dipenuhi oleh suatu objek. Subbab ini membedakan kandidat yang sedang diuji dari semua objek pembanding yang menjadi bagian definisi.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengurai definisi batas atas terkecil dan fungsi injektif menjadi kuantor, syarat, serta kesimpulan, lalu menjelaskan ketergantungan variabelnya secara lisan atau tertulis.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Batas atas suatu himpunan harus lebih besar atau sama dengan setiap anggotanya; batas atas terkecil juga tidak lebih besar daripada batas atas lain.</li>
+<li>Definisi supremum memakai kuantor universal atas anggota himpunan dan atas semua kandidat batas atas.</li>
+<li>Fungsi injektif menyatakan bahwa dua masukan yang memiliki keluaran sama harus merupakan masukan yang sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk $S\subseteq\mathbb R$, bilangan $u$ adalah supremum $S$ jika $u$ merupakan batas atas $S$ dan setiap batas atas $v$ memenuhi $u\le v$. Fungsi $f:A\to B$ injektif jika $\forall x_1,x_2\in A\,(f(x_1)=f(x_2)\to x_1=x_2)$ (Enderton, 2001; Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Urai definisi supremum sebagai $\forall s\in S\,(s\le u)$ dan $\forall v\in\mathbb R\,((\forall s\in S\,s\le v)\to u\le v)$. Untuk injektivitas, identifikasi dua variabel masukan, baca kesamaan keluaran sebagai syarat, kemudian baca kesamaan masukan sebagai konsekuensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada $S=(0,1)$, bilangan $1$ adalah batas atas dan tidak lebih besar daripada batas atas lain; karena itu $1$ merupakan supremum $S$. Latihan: tuliskan definisi injektif dengan kuantor eksplisit untuk fungsi $f:A\to B$, lalu jelaskan dalam satu kalimat mengapa arah implikasinya penting.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan bentuk logis definisi, bukan membuktikan keberadaan supremum atau membahas sifat fungsi selain injektivitas; materi analisis real dan teori fungsi dibahas dalam buku khusus.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman implikasi dan kuantor bersarang; pembacaan ini menjadi bekal untuk menerjemahkan definisi lain dan memeriksa negasinya (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Pembaca kerap membalik implikasi dalam definisi injektif, padahal definisi tersebut menyatakan bahwa keluaran sama mengakibatkan masukan sama, bukan sebaliknya sebagai syarat utama.</p>
+</details>
+<details>
+<summary><h3>C. Membaca bentuk pra-normal (prenex normal form) tanpa kebingungan</h3></summary>
+<p><strong>Brief:</strong> Bentuk pra-normal menempatkan semua kuantor di depan, sementara bagian setelahnya hanya memuat penghubung logika dan predikat tanpa kuantor. Mengenali bentuk ini membantu pembaca melihat susunan kuantor, tetapi tidak berarti urutan kuantor dapat diubah sesuka hati.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu mengenali bentuk pra-normal dan menentukan apakah dua kuantor berurutan boleh dipertukarkan pada rumus yang diberikan, dengan menyebutkan syarat atau alasan penolakannya.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Bentuk pra-normal terdiri atas awalan kuantor dan matriks, yaitu bagian rumus tanpa kuantor.</li>
+<li>Variabel terikat perlu diganti namanya secara aman sebelum kuantor dipindahkan agar tidak terjadi penangkapan variabel.</li>
+<li>Pertukaran kuantor sejenis pada domain yang sama dapat mempertahankan makna, tetapi pertukaran $\forall$ dan $\exists$ umumnya mengubah makna.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Rumus berada dalam bentuk pra-normal jika dapat ditulis $Q_1x_1\,Q_2x_2\cdots Q_nx_n\,\varphi$, dengan setiap $Q_i$ berupa $\forall$ atau $\exists$ dan $\varphi$ tidak mengandung kuantor. Variabel kuantor tidak boleh mengikat kemunculan variabel yang seharusnya bebas (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa bentuknya, pisahkan awalan kuantor dari matriks dan pastikan setiap variabel yang dikuantifikasi memiliki lingkup yang tepat. Sebagai pembanding, $\forall x\exists y\,R(x,y)$ tidak umumnya setara dengan $\exists y\forall x\,R(x,y)$; bentuk pertama mengizinkan $y$ bergantung pada $x$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $(\forall x\,P(x))\land(\exists y\,Q(y))$ dapat ditulis dalam bentuk pra-normal $\forall x\exists y\,(P(x)\land Q(y))$ pada domain tak kosong; nilai $y$ tidak memengaruhi $P(x)$. Latihan: tentukan apakah $\forall x\exists y\,(x&lt;y)$ setara dengan $\exists y\forall x\,(x&lt;y)$ pada domain $\mathbb Z$; berikan satu alasan singkat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pengenalan bentuk pra-normal dan kehati-hatian dalam pemindahan kuantor; algoritme konversi lengkap dan pembuktian kesetaraan rumus berada di luar cakupan bab.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman lingkup kuantor dan variabel terikat; materi ini mendukung analisis formal serta transformasi rumus dalam logika matematika (Enderton, 2001; Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan penting ialah menukar kuantor universal dan eksistensial tanpa memeriksa perubahan makna atau ketergantungan variabel yang timbul.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun tabel evaluasi kuantor bersarang pada domain hingga</h3></summary>
+<p><strong>Brief:</strong> Pada domain hingga, pernyataan berkuantor dapat dievaluasi dengan memeriksa semua pilihan yang relevan. Tabel membantu menjaga keteraturan pemeriksaan, terutama ketika kuantor kedua berada di dalam kuantor pertama.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menyusun tabel pasangan nilai untuk dua kuantor pada domain hingga dan menentukan nilai benar atau salah pernyataan dengan alasan yang dapat diperiksa.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kuantor universal benar jika predikat benar untuk seluruh anggota domain; satu kegagalan menjadi contoh penyangkal.</li>
+<li>Kuantor eksistensial benar jika terdapat sekurang-kurangnya satu anggota domain yang memenuhi predikat.</li>
+<li>Evaluasi kuantor dalam dilakukan untuk setiap pilihan variabel luar, bukan hanya untuk satu pasangan yang menguntungkan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Pada domain hingga $D$, $\forall x\in D\,P(x)$ setara dengan konjungsi nilai $P(x)$ untuk semua $x\in D$, sedangkan $\exists x\in D\,P(x)$ setara dengan disjungsi nilai-nilai tersebut. Untuk dua variabel, tabel dapat mencatat nilai $R(x,y)$ pada setiap pasangan berurutan $(x,y)\in D\times D$ (Rosen, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis anggota domain sebagai baris untuk variabel luar dan kolom untuk variabel dalam; isi setiap sel dengan nilai predikat. Untuk $\forall x\exists y\,R(x,y)$, periksa setiap baris: pernyataan benar jika pada setiap baris terdapat sekurang-kurangnya satu nilai benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ambil $D=\{1,2\}$ dan $R(x,y)$ berarti $x\le y$. Baris $x=1$ memiliki nilai benar untuk kedua $y$, sedangkan baris $x=2$ memiliki nilai benar saat $y=2$; maka $\forall x\exists y\,R(x,y)$ benar. Latihan: gunakan domain yang sama untuk menentukan nilai $\exists y\forall x\,(x\le y)$ dan tuliskan nilai pada tiap pasangan sebelum menyimpulkan.</p>
+<h4>Batas Cakupan</h4><p>Metode tabel ini dibatasi pada domain hingga yang dapat diperiksa secara langsung; domain tak hingga memerlukan argumen umum, bukan pemeriksaan sejumlah kasus terbatas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah evaluasi predikat dan kuantor tunggal; tabel menjadi jembatan dari pembacaan simbolik menuju pembuktian umum (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah menyimpulkan $\forall x\exists y\,R(x,y)$ benar hanya karena ada satu pasangan $(x,y)$ yang membuat $R$ benar.</p>
+</details>
+<details>
+<summary><h3>E. Latihan translasi definisi aljabar dasar ke bahasa sehari-hari</h3></summary>
+<p><strong>Brief:</strong> Translasi dua arah antara rumus dan bahasa sehari-hari memperjelas hubungan antara kuantor, syarat, dan sifat aljabar. Kalimat alami harus mempertahankan domain dan urutan kuantor, bukan sekadar memuat kata “semua” atau “ada”.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menerjemahkan sedikitnya empat dari lima definisi aljabar sederhana ke dalam bahasa sehari-hari dan kembali ke notasi kuantor dengan domain yang dinyatakan.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kalimat “setiap” umumnya menandai kuantor universal, sedangkan “terdapat” menandai kuantor eksistensial.</li>
+<li>Frasa “jika ... maka ...” dapat menyatakan syarat yang membatasi objek yang sedang dibahas.</li>
+<li>Definisi seperti sifat genap, sifat komutatif, atau invers aditif menuntut domain dan variabel yang eksplisit.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Bilangan bulat $n$ disebut genap jika $\exists k\in\mathbb Z\,(n=2k)$; kalimat ini menyatakan adanya suatu bilangan bulat yang menjadi saksi. Sifat komutatif penjumlahan bilangan bulat dapat ditulis $\forall a,b\in\mathbb Z\,(a+b=b+a)$ (Rosen, 2019; Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menyebut domain, lalu terjemahkan setiap kuantor sesuai urutannya, dan akhiri dengan hubungan aljabar yang harus berlaku. Saat mengubah kalimat kembali menjadi rumus, tandai apakah suatu klausa merupakan syarat melalui implikasi atau tuntutan bersama melalui konjungsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Untuk setiap bilangan bulat $a$, terdapat bilangan bulat $b$ yang jumlahnya dengan $a$ sama dengan nol” ditulis $\forall a\in\mathbb Z\,\exists b\in\mathbb Z\,(a+b=0)$. Latihan: terjemahkan “Setiap bilangan bulat memiliki kuadrat yang tidak negatif” ke notasi berkuantor, lalu jelaskan domain dan predikatnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada definisi dan sifat aljabar elementer, bukan pada pembuktian seluruh hukum aljabar atau penggunaan kuantor dalam analisis tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan kuantor dan operasi aljabar dasar; translasi ini menyiapkan pembaca untuk memeriksa definisi yang lebih formal dan teks matematika (Rosen, 2019; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Pembaca sering menghilangkan domain sehingga kalimat yang dimaksudkan berlaku bagi bilangan bulat terbaca seolah-olah berlaku bagi semua bilangan.</p>
+</details>
+<details>
+<summary><h3>F. Mengenali kuantor implisit pada buku teks matematika</h3></summary>
+<p><strong>Brief:</strong> Buku teks sering menyatakan kuantor melalui ungkapan seperti “untuk setiap”, “ambil sembarang”, atau kebiasaan penulisan definisi, tanpa menampilkan simbol $\forall$ secara eksplisit. Pembaca perlu mengidentifikasi kuantor tersebut agar tidak keliru menafsirkan klaim sebagai contoh khusus.</p>
+<h4>Tujuan</h4><p>Peserta didik mampu menemukan kuantor implisit pada lima kalimat buku teks matematika dan menuliskan sekurang-kurangnya empat kalimat itu dalam bentuk simbolik dengan domain yang sesuai.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Kalimat teorema yang menyebut variabel umum biasanya bermaksud menyatakan klaim universal atas domain yang ditentukan.</li>
+<li>Definisi fungsi atau relasi dapat memuat tuntutan yang berlaku untuk semua elemen atau pasangan, meskipun simbol kuantor tidak ditulis.</li>
+<li>Contoh numerik menunjukkan satu kasus, bukan pengganti kuantor universal dalam suatu teorema.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Kuantor implisit adalah kuantor yang maknanya hadir melalui redaksi atau konvensi penulisan meskipun simbolnya tidak ditampilkan. Misalnya, “Jika $a$ dan $b$ bilangan real, maka $a+b=b+a$” lazim dibaca sebagai $\forall a,b\in\mathbb R\,(a+b=b+a)$ (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kata pembuka, domain, dan apakah variabel diperkenalkan sebagai objek sembarang; kemudian sisipkan kuantor yang diperlukan dan tentukan lingkupnya. Bedakan kalimat pernyataan umum dari kalimat eksistensial: “ada suatu $x$” tidak dapat diganti dengan “untuk setiap $x$”.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Misalkan $x$ bilangan real. Maka $x^2\ge0$” menyatakan klaim untuk setiap bilangan real $x$, yaitu $\forall x\in\mathbb R\,(x^2\ge0)$. Latihan: tulis ulang “Untuk bilangan bulat $n$, $n(n+1)$ genap” dengan kuantor eksplisit dan identifikasi domain serta predikatnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas konvensi kuantor dalam paparan matematika dasar; penafsiran teks yang bergantung pada konteks khusus suatu bidang perlu mengikuti definisi dan konvensi bidang tersebut.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membaca kuantor bersarang dan menentukan domain; keterampilan ini melengkapi translasi pada Subbab E serta mendukung pembacaan bukti (Enderton, 2001; Velleman, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik yang perlu dihindari ialah menganggap variabel yang muncul dalam kalimat teorema hanya merujuk pada satu contoh, padahal konteks menyatakan klaim untuk seluruh domain.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Kesalahan umum kuantor bersarang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan paling sering terjadi saat memanipulasi kuantor bersarang: menukar kuantor berbeda jenis, menegasi sebagian saja, membalik pembatas domain, menimpa nama variabel, serta salah memilih operator $\to$ vs. $\land$.</p>
-  <details>
-  <summary><h3>A. Menukar $\forall x\,\exists y$ menjadi $\exists y\,\forall x$ tanpa sadar</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi jebakan 'setiap orang punya satu ...' yang diam-diam ditafsirkan 'ada satu ... untuk semua'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali dan memperbaiki argumen yang diam-diam menukar ketergantungan saksi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menunjukkan kesalahan logis klasik pada kalimat fungsi konstan: $\forall x\,\exists c\,(f(x) = c)$ vs. $\exists c\,\forall x\,(f(x) = c)$.</li>
-    <li>Menguji dengan domain 2 elemen ($D = \{1, 2\}$) sebagai detektor instan.</li>
-    <li>Menyarankan penulisan catatan eksplisit '$y$ bergantung pada $x$'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan penukaran kuantor (<em>quantifier shift fallacy</em>) terjadi saat menyimpulkan $\exists y\,\forall x\, P(x, y)$ dari premis $\forall x\,\exists y\, P(x, y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap kali selesai menyusun saksi $y$, periksa: apakah rumus $y$ memuat huruf $x$? Jika ya, $\exists y$ tidak boleh dipindah ke sebelah kiri $\forall x$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Premis benar: 'Setiap bilangan bulat memiliki bilangan bulat yang lebih besar darinya' ($\forall x\,\exists y\,(y > x)$). Kesimpulan keliru: 'Ada satu bilangan bulat yang lebih besar dari seluruh bilangan bulat' ($\exists y\,\forall x\,(y > x)$). Latihan: Identifikasi mana variabel yang bergantung dalam 'Setiap segitiga memiliki lingkaran dalam'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas daftar lengkap sesat pikir informal (cakupan Buku 31).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengonsolidasikan Bab 2 dan Bab 6.E. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dua kalimat dengan kata 'setiap' dan 'ada' selalu bisa dibalik posisinya untuk kemudahan membaca.</p>
-  </details>
-  <details>
-  <summary><h3>B. Negasi setengah jalan dan lupa membalik semua kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Mengaudit hasil negasi seperti $\neg(\forall x\,\exists y\, P) \equiv \exists x\,\exists y\,\neg P$ yang lupa membalik kuantor kedua.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa hasil negasi menggunakan uji paritas jumlah tanda $\neg$ dan pembalikan tiap kuantor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan 1: hanya membalik kuantor paling luar.</li>
-    <li>Kesalahan 2: membalik semua kuantor tetapi lupa menegasikan predikat terdalam.</li>
-    <li>Kesalahan 3: ikut membalik urutan variabel ($x, y \to y, x$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam negasi penuh atas $k$ kuantor berturut, seluruh $k$ kuantor wajib berubah jenis ($\forall \leftrightarrow \exists$), urutan variabel tetap sama, dan predikat terdalam wajib dinegasikan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa 3 poin setiap selesai menegasi: (1) apakah semua $k$ kuantor terbalik? (2) apakah urutan variabel sama? (3) apakah $\neg$ sudah di dalam predikat?</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasi salah dari $\forall x\,\exists y\,(x \cdot y = 0)$ adalah $\exists x\,\exists y\,(x \cdot y \neq 0)$ (kuantor dalam lupa dibalik). Negasi benar: $\exists x\,\forall y\,(x \cdot y \neq 0)$. Latihan: Temukan dua kesalahan pada klaim bahwa negasi $\exists a\,\forall b\,\forall c\,(a + b = c)$ adalah $\forall a\,\forall b\,\exists c\,(a + b = c)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada ketepatan manipulasi simbol.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 7.A–B. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis ulang hasil negasi terlalu cepat tanpa menghitung satu demi satu kuantor yang dilewati $\neg$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Salah memilih $\land$ vs. $\to$ pada pembatas kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi kesalahan klasik $\forall x\,(P(x) \land Q(x))$ dan $\exists x\,(P(x) \to Q(x))$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu langsung mengenali pasangan operator terbalik dan memperbaikinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\forall x\,(P(x) \land Q(x))$ terlalu kuat karena menuntut seluruh semesta memenuhi $P$.</li>
-    <li>$\exists x\,(P(x) \to Q(x))$ terlalu lemah karena langsung B bila ada satu saja objek di luar $P$.</li>
-    <li>Aturan cepat: $\forall$ selalu berpasangan dengan $\to$; $\exists$ selalu berpasangan dengan $\land$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam logika predikat orde pertama, dua kombinasi pembatas yang sah adalah $\forall x\,(P(x) \to Q(x))$ dan $\exists x\,(P(x) \land Q(x))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji dengan satu objek di luar kategori $P$: untuk $\forall$, objek luar harus memberi nilai B; untuk $\exists$, objek luar tidak boleh membuat kalimat B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada domain manusia, kalimat keliru $\exists x\,(\text{Dokter}(x) \to \text{Terbang}(x))$ bernilai B hanya karena ada satu orang non-dokter! Bentuk yang benar untuk 'ada dokter yang bisa terbang' adalah $\exists x\,(\text{Dokter}(x) \land \text{Terbang}(x))$. Latihan: Perbaiki $\forall x\,(\text{Kucing}(x) \land \text{Mamalia}(x))$ pada domain semua hewan!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengecualian semantik khusus di luar logika klasik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menegaskan ulang Bab 9.A dan Bab 10.A. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerjemahkan kata 'dan' pada 'Ada $A$ dan $B$' benar, lalu meniru $\land$ pula untuk 'Setiap $A$ adalah $B$'.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penimpaan nama variabel (<em>variable shadowing</em>) dan salah cakupan</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan kebingungan yang muncul bila huruf $x$ dipakai dua kali oleh dua kuantor bertingkat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merapikan ekspresi dengan mengganti nama variabel terikat yang bertabrakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contoh membingungkan: $\forall x\,(P(x) \to \exists x\, Q(x, x))$.</li>
-    <li>Aturan penggantian nama variabel terikat (<em>alpha-renaming</em>): ganti variabel dalam menjadi huruf baru ($y$) yang belum dipakai.</li>
-    <li>Pentingnya tanda kurung saat kuantor dicampur dengan $\land$ atau $\lor$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kemunculan variabel terikat selalu mengacu pada kuantor terdekat yang melingkupinya; penggunaan ulang nama huruf yang sama sebaiknya dihindari dengan mengganti namanya menjadi huruf berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan audit huruf: pastikan setiap kuantor yang bersarang memakai huruf variabel berbeda ($x, y, z, w$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ubah $\forall x\,(x > 0 \to \exists x\,(x^2 = 9))$ menjadi $\forall x\,(x > 0 \to \exists y\,(y^2 = 9))$ agar jelas bahwa $x$ di luar dan $y$ di dalam independen. Latihan: Perbaiki penamaan variabel pada $\exists x\,\forall x\,(x + x = 0)$ dengan hati-hati!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teori lambda calculus secara formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan kebersihan notasi sebelum menulis bukti pada Bab 16. (Sumber: SEP Classical Logic).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kedua $x$ pada $\forall x\,(P(x) \to \exists x\, Q(x))$ merujuk ke objek yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>E. Membuktikan $\forall\forall$ dengan contoh atau membantah $\exists\exists$ dengan satu gagal</h3></summary>
-  <p><strong>Catatan:</strong> Mengaudit kesalahan strategi pembuktian dasar pada dua kuantor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih strategi bukti yang tepat (variabel umum vs. contoh konkret) sesuai jenis kuantornya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\forall$ dibuktikan dengan variabel sembarang (bukan 1–2 angka), dibantah dengan 1 contoh penyangkal.</li>
-    <li>$\exists$ dibuktikan dengan 1 saksi konkret, dibantah dengan argumen umum atas seluruh domain.</li>
-    <li>Menyusun tabel cepat strategi bukti/bantah untuk keempat pola $\forall\forall, \forall\exists, \exists\forall, \exists\exists$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesesuaian strategi pembuktian ditentukan oleh kuantor luar: bukti eksistensial bersifat konstruktif (cukup satu saksi), sedangkan bukti universal harus berlaku umum (atau mencakup seluruh elemen domain hingga).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum memulai bukti, lihat kuantor paling kiri: $\forall \implies$ 'Ambil sembarang ...'; $\exists \implies$ 'Pilih ... secara spesifik'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Klaim salah $\forall x \in \mathbb{N}\,\forall y \in \mathbb{N}\,(x + y < 10)$ tidak sah 'dibuktikan' dengan menguji $(1, 2)$ dan $(3, 4)$, melainkan mudah dibantah dengan $(5, 6)$ karena $5 + 6 = 11 \not< 10$. Latihan: Tentukan strategi pembuktian B dan S untuk $\exists x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(x + y > 0)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Metode bukti formal lengkap berada di rumpun 03 (*Pembuktian Matematis*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan langsung menuju Bab 16 (*Kuantor dan bukti singkat*). (Sumber: Rosen 2019, Ch. 1.5; Ch. 1.7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai tiga contoh sukses untuk 'membuktikan' pernyataan universal atas domain tak hingga.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan sintaksis dan semantis yang sering muncul ketika kuantor bersarang digunakan, dinegasikan, atau ditafsirkan pada domain tertentu. Pembahasan dibatasi pada pembacaan dan pemeriksaan pernyataan; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> menjadi rujukan utama untuk aturan kuantor dan negasi.</p>
+<details>
+<summary><h3>A. Menukar urutan ∀x∃y dan ∃y∀x tanpa justifikasi logis</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengarahkan pembaca membedakan dua susunan kuantor yang tampak mirip, tetapi menyatakan tuntutan logis yang berbeda. Pembaca berlatih memeriksa ketergantungan pilihan saksi terhadap nilai variabel yang telah ditetapkan, alih-alih menganggap urutan kuantor dapat dipertukarkan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat membedakan makna $\forall x\exists y\,P(x,y)$ dan $\exists y\forall x\,P(x,y)$ serta memberikan satu model yang menunjukkan perbedaannya.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam $\forall x\exists y\,P(x,y)$, untuk setiap nilai $x$ boleh dipilih saksi $y$ yang berbeda.</li><li>Dalam $\exists y\forall x\,P(x,y)$, satu nilai $y$ harus memenuhi $P(x,y)$ untuk seluruh nilai $x$.</li><li>Urutan kuantor dapat dipertukarkan hanya jika kesetaraan telah dibuktikan pada domain dan predikat yang sedang dibahas; kemiripan susunan kata bukan pembuktian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan domain $D$ yang sama bagi kedua variabel, $\forall x\exists y\,P(x,y)$ berarti setiap $x\in D$ memiliki setidaknya satu pasangan $y\in D$ yang memenuhi $P$. Sebaliknya, $\exists y\forall x\,P(x,y)$ menuntut adanya satu $y\in D$ yang memenuhi predikat itu untuk semua $x\in D$ (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji perbedaan, tuliskan arti kedua susunan dalam kalimat, lalu cari nilai saksi yang memenuhi tuntutan masing-masing. Pada domain bilangan bulat dengan $P(x,y)$ berarti $y>x$, pernyataan pertama benar, tetapi pernyataan kedua salah karena tidak ada satu bilangan bulat yang lebih besar daripada semua bilangan bulat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk setiap bilangan bulat $x$, pilih $y=x+1$; maka $y>x$, sehingga $\forall x\exists y\,(y>x)$ benar. Latihan terukur: pada domain bilangan asli, tentukan nilai kebenaran kedua susunan untuk $P(x,y)$ yang berarti $y=x+2$, lalu berikan saksi atau alasan kegagalan bagi setiap susunan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian kesetaraan melalui asumsi tambahan tentang relasi; teknik pembuktian kuantor dibahas lebih lanjut dalam Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Pembaca perlu memahami domain, predikat, dan kuantor tunggal; pembedaan ini menjadi prasyarat untuk menegasikan pernyataan bersarang pada Subbab B (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah memakai satu saksi tetap untuk pernyataan pertama, atau mengizinkan saksi berbeda-beda ketika susunan kedua menuntut satu saksi yang berlaku umum.</p>
+</details>
+<details>
+<summary><h3>B. Melupakan pembalikan kuantor saat mendorong tanda negasi ke dalam</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memusatkan perhatian pada aturan negasi kuantor bersarang dan urutan penerapannya. Pembaca akan menelusuri negasi dari pernyataan utuh sampai ke predikat, sambil memastikan bahwa setiap kuantor berubah dan predikat di dalam lingkupnya juga dinegasikan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menulis bentuk negasi yang ekuivalen untuk sekurang-kurangnya dua pola kuantor bersarang dan menjelaskan perubahan setiap kuantor.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor universal memenuhi $\neg\forall x\,P(x)\equiv\exists x\,\neg P(x)$.</li><li>Negasi kuantor eksistensial memenuhi $\neg\exists x\,P(x)\equiv\forall x\,\neg P(x)$.</li><li>Pada kuantor bersarang, aturan diterapkan berturut-turut dari kuantor terluar ke dalam; tanda negasi tidak boleh berhenti sebelum mencapai predikat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi suatu pernyataan harus bernilai benar tepat ketika pernyataan asal bernilai salah. Karena itu, negasi “untuk semua” menyatakan “ada setidaknya satu yang tidak”, sedangkan negasi “ada” menyatakan “untuk semua, tidak” (Rosen, 2019; Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menegasikan $\forall x\exists y\,P(x,y)$, balik setiap kuantor dan negasikan predikat: $\neg\forall x\exists y\,P(x,y)\equiv\exists x\forall y\,\neg P(x,y)$. Prosedurnya ialah menulis negasi di depan, mengubah kuantor satu per satu, lalu memindahkan negasi terakhir ke predikat tanpa mengubah variabel atau domain.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: negasi “setiap bilangan bulat memiliki bilangan bulat yang lebih besar darinya” adalah “ada bilangan bulat yang tidak memiliki bilangan bulat lebih besar darinya”, yakni $\exists x\forall y\,(y\le x)$. Latihan terukur: tuliskan negasi dari $\exists x\forall y\,R(x,y)$ tanpa tanda negasi di depan kuantor, dan nyatakan hasilnya dalam bahasa sehari-hari.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penyederhanaan bentuk normal logika atau penggunaan negasi dalam pembuktian dengan kontradiksi; materi tersebut dapat dipelajari melalui Rosen (2019).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman lingkup kuantor; hasil negasi dapat dipakai bersama pemeriksaan domain pada Subbab C dan aturan kuantifikasi dalam Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah membalik hanya kuantor terluar, atau membalik kuantor tanpa menegasikan predikat yang berada di dalamnya.</p>
+</details>
+<details>
+<summary><h3>C. Mengabaikan domain pembicaraan sehingga nilai kebenaran bergeser</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menunjukkan bahwa kuantor selalu ditafsirkan relatif terhadap domain pembicaraan. Pembaca diarahkan mencatat domain secara eksplisit, sebab predikat yang sama dapat menghasilkan nilai kebenaran berbeda ketika himpunan nilai yang diperiksa berubah.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menentukan bagaimana perubahan domain memengaruhi nilai kebenaran satu pernyataan berkuantor dengan memberikan contoh yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Domain menentukan nilai apa yang dicakup oleh kata “semua” dan “ada”.</li><li>Pernyataan universal dapat berubah dari benar menjadi salah ketika domain diperluas; pernyataan eksistensial dapat berubah dari salah menjadi benar.</li><li>Domain variabel yang berbeda perlu ditulis atau dijelaskan agar pembaca tidak menyamakan ruang pencarian yang berlainan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain $D$ adalah himpunan objek yang dapat menggantikan variabel dalam kuantor. Dengan predikat tetap, $\forall x\in D\,P(x)$ memeriksa semua anggota $D$, sedangkan $\exists x\in D\,P(x)$ memerlukan setidaknya satu anggota yang memenuhi $P$ (Enderton, 2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum menilai pernyataan, nyatakan domain setiap variabel; setelah itu, periksa kasus untuk kuantor universal atau cari saksi untuk kuantor eksistensial. Sebagai contoh, $\exists x\,(x^2=2)$ salah pada domain bilangan bulat, tetapi benar pada domain bilangan real.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kalimat “ada bilangan yang kuadratnya sama dengan dua” bergantung pada domain—bilangan bulat tidak memuat saksi, sedangkan bilangan real memuat $\sqrt{2}$. Latihan terukur: tentukan nilai kebenaran $\forall x\,(x^2\ge 0)$ pada domain bilangan bulat dan bilangan kompleks, lalu jelaskan peran domain dalam jawaban.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengulas teori model atau interpretasi formal struktur; pembahasan dibatasi pada penetapan domain dasar saat membaca pernyataan (Huth &amp; Ryan, 2004).</p>
+<h4>Keterkaitan</h4><p>Pembaca perlu mengenali himpunan bilangan dan notasi keanggotaan; penetapan domain juga menjadi langkah awal dalam memeriksa setiap contoh dan latihan di Subbab A–E (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah menyimpulkan pernyataan benar atau salah tanpa menyebutkan domain yang menjadi batas pemeriksaan kuantor.</p>
+</details>
+<details>
+<summary><h3>D. Penggunaan ulang nama variabel yang sama dalam lingkup bertumpuk</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membahas variabel terikat yang namanya dipakai kembali di dalam lingkup kuantor lain. Fokusnya ialah mencegah pembacaan lingkup yang keliru melalui identifikasi variabel terikat dan penggantian nama yang aman tanpa mengubah makna pernyataan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat mengenali variabel terikat yang lingkupnya bertumpuk dan menulis ulang satu rumus dengan nama variabel terikat yang tidak bertabrakan.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel terikat berada dalam lingkup kuantor yang mengikatnya; pemakaian nama yang sama pada kuantor lebih dalam dapat menutupi atau mengaburkan pemakaian sebelumnya.</li><li>Penggantian nama variabel terikat diperbolehkan apabila dilakukan konsisten dan tidak menangkap variabel bebas.</li><li>Variabel bebas yang muncul di luar lingkup pengikatnya tidak boleh dianggap ikut terikat hanya karena namanya dipakai kembali di bagian lain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel terikat adalah variabel yang ditentukan oleh kuantor dalam lingkupnya, sedangkan variabel bebas tidak diikat oleh kuantor terkait. Penggantian nama terikat, misalnya $\forall x\,P(x)$ menjadi $\forall u\,P(u)$, mempertahankan makna selama penggantian tidak mengubah lingkup (Velleman, 2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa setiap kuantor dan tandai rentang lingkupnya; jika nama variabel terikat digunakan ulang, ganti salah satu nama beserta semua kemunculannya dalam lingkup yang sesuai. Misalnya, $\forall x\,(P(x)\to\exists x\,Q(x))$ dapat ditulis lebih jelas sebagai $\forall u\,(P(u)\to\exists v\,Q(v))$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada rumus tersebut, kuantor $\exists x$ di bagian dalam mengikat kemunculan $x$ dalam $Q(x)$, bukan variabel pada $P(x)$; penulisan ulang dengan $u$ dan $v$ memperjelas bahwa dua lingkup itu berbeda. Latihan terukur: tulis ulang $\exists y\,(R(y)\land\forall y\,S(y))$ dengan nama variabel terikat berbeda, lalu tunjukkan lingkup setiap kuantor.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas penamaan variabel dan lingkup, bukan algoritme konversi rumus ke bentuk preneks atau pembuktian kesetaraan rumus kompleks (Enderton, 2001).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah kemampuan membaca tanda kurung dan lingkup kuantor; keterampilan ini mendukung penulisan negasi yang benar pada Subbab B dan pembuktian formal dalam Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah mengganti satu kemunculan nama variabel saja, sehingga kemunculan lain dalam lingkup yang sama tidak lagi sesuai dengan kuantor pengikatnya.</p>
+</details>
+<details>
+<summary><h3>E. Daftar periksa koreksi cepat kesalahan sintaks dan semantik kuantor</h3></summary>
+<p><strong>Brief:</strong> Subbab ini merangkum pemeriksaan praktis untuk menemukan kesalahan sebelum suatu pernyataan kuantor bersarang digunakan dalam argumen. Daftar periksa memisahkan ketepatan bentuk simbolis dari ketepatan makna, sehingga koreksi tidak berhenti pada rumus yang tampak rapi.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat menerapkan sekurang-kurangnya lima pemeriksaan berurutan pada satu rumus kuantor bersarang dan mencatat hasil pemeriksaannya.</p>
+<h4>Poin bahasan</h4><ul><li>Pemeriksaan sintaksis: pastikan setiap kuantor memiliki variabel, lingkup yang jelas, serta tanda kurung yang sesuai.</li><li>Pemeriksaan semantis: nyatakan domain, arti predikat, dan ketergantungan saksi sebelum menyimpulkan nilai kebenaran.</li><li>Pemeriksaan transformasi: saat menukar urutan atau mendorong negasi, tuliskan alasan atau aturan ekuivalensi untuk setiap perubahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemeriksaan sintaksis memastikan rumus terbentuk dengan benar dan lingkup pengikatnya dapat ditentukan; pemeriksaan semantis memastikan rumus menyatakan hal yang dimaksud pada interpretasi tertentu. Keduanya diperlukan karena rumus yang terbentuk secara sah tetap dapat ditafsirkan keliru jika domain atau cakupan variabel diabaikan (Huth &amp; Ryan, 2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan berikut: (1) tandai domain; (2) tandai lingkup setiap kuantor; (3) bacakan rumus sesuai urutan kuantor; (4) uji klaim universal dengan mencari kemungkinan sangkalan dan klaim eksistensial dengan mencari saksi; (5) verifikasi setiap negasi atau penukaran memakai aturan ekuivalensi. Jika satu langkah tidak dapat dijelaskan, tahan kesimpulan dan perbaiki rumus atau tafsirnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk memeriksa $\neg\forall x\exists y\,P(x,y)$, pastikan domain $x$ dan $y$ diketahui, lingkup tanda negasi mencakup seluruh rumus, dan hasilnya $\exists x\forall y\,\neg P(x,y)$. Latihan terukur: terapkan lima langkah daftar periksa pada $\forall x\exists y\,(x+y=0)$ dengan domain bilangan bulat, lalu tulis satu kalimat yang menjelaskan nilai kebenarannya.</p>
+<h4>Batas Cakupan</h4><p>Daftar periksa ini tidak menggantikan pembuktian formal atau pemeriksaan seluruh kasus dalam sistem logika yang lebih kaya; gunakan metode pembuktian yang sesuai untuk klaim lanjutan (Velleman, 2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan pembedaan urutan kuantor, aturan negasi, dan penetapan domain dari Subbab A–D sebagai bekal untuk membaca serta menyusun pembuktian predikat (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah menganggap rumus yang tanda kurungnya benar otomatis memiliki makna yang tepat, tanpa memeriksa domain, lingkup, dan tuntutan saksi.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan negasi berkuantor</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan pelatihan intensif menegasi pernyataan berkuantor satu lapis, dua lapis, tiga lapis, serta gabungan dengan implikasi, konjungsi, disjungsi, dan biimplikasi hingga tidak ada tanda $\neg$ tersisa di luar predikat atomik.</p>
-  <details>
-  <summary><h3>A. Latihan negasi dua kuantor dasar ($\forall\forall, \forall\exists, \exists\forall, \exists\exists$)</h3></summary>
-  <p><strong>Catatan:</strong> Melatih refleks cepat membalik seluruh pasangan kuantor dan menegasikan predikat sederhana.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis negasi keempat kombinasi dasar secara akurat dan menentukan nilai kebenarannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x\,\forall y\,(x^2 + y^2 \ge 0)) \equiv \exists x\,\exists y\,(x^2 + y^2 < 0)$.</li>
-    <li>$\neg(\exists x\,\forall y\,(x \cdot y = y)) \equiv \forall x\,\exists y\,(x \cdot y \neq y)$.</li>
-    <li>Memverifikasi bahwa nilai kebenaran negasi selalu berlawanan dari pernyataan asal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap pernyataan tertutup $S$, nilai kebenaran $\neg S$ wajib tepat kebalikan dari $S$ (B $\leftrightarrow$ S) pada domain yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah selesai menegasi, lakukan cek silang: bila $S$ diketahui B, pastikan hasil negasi Anda bernilai S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $S: \forall x \in \mathbb{Z}\,\exists y \in \mathbb{Z}\,(x - y = 3)$ (B, pilih $y = x - 3$). Hasil: $\exists x \in \mathbb{Z}\,\forall y \in \mathbb{Z}\,(x - y \neq 3)$ (S). Latihan: Negasikan $\exists x \in \mathbb{R}\,\exists y \in \mathbb{R}\,(x^2 + y^2 = -4)$ dan tentukan nilai kebenaran asal maupun negasinya!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memakai aturan derivasi formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melatih penerapan langsung Bab 7.A. (Sumber: Rosen 2019, Ch. 1.5, Exercise 32–33).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek ulang konsistensi nilai B/S antara kalimat asli dan negasinya.</p>
-  </details>
-  <details>
-  <summary><h3>B. Latihan negasi tiga kuantor ($\forall\exists\forall$, $\exists\forall\exists$, dll.)</h3></summary>
-  <p><strong>Catatan:</strong> Meningkatkan ketelitian menggeser $\neg$ melewati tiga lapis kuantor berurutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menegasikan pernyataan tiga variabel dengan tepat tanpa kehilangan urutan maupun syarat batas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x\,\exists y\,\forall z\, P(x, y, z)) \equiv \exists x\,\forall y\,\exists z\,\neg P(x, y, z)$.</li>
-    <li>$\neg(\exists x\,\exists y\,\forall z\, Q(x, y, z)) \equiv \forall x\,\forall y\,\exists z\,\neg Q(x, y, z)$.</li>
-    <li>Menjaga tanda kurung ruang lingkup agar jelas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah langkah pergeseran negasi sama dengan jumlah kuantor berturut; tiap pergeseran membalik satu kuantor dari kiri ke kanan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis satu baris untuk tiap kuantor yang dibalik hingga tanda $\neg$ tepat menyentuh predikat paling dalam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $\exists x\,\forall y\,\exists z\,(x + y = z)$ pada $\mathbb{Z}$. Baris 1: $\forall x\,\neg\forall y\,\exists z\,(x+y=z)$. Baris 2: $\forall x\,\exists y\,\neg\exists z\,(x+y=z)$. Baris 3: $\forall x\,\exists y\,\forall z\,(x+y \neq z)$. Asli B (ambil $x=0$ lalu $z=y$), negasi S. Latihan: Negasikan $\forall x\,\forall y\,\exists z\,(x + y + z = 0)$ pada $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada maksimal tiga lapis kuantor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat Bab 7.A dan Bab 13.E. (Sumber: Rice COMP 182).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghilangkan salah satu variabel saat menyalin ulang baris demi baris.</p>
-  </details>
-  <details>
-  <summary><h3>C. Latihan negasi kombinasi konjungsi dan disjungsi di luar kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Menangani rumus seperti $\neg(\forall x\, P(x) \land \exists y\, Q(y))$ atau $\neg(\exists x\, P(x) \lor \forall y\, Q(y))$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memadukan hukum De Morgan proposisional lebih dulu sebelum mendorong $\neg$ melewati tiap kuantor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(\forall x\, P(x) \land \exists y\, Q(y)) \equiv (\exists x\,\neg P(x)) \lor (\forall y\,\neg Q(y))$.</li>
-    <li>$\neg(\exists x\, P(x) \lor \forall y\, Q(y)) \equiv (\forall x\,\neg P(x)) \land (\exists y\,\neg Q(y))$.</li>
-    <li>Mengubah tanda $\land \leftrightarrow \lor$ tepat saat $\neg$ membelah ekspresi luar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika tanda $\neg$ berada di luar dua klaim berkuantor yang dihubungkan $\land$ atau $\lor$, terapkan hukum De Morgan proposisional dahulu sebelum menggeser $\neg$ masuk ke masing-masing kuantor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi operator utama (paling luar): belah dahulu $\land/\lor$, baru dorong $\neg$ ke dalam tiap suku kuantor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $(\exists x\,\exists y\,\neg P(x, y)) \land (\forall x\,\forall y\, Q(x, y))$. Langkah 1 (De Morgan): $(\neg\exists x\,\exists y\,\neg P(x, y)) \lor (\neg\forall x\,\forall y\, Q(x, y))$. Langkah 2 (balik kuantor): $(\forall x\,\forall y\, P(x, y)) \lor (\exists x\,\exists y\,\neg Q(x, y))$. Latihan: Sederhanakan $\neg(\forall x\,(x \ge 0) \lor \exists y\,(y^2 = 2))$ pada $\mathbb{Q}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas transformasi CNF/DNF.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Buku 03 dan Bab 7.C. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggeser $\neg$ ke dalam kedua kuantor tetapi lupa mengubah penghubung tengah $\land$ menjadi $\lor$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Latihan negasi campuran implikasi dan biimplikasi di dalam kuantor</h3></summary>
-  <p><strong>Catatan:</strong> Menguji bentuk $\forall x\,\forall y\,(P(x, y) \to Q(x, y))$ serta $\forall x\,\forall y\,(P(x, y) \leftrightarrow Q(x, y))$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendorong negasi ke dalam implikasi dan biimplikasi di bawah kuantor bersarang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$\neg(A \to B) \equiv A \land \neg B$.</li>
-    <li>$\neg(A \leftrightarrow B) \equiv (A \land \neg B) \lor (\neg A \land B)$ (tepat satu yang benar).</li>
-    <li>Menerapkan pada klaim ketaksamaan dan keterbagian.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biimplikasi $A \leftrightarrow B$ bernilai S tepat ketika $A$ dan $B$ memiliki nilai kebenaran berlawanan, yaitu $(A \land \neg B) \lor (\neg A \land B)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah $\neg(A \leftrightarrow B)$ menjadi disjungsi dua kasus pelanggaran, atau tulis singkat '$A$ tidak setara dengan $B$' sebelum diuraikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasikan $\forall x\,\forall y\,(x \cdot y = 0 \leftrightarrow (x = 0 \lor y = 0))$. Hasil: $\exists x\,\exists y\,(((xy = 0) \land x \neq 0 \land y \neq 0) \lor ((xy \neq 0) \land (x = 0 \lor y = 0)))$. Latihan: Negasikan $\forall x\,\forall y\,((x^2 = y^2) \to (x = y))$ dan berikan satu pasangan saksi penyangkal di $\mathbb{R}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada ketepatan manipulasi negasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 04 (biimplikasi & negasinya) dengan Bab 7.C. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menegasikan $A \leftrightarrow B$ menjadi $\neg A \leftrightarrow \neg B$ (padahal itu ekuivalen dengan $A \leftrightarrow B$!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Uji silang negasi: menerjemahkan hasil kembali ke kalimat Indonesia</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan negasi simbolik selaras secara makna dengan kalimat penyangkal sehari-hari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi negasi atas 5 kalimat dunia nyata dan menulis bantahan alaminya tanpa huruf $x, y$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Memeriksa apakah negasi menyangkal tepat bagian klaim yang dijanjikan kalimat asal.</li>
-    <li>Menghilangkan kata kaku 'tidak benar bahwa...'.</li>
-    <li>Menguji kecocokan dengan satu contoh situasi yang melanggar klaim asal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Negasi suatu kalimat alami dianggap tuntas dan benar apabila mustahil kedua kalimat (asal dan negasi) sama-sama benar atau sama-sama salah pada skenario nyata apa pun.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat satu skenario hipotetis yang meruntuhkan kalimat asal, lalu cek apakah skenario itu membuat kalimat negasi Anda bernilai B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Asal: 'Setiap dokter memeriksa setidaknya satu pasien setiap hari' ($\forall d\,\forall h\,\exists p\, M(d, p, h)$). Negasi: $\exists d\,\exists h\,\forall p\,\neg M(d, p, h)$ $\to$ 'Ada seorang dokter yang pada suatu hari tidak memeriksa satu pun pasien.' Skenario uji: Dokter A cuti pada hari Senin $\to$ asal S, negasi B (cocok!). Latihan: Lakukan uji silang serupa pada negasi 'Ada satu obat yang cocok untuk semua pasien'!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada latihan mandiri pembaca.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menyiapkan transisi ke Bab 16. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis negasi yang secara logis tidak saling meniadakan dengan kalimat asal (misal mengganti 'semua' dengan 'tidak ada').</p>
-  </details>
+<summary><h2>Bab 15: Latihan terstruktur negasi kalimat berkuantor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembentukan dan pemeriksaan negasi kalimat berkuantor, mulai dari satu kuantor hingga tiga kuantor. Fokusnya ialah menjaga cakupan kuantor, menegasikan predikat dengan tepat, dan membedakan kalimat asal dari negasinya. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Latihan negasi satu kuantor dengan predikat majemuk</h3></summary>
+<p><strong>Brief:</strong> Bagian ini menyajikan latihan untuk menegasikan kalimat yang memiliki satu kuantor dan predikat berupa gabungan beberapa syarat. Peserta berlatih mengubah kuantor sekaligus menurunkan negasi ke bagian dalam menggunakan hukum De Morgan, bukan sekadar menambahkan simbol negasi di depan seluruh kalimat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menulis negasi yang ekuivalen untuk sekurang-kurangnya empat dari lima kalimat satu kuantor dengan predikat majemuk.</p>
+<h4>Poin bahasan</h4><ul><li>Penentuan semesta pembicaraan dan variabel terikat.</li><li>Aturan $\neg(\forall x\,P(x))\equiv\exists x\,\neg P(x)$ dan $\neg(\exists x\,P(x))\equiv\forall x\,\neg P(x)$.</li><li>Negasi konjungsi dan disjungsi: $\neg(P\land Q)\equiv\neg P\lor\neg Q$ serta $\neg(P\lor Q)\equiv\neg P\land\neg Q$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Predikat majemuk ialah predikat yang dibentuk dari beberapa pernyataan, misalnya $P(x)\land Q(x)$. Semesta pembicaraan harus ditetapkan agar makna kuantor $\forall$ (untuk setiap) dan $\exists$ (ada) tidak berubah selama penalaran; aturan ini sejalan dengan pembahasan kuantor oleh Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis kuantor yang berlawanan, lalu negasikan predikat di dalam cakupannya dan sederhanakan dengan hukum De Morgan. Contohnya, $\neg\forall x(P(x)\land Q(x))\equiv\exists x(\neg P(x)\lor\neg Q(x))$; negasi tidak boleh hanya ditempatkan di depan tanpa mengubah struktur dalam.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada semesta bilangan bulat, “setiap bilangan genap habis dibagi 2 dan tidak negatif” dapat ditulis $\forall n(E(n)\to(D(n)\land N(n)))$; negasinya ialah $\exists n(E(n)\land(\neg D(n)\lor\neg N(n)))$. Latihan: tulis negasi $\exists x(A(x)\lor B(x))$, lalu nyatakan hasilnya dalam kata-kata; kriteria: kuantor, dua negasi, dan penghubung hasil harus tepat.</p>
+<h4>Batas Cakupan</h4><p>Latihan dibatasi pada satu kuantor dan predikat dengan negasi, konjungsi, disjungsi, atau implikasi; pembahasan kuantor bersarang dilanjutkan pada Subbab B dan C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman hukum De Morgan dan implikasi, sedangkan hasilnya menjadi dasar latihan kuantor campuran; lihat Rosen (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah mengganti $\forall$ dengan $\exists$ tetapi membiarkan predikat majemuk tetap positif, sehingga kalimat yang ditulis bukan negasi kalimat asal.</p>
+</details>
+<details>
+<summary><h3>B. Latihan negasi dua kuantor campuran (∀∃ dan ∃∀)</h3></summary>
+<p><strong>Brief:</strong> Bagian ini melatih negasi kalimat dengan dua kuantor berurutan dan membandingkan pola $\forall x\exists y$ dengan $\exists x\forall y$. Urutan kuantor dipertahankan ketika negasi dibentuk, tetapi setiap kuantor berubah menjadi kuantor pasangannya; perbedaan urutan tersebut menentukan makna kalimat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menegasikan kalimat berpola $\forall x\exists y$ dan $\exists x\forall y$ dengan mempertahankan urutan variabel serta menafsirkan hasilnya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi kuantor terluar dan kuantor berikutnya secara berurutan.</li><li>Makna “untuk setiap objek terdapat pasangan” dibandingkan dengan “terdapat satu objek yang memenuhi syarat untuk semua pasangan”.</li><li>Peran semesta dan ketergantungan variabel dalam penafsiran kalimat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kalimat $\forall x\exists y\,R(x,y)$ menyatakan bahwa untuk setiap $x$ ada $y$ yang memenuhi relasi, sedangkan $\exists x\forall y\,R(x,y)$ menuntut satu saksi $x$ yang berlaku untuk semua $y$. Negasi bertingkat diperoleh dengan menerapkan aturan kuantor dari luar ke dalam, sebagaimana dibahas Enderton (2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg\forall x\exists y\,R(x,y)\equiv\exists x\forall y\,\neg R(x,y)$ dan $\neg\exists x\forall y\,R(x,y)\equiv\forall x\exists y\,\neg R(x,y)$. Tandai cakupan setiap kuantor, tukar kuantornya satu per satu, lalu negasikan predikat paling dalam tanpa menukar urutan variabel.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “setiap mahasiswa memiliki mata kuliah yang disukai” berbentuk $\forall x\exists y\,S(x,y)$; negasinya menyatakan “ada mahasiswa yang tidak menyukai mata kuliah apa pun”, yaitu $\exists x\forall y\,\neg S(x,y)$. Latihan: negasikan $\exists a\forall b\,L(a,b)$ dan jelaskan siapa yang harus memenuhi kondisi pada hasil negasi; penilaian memeriksa bentuk simbolik dan tafsirannya.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas dua kuantor dengan predikat biner dan tidak mengubah semesta atau urutan variabel; kuantor tiga tingkat dibahas pada Subbab C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah aturan negasi satu kuantor pada Subbab A, dan lanjutannya ialah penanganan predikat majemuk bersarang; rujuk Rosen (2019) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah mengira $\forall x\exists y\,R(x,y)$ sama maknanya dengan $\exists y\forall x\,R(x,y)$, padahal saksi $y$ pada bentuk pertama dapat bergantung pada $x$.</p>
+</details>
+<details>
+<summary><h3>C. Latihan negasi tiga kuantor dengan implikasi dan konjungsi</h3></summary>
+<p><strong>Brief:</strong> Bagian ini memperluas prosedur ke tiga kuantor dengan predikat yang memuat implikasi dan konjungsi. Latihan menuntut pembaca melacak cakupan kuantor dan tanda kurung agar negasi kuantor tidak tertukar dengan negasi terhadap keseluruhan syarat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menegasikan kalimat tiga kuantor yang memuat implikasi dan konjungsi, kemudian menghasilkan bentuk ekuivalen tanpa implikasi pada predikat terdalam.</p>
+<h4>Poin bahasan</h4><ul><li>Perubahan berurutan $\forall\leftrightarrow\exists$ pada setiap tingkat.</li><li>Kesetaraan $\neg(P\to Q)\equiv P\land\neg Q$.</li><li>Penurunan negasi melewati konjungsi dengan hukum De Morgan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam bentuk $\forall x\exists y\forall z\,F(x,y,z)$, setiap kuantor mengikat variabel sesuai cakupannya; tanda kurung membantu memperlihatkan struktur tersebut. Implikasi $P\to Q$ hanya salah ketika $P$ benar dan $Q$ salah, sehingga negasinya menjadi $P\land\neg Q$; Velleman (2019) membahas pentingnya mengurai bentuk logis sebelum menyusun pembuktian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menegasikan $\forall x\exists y\forall z\,[(P(x,y)\land Q(y))\to R(x,z)]$, tukar kuantor berurutan menjadi $\exists x\forall y\exists z$, lalu negasikan predikat: $\neg[(P\land Q)\to R]\equiv(P\land Q)\land\neg R$. Hasil lengkapnya ialah $\exists x\forall y\exists z\,[(P(x,y)\land Q(y))\land\neg R(x,z)]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tersebut dapat dibaca sebagai negasi klaim bahwa setiap $x$ memiliki $y$ yang membuat implikasi berlaku untuk semua $z$: ada $x$ sehingga untuk setiap $y$ ada $z$ yang membuat anteseden benar dan konsekuen salah. Latihan: negasikan $\exists u\forall v\exists w\,[(A(u,v)\land B(v,w))\to C(u,w)]$; kriteria: tiga kuantor berubah, urutannya tetap, dan implikasi dihilangkan dengan benar.</p>
+<h4>Batas Cakupan</h4><p>Latihan dibatasi pada tiga kuantor dan predikat yang dibangun dari implikasi serta konjungsi; pembuktian validitas argumen dengan aturan inferensi tidak menjadi sasaran bagian ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah negasi kuantor campuran pada Subbab B, sedangkan pemeriksaan langkah dan penyederhanaan dibahas pada Subbab D; rujuk Enderton (2001) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah memakai $\neg(P\to Q)\equiv\neg P\to\neg Q$, karena kesetaraan yang benar adalah $P\land\neg Q$.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan langkah demi langkah dan penyederhanaan hasil</h3></summary>
+<p><strong>Brief:</strong> Bagian ini memberi pola kerja untuk menulis negasi secara teratur, memeriksa setiap transformasi, dan menyederhanakan hasil tanpa mengubah makna. Pembaca diminta mencatat aturan yang digunakan pada setiap langkah agar kesalahan cakupan dan kesalahan aljabar logika mudah ditemukan.</p>
+<h4>Tujuan</h4><p>Peserta dapat menunjukkan sekurang-kurangnya tiga langkah transformasi yang sah untuk menegasikan kalimat berkuantor dan menjelaskan kesetaraan setiap pasangan baris.</p>
+<h4>Poin bahasan</h4><ul><li>Menyalin kalimat asal dengan tanda kurung yang memperjelas cakupan.</li><li>Mengubah kuantor satu per satu dan menerapkan negasi pada predikat paling dalam.</li><li>Menggunakan hukum De Morgan serta kesetaraan implikasi untuk memperoleh bentuk yang lebih sederhana.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dua rumus disebut ekuivalen jika mempunyai nilai kebenaran yang sama pada setiap penafsiran yang relevan. Simbol $\equiv$ menyatakan ekuivalensi logis, sedangkan tanda $\neg$ menyatakan negasi; setiap penyederhanaan harus mempertahankan ekuivalensi ini, sebagaimana ditekankan Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan berurutan: beri tanda kurung, tukar kuantor dari luar ke dalam, pindahkan negasi hingga predikat, lalu sederhanakan operator logika. Sebagai contoh, $\neg\forall x\exists y(A(x)\to B(y))\equiv\exists x\forall y\,\neg(A(x)\to B(y))\equiv\exists x\forall y(A(x)\land\neg B(y))$; baris kedua memakai aturan negasi implikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: “setiap pelanggan memperoleh nomor antrean yang valid” dapat dimodelkan $\forall x\exists y(C(x)\to V(y))$ jika $C$ menyatakan pelanggan dan $V$ nomor valid; negasinya harus mengikuti model dan semesta yang telah ditetapkan, bukan intuisi bahasa saja. Latihan: tulis dua baris transformasi untuk $\neg\exists x\forall y(P(x)\land(Q(y)\to R(x,y)))$ dan cantumkan aturan di samping tiap baris; kriteria: setiap perubahan beralasan.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan berfokus pada kesetaraan logis untuk negasi, bukan pada pembuktian formal dalam sistem deduksi atau penerapan aturan inferensi.</p>
+<h4>Keterkaitan</h4><p>Bagian ini merangkum teknik Subbab A–C dan menyiapkan pemeriksaan mandiri pada Subbab E; pembaca dapat membandingkan notasi dengan Rosen (2019) serta Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering luput ialah menyederhanakan satu bagian dengan benar tetapi menghilangkan tanda kurung sehingga negasi tampak mencakup predikat yang berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi mandiri kesetaraan kalimat asal dan negasinya</h3></summary>
+<p><strong>Brief:</strong> Evaluasi ini menguji apakah peserta dapat membedakan kalimat asal, negasinya, dan bentuk yang hanya tampak serupa. Pemeriksaan dilakukan melalui transformasi simbolik dan pembacaan makna; hasil negasi yang tepat harus bertentangan dengan kalimat asal, bukan sekadar berbeda susunan katanya.</p>
+<h4>Tujuan</h4><p>Peserta dapat menyelesaikan minimal empat dari lima butir evaluasi dengan negasi yang ekuivalen dan memberi alasan singkat untuk satu transformasi.</p>
+<h4>Poin bahasan</h4><ul><li>Pemeriksaan perubahan setiap kuantor dan cakupannya.</li><li>Pencocokan bentuk simbolik dengan parafrasa bahasa Indonesia.</li><li>Pengujian kesalahan dengan contoh penafsiran atau nilai kebenaran sederhana.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi $\neg S$ benar tepat ketika kalimat asal $S$ salah; karena itu $S$ dan $\neg S$ tidak mungkin sama-sama benar dalam penafsiran yang sama. Kesetaraan bentuk hasil dapat diperiksa dengan aturan kuantor dan hukum ekuivalensi proposisional, sesuai pengantar logika predikat Rosen (2019).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap butir, tulis kalimat asal, bentuk negasi tanpa penyederhanaan, bentuk yang disederhanakan, lalu parafrasa. Verifikasi contoh: negasi dari $\forall x(P(x)\to Q(x))$ ialah $\exists x(P(x)\land\neg Q(x))$; seorang saksi harus memenuhi $P$ tetapi gagal memenuhi $Q$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan: kalimat “semua perangkat berfungsi atau sedang diperbaiki” berbentuk $\forall d(F(d)\lor R(d))$; negasinya $\exists d(\neg F(d)\land\neg R(d))$, yakni ada perangkat yang tidak berfungsi dan tidak sedang diperbaiki. Latihan evaluasi: negasikan $\forall x\exists y\,(M(x,y)\land N(y))$, lalu pilih pernyataan yang ekuivalen dari tiga opsi yang memvariasikan kuantor atau penghubung; skor penuh mensyaratkan bentuk simbolik dan tafsiran yang benar.</p>
+<h4>Batas Cakupan</h4><p>Evaluasi hanya memeriksa negasi dan ekuivalensi kalimat berkuantor, bukan kebenaran faktual predikat pada dunia nyata atau penyusunan pembuktian teorema.</p>
+<h4>Keterkaitan</h4><p>Evaluasi menggunakan seluruh prasyarat pada Subbab A–D dan dapat menjadi dasar untuk mempelajari validitas argumen berkuantor; rujukan pengayaan ialah Velleman (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan negasi “tidak semua” dengan “tidak ada”; yang pertama menyatakan ada pengecualian, sedangkan yang kedua menyatakan semua objek gagal memenuhi predikat.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Kuantor dan bukti singkat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menunjukkan cara menerjemahkan struktur kuantor bersarang menjadi kerangka bukti singkat (2–5 baris): bukti langsung universal, konstruksi saksi eksistensial, dan contoh penyangkal — tanpa mendahului aturan inferensi formal Buku 13 atau teknik bukti lengkap rumpun 03.</p>
-  <details>
-  <summary><h3>A. Kerangka bukti singkat untuk $\forall x\,\forall y\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Menulis pembuka standar 'Ambil sembarang $x, y \in D$' lalu menurunkan $P(x, y)$ secara aljabar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun bukti langsung ringkas untuk klaim universal ganda sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Baris 1: nyatakan variabel sembarang $x, y$ beserta domainnya.</li>
-    <li>Baris 2–3: gunakan definisi atau manipulasi aljabar sah.</li>
-    <li>Baris akhir: simpulkan $P(x, y)$ terpenuhi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kerangka bukti $\forall x \in D_x\,\forall y \in D_y\, P(x, y)$ bersifat umum: tidak boleh mengasumsikan nilai numerik khusus bagi $x$ atau $y$ selain keanggotaan domainnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis 'Misal $x, y \in D$ sembarang', jabarkan rumus kiri hingga identik atau memenuhi ketaksamaan kanan, lalu tutup kesimpulan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buktikan $\forall x \in \mathbb{Z}\,\forall y \in \mathbb{Z}\,((x \text{ genap} \land y \text{ genap}) \to (x + y \text{ genap}))$. Bukti: Ambil sembarang $x, y \in \mathbb{Z}$ genap; maka $x = 2k$ dan $y = 2m$ untuk suatu $k, m \in \mathbb{Z}$. Diperoleh $x + y = 2(k + m)$. Karena $k + m \in \mathbb{Z}$, $x + y$ genap. Latihan: Susun bukti 3 baris serupa untuk hasil kali dua bilangan genap!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Metode pembuktian lengkap (induksi, kontradiksi, kasus) berada di rumpun 03 (*Pembuktian Matematis*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3 dengan praktik pembuktian awal. (Sumber: Rosen 2019, Ch. 1.7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Diam-diam mengganti $x = 2, y = 4$ lalu mengira sudah membuktikan seluruh $\mathbb{Z}$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kerangka bukti singkat untuk $\forall x\,\exists y\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Menulis 'Ambil sembarang $x \in D$, lalu pilih $y = f(x)$' dan membuktikan dua syarat: $y \in D$ serta $P(x, y)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun bukti eksistensi bergantung yang lengkap dan tidak melompati verifikasi domain.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menetapkan $x$ terlebih dahulu sebelum menyebut $y$.</li>
-    <li>Menulis eksplisit rumus $y$ dalam $x$.</li>
-    <li>Memverifikasi keanggotaan $y \in D$ (misal bilangan bulat atau rasional) dan menghitung $P(x, y)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bukti konstruktif untuk $\forall x\,\exists y\, P(x, y)$ dinyatakan tuntas bila menunjukkan baik keanggotaan saksi $y = f(x)$ di domain maupun kebenaran $P(x, f(x))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Template 3 kalimat: (1) 'Ambil sembarang $x \in D_x$.' (2) 'Pilih $y = \dots$; jelas $y \in D_y$ karena ...' (3) 'Substitusikan ke $P(x, y)$ dan peroleh ... (B).'</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buktikan $\forall x \in \mathbb{Q}\,\exists y \in \mathbb{Q}\,(3y + x = 6)$. Bukti: Ambil sembarang $x \in \mathbb{Q}$. Pilih $y = (6 - x)/3$. Karena $x, 6 \in \mathbb{Q}$ dan $3 \neq 0$, maka $y \in \mathbb{Q}$. Substitusi: $3((6 - x)/3) + x = 6 - x + x = 6$ (B). Latihan: Buktikan $\forall n \in \mathbb{Z}\,\exists m \in \mathbb{Z}\,(n + m = 2n - 1)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bukti eksistensi non-konstruktif.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memformalkan strategi saksi dari Bab 5.A. (Sumber: Rosen 2019, Ch. 1.7; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih $y = (6 - x)/3$ tanpa memeriksa apakah $y$ berada di domain yang diminta (misal gagal jika domainnya $\mathbb{Z}$!).</p>
-  </details>
-  <details>
-  <summary><h3>C. Kerangka bukti singkat untuk $\exists x\,\forall y\, P(x, y)$</h3></summary>
-  <p><strong>Catatan:</strong> Menulis 'Pilih satu konstanta $x_0 = c \in D$, lalu untuk sembarang $y \in D$ ...'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan tata urutan deklarasi variabel antara bukti $\exists\forall$ dan bukti $\forall\exists$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Baris 1: tetapkan konstanta spesifik $x_0$ (tanpa menyebut $y$!).</li>
-    <li>Baris 2: 'Ambil sembarang $y \in D$.'</li>
-    <li>Baris 3: verifikasi $P(x_0, y)$ benar untuk seluruh $y$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Urutan kalimat dalam bukti harus mengikuti urutan kuantor dari kiri ke kanan: $x_0$ dideklarasikan dan ditetapkan nilainya sebelum $y$ diperkenalkan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jangan menulis 'Ambil sembarang $y$' di kalimat pertama ketika membuktikan $\exists x\,\forall y$ — itu justru urutan bukti $\forall y\,\exists x$!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buktikan $\exists x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(x + y^2 \ge y^2)$. Bukti: Pilih $x_0 = 0 \in \mathbb{R}$. Ambil sembarang $y \in \mathbb{R}$. Maka $0 + y^2 = y^2 \ge y^2$ (B). Jadi pernyataan bernilai B. Latihan: Susun bukti 3 baris untuk $\exists m \in \mathbb{N}\,\forall n \in \mathbb{N}\,(m \mid n)$ pada $\mathbb{N} = \{1, 2, 3, \dots\}$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada bukti konstruktif singkat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menegaskan ulang perbedaan Bab 5 dan Bab 6 dalam gaya tulis bukti. (Sumber: Rosen 2019, Ch. 1.7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'Pilih $x = y$' setelah memperkenalkan $y$, sehingga secara keliru membuktikan $\forall y\,\exists x$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Membantah klaim berkuantor melalui pembuktian negasinya</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan prinsip baku: untuk membuktikan $S$ salah, cukup buktikan $\neg S$ benar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memakai hasil negasi Bab 7 dan Bab 15 sebagai rencana kerja langsung untuk menyanggah suatu teorema salah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bantah $\forall\forall$ = buktikan $\exists\exists\neg$ (1 pasangan penyangkal).</li>
-    <li>Bantah $\forall\exists$ = buktikan $\exists\forall\neg$ (1 nilai $x_0$ yang gagal untuk semua $y$).</li>
-    <li>Bantah $\exists\forall$ = buktikan $\forall\exists\neg$ (tiap $x$ punya $y$ penggagalan).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap tugas 'Buktikan pernyataan $S$ bernilai salah' ekuivalen secara logis dengan tugas 'Buktikan pernyataan $\neg S$ bernilai benar'.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) tulis $\neg S$ dalam bentuk negasi terdorong penuh, (2) jalankan template bukti yang sesuai dengan kuantor paling kiri pada $\neg S$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bantah $S: \forall x \in \mathbb{R}\,\exists y \in \mathbb{R}\,(y^2 = x - 1)$. Tulis $\neg S: \exists x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(y^2 \neq x - 1)$. Pilih $x_0 = 0 \in \mathbb{R}$. Ambil sembarang $y \in \mathbb{R}$. Karena $y^2 \ge 0$ dan $0 - 1 = -1 < 0$, maka $y^2 \neq -1$ (B). Jadi $\neg S$ benar, maka $S$ salah. Latihan: Bantah $\exists x \in \mathbb{R}\,\forall y \in \mathbb{R}\,(x > y)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup bukti dengan kontradiksi lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung Bab 7, Bab 15, dan Bab 16.A–C. (Sumber: Rosen 2019, Ch. 1.7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencari penyangkal tanpa menuliskan negasinya lebih dulu sehingga syarat bantahan tidak lengkap.</p>
-  </details>
-  <details>
-  <summary><h3>E. Membaca dan memeriksa alur deklarasi variabel pada bukti singkat</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan audit mikro pada bukti 4–5 baris untuk mendeteksi cacat urutan variabel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi apakah sebuah bukti pendek sah atau mengandung lompatan kuantor tersembunyi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengecek apakah setiap variabel yang dipakai sudah dideklarasikan sebelumnya.</li>
-    <li>Mengecek apakah ada pembagian oleh nol yang tidak terjaga.</li>
-    <li>Mengecek apakah bukti benar-benar menggunakan domain yang diminta soal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu bukti dikatakan cacat urutan apabila sebuah saksi eksistensial bergantung pada variabel universal yang berada di sebelah kanannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai tiap kalimat dengan [Pilih $x$], [Sembarang $y$], lalu bandingkan urutan kemunculannya dengan urutan kuantor pada pernyataan target.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Audit klaim 'Buktikan $\exists x \in \mathbb{Z}\,\forall y \in \mathbb{Z}\,(x + y = 0)$' dengan 'bukti': 'Ambil sembarang $y \in \mathbb{Z}$, pilih $x = -y$, maka $(-y)+y=0$'. Cacat: urutan [Sembarang $y$], [Pilih $x$] hanya membuktikan $\forall y\,\exists x\,(x+y=0)$, bukan $\exists x\,\forall y\,(x+y=0)$! Latihan: Tunjukkan cacat pada bukti 'Buktikan $\forall x \in \mathbb{Z}\,\exists y \in \mathbb{Z}\,(2y = x)$' yang hanya memilih $x = 4, y = 2$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada validitas deklarasi kuantor, bukan aturan inferensi Buku 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan menuju pemahaman formal di Buku 13 (*Aturan Inferensi Berkuantor*). (Sumber: Rosen 2019, Ch. 1.6–1.7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Terpukau oleh aljabar yang benar ($-y + y = 0$) tanpa memeriksa siapa yang dipilih terlebih dahulu.</p>
-  </details>
+<summary><h2>Bab 16: Kuantor bersarang dalam pembuktian singkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penyusunan bukti dan penyangkal untuk pernyataan dengan dua kuantor, terutama pada domain bilangan bulat. Fokusnya adalah urutan kuantor, pemilihan saksi atau penyangkal, dan keabsahan alasan untuk semua anggota domain; pembahasan tidak mencakup teknik pembuktian lanjutan seperti induksi atau analisis real.</p>
+<p>Landasan tentang kuantor dan negasi dapat dilihat pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; rujukan penulis dan tahun untuk setiap subbab dicantumkan pada bagian terkait.</p>
+<details>
+<summary><h3>A. Teknik memilih saksi y = f(x) untuk membuktikan ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Untuk membuktikan $\forall x\in D\,\exists y\in E\,P(x,y)$, ambil sembarang $x$ dari domain $D$, lalu tentukan nilai $y$ yang boleh bergantung pada $x$. Salah satu cara teratur ialah merancang fungsi saksi $f:D\to E$ dan menunjukkan bahwa $P(x,f(x))$ benar untuk setiap $x\in D$. Fungsi saksi bukan syarat mutlak; ia merupakan cara ringkas untuk menyatakan pilihan saksi yang berlaku seragam. Misalnya, pada bilangan bulat, untuk setiap $x$ terdapat $y$ sehingga $y>x$, dengan pilihan $f(x)=x+1$. Argumen harus memastikan pilihan itu anggota domain $E$ dan memenuhi predikat, bukan sekadar menunjukkan bahwa pilihan tersebut bekerja untuk beberapa nilai.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan satu pernyataan $\forall x\in D\,\exists y\in E\,P(x,y)$ dengan menetapkan saksi yang dinyatakan sebagai fungsi dari $x$.</p>
+<h4>Poin bahasan</h4><ul><li>Mulai dengan mengambil $x$ sembarang, bukan memilih satu nilai khusus.</li><li>Rancang $f(x)$ berdasarkan syarat pada predikat dan periksa bahwa $f(x)\in E$.</li><li>Substitusikan $y=f(x)$, lalu buktikan $P(x,f(x))$ untuk setiap $x$ dalam domain.</li><li>Bedakan saksi yang bergantung pada $x$ dari satu nilai tetap yang harus memenuhi semua kasus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\forall x\in D\,\exists y\in E\,P(x,y)$ berarti bahwa untuk setiap $x$ terdapat setidaknya satu $y$ yang memenuhi $P(x,y)$. Fungsi saksi $f:D\to E$ membuktikannya jika $\forall x\in D\,P(x,f(x))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkahnya: ambil $x\in D$ secara sembarang, tetapkan $y=f(x)$, verifikasi $y\in E$, kemudian turunkan $P(x,f(x))$ dari definisi atau sifat yang diketahui. Akhiri dengan menyatakan bahwa karena $x$ sembarang, kuantor universal terbukti; pola pembuktian kuantor ini dibahas oleh Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: buktikan $\forall x\in\mathbb Z\,\exists y\in\mathbb Z\,(y>x)$ dengan mengambil $y=x+1$; karena $1>0$, diperoleh $x+1>x$, dan $x+1$ tetap bilangan bulat. Latihan: buktikan $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=2n+1)$ dengan menyebutkan saksi, memeriksa domainnya, dan menuliskan alasan dalam paling banyak empat baris.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas keberadaan saksi melalui konstruksi eksplisit, bukan pembuktian bahwa saksi tersebut unik atau penentuan semua fungsi saksi; lihat pembahasan fungsi dan relasi pada bab terkait.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah makna kuantor universal dan eksistensial, sedangkan keterampilan memilih saksi menjadi dasar untuk membandingkan urutan kuantor pada Subbab C (Rosen, 2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menggunakan satu nilai $y$ untuk semua $x$ tanpa membuktikan bahwa predikat tetap benar.</p>
+</details>
+<details>
+<summary><h3>B. Teknik mencari penyangkal x₀ untuk menggugurkan ∀x∃y P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Negasi dari $\forall x\in D\,\exists y\in E\,P(x,y)$ adalah $\exists x\in D\,\forall y\in E\,\neg P(x,y)$. Oleh sebab itu, untuk menggugurkan pernyataan tersebut, cukup temukan satu $x_0$ dalam domain yang membuat predikat gagal untuk setiap pilihan $y$ yang diizinkan. Nilai $x_0$ disebut penyangkal; menemukan satu kegagalan pada satu pasangan $(x_0,y)$ saja belum cukup, sebab kuantor eksistensial pada $y$ mengharuskan pemeriksaan terhadap semua kemungkinan $y$. Strategi yang efisien ialah menerjemahkan syarat $P(x_0,y)$, kemudian menunjukkan bahwa syarat itu mustahil dipenuhi oleh anggota domain $E$. Rosen (2019) dan Enderton (2001) menekankan pentingnya menukar kuantor dengan benar ketika menegasikan kalimat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menegasikan pernyataan berkuantor dan memberikan satu penyangkal yang disertai alasan berlaku untuk setiap pilihan saksi.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan negasi dengan mengubah $\forall$ menjadi $\exists$ dan $\exists$ menjadi $\forall$.</li><li>Pertahankan domain setiap variabel saat menegasikan kalimat.</li><li>Pilih $x_0$ yang membuat syarat $P(x_0,y)$ mustahil dipenuhi oleh semua $y\in E$.</li><li>Bedakan bukti penyangkal universal terhadap $y$ dari contoh kegagalan untuk satu nilai $y$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\exists x_0\in D\,\forall y\in E\,\neg P(x_0,y)$ menyatakan bahwa terdapat satu nilai $x_0$ yang menggagalkan predikat untuk setiap $y$ dalam domainnya. Nilai itu menyangkal klaim $\forall x\in D\,\exists y\in E\,P(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan kesetaraan $\neg(\forall x\in D\,\exists y\in E\,P(x,y))\equiv\exists x\in D\,\forall y\in E\,\neg P(x,y)$. Pilih $x_0$, pastikan $x_0\in D$, lalu buktikan $\neg P(x_0,y)$ dengan mengambil $y\in E$ sembarang dan menurunkan kontradiksi atau ketaksamaan yang mustahil; pola negasi ini dijelaskan oleh Enderton (2001).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: klaim $\forall x\in\mathbb Z\,\exists y\in\mathbb Z\,(x=2y+1)$ salah; ambil $x_0=0$. Untuk setiap $y\in\mathbb Z$, bilangan $2y+1$ ganjil sehingga tidak sama dengan $0$. Latihan: sangkal $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=2k)$ menggunakan satu bilangan bulat dan jelaskan mengapa semua nilai $k$ gagal.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya adalah penyangkal dalam domain yang dinyatakan, bukan pencarian algoritmis penyangkal untuk predikat umum; metode pencarian otomatis memerlukan materi logika komputasi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai hukum negasi kuantor sebagai prasyarat dan menjadi pasangan pembuktian bagi Subbab A; rujukan logika predikatnya ialah Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyebut $x_0$ sebagai penyangkal setelah hanya memeriksa satu nilai $y$, padahal harus dibuktikan bahwa setiap $y$ gagal.</p>
+</details>
+<details>
+<summary><h3>C. Membuktikan ∃y∀x P(x,y) dengan konstruksi satu nilai tetap</h3></summary>
+<p><strong>Brief:</strong> Pernyataan $\exists y\in E\,\forall x\in D\,P(x,y)$ menuntut satu nilai $y$ yang sama untuk seluruh nilai $x$ dalam domain. Urutan penalarannya adalah memilih dan menyatakan $y_0$ terlebih dahulu, lalu membuktikan bahwa untuk setiap $x\in D$, predikat $P(x,y_0)$ benar. Berbeda dari $\forall x\exists y\,P(x,y)$, saksi di sini tidak boleh berubah mengikuti $x$. Contoh sederhana ialah $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(y\geq 0)$: saksi $y_0=0$ memenuhi ketaksamaan tersebut tanpa bergantung pada $x$. Penjelasan harus tetap memeriksa seluruh domain $x$, meskipun $y_0$ sudah ditemukan. Velleman (2019) membahas disiplin dalam menyatakan objek yang dipilih sebelum memulai pembuktian universal.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuktikan pernyataan $\exists y\in E\,\forall x\in D\,P(x,y)$ dengan satu saksi tetap dan alasan universal yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan kandidat $y_0$ dari syarat yang harus dipenuhi untuk semua $x$.</li><li>Periksa bahwa $y_0$ berada dalam domain $E$.</li><li>Ambil $x\in D$ secara sembarang dan buktikan $P(x,y_0)$ tanpa mengubah saksi.</li><li>Nyatakan secara eksplisit bahwa pilihan $y_0$ tidak bergantung pada $x$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kalimat $\exists y\in E\,\forall x\in D\,P(x,y)$ benar jika terdapat satu $y_0\in E$ sehingga $P(x,y_0)$ berlaku untuk setiap $x\in D$. Saksi tetap tersebut dipilih sebelum kuantor universal atas $x$ dibuktikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis “ambil $y_0=\dots$”; verifikasi $y_0\in E$, kemudian ambil $x\in D$ sembarang dan buktikan $P(x,y_0)$. Tutup dengan menyimpulkan $\forall x\in D\,P(x,y_0)$ dan karena itu $\exists y\in E\,\forall x\in D\,P(x,y)$; urutan pembuktian ini sejalan dengan Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk membuktikan $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(y\geq 0)$, pilih $y_0=0$; untuk setiap bilangan bulat $x$, berlaku $0\geq0$. Latihan: buktikan $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(c^2\geq n)$ atau nyatakan bahwa klaim itu salah; berikan bukti atau penyangkal yang tepat, bukan hanya daftar nilai.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menguji keberadaan satu saksi seragam, bukan mencari saksi optimal atau membahas batas atas pada struktur bilangan selain yang disebutkan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembuktian eksistensial dan universal secara terpisah; perbedaan ketergantungan saksi menghubungkannya dengan Subbab A (Enderton, 2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan utamanya ialah memilih $y$ baru setelah mengetahui $x$, sehingga yang dibuktikan justru bentuk $\forall x\exists y\,P(x,y)$.</p>
+</details>
+<details>
+<summary><h3>D. Menggugurkan ∃y∀x P(x,y) dengan membuktikan ∀y∃x ¬P(x,y)</h3></summary>
+<p><strong>Brief:</strong> Negasi dari $\exists y\in E\,\forall x\in D\,P(x,y)$ ialah $\forall y\in E\,\exists x\in D\,\neg P(x,y)$. Artinya, untuk menggugurkan klaim tentang satu saksi tetap, harus ditunjukkan bahwa setiap kandidat $y$ dapat dikalahkan oleh setidaknya satu pilihan $x$. Nilai $x$ yang menggagalkan predikat boleh bergantung pada $y$; bentuk ketergantungan ini berbeda dari penyangkal pada Subbab B. Agar bukti tidak hanya mengandalkan intuisi, ambil $y$ sembarang dan konstruksikan $x=x(y)$, kemudian tunjukkan bahwa $P(x,y)$ salah. Sebagai contoh, klaim $\exists y\in\mathbb Z\,\forall x\in\mathbb Z\,(x\leq y)$ salah: untuk setiap $y$, pilih $x=y+1$ sehingga $x\leq y$ gagal. Rosen (2019) dan Huth &amp; Ryan (2004) menguraikan negasi kuantor dan peran urutan kuantor dalam logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menggugurkan klaim eksistensi saksi tetap dengan membuktikan bahwa setiap kandidat $y$ memiliki suatu penyangkal $x$.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan negasi lengkap dengan urutan $\forall y\exists x$.</li><li>Mulai dari $y\in E$ yang sembarang, bukan dari satu kandidat khusus.</li><li>Konstruksikan $x$ yang mungkin bergantung pada $y$ dan pastikan $x\in D$.</li><li>Tunjukkan secara langsung bahwa $\neg P(x,y)$ benar untuk pilihan tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan $\forall y\in E\,\exists x\in D\,\neg P(x,y)$ menyatakan bahwa tidak ada satu pun kandidat $y$ yang berhasil memenuhi $P(x,y)$ untuk seluruh $x$. Penyangkal $x$ boleh ditulis sebagai fungsi $x=g(y)$ selama nilai itu berada dalam domain $D$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $\neg(\exists y\in E\,\forall x\in D\,P(x,y))\equiv\forall y\in E\,\exists x\in D\,\neg P(x,y)$. Ambil $y\in E$ sembarang, tetapkan $x=g(y)$, verifikasi $x\in D$, lalu buktikan $\neg P(g(y),y)$; Enderton (2001) menjadi rujukan untuk cakupan logis negasi ini.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk setiap $y\in\mathbb Z$, pilih $x=y+1$; maka $x\in\mathbb Z$ dan $x>y$, sehingga $\neg(x\leq y)$. Dengan demikian tidak ada bilangan bulat $y$ yang menjadi batas atas bagi semua bilangan bulat. Latihan: gugurkan $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$ dengan membangun nilai $n$ dari kandidat $c$ dan menuliskan seluruh kuantornya.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada predikat dan domain yang dapat diperiksa secara langsung, tanpa membahas metode formal untuk semua teori atau struktur matematika.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merupakan pasangan negasi bagi Subbab C dan menerapkan aturan negasi kuantor yang menjadi pokok logika predikat (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memilih satu nilai $x$ yang sama untuk semua $y$ tanpa alasan, padahal negasi hanya menuntut suatu $x$ untuk setiap $y$.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menyusun skema bukti dan penyangkal bilangan bulat</h3></summary>
+<p><strong>Brief:</strong> Latihan ini menyatukan empat pola dasar: membuktikan $\forall x\exists y$, menyangkalnya, membuktikan $\exists y\forall x$, dan menyangkalnya. Bilangan bulat dipilih agar pemeriksaan domain dan sifat ganjil-genap dapat dinyatakan secara eksplisit. Sebelum menghitung, tuliskan bentuk kuantor dan negasinya; setelah itu tentukan siapa yang memilih nilai terlebih dahulu dan siapa yang boleh bergantung pada pilihan sebelumnya. Contoh pembuktian: $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=n+2)$, dengan saksi $m=n+2$. Contoh penyangkalan: $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$ digugurkan dengan memilih $n=c+1$ untuk setiap kandidat $c$. Pola pembuktian dengan saksi dan negasi kuantor dijelaskan dalam Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyusun empat skema bukti atau penyangkal pada bilangan bulat dengan kuantor, domain, dan ketergantungan variabel yang benar.</p>
+<h4>Poin bahasan</h4><ul><li>Kenali kuantor terluar sebagai petunjuk tentang langkah pertama.</li><li>Untuk bukti eksistensial, sebutkan saksi dan buktikan bahwa ia berada di domain yang ditentukan.</li><li>Untuk penyangkalan, tuliskan negasi sebelum memilih nilai penyangkal.</li><li>Gunakan definisi bilangan genap $n=2k$ dan ganjil $n=2k+1$ hanya dengan kuantor serta domain yang tepat.</li><li>Periksa bahwa semua langkah berlaku untuk bilangan bulat, bukan hanya bilangan positif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam latihan, $\mathbb Z$ menyatakan himpunan bilangan bulat dan $P(x,y)$ adalah predikat yang nilainya benar atau salah setelah variabel diisi. Skema bukti adalah urutan tindakan yang mengikuti kuantor, sedangkan penyangkal harus memenuhi domain dan pola kuantor negasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap soal, tulis (1) pernyataan beserta domain, (2) bentuk negasi, (3) pilihan saksi atau penyangkal, dan (4) verifikasi predikat dalam satu argumen umum. Misalnya, untuk $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m>n)$ gunakan $m=n+1$; untuk negasi klaim itu, diperlukan satu $n_0$ yang tidak memiliki bilangan bulat lebih besar, bukan sekadar satu pasangan gagal; Rosen (2019) membahas latihan kuantor sejenis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: buktikan $\forall n\in\mathbb Z\,\exists m\in\mathbb Z\,(m=n+2)$ dengan mengambil $n$ sembarang dan menetapkan $m=n+2$. Latihan terukur: (i) buktikan $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=k+1)$; (ii) sangkal $\forall n\in\mathbb Z\,\exists k\in\mathbb Z\,(n=2k)$; (iii) putuskan dan buktikan atau sangkal $\exists c\in\mathbb Z\,\forall n\in\mathbb Z\,(n\leq c)$. Untuk setiap butir, tulis negasi formal dan berikan alasan yang tidak lebih dari enam kalimat.</p>
+<h4>Batas Cakupan</h4><p>Latihan hanya menggunakan sifat dasar bilangan bulat dan tidak meminta pembuktian teorema keterbagian yang lebih lanjut; materi tersebut dapat dipelajari pada bab teori bilangan.</p>
+<h4>Keterkaitan</h4><p>Latihan ini mensyaratkan teknik Subbab A–D dan menyiapkan penyusunan bukti formal yang lebih panjang sebagaimana dibahas oleh Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyimpulkan suatu klaim universal salah hanya karena satu pilihan saksi gagal, tanpa memastikan bahwa semua saksi gagal pada penyangkal yang dipilih.</p>
+</details>
+<details>
+<summary><h3>F. Pemisahan tegas antara batas contoh numerik dan bukti umum</h3></summary>
+<p><strong>Brief:</strong> Memeriksa beberapa nilai dapat membantu menemukan pola, menyusun dugaan, atau mendeteksi kesalahan hitung, tetapi tidak dengan sendirinya membuktikan pernyataan untuk semua bilangan bulat. Untuk membuktikan kuantor universal, argumen harus dimulai dari anggota domain sembarang dan menggunakan alasan yang berlaku tanpa bergantung pada nilai tertentu. Sebaliknya, satu contoh yang memenuhi predikat dapat membuktikan klaim eksistensial, tetapi satu contoh yang gagal tidak menggugurkan klaim eksistensial; untuk itu diperlukan penyangkal yang menyingkirkan semua kandidat saksi sesuai bentuk negasinya. Sebagai pembeda, nilai $n=0,1,2$ yang memenuhi sebuah pola tidak membuktikan pola tersebut untuk semua $n$, sedangkan untuk menyangkal $\forall n\,P(n)$ cukup satu $n_0$ yang membuat $P(n_0)$ salah. Penalaran contoh, kontra-contoh, dan pembuktian umum dibahas dalam Velleman (2019) dan Huth &amp; Ryan (2004).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengklasifikasikan contoh numerik sebagai ilustrasi, bukti eksistensial, atau penyangkal universal, serta menjelaskan kapan generalisasi membutuhkan bukti umum.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan memeriksa kasus tertentu dari mengambil variabel sembarang dalam bukti.</li><li>Gunakan contoh untuk menguji dugaan, bukan untuk menyimpulkan kuantor universal.</li><li>Satu contoh yang memenuhi predikat cukup untuk klaim eksistensial apabila domainnya benar.</li><li>Satu kontra-contoh menggugurkan klaim universal, tetapi tidak selalu menggugurkan klaim eksistensial.</li><li>Tautkan jenis bukti yang diperlukan dengan bentuk kuantor dan negasinya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Contoh numerik adalah evaluasi predikat pada nilai tertentu, seperti $P(0)$ atau $P(1)$. Bukti umum bagi $\forall n\in\mathbb Z\,P(n)$ harus membuktikan $P(n)$ untuk $n$ sembarang, sedangkan kontra-contoh universal cukup berupa $n_0\in\mathbb Z$ dengan $\neg P(n_0)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu bentuk klaim: $\forall n\,P(n)$ memerlukan bukti umum dan dapat digugurkan oleh satu kontra-contoh; $\exists n\,P(n)$ dapat dibuktikan dengan satu saksi, tetapi negasinya memerlukan $\forall n\,\neg P(n)$. Catat fungsi setiap contoh sebelum menjadikannya alasan, sesuai pembedaan metode pembuktian yang dibahas Velleman (2019).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pemeriksaan $n=0,1,2$ tidak membuktikan $\forall n\in\mathbb Z\,(n^2\geq0)$; bukti umumnya menyatakan bahwa kuadrat setiap bilangan bulat tidak negatif. Latihan: klasifikasikan pemeriksaan $n=1$ untuk klaim $\exists n\in\mathbb Z\,(n^2=1)$, lalu jelaskan apakah nilai yang sama dapat membuktikan $\forall n\in\mathbb Z\,(n^2=1)$; jawab dengan membedakan fungsi contoh dan kebutuhan bukti umum.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada peran logis contoh dan kontra-contoh, bukan teknik pembuktian umum seperti induksi matematika atau analisis batas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman kuantor dan negasi pada Subbab A–E, sedangkan sikap membedakan ilustrasi dari justifikasi menjadi bekal membaca bukti formal (Huth &amp; Ryan, 2004).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan khasnya ialah menganggap banyak contoh numerik sebagai bukti universal tanpa menunjukkan alasan yang mencakup seluruh domain.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Soal cerita kuantor bersarang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan kuantor bersarang dan negasinya ke dalam soal cerita praktis: klub sekolah, jaringan komputer/surel, peminjaman buku perpustakaan, survei pelanggan, dan perancangan teka-teki logika.</p>
-  <details>
-  <summary><h3>A. Pemodelan jaringan sosial dan komunikasi (surel/pesan)</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan aturan pengiriman pesan antar-pengguna menggunakan predikat biner $K(x, y)$ dan syarat $x \neq y$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan dan menguji 4 kalimat aturan komunikasi pada kelompok kecil 3–4 orang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>'Setiap orang mengirim pesan ke minimal satu orang lain': $\forall x\,\exists y\,(x \neq y \land K(x, y))$.</li>
-    <li>'Ada satu orang yang menerima pesan dari semua orang lain': $\exists y\,\forall x\,(x \neq y \to K(x, y))$.</li>
-    <li>Mengevaluasi keempat kalimat pada satu daftar catatan pesan konkret.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam graf komunikasi berarah, $K(x, y)$ tidak otomatis simetris ($K(x, y)$ tidak menjamin $K(y, x)$) dan umumnya tidak refleksif ($x \neq y$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel/daftar pasangan pengirim $\to$ penerima, lalu periksa klaim satu per satu dari kuantor paling luar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Grup {A, B, C} dengan pesan: A$\to$B, B$\to$C, C$\to$B. Uji $\exists y\,\forall x\,(x \neq y \to K(x, y))$: coba $y = B$. Untuk $x = A$, A$\to$B (B); untuk $x = C$, C$\to$B (B). Maka bernilai B (Budi menerima dari semua anggota lain!). Latihan: Pada data yang sama, apakah 'Ada satu orang yang mengirim pesan ke semua anggota lain' bernilai B?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teori graf tingkat lanjut (derajat simpul/konektivitas).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 8.B dan Bab 12 pada skenario nyata. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengecualikan $x = y$ sehingga menuntut setiap orang mengirim pesan ke dirinya sendiri.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pemodelan aturan perpustakaan (anggota dan buku)</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan dua domain berbeda ($A$: anggota, $B$: buku) untuk membaca aturan pinjaman dan mencari pelanggaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan aturan dua domain dan menegasikannya untuk merumuskan bukti pelanggaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Predikat $P(a, b)$: 'anggota $a$ pernah meminjam buku $b$'.</li>
-    <li>Aturan: 'Tidak ada anggota yang meminjam seluruh buku' $\equiv \neg\exists a\,\forall b\, P(a, b) \equiv \forall a\,\exists b\,\neg P(a, b)$.</li>
-    <li>Bukti pelanggaran: satu anggota $a_0$ yang meminjam semua buku.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada sistem dua domain $A$ dan $B$, urutan variabel pada predikat $P(a, b)$ harus dijaga konsisten (misal selalu anggota di kiri, buku di kanan).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat matriks baris = anggota ($A$) dan kolom = buku ($B$), lalu centang sel B untuk tiap pinjaman.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $A = \{\text{Ani}, \text{Budi}\}$, $B = \{\text{Fisika}, \text{Kimia}, \text{Sejarah}\}$. Ani meminjam Fisika & Kimia; Budi meminjam Sejarah. Cek 'Setiap buku pernah dipinjam minimal satu anggota' ($\forall b\,\exists a\, P(a, b)$): kolom Fisika (Ani), Kimia (Ani), Sejarah (Budi) $\to$ B! Cek 'Ada satu anggota yang meminjam semua buku' ($\exists a\,\forall b\, P(a, b)$): tak ada baris penuh $\to$ S. Latihan: Jika Budi juga meminjam Fisika, apakah $\forall a\,\exists b\, P(a, b)$ dan $\exists b\,\forall a\, P(a, b)$ sama-sama B?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas skema basis data SQL.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 3.D, Bab 4.D, Bab 5.D, dan Bab 6.D. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur baris dan kolom saat membaca $\forall b\,\exists a\, P(a, b)$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Survei preferensi dan aturan pemilihan menu</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan kalimat 'ada menu yang disukai semua peserta' vs. 'setiap peserta punya menu favorit'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menganalisis hasil survei kecil untuk menyimpulkan klaim mana yang benar dan mana yang terbantahkan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyusun matriks preferensi 3 peserta $\times$ 3 menu.</li>
-    <li>Menguji klaim $\forall p\,\exists m\, S(p, m)$ vs. $\exists m\,\forall p\, S(p, m)$.</li>
-    <li>Menulis negasi atas klaim yang gagal lengkap dengan saksi/alasan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam perencanaan acara bersama, $\exists m\,\forall p\, S(p, m)$ (satu menu cocok untuk semua) jauh lebih kuat daripada $\forall p\,\exists m\, S(p, m)$ (tiap orang punya setidaknya satu pilihan).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cari satu kolom penuh centang terlebih dahulu untuk menguji $\exists m\,\forall p$; jika gagal, cari apakah tiap baris punya minimal satu centang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Peserta {Rina, Tono, Wati}; menu {Soto, Bakso, Sate}. Rina suka Soto & Sate; Tono suka Bakso & Sate; Wati suka Soto & Bakso. Cek $\forall p\,\exists m\, S(p, m)$: B (tiap baris punya 2 centang). Cek $\exists m\,\forall p\, S(p, m)$: S (Soto kurang Tono, Bakso kurang Rina, Sate kurang Wati). Latihan: Tambah satu centang agar $\exists m\,\forall p\, S(p, m)$ menjadi B!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada logika biner suka/tidak suka, bukan skor peringkat numerik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 2.A–C pada keputusan sehari-hari. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira karena setiap peserta sudah memiliki minimal satu pilihan favorit, otomatis ada satu menu yang disukai semua peserta.</p>
-  </details>
-  <details>
-  <summary><h3>D. Soal cerita syarat tiga lapis (siswa, tugas, tenggat)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan tiga domain atau dua domain dengan syarat tambahan (nilai/status).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca syarat bertingkat dan memeriksa kapan seluruh kelas memenuhi aturan pengumpulan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyusun kalimat 'Untuk setiap siswa $s$ dan setiap tugas $t$, jika $t$ wajib maka $s$ mengumpulkan $t$ sebelum tenggat'.</li>
-    <li>Rumus: $\forall s\,\forall t\,(W(t) \to K(s, t))$.</li>
-    <li>Negasi (aturan dilanggar): $\exists s\,\exists t\,(W(t) \land \neg K(s, t))$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pelanggaran atas aturan universal 'semua siswa mengerjakan semua tugas wajib' cukup dibuktikan oleh satu pasangan $(s_0, t_0)$ di mana $t_0$ wajib dan $s_0$ tidak mengumpulkannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji semua baris $(s, t)$ hanya pada tugas yang bertanda wajib ($W(t)=\text{B}$); abaikan tugas bonus ($W(t)=\text{S}$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tugas 1 (wajib), Tugas 2 (bonus). Budi tidak mengumpulkan Tugas 2, tetapi semua siswa mengumpulkan Tugas 1. Apakah $\forall s\,\forall t\,(W(t) \to K(s, t))$ bernilai B? Ya, karena untuk $t = \text{Tugas 2}$, $W(t)$ bernilai S sehingga implikasi bernilai B! Latihan: Tentukan pasangan $(s_0, t_0)$ yang membuat aturan gagal jika Ani terlambat pada Tugas 1!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bobot nilai akademik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 9.C dan Bab 11.E. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap siswa yang melewatkan tugas bonus melanggar aturan tugas wajib.</p>
-  </details>
-  <details>
-  <summary><h3>E. Merancang soal cerita kuantor bersarang sendiri</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan minimal dua domain, satu pola $\forall\exists$, satu pola $\exists\forall$, dan satu negasi menjadi soal utuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat satu kasus aturan terukur lengkap dengan matriks kecil dan kunci jawabannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menetapkan 2 domain masing-masing 2–3 elemen (misal tim & kota, dokter & klinik).</li>
-    <li>Menyusun tepat 1 matriks kebenaran $3 \times 3$ yang memisahkan $\forall\exists$ (B) dari $\exists\forall$ (S).</li>
-    <li>Menulis 1 pertanyaan negasi beserta jawaban alami dan simboliknya.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita kuantor bersarang yang baik bersifat deterministik: setiap predikat dapat diuji secara tegas B atau S pada tiap sel matriks.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Definisikan domain $\to$ isi matriks $3 \times 3$ $\to$ tulis 3 klaim (satu B, satu S, satu negasi) $\to$ lampirkan kunci verifikasi per baris/kolom.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Domain dokter $D = \{\text{dr. A}, \text{dr. B}\}$, klinik $K = \{\text{K1}, \text{K2}\}$, $J(d, k)$: '$d$ bertugas di $k$'. Isi: A di K1, B di K2. Maka $\forall d\,\exists k\, J(d, k)$ = B (tiap baris punya B), $\exists k\,\forall d\, J(d, k)$ = S (tak ada kolom penuh B), dan negasi klaim kedua adalah $\forall k\,\exists d\,\neg J(d, k)$ (setiap klinik tidak dijaga oleh setidaknya satu dokter) = B. Latihan: Tambah satu entri pada jadwal agar $\exists k\,\forall d\, J(d, k)$ berubah menjadi B!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Latihan perancangan mandiri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan akhir sebelum kajian kasus jadwal kelas pada Bab 18. (Sumber: UH ICS 141, Section 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengisi matriks tanpa mengecek apakah kedua klaim $\forall\exists$ dan $\exists\forall$ benar-benar berbeda nilainya.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas penerjemahan narasi menjadi pernyataan berkuantor bersarang, pengujian klaim pada struktur terbatas, serta dampak perubahan domain. Pembahasan dibatasi pada logika predikat dasar dan tidak mencakup pembuktian formal tingkat lanjut; landasan notasi dan penalaran dirujuk pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Mengidentifikasi entitas, domain, dan relasi dari teks narasi</h3></summary>
+<p><strong>Brief:</strong> Narasi soal cerita memuat objek, kelompok objek, dan hubungan yang dapat diterjemahkan menjadi predikat. Sebelum menyusun kuantor, pembaca perlu menetapkan domain setiap variabel dan memastikan bahwa relasi yang dipakai sesuai dengan makna kalimat, bukan sekadar kemiripan kata. Proses ini menahan kekeliruan umum, seperti menganggap “membantu” selalu berarti hubungan timbal balik atau mencampurkan orang dengan organisasi dalam satu domain tanpa aturan yang jelas. Langkah penguraian makna ini sejalan dengan pengenalan bahasa formal dan interpretasi predikat dalam Rosen (2019) serta Enderton (2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi sedikitnya dua jenis entitas, menentukan domain variabelnya, dan menuliskan satu relasi yang tepat dari sebuah narasi pendek.</p>
+<h4>Poin bahasan</h4><ul><li>Tandai kata benda yang merujuk pada entitas, misalnya siswa, guru, buku, atau kelompok.</li><li>Tentukan apakah variabel mengambil nilai dari satu domain umum atau dari domain berbeda, seperti $x \in S$ untuk siswa dan $y \in G$ untuk guru.</li><li>Ubah hubungan naratif menjadi predikat dengan urutan argumen yang tetap, misalnya $M(x,y)$ berarti “siswa $x$ dibimbing oleh guru $y$”.</li><li>Bedakan informasi yang dinyatakan eksplisit dari asumsi tambahan; jangan menyimpulkan bahwa setiap entitas memiliki pasangan hanya karena cerita menyebut beberapa pasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Domain adalah himpunan objek yang boleh menjadi nilai suatu variabel. Predikat $M(x,y)$ menyatakan relasi antara objek pada posisi pertama dan kedua; definisi urutan argumen harus dicatat agar $M(x,y)$ tidak tertukar dengan $M(y,x)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi entitas, beri simbol untuk setiap jenis entitas, lalu nyatakan arti predikat dalam satu kalimat lengkap. Contoh bentuknya ialah $x \in S$, $y \in G$, dan $M(x,y)$; domain yang berbeda dapat ditulis sebagai kuantor terbatas, seperti $\forall x \in S$ atau $\exists y \in G$.</p>
+<h4>Contoh &amp; latihan</h4><p>Narasi: “Setiap siswa yang meminjam buku mencatat nomor buku tersebut.” Tetapkan $S$ sebagai himpunan siswa, $B$ sebagai himpunan buku, $P(x)$ berarti “$x$ meminjam sekurang-kurangnya satu buku”, dan $C(x,b)$ berarti “$x$ mencatat nomor buku $b$”. Latihan: dari narasi “Ada siswa yang meminjam buku dari perpustakaan”, tulis domain untuk siswa dan buku serta definisikan relasi pinjam dengan dua argumen yang urutannya dijelaskan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menetapkan kosakata formal dari narasi dan belum menilai kebenaran pernyataan hasil penerjemahan; pembahasan kuantor bertingkat menjadi fokus Subbab B.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman himpunan dan predikat; hasil identifikasi domain digunakan untuk menyusun kuantor pada Subbab B, sesuai pengantar logika predikat Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menukar urutan argumen relasi tanpa mengubah definisi, sehingga “siswa membimbing guru” terbaca sebagai “guru membimbing siswa”.</p>
+</details>
+<details>
+<summary><h3>B. Menentukan urutan kuantor yang tepat sesuai maksud cerita</h3></summary>
+<p><strong>Brief:</strong> Urutan kuantor bersarang menyatakan siapa atau apa yang dipilih lebih dahulu dan apakah objek berikutnya boleh bergantung pada pilihan sebelumnya. Perbedaan urutan dapat mengubah klaim secara nyata, khususnya pada pasangan kuantor universal dan eksistensial. Karena itu, kalimat seperti “setiap siswa memiliki seorang pembimbing” tidak boleh diterjemahkan hanya dengan menyalin kata-kata tanpa memeriksa ketergantungan objek. Rosen (2019), Enderton (2001), dan Velleman (2019) membahas pentingnya cakupan kuantor dalam membaca serta menyusun pernyataan logika.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan dua klaim bersarang ke notasi kuantor dan menjelaskan apakah pilihan objek eksistensial bergantung pada objek universal.</p>
+<h4>Poin bahasan</h4><ul><li>“Setiap siswa memiliki seorang pembimbing” dapat berarti pembimbing dipilih untuk masing-masing siswa.</li><li>“Ada seorang pembimbing yang membimbing setiap siswa” menuntut satu pembimbing yang sama untuk seluruh siswa.</li><li>Dalam $\forall x\exists y$, pilihan $y$ dapat bergantung pada $x$; dalam $\exists y\forall x$, satu $y$ harus memenuhi syarat untuk semua $x$.</li><li>Jika semua predikat dan domain tetap, pertukaran dua kuantor sejenis, seperti $\forall x\forall y$, tidak mengubah makna; pertukaran $\forall$ dan $\exists$ pada umumnya mengubah makna.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk domain siswa $S$ dan pembimbing $G$, misalkan $B(x,y)$ berarti “$y$ membimbing $x$”. Maka “setiap siswa memiliki pembimbing” ditulis $\forall x \in S\,\exists y \in G\,B(x,y)$, sedangkan “ada pembimbing bagi setiap siswa” ditulis $\exists y \in G\,\forall x \in S\,B(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulailah dari frasa kuantifikasi paling luar, catat objek yang dikenai kata “setiap” atau “ada”, lalu susun syarat relasinya. Uji ketergantungan dengan bertanya: bolehkah objek yang diperkenalkan oleh “ada” berbeda untuk setiap objek yang dikenai “setiap”?</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan Ana dan Bima masing-masing memiliki pembimbing berbeda. Klaim $\forall x \in S\,\exists y \in G\,B(x,y)$ dapat benar, sedangkan $\exists y \in G\,\forall x \in S\,B(x,y)$ belum tentu benar. Latihan: tulis dua bentuk formal untuk “setiap kelompok mempunyai seorang ketua” dan “ada seorang ketua yang memimpin setiap kelompok”, lalu tandai bentuk yang menuntut ketua sama.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas dua kuantor bersarang dalam domain yang dinyatakan dan tidak mengulas kuantor bercabang atau kuantifikasi tingkat lebih tinggi; struktur kalimat majemuk dapat dipelajari lebih lanjut melalui Velleman (2019).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan domain dan predikat dari Subbab A, lalu menyiapkan pembacaan struktur terbatas pada Subbab C sebagaimana pengantar kuantor dalam Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap $\forall x\exists y\,R(x,y)$ setara dengan $\exists y\forall x\,R(x,y)$, padahal yang pertama mengizinkan pilihan $y$ berbeda untuk setiap $x$.</p>
+</details>
+<details>
+<summary><h3>C. Menilai kebenaran pernyataan pada tabel atau graf relasi terbatas</h3></summary>
+<p><strong>Brief:</strong> Jika domain berhingga dan relasi disajikan sebagai tabel pasangan atau graf berarah, kebenaran pernyataan kuantor dapat diuji dengan pemeriksaan sistematis. Kuantor universal mengharuskan seluruh objek yang relevan memenuhi syarat, sedangkan kuantor eksistensial memerlukan setidaknya satu objek yang memenuhi syarat. Pembacaan yang teratur mencegah kesimpulan hanya dari satu baris tabel atau satu sisi graf. Pengujian semantik pada struktur terbatas merupakan penerapan langsung gagasan interpretasi dalam Rosen (2019) dan Enderton (2001).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran satu pernyataan dengan dua kuantor pada tabel atau graf relasi berhingga serta menunjukkan pasangan yang menjadi dasar kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Daftar simpul atau baris domain secara lengkap sebelum memeriksa klaim.</li><li>Untuk $\forall x\exists y\,R(x,y)$, periksa setiap $x$ dan cari sedikitnya satu $y$ yang berelasi dengannya.</li><li>Untuk $\exists y\forall x\,R(x,y)$, cari satu kolom atau simpul $y$ yang memenuhi relasi terhadap semua $x$.</li><li>Gunakan tabel pasangan terurut sebagai representasi relasi; pasangan yang tidak tercantum dianggap tidak termasuk relasi jika tabel dinyatakan lengkap.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam graf relasi, simpul menyatakan anggota domain dan sisi berarah dari $x$ ke $y$ menyatakan $R(x,y)$. Pada domain berhingga $D$, $\forall x \in D\,P(x)$ benar jika setiap anggota memenuhi $P$, sedangkan $\exists x \in D\,P(x)$ benar jika sekurang-kurangnya satu anggota memenuhi $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengevaluasi $\forall x \in A\,\exists y \in B\,R(x,y)$, telusuri setiap baris $x$ dan tandai apakah terdapat pasangan $(x,y)$; satu baris tanpa pasangan menjadi penyangkal. Untuk $\exists y \in B\,\forall x \in A\,R(x,y)$, cari satu kolom $y$ yang berpasangan dengan semua anggota $A$; jika tidak ada, klaim salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil $A=\{a,b\}$, $B=\{u,v\}$, dan $R=\{(a,u),(b,v)\}$. Pernyataan $\forall x \in A\,\exists y \in B\,R(x,y)$ benar, tetapi $\exists y \in B\,\forall x \in A\,R(x,y)$ salah karena tidak ada satu anggota $B$ yang berelasi dengan $a$ dan $b sekaligus. Latihan: untuk $R'=\{(a,u),(b,u),(b,v)\}$, nilai kedua pernyataan tersebut dan sebutkan pasangan yang mendukung jawaban.</p>
+<h4>Batas Cakupan</h4><p>Penilaian dibatasi pada domain berhingga dan data relasi yang lengkap; persoalan data tidak lengkap atau relasi tak berhingga tidak disimpulkan dari tabel parsial.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan urutan kuantor dari Subbab B pada struktur eksplisit dan menjadi dasar untuk membangun penyangkal pada Subbab D, sesuai pembahasan interpretasi Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menemukan satu pasangan yang mendukung relasi lalu menyatakan klaim universal benar tanpa memeriksa seluruh anggota domain.</p>
+</details>
+<details>
+<summary><h3>D. Menulis negasi dan alasan penyangkal untuk klaim yang salah</h3></summary>
+<p><strong>Brief:</strong> Negasi pernyataan berkuantor diperoleh dengan mengganti kuantor universal menjadi eksistensial, atau sebaliknya, lalu menegasikan predikat di dalam cakupannya. Bentuk negasi ini membantu menemukan objek atau pasangan yang secara langsung menunjukkan klaim semula salah. Dalam soal cerita, penyangkal perlu dijelaskan memakai arti entitas dan relasi, bukan hanya dituliskan sebagai simbol. Aturan negasi kuantor dan penggunaannya dalam pembuktian dibahas dalam Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan negasi yang ekuivalen dari klaim dengan dua kuantor serta memberikan satu penyangkal yang sesuai dengan domain atau data relasinya.</p>
+<h4>Poin bahasan</h4><ul><li>Hukum negasi kuantor: $\neg\forall x\,P(x)$ ekuivalen dengan $\exists x\,\neg P(x)$, dan $\neg\exists x\,P(x)$ ekuivalen dengan $\forall x\,\neg P(x)$.</li><li>Negasikan kuantor secara berurutan, lalu negasikan predikat atau syarat relasi di bagian dalam.</li><li>Negasi $\forall x\exists y\,R(x,y)$ ialah $\exists x\forall y\,\neg R(x,y)$: ada satu $x$ yang tidak berelasi dengan siapa pun pada domain $y$.</li><li>Bedakan penyangkal untuk klaim universal dari bukti bahwa klaim eksistensial benar; satu contoh yang gagal cukup untuk menggugurkan klaim universal, tetapi tidak menggugurkan klaim eksistensial.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Negasi suatu pernyataan $P$ adalah pernyataan $\neg P$ yang benar tepat ketika $P$ salah. Untuk domain yang dinyatakan, $\neg(\forall x\exists y\,R(x,y))$ setara dengan $\exists x\forall y\,\neg R(x,y)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis kembali klaim dengan tanda kurung untuk memperjelas cakupan, tukar setiap kuantor dengan pasangannya sambil bergerak dari luar ke dalam, lalu negasikan kondisi atomik. Terjemahkan hasilnya ke bahasa cerita dan cocokkan dengan satu objek atau baris tabel yang menjadi saksi penyangkal.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim “setiap siswa mempunyai pembimbing” ditulis $\forall x \in S\,\exists y \in G\,B(x,y)$. Negasinya ialah $\exists x \in S\,\forall y \in G\,\neg B(x,y)$, yakni “ada siswa yang tidak dibimbing oleh seorang pun dalam $G$”; siswa tersebut menjadi penyangkal klaim awal. Latihan: negasikan $\exists y \in G\,\forall x \in S\,B(x,y)$ dan jelaskan bentuk penyangkalnya dalam satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas negasi kuantor dan penyangkal untuk domain yang jelas, bukan teknik pembuktian kontradiksi atau negasi rumus kompleks dengan operator lain secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai evaluasi struktur terbatas dari Subbab C dan menyiapkan analisis perubahan domain pada Subbab E; aturan negasi kuantor dirujuk pada Rosen (2019).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menukar kuantor tetapi membiarkan predikat tetap positif, misalnya menulis $\exists x\forall y\,R(x,y)$ sebagai negasi $\forall x\exists y\,R(x,y)$.</p>
+</details>
+<details>
+<summary><h3>E. Menguji sensitivitas jawaban ketika domain cerita diubah</h3></summary>
+<p><strong>Brief:</strong> Nilai kebenaran pernyataan berkuantor dapat berubah ketika domain diperluas atau dipersempit, meskipun rumus dan relasinya tampak sama. Pengujian sensitivitas menuntut penulis menyebutkan domain dengan tegas dan membedakan perubahan jumlah objek dari perubahan fakta relasi. Untuk kuantor universal, perluasan domain dapat menambahkan objek penyangkal; untuk kuantor eksistensial, perluasan domain dapat menambahkan saksi baru. Analisis ini bertumpu pada makna kuantor relatif terhadap struktur atau domain, sebagaimana dibahas Enderton (2001) dan Rosen (2019).</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membandingkan nilai kebenaran satu klaim pada dua domain yang berbeda dan menjelaskan perubahan itu dengan objek saksi atau penyangkal yang konkret.</p>
+<h4>Poin bahasan</h4><ul><li>Catat domain awal dan domain baru secara eksplisit, misalnya $S_1 \subseteq S_2$.</li><li>Jika klaim $\forall x \in S\,P(x)$ benar pada domain awal, anggota baru dapat membuatnya salah bila tidak memenuhi $P$.</li><li>Jika klaim $\exists x \in S\,P(x)$ benar pada domain awal, memperluas domain tidak menghapus saksi lama selama predikat dan interpretasinya tetap; mempersempit domain dapat menghapus saksi itu.</li><li>Untuk kuantor bersarang, periksa perubahan pada domain setiap variabel dan pertahankan arti relasi yang sama agar penyebab perubahan dapat diidentifikasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sensitivitas domain adalah perubahan nilai kebenaran suatu rumus akibat perubahan himpunan objek yang dikuantifikasi, dengan interpretasi predikat ditetapkan secara jelas. Notasi $\forall x \in D\,P(x)$ menegaskan bahwa klaim hanya menguji anggota domain $D$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis rumus, domain awal, dan domain baru; evaluasi rumus pada masing-masing domain; kemudian bandingkan hasilnya. Jika nilainya berbeda, tunjukkan objek baru atau objek yang dihapus dan jelaskan apakah objek itu menjadi penyangkal kuantor universal atau menghilangkan saksi kuantor eksistensial.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan klaim “setiap siswa mempunyai kartu anggota” benar untuk $S_1=\{\text{Ari, Bima}\}$. Jika domain diperluas menjadi $S_2=S_1\cup\{\text{Citra}\}$ dan Citra tidak mempunyai kartu, klaim universal menjadi salah; Citra adalah penyangkalnya. Latihan: gunakan relasi $B(x,y)$ pada Subbab C, lalu tambahkan satu anggota $c$ ke domain $A$ tanpa menambahkan pasangan yang melibatkan $c$; tentukan kembali nilai $\forall x \in A\,\exists y \in B\,R(x,y)$ dan jelaskan alasannya.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan mengasumsikan interpretasi predikat tetap dan perubahan domain dinyatakan eksplisit; dampak perubahan makna relasi atau model tidak dianalisis pada bab ini.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan penetapan domain pada Subbab A, pembacaan kuantor pada Subbab B, dan penyangkal pada Subbab D; gagasan domain sebagai bagian dari interpretasi dirujuk pada Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap klaim yang benar untuk domain kecil otomatis benar untuk domain yang diperluas, tanpa menguji objek baru terhadap syarat universal.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus jadwal kelas</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menyatukan seluruh konsep Buku 10—kuantor bersarang, perbedaan urutan $\forall\exists$ vs. $\exists\forall$, pembatas $\to$ dan $\land$, domain kosong, serta negasi untuk mencari bentrok—ke dalam satu kajian kasus nyata: audit aturan penjadwalan kelas, dosen, ruang, dan slot waktu.</p>
-  <details>
-  <summary><h3>A. Menetapkan domain dan predikat atomik jadwal kelas</h3></summary>
-  <p><strong>Catatan:</strong> Memecah sistem jadwal menjadi empat domain tegas: dosen ($D$), mata kuliah ($M$), ruang ($R$), dan slot waktu ($T$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan predikat biner dan terner yang bersih untuk memodelkan satu tabel jadwal kuliah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Domain: $D$ (dosen), $M$ (kelas/mata kuliah), $R$ (ruang), $T$ (slot waktu).</li>
-    <li>Predikat: $A(d, m)$ ('$d$ mengajar $m$'), $L(m, r)$ ('$m$ memakai ruang $r$'), $W(m, t)$ ('$m$ berlangsung pada slot $t$').</li>
-    <li>Aturan batas: tidak mencampur dua arti dalam satu predikat.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Model jadwal yang baik merepresentasikan setiap jadwal sebagai kumpulan nilai kebenaran B/S atas predikat $A, L, W$ tanpa ambiguitas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan domain terlebih dahulu $\to$ daftarkan predikat beserta arti eksak argumennya $\to$ petakan satu tabel jadwal mini (3 kelas) ke fakta B/S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jadwal mini: $m_1$ (Logika, dr. Ani, R101, Sen-08), $m_2$ (Aljabar, dr. Budi, R102, Sen-08), $m_3$ (Kalkulus, dr. Ani, R101, Sen-10). Fakta benar: $A(\text{Ani}, m_1), A(\text{Ani}, m_3), L(m_1, \text{R101}), W(m_1, \text{Sen-08})$, dst. Latihan: Tuliskan 3 fakta predikat lengkap untuk $m_2$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pemodelan logika untuk audit manual, bukan perangkat lunak solver SAT/CSP.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 8.A dan Bab 17.D pada kasus terpadu. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan satu predikat $J(x, y)$ untuk dua arti berbeda (dosen-kelas dan kelas-ruang).</p>
-  </details>
-  <details>
-  <summary><h3>B. Aturan anti-bentrok ruang dan anti-bentrok dosen</h3></summary>
-  <p><strong>Catatan:</strong> Menuliskan syarat wajib jadwal tanpa bentrok menggunakan kuantor universal ganda berimplikasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan aturan bebas bentrok ruang dan bebas bentrok dosen beserta bentuk negasinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Anti-bentrok ruang: $\forall m_1\,\forall m_2\,\forall r\,\forall t\,((m_1 \neq m_2 \land L(m_1, r) \land L(m_2, r) \land W(m_1, t)) \to \neg W(m_2, t))$.</li>
-    <li>Anti-bentrok dosen: $\forall m_1\,\forall m_2\,\forall d\,\forall t\,((m_1 \neq m_2 \land A(d, m_1) \land A(d, m_2) \land W(m_1, t)) \to \neg W(m_2, t))$.</li>
-    <li>Menegasikan keduanya untuk mendapatkan definisi 'terjadi bentrok!'.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua kelas berbeda $m_1 \neq m_2$ dikatakan bentrok ruang apabila menempati ruang $r$ yang sama pada slot waktu $t$ yang sama: $\exists m_1\,\exists m_2\,\exists r\,\exists t\,(m_1 \neq m_2 \land L(m_1, r) \land L(m_2, r) \land W(m_1, t) \land W(m_2, t))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Audit bentrok: cari pasangan kelas berbeda pada slot waktu $t$ yang sama, lalu cek apakah $r$ sama atau $d$ sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jadwal mini Subbab A, satu-satunya slot kembar adalah Sen-08 ($m_1$ dan $m_2$). Cek ruang: $m_1$ di R101, $m_2$ di R102 (berbeda $\to$ aman). Cek dosen: $m_1$ oleh dr. Ani, $m_2$ oleh dr. Budi (berbeda $\to$ aman). Latihan: Jika $m_3$ dipindah ke Sen-08 di R101, sebutkan dua aturan sekaligus yang langsung dilanggar!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas optimasi jarak antar-gedung atau kapasitas kursi numerik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 3.B, Bab 9.C, dan Bab 15.B. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menuliskan syarat $m_1 \neq m_2$ sehingga setiap kelas dianggap bentrok dengan dirinya sendiri!</p>
-  </details>
-  <details>
-  <summary><h3>C. Aturan cakupan: setiap kelas punya dosen, ruang, dan waktu</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan pola $\forall m\,\exists r\, L(m, r)$ (setiap kelas kebagian ruang) dari $\exists r\,\forall m\, L(m, r)$ (semua kelas ditumpuk di satu ruang).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan aturan kelengkapan jadwal tanpa salah menukar urutan kuantor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kelengkapan ruang: $\forall m\,\exists r\, L(m, r)$.</li>
-    <li>Kelengkapan dosen: $\forall m\,\exists d\, A(d, m)$.</li>
-    <li>Kelengkapan waktu: $\forall m\,\exists t\, W(m, t)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelas wajib memiliki minimal satu dosen, satu ruang, dan satu slot waktu — ketiga syarat merupakan pola $\forall\exists$ yang independen.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satu baris kelas $m$ demi satu baris: apakah kolom dosen, ruang, dan waktu seluruhnya terisi?</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan $\forall m\,\exists r\, L(m, r)$ (B pada jadwal mini: $m_1\to\text{R101}, m_2\to\text{R102}, m_3\to\text{R101}$) dengan $\exists r\,\forall m\, L(m, r)$ (S pada jadwal mini: tidak ada satu ruang yang menampung ketiga kelas sekaligus). Latihan: Apa arti $\forall t\,\exists m\, W(m, t)$ pada jadwal kampus?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memakai aturan inferensi formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 2.A, Bab 5, dan Bab 6 secara langsung. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis $\exists t\,\forall m\, W(m, t)$ saat bermaksud mengatakan 'setiap kelas memiliki jadwal waktu'.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aturan batas beban dan kondisi ruang kosong</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan syarat keunikan 'tepat satu ruang' dan kebenaran hampa saat slot waktu tertentu kosong.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan syarat 'satu kelas hanya menempati tepat satu ruang' dan mengecek aturan pada ruang tak terpakai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tepat satu ruang: $\forall m\,\exists! r\, L(m, r)$ (minimal satu dan paling banyak satu).</li>
-    <li>Aturan ruang kosong: jika ruang R103 tidak digunakan oleh kelas mana pun ($L(m, \text{R103}) = \text{S}$ untuk semua $m$), maka aturan 'semua kelas di R103 memiliki proyektor' bernilai B secara hampa.</li>
-    <li>Menghubungkan dengan Bab 11 (domain kosong).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keunikan ruang tiap kelas ditulis $\forall m\,\exists r\,(L(m, r) \land \forall r'\,(L(m, r') \to r' = r))$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Audit dua tahap: (1) pastikan tidak ada kelas tanpa ruang, (2) pastikan tidak ada kelas yang terdaftar di dua ruang sekaligus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jadwal mini, ruang R103 tidak ada kelasnya. Uji klaim 'Setiap kelas yang dijadwalkan di R103 wajib diajarkan oleh dr. Budi': $\forall m\,(L(m, \text{R103}) \to A(\text{Budi}, m))$. Karena anteseden $L(m, \text{R103})$ selalu S untuk $m_1, m_2, m_3$, maka implikasi bernilai B secara hampa! Latihan: Tuliskan negasi dari $\forall m\,\forall r_1\,\forall r_2\,((L(m, r_1) \land L(m, r_2)) \to r_1 = r_2)$!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada ketepatan model logika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 4.E dan Bab 11.A. (Sumber: Rosen 2019, Ch. 1.4–1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap klaim tentang ruang kosong otomatis bernilai S padahal secara logika bernilai B secara hampa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Audit pelanggaran jadwal menggunakan negasi otomatis</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan alur kerja admin akademik: ubah tiap aturan $\forall$ menjadi pencarian saksi $\exists$ pelanggaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengaudit satu draf jadwal bermasalah dengan menuliskan tepat saksi pelanggaran dari hasil negasi aturan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Daftar aturan: kelengkapan ($\forall m\,\exists r$), anti-bentrok ruang ($\forall\to$), anti-bentrok dosen ($\forall\to$).</li>
-    <li>Saksi pelanggaran kelengkapan: $m_0$ tanpa ruang ($\exists m\,\forall r\,\neg L$).</li>
-    <li>Saksi pelanggaran bentrok: pasangan $(m_1, m_2, r_0, t_0)$ atau $(m_1, m_2, d_0, t_0)$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu draf jadwal dinyatakan sah (bebas pelanggaran) jika dan hanya jika seluruh negasi aturan bernilai S pada jadwal tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah seluruh aturan menjadi daftar kueri 'cari saksi pelanggaran'; jika satu saja saksi ditemukan, laporkan saksi tersebut secara tepat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jadwal bermasalah: $m_1$ (dr. Ani, R101, Sen-08), $m_2$ (dr. Ani, R102, Sen-08). Kueri pelanggaran anti-bentrok dosen menemukan saksi $(m_1, m_2, \text{dr. Ani}, \text{Sen-08})$ sehingga jadwal ditolak. Perbaikan minimal: pindahkan $m_2$ ke Sen-10 atau ganti dosen $m_2$. Latihan: Jika $m_2$ dipindah ke Sen-10 di R101, apakah masih muncul saksi bentrok baru?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyusun algoritma penjadwalan otomatis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 7, Bab 15, dan Bab 16.D dalam simulasi audit nyata. (Sumber: Rosen 2019, Ch. 1.5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan 'jadwal bermasalah' secara umum tanpa menyebut tupel saksi pelanggaran yang pasti.</p>
-  </details>
-  <details>
-  <summary><h3>F. Daftar periksa penutup Buku 10 dan jembatan ke Buku 11–13</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum seluruh penguasaan kuantor bersarang dan negasinya sebelum masuk aturan inferensi berkuantor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kesiapan diri atas 18 bab Buku 10 dan mengetahui batas menuju Buku 11–13 serta Calculus Buku 03.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Cek mandiri 1: dapat membedakan $\forall x\,\exists y$ dari $\exists y\,\forall x$ dan memberi model pembeda 2 elemen.</li>
-    <li>Cek mandiri 2: dapat menegasi 2–3 kuantor berturut, menjaga urutan variabel, dan mengubah $\to$ menjadi $\land$ tanpa membalik pembatas domain.</li>
-    <li>Cek mandiri 3: siap melangkah ke Buku 11–12 serta aturan inferensi berkuantor di Buku 13; penerapan limit $\varepsilon$-$\delta$ berada di cabang Calculus Buku 03.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penguasaan Buku 10 tuntas bila pembaca dapat mengaudit empat pola ($\forall\forall, \forall\exists, \exists\forall, \exists\exists$) beserta negasinya secara konsisten pada domain bilangan maupun studi kasus jadwal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan uji diagnostik singkat: (1) nilai $\forall x\,\exists y\,(x + y = 0)$ vs. $\exists y\,\forall x\,(x + y = 0)$ di $\mathbb{Z}$, (2) negasikan $\forall x > 0\,\exists y > 0\,(y < x)$, (3) tentukan nilai $\forall x \in \emptyset\,\exists y \in \emptyset\, P(x, y)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh jawaban diagnostik: (1) $\forall\exists$ = B ($y = -x$), $\exists\forall$ = S (tak ada $y_0$ tunggal yang memenuhi semua $x$); (2) negasi = $\exists x > 0\,\forall y > 0\,(y \ge x)$; (3) nilai = B (kuantor luar $\forall$ atas domain kosong). Latihan: Susun satu kalimat dua variabel buatan sendiri, tulis rumusnya, negasikan, lalu buktikan salah satu dari keduanya!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menutup cakupan Buku 10; aturan inferensi berkuantor (UI, UG, EI, EG) dimulai di <em>Buku 13</em> dan penerapan limit $\varepsilon$-$\delta$ di cabang <em>Calculus Buku 03</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup resmi Buku 10; merangkum Bab 1–17 serta membuka jalan menuju Buku 13. (Sumber: Rosen 2019, Ch. 1.5; UH ICS 141; Piñeiro, Lecture 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lanjut ke aturan inferensi Buku 13 saat masih ragu membedakan $\forall\exists$ dan $\exists\forall$ atau masih meninggalkan tanda $\to$ di dalam negasi.</p>
-  </details>
+<summary><h2>Bab 18: Kajian kasus aturan jadwal kelas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemodelan dan audit bentrok jadwal menggunakan predikat, kuantor bersarang, serta negasi kuantor. Pembahasan dibatasi pada konflik ruang, dosen, dan waktu; persoalan kapasitas, kebutuhan khusus ruang, serta perubahan jadwal lintas semester tidak dianalisis. Rujukan utama untuk kuantor dan logika predikat ialah <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
+<details>
+<summary><h3>A. Membaca ketentuan bentrok ruang, dosen, dan jam kuliah</h3></summary>
+<p><strong>Brief:</strong> Bagian ini mengubah bahasa aturan jadwal menjadi kriteria yang dapat diperiksa. Bentrok dipahami sebagai keadaan ketika dua kelas berlangsung pada waktu yang beririsan dan menggunakan sumber daya yang sama, yaitu ruang atau dosen. Aturan kampus dapat memiliki rincian tambahan; karena itu, sebelum menguji jadwal, arti “waktu beririsan” dan identitas sumber daya harus ditetapkan secara konsisten. Pembedaan objek, relasi, dan cakupan kuantor mengikuti pengantar logika predikat Rosen (2019) dan Enderton (2001).</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi dalam suatu aturan jadwal objek kelas, atribut waktu, serta kondisi yang menimbulkan bentrok.</p>
+<h4>Poin bahasan</h4><ul><li>Unit yang diperiksa adalah kelas terjadwal, bukan hanya mata kuliah; satu mata kuliah dapat memiliki beberapa kelas.</li><li>Ruang dan dosen dimodelkan sebagai sumber daya yang dapat dipakai oleh lebih dari satu kelas pada waktu berbeda.</li><li>Rentang waktu kelas dinyatakan dengan waktu mulai dan selesai; dua kelas beririsan bila masing-masing mulai sebelum kelas lain selesai.</li><li>Aturan bentrok perlu menyatakan apakah batas waktu yang sama, misalnya kelas berakhir pukul 10.00 dan kelas lain mulai pukul 10.00, dianggap tidak bentrok.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $K$ adalah himpunan kelas, $R$ himpunan ruang, $D$ himpunan dosen, dan $T$ himpunan slot waktu. Untuk setiap $k\in K$, atributnya adalah $ruang(k)$, $dosen(k)$, serta interval $[mulai(k),selesai(k))$. Tanda kurung kanan terbuka menyatakan bahwa waktu selesai tidak termasuk dalam interval kelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Definisikan $Irisan(k_1,k_2)$ dengan rumus $mulai(k_1)<selesai(k_2)\land mulai(k_2)<selesai(k_1)$. Pasangan kelas memiliki bentrok sumber daya jika $Irisan(k_1,k_2)$ dan, selain itu, $ruang(k_1)=ruang(k_2)$ atau $dosen(k_1)=dosen(k_2)$; periksa dulu bahwa kedua kelas memang berbeda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kelas K101 di R-201 berlangsung pukul 09.00–10.30, sedangkan K202 di R-201 berlangsung pukul 10.00–11.00. Irisan waktunya 30 menit dan ruangnya sama, sehingga keduanya bentrok. Latihan: catat waktu mulai dan selesai tiga kelas pada satu hari, lalu tentukan semua pasangan yang beririsan menggunakan aturan batas waktu di atas.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini menetapkan makna bentrok dasar dan tidak membahas konflik akibat jeda perpindahan antarruang; kebijakan jeda dapat dimodelkan pada bab atau dokumen aturan penjadwalan tersendiri.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang predikat dan himpunan menjadi prasyarat, sedangkan bagian B menyusun aturan ini sebagai kalimat berkuantor; rujukan: Rosen (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menyebut dua kelas bentrok hanya karena jadwalnya pada hari yang sama, tanpa memeriksa irisan waktu dan kesamaan sumber daya.</p>
 </details>
-
+<details>
+<summary><h3>B. Merumuskan syarat penjadwalan bebas bentrok dengan kuantor bersarang</h3></summary>
+<p><strong>Brief:</strong> Aturan “tidak ada dua kelas yang bentrok” menyatakan bahwa setiap pasangan kelas berbeda harus memenuhi syarat tertentu. Kuantor pertama memilih kelas, sedangkan kuantor kedua memilih kelas pembanding; urutan dan pembatasan variabel memastikan bahwa pasangan yang sama tidak dibandingkan sebagai dua kelas berbeda. Formulasi eksplisit membantu menghindari kekeliruan cakupan kuantor sebagaimana dibahas oleh Rosen (2019) dan Velleman (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan syarat bebas bentrok dalam bentuk kuantor bersarang dan menjelaskan makna setiap variabel terikat.</p>
+<h4>Poin bahasan</h4><ul><li>Semesta kuantor adalah himpunan kelas terjadwal yang sedang diaudit.</li><li>Pasangan kelas berbeda dinyatakan dengan $k_1\ne k_2$; relasi ini mencegah pemeriksaan sebuah kelas terhadap dirinya sendiri.</li><li>Syarat bebas bentrok mengharuskan setiap pasangan berbeda tidak beririsan dalam ruang maupun dosen yang sama.</li><li>Penggunaan “atau” pada syarat aman perlu dibaca cermat: jika ruang sama, waktu harus tidak beririsan; hal yang sama berlaku bagi dosen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gunakan predikat $Irisan(k_1,k_2)$ dari bagian A. Definisikan $Aman(k_1,k_2)$ sebagai $\neg Irisan(k_1,k_2)\lor ruang(k_1)\ne ruang(k_2)$ dan $\neg Irisan(k_1,k_2)\lor dosen(k_1)\ne dosen(k_2)$, dengan kedua syarat tersebut dihubungkan oleh $\land$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kalimat bebas bentrok adalah $\forall k_1\in K\,\forall k_2\in K\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$. Untuk mengauditnya, pilih setiap pasangan tak berurutan dari $K$, hitung irisan waktu, lalu periksa kesamaan ruang dan dosen hanya jika waktu beririsan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua kelas pada jam yang sama di ruang berbeda dengan dosen berbeda memenuhi $Aman$, karena kedua relasi sumber dayanya berbeda. Latihan: tulis ulang kalimat bebas bentrok tanpa predikat $Aman$, lalu tandai bagian rumus yang melarang bentrok ruang dan bagian yang melarang bentrok dosen.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini mengasumsikan setiap kelas memiliki tepat satu ruang dan satu dosen; kelas gabungan atau pengajar pendamping memerlukan predikat keanggotaan sumber daya yang lebih umum.</p>
+<h4>Keterkaitan</h4><p>Bagian A menyediakan definisi bentrok yang dipakai di sini, sedangkan bagian C menerapkan rumus pada data jadwal; pembacaan kuantor bersarang terkait dengan Rosen (2019) dan Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Menulis $\forall k_1\exists k_2$ mengubah arti aturan menjadi “setiap kelas memiliki setidaknya satu pasangan aman”, bukan “semua pasangan kelas aman”.</p>
+</details>
+<details>
+<summary><h3>C. Menguji skenario jadwal nyata terhadap setiap kalimat berkuantor</h3></summary>
+<p><strong>Brief:</strong> Pengujian dilakukan dengan memeriksa pasangan kelas secara sistematis, bukan dengan memilih beberapa contoh yang tampak mencurigakan. Kalimat universal dinyatakan benar hanya jika setiap pasangan yang memenuhi syarat pembanding lolos; satu pasangan pelanggar sudah cukup untuk menyatakan kalimat itu salah. Cara menguji contoh dan lawan contoh ini selaras dengan metode pembuktian dasar Velleman (2019) serta pembahasan kuantor Rosen (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menguji jadwal berisi empat kelas terhadap formula bebas bentrok dan menyajikan bukti berupa pasangan atau hasil pemeriksaan lengkap.</p>
+<h4>Poin bahasan</h4><ul><li>Susun daftar pasangan tak berurutan agar tidak memeriksa pasangan yang sama dua kali.</li><li>Untuk tiap pasangan, catat irisan waktu, kesamaan ruang, dan kesamaan dosen secara terpisah.</li><li>Jika ditemukan pelanggaran, catat pasangan saksi beserta atribut yang menyebabkan konflik.</li><li>Jika pelanggaran tidak ditemukan, simpulkan bahwa formula berlaku pada data yang diperiksa, bukan pada semua jadwal yang mungkin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $J$ adalah jadwal hingga yang berisi kelas-kelas beratribut lengkap. Uji formula $\forall k_1,k_2\in J\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$ dengan mengevaluasi setiap pasangan berbeda; untuk $n$ kelas, jumlah pasangan tak berurutan adalah $n(n-1)/2$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Contoh jadwal: K1, R1, dosen A, 09.00–10.00; K2, R1, dosen B, 09.30–10.30; K3, R2, dosen A, 10.00–11.00; K4, R3, dosen C, 09.00–10.00. Periksa enam pasangan: K1–K2 melanggar karena ruang dan waktu beririsan; K1–K3 tidak beririsan menurut interval setengah terbuka; K1–K4 berbeda ruang dan dosen; K2–K3 beririsan waktu pada [10.00, 10.30) tetapi berbeda ruang (R1 vs R2) dan dosen (B vs A); K2–K4 beririsan waktu pada [09.30, 10.00) tetapi berbeda ruang (R1 vs R3) dan dosen (B vs C); K3–K4 tidak beririsan waktu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hasil di atas: formula universal salah, dengan saksi K1 dan K2. Latihan: ubah waktu K3 menjadi 09.45–10.45, lalu periksa ulang keenam pasangan dan tentukan apakah muncul bentrok dosen dengan K1.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menggunakan jadwal kecil satu hari dan tidak menggantikan pemeriksaan data lengkap, validasi format waktu, atau pengujian aturan administratif kampus.</p>
+<h4>Keterkaitan</h4><p>Bagian B menyediakan formula yang diuji, sedangkan bagian D membalik hasil audit menjadi kondisi pelanggaran; penggunaan saksi untuk membantah pernyataan universal dibahas oleh Velleman (2019) dan Enderton (2001).</p>
+<h4>Kesalahan umum</h4><p>Menguji satu kelas terhadap dirinya sendiri atau menganggap satu pasangan aman membuktikan seluruh kalimat universal merupakan kesalahan cakupan pemeriksaan.</p>
+</details>
+<details>
+<summary><h3>D. Merumuskan kondisi pelanggaran jadwal melalui negasi kuantor</h3></summary>
+<p><strong>Brief:</strong> Negasi dari pernyataan universal menghasilkan pernyataan eksistensial: ada setidaknya satu pasangan kelas berbeda yang tidak memenuhi syarat aman. Dalam audit, bentuk ini berguna karena menunjukkan apa yang perlu dicari untuk menemukan pelanggaran, sekaligus menyediakan bukti konkret ketika jadwal gagal. Aturan negasi kuantor dan perubahan implikasi mengikuti Rosen (2019), Enderton (2001), serta Huth dan Ryan (2004).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menegasikan formula bebas bentrok dengan benar dan mengidentifikasi saksi pelanggaran pada suatu jadwal.</p>
+<h4>Poin bahasan</h4><ul><li>Negasi $\forall$ menjadi $\exists$; negasi kuantor diterapkan dari luar ke dalam tanpa menghapus syarat pasangan berbeda.</li><li>Negasi implikasi $P\rightarrow Q$ setara dengan $P\land\neg Q$.</li><li>Negasi kondisi aman mengungkapkan irisan waktu bersama ruang yang sama atau irisan waktu bersama dosen yang sama.</li><li>Saksi pelanggaran harus menyebut dua kelas, waktu yang beririsan, dan sumber daya yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $Bebas=\forall k_1\in K\,\forall k_2\in K\,((k_1\ne k_2)\rightarrow Aman(k_1,k_2))$, maka $\neg Bebas=\exists k_1\in K\,\exists k_2\in K\,((k_1\ne k_2)\land\neg Aman(k_1,k_2))$. Dengan definisi $Aman$, kondisi gagal ialah $Irisan(k_1,k_2)\land((ruang(k_1)=ruang(k_2))\lor(dosen(k_1)=dosen(k_2)))$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mencari pelanggaran, pilih pasangan berbeda dan uji rumus kondisi gagal di atas. Apabila benar, pasangan itu menjadi saksi eksistensial; apabila seluruh pasangan telah diperiksa dan tidak ada yang memenuhi rumus tersebut, jadwal memenuhi formula bebas bentrok pada semesta yang ditetapkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: K1 dan K2 pada bagian C memenuhi $Irisan$ dan memiliki ruang R1 yang sama, sehingga pasangan tersebut menyaksikan $\neg Bebas$. Latihan: tulis negasi dari “setiap kelas memiliki ruang berbeda dari setiap kelas yang waktunya beririsan” dengan kuantor dan predikat kesamaan ruang yang eksplisit.</p>
+<h4>Batas Cakupan</h4><p>Negasi ini hanya mengungkap pelanggaran terhadap definisi bentrok yang telah dipilih; jenis pelanggaran lain harus ditambahkan sebagai predikat tersendiri dalam aturan asal.</p>
+<h4>Keterkaitan</h4><p>Bagian B memberikan kalimat yang dinegasikan, bagian C memperlihatkan cara menemukan saksi, dan bagian E merangkum pencatatan hasil; rujukan: Enderton (2001) dan Huth &amp; Ryan (2004).</p>
+<h4>Kesalahan umum</h4><p>Negasi $\forall k_1\forall k_2$ yang keliru mempertahankan kedua kuantor universal akan gagal menyatakan bahwa satu pasangan saja cukup untuk membantah aturan.</p>
+</details>
+<details>
+<summary><h3>E. Ringkasan protokol audit jadwal kampus yang konsisten</h3></summary>
+<p><strong>Brief:</strong> Protokol audit menghubungkan kebijakan tertulis, model logis, data jadwal, dan bukti hasil pemeriksaan. Konsistensi berarti definisi waktu, identitas sumber daya, semesta kelas, serta aturan pengecualian diterapkan dengan cara yang sama pada semua pasangan. Pemisahan asumsi dan kesimpulan merupakan bagian penting dari penyusunan argumen yang dapat diperiksa ulang, sebagaimana ditekankan Velleman (2019) dan Rosen (2019).</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun daftar periksa audit yang mencatat asumsi, formula, hasil uji, dan saksi setiap pelanggaran.</p>
+<h4>Poin bahasan</h4><ul><li>Tetapkan semesta kelas dan periode audit, termasuk aturan untuk kelas gabungan atau kelas yang dibatalkan.</li><li>Dokumentasikan arti irisan waktu, zona waktu, batas jam, kode ruang, serta identitas dosen yang dipakai.</li><li>Uji setiap pasangan berbeda dengan formula yang sama dan simpan hasil serta data sumbernya.</li><li>Pisahkan status “lolos pada data yang diperiksa” dari klaim umum bahwa seluruh kebijakan kampus selalu terpenuhi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan audit dapat memuat tupel $(k_1,k_2,Irisan,ruang\_sama,dosen\_sama,status,saksi)$. Status “aman” diberikan jika pasangan memenuhi $Aman$; status “pelanggaran” diberikan jika kondisi negasi pada bagian D terpenuhi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Protokol: (1) bekukan salinan data dan tetapkan semestanya; (2) validasi atribut kelas; (3) hitung semua pasangan berbeda; (4) evaluasi irisan dan sumber daya; (5) simpan saksi untuk setiap pelanggaran; (6) laporkan jumlah pasangan yang diperiksa dan batas cakupan kesimpulan. Pemeriksa lain dapat mengulang proses dari data dan aturan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: laporan untuk jadwal empat kelas mencatat enam pasangan, satu pelanggaran K1–K2, serta penyebab “ruang R1 sama dan waktu beririsan”; laporan tidak menyebut jadwal kampus bebas bentrok secara keseluruhan bila data yang tersedia hanya empat kelas. Latihan: buat templat tabel audit dengan kolom pasangan, irisan waktu, ruang sama, dosen sama, status, dan bukti.</p>
+<h4>Batas Cakupan</h4><p>Protokol ini memeriksa konflik ruang dan dosen berdasarkan waktu, bukan kelayakan akademik, kapasitas ruang, ketersediaan alat, atau kepatuhan terhadap peraturan kampus lainnya.</p>
+<h4>Keterkaitan</h4><p>Bagian A–D menyediakan definisi, formula, pengujian, dan negasi yang diperlukan; pengembangan audit formal dapat dilanjutkan melalui materi pembuktian dan logika terapan, dengan rujukan Huth &amp; Ryan (2004) serta Velleman (2019).</p>
+<h4>Kesalahan umum</h4><p>Kesimpulan audit menjadi tidak konsisten jika batas waktu, kode sumber daya, atau semesta kelas diubah di tengah pemeriksaan tanpa dicatat dan tanpa mengulang pengujian.</p>
+</details>
+</details>
