@@ -15,9 +15,8 @@
 <summary><h3>A. Bukti sebagai argumen deduktif yang sahih</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Bukti matematis bukan sekadar pernyataan bahwa suatu klaim benar. Bukti adalah rangkaian alasan yang menunjukkan bahwa klaim mengikuti secara niscaya dari asumsi, definisi, dan hasil yang telah diterima.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Setelah mempelajari subbab ini, pembaca dapat menjelaskan arti bukti deduktif dan membedakan langkah yang beralasan dari pernyataan yang hanya terdengar meyakinkan. Pembaca juga dapat memeriksa apakah kesimpulan memang mengikuti premisnya.</p>
 
 <h4>Poin bahasan</h4>
@@ -57,9 +56,8 @@
 <summary><h3>B. Menghubungkan premis menuju klaim akhir</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Dalam bukti pendek, setiap kalimat perlu menjalankan fungsi tertentu: menyatakan asumsi, mengubahnya menggunakan definisi, atau mengantar pembaca menuju kesimpulan. Subbab ini melatih penyusunan hubungan tersebut tanpa mengajarkan satu metode pembuktian khusus.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Pembaca dapat mengidentifikasi premis dan klaim akhir suatu pernyataan serta menyusun jembatan berupa definisi atau fakta yang relevan. Pembaca dapat menjelaskan alasan bagi setiap langkah utama.</p>
 
 <h4>Poin bahasan</h4>
@@ -99,9 +97,8 @@
 <summary><h3>C. Contoh bukti mini pada sifat bilangan bulat</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Sifat bilangan bulat menyediakan contoh yang mudah untuk melihat bagaimana definisi menghasilkan bukti. Subbab ini menggunakan genap, ganjil, dan kelipatan sebagai konteks latihan menulis alasan yang eksplisit.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Pembaca dapat menerjemahkan istilah dasar bilangan bulat ke bentuk aljabar dan menurunkan kesimpulan sederhana dari bentuk itu. Pembaca juga dapat menyebutkan sifat bilangan bulat yang digunakan dalam setiap contoh.</p>
 
 <h4>Poin bahasan</h4>
@@ -141,9 +138,8 @@
 <summary><h3>D. Perbedaan bukti, contoh uji, dan intuisi visual</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Contoh, perhitungan, dan gambar dapat membantu memahami atau menguji klaim, tetapi fungsinya tidak selalu sama dengan bukti. Subbab ini menegaskan batas masing-masing agar pembaca tidak menyamakan dukungan intuitif dengan pembenaran umum.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Pembaca dapat menggolongkan suatu alasan sebagai bukti, contoh uji, atau intuisi visual serta menjelaskan keterbatasannya. Pembaca dapat menyebutkan informasi tambahan yang dibutuhkan sebelum suatu ilustrasi mendukung kesimpulan umum.</p>
 
 <h4>Poin bahasan</h4>
@@ -183,9 +179,8 @@
 <summary><h3>E. Membaca struktur bukti pendek</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Membaca bukti dengan baik berarti mengenali apa yang diasumsikan, apa yang disimpulkan, dan mengapa setiap langkah dapat diterima. Subbab ini mengarahkan pembaca untuk memeriksa alur bukti, bukan hanya membaca kalimat pertama dan terakhir.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Pembaca dapat memetakan premis, definisi yang dipakai, langkah perantara, dan kesimpulan dalam bukti pendek. Pembaca dapat menemukan baris yang belum memiliki alasan atau yang tidak mendukung target.</p>
 
 <h4>Poin bahasan</h4>
@@ -225,9 +220,8 @@
 <summary><h3>F. Menulis bukti pendek tiga baris dan memeriksa alasannya</h3></summary>
 
 <p><strong>Brief:</strong></p>
-<p>Bukti tiga baris adalah latihan mengatur gagasan secara ringkas, bukan tuntutan bahwa bukti harus selalu terdiri atas tepat tiga kalimat. Setiap baris perlu memuat informasi yang berguna dan terhubung dengan alasan matematis yang jelas.</p>
 
-<h4>Tujuan</h4>
+  <h4>Tujuan</h4>
 <p>Pembaca dapat menulis bukti sederhana dengan asumsi, langkah yang mengolah definisi, dan kesimpulan. Pembaca dapat mengaudit bukti sendiri dengan memastikan tiap baris memiliki fungsi dan alasan yang memadai.</p>
 
 <h4>Poin bahasan</h4>
@@ -1019,7 +1013,7 @@
 <p>Subbab ini membahas fungsi dan penempatan teorema, bukan teknik membuktikan teorema. Metode langsung dan kontraposisi dibahas dalam Buku 15, kontradiksi dalam Buku 16, penyangkal, kasus, dan konstruktif dalam Buku 17, serta induksi dalam Buku 18–19; logika proposisional dan predikat berada di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Teorema utama menjadi simpul yang menghubungkan definisi, lemma pendukung, dan akibat dalam satu bagian. Pembahasan struktur hasil matematis dan komunikasi tertulis dapat dikaitkan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing.</p>
+<p>Teorema utama menjadi simpul yang menghubungkan definisi, lemma pendukung, dan akibat dalam satu bagian. Pembahasan struktur hasil matematis dan komunikasi tertulis dapat dikaitkan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama ialah menyebut hasil sebagai teorema tanpa menjelaskan objek atau syaratnya; perbaikannya adalah menyatakan domain dan asumsi secara eksplisit. Kesalahan kedua ialah memberi motivasi panjang sebelum pembaca mengetahui klaim yang akan dibuktikan; letakkan konteks secukupnya dan segera tampilkan pernyataan inti.</p>
@@ -1060,7 +1054,7 @@
 <p>Subbab ini membahas pemecahan dan penautan klaim dalam teks, bukan cara membuktikan isi lemma. Bukti langsung atau kontraposisi termasuk Buku 15, kontradiksi Buku 16, penyangkal, kasus, dan konstruktif Buku 17, serta induksi Buku 18–19; simbol dan struktur logika formal dibahas di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Lemma menghubungkan rincian lokal dengan hasil utama dan dapat dirujuk dalam beberapa teorema. Pengorganisasian hasil serta keterbacaan bukti berkaitan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, dan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing.</p>
+<p>Lemma menghubungkan rincian lokal dengan hasil utama dan dapat dirujuk dalam beberapa teorema. Pengorganisasian hasil serta keterbacaan bukti berkaitan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, dan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Lemma yang hanya mengulang satu langkah rutin dapat membuat tulisan terpecah; gabungkan langkah itu dalam bukti utama jika lebih jelas. Sebaliknya, lemma dengan asumsi tersembunyi membuat bukti tidak dapat diperiksa; tuliskan syaratnya pada pernyataan dan pastikan pembuktiannya menggunakan hanya syarat tersebut.</p>
@@ -1101,7 +1095,7 @@
 <p>Fokus subbab ini ialah keringkasan dan atribusi hasil yang diturunkan, bukan pembuktian dengan metode tertentu. Teknik langsung atau kontraposisi dirujuk ke Buku 15, kontradiksi ke Buku 16, penyangkal, kasus, dan konstruktif ke Buku 17, induksi ke Buku 18–19, serta logika proposisional dan predikat ke Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Korolari memperlihatkan cara hasil utama menghasilkan kesimpulan turunan dan membuat arsitektur bagian lebih mudah dipindai. Praktik penulisan hasil dan rujukan ini terkait dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing.</p>
+<p>Korolari memperlihatkan cara hasil utama menghasilkan kesimpulan turunan dan membuat arsitektur bagian lebih mudah dipindai. Praktik penulisan hasil dan rujukan ini terkait dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah memberi label korolari pada klaim yang membutuhkan argumentasi baru yang panjang; sajikan sebagai proposisi atau hasil tersendiri. Kesalahan lain ialah menulis “jelas” tanpa menyebut penerapan teorema; tambahkan rujukan dan alasan singkat yang menunjukkan hubungan tersebut.</p>
@@ -1142,7 +1136,7 @@
 <p>Subbab ini mengatur status dan label klaim dalam penulisan, bukan mengembangkan teknik membuktikan atau menyangkalnya. Metode pembuktian dan keluarga teknik terkait berada di Buku 15–19, sementara dasar formal proposisi dan predikat dibahas di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Proposisi dapat menjadi lemma bagi teorema utama, sedangkan konjektur dapat menandai masalah yang masih terbuka dan memotivasi penelitian lanjutan. Pembedaan status klaim dalam tulisan berkaitan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, dan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing.</p>
+<p>Proposisi dapat menjadi lemma bagi teorema utama, sedangkan konjektur dapat menandai masalah yang masih terbuka dan memotivasi penelitian lanjutan. Pembedaan status klaim dalam tulisan berkaitan dengan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, dan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama ialah menyebut dugaan sebagai teorema hanya karena banyak contoh mendukungnya; nyatakan statusnya sebagai konjektur. Kesalahan kedua ialah memakai label proposisi tanpa bukti atau rujukan; sertakan bukti, atau jelaskan secara jujur bahwa pembuktian belum tersedia.</p>
@@ -1183,7 +1177,7 @@
 <p>Latihan ini menilai organisasi dan pelabelan klaim, bukan validitas teknik pembuktian yang dipakai untuk menetapkannya. Metode langsung atau kontraposisi tetap berada di Buku 15, kontradiksi di Buku 16, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika proposisional dan predikat di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Hierarki klaim menyatukan fungsi teorema, lemma, proposisi, korolari, dan konjektur yang dibahas pada Subbab A–D. Pengaturan struktur dan keterbacaan tulisan matematika dapat dirujuk pada Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing.</p>
+<p>Hierarki klaim menyatukan fungsi teorema, lemma, proposisi, korolari, dan konjektur yang dibahas pada Subbab A–D. Pengaturan struktur dan keterbacaan tulisan matematika dapat dirujuk pada Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 14–16, serta Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 14–16; Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menentukan label sebelum memahami ketergantungan klaim; buat peta penggunaan terlebih dahulu. Kesalahan lain ialah menyusun korolari sebelum teorema yang menjadi dasarnya atau menyebut konjektur sebagai hasil terbukti; urutkan berdasarkan bukti dan nyatakan status setiap klaim dengan akurat.</p>
@@ -1443,260 +1437,253 @@
 <details>
 <summary><h2>Bab 7: Kata Sambung dan Frasa Transisi Bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas cara memilih kata sambung yang menandai fungsi setiap langkah, mulai dari menetapkan objek hingga menutup argumen. Perhatian utamanya ialah memastikan setiap transisi merujuk pada alasan matematis yang jelas, bukan sekadar mengisi ruang di antara kalimat.</p>
+<p><strong>Catatan:</strong> Bab ini membahas fungsi kata transisi untuk menandai asumsi, hubungan antarlangkah, dan penutupan dalam paragraf bukti. Fokusnya ialah ketepatan bahasa dan keterlacakan alasan, bukan pengembangan metode pembuktian khusus.</p>
 
 <details>
 <summary><h3>A. Pemakaian 'Misalkan' dan 'Andaikan' yang tepat</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Kata “misalkan” dan “andaikan” memperkenalkan asumsi atau objek yang akan dibahas. Keduanya harus diikuti keterangan yang jelas tentang cakupan asumsi dan kaitannya dengan tujuan paragraf.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan penggunaan “misalkan” untuk menetapkan objek atau notasi dari “andaikan” untuk menyatakan sementara suatu kondisi. Pembaca dapat menulis kalimat pembuka bukti yang menyebutkan syarat dan semesta objek secara tepat.</p>
+<p>Pembaca dapat membedakan asumsi yang berasal dari pernyataan soal dengan asumsi sementara yang dipakai pada suatu bagian bukti. Pembaca juga dapat menulis kalimat pembuka yang menyebut objek dan syaratnya secara lengkap.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Gunakan “misalkan” untuk memilih objek yang memenuhi syarat, misalnya “Misalkan $n$ bilangan bulat genap”.</li>
-  <li>Nyatakan arti notasi yang diperkenalkan, seperti $n=2k$ dengan $k\in\mathbb{Z}$.</li>
-  <li>Gunakan “andaikan” untuk menandai kondisi yang dipakai sementara dalam rangkaian argumen, lalu tunjukkan akibat yang diperoleh dari kondisi itu.</li>
-  <li>Jangan menulis “misalkan” atau “andaikan” tanpa menyebutkan objek atau kondisi yang dimaksud.</li>
+<li>“Misalkan” lazim dipakai untuk menetapkan objek yang memenuhi syarat dalam pernyataan.</li>
+<li>“Andaikan” menonjolkan asumsi yang sedang dipakai dalam suatu penalaran; jangan biarkan cakupannya tidak jelas.</li>
+<li>Setelah kata pembuka, nyatakan syarat dan variabel secara eksplisit, lalu gunakan notasi yang sama pada langkah berikutnya.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Kalimat “Misalkan $x\in S$” menetapkan objek $x$ sebagai anggota himpunan $S$. Kalimat “Andaikan $P$” menyatakan bahwa proposisi $P$ dipakai sebagai kondisi sementara dalam argumen. Simbol $\in$ berarti “merupakan anggota”, sedangkan $\mathbb{Z}$ menyatakan himpunan bilangan bulat.</p>
+<p>Asumsi adalah syarat yang diterima untuk keperluan paragraf atau bukti. Misalnya, $3\mid a$ berarti ada bilangan bulat $k$ sehingga $a=3k$. Untuk himpunan, $A\subseteq B$ menyatakan bahwa setiap anggota $A$ merupakan anggota $B$. Kata “misalkan” tidak mengubah arti notasi; kata itu hanya menandai pengenalan objek atau syarat.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Nyatakan syarat objek yang sedang dibahas. 2) Jika memperkenalkan simbol baru, jelaskan semestanya. 3) Nyatakan kondisi atau definisi yang akan dipakai. 4) Lanjutkan dengan pernyataan yang diturunkan dari kondisi tersebut. Contoh bentuk: “Misalkan $n\in\mathbb{Z}$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$.”</p>
+<p>Susun pembuka dengan urutan: (1) pilih kata pembuka, (2) sebut objek, (3) nyatakan syaratnya, (4) jelaskan tujuan pemakaian asumsi. Contoh kerangka: “Misalkan $3\mid a$. Akan diturunkan bentuk yang diperlukan tentang $a$.” Untuk asumsi yang bersifat sementara, sebutkan ruang lingkupnya, misalnya “Andaikan untuk paragraf ini bahwa ...”. Jangan menyajikan asumsi sementara seolah-olah sudah menjadi fakta umum.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Buktikan bahwa kuadrat bilangan bulat genap adalah genap. Misalkan $n\in\mathbb{Z}$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, definisi bilangan genap memberi bahwa $n^2$ genap. Kalimat pembuka menetapkan objek dan syaratnya; kalimat berikutnya memperkenalkan saksi $k$.</li>
-  <li><strong>Latihan 1:</strong> Lengkapi pembuka bukti: “Misalkan $m$ bilangan bulat ganjil.” Nyatakan bentuk $m$ menurut definisi bilangan ganjil. <strong>Kunci:</strong> “Misalkan $m\in\mathbb{Z}$ bilangan ganjil. Menurut definisi bilangan ganjil, terdapat $k\in\mathbb{Z}$ sehingga $m=2k+1$.”</li>
-  <li><strong>Latihan 2:</strong> Tuliskan satu kalimat yang menggunakan “andaikan” untuk menyatakan bahwa $x$ adalah bilangan real positif, lalu nyatakan akibat langsung bagi $x$. <strong>Kunci:</strong> “Andaikan $x\in\mathbb{R}$ dan $x&gt;0$; maka $x$ bukan bilangan real negatif.” Di sini $\mathbb{R}$ adalah himpunan bilangan real, dan kondisi $x&gt;0$ menyatakan bahwa $x$ positif.</li>
+<li><strong>Contoh:</strong> Misalkan $3\mid a$ dan $5\mid b$. Berdasarkan definisi keterbagian, terdapat bilangan bulat $k$ dan $l$ sehingga $a=3k$ dan $b=5l$. Selain itu, misalkan $A\subseteq B$; maka setiap anggota $A$ juga anggota $B$. Pembuka ini jelas karena setiap syarat dilekatkan pada objek yang tepat dan langsung dijelaskan makna notasinya.</li>
+<li><strong>Latihan 1:</strong> Perbaiki “Misalkan terbagi 3.” <strong>Kunci:</strong> “Misalkan $3\mid a$. Dengan demikian, terdapat bilangan bulat $k$ sehingga $a=3k$.”</li>
+<li><strong>Latihan 2:</strong> Tulis pembuka untuk $A\subseteq B$. <strong>Kunci:</strong> “Misalkan $A\subseteq B$. Artinya, setiap anggota $A$ juga merupakan anggota $B$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas fungsi bahasa “misalkan” dan “andaikan” serta ketepatan menyatakan objek dan kondisi. Subbab ini tidak mengajarkan strategi pembuktian langsung atau kontraposisi yang menjadi cakupan Buku 15, kontradiksi pada Buku 16, maupun sistem logika proposisional dan predikat pada Rumpun 01–02.</p>
+<p>Subbab ini membahas pilihan frasa dan penetapan asumsi, bukan pembuktian langsung atau kontraposisi dalam Buku 15, kontradiksi dalam Buku 16, ataupun strategi penyangkal, kasus, dan konstruktif dalam Buku 17. Notasi dan bentuk pernyataan logika formal tetap berada dalam Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menjadi landasan bagi subbab B, yang membahas transisi dari kondisi yang telah dinyatakan ke akibatnya. Dalam Rumpun 03, ketepatan menetapkan objek juga mendukung penulisan bukti pada Buku 15–19, tanpa menggantikan metode pembuktian yang dibahas di buku-buku tersebut. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Ketepatan pembuka membantu pembaca mengenali titik awal penalaran dan mencegah pergantian asumsi tanpa penanda. Keterampilan ini mendukung penyusunan paragraf pada subbab B dan D. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menulis “Misalkan $n$ genap” tanpa menjelaskan bahwa $n$ bilangan bulat; perbaikannya adalah menulis “Misalkan $n\in\mathbb{Z}$ genap”. Kesalahan kedua ialah memakai “andaikan” lalu tidak memakai kondisi yang diandaikan; perbaikannya adalah menghubungkan kondisi itu dengan langkah berikutnya secara eksplisit.</p>
+<p>Kesalahan pertama ialah menulis “Misalkan $3\mid a$” lalu memakai bilangan bulat pengali tanpa memperkenalkannya; perbaiki dengan menyatakan keberadaan $k$ dan persamaan $a=3k$. Kesalahan kedua ialah memakai “andaikan” tanpa memberi tahu apakah asumsi berlaku untuk satu kalimat atau seluruh paragraf; nyatakan cakupannya.</p>
 
-<p><strong>Catatan:</strong> Pastikan setiap contoh menyebutkan semesta objek sebelum memakai definisi yang bergantung pada semesta tersebut.</p>
+<p><strong>Catatan:</strong> Setiap asumsi yang diperkenalkan perlu tetap dapat dilacak sampai penggunaannya selesai.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Pemakaian 'Akibatnya', 'Maka', dan 'Oleh karena itu'</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Ketiga frasa ini menandai hubungan antara alasan yang telah ditulis dan kesimpulan yang menyusul. Pemilihannya harus membuat hubungan tersebut mudah diperiksa, bukan menggantikan alasan yang hilang.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan “akibatnya”, “maka”, dan “oleh karena itu” untuk menghubungkan pernyataan dengan hasil yang benar-benar mengikutinya. Pembaca dapat menunjukkan alasan matematis yang mendukung setiap transisi.</p>
+<p>Pembaca dapat memilih transisi yang sesuai dengan fungsi kalimat berikutnya dan menuliskan alasan penghubungnya. Setiap kesimpulan dalam contoh dapat ditelusuri ke fakta sebelumnya tanpa bergantung pada kata transisi saja.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>“Akibatnya” menandai hasil yang diturunkan dari informasi tepat sebelumnya atau dari beberapa fakta yang telah dinyatakan.</li>
-  <li>“Maka” dapat mengantar kesimpulan antara maupun kesimpulan akhir, tetapi tidak menggantikan alasan yang diperlukan.</li>
-  <li>“Oleh karena itu” cocok untuk menekankan hasil setelah alasan atau rangkaian alasan disajikan.</li>
-  <li>Jika ada beberapa langkah aljabar, tuliskan perubahan yang dilakukan agar hubungan antarkalimat dapat diperiksa.</li>
+<li>“Akibatnya” menekankan bahwa hasil berikut merupakan konsekuensi dari fakta yang baru disebutkan.</li>
+<li>“Maka” memberi penanda ringkas untuk menyatakan hasil setelah alasan yang memadai.</li>
+<li>“Oleh karena itu” cocok untuk merangkum rangkaian alasan; jangan menggunakannya sebagai pengganti penjelasan.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk pernyataan $P$ dan $Q$, penggunaan transisi yang tepat menyatakan bahwa dari fakta $P$ bersama alasan yang tersedia, pernyataan $Q$ dapat diturunkan. Simbol $\Rightarrow$ dapat dibaca “mengakibatkan” atau “mengimplikasikan”; simbol itu tidak dengan sendirinya menjelaskan alasan matematis penurunan tersebut.</p>
+<p>Transisi inferensial ialah ungkapan bahasa yang menunjukkan bahwa suatu kalimat mengikuti fakta sebelumnya. Jika $3\mid a$, definisinya memberi bilangan bulat $k$ dengan $a=3k$. Jika $5\mid b$, terdapat bilangan bulat $l$ dengan $b=5l$. Kesimpulan yang memakai fakta itu perlu menyebut hubungan yang benar-benar didukung oleh definisi tersebut.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Sebutkan fakta yang sudah diperoleh. 2) Sebutkan operasi, definisi, atau sifat yang dipakai. 3) Nyatakan hasil dengan kata transisi yang sesuai. Bentuk ringkasnya: “Dari $P$ dan [alasan], diperoleh $Q$. Oleh karena itu, [kesimpulan yang diperlukan].”</p>
+<p>Gunakan pola: fakta terdahulu, alasan penghubung, lalu kesimpulan. Prosedur: (1) identifikasi fakta yang tersedia, (2) tentukan aturan atau definisi yang menghubungkannya dengan hasil, (3) tulis hasil, (4) pilih “akibatnya”, “maka”, atau “oleh karena itu” sesuai penekanan. Misalnya, dari $A\subseteq B$ dan $x\in A$, gunakan definisi inklusi untuk menyimpulkan $x\in B$; kata “maka” tidak menghapus keperluan menyebut definisi itu.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Misalkan $n\in\mathbb{Z}$ genap. Buktikan bahwa $n+4$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Akibatnya, $n+4=2k+4=2(k+2)$. Karena $k+2\in\mathbb{Z}$, bentuk terakhir menunjukkan bahwa $n+4$ genap. Kata “akibatnya” mengantar perhitungan yang menggunakan bentuk $n=2k$; kesimpulan mengikuti definisi bilangan genap.</li>
-  <li><strong>Latihan 1:</strong> Misalkan $a,b\in\mathbb{Z}$ dan $a=2r$, $b=2s$ untuk suatu $r,s\in\mathbb{Z}$. Sambungkan fakta tersebut untuk menunjukkan bahwa $a+b$ genap. <strong>Kunci:</strong> Karena $a=2r$ dan $b=2s$, maka $a+b=2r+2s=2(r+s)$. Oleh karena $r+s\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $a+b$ genap.</li>
-  <li><strong>Latihan 2:</strong> Misalkan $x\in\mathbb{R}$ dan $x=7$. Tuliskan satu rangkaian kalimat yang menggunakan “maka” untuk menyatakan nilai $x+3$. <strong>Kunci:</strong> Karena $x=7$, maka $x+3=7+3=10$. Transisi “maka” mengantar hasil substitusi dan perhitungan aritmetika.</li>
+<li><strong>Contoh:</strong> Misalkan $3\mid a$ dan $5\mid b$. Terdapat bilangan bulat $k,l$ dengan $a=3k$ dan $b=5l$. Akibatnya, $a+b=3k+5l$. Jika juga $A\subseteq B$ dan $x\in A$, definisi inklusi memberikan $x\in B$. Setiap transisi di sini menghubungkan fakta yang dinyatakan dengan hasil yang dapat diperiksa.</li>
+<li><strong>Latihan 1:</strong> Lengkapi: $A\subseteq B$ dan $x\in A$. “..., $x\in B$.” <strong>Kunci:</strong> “Maka, $x\in B$, berdasarkan definisi $A\subseteq B$.”</li>
+<li><strong>Latihan 2:</strong> Tulis hubungan dari $3\mid a$ menuju bentuk $a=3k$. <strong>Kunci:</strong> “Karena $3\mid a$, terdapat bilangan bulat $k$ sehingga $a=3k$. Oleh karena itu, $a$ dapat ditulis sebagai tiga kali bilangan bulat.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas pemilihan kata transisi dan penulisan alasan yang menyertai penurunan matematis. Subbab ini tidak membahas metode pembuktian langsung atau kontraposisi secara sistematis, yang menjadi milik Buku 15, maupun pembuktian kontradiksi pada Buku 16.</p>
+<p>Subbab ini mengatur transisi antarkalimat, bukan mengajarkan metode langsung atau kontraposisi Buku 15 maupun kontradiksi Buku 16. Strategi penyangkal, kasus, konstruktif, dan induksi dalam Buku 17–19 tidak dibahas. Bentuk formal logika termasuk Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini melanjutkan penetapan kondisi pada subbab A dan menyiapkan pembahasan penutup bukti pada subbab C. Hubungannya dengan Buku 15–19 terletak pada kejelasan penulisan langkah, bukan pada pengajaran ulang metode pembuktian dalam buku-buku tersebut. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Transisi yang tepat membuat urutan alasan terlihat dan menyiapkan penutupan yang dibahas pada subbab C. Pembaca tetap harus memeriksa kebenaran hubungan matematis, bukan hanya kelancaran bunyi kalimat. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menulis “maka” di antara dua pernyataan yang tidak memiliki hubungan yang dijelaskan; perbaikannya adalah menambahkan definisi, sifat, atau perhitungan penghubung. Kesalahan kedua ialah memakai “oleh karena itu” sebelum alasan diberikan; letakkan transisi itu setelah premis dan alasan yang mendukung kesimpulan.</p>
+<p>Kesalahan pertama ialah menulis “oleh karena itu” sebelum kesimpulan yang tidak mengikuti fakta sebelumnya; tambahkan alasan penghubung atau ubah kesimpulan. Kesalahan kedua ialah mengulang transisi pada setiap kalimat; gunakan kata sambung hanya ketika hubungan perlu ditandai.</p>
 
-<p><strong>Catatan:</strong> Tinjau setiap penggunaan kata transisi dengan bertanya, “Fakta apa yang membuat pernyataan sesudahnya benar?”</p>
+<p><strong>Catatan:</strong> Transisi menandai hubungan, sedangkan definisi dan alasanlah yang membenarkannya.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Pemakaian 'Dengan demikian' dan 'Terbukti' sebagai penutup</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Penutup merangkum bahwa sasaran paragraf telah dicapai. “Dengan demikian” menghubungkan hasil akhir dengan rangkaian alasan, sedangkan “terbukti” menandai selesainya pembuktian yang memang telah memenuhi sasaran.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menutup bukti dengan menyatakan kembali kesimpulan yang telah dibuktikan. Pembaca dapat membedakan frasa penutup dari langkah yang masih memerlukan alasan matematis.</p>
+<p>Pembaca dapat menulis kalimat penutup yang menyatakan kembali kesimpulan secara tepat dan sejalan dengan tujuan. Pembaca juga dapat menghindari penggunaan “terbukti” sebelum seluruh klaim yang diperlukan sudah didukung.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>“Dengan demikian” merangkum hasil yang mengikuti rangkaian langkah sebelumnya.</li>
-  <li>“Terbukti” menandai bahwa sasaran bukti telah tercapai, bukan bahwa alasan baru telah diberikan.</li>
-  <li>Penutup harus cocok dengan pernyataan yang diminta, termasuk kuantitas dan syaratnya.</li>
-  <li>Hindari menyatakan “terbukti” jika masih ada bagian klaim yang belum diperiksa.</li>
+<li>Penutup harus merujuk pada kesimpulan yang benar-benar sudah diturunkan.</li>
+<li>“Dengan demikian” menandai simpulan; sebutkan isi simpulan, bukan hanya frasanya.</li>
+<li>“Terbukti” digunakan setelah alasan lengkap dan sasaran yang dibuktikan jelas.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan sasaran bukti adalah pernyataan $C$. Frasa penutup yang sah menyatakan bahwa langkah-langkah sebelumnya telah memberikan alasan yang cukup untuk menetapkan $C$. Tanda $\square$ kadang dipakai sebagai penanda akhir bukti; tanda tersebut tidak menggantikan pernyataan kesimpulan atau alasan pembuktiannya.</p>
+<p>Kalimat penutup adalah kalimat yang menyatakan capaian akhir suatu paragraf atau bukti. Untuk $A\subseteq B$, sasaran yang relevan dapat dinyatakan sebagai “setiap anggota $A$ merupakan anggota $B$”. Untuk keterbagian, $3\mid a$ berarti $a=3k$ bagi suatu bilangan bulat $k$. Penutup tidak memperluas klaim melampaui syarat yang telah ditetapkan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa bahwa semua syarat yang diminta telah ditangani. 2) Nyatakan kesimpulan dengan istilah yang sama atau setara dengan sasaran. 3) Tambahkan “dengan demikian” atau “terbukti” sebagai penanda penutup, bukan sebagai pengganti langkah yang hilang. Contoh pola: “Karena [alasan terakhir], diperoleh $C$. Dengan demikian, [sasaran].”</p>
+<p>Susun penutup dengan langkah berikut: (1) cocokkan hasil akhir dengan sasaran, (2) pastikan setiap bagian sasaran telah dibahas, (3) nyatakan kesimpulan dengan istilah atau notasi yang konsisten, (4) tambahkan “dengan demikian” atau “terbukti” jika membantu pembaca. Pola: alasan terakhir; “Dengan demikian, [sasaran].” Untuk penutup bukti: “[rangkuman alasan]. Jadi, pernyataan yang dimaksud terbukti.” Hindari penutup yang hanya berbunyi “Terbukti.”</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Buktikan bahwa jumlah dua bilangan bulat ganjil adalah genap. Misalkan $a,b\in\mathbb{Z}$ ganjil. Menurut definisi bilangan ganjil, terdapat $r,s\in\mathbb{Z}$ sehingga $a=2r+1$ dan $b=2s+1$. Maka $a+b=(2r+1)+(2s+1)=2(r+s+1)$. Karena $r+s+1\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $a+b$ genap. Dengan demikian, jumlah dua bilangan bulat ganjil adalah genap. Penutup mengulangi sasaran setelah bentuk yang memenuhi definisi genap diperoleh.</li>
-  <li><strong>Latihan 1:</strong> Lengkapi penutup untuk bukti bahwa jika $n=2k$ dengan $k\in\mathbb{Z}$, maka $n$ genap: “Karena $n=2k$ dan $k\in\mathbb{Z}$, ...” <strong>Kunci:</strong> “Karena $n=2k$ dan $k\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $n$ genap. Dengan demikian, pernyataan tersebut terbukti.”</li>
-  <li><strong>Latihan 2:</strong> Jelaskan apakah kalimat “Terbukti bahwa $x&gt;0$” merupakan penutup yang memadai jika baris sebelumnya hanya menyatakan $x\in\mathbb{R}$. <strong>Kunci:</strong> Tidak. Informasi $x\in\mathbb{R}$ saja tidak menjamin $x&gt;0$; misalnya, $x=-1$ adalah bilangan real tetapi tidak positif. Penutup baru sah jika langkah sebelumnya telah memberikan alasan yang cukup untuk $x&gt;0$.</li>
+<li><strong>Contoh:</strong> Misalkan $A\subseteq B$. Ambil sebarang $x\in A$. Berdasarkan definisi inklusi, $x\in B$. Karena $x$ dipilih sebarang dari $A$, setiap anggota $A$ berada di $B$. Dengan demikian, $A\subseteq B$ sesuai makna inklusi yang digunakan. Penutup menyatakan kembali sasaran dan didukung oleh alasan tentang anggota sebarang.</li>
+<li><strong>Latihan 1:</strong> Tutup paragraf: $3\mid a$, sehingga $a=3k$ untuk suatu bilangan bulat $k$. <strong>Kunci:</strong> “Dengan demikian, $a$ dapat dinyatakan sebagai tiga kali suatu bilangan bulat, sesuai definisi $3\mid a$.”</li>
+<li><strong>Latihan 2:</strong> Perbaiki penutup “Terbukti” setelah menunjukkan $x\in A$ dan $A\subseteq B$. <strong>Kunci:</strong> “Karena $A\subseteq B$ dan $x\in A$, diperoleh $x\in B$. Dengan demikian, keanggotaan $x$ dalam $B$ terbukti.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas fungsi dan ketepatan frasa penutup. Subbab ini tidak menetapkan strategi untuk menghasilkan bukti, termasuk metode Buku 15–19, dan tidak membahas teori formal kebenaran atau validitas dalam logika proposisional dan predikat pada Rumpun 01–02.</p>
+<p>Subbab ini membahas penutupan paragraf, tidak menentukan strategi pembuktian. Metode langsung dan kontraposisi berada di Buku 15, kontradiksi di Buku 16, strategi lain di Buku 17, serta induksi di Buku 18–19; logika formal berada di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini meneruskan penggunaan transisi inferensial pada subbab B. Sesudah penutup, subbab D membahas transisi untuk menyusun beberapa bagian yang sejajar; keterampilan merapikan penutup juga menunjang telaah bukti dalam Rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Penutup yang baik menyambungkan alasan dalam subbab B dengan sasaran yang telah dibuka melalui “misalkan” pada subbab A. Ia juga memudahkan penyunting memeriksa apakah paragraf selesai tanpa klaim tambahan. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah memakai “terbukti” sebelum semua syarat klaim dipenuhi; perbaikannya adalah memeriksa kembali kesimpulan yang diminta. Kesalahan kedua ialah menulis “dengan demikian” tanpa menyebut hasilnya; perbaikannya adalah menyatakan kesimpulan secara eksplisit dalam kalimat penutup.</p>
+<p>Kesalahan pertama ialah menulis “terbukti” sebelum alasan terakhir; tempatkan penanda sesudah kesimpulan. Kesalahan kedua ialah menutup dengan klaim lebih luas daripada yang dibahas; batasi kalimat pada sasaran awal.</p>
 
-<p><strong>Catatan:</strong> Dalam naskah, pastikan kalimat penutup merujuk langsung pada sasaran yang dibuktikan, bukan pada perhitungan antara.</p>
+<p><strong>Catatan:</strong> Penutup yang efektif menyebutkan hasil, bukan sekadar menandai bahwa tulisan berhenti.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Kata sambung paralel: 'Di sisi lain', 'Selanjutnya', 'Serupa'</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Kata sambung paralel mengatur dua bagian yang memiliki hubungan tertentu. “Di sisi lain” memperkenalkan sisi pembahasan lain, “selanjutnya” mengurutkan langkah, dan “serupa” menunjukkan kemiripan yang perlu dijelaskan batasnya.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat memilih kata sambung untuk menandai sudut pandang lain, langkah berikut, atau argumen yang bentuknya sepadan. Pembaca dapat memastikan bahwa hubungan paralel yang dinyatakan benar-benar terlihat pada isi kalimat.</p>
+<p>Pembaca dapat memilih transisi sesuai hubungan antara dua kalimat atau paragraf. Pembaca dapat menambahkan keterangan yang membuat perbandingan, urutan, atau kemiripan itu dapat diperiksa.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Gunakan “di sisi lain” untuk memperkenalkan fakta atau sudut pandang lain yang relevan, bukan sekadar mengulang fakta sebelumnya.</li>
-  <li>Gunakan “selanjutnya” untuk menandai urutan langkah atau pemeriksaan berikutnya.</li>
-  <li>Gunakan “serupa” saat langkah baru benar-benar mengikuti pola yang sama dengan langkah yang telah dijelaskan.</li>
-  <li>Jika dua bagian memakai alasan berbeda, sebutkan alasan masing-masing dan jangan menyamarkannya sebagai langkah serupa.</li>
+<li>“Di sisi lain” tidak otomatis berarti pertentangan; jelaskan sisi berbeda yang sedang dibahas.</li>
+<li>“Selanjutnya” menandai langkah berikutnya dalam urutan, bukan alasan matematis.</li>
+<li>“Serupa” harus diikuti penjelasan mengenai bagian yang sama dan bagian yang berbeda.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Dua langkah disebut paralel dalam penulisan jika keduanya memiliki peran atau pola penalaran yang sepadan. Untuk bilangan real $x,y,z$, relasi $x\leq y$ berarti $x$ kurang dari atau sama dengan $y$. Menambahkan bilangan yang sama pada kedua ruas mempertahankan relasi tersebut: jika $x\leq y$, maka $x+z\leq y+z$.</p>
+<p>Transisi paralel ialah penanda hubungan penyajian antara dua bagian yang setara, berurutan, atau dibandingkan. Misalnya, $3\mid a$ dan $5\mid b$ memakai bentuk definisi keterbagian yang serupa, tetapi pengalinya berbeda. Demikian pula, $A\subseteq B$ dan $C\subseteq D$ sama-sama dapat dijelaskan melalui keanggotaan, tanpa menyatakan bahwa himpunan-himpunan itu sama.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tentukan hubungan antarkalimat: tambahan sudut pandang, urutan, atau keserupaan. 2) Pilih transisi yang sesuai. 3) Nyatakan fakta atau alasan yang membuat hubungan itu sah. Pola: “Selanjutnya, [langkah berikut] karena [alasan].” Untuk pola yang sepadan: “Serupa, [langkah baru] dengan menerapkan [alasan yang sama].”</p>
+<p>Gunakan empat langkah: (1) tentukan hubungan kedua bagian, (2) pilih penanda yang cocok, (3) nyatakan apa yang sejajar atau berbeda, (4) periksa bahwa frasa tidak menyatakan hubungan yang lebih kuat daripada faktanya. Pola “Selanjutnya” cocok untuk urutan. Pola “Serupa” cocok untuk menerapkan penjelasan yang sama pada objek baru setelah syarat objek itu disebut. Gunakan “di sisi lain” hanya bila memang ada sisi lain yang relevan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Misalkan $x,y,z\in\mathbb{R}$ dan $x\leq y$. Tunjukkan bahwa $x+z\leq y+z$ dan $x-z\leq y-z$. Menambahkan $z$ pada kedua ruas pertidaksamaan $x\leq y$ menghasilkan $x+z\leq y+z$. Serupa, mengurangkan $z$ dari kedua ruas, yang sama dengan menambahkan $-z$, menghasilkan $x-z\leq y-z$. Kata “serupa” tepat karena kedua langkah menggunakan sifat urutan yang sama, yaitu penambahan bilangan yang sama pada kedua ruas.</li>
-  <li><strong>Latihan 1:</strong> Pilih transisi yang tepat untuk memperkenalkan hitungan berikutnya: setelah menunjukkan $2+3=5$, penulis menghitung $5+4=9$. Tuliskan kalimatnya dengan “selanjutnya”. <strong>Kunci:</strong> “Selanjutnya, $5+4=9$.” Kata “selanjutnya” menandai urutan hitungan; jika hubungan hitungan diperlukan, kalimat sebelumnya menyatakan bahwa $2+3=5$.</li>
-  <li><strong>Latihan 2:</strong> Misalkan $a,b,c\in\mathbb{R}$ dan $a=b$. Tuliskan dua kalimat paralel yang memakai “di sisi lain” untuk menyatakan $a+c=b+c$ dan $a-c=b-c$. <strong>Kunci:</strong> “Karena $a=b$, penambahan $c$ pada kedua ruas menghasilkan $a+c=b+c$. Di sisi lain, pengurangan $c$ dari kedua ruas menghasilkan $a-c=b-c$.” Kedua kesamaan mengikuti sifat bahwa operasi yang sama pada kedua ruas persamaan mempertahankan kesamaan.</li>
+<li><strong>Contoh:</strong> Misalkan $3\mid a$ dan $5\mid b$. Untuk $a$, terdapat bilangan bulat $k$ sehingga $a=3k$. Serupa, untuk $b$, terdapat bilangan bulat $l$ sehingga $b=5l$; koefisien pengali berbeda, tetapi bentuk penjelasannya sama. Selanjutnya, jika $A\subseteq B$ dan $x\in A$, definisi inklusi memberi $x\in B$. Contoh ini membedakan kemiripan bentuk dari kesamaan objek.</li>
+<li><strong>Latihan 1:</strong> Lengkapi kalimat tentang $A\subseteq B$ dan $C\subseteq D$. <strong>Kunci:</strong> “Serupa, setiap anggota $C$ merupakan anggota $D$, berdasarkan $C\subseteq D$.”</li>
+<li><strong>Latihan 2:</strong> Tulis transisi untuk menguraikan $3\mid a$, lalu $5\mid b$. <strong>Kunci:</strong> “Pertama, dari $3\mid a$ terdapat $k\in\mathbb{Z}$ dengan $a=3k$. Selanjutnya, dari $5\mid b$ terdapat $l\in\mathbb{Z}$ dengan $b=5l$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas penanda hubungan antarkalimat dan pengorganisasian bagian yang paralel. Subbab ini tidak mengajarkan pembuktian kasus atau konstruktif yang menjadi cakupan Buku 17, maupun induksi matematis pada Buku 18–19.</p>
+<p>Fokus subbab ini ialah pengaturan bahasa untuk langkah paralel, bukan pembuktian dengan kasus dalam Buku 17. Tidak dibahas pula metode langsung atau kontraposisi Buku 15, kontradiksi Buku 16, induksi Buku 18–19, maupun logika formal Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini melengkapi transisi inferensial pada subbab B dan membantu menghindari frasa kosong yang dibahas pada subbab E. Penyusunan langkah paralel dapat dipakai saat menulis argumen dalam Buku 15–19, tetapi strategi matematis buku-buku tersebut tetap berada di luar cakupan subbab ini. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Transisi paralel berguna ketika satu definisi diterapkan pada beberapa objek atau ketika paragraf memuat tahap yang berurutan. Hubungannya dengan subbab B terletak pada keharusan menyatakan alasan, sedangkan subbab E membahas penanda yang tidak memberi informasi cukup. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah memakai “serupa” meskipun alasan untuk langkah baru berbeda; perbaikannya adalah menyebutkan alasan baru atau menjelaskan tepat di mana pola yang sama berlaku. Kesalahan kedua ialah memakai “di sisi lain” untuk kesimpulan yang bertentangan tanpa menjelaskan hubungannya; nyatakan dahulu sudut pandang atau fakta alternatif yang dimaksud.</p>
+<p>Kesalahan pertama ialah memakai “di sisi lain” tanpa benar-benar membahas sisi berbeda; gantilah dengan penanda urutan jika hanya berpindah langkah. Kesalahan kedua ialah menulis “serupa” tanpa menyebut keserupaannya; nyatakan struktur yang sama dan syarat yang berubah.</p>
 
-<p><strong>Catatan:</strong> Periksa kesepadanan alasan sebelum mempertahankan kata “serupa” dalam penyuntingan akhir.</p>
+<p><strong>Catatan:</strong> Penanda paralel memperjelas susunan, tetapi tidak membuktikan kesimpulan dengan sendirinya.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Menghindari transisi hampa seperti 'jelas terlihat'</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Ungkapan seperti “jelas terlihat” sering memberi kesan bahwa alasan telah diberikan, padahal pembaca belum diberi langkah yang dapat diperiksa. Penggantinya ialah pernyataan fakta, definisi, atau hubungan yang menjelaskan mengapa kesimpulan berlaku.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenali frasa transisi yang tidak menyebutkan alasan, seperti “jelas terlihat”, dan menggantinya dengan penjelasan yang dapat diperiksa. Pembaca dapat mengisi langkah perantara yang diperlukan agar pembaca lain tidak harus menebak.</p>
+<p>Pembaca dapat mengenali transisi hampa dan menggantinya dengan alasan eksplisit. Dalam hasil revisi, setiap kesimpulan lokal didukung oleh fakta yang tertulis atau rujukan jelas pada definisi yang digunakan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Frasa “jelas”, “tentu”, atau “jelas terlihat” tidak cukup sebagai alasan untuk pernyataan yang bergantung pada definisi atau perhitungan.</li>
-  <li>Tuliskan operasi aljabar yang dilakukan, terutama saat faktor atau suku berubah bentuk.</li>
-  <li>Sebutkan definisi yang menjamin suatu objek memenuhi sifat tertentu, misalnya definisi bilangan genap.</li>
-  <li>Langkah rutin dapat diringkas jika perubahan tetap mudah dilacak dan tidak menyembunyikan kasus penting.</li>
+<li>“Jelas” dan “terlihat” tidak menjelaskan sumber suatu kesimpulan.</li>
+<li>Nyatakan fakta penghubung, misalnya pengali bilangan bulat atau konsekuensi definisi inklusi.</li>
+<li>Jika langkah memang singkat, tulis alasan ringkas alih-alih menuntut pembaca menebaknya.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Transisi hampa ialah frasa penghubung yang mengklaim bahwa suatu kesimpulan mengikuti langkah sebelumnya tanpa menyebutkan alasan yang diperlukan untuk memeriksanya. Misalnya, jika $n=2k$ dan $k\in\mathbb{Z}$, pernyataan bahwa $n$ genap dibenarkan oleh definisi: bilangan bulat $n$ genap jika terdapat $t\in\mathbb{Z}$ sehingga $n=2t$.</p>
+<p>Transisi hampa ialah frasa penghubung yang tidak menyebut alasan matematis bagi kesimpulan yang menyusul. Misalnya, dari $3\mid a$ dapat dinyatakan bahwa ada $k\in\mathbb{Z}$ dengan $a=3k$; inilah alasan yang dapat diperiksa. Dari $A\subseteq B$ dan $x\in A$ dapat disimpulkan $x\in B$ berdasarkan definisi inklusi, bukan karena “jelas terlihat”.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mengganti frasa hampa: 1) Tandai klaim yang diperkenalkan oleh frasa itu. 2) Tanyakan definisi, sifat, atau perhitungan apa yang mendukung klaim tersebut. 3) Tulis alasan dan langkah penghubungnya. Contoh: ganti “Jelas, $n^2$ genap” dengan “Karena $n=2k$ untuk suatu $k\in\mathbb{Z}$, maka $n^2=4k^2=2(2k^2)$; karena $2k^2\in\mathbb{Z}$, $n^2$ genap.”</p>
+<p>Untuk merevisi frasa hampa: (1) tandai kesimpulan setelah frasa itu, (2) tanyakan fakta mana yang mendukungnya, (3) tulis definisi atau hubungan yang dipakai, (4) pastikan alasan tersebut cukup. Pola revisi: “Jelas terlihat bahwa [kesimpulan]” menjadi “Karena [fakta dan alasan], maka [kesimpulan].” Bila alasan tidak dapat ditemukan, kesimpulan perlu diperiksa, bukan sekadar diperhalus bahasanya.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Perbaiki kalimat “Misalkan $n$ genap. Jelas, $n+2$ genap.” Misalkan $n\in\mathbb{Z}$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Maka $n+2=2k+2=2(k+1)$. Karena $k+1\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $n+2$ genap. Perbaikan menyatakan semesta, definisi yang dipakai, dan bentuk yang membuktikan kesimpulan.</li>
-  <li><strong>Latihan 1:</strong> Ganti frasa “Jelas, $3m+3$ habis dibagi 3” dengan alasan lengkap, dengan asumsi $m\in\mathbb{Z}$. <strong>Kunci:</strong> Karena $m\in\mathbb{Z}$, maka $m+1\in\mathbb{Z}$. Selain itu, $3m+3=3(m+1)$. Jadi, menurut definisi habis dibagi 3, $3m+3$ habis dibagi 3.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki pernyataan “Jelas, $x^2\geq 0$” dengan menyebutkan alasan yang berlaku untuk setiap $x\in\mathbb{R}$. <strong>Kunci:</strong> Untuk setiap $x\in\mathbb{R}$, berlaku $x\geq 0$ atau $x&lt;0$. Jika $x\geq 0$, hasil kali $x\cdot x$ tidak negatif. Jika $x&lt;0$, maka $-x&gt;0$ dan $x^2=(-x)(-x)&gt;0$. Jadi, dalam kedua kemungkinan, $x^2\geq 0$. Alasan ini menunjukkan mengapa klaim berlaku untuk semua bilangan real.</li>
+<li><strong>Contoh:</strong> Kalimat mentah: “Jelas terlihat bahwa $x\in B$.” Revisi: “Karena $A\subseteq B$ dan $x\in A$, definisi inklusi menyatakan bahwa setiap anggota $A$ merupakan anggota $B$. Jadi, $x\in B$.” Pada keterbagian, jangan menulis “jelas $a=3k$”; tulis, “Karena $3\mid a$, terdapat $k\in\mathbb{Z}$ sehingga $a=3k$.”</li>
+<li><strong>Latihan 1:</strong> Revisi “Jelas $b=5l$” jika diketahui $5\mid b$. <strong>Kunci:</strong> “Karena $5\mid b$, berdasarkan definisi keterbagian terdapat bilangan bulat $l$ sehingga $b=5l$.”</li>
+<li><strong>Latihan 2:</strong> Revisi “Terlihat bahwa $x\in B$” jika diketahui $A\subseteq B$ dan $x\in A$. <strong>Kunci:</strong> “Dari $A\subseteq B$, setiap anggota $A$ merupakan anggota $B$. Karena $x\in A$, diperoleh $x\in B$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas keterlacakan alasan dan perbaikan transisi yang tidak informatif. Subbab ini tidak membahas teori logika formal pada Rumpun 01–02 atau mengajarkan metode pembuktian khusus dalam Buku 15–19.</p>
+<p>Subbab ini membahas mutu alasan yang dituliskan dan pilihan bahasa, bukan metode pembuktian baru. Metode langsung atau kontraposisi, kontradiksi, strategi penyangkal/kasus/konstruktif, induksi, serta logika formal masing-masing berada di Buku 15–19 dan Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menilai ketepatan transisi yang dibahas pada subbab B dan D. Prinsipnya diterapkan dalam latihan penyuntingan paragraf pada subbab F serta mendukung pembacaan dan telaah bukti di Rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Penghilangan transisi hampa memperkuat semua subbab sebelumnya: asumsi menjadi jelas, hubungan antarlangkah terbaca, dan penutup dapat diverifikasi. Kebiasaan ini juga membantu penyunting menemukan celah penalaran sebelum memperbaiki gaya kalimat. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menganggap hasil yang akrab selalu “jelas”; perbaikannya adalah menuliskan definisi atau sifat yang membuat hasil itu benar. Kesalahan kedua ialah menambahkan kata “tentu” tanpa menjelaskan perubahan simbol; perbaikannya adalah menunjukkan substitusi atau operasi yang menghubungkan baris-baris tersebut.</p>
+<p>Kesalahan pertama ialah mengira kata “jelas” merupakan alasan; ganti dengan definisi atau fakta penghubung. Kesalahan kedua ialah menghapus frasa itu tetapi membiarkan lompatan penalaran; lengkapi langkah yang hilang sebelum menyunting gaya.</p>
 
-<p><strong>Catatan:</strong> Saat menyunting, minta penulis mengganti setiap “jelas” dengan alasan yang dapat ditunjuk dan diverifikasi.</p>
+<p><strong>Catatan:</strong> Pembaca seharusnya dapat memeriksa alasan tanpa harus menebak maksud penulis.</p>
 
 </details>
 
 <details>
 <summary><h3>F. Latihan menyambung langkah mentah menjadi paragraf bukti</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini melatih penyusunan langkah-langkah singkat menjadi paragraf yang runtut dan dapat diperiksa. Penyambungan dilakukan dengan menjaga syarat, notasi, alasan, dan sasaran tetap konsisten.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun daftar fakta dan perhitungan menjadi paragraf bukti yang runtut, dengan transisi yang sesuai dan alasan pada setiap langkah. Pembaca dapat memeriksa bahwa paragraf hasil susunan mencapai kesimpulan yang diminta tanpa lompatan.</p>
+<p>Pembaca dapat mengubah catatan mentah menjadi paragraf yang memiliki pembuka, urutan alasan, dan penutup. Hasil akhir harus mempertahankan semua fakta yang diberikan serta tidak menambahkan kesimpulan yang tidak didukung.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Urutkan langkah dari syarat yang diketahui menuju bentuk yang mendukung kesimpulan.</li>
-  <li>Tambahkan transisi sesuai fungsi: menetapkan objek, menyatakan akibat, menandai langkah berikut, atau menutup bukti.</li>
-  <li>Nyatakan alasan di dekat langkah yang menggunakannya, seperti definisi atau operasi aljabar.</li>
-  <li>Periksa kembali apakah setiap variabel berada dalam semesta yang dinyatakan dan apakah kesimpulan sesuai sasaran.</li>
+<li>Kelompokkan catatan menurut peran: asumsi, definisi, langkah penghubung, dan hasil.</li>
+<li>Pilih transisi berdasarkan hubungan antarlangkah, bukan sekadar variasi kata.</li>
+<li>Periksa kembali apakah setiap kesimpulan bersumber dari fakta yang telah disebutkan.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Paragraf bukti yang runtut adalah rangkaian kalimat yang menyatakan asumsi, langkah yang relevan, alasan tiap langkah, dan kesimpulan secara teratur. Notasi $a\mid b$ berarti $a$ membagi $b$, yaitu terdapat $k\in\mathbb{Z}$ sehingga $b=ak$. Notasi tersebut dipakai dalam latihan untuk menghubungkan langkah simbolik dengan kalimat penjelas.</p>
+<p>Langkah mentah adalah catatan singkat yang memuat fakta matematis tanpa susunan kalimat lengkap. Paragraf bukti menyajikan fakta itu dalam urutan yang membuat alasan dan kesimpulan dapat diikuti. Notasi $3\mid a$ dan $5\mid b$ masing-masing berarti ada pengali bilangan bulat yang menghasilkan $a$ dan $b$; $A\subseteq B$ berarti setiap anggota $A$ berada di $B$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kelompokkan langkah mentah menjadi informasi awal, transformasi, dan kesimpulan. 2) Tambahkan kata sambung yang menandai hubungan sebenarnya. 3) Sertakan alasan untuk setiap transformasi. 4) Tutup dengan kalimat yang menyatakan sasaran. 5) Baca ulang paragraf tanpa melihat daftar mentah dan pastikan hubungan antarlangkah tetap dapat diikuti.</p>
+<p>Ikuti prosedur: (1) baca sasaran dan data, (2) pilih kalimat pembuka dengan “misalkan”, (3) uraikan definisi yang diperlukan, (4) sambungkan hasil dengan “maka”, “akibatnya”, atau penanda urutan yang tepat, (5) tulis penutup yang kembali pada sasaran, (6) hapus pengulangan dan transisi hampa. Pemeriksaan akhir: setiap kata ganti memiliki rujukan, setiap simbol telah dikenalkan, dan setiap “oleh karena itu” diikuti kesimpulan yang beralasan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Susun langkah mentah berikut menjadi paragraf bukti bahwa jumlah dua bilangan bulat genap adalah genap: $a=2r$; $b=2s$; $a+b=2r+2s$; $a+b=2(r+s)$; $r+s\in\mathbb{Z}$. Paragraf: “Misalkan $a,b\in\mathbb{Z}$ genap. Menurut definisi bilangan genap, terdapat $r,s\in\mathbb{Z}$ sehingga $a=2r$ dan $b=2s$. Maka $a+b=2r+2s=2(r+s)$. Karena $r+s\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $a+b$ genap. Dengan demikian, jumlah dua bilangan bulat genap adalah genap.” Setiap baris mentah kini memiliki fungsi yang jelas: syarat, representasi, perhitungan, dan kesimpulan.</li>
-  <li><strong>Latihan 1:</strong> Susun langkah mentah berikut menjadi paragraf bukti bahwa jika $m,n\in\mathbb{Z}$ dan $m\mid n$, maka $m\mid 3n$: terdapat $k\in\mathbb{Z}$ dengan $n=mk$; $3n=m(3k)$; $3k\in\mathbb{Z}$. <strong>Kunci:</strong> “Misalkan $m,n\in\mathbb{Z}$ dan $m\mid n$. Menurut definisi membagi, terdapat $k\in\mathbb{Z}$ sehingga $n=mk$. Maka $3n=3mk=m(3k)$. Karena $3k\in\mathbb{Z}$, definisi membagi menunjukkan bahwa $m\mid 3n$. Dengan demikian, jika $m\mid n$, maka $m\mid 3n$.”</li>
-  <li><strong>Latihan 2:</strong> Susun langkah mentah berikut menjadi paragraf bukti bahwa jumlah dua bilangan bulat ganjil adalah genap: $u=2p+1$; $v=2q+1$; $u+v=2(p+q+1)$; $p,q\in\mathbb{Z}$; $p+q+1\in\mathbb{Z}$. <strong>Kunci:</strong> “Misalkan $u,v\in\mathbb{Z}$ ganjil. Menurut definisi bilangan ganjil, terdapat $p,q\in\mathbb{Z}$ sehingga $u=2p+1$ dan $v=2q+1$. Maka $u+v=(2p+1)+(2q+1)=2(p+q+1)$. Karena $p+q+1\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $u+v$ genap. Dengan demikian, jumlah dua bilangan bulat ganjil adalah genap.”</li>
+<li><strong>Contoh:</strong> Langkah mentah: $A\subseteq B$; $x\in A$; definisi inklusi; $x\in B$. Paragraf: “Misalkan $A\subseteq B$, dan ambil $x\in A$. Berdasarkan definisi inklusi, setiap anggota $A$ merupakan anggota $B$. Karena $x\in A$, maka $x\in B$. Dengan demikian, dari $A\subseteq B$ dan $x\in A$ diperoleh $x\in B$.” Urutan ini menyebut asumsi, alasan, lalu hasil tanpa menambah klaim.</li>
+<li><strong>Latihan 1:</strong> Sambungkan: $3\mid a$; definisi keterbagian; $a=3k$. <strong>Kunci:</strong> “Misalkan $3\mid a$. Berdasarkan definisi keterbagian, terdapat bilangan bulat $k$ sehingga $a=3k$. Dengan demikian, $a$ merupakan tiga kali suatu bilangan bulat.”</li>
+<li><strong>Latihan 2:</strong> Sambungkan: $5\mid b$; $A\subseteq B$; $b=5l$; anggota $A$ berada di $B$. <strong>Kunci:</strong> “Misalkan $5\mid b$ dan $A\subseteq B$. Dari $5\mid b$, terdapat bilangan bulat $l$ sehingga $b=5l$. Selanjutnya, berdasarkan $A\subseteq B$, setiap anggota $A$ merupakan anggota $B$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini melatih penyusunan bahasa, urutan langkah, dan kejelasan alasan pada bukti pendek. Subbab ini tidak mengajarkan metode pembuktian langsung atau kontraposisi dalam Buku 15, kontradiksi dalam Buku 16, contoh penyangkal, kasus, atau konstruktif dalam Buku 17, maupun induksi matematis dalam Buku 18–19.</p>
+<p>Latihan ini hanya mengolah bahasa dan urutan penyajian fakta yang sudah tersedia. Latihan tidak mengajarkan metode langsung/kontraposisi Buku 15, kontradiksi Buku 16, penyangkal/kasus/konstruktif Buku 17, induksi Buku 18–19, atau logika formal Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menerapkan seluruh keterampilan transisi dari subbab A–E. Paragraf yang telah disusun dapat menjadi bahan telaah sejawat dan persiapan penulisan bukti pada buku-buku lain dalam Rumpun 03, tanpa mengambil alih cakupan metode masing-masing buku. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Latihan menggabungkan pembuka pada subbab A, transisi pada subbab B dan D, penutup pada subbab C, serta penyuntingan pada subbab E. Kebiasaan menulis ulang langkah mentah membantu menghasilkan uraian yang konsisten tanpa mengaburkan isi matematis. Rujukan penulisan: Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menyalin semua baris mentah tanpa menyebutkan hubungan atau alasan; perbaikannya adalah menambahkan definisi dan transisi pada titik yang tepat. Kesalahan kedua ialah menutup paragraf dengan klaim yang lebih luas daripada yang didukung langkah; perbaikannya adalah mencocokkan kembali kalimat terakhir dengan sasaran latihan.</p>
+<p>Kesalahan pertama ialah menyusun kalimat yang lancar tetapi tidak menyertakan definisi penghubung; tambahkan alasan tepat di dekat kesimpulan. Kesalahan kedua ialah mengubah simbol atau objek di tengah paragraf; pertahankan notasi awal atau jelaskan perubahan sebelum memakainya.</p>
 
-<p><strong>Catatan:</strong> Sediakan ruang bagi pembaca untuk menulis paragraf sendiri sebelum menampilkan kunci lengkap, lalu gunakan kunci untuk menelaah urutan dan alasan, bukan sekadar pilihan kata.</p>
+<p><strong>Catatan:</strong> Penyuntingan bahasa harus mempertahankan, bukan menggantikan, ketepatan alasan matematis.</p>
 
 </details>
-
 </details>
 
 <details>
@@ -2398,7 +2385,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Bukti rumpang adalah bukti yang satu atau lebih alasannya sengaja dihilangkan agar pembaca melengkapinya. Untuk setiap perpindahan dari pernyataan $P$ ke pernyataan $Q$, alasan yang diisi harus menyatakan definisi, sifat, atau hasil sebelumnya yang menjamin bahwa $Q$ mengikuti $P$. Simbol $\in$ menyatakan keanggotaan himpunan; misalnya $k\in\mathbb{Z$} berarti $k$ bilangan bulat.</p>
+<p>Bukti rumpang adalah bukti yang satu atau lebih alasannya sengaja dihilangkan agar pembaca melengkapinya. Untuk setiap perpindahan dari pernyataan $P$ ke pernyataan $Q$, alasan yang diisi harus menyatakan definisi, sifat, atau hasil sebelumnya yang menjamin bahwa $Q$ mengikuti $P$. Simbol $\in$ menyatakan keanggotaan himpunan; misalnya $k\in\mathbb{Z}$ berarti $k$ bilangan bulat.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan prosedur berikut: (1) baca pernyataan sebelum dan sesudah ruang kosong, (2) tentukan perubahan atau fakta yang digunakan, (3) pilih alasan yang sesuai, misalnya definisi, sifat penjumlahan persamaan, atau substitusi, dan (4) uji alasan itu dengan memastikan semua syaratnya terpenuhi. Jangan mengisi alasan hanya berdasarkan urutan kalimat.</p>
@@ -2640,229 +2627,210 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h2>Bab 12: Struktur dan Kerapian Paragraf Bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas cara menyusun bukti sebagai paragraf yang runtut, terbaca, dan memiliki hubungan jelas antara kalimat, persamaan, serta alasan matematis. Fokusnya ialah tata penyajian, bukan pengajaran metode pembuktian tertentu.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menyusun paragraf bukti agar tujuan, asumsi, langkah, dan simpulannya mudah diikuti. Fokusnya adalah penyajian tertulis, bukan pengembangan metode pembuktian baru.</p>
 
 <details>
 <summary><h3>A. Pembukaan bukti: menyatakan strategi dan asumsi awal</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Pembukaan bukti memberi pembaca orientasi sebelum rincian matematis disajikan. Kalimat awal yang baik menyebutkan pernyataan yang hendak dibuktikan, asumsi yang dipakai, dan arah penjelasan secara ringkas.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menulis pembukaan bukti yang menyebutkan pernyataan yang akan dibuktikan, strategi penyajian jika relevan, dan asumsi awal yang diperlukan. Pembukaan harus membedakan asumsi dari hal yang masih harus dibuktikan.</p>
+<p>Setelah membaca pembukaan, pembaca dapat mengenali klaim yang sedang dibuktikan dan mengetahui objek yang digunakan. Pembukaan juga membedakan asumsi soal dari fakta yang baru akan diperoleh dalam bukti.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Nyatakan objek yang sedang dibahas beserta syaratnya, misalnya “Ambil bilangan bulat genap $n$.”</li>
-  <li>Untuk teorema berbentuk “jika $P$, maka $Q$”, nyatakan bahwa bukti dimulai dengan mengasumsikan $P$ dan bertujuan memperoleh $Q$.</li>
-  <li>Sebutkan strategi secara singkat hanya jika informasi itu membantu pembaca mengikuti susunan bukti.</li>
+<li>Mulai dengan menyebut sasaran bukti, bukan mengulang seluruh soal tanpa fungsi.</li>
+<li>Nyatakan objek dan syaratnya, misalnya $r=p/q$ dengan $p,q\in\mathbb{Z}$ dan $q\ne0$.</li>
+<li>Berikan petunjuk alur secukupnya tanpa menggantikan penjelasan pada badan bukti.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk pernyataan bersyarat “jika $P$, maka $Q$”, $P$ disebut hipotesis dan $Q$ disebut kesimpulan. Pembukaan bukti langsung dapat menuliskan, “Andaikan $P$ berlaku. Kita akan menunjukkan bahwa $Q$ berlaku.” Kalimat tersebut menetapkan titik awal dan sasaran, tetapi tidak dengan sendirinya membuktikan $Q$.</p>
+<p><strong>Pembukaan bukti</strong> ialah kalimat atau kelompok kalimat pertama yang menetapkan sasaran, asumsi, serta konteks penalaran. Kata “misalkan” memperkenalkan objek yang memenuhi syarat; kata “akan ditunjukkan” menandai sasaran, bukan hasil yang sudah terbukti. Notasi $r=p/q$ menyatakan representasi rasional dengan penyebut tak nol.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Susun pembukaan dengan urutan: (1) sebutkan objek dan domainnya, (2) nyatakan hipotesis yang dipakai, (3) sebutkan sasaran pembuktian, dan (4) bila berguna, beri petunjuk strategi tanpa menggantikan langkah pembuktian. Contoh kerangka: “Ambil $x\in D$ dan andaikan $P(x)$. Kita akan menunjukkan bahwa $Q(x)$.”</p>
+<p>Susun pembukaan dengan urutan: (1) sebut klaim; (2) tulis asumsi awal yang relevan; (3) jelaskan rencana penyajian dalam satu kalimat bila membantu. Jangan memasukkan fakta yang tidak dipakai. Sebagai pola: “Misalkan ... . Akan ditunjukkan bahwa ... . Untuk itu, ... .” Rencana harus sesuai dengan isi bukti yang benar-benar mengikuti.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Pernyataan: jika $n$ bilangan bulat genap, maka $n^2$ genap. Pembukaan yang tertata ialah, “Ambil bilangan bulat $n$ dan andaikan $n$ genap. Kita akan menunjukkan bahwa $n^2$ genap.” Langkah pertama menetapkan domain $n$, langkah kedua menyatakan hipotesis, dan kalimat terakhir mengidentifikasi sasaran. Pembukaan ini belum mengklaim kesimpulan telah terbukti.</li>
-  <li><strong>Latihan 1:</strong> Tulis pembukaan bukti untuk pernyataan: jika $a$ dan $b$ bilangan bulat ganjil, maka $a+b$ genap. <strong>Kunci:</strong> “Ambil bilangan bulat $a$ dan $b$, dan andaikan keduanya ganjil. Kita akan menunjukkan bahwa $a+b$ genap.” Pembukaan ini menyebutkan domain, hipotesis, dan kesimpulan.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki pembukaan “Misalkan $x$ bilangan real. Jadi, $x^2\geq 0$” untuk membuktikan pernyataan bahwa kuadrat setiap bilangan real tidak negatif. <strong>Kunci:</strong> “Ambil sembarang bilangan real $x$. Kita akan menunjukkan bahwa $x^2\geq 0$.” Kata “jadi” dihapus karena kesimpulan belum didukung oleh alasan atau langkah pembuktian.</li>
+<li><strong>Contoh:</strong> Klaim: jika $r=p/q$ rasional dan $r>0$, maka $r+1>0$. Pembukaan dan bukti: “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$, $q\ne0$, dan $r>0$. Akan ditunjukkan bahwa $r+1>0$. Karena $r>0$ dan $1>0$, penjumlahan kedua ketaksamaan memberi $r+1>0+0=0$. Jadi, $r+1>0$.” Pembukaan menyebut objek, syarat, dan sasaran secara langsung.</li>
+<li><strong>Latihan 1:</strong> Tulis pembukaan untuk membuktikan bahwa jika $x>2$, maka $3x+1>7$. <strong>Kunci:</strong> “Misalkan $x>2$. Akan ditunjukkan bahwa $3x+1>7$.”</li>
+<li><strong>Latihan 2:</strong> Tulis pembukaan untuk klaim $r+2$ rasional ketika $r=p/q$ rasional. <strong>Kunci:</strong> “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$ dan $q\ne0$. Akan ditunjukkan bahwa $r+2$ rasional.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas penyusunan kalimat awal, penetapan asumsi, dan penyebutan sasaran. Pemilihan serta pembenaran metode pembuktian langsung atau kontraposisi dibahas dalam Buku 15, kontradiksi dalam Buku 16, dan logika proposisional atau predikat dalam Rumpun 01–02.</p>
+<p>Subbab ini mengatur kalimat pembuka, bukan mengajarkan metode langsung atau kontraposisi yang menjadi cakupan Buku 15, kontradiksi Buku 16, maupun penyangkal, kasus, dan konstruktif Buku 17. Pembahasan induksi Buku 18–19 serta logika Rumpun 01–02 juga tidak dikembangkan di sini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pembukaan yang jelas menyediakan bahan bagi badan bukti pada Subbab B: setiap langkah berikutnya harus berangkat dari asumsi yang telah dinyatakan dan bergerak menuju sasaran. Pembaca juga dapat mencocokkan pembukaan dengan penggunaan hipotesis dan kesimpulan yang dibahas dalam buku-buku lain di rumpun pembuktian matematis. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
+<p>Pembukaan yang jelas mempersiapkan pembaca untuk mengikuti badan bukti pada subbab B dan memudahkan pemeriksaan pada subbab E. Prinsip kejelasan matematis sejalan dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2, dan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 17. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menulis “Jelas bahwa $Q$” tepat setelah hipotesis $P$, padahal hubungan keduanya belum ditunjukkan; perbaikannya ialah menyatakan sasaran lalu menyediakan langkah beralasan. Kesalahan kedua ialah memperlakukan kesimpulan yang hendak dibuktikan sebagai asumsi; tandai dengan jelas mana yang diasumsikan dan mana yang akan diturunkan.</p>
+<p>Kesalahan pertama ialah menulis “jelas” tanpa menyebut asumsi yang relevan; gantilah dengan kalimat yang menyatakan objek dan syaratnya. Kesalahan kedua ialah menjanjikan alur yang tidak dilakukan; sesuaikan petunjuk pembukaan dengan isi bukti.</p>
 
-<p><strong>Catatan:</strong> Pastikan contoh pembukaan tidak mengandung klaim kesimpulan sebelum badan bukti memberikan alasan yang cukup.</p>
+<p><strong>Catatan:</strong> Pembukaan cukup ringkas selama semua asumsi yang diperlukan dinyatakan dengan tepat.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Badan bukti: memadukan kalimat dan persamaan tampilan</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Badan bukti bukan kumpulan simbol yang terpisah dari bahasa. Kalimat menjelaskan alasan dan hubungan antarlangkah, sedangkan persamaan tampilan membantu menonjolkan perhitungan yang panjang atau penting.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun badan bukti yang menghubungkan setiap persamaan dengan kalimat dan alasan yang sesuai. Pembaca juga dapat menjaga agar persamaan tampilan menjadi bagian dari tata bahasa paragraf, bukan rangkaian simbol yang terlepas.</p>
+<p>Pembaca dapat menelusuri alasan bagi setiap transformasi matematis yang digunakan. Persamaan tampilan ditempatkan pada bagian yang membantu keterbacaan, bukan sekadar untuk memperbesar tulisan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Perkenalkan persamaan dengan kalimat yang menjelaskan apa yang sedang dihitung atau ditunjukkan.</li>
-  <li>Nyatakan alasan perubahan bentuk, seperti definisi, sifat operasi, atau hasil yang telah diketahui.</li>
-  <li>Gunakan persamaan tampilan untuk rangkaian yang panjang atau penting, tetapi jelaskan maknanya sebelum atau sesudah rangkaian tersebut.</li>
+<li>Perkenalkan persamaan dengan kalimat yang menyatakan apa yang sedang dihitung atau dibandingkan.</li>
+<li>Jelaskan kesetaraan atau ketaksamaan yang tidak langsung terlihat dari baris simbol.</li>
+<li>Gunakan persamaan tampilan untuk rangkaian langkah yang panjang, dengan susunan sejajar bila sesuai.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan tampilan ialah persamaan yang ditempatkan pada baris tersendiri agar mudah dibaca. Jika sebuah baris menyatakan $A=B$, baris itu mengklaim kesamaan kedua ruas; dalam bukti, setiap perubahan dari satu baris ke baris berikutnya harus dapat ditelusuri ke definisi, asumsi, atau sifat yang sah.</p>
+<p><strong>Badan bukti</strong> ialah bagian antara pembukaan dan penutup yang menyajikan alasan, perhitungan, serta hubungan menuju simpulan. Persamaan tampilan ditulis terpisah dari paragraf, sedangkan persamaan sebaris berada di dalam kalimat. Notasi $a>0$ penting saat mengalikan ketaksamaan karena perkalian dengan bilangan positif mempertahankan arah ketaksamaan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menulis rangkaian persamaan: (1) tuliskan kalimat pengantar yang menyebut tujuan rangkaian, (2) tampilkan persamaan dalam urutan yang menjaga kesetaraan, (3) beri alasan untuk perubahan yang tidak langsung terlihat, dan (4) tutup dengan kalimat yang menghubungkan hasil perhitungan ke sasaran bukti.</p>
+<p>Gunakan urutan: (1) nyatakan langkah dengan kalimat pengantar; (2) tampilkan transformasi matematis; (3) sebutkan alasan jika perubahan tidak otomatis jelas; (4) simpulkan kaitannya dengan sasaran. Contoh susunan: “Karena $a>0$, mengalikan kedua ruas dengan $a$ mempertahankan arah ketaksamaan:” lalu tampilkan rangkaian persamaan. Hindari baris simbol yang tidak mempunyai hubungan gramatikal dengan kalimat di sekitarnya.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Buktikan bahwa jumlah dua bilangan bulat genap adalah genap. Ambil bilangan bulat genap $a$ dan $b$. Berdasarkan definisi bilangan genap, terdapat bilangan bulat $r$ dan $s$ sehingga $a=2r$ dan $b=2s$. Maka
-    <p>$$a+b=2r+2s=2(r+s).$$</p>
-    Karena $r+s$ bilangan bulat, bentuk tersebut menunjukkan bahwa $a+b$ adalah dua kali suatu bilangan bulat. Jadi, menurut definisi, $a+b$ genap. Kalimat pengantar menyebut operasi yang diperiksa, persamaan menampilkan perhitungan, dan kalimat penutup menerapkan definisi.</li>
-  <li><strong>Latihan 1:</strong> Rapikan langkah “$x=3k$, $y=3m$, $x+y=3k+3m=3(k+m)$” untuk membuktikan bahwa jumlah dua kelipatan tiga bilangan bulat adalah kelipatan tiga. <strong>Kunci:</strong> “Misalkan $x$ dan $y$ adalah kelipatan tiga. Berdasarkan definisi, terdapat bilangan bulat $k$ dan $m$ sehingga $x=3k$ dan $y=3m$. Karena itu,
-    <p>$$x+y=3k+3m=3(k+m).$$</p>
-    Karena $k+m$ bilangan bulat, $x+y$ merupakan kelipatan tiga.”</li>
-  <li><strong>Latihan 2:</strong> Perbaiki baris “$n^2-n=n(n-1)$, selesai” sebagai bagian bukti bahwa $n^2-n$ genap untuk setiap bilangan bulat $n$. <strong>Kunci:</strong> “Untuk setiap bilangan bulat $n$, bilangan $n$ dan $n-1$ berurutan. Salah satunya genap, sehingga hasil kalinya genap. Karena $n^2-n=n(n-1)$, diperoleh bahwa $n^2-n$ genap.” Baris pemfaktoran saja belum cukup; alasan tentang dua bilangan berurutan perlu dinyatakan.</li>
+<li><strong>Contoh:</strong> Misalkan $x>2$. Untuk menjelaskan hasil perkalian dengan bilangan positif, tulis: “Karena $3>0$, perkalian kedua ruas dengan $3$ mempertahankan arah ketaksamaan. Selanjutnya,” lalu tampilkan $3x>6$. “Menambahkan $1$ pada kedua ruas menghasilkan $3x+1>7$. Dengan demikian, klaim terbukti.” Kalimat menyatakan alasan, sedangkan persamaan menampilkan langkah inti.</li>
+<li><strong>Latihan 1:</strong> Rapikan langkah $x>1$, $2x>2$, $2x+4>6$ menjadi uraian. <strong>Kunci:</strong> “Misalkan $x>1$. Karena $2>0$, perkalian kedua ruas dengan $2$ memberi $2x>2$. Menambahkan $4$ pada kedua ruas menghasilkan $2x+4>6$.”</li>
+<li><strong>Latihan 2:</strong> Nyatakan bahwa $r+1=(p+q)/q$ jika $r=p/q$ dan $q\ne0$. <strong>Kunci:</strong> “Karena $q\ne0$, penjumlahan dapat ditulis dengan penyebut yang sama: $r+1=\frac pq+1=\frac pq+\frac qq=\frac{p+q}{q}$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas hubungan kalimat, persamaan, dan alasan dalam penyajian badan bukti. Teknik untuk menemukan atau memilih metode pembuktian tertentu tidak dibahas di sini; metode langsung dan kontraposisi termasuk Buku 15, kontradiksi Buku 16, contoh penyangkal, kasus, dan konstruktif Buku 17, serta induksi Buku 18–19.</p>
+<p>Subbab ini membahas keterpaduan prosa dan notasi, bukan dasar logika proposisional atau predikat dalam Rumpun 01–02. Pemilihan metode langsung atau kontraposisi tetap berada pada Buku 15; metode lain dan induksi mengikuti batas Buku 16–19.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab A menetapkan asumsi dan sasaran yang menjadi acuan badan bukti. Setelah rangkaian persamaan tersusun, Subbab C membahas tanda baca pada akhir persamaan dan Subbab D membahas cara menutup bukti secara tegas. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
+<p>Kalimat pengantar pada badan bukti melanjutkan orientasi dari subbab A, sementara penempatan persamaan diperiksa melalui daftar periksa subbab E. Anjuran menulis matematika secara terbaca berkaitan dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2, dan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 17. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menumpuk beberapa kesetaraan tanpa memberi alasan ketika perubahan tidak langsung terlihat; tambahkan penjelasan seperti “berdasarkan definisi” atau “dengan memfaktorkan”. Kesalahan kedua ialah mengakhiri bukti tepat setelah persamaan yang hasilnya belum dikaitkan dengan kesimpulan; tambahkan kalimat yang menyatakan makna hasil itu.</p>
+<p>Rangkaian simbol tanpa alasan membuat pembaca harus menebak hubungan antarlangkah; tambahkan kalimat penjelas. Sebaliknya, mengulang isi setiap simbol dengan prosa berlebihan membuat bukti lambat; pilih penjelasan pada titik yang membutuhkan alasan.</p>
 
-<p><strong>Catatan:</strong> Periksa setiap transisi antarbentuk aljabar dan pastikan kalimat di sekitarnya menerangkan fungsi persamaan tersebut.</p>
+<p><strong>Catatan:</strong> Persamaan tampilan harus menjadi bagian dari tata bahasa paragraf, bukan sisipan tanpa pengantar.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Tanda baca yang benar di akhir persamaan matematika</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Persamaan yang ditampilkan tetap menjadi bagian dari kalimat, sehingga tanda baca di akhirnya mengikuti struktur kalimat tersebut. Konsistensi tanda baca membantu pembaca mengetahui apakah uraian berlanjut, berakhir, atau mengantar simpulan.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat memilih tanda baca pada akhir persamaan tampilan berdasarkan perannya dalam kalimat atau paragraf. Pembaca dapat menyunting rangkaian persamaan agar tanda bacanya konsisten dan tidak mengaburkan hubungan antarkalimat.</p>
+<p>Penulis dapat memilih tanda baca yang sesuai pada akhir persamaan tampilan. Pembaca dapat mengenali hubungan antara persamaan dan kalimat yang mendahului atau mengikutinya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Persamaan yang menjadi bagian dari kalimat dapat diakhiri koma atau titik sesuai struktur kalimatnya.</li>
-  <li>Rangkaian persamaan yang diikuti penjelasan harus memiliki tanda baca yang menandai kelanjutan kalimat.</li>
-  <li>Persamaan terakhir dalam kalimat lengkap umumnya diakhiri titik, kecuali struktur kalimat menuntut tanda baca lain.</li>
+<li>Gunakan koma jika persamaan menjadi bagian dari kalimat yang masih berlanjut.</li>
+<li>Gunakan titik jika persamaan mengakhiri kalimat lengkap.</li>
+<li>Jangan menghilangkan tanda baca hanya karena baris tersebut memuat notasi matematika.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Tanda baca pada akhir persamaan tampilan mengikuti fungsi persamaan itu dalam kalimat. Misalnya, dalam kalimat “Karena $x=2k$, diperoleh,” persamaan tampilan setelahnya dapat diakhiri koma jika kalimat berlanjut; jika persamaan mengakhiri kalimat lengkap, gunakan titik. Persamaan itu sendiri tidak mengubah aturan tanda baca bahasa Indonesia.</p>
+<p><strong>Tanda baca persamaan</strong> ialah tanda baca bahasa yang ditempatkan sesudah ekspresi matematika untuk menandai hubungan sintaksisnya dengan kalimat. Contoh, “Dari $x>2$, diperoleh” mengantar persamaan; apabila persamaan menuntaskan kalimat, tanda titik diletakkan setelah ekspresi: $3x+1>7.$ Tanda baca bukan bagian dari nilai matematis ekspresi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan pemeriksaan berikut: (1) baca kalimat pengantar bersama persamaan sebagai satu kalimat, (2) tentukan apakah kalimat berlanjut setelah persamaan, (3) pilih koma, titik, atau tanda lain sesuai sintaksis, dan (4) periksa konsistensi tanda baca pada seluruh rangkaian. Contoh: “Oleh karena itu,” diikuti persamaan yang melanjutkan kalimat dapat berakhir dengan koma sebelum penjelasan berikutnya.</p>
+<p>Periksa dengan urutan berikut: (1) baca kalimat sebelum persamaan bersama persamaan itu; (2) tentukan apakah kalimat berlanjut sesudahnya; (3) pilih koma, titik, atau tanda baca lain sesuai fungsi; (4) periksa konsistensi pada seluruh naskah. Jangan meletakkan titik secara otomatis setelah setiap persamaan, dan jangan membiarkan persamaan akhir kalimat tanpa tanda baca dalam prosa formal.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Tulis dengan tanda baca yang sesuai: “Karena $a=2r$ dan $b=2s$, maka jumlahnya memenuhi $a+b=2r+2s=2(r+s)$ Karena $r+s$ bilangan bulat, jumlah itu genap.” Penyuntingan: “Karena $a=2r$ dan $b=2s$, diperoleh
-    <p>$$a+b=2r+2s=2(r+s),$$</p>
-    dengan $r+s$ bilangan bulat. Jadi, $a+b$ genap.” Koma menunjukkan bahwa kalimat berlanjut setelah persamaan, dan kalimat terakhir menyatakan akibatnya.</li>
-  <li><strong>Latihan 1:</strong> Tambahkan tanda baca yang tepat: “Dari $x=2k$ kita memperoleh
-    <p>$$x^2=4k^2$$</p>
-    sehingga $x^2$ genap.” <strong>Kunci:</strong> “Dari $x=2k$, kita memperoleh
-    <p>$$x^2=4k^2,$$</p>
-    sehingga $x^2$ genap.” Koma pada persamaan menandai bahwa kalimat belum selesai.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki tanda baca pada kalimat: “Karena $m$ bilangan bulat,
-    <p>$$2m$$</p>
-    adalah bilangan genap” jika kalimat tersebut mengakhiri paragraf. <strong>Kunci:</strong> “Karena $m$ bilangan bulat,
-    <p>$$2m$$
-    </p>
-    adalah bilangan genap.” Kalimat lengkap dapat diakhiri titik setelah kata “genap”; persamaan berada di tengah kalimat sehingga tidak perlu diberi titik tersendiri.</li>
+<li><strong>Contoh:</strong> Misalkan $x>2$. Karena $3>0$, perkalian kedua ruas dengan $3$ menghasilkan $3x>6$. Setelah menambahkan $1$ pada kedua ruas, diperoleh $3x+1>7$. Karena itu, $3x+1>7$. Titik pada dua persamaan terakhir menandai berakhirnya kalimat masing-masing; persamaan pertama juga diikuti titik karena kalimatnya lengkap.</li>
+<li><strong>Latihan 1:</strong> Tambahkan tanda baca yang tepat: “Karena $r=p/q$ dan $q\ne0$, maka $r+1=(p+q)/q$”. <strong>Kunci:</strong> “Karena $r=p/q$ dan $q\ne0$, maka $r+1=(p+q)/q$.” Titik mengakhiri kalimat lengkap.</li>
+<li><strong>Latihan 2:</strong> Lengkapi: “Dari $x>1$, karena $2>0$ diperoleh” lalu tampilkan $2x>2$ sebagai akhir kalimat. <strong>Kunci:</strong> “Dari $x>1$, karena $2>0$ diperoleh $2x>2$.” Titik ditempatkan setelah ekspresi.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas tanda baca dan keterpaduan sintaksis persamaan dalam paragraf bukti. Subbab ini tidak mengatur kebenaran matematis perubahan persamaan, yang dibahas melalui alasan tiap langkah dalam Subbab B; penalaran logika formal termasuk Rumpun 01–02.</p>
+<p>Subbab ini mengatur tanda baca dalam penyajian bukti, bukan simbol logika formal pada Rumpun 01–02. Ia tidak menetapkan metode pembuktian Buku 15–19; tanda baca yang benar tidak menggantikan alasan matematis yang sah.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab B menjelaskan cara memadukan persamaan dan kalimat, sedangkan subbab ini mengatur tanda baca yang menjaga hubungan keduanya. Penggunaan tanda baca yang konsisten membantu pembaca mengenali penutupan paragraf dan penanda akhir bukti pada Subbab D. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
+<p>Penerapan tanda baca melengkapi pembahasan persamaan pada subbab B dan mendukung pemeriksaan tata letak pada subbab E. Kerapian penulisan matematika berkaitan dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2, dan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 17. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menghilangkan koma setelah persamaan yang masih menjadi bagian dari kalimat; baca persamaan bersama kalimat sebelum dan sesudahnya, lalu tambahkan tanda yang diperlukan. Kesalahan kedua ialah memberi titik di tengah kalimat, kemudian memulai penjelasan berikutnya seolah-olah kalimat baru; sesuaikan tanda baca dengan struktur kalimat yang sebenarnya.</p>
+<p>Kesalahan umum ialah menganggap persamaan tampilan berdiri di luar tata bahasa sehingga titik selalu dihilangkan; perlakukan persamaan sebagai bagian kalimat. Kekeliruan lain ialah menaruh koma setelah persamaan yang menutup kalimat; cocokkan tanda dengan struktur kalimat.</p>
 
-<p><strong>Catatan:</strong> Terapkan aturan tanda baca secara konsisten dan sesuaikan dengan gaya penerbit tanpa mengubah hubungan sintaksis kalimat.</p>
+<p><strong>Catatan:</strong> Pilihan tanda baca sebaiknya konsisten, tetapi ketepatan sintaksis tetap menjadi pertimbangan utama.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Penutup bukti dan penggunaan penanda akhir bukti</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Penutup bukti menyatakan bahwa sasaran yang diumumkan pada pembukaan telah dicapai. Penanda akhir bukti membantu membedakan akhir bukti dari akhir bagian lain, tetapi tidak dapat menggantikan simpulan yang jelas.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menulis kalimat penutup yang mengaitkan hasil terakhir dengan kesimpulan teorema. Pembaca dapat menggunakan penanda akhir bukti secara konsisten tanpa menjadikannya pengganti bagi kesimpulan tertulis.</p>
+<p>Penulis dapat menutup bukti dengan kalimat yang secara eksplisit menghubungkan hasil akhir dan klaim. Penanda akhir digunakan secara konsisten dan ditempatkan setelah isi bukti, bukan setelah langkah yang belum lengkap.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Nyatakan secara eksplisit bahwa sasaran yang ditetapkan pada pembukaan telah diperoleh.</li>
-  <li>Tempatkan penanda seperti $\square$ setelah kalimat penutup, bukan setelah langkah yang belum menyatakan kesimpulan.</li>
-  <li>Gunakan satu kebiasaan penandaan secara konsisten dalam satu naskah, termasuk ketika bukti berakhir dengan persamaan.</li>
+<li>Kembalikan hasil akhir kepada klaim yang hendak dibuktikan.</li>
+<li>Hindari mengakhiri bukti hanya dengan perhitungan yang tidak diberi simpulan.</li>
+<li>Gunakan penanda seperti $\square$ sesuai konvensi dokumen dan secara konsisten.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Penanda akhir bukti, misalnya $\square$ atau $\blacksquare$, adalah lambang tipografis yang menunjukkan bahwa bukti telah selesai. Penanda tersebut bukan proposisi matematis dan tidak menggantikan kalimat yang menyatakan bahwa kesimpulan teorema telah diperoleh.</p>
+<p><strong>Penutup bukti</strong> ialah kalimat atau frasa akhir yang menegaskan tercapainya sasaran. <strong>Penanda akhir bukti</strong> ialah simbol tipografis, misalnya $\square$, yang menandai batas akhir bukti. Simbol tersebut tidak menyatakan teorema baru dan tidak membuktikan langkah sebelumnya; fungsinya murni sebagai penanda batas teks.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan urutan: (1) simpulkan hasil antara yang terakhir, (2) nyatakan bahwa hasil itu memenuhi kesimpulan yang diminta, dan (3) letakkan penanda akhir bukti setelah kalimat atau persamaan penutup. Jika kesimpulan sudah jelas dari kalimat terakhir, hindari pengulangan panjang yang tidak menambah informasi.</p>
+<p>Gunakan langkah berikut: (1) periksa apakah hasil terakhir benar-benar menjawab klaim; (2) tulis simpulan singkat, seperti “Dengan demikian, ...”; (3) tempatkan penanda akhir setelah simpulan jika gaya naskah menggunakannya; (4) pastikan hanya ada satu penanda untuk satu bukti. Jika simpulan berada di akhir kalimat, tanda baca dan posisi penanda mengikuti pedoman yang dipilih untuk keseluruhan dokumen.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Lengkapi penutup bukti bahwa jumlah dua bilangan bulat genap adalah genap. Setelah memperoleh $a+b=2(r+s)$ dengan $r+s$ bilangan bulat, tulis: “Menurut definisi bilangan genap, $a+b$ genap. Jadi, jumlah dua bilangan bulat genap adalah genap. $\square$” Kalimat pertama menerapkan definisi, kalimat kedua mengaitkan hasil dengan pernyataan yang dibuktikan, dan lambang menandai akhir bukti.</li>
-  <li><strong>Latihan 1:</strong> Perbaiki penutup “$x=2k$, selesai” dalam bukti bahwa $x$ genap. <strong>Kunci:</strong> “Karena $k$ bilangan bulat dan $x=2k$, menurut definisi bilangan genap, $x$ genap. $\square$” Bentuk $x=2k$ saja perlu dihubungkan dengan definisi dan kesimpulan.</li>
-  <li><strong>Latihan 2:</strong> Tambahkan penutup yang tepat setelah diperoleh bahwa untuk suatu bilangan bulat $t$, $u+v=5t$. Sasaran: membuktikan bahwa jumlah dua kelipatan lima bilangan bulat adalah kelipatan lima. <strong>Kunci:</strong> “Karena $t$ bilangan bulat dan $u+v=5t$, menurut definisi kelipatan lima, $u+v$ adalah kelipatan lima. Jadi, jumlah dua kelipatan lima bilangan bulat adalah kelipatan lima. $\square$”</li>
+<li><strong>Contoh:</strong> Klaim: jika $x>2$, maka $3x+1>7$. Bukti: “Misalkan $x>2$. Karena $3>0$, diperoleh $3x>6$. Menambahkan $1$ pada kedua ruas memberi $3x+1>7$. Jadi, klaim tersebut terbukti. $\square$” Simpulan merujuk pada klaim, kemudian penanda mengakhiri bukti.</li>
+<li><strong>Latihan 1:</strong> Tambahkan penutup pada bukti bahwa $x>1$ mengakibatkan $2x+4>6$. <strong>Kunci:</strong> “Dari $x>1$, karena $2>0$ diperoleh $2x>2$. Setelah menambahkan $4$, didapat $2x+4>6$. Jadi, klaim terbukti. $\square$”</li>
+<li><strong>Latihan 2:</strong> Perbaiki akhir bukti berikut: “Karena $r=p/q$, maka $r+1=(p+q)/q$.” <strong>Kunci:</strong> Tambahkan syarat $q\ne0$ dan simpulan: “Misalkan $r=p/q$ dengan $q\ne0$. Maka $r+1=(p+q)/q$, yang merupakan bilangan rasional. Jadi, $r+1$ rasional. $\square$”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas kalimat penutup dan penanda tipografis akhir bukti. Subbab ini tidak membahas cara menemukan bukti atau pemilihan metode; metode langsung dan kontraposisi termasuk Buku 15, kontradiksi Buku 16, contoh penyangkal, kasus, dan konstruktif Buku 17, serta induksi Buku 18–19.</p>
+<p>Subbab ini membahas penutupan editorial, bukan metode kontradiksi Buku 16 atau metode lain dalam Buku 15 dan Buku 17–19. Penanda akhir bukti juga bukan operator atau aturan inferensi dalam logika Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Penutup harus menjawab sasaran yang disebutkan pada Subbab A dan merangkum hubungan yang telah dibangun dalam badan bukti pada Subbab B. Subbab E menyediakan daftar periksa untuk memeriksa kelengkapan dan kerapian seluruh paragraf, termasuk penutupnya. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
+<p>Penutup mengikat badan bukti pada pembukaan subbab A dan menjadi unsur penting dalam daftar periksa subbab E. Penggunaan penanda dan kejelasan prosa berkaitan dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2, dan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 17. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menempatkan $\square$ setelah persamaan yang belum dihubungkan dengan kesimpulan; tambahkan kalimat yang menyatakan hasil sesuai definisi atau sasaran. Kesalahan kedua ialah menulis “terbukti” tanpa menyebut apa yang telah terbukti; sebutkan kembali kesimpulan secara ringkas sebelum penanda akhir.</p>
+<p>Penanda yang diletakkan sebelum simpulan membuat bukti tampak selesai terlalu dini; letakkan sesudah isi lengkap. Simpulan “terbukti” tanpa menyebut hasil yang dicapai kurang informatif; kaitkan kembali dengan klaim.</p>
 
-<p><strong>Catatan:</strong> Tetapkan satu bentuk penanda akhir bukti untuk seluruh bab dan pastikan letaknya tidak terpisah dari kalimat penutup.</p>
+<p><strong>Catatan:</strong> Bila format penerbit tidak memakai penanda simbolis, kalimat penutup yang tegas tetap memadai.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Daftar periksa keterbacaan dan kerapian tata letak</h3></summary>
 
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Pemeriksaan akhir menilai bukti sebagai teks matematis yang utuh: bukan hanya kebenaran langkah, melainkan juga kejelasan rujukan dan keteraturan tampilannya. Daftar periksa membantu menemukan gangguan kecil sebelum naskah diserahkan.</p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menilai sebuah bukti pendek dengan daftar periksa yang mencakup struktur, kelengkapan alasan, tanda baca, dan tata letak. Pembaca dapat mengusulkan perbaikan yang menunjuk langsung pada bagian teks yang perlu disunting.</p>
+<p>Penulis dapat memeriksa sekurang-kurangnya lima unsur: tujuan, asumsi, alasan, tanda baca, dan penutup. Hasil pemeriksaan ialah bukti yang konsisten secara notasi dan mudah ditelusuri tanpa mengubah makna matematis.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Periksa apakah objek, hipotesis, dan sasaran dinyatakan dengan jelas pada pembukaan.</li>
-  <li>Periksa apakah setiap lompatan antara dua langkah memiliki alasan dan apakah simbol diperkenalkan sebelum digunakan.</li>
-  <li>Periksa konsistensi notasi, tanda baca, pemenggalan paragraf, serta penanda akhir bukti.</li>
+<li>Periksa apakah simbol didefinisikan sebelum dipakai dan asumsi relevan dicantumkan.</li>
+<li>Pastikan setiap rangkaian persamaan memiliki hubungan yang dapat dibaca dalam kalimat.</li>
+<li>Seragamkan paragraf, tampilan persamaan, tanda baca, dan penanda akhir bukti.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Daftar periksa keterbacaan ialah serangkaian pertanyaan penyuntingan yang dipakai untuk menilai penyajian bukti, bukan untuk menggantikan pemeriksaan kebenaran matematis. Suatu langkah dinilai cukup terbaca jika pembaca dapat mengenali pernyataannya dan menemukan alasan yang membenarkan perpindahan dari langkah sebelumnya.</p>
+<p><strong>Keterbacaan</strong> ialah kemudahan pembaca dalam mengenali sasaran, mengikuti hubungan antarlangkah, serta membedakan asumsi dari simpulan. <strong>Kerapian tata letak</strong> ialah konsistensi penyajian paragraf, spasi, simbol, dan persamaan. Daftar periksa bukan jaminan kebenaran matematis; ia alat penyuntingan yang melengkapi pemeriksaan isi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Nilai draf dengan prosedur: (1) baca pembukaan dan tandai asumsi serta sasaran, (2) beri tanda pada setiap langkah yang alasannya belum tertulis, (3) periksa apakah semua simbol telah didefinisikan, (4) baca persamaan bersama kalimat dan tanda bacanya, lalu (5) pastikan penutup menyatakan kesimpulan dan memiliki penanda akhir yang konsisten. Revisi satu masalah tertentu pada satu waktu, kemudian baca ulang seluruh paragraf.</p>
+<p>Periksa naskah dalam dua lintasan. Lintasan isi: (1) cocokkan pembukaan dengan klaim; (2) telusuri setiap alasan dan syarat; (3) pastikan simpulan mengikuti langkah. Lintasan bentuk: (4) baca tanda baca bersama persamaan; (5) seragamkan notasi, baris, dan spasi; (6) cek penutup serta penanda. Bacalah bukti sekali lagi tanpa berhenti pada simbol, seolah-olah menjelaskannya kepada pembaca.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Telaah draf: “Ambil $n$ genap. $n=2k$. Maka $n^2=2k^2$. Jadi genap. $\square$” Perbaikan: “Ambil bilangan bulat genap $n$. Menurut definisi, terdapat bilangan bulat $k$ sehingga $n=2k$. Karena itu,
-    <p>$$n^2=(2k)^2=4k^2=2(2k^2).$$</p>
-    Karena $2k^2$ bilangan bulat, $n^2$ merupakan dua kali bilangan bulat, sehingga $n^2$ genap. $\square$” Perbaikan menetapkan domain, menyebut definisi, membetulkan kesetaraan yang keliru pada draf awal, dan menghubungkan hasil dengan definisi bilangan genap.</li>
-  <li><strong>Latihan 1:</strong> Telaah draf “Misalkan $a=4r$. Maka $a$ habis dibagi 4. $\square$” untuk membuktikan bahwa setiap kelipatan empat bilangan bulat habis dibagi empat. Tuliskan versi yang lebih rapi. <strong>Kunci:</strong> “Ambil sembarang kelipatan empat bilangan bulat $a$. Menurut definisi kelipatan empat, terdapat bilangan bulat $r$ sehingga $a=4r$. Karena itu, $a$ habis dibagi empat. $\square$” Versi ini menjelaskan domain, definisi yang dipakai, dan hubungan persamaan dengan kesimpulan.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki draf: “Jika $p$ ganjil, $p=2j+1$. $p+1=2j+2=2(j+1)$, jadi genap.” <strong>Kunci:</strong> “Ambil bilangan bulat ganjil $p$. Menurut definisi bilangan ganjil, terdapat bilangan bulat $j$ sehingga $p=2j+1$. Dengan demikian,
-    <p>$$p+1=(2j+1)+1=2j+2=2(j+1).$$</p>
-    Karena $j+1$ bilangan bulat, menurut definisi bilangan genap, $p+1$ genap.” Kunci ini memperjelas domain, memberi alasan definisional, serta menambahkan sasaran pada kalimat penutup.</li>
+<li><strong>Contoh:</strong> Draf: “Misalkan $x>2$. $3x>6$ $3x+1>7$.” Pemeriksaan menemukan bahwa langkah tidak dijelaskan dan persamaan tidak dipisahkan secara rapi. Revisi: “Misalkan $x>2$. Karena $3>0$, perkalian kedua ruas dengan $3$ memberi $3x>6$. Menambahkan $1$ pada kedua ruas menghasilkan $3x+1>7$. Jadi, klaim terbukti. $\square$” Revisi menambahkan alasan, hubungan kalimat, dan penutup.</li>
+<li><strong>Latihan 1:</strong> Sebutkan tiga hal yang perlu diperiksa pada bukti $x>1$ menuju $2x+4>6$. <strong>Kunci:</strong> Periksa bahwa $x>1$ dinyatakan sebagai asumsi; alasan mengalikan dengan $2$ menyebut $2>0$; penambahan $4$ dan simpulan $2x+4>6$ ditulis jelas dengan tanda baca tepat.</li>
+<li><strong>Latihan 2:</strong> Tinjau notasi $r=p/q$ dalam bukti bahwa $r+1$ rasional. <strong>Kunci:</strong> Pastikan $p,q\in\mathbb{Z}$ dan $q\ne0$ dinyatakan; tunjukkan $r+1=(p+q)/q$; tegaskan bahwa pembilang dan penyebut bilangan bulat serta penyebut tak nol, lalu simpulkan bahwa hasilnya rasional.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini menyediakan pemeriksaan editorial terhadap keterbacaan dan tata letak bukti, bukan prosedur untuk menghasilkan bukti dari nol. Penalaran khusus metode langsung atau kontraposisi dibahas dalam Buku 15, kontradiksi dalam Buku 16, contoh penyangkal, kasus, dan konstruktif dalam Buku 17, induksi dalam Buku 18–19, serta logika proposisional dan predikat dalam Rumpun 01–02.</p>
+<p>Daftar periksa ini menilai penyajian dan kelengkapan tulisan, bukan mengajarkan teknik pembuktian pada Buku 15–19. Ia juga tidak menggantikan studi formal logika proposisional atau predikat dalam Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Daftar periksa merangkum keterampilan dari Subbab A sampai D: pembukaan, badan bukti, tanda baca, dan penutup. Keterampilan ini juga mendukung telaah sejawat dalam rumpun pembuktian matematis, karena komentar yang baik menunjuk langkah tertentu dan menyarankan perbaikan yang dapat diperiksa. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
+<p>Daftar periksa merangkum pembukaan, badan, tanda baca, dan penutup dalam subbab A–D. Perhatian terhadap keterbacaan selaras dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2, dan Houston, K. (2009), <em>How to Think Like a Mathematician</em>, Bab 17. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Houston, K. (2009), How to Think Like a Mathematician, Bab 17.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menilai bukti hanya dari kerapian tampilan tanpa memeriksa kebenaran setiap transisi; periksa hubungan matematis dan penyajiannya secara terpisah. Kesalahan kedua ialah memberi komentar telaah sejawat yang terlalu umum, seperti “kurang jelas”; tunjukkan baris yang bermasalah dan sebutkan alasan atau definisi yang perlu dicantumkan.</p>
+<p>Pemeriksaan yang hanya merapikan tampilan tetapi mengabaikan asumsi dapat membiarkan celah matematis; periksa isi dan bentuk secara terpisah. Mengubah notasi saat penyuntingan tanpa mencocokkan seluruh bagian juga menimbulkan ketidakkonsistenan; lakukan pencarian menyeluruh setelah perubahan.</p>
 
-<p><strong>Catatan:</strong> Sertakan ruang bagi pembaca untuk mencatat lokasi masalah dan usulan revisi agar daftar periksa dapat dipakai dalam penyuntingan mandiri maupun telaah sejawat.</p>
+<p><strong>Catatan:</strong> Daftar periksa paling efektif digunakan setelah bukti selesai, bukan sebagai pengganti perencanaan awal.</p>
 
 </details>
 
@@ -3154,242 +3122,210 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h2>Bab 14: Kesalahan Penulisan Bukti yang Paling Umum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini mengidentifikasi cacat penulisan yang membuat bukti tidak sah, meskipun kesimpulannya mungkin benar. Pembaca berlatih menemukan cacat tersebut dan memperbaikinya dengan menuliskan asumsi, variabel, serta alasan setiap langkah secara eksplisit.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca mengenali cacat penalaran dan ketidakjelasan bahasa sebelum menerima sebuah bukti. Perhatian diarahkan pada hubungan antara asumsi, langkah pembuktian, dan kesimpulan, bukan pada pengembangan metode pembuktian khusus.</p>
 
 <details>
 <summary><h3>A. Penalaran melingkar dan mengandaikan yang dibuktikan</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini membedakan penggunaan kesimpulan sebagai premis dari penggunaan fakta yang sudah diketahui untuk menurunkan kesimpulan. Fokusnya adalah menemukan titik ketika argumen mulai bergantung pada klaim yang seharusnya dibuktikan.</p>
+<p><strong>Brief:</strong> Penalaran melingkar terjadi ketika klaim yang seharusnya dibuktikan diam-diam dipakai sebagai alasan untuk mencapai klaim itu sendiri.</p>
 
 <h4>Tujuan</h4>
-<p>Siswa dapat menandai bagian yang mengandaikan kesimpulan dalam sebuah argumen dan menulis ulang bukti dengan alasan yang tidak bergantung pada kesimpulan tersebut.</p>
+<p>Mahasiswa dapat menandai bagian yang mengandaikan kesimpulan dan menggantinya dengan alasan yang berdiri sendiri. Keberhasilan diukur dengan menunjukkan premis mana yang tersedia dan klaim mana yang belum boleh digunakan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Penalaran melingkar terjadi ketika kesimpulan, atau pernyataan yang setara dengannya, dipakai sebagai alasan untuk membuktikan kesimpulan itu.</li>
-  <li>Setiap baris bukti harus ditopang oleh asumsi yang dinyatakan, definisi, aksioma, atau hasil yang telah dibuktikan dan boleh digunakan.</li>
-  <li>Perbaikan dimulai dengan menghapus asumsi tak beralasan, lalu membangun kembali rantai alasan dari hipotesis.</li>
+<li>Bedakan asumsi yang memang diberikan dari kesimpulan yang sedang dibuktikan.</li>
+<li>Periksa apakah sebuah baris hanya mengulang klaim dengan kata atau simbol berbeda.</li>
+<li>Tuntut alasan untuk setiap implikasi, termasuk ketika alasan itu tampak jelas.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk klaim berbentuk $P\Rightarrow Q$, bukti melingkar terjadi jika penulis menggunakan $Q$ sebagai premis untuk memperoleh $Q$, tanpa menunjukkan bahwa $Q$ mengikuti dari $P$ dan fakta lain yang telah dibenarkan. Sebuah bukti yang sah harus menjadikan hipotesis $P$ dan fakta yang tersedia sebagai dasar, bukan kesimpulan $Q$ yang belum terbukti.</p>
+<p>Bukti melingkar adalah argumen yang memakai kesimpulan $Q$ sebagai premis, secara langsung atau melalui langkah perantara, ketika tujuan bukti adalah menetapkan $Q$. Misalnya, untuk klaim “jika $7\mid n$, maka $7\mid 3n$”, definisi keterbagian menyatakan bahwa $7\mid n$ berarti $n=7k$ untuk suatu bilangan bulat $k$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa kemungkinan penalaran melingkar, lakukan langkah berikut:</p>
-<ol>
-  <li>Tulis hipotesis dan kesimpulan klaim secara terpisah.</li>
-  <li>Tandai setiap alasan yang dipakai untuk mendukung kesimpulan.</li>
-  <li>Periksa apakah ada alasan yang menyatakan kesimpulan itu sendiri atau pernyataan setara yang belum dibuktikan.</li>
-  <li>Ganti alasan tersebut dengan penurunan yang bermula dari hipotesis dan fakta yang sudah dibenarkan.</li>
-</ol>
+<p>Audit argumen dengan urutan berikut: (1) tulis asumsi yang diberikan; (2) tulis kesimpulan sasaran; (3) tandai setiap baris yang memakai sasaran atau pernyataan yang setara dengannya; (4) hapus baris tersebut dan cari derivasi yang hanya memakai asumsi serta definisi. Untuk contoh di atas, dari $n=7k$ diperoleh $3n=21k=7(3k)$; karena $3k$ bilangan bulat, definisi memberi $7\mid 3n$.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: jumlah dua bilangan ganjil adalah genap. Argumen cacat: “Jumlahnya genap karena jumlahnya dapat ditulis sebagai dua kali suatu bilangan.” Alasan ini mengulang isi kesimpulan tanpa menjelaskan mengapa bentuk tersebut berlaku. Perbaikan: Misalkan $a$ dan $b$ bilangan ganjil. Berdasarkan definisi bilangan ganjil, terdapat bilangan bulat $m$ dan $n$ sehingga $a=2m+1$ dan $b=2n+1$. Maka $a+b=(2m+1)+(2n+1)=2(m+n+1)$. Karena $m+n+1$ bilangan bulat, definisi bilangan genap menunjukkan bahwa $a+b$ genap.</li>
-  <li><strong>Latihan 1:</strong> Tinjau argumen untuk klaim “Jika $n$ genap, maka $n^2$ genap”: “Karena $n^2$ genap, terdapat bilangan bulat $k$ sehingga $n^2=2k$.” Sebutkan cacatnya dan tulis perbaikan. <strong>Kunci:</strong> Argumen itu mengandaikan kesimpulan $n^2$ genap, sehingga melingkar. Perbaikan: Karena $n$ genap, terdapat bilangan bulat $m$ sehingga $n=2m$. Maka $n^2=(2m)^2=2(2m^2)$. Karena $2m^2$ bilangan bulat, $n^2$ genap.</li>
-  <li><strong>Latihan 2:</strong> Periksa argumen “Jika $x=y$, maka $x+3=y+3$; hal ini benar karena $x+3=y+3$.” Tulis versi yang tidak melingkar. <strong>Kunci:</strong> Alasan yang diberikan mengulang kesimpulan. Dari hipotesis $x=y$, tambahkan $3$ pada kedua ruas. Sifat penjumlahan pada kesamaan menghasilkan $x+3=y+3$.</li>
+<li><strong>Contoh:</strong> Klaim: jika $7\mid n$, maka $7\mid 3n$. Bukti yang sah: tulis $n=7k$ dengan $k$ bilangan bulat. Maka $3n=7(3k)$ dan $3k$ bilangan bulat, sehingga $7\mid 3n$. Bukti ini tidak memakai kesimpulan sebagai premis, melainkan mengembangkan asumsi melalui definisi.</li>
+<li><strong>Latihan 1:</strong> Periksa argumen “$A\cap B\subseteq A$ sebab setiap anggota irisan tentu anggota $A$.” <strong>Kunci:</strong> Ini bukan penalaran melingkar jika klaim tersebut dibuktikan dari definisi irisan: ambil $x\in A\cap B$. Definisi memberi $x\in A$ dan $x\in B$, sehingga $x\in A$. Jika kesimpulan $x\in A$ hanya dinyatakan ulang tanpa definisi atau alasan, penjelasannya belum lengkap.</li>
+<li><strong>Latihan 2:</strong> Perbaiki “Jika $|x|<3$, maka $|x|<4$, sebab $|x|<4$.” <strong>Kunci:</strong> Dari asumsi $|x|<3$ dan ketaksamaan $3<4$, sifat transitif memberi $|x|<4$. Alasan terakhir memakai asumsi, bukan mengandaikan kesimpulan.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas diagnosis dan perbaikan penalaran melingkar pada tingkat penulisan. Pemilihan metode pembuktian langsung atau kontraposisi dibahas dalam Buku 15, pembuktian kontradiksi dalam Buku 16, serta logika proposisional dan predikat dalam Rumpun 01–02.</p>
+<p>Subbab ini mendiagnosis penggunaan kesimpulan sebagai premis; ia tidak mengajarkan metode pembuktian langsung atau kontraposisi secara sistematis (Buku 15), kontradiksi (Buku 16), maupun perangkat logika formal (Rumpun 01–02).</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menjadi dasar untuk memeriksa arah penalaran pada Subbab B. Kebiasaan memisahkan hipotesis dan kesimpulan juga mendukung penulisan bukti yang tertib dalam Buku 15–19. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Pemeriksaan premis dan kesimpulan menjadi dasar penyuntingan bukti pada subbab E. Pembahasan ini sejalan dengan latihan mengevaluasi argumen dalam Chartrand et al. (2018), <em>Mathematical Proofs</em>, Bab 3.4, dan Hammack (2018), <em>Book of Proof</em>, Bab 4. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat mengira pengulangan kesimpulan dengan kata-kata berbeda sebagai alasan baru; perbaikannya adalah meminta dasar yang dapat ditelusuri ke hipotesis atau fakta yang telah dibuktikan. Pembaca juga dapat menghapus seluruh langkah yang tampak mencurigakan tanpa membangun pengganti; perbaikannya adalah menyusun rantai alasan baru secara eksplisit, seperti memakai definisi genap dalam contoh.</p>
+<p>Kesalahan khasnya ialah menyamarkan kesimpulan sebagai “jelas” atau mengulangnya dengan notasi lain. Perbaikannya adalah menuliskan asumsi secara eksplisit, lalu menyebut definisi atau hasil yang membenarkan setiap langkah.</p>
 
-<p><strong>Catatan:</strong> Naskah perlu menandai dengan jelas kalimat cacat dan versi perbaikannya agar perbedaan keduanya tampak.</p>
+<p><strong>Catatan:</strong> Kesimpulan yang benar tetap memerlukan alasan yang tidak bergantung pada kesimpulan itu sendiri.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Menulis bukti dari belakang tanpa membalik arah implikasi</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini menunjukkan bahwa menemukan kondisi yang menghasilkan kesimpulan belum tentu membuktikan klaim dengan arah yang diminta. Pembaca berlatih membedakan klaim $P\Rightarrow Q$ dari klaim kebalikannya $Q\Rightarrow P$.</p>
+<p><strong>Brief:</strong> Menelusuri syarat yang dapat menghasilkan kesimpulan berguna untuk merancang bukti, tetapi urutan penemuan itu tidak otomatis menjadi bukti yang sah.</p>
 
 <h4>Tujuan</h4>
-<p>Siswa dapat mengenali pembalikan arah implikasi dalam argumen dan menyusun bukti yang berangkat dari hipotesis yang benar-benar dinyatakan.</p>
+<p>Mahasiswa dapat membedakan langkah ekuivalen dari implikasi satu arah saat menulis ulang argumen. Ukurannya ialah kemampuan menunjukkan arah yang benar dan menyusun kembali alasan dari asumsi menuju kesimpulan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Perhitungan yang dimulai dari kesimpulan dapat menghasilkan syarat yang cukup untuk kesimpulan, tetapi belum membuktikan bahwa hipotesis menjamin kesimpulan.</li>
-  <li>Pernyataan $P\Rightarrow Q$ berbeda dari pernyataan $Q\Rightarrow P$; salah satunya tidak otomatis membuktikan yang lain.</li>
-  <li>Setiap rangkaian persamaan perlu diperiksa arah kesetaraannya, terutama ketika operasi seperti menguadratkan dapat menghilangkan informasi tanda.</li>
+<li>Simbol $\Rightarrow$ menyatakan satu arah, sedangkan $\Leftrightarrow$ menyatakan dua arah.</li>
+<li>Langkah yang dikerjakan dari kesimpulan ke asumsi hanya membantu menemukan rencana.</li>
+<li>Setiap transformasi aljabar atau himpunan harus mempertahankan arah yang diperlukan.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Implikasi $P\Rightarrow Q$ menyatakan bahwa jika $P$ benar, maka $Q$ benar. Implikasi baliknya adalah $Q\Rightarrow P$. Kedua pernyataan itu tidak setara secara umum. Dalam rangkaian transformasi, langkah $A\Rightarrow B$ saja tidak membenarkan penggantian $A$ dengan $B$ pada arah sebaliknya.</p>
+<p>Pernyataan $P\Rightarrow Q$ menyatakan bahwa dari $P$ dapat disimpulkan $Q$; pernyataan itu tidak dengan sendirinya menyatakan $Q\Rightarrow P$. Sebagai contoh, $|x|<2$ mengakibatkan $|x|<5$, tetapi $|x|<5$ tidak mengakibatkan $|x|<2$. Karena itu, penulisan dari belakang harus dibalik menjadi rangkaian alasan yang berawal dari asumsi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa bukti yang disusun dari belakang:</p>
-<ol>
-  <li>Nyatakan klaim dalam bentuk hipotesis $P$ dan kesimpulan $Q$.</li>
-  <li>Catat arah setiap langkah: apakah $A\Rightarrow B$, $B\Rightarrow A$, atau $A\Leftrightarrow B$?</li>
-  <li>Pastikan ada rantai yang berawal dari $P$ dan berakhir pada $Q$, atau berikan alasan untuk setiap kesetaraan dua arah yang dipakai.</li>
-  <li>Uji apakah operasi yang digunakan mempertahankan arah; jangan menganggap langkah yang tidak dapat dibalik sebagai kesetaraan.</li>
-</ol>
+<p>Untuk menguji rancangan: (1) tandai arah yang dibutuhkan, misalnya $P\Rightarrow Q$; (2) beri label pada setiap transformasi sebagai ekuivalensi atau implikasi satu arah; (3) jika penelusuran berjalan $Q\Rightarrow R\Rightarrow P$, jangan menyebutnya bukti $P\Rightarrow Q$; (4) mulai lagi dari $P$ dan tunjukkan bahwa langkah-langkah yang sah berujung pada $Q$. Ekuivalensi dapat dibalik, implikasi satu arah tidak.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: jika $x=2$, maka $x^2=4$. Argumen cacat: “Dari $x^2=4$, diperoleh $x=2$, jadi klaim terbukti.” Langkah tersebut tidak sah karena $x^2=4$ juga memungkinkan $x=-2$, dan argumen dimulai dari kesimpulan. Perbaikan: Dari hipotesis $x=2$, kuadratkan kedua ruas. Maka $x^2=2^2=4$, sebagaimana diminta.</li>
-  <li><strong>Latihan 1:</strong> Klaim: jika $n$ kelipatan $6$, maka $n$ genap. Periksa argumen “Misalkan $n=2k$, maka $n$ genap.” <strong>Kunci:</strong> Argumen itu hanya mengasumsikan bahwa $n$ genap dan tidak menggunakan hipotesis bahwa $n$ kelipatan $6$. Perbaikan: Karena $n$ kelipatan $6$, terdapat bilangan bulat $m$ sehingga $n=6m=2(3m)$. Karena $3m$ bilangan bulat, $n$ genap.</li>
-  <li><strong>Latihan 2:</strong> Untuk klaim “Jika $a=b$, maka $a+1=b+1$”, nilai argumen “Dari $a+1=b+1$, kurangi $1$ pada kedua ruas sehingga $a=b$.” <strong>Kunci:</strong> Argumen tersebut menunjukkan arah kebalikan, yaitu bahwa kesimpulan mengakibatkan hipotesis. Perbaikan untuk arah yang diminta: Dari $a=b$, tambahkan $1$ pada kedua ruas. Diperoleh $a+1=b+1$.</li>
+<li><strong>Contoh:</strong> Buktikan jika $|x|<2$, maka $|x|<5$. Dari asumsi $|x|<2$ dan $2<5$, sifat transitif ketaksamaan menghasilkan $|x|<5$. Penelusuran dari sasaran mungkin mengamati bahwa $|x|<5$ berlaku pada rentang yang lebih luas, tetapi rentang itu tidak membuktikan asumsi yang lebih kuat. Bukti sah harus bergerak dari batas $2$ ke batas $5$.</li>
+<li><strong>Latihan 1:</strong> Nilai langkah “$|x|<5$, maka $|x|<2$.” <strong>Kunci:</strong> Langkah itu tidak sah. Ambil $x=3$: $|3|<5$ benar, sedangkan $|3|<2$ salah. Contoh ini menggugurkan implikasi terbalik.</li>
+<li><strong>Latihan 2:</strong> Lengkapi bukti bahwa $A\cap B\subseteq B$. <strong>Kunci:</strong> Ambil sembarang $x\in A\cap B$. Dari definisi irisan, $x\in A$ dan $x\in B$. Maka $x\in B$, sehingga setiap anggota $A\cap B$ merupakan anggota $B$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas arah implikasi sebagai masalah penulisan dan pemeriksaan langkah. Pembahasan metode pembuktian langsung dan kontraposisi secara sistematis merupakan materi Buku 15; pembuktian kontradiksi, contoh penyangkal, kasus, pembuktian konstruktif, dan induksi berada dalam Buku 16–19. Logika proposisional formal berada dalam Rumpun 01–02.</p>
+<p>Fokusnya adalah menjaga arah langkah saat menyunting bukti, bukan mengembangkan metode langsung atau kontraposisi (Buku 15). Subbab ini juga tidak mengajarkan pembuktian dengan kontradiksi (Buku 16) atau teori logika formal (Rumpun 01–02).</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini melanjutkan pemeriksaan alasan yang diperkenalkan pada Subbab A dan menyiapkan perhatian terhadap setiap simbol serta variabel pada Subbab C. Pemeriksaan arah juga diperlukan ketika membaca dan menelaah bukti pada bab-bab pembuktian berikutnya dalam rumpun 03. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Kebiasaan menandai arah implikasi mendukung pemeriksaan penalaran melingkar pada A dan prosedur audit pada E. Rujukan terkait ialah Chartrand et al. (2018), <em>Mathematical Proofs</em>, Bab 3.4, serta Hammack (2018), <em>Book of Proof</em>, Bab 4. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat menganggap bahwa menyelesaikan persamaan yang berasal dari kesimpulan membuktikan arah klaim semula; perbaikannya adalah menulis ulang rantai dari hipotesis menuju kesimpulan. Pembaca juga dapat menyamakan implikasi dengan kesetaraan; perbaikannya adalah mencatat secara eksplisit apakah setiap langkah dapat dibalik.</p>
+<p>Kesalahan yang sering terjadi ialah mengubah “jika $P$, maka $Q$” menjadi “jika $Q$, maka $P$” tanpa bukti. Perbaikannya: uji arah balik dengan mencari keadaan ketika $Q$ benar tetapi $P$ salah, lalu tulis bukti dalam arah yang diminta.</p>
 
-<p><strong>Catatan:</strong> Contoh perlu menonjolkan arah panah pada klaim dan arah langkah cacat tanpa mengaburkan pembahasan dengan metode pembuktian lain.</p>
+<p><strong>Catatan:</strong> Penalaran mundur dapat menjadi alat perencanaan, tetapi naskah akhir harus membenarkan arah klaim yang dinyatakan.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Memakai variabel bebas yang tidak pernah diperkenalkan</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini membahas tanggung jawab penulis untuk menyatakan asal-usul variabel dan batas domainnya. Variabel yang muncul tanpa pengenalan dapat membuat langkah yang tampak wajar menjadi tidak terdefinisi atau tidak dapat dibenarkan.</p>
+<p><strong>Brief:</strong> Simbol yang muncul tanpa asal-usul membuat pembaca tidak mengetahui objek apa yang sedang dibicarakan atau syarat apa yang harus dipenuhi.</p>
 
 <h4>Tujuan</h4>
-<p>Siswa dapat menemukan variabel yang belum diperkenalkan dalam bukti dan memperbaiki penulisannya dengan menyebutkan kuantitas, domain, serta hubungan yang diperlukan.</p>
+<p>Mahasiswa dapat mengidentifikasi variabel yang belum diperkenalkan, kuantor yang tidak jelas, serta syarat keanggotaan yang hilang. Ukurannya ialah kemampuan menulis ulang bukti dengan objek dan ruang lingkupnya dinyatakan terang.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Variabel dalam bukti perlu diperkenalkan sebagai variabel sembarang, unsur tertentu, atau kuantitas yang keberadaannya dijamin oleh definisi.</li>
-  <li>Domain variabel harus disebutkan saat relevan, misalnya $n\in\mathbb{Z}$ sebelum memakai definisi bilangan genap.</li>
-  <li>Simbol baru seperti $k$ tidak boleh digunakan seolah-olah keberadaan atau sifatnya sudah jelas tanpa alasan.</li>
+<li>Perkenalkan objek sebelum menggunakannya, misalnya “ambil $x\in A\cap B$”.</li>
+<li>Jelaskan variabel saksi dan syarat yang dipenuhinya.</li>
+<li>Bedakan variabel yang dipilih sembarang dari variabel yang didefinisikan khusus.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Variabel terikat diperkenalkan oleh suatu kuantifikasi, misalnya “untuk setiap $n\in\mathbb{Z}$”. Variabel bebas dalam uraian matematis adalah simbol yang nilainya tidak ditentukan oleh kuantifikasi atau penetapan yang sesuai pada konteks tersebut. Dalam bukti, setiap simbol yang dipakai harus memiliki rujukan yang jelas; sebagai contoh, definisi “$n$ genap” adalah terdapat $k\in\mathbb{Z}$ sehingga $n=2k$.</p>
+<p>Variabel bebas dalam tulisan bukti adalah simbol yang penggunaannya tidak terikat oleh pernyataan atau pilihan objek yang telah dinyatakan. Untuk keterbagian, $7\mid n$ berarti terdapat bilangan bulat $k$ sehingga $n=7k$; simbol $k$ perlu diperkenalkan sebagai bilangan bulat saksi. Untuk himpunan, $x\in A\cap B$ berarti $x\in A$ dan $x\in B$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk memperbaiki variabel yang tidak diperkenalkan:</p>
-<ol>
-  <li>Lingkari semua simbol variabel dalam setiap baris.</li>
-  <li>Untuk setiap simbol, tuliskan apakah simbol itu sudah ditetapkan, dipilih sembarang, atau diperoleh dari definisi maupun hipotesis.</li>
-  <li>Tambahkan domainnya, seperti $\mathbb{Z}$, jika domain tersebut diperlukan untuk menilai langkah.</li>
-  <li>Jika variabel baru diperlukan, nyatakan keberadaannya beserta alasan dan sifat yang dipenuhi.</li>
-</ol>
+<p>Periksa setiap simbol dengan langkah berikut: (1) lingkari kemunculan pertamanya; (2) pastikan kalimat sebelumnya telah menetapkan objek atau domainnya; (3) untuk saksi, nyatakan keberadaan dan syaratnya; (4) untuk klaim tentang semua anggota, nyatakan bahwa objek dipilih sembarang; (5) cek bahwa kesimpulan memakai objek yang sama. Contoh pola: “Ambil sembarang $x\in A\cap B$. Maka …” bukan sekadar “Maka $x\in B$.”</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: kuadrat bilangan genap adalah genap. Argumen cacat: “Misalkan $n$ genap. Maka $n=2k$, sehingga $n^2=4k^2$ dan $n^2$ genap.” Simbol $k$ belum diperkenalkan. Perbaikan: Misalkan $n\in\mathbb{Z}$ genap. Berdasarkan definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, $n^2$ genap.</li>
-  <li><strong>Latihan 1:</strong> Perbaiki kalimat bukti “Misalkan $n$ ganjil. Maka $n=2j+1$, jadi $n+1$ genap” dengan memperkenalkan semua variabel dan domainnya. <strong>Kunci:</strong> Misalkan $n\in\mathbb{Z}$ ganjil. Berdasarkan definisi bilangan ganjil, terdapat $j\in\mathbb{Z}$ sehingga $n=2j+1$. Maka $n+1=2j+2=2(j+1)$. Karena $j+1\in\mathbb{Z}$, definisi bilangan genap menunjukkan bahwa $n+1$ genap.</li>
-  <li><strong>Latihan 2:</strong> Identifikasi kekurangan pada kalimat “Ambil $x$ sehingga $x+5=12$” jika kalimat itu digunakan untuk membuktikan bahwa persamaan tersebut memiliki penyelesaian bilangan bulat. Tulis perbaikannya. <strong>Kunci:</strong> Kalimat itu mengandaikan adanya penyelesaian yang justru perlu ditunjukkan. Perbaikan: Tetapkan $x=7$. Karena $7\in\mathbb{Z}$ dan $7+5=12$, persamaan $x+5=12$ memiliki penyelesaian bilangan bulat.</li>
+<li><strong>Contoh:</strong> Klaim $A\cap B\subseteq B$. Bukti lengkap: Ambil sembarang $x\in A\cap B$. Berdasarkan definisi irisan, $x\in A$ dan $x\in B$. Dengan demikian, $x\in B$. Karena $x$ dipilih sembarang dari $A\cap B$, setiap anggota irisan merupakan anggota $B$, sehingga $A\cap B\subseteq B$. Pemilihan $x$ dan alasan keanggotaan dinyatakan eksplisit.</li>
+<li><strong>Latihan 1:</strong> Perbaiki “Karena $7\mid n$, tulis $n=7k$; maka $7\mid 3n$.” <strong>Kunci:</strong> Tulis: “Karena $7\mid n$, menurut definisi terdapat bilangan bulat $k$ sehingga $n=7k$. Maka $3n=21k=7(3k)$. Karena $3k$ bilangan bulat, definisi keterbagian memberi $7\mid 3n$.” Asal-usul dan sifat $k$ kini jelas.</li>
+<li><strong>Latihan 2:</strong> Perbaiki “Maka $|x|<4$” dalam bukti tanpa konteks. <strong>Kunci:</strong> Jika klaim yang hendak dibuktikan ialah “untuk setiap $x$ dengan $|x|<3$, berlaku $|x|<4$”, tulis: “Ambil sembarang $x$ yang memenuhi $|x|<3$. Karena $3<4$, diperoleh $|x|<4$.” Objek dan asumsi dinyatakan sebelum dipakai.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas pengenalan variabel, domain, dan penggunaan definisi dalam penulisan bukti. Pembahasan formal tentang kuantor dan variabel terikat berada dalam Rumpun 01–02, sedangkan metode pembuktian khusus dibahas dalam Buku 15–19.</p>
+<p>Subbab ini membahas keterlacakan simbol dalam prosa dan notasi, bukan teori kuantor atau logika predikat (Rumpun 02). Ia juga tidak membahas pembuktian universal dengan metode khusus, yang berada dalam cakupan Buku 15–19.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menerapkan disiplin alasan dari Subbab A dan B pada simbol yang digunakan. Pengenalan variabel yang jelas juga menjadi prasyarat bagi latihan bukti pendek dan telaah sejawat pada bagian lain rumpun 03. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Penetapan objek yang rapi membantu menguji klaim universal pada D dan menerapkan daftar periksa pada E. Perhatian terhadap kejelasan langkah sejalan dengan Chartrand et al. (2018), <em>Mathematical Proofs</em>, Bab 3.4, dan Hammack (2018), <em>Book of Proof</em>, Bab 4. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat menganggap simbol seperti $k$ otomatis merupakan bilangan bulat; perbaikannya adalah menulis $k\in\mathbb{Z}$ saat memperkenalkannya. Pembaca dapat pula memakai huruf yang sama untuk dua kuantitas berbeda; perbaikannya adalah mengganti salah satu simbol dan menjelaskan hubungan antara keduanya.</p>
+<p>Kesalahan khasnya ialah memakai huruf tanpa menyatakan asalnya atau menganggap pembaca dapat menebak domainnya. Perbaikannya adalah memperkenalkan objek, menyebut syaratnya, dan menggunakan simbol yang sama secara konsisten.</p>
 
-<p><strong>Catatan:</strong> Penyunting perlu memastikan bahwa setiap simbol yang diperkenalkan melalui definisi disertai domain dan sifat yang tepat.</p>
+<p><strong>Catatan:</strong> Setiap simbol yang penting bagi kesimpulan perlu memiliki asal-usul yang dapat ditelusuri.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Membuktikan klaim universal hanya dengan satu contoh</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini membedakan ilustrasi kasus tertentu dari bukti yang mencakup seluruh objek dalam suatu domain. Pembaca memeriksa apakah jangkauan bukti sesuai dengan kata seperti “setiap” atau “semua” pada klaim.</p>
+<p><strong>Brief:</strong> Satu contoh dapat mengilustrasikan pola atau menggugurkan klaim universal, tetapi umumnya tidak cukup untuk membuktikan bahwa sifat berlaku bagi semua objek.</p>
 
 <h4>Tujuan</h4>
-<p>Siswa dapat menjelaskan mengapa satu contoh tidak membuktikan klaim universal dan memperbaiki bukti dengan mempertimbangkan unsur sembarang dari domain yang dinyatakan.</p>
+<p>Mahasiswa dapat membedakan contoh ilustratif, contoh penyangkal, dan bukti untuk klaim universal. Ukurannya ialah kemampuan menjelaskan mengapa pilihan sembarang diperlukan untuk membuktikan pernyataan “untuk setiap”.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Klaim universal membicarakan setiap unsur dalam domain, bukan hanya satu nilai yang dipilih.</li>
-  <li>Contoh tertentu dapat mengilustrasikan definisi atau menunjukkan bahwa suatu klaim universal salah jika contoh itu merupakan contoh penyangkal, tetapi tidak membuktikan klaim universal benar.</li>
-  <li>Penulisan “ambil sembarang unsur” perlu diikuti alasan yang tidak bergantung pada nilai khusus unsur tersebut.</li>
+<li>Satu kasus yang berhasil hanya memastikan klaim pada objek yang dipilih.</li>
+<li>Satu kasus yang gagal cukup menunjukkan bahwa klaim universal salah.</li>
+<li>Bukti universal harus mencakup objek sembarang yang memenuhi asumsi.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Klaim universal berbentuk $\forall x\in D,\ P(x)$ menyatakan bahwa untuk setiap $x$ dalam domain $D$, pernyataan $P(x)$ benar. Memverifikasi $P(a)$ untuk satu unsur $a\in D$ hanya membuktikan kasus tersebut, bukan seluruh klaim universal. Untuk membuktikan klaim universal, penulis biasanya menetapkan unsur sembarang $x\in D$ lalu menunjukkan $P(x)$ tanpa memakai sifat khusus yang tidak dimiliki semua unsur.</p>
+<p>Klaim universal berbentuk “untuk setiap $x$ dalam domain $D$, sifat $P(x)$ berlaku”. Membuktikannya memerlukan alasan yang berlaku bagi objek sembarang dari $D$ yang memenuhi syarat terkait. Misalnya, klaim “untuk setiap $x$, jika $|x|<2$, maka $|x|<5$” tidak dibuktikan hanya dengan memeriksa satu nilai tertentu.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa bukti klaim universal:</p>
-<ol>
-  <li>Identifikasi domain dan kata kuantifikasi, seperti “setiap bilangan bulat”.</li>
-  <li>Periksa apakah bukti menetapkan unsur sembarang dalam domain atau hanya memilih satu nilai khusus.</li>
-  <li>Pastikan setiap langkah berlaku untuk unsur sembarang tersebut.</li>
-  <li>Nyatakan kembali bahwa hasil berlaku untuk seluruh domain karena unsur yang dipilih sembarang.</li>
-</ol>
+<p>Untuk menilai bukti universal: (1) temukan frasa “untuk setiap” atau cakupan setara; (2) periksa apakah penulis memilih objek sembarang atau hanya menetapkan satu nilai khusus; (3) pastikan argumen tidak bergantung pada ciri khusus nilai tersebut; (4) tuntut alasan yang dapat digunakan untuk setiap objek yang memenuhi asumsi. Sebaliknya, untuk menolak klaim universal, satu objek yang memenuhi asumsi tetapi gagal memenuhi kesimpulan sudah cukup.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: untuk setiap bilangan bulat $n$, bilangan $n(n+1)$ genap. Argumen yang hanya memeriksa $n=2$ tidak cukup, meskipun menghasilkan $2\cdot3=6$. Bukti yang mencakup semua $n$: Ambil sembarang $n\in\mathbb{Z}$. Di antara dua bilangan bulat berurutan $n$ dan $n+1$, salah satunya genap. Jika $n$ genap, hasil kali $n(n+1)$ merupakan hasil kali bilangan genap dengan bilangan bulat, sehingga genap. Jika $n+1$ genap, hasil kali itu juga merupakan hasil kali bilangan genap dengan bilangan bulat, sehingga genap. Jadi $n(n+1)$ genap untuk setiap $n\in\mathbb{Z}$.</li>
-  <li><strong>Latihan 1:</strong> Seorang siswa menyimpulkan bahwa “untuk setiap bilangan bulat $n$, $n+2>n$” setelah memeriksa $n=0$. Jelaskan kekurangan argumennya dan berikan bukti yang benar. <strong>Kunci:</strong> Pemeriksaan $n=0$ hanya memeriksa satu kasus. Ambil sembarang $n\in\mathbb{Z}$. Karena $2>0$, penjumlahan pada kedua ruas mempertahankan pertidaksamaan dan memberi $n+2>n+0=n$. Jadi klaim berlaku untuk setiap bilangan bulat $n$.</li>
-  <li><strong>Latihan 2:</strong> Klaim: untuk setiap bilangan bulat $n$, $n^2+n$ genap. Periksa satu contoh, lalu berikan bukti yang mencakup semua $n$. <strong>Kunci:</strong> Contoh $n=1$ memberi $1^2+1=2$, tetapi satu contoh saja tidak membuktikan klaim universal. Untuk bukti umum, ambil sembarang $n\in\mathbb{Z}$. Di antara $n$ dan $n+1$, salah satunya genap; karena $n^2+n=n(n+1)$, hasil kali tersebut memiliki faktor genap. Maka $n^2+n$ genap.</li>
+<li><strong>Contoh:</strong> Klaim: untuk setiap $x$, jika $|x|<2$, maka $|x|<5$. Bukti: Ambil sembarang $x$ yang memenuhi $|x|<2$. Karena $2<5$, sifat transitif pada ketaksamaan memberi $|x|<5$. Tidak ada nilai khusus yang dipilih, sehingga alasan berlaku untuk setiap $x$ yang memenuhi asumsi. Menguji satu nilai saja tidak akan menunjukkan cakupan umum tersebut.</li>
+<li><strong>Latihan 1:</strong> Apakah pemeriksaan $x=0$ membuktikan klaim bahwa untuk setiap $x$, jika $|x|<2$ maka $|x|<5$? <strong>Kunci:</strong> Tidak. Pemeriksaan itu hanya membuktikan implikasi untuk $x=0$. Bukti umum: ambil sembarang $x$ dengan $|x|<2$; dari $2<5$ dan transitivitas diperoleh $|x|<5$.</li>
+<li><strong>Latihan 2:</strong> Apakah satu contoh cukup untuk membantah klaim “untuk setiap $x$, jika $|x|<5$ maka $|x|<2$”? <strong>Kunci:</strong> Cukup. Pilih $x=3$. Maka $|3|=3<5$, tetapi $3<2$ salah. Jadi klaim universal tersebut salah.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas kecocokan antara cakupan klaim universal dan cakupan bukti. Contoh penyangkal sebagai teknik untuk membantah klaim dibahas dalam Buku 17, sedangkan logika kuantor formal termasuk Rumpun 01–02; metode pembuktian lain berada dalam Buku 15–19.</p>
+<p>Subbab ini membahas kecukupan bukti dan contoh dalam tulisan, bukan metode penyangkal secara mendalam (Buku 17), pembuktian konstruktif, induksi (Buku 18–19), atau kuantor formal (Rumpun 02).</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menggunakan ketelitian variabel dari Subbab C karena pembuktian universal memerlukan unsur sembarang dengan domain yang jelas. Pemeriksaan jangkauan bukti ini juga berguna dalam latihan dan telaah sejawat pada bagian lain rumpun 03. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Pembedaan antara objek sembarang dan contoh khusus melengkapi penjelasan variabel pada C serta pemeriksaan sistematis pada E. Topik evaluasi argumen terkait dengan Chartrand et al. (2018), <em>Mathematical Proofs</em>, Bab 3.4, dan Hammack (2018), <em>Book of Proof</em>, Bab 4. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat mengira banyak contoh numerik membuktikan klaim untuk semua bilangan; perbaikannya adalah mengganti pemeriksaan kasus dengan argumen untuk unsur sembarang. Pembaca dapat pula memilih nilai khusus tanpa menyatakan bahwa pemilihan itu hanya ilustrasi; perbaikannya adalah menandai contoh sebagai ilustrasi, bukan bukti universal.</p>
+<p>Penulis sering menyebut beberapa contoh sebagai bukti untuk semua kasus. Perbaikannya adalah mengganti nilai khusus dengan objek sembarang dan memberikan alasan yang tetap berlaku tanpa bergantung pada pilihan tertentu.</p>
 
-<p><strong>Catatan:</strong> Naskah sebaiknya menyandingkan satu pemeriksaan numerik dengan bukti umum agar batas fungsi contoh terlihat jelas.</p>
+<p><strong>Catatan:</strong> Contoh dapat membantu pembaca memahami klaim, tetapi tidak menggantikan argumen yang mencakup seluruh domain.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Langkah perbaikan sistematis untuk setiap jenis cacat</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini merangkum cara menyunting bukti yang mengandung penalaran melingkar, pembalikan arah, variabel tak terdefinisi, atau contoh yang tidak mencakup klaim universal. Pembaca menggunakan pemeriksaan berurutan agar perbaikan tidak sekadar memperhalus kalimat, tetapi juga memperbaiki dasar penalarannya.</p>
+<p><strong>Brief:</strong> Penyuntingan bukti yang efektif memeriksa bukan hanya kebenaran hasil, tetapi juga kecukupan alasan, arah penalaran, dan kejelasan objek.</p>
 
 <h4>Tujuan</h4>
-<p>Siswa dapat mengklasifikasikan cacat bukti berdasarkan jenisnya dan menghasilkan versi perbaikan yang menyatakan hipotesis, variabel, arah langkah, serta alasan dengan jelas.</p>
+<p>Mahasiswa dapat menerapkan daftar periksa untuk mengidentifikasi dan memperbaiki empat cacat yang dibahas sebelumnya. Hasil yang diharapkan ialah versi bukti dengan asumsi, variabel, langkah, dan kesimpulan yang dapat ditelusuri.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Diagnosis dimulai dengan membandingkan klaim yang diminta terhadap pernyataan yang benar-benar didukung oleh setiap langkah.</li>
-  <li>Perbaikan harus menyentuh sumber cacat: alasan melingkar diganti, arah implikasi diperiksa, variabel diperkenalkan, atau cakupan bukti diperluas.</li>
-  <li>Hasil akhir diperiksa kembali dari segi kebenaran matematis, kelengkapan alasan, dan keterbacaan paragraf.</li>
+<li>Audit hubungan antara asumsi dan kesimpulan agar tidak melingkar.</li>
+<li>Periksa arah implikasi pada setiap transformasi yang digunakan.</li>
+<li>Pastikan objek, syarat, dan cakupan klaim dinyatakan sebelum dipakai.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Audit bukti adalah pemeriksaan teratur terhadap klaim, domain, variabel, urutan langkah, dan alasan yang menyokong tiap langkah. Untuk klaim $P\Rightarrow Q$, audit yang baik memastikan bahwa bukti berangkat dari $P$, menggunakan hanya fakta yang dibenarkan, dan berakhir pada $Q$ tanpa mengasumsikan $Q$ atau membatasi domain tanpa alasan.</p>
+<p>Daftar periksa bukti adalah urutan pemeriksaan editorial untuk memastikan setiap langkah memiliki alasan yang sah. Dalam klaim $P\Rightarrow Q$, $P$ adalah asumsi dan $Q$ adalah sasaran; variabel yang muncul di dalam keduanya harus memiliki domain atau syarat yang jelas. Untuk klaim himpunan seperti $A\cap B\subseteq B$, pembaca perlu mengetahui arti keanggotaan irisan yang digunakan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan urutan perbaikan berikut:</p>
-<ol>
-  <li>Tulis ulang klaim sebagai hipotesis, domain, dan kesimpulan.</li>
-  <li>Periksa apakah ada kesimpulan yang dipakai sebagai premis; hapus ketergantungan itu dan bangun alasan baru.</li>
-  <li>Telusuri arah setiap implikasi dan pastikan rantai dimulai dari hipotesis yang tersedia.</li>
-  <li>Perkenalkan setiap variabel baru beserta domain dan alasan keberadaannya.</li>
-  <li>Jika klaim universal, gunakan unsur sembarang dan pastikan langkah tidak bergantung pada contoh khusus.</li>
-  <li>Baca ulang bukti untuk memastikan setiap langkah memiliki alasan yang tertulis dan urutannya mudah diikuti.</li>
-</ol>
+<p>Gunakan prosedur lima tahap: (1) tulis ulang sasaran sebagai kalimat yang tepat; (2) catat asumsi dan perkenalkan semua objek; (3) beri alasan pada setiap langkah, seperti definisi atau sifat yang relevan; (4) tandai arah setiap implikasi dan pastikan sasaran tidak dipakai sebagai premis; (5) uji cakupan: bila klaim berlaku untuk semua objek, pastikan bukti memakai objek sembarang, bukan satu pilihan khusus. Jika satu tahap gagal, revisi baris terkait dan periksa kembali seluruh alur.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: untuk setiap $n\in\mathbb{Z}$, jika $n$ genap maka $n+1$ ganjil. Draf cacat: “Misalkan $n$ genap. Maka $n=2k$, sehingga $n+1=2k+1$ ganjil. Ini benar untuk $n=2$.” Perbaikan langkah demi langkah: (1) Hipotesis menetapkan $n\in\mathbb{Z}$ dan $n$ genap. (2) Berdasarkan definisi genap, perkenalkan $k\in\mathbb{Z}$ sehingga $n=2k$. (3) Hitung $n+1=2k+1$. (4) Karena $k\in\mathbb{Z}$, bentuk $2k+1$ memenuhi definisi bilangan ganjil. (5) Argumen berlaku untuk $n$ sembarang; pemeriksaan $n=2$ tidak diperlukan sebagai dukungan tambahan. Jadi untuk setiap bilangan bulat genap $n$, $n+1$ ganjil.</li>
-  <li><strong>Latihan 1:</strong> Perbaiki draf untuk klaim “Jika $n$ ganjil, maka $n+2$ ganjil”: “Dari $n+2=2k+1$, diperoleh $n$ ganjil. Untuk $n=1$, hasilnya benar.” <strong>Kunci:</strong> Draf memakai bentuk yang berasal dari kesimpulan dan hanya memeriksa satu contoh. Perbaikan: Misalkan $n\in\mathbb{Z}$ ganjil. Maka terdapat $m\in\mathbb{Z}$ sehingga $n=2m+1$. Jadi $n+2=2m+3=2(m+1)+1$. Karena $m+1\in\mathbb{Z}$, $n+2$ ganjil.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki draf untuk klaim “Untuk setiap bilangan bulat $n$, $n^2\geq 0$”: “Untuk $n=3$, $n^2=9\geq0$, jadi berlaku untuk semua $n$.” <strong>Kunci:</strong> Draf hanya memeriksa satu contoh. Ambil sembarang $n\in\mathbb{Z}$. Kuadrat bilangan real selalu tak negatif, sehingga $n^2\geq0$. Karena $n$ sembarang, klaim berlaku untuk setiap bilangan bulat $n$.</li>
+<li><strong>Contoh:</strong> Sunting klaim $A\cap B\subseteq B$ dengan daftar periksa. Sasaran: setiap anggota $A\cap B$ termasuk dalam $B$. Ambil sembarang $x\in A\cap B$; objek telah diperkenalkan dan dipilih sembarang. Definisi irisan memberi $x\in A$ dan $x\in B$. Jadi $x\in B$. Karena alasan hanya memakai definisi irisan dan tidak mengandaikan kesimpulan, argumen memenuhi arah dan cakupan yang diminta.</li>
+<li><strong>Latihan 1:</strong> Audit: “$7\mid n$, jadi $n=7k$ dan $7\mid 3n$.” <strong>Kunci:</strong> Tambahkan bahwa terdapat bilangan bulat $k$ dengan $n=7k$. Lalu tulis $3n=21k=7(3k)$; karena $3k$ bilangan bulat, definisi memberi $7\mid 3n$. Perbaikan ini memperkenalkan saksi dan menjelaskan kesimpulan.</li>
+<li><strong>Latihan 2:</strong> Audit: “Untuk setiap $x$, $|x|<2$ berarti $|x|<5$; ini benar karena $|0|<5$.” <strong>Kunci:</strong> Alasan satu nilai tidak membuktikan klaim universal. Ganti dengan: “Ambil sembarang $x$ dengan $|x|<2$. Karena $2<5$, transitivitas memberi $|x|<5$.”</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini menyajikan prosedur penyuntingan untuk empat cacat yang dibahas dalam Subbab A–D, bukan katalog seluruh kesalahan dalam matematika. Metode pembuktian langsung dan kontraposisi dibahas dalam Buku 15, kontradiksi dalam Buku 16, contoh penyangkal, kasus, dan konstruktif dalam Buku 17, induksi dalam Buku 18–19, serta logika formal dalam Rumpun 01–02.</p>
+<p>Daftar periksa ini merupakan alat penyuntingan, bukan pengganti metode pembuktian. Pembahasan metode langsung atau kontraposisi dirujuk ke Buku 15, kontradiksi ke Buku 16, penyangkal dan kasus ke Buku 17, induksi ke Buku 18–19, serta logika formal ke Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyatukan pemeriksaan penalaran melingkar dari Subbab A, arah klaim dari Subbab B, pengenalan variabel dari Subbab C, dan cakupan universal dari Subbab D. Prosedurnya dapat digunakan untuk membaca bukti, mengerjakan latihan bukti pendek, serta melakukan telaah sejawat dalam rumpun 03. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3.4; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Prosedur ini menyatukan diagnosis pada A–D menjadi kebiasaan membaca dan merevisi bukti. Sumber: Chartrand et al. (2018), <em>Mathematical Proofs</em>, Bab 3.4; Hammack, R. (2018), <em>Book of Proof</em>, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat memperbaiki tata bahasa tanpa memperbaiki logika; perbaikannya adalah mengaudit setiap alasan sebelum menyunting gaya. Pembaca dapat pula menambah langkah yang tidak relevan; perbaikannya adalah mempertahankan hanya langkah yang menghubungkan hipotesis dengan kesimpulan dan memberi alasan bagi tiap hubungan.</p>
+<p>Daftar periksa kadang dipakai hanya untuk memperbaiki tata bahasa, sementara alasan matematis yang hilang dibiarkan. Perbaikannya ialah memisahkan penyuntingan kalimat dari audit penalaran, lalu memastikan keduanya selesai sebelum bukti dinyatakan final.</p>
 
-<p><strong>Catatan:</strong> Gunakan daftar pemeriksaan yang sama pada contoh, latihan, dan kegiatan telaah sejawat agar pembaca terbiasa menerapkan standar perbaikan secara konsisten.</p>
+<p><strong>Catatan:</strong> Bukti yang baik membuat pembaca dapat memeriksa setiap hubungan dari asumsi menuju kesimpulan.</p>
 
 </details>
 
@@ -3398,7 +3334,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h2>Bab 15: Gaya Formal Simbolik dan Gaya Naratif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membandingkan gaya simbolik padat dan gaya naratif dalam menyampaikan argumen matematis yang sama secara tepat. Pembaca berlatih memilih, menyusun, dan menelaah gaya penulisan sesuai kebutuhan tanpa mengubah makna atau menghilangkan alasan tiap langkah.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menyajikan isi matematis yang sama melalui notasi simbolik padat dan uraian naratif berbahasa Indonesia baku. Perhatian diarahkan pada keterbacaan, ketepatan rujukan, dan kesesuaian gaya dengan tujuan tulisan.</p>
 
 <details>
 <summary><h3>A. Karakteristik penulisan simbolik padat dengan kuantor</h3></summary>
@@ -3406,38 +3342,38 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenali struktur pernyataan berkuantor dan menulis argumen simbolik ringkas dengan domain, kuantor, serta implikasi yang tepat. Pembaca juga dapat menguraikan kembali simbol yang digunakan menjadi kalimat lengkap.</p>
+<p>Pembaca dapat mengenali fungsi kuantor dan variabel dalam pernyataan simbolik. Pembaca juga dapat mengubah satu pernyataan sederhana menjadi notasi yang ringkas tanpa menghilangkan syaratnya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Penetapan domain variabel sebelum penggunaan kuantor seperti $\forall$ dan $\exists$.</li>
-  <li>Penggunaan simbol implikasi dan kesetaraan untuk merangkum hubungan antarpernyataan.</li>
-  <li>Pemeriksaan apakah setiap simbol dalam rangkaian argumen memiliki arti dan urutan yang jelas.</li>
+<li>Penulisan domain sebelum atau bersama kuantor agar cakupan variabel jelas.</li>
+<li>Penggunaan simbol untuk merangkum hubungan yang telah dijelaskan dalam teks.</li>
+<li>Pemeriksaan urutan kuantor, syarat, dan kesimpulan sebelum notasi dipakai.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Jika $D$ adalah domain dan $P(x)$ adalah pernyataan tentang unsur $x\in D$, maka $\forall x\in D\,P(x)$ berarti $P(x)$ berlaku untuk setiap unsur $D$, sedangkan $\exists x\in D\,P(x)$ berarti terdapat sedikitnya satu unsur $D$ yang memenuhi $P(x)$. Notasi $P\Rightarrow Q$ menyatakan bahwa apabila $P$ benar, maka $Q$ benar; notasi itu tidak dengan sendirinya menyatakan bahwa $P$ benar.</p>
+<p>Penulisan simbolik padat menyatakan hubungan matematika dengan notasi, misalnya kuantor, relasi, dan operasi himpunan. Simbol $\forall x\in\mathbb R$ menyatakan bahwa pernyataan berlaku untuk setiap bilangan real $x$, sedangkan $\exists y\in\mathbb R$ menyatakan adanya paling sedikit satu bilangan real $y$. Variabel harus memiliki domain yang dapat dikenali pembaca.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menulis argumen simbolik padat, lakukan langkah berikut: (1) nyatakan domain setiap variabel; (2) tulis hipotesis sebagai premis, misalnya $P(x)$; (3) nyatakan hubungan yang hendak dibuktikan, misalnya $P(x)\Rightarrow Q(x)$; (4) tulis rantai kesetaraan atau implikasi dengan alasan yang dapat ditelusuri; (5) periksa kembali bahwa kuantor mencakup variabel yang dimaksud dan tidak mengubah makna pernyataan.</p>
+<p>Untuk menyimbolkan pernyataan: (1) tetapkan domain setiap variabel; (2) tulis syarat yang membatasi variabel; (3) nyatakan hubungan yang hendak disampaikan; (4) baca kembali simbol dari kiri ke kanan dalam kalimat Indonesia untuk menguji maknanya. Contoh bentuk: $\forall x\in D,\ P(x)\Rightarrow Q(x)$.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Buktikan secara simbolik bahwa untuk setiap bilangan bulat genap $n$, kuadratnya genap. Dengan domain $n\in\mathbb Z$, tulis klaimnya sebagai $\forall n\in\mathbb Z\,[(\exists k\in\mathbb Z,\ n=2k)\Rightarrow(\exists m\in\mathbb Z,\ n^2=2m)]$. Ambil sembarang $n\in\mathbb Z$ yang memenuhi hipotesis. Maka ada $k\in\mathbb Z$ sehingga $n=2k$. Akibatnya, $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb Z$, pilih $m=2k^2$; jadi $n^2=2m$ dan kuadrat $n$ genap. Di sini kuantor eksistensial pada hipotesis dijabarkan sebagai keberadaan $k$, sementara kesimpulan dibuktikan dengan memberikan saksi $m$.</li>
-  <li><strong>Latihan 1:</strong> Nyatakan dengan kuantor klaim “setiap bilangan bulat kelipatan 3 memiliki kuadrat yang merupakan kelipatan 3.” <strong>Kunci:</strong> Klaimnya adalah $\forall n\in\mathbb Z\,[(\exists k\in\mathbb Z,\ n=3k)\Rightarrow(\exists m\in\mathbb Z,\ n^2=3m)]$. Domainnya $\mathbb Z$; $k$ dan $m$ juga merupakan bilangan bulat.</li>
-  <li><strong>Latihan 2:</strong> Lengkapi bukti simbolik bahwa jumlah dua bilangan bulat genap adalah genap. <strong>Kunci:</strong> Ambil $a,b\in\mathbb Z$ dengan $a=2r$ dan $b=2s$ untuk suatu $r,s\in\mathbb Z$. Maka $a+b=2r+2s=2(r+s)$. Karena $r+s\in\mathbb Z$, terdapat $t=r+s\in\mathbb Z$ sehingga $a+b=2t$. Jadi $a+b$ genap.</li>
+<li><strong>Contoh:</strong> Untuk $f:\mathbb R\to\mathbb R$ dengan $f(x)=ax+b$ dan $a\ne0$, sifat satu-satu dapat ditulis $\forall x_1,x_2\in\mathbb R,\ f(x_1)=f(x_2)\Rightarrow x_1=x_2$. Notasi ini menyatakan bahwa setiap dua masukan yang menghasilkan keluaran sama harus merupakan masukan yang sama. Syarat $a\ne0$ tetap dicantumkan sebagai hipotesis tentang fungsi, bukan disembunyikan dalam kesimpulan. Memisahkan hipotesis dari implikasi membuat cakupan pernyataan lebih mudah diperiksa.</li>
+<li><strong>Latihan 1:</strong> Simbolkan pernyataan bahwa setiap kelipatan 12 merupakan kelipatan 4. <strong>Kunci:</strong> $\forall n\in\mathbb Z,\ 12\mid n\Rightarrow4\mid n$. Jika $12\mid n$, ada $k\in\mathbb Z$ sehingga $n=12k=4(3k)$; karena $3k\in\mathbb Z$, maka $4\mid n$.</li>
+<li><strong>Latihan 2:</strong> Nyatakan dengan simbol bahwa setiap anggota $A\setminus B$ adalah anggota $A$. <strong>Kunci:</strong> $\forall x,\ x\in A\setminus B\Rightarrow x\in A$. Definisi selisih memberi $x\in A\setminus B$ tepat ketika $x\in A$ dan $x\notin B$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas cara membaca dan menulis bentuk simbolik, bukan teori lengkap logika kuantor atau pembuktian sebagai metode tersendiri. Aturan formal logika predikat dan proposisional dibahas dalam Rumpun 01–02; metode pembuktian langsung dan kontraposisi, kontradiksi, contoh penyangkal, kasus, konstruktif, serta induksi termasuk Buku 15–19.</p>
+<p>Subbab ini membahas notasi sebagai pilihan penulisan, bukan teori logika kuantor secara menyeluruh. Pembuktian langsung dan kontraposisi, kontradiksi, metode kasus atau konstruktif, serta induksi dibahas dalam Buku 15–19; dasar logika proposisional dan predikat berada pada Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menjadi pijakan untuk membandingkan simbol dan kalimat naratif pada subbab B, lalu menerapkan keduanya pada argumen yang sama di subbab C. Ketepatan notasi juga mendukung pembahasan tentang urutan langkah dan alasan dalam buku-buku lain di rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
+<p>Subbab ini menjadi landasan untuk membandingkan bentuk simbolik dan naratif pada subbab C. Pembahasan ketelitian notasi dan penyajian sejalan dengan perhatian pada penulisan matematis dalam Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2–3, serta Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 3. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menulis $\forall n$ tanpa menetapkan domain; perbaikannya adalah mencantumkan, misalnya, $n\in\mathbb Z$. Kesalahan kedua ialah menganggap $P\Rightarrow Q$ membuktikan $P$ benar; perbaikannya adalah membedakan bentuk implikasi dari pembuktian kebenaran premis.</p>
+<p>Kesalahan yang lazim ialah tidak menyebut domain variabel atau menaruh syarat pada bagian yang membuat cakupannya kabur. Perbaikannya adalah menetapkan domain secara eksplisit dan membaca ulang setiap kuantor bersama syarat yang mengikutinya.</p>
 
-<p><strong>Catatan:</strong> Pastikan setiap kuantor dalam naskah memiliki domain yang dinyatakan atau sudah ditetapkan dengan jelas tepat sebelumnya.</p>
+<p><strong>Catatan:</strong> Gunakan simbol padat hanya jika pembaca dapat memulihkan maknanya tanpa menebak.</p>
 
 </details>
 
@@ -3447,38 +3383,38 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menulis ulang argumen matematis dalam kalimat Indonesia baku dengan menyebutkan asumsi, langkah, dan alasan secara eksplisit. Pembaca dapat mengenali rujukan kata ganti atau penghubung yang berpotensi membuat argumen tidak jelas.</p>
+<p>Pembaca dapat menyusun uraian matematis dalam kalimat lengkap dengan hubungan antargagasan yang jelas. Pembaca dapat mengubah notasi sederhana menjadi narasi yang tetap tepat secara matematis.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Pembukaan argumen yang menyatakan objek yang dipilih dan sifat yang diasumsikan.</li>
-  <li>Penggunaan penghubung seperti “karena”, “maka”, dan “oleh sebab itu” sesuai hubungan logis antarkalimat.</li>
-  <li>Penyebutan alasan aljabar, definisi, atau sifat bilangan pada langkah yang menggunakannya.</li>
+<li>Kalimat menyebut objek dan kondisi yang sedang dibicarakan.</li>
+<li>Kata penghubung menunjukkan alasan, akibat, atau kesimpulan dengan tepat.</li>
+<li>Istilah dan rujukan seperti “fungsi tersebut” digunakan secara konsisten.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Penulisan naratif adalah penyajian argumen melalui kalimat dan paragraf yang menghubungkan hipotesis, langkah, serta kesimpulan dengan bahasa alami. Kalimat naratif tetap dapat memuat notasi, seperti $n=2k$, tetapi setiap simbol harus diperkenalkan dan dirujuk dengan tata bahasa yang jelas.</p>
+<p>Penulisan naratif menyampaikan pernyataan matematika melalui kalimat lengkap, sementara simbol dipertahankan bila membantu ketepatan. Kalimat “Jika $x\in A\setminus B$, maka $x\in A$” menggabungkan bahasa dan notasi, tetapi tetap memiliki subjek, syarat, dan kesimpulan yang dapat dikenali.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Susun paragraf argumen dengan urutan berikut: (1) nyatakan klaim yang sedang dibuktikan; (2) pilih objek dan nyatakan asumsi yang dipakai; (3) jelaskan transformasi atau fakta yang digunakan; (4) hubungkan hasil antara dengan definisi atau kesimpulan; (5) tutup dengan kalimat yang menegaskan bahwa klaim telah diperoleh. Setiap kata penghubung harus menyatakan hubungan yang benar, bukan sekadar memperindah kalimat.</p>
+<p>Susun narasi dengan langkah berikut: (1) sebutkan objek dan domainnya; (2) nyatakan asumsi; (3) jelaskan hubungan yang relevan; (4) tarik kesimpulan dengan penghubung yang sesuai; (5) periksa apakah kata “karena”, “maka”, dan “oleh sebab itu” benar-benar mencerminkan urutan alasan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Buktikan bahwa jumlah dua bilangan bulat ganjil adalah genap. Misalkan $a$ dan $b$ adalah bilangan bulat ganjil. Menurut definisi bilangan ganjil, terdapat bilangan bulat $r$ dan $s$ sehingga $a=2r+1$ dan $b=2s+1$. Oleh karena itu, $a+b=(2r+1)+(2s+1)=2(r+s+1)$. Karena $r+s+1$ adalah bilangan bulat, jumlah $a+b$ merupakan dua kali bilangan bulat. Jadi, menurut definisi bilangan genap, $a+b$ genap. Urutan kalimat ini memperkenalkan asumsi, menyebut definisi yang digunakan, menunjukkan perhitungan, lalu mengaitkan hasil dengan definisi kesimpulan.</li>
-  <li><strong>Latihan 1:</strong> Tulis argumen naratif bahwa hasil kali bilangan bulat genap dengan bilangan bulat apa pun adalah genap. <strong>Kunci:</strong> Misalkan $a$ bilangan bulat genap dan $b$ bilangan bulat. Menurut definisi bilangan genap, terdapat $k\in\mathbb Z$ sehingga $a=2k$. Maka $ab=(2k)b=2(kb)$. Karena $k$ dan $b$ bilangan bulat, $kb$ juga bilangan bulat. Jadi, $ab$ adalah dua kali bilangan bulat dan karenanya genap.</li>
-  <li><strong>Latihan 2:</strong> Perbaiki kalimat berikut agar alasan dan acuannya jelas: “Ambil bilangan genap. Itu dikalikan 3, jadi genap.” <strong>Kunci:</strong> Misalkan $n$ adalah bilangan bulat genap. Menurut definisi, terdapat $k\in\mathbb Z$ sehingga $n=2k$. Maka $3n=3(2k)=2(3k)$. Karena $3k\in\mathbb Z$, diperoleh bahwa $3n$ genap. Perbaikan ini menyatakan domain, menjelaskan “itu” dengan menyebut $n$, dan memberi alasan berdasarkan definisi.</li>
+<li><strong>Contoh:</strong> Misalkan $f:\mathbb R\to\mathbb R$ didefinisikan oleh $f(x)=ax+b$, dengan $a\ne0$. Akan ditunjukkan bahwa fungsi ini satu-satu. Ambil sembarang $x_1,x_2\in\mathbb R$ dan andaikan $f(x_1)=f(x_2)$. Dari definisi fungsi diperoleh $ax_1+b=ax_2+b$. Setelah $b$ dikurangkan dari kedua ruas dan kedua ruas dibagi dengan $a$, yang diperbolehkan karena $a\ne0$, diperoleh $x_1=x_2$. Jadi, dua masukan yang memiliki keluaran sama harus sama, sehingga $f$ satu-satu. Narasi menandai setiap perpindahan dengan alasan dan kesimpulan.</li>
+<li><strong>Latihan 1:</strong> Tuliskan dalam kalimat baku bahwa setiap kelipatan 12 adalah kelipatan 6. <strong>Kunci:</strong> Misalkan $n$ kelipatan 12. Maka ada $k\in\mathbb Z$ sehingga $n=12k=6(2k)$. Karena $2k\in\mathbb Z$, $n$ merupakan kelipatan 6.</li>
+<li><strong>Latihan 2:</strong> Jelaskan secara naratif mengapa $A\setminus B\subseteq A$. <strong>Kunci:</strong> Ambil sembarang $x\in A\setminus B$. Berdasarkan definisi selisih himpunan, $x\in A$ dan $x\notin B$. Khususnya, $x\in A$. Karena setiap anggota $A\setminus B$ berada di $A$, maka $A\setminus B\subseteq A$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada tata kalimat dan kejelasan hubungan antarlangkah, bukan pada pembahasan lengkap kaidah bahasa Indonesia atau pengajaran metode pembuktian tertentu. Metode langsung dan kontraposisi, kontradiksi, konstruktif, kasus, contoh penyangkal, serta induksi dibahas dalam Buku 15–19; logika formal dibahas dalam Rumpun 01–02.</p>
+<p>Subbab ini menekankan tata kalimat dan keterbacaan, bukan kaidah pembuktian menurut jenis metodenya. Langkah khusus untuk pembuktian langsung atau kontraposisi, kontradiksi, kasus, konstruksi, dan induksi tetap menjadi cakupan Buku 15–19; teori logika formal berada pada Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab A memperkenalkan ringkasan simbolik yang pada subbab ini diuraikan menjadi kalimat lengkap. Subbab C menggunakan argumen yang sama dalam dua bentuk agar pembaca dapat membandingkan kejelasan, kepadatan, dan keterlacakan langkah; pembahasan ini melengkapi keterampilan menulis bukti dalam rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
+<p>Kalimat naratif dapat menjelaskan simbol yang diperkenalkan pada subbab A dan menyiapkan perbandingan dua gaya pada subbab C. Kejelasan prosa matematika terkait dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2–3, dan penyajian argumen dalam Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 3. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah memakai kata “jelas” untuk menggantikan alasan, misalnya “jelas $ab$ genap”; perbaikannya adalah menunjukkan bentuk $ab=2(kb)$ dan menyatakan bahwa $kb$ bilangan bulat. Kesalahan kedua ialah menggunakan kata “itu” ketika ada beberapa objek yang mungkin dirujuk; perbaikannya adalah mengulang nama variabel yang dimaksud.</p>
+<p>Kalimat panjang yang menumpuk beberapa alasan dapat mengaburkan langkah. Pecah uraian menjadi kalimat berurutan dan pastikan setiap kata ganti merujuk pada objek yang jelas.</p>
 
-<p><strong>Catatan:</strong> Dalam penyuntingan, periksa bahwa setiap kata ganti memiliki acuan tunggal dan setiap hubungan sebab-akibat didukung oleh langkah matematis.</p>
+<p><strong>Catatan:</strong> Narasi yang baik bukan sekadar menambahkan kata pada simbol, melainkan memperjelas hubungan matematis.</p>
 
 </details>
 
@@ -3488,38 +3424,38 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyajikan argumen matematis yang sama dalam gaya simbolik dan naratif tanpa mengubah hipotesis atau kesimpulannya. Pembaca dapat mengidentifikasi bagian yang perlu dijelaskan ketika simbol dipadatkan menjadi kalimat.</p>
+<p>Pembaca dapat mengenali bahwa dua penyajian berbeda dapat memuat argumen yang sama. Pembaca dapat membandingkan kelengkapan, keterbacaan, dan ketepatan kedua versi tanpa mengubah klaim yang dibuktikan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Kesepadanan makna antara rangkaian simbol dan paragraf naratif.</li>
-  <li>Informasi yang dapat diringkas dengan simbol serta alasan yang tetap perlu dinyatakan.</li>
-  <li>Pemeriksaan bahwa kedua versi memiliki objek, asumsi, dan kesimpulan yang sama.</li>
+<li>Kesamaan asumsi, langkah inti, dan kesimpulan pada kedua versi.</li>
+<li>Keringkasan simbolik dibandingkan dengan keterjelasan urutan dalam narasi.</li>
+<li>Pemeriksaan bahwa versi ringkas tidak menghilangkan alasan penting.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Dua penyajian argumen disebut setara dalam konteks ini apabila keduanya menyatakan hipotesis dan kesimpulan yang sama serta setiap langkah pada satu penyajian dapat dicocokkan dengan langkah yang sah pada penyajian lainnya. Bentuk $n=2k$ untuk suatu $k\in\mathbb Z$ menyatakan bahwa $n$ adalah bilangan bulat genap.</p>
+<p>Dua versi bukti memiliki isi matematis yang sama apabila menggunakan asumsi dan definisi yang sama serta mengarah pada kesimpulan yang sama melalui alasan yang sah. Perbedaan gaya tidak memberi izin untuk mengubah domain, hipotesis, atau makna simbol.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk membandingkan dua gaya penulisan: (1) tetapkan klaim dan domain; (2) tandai setiap asumsi; (3) cocokkan setiap persamaan atau implikasi simbolik dengan kalimat penjelasnya; (4) periksa bahwa alasan, seperti definisi atau sifat operasi, tetap dapat dikenali; (5) pastikan kalimat penutup menyatakan kesimpulan yang sama dengan bentuk simbolik.</p>
+<p>Untuk membandingkan versi: (1) tandai asumsi pada keduanya; (2) pasangkan tiap langkah simbolik dengan kalimat yang menjelaskannya; (3) periksa alasan untuk setiap transformasi; (4) cocokkan kesimpulan akhir. Misalnya, dari $ax_1+b=ax_2+b$ menjadi $x_1=x_2$ harus tercatat penggunaan $a\ne0$.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Klaim: kuadrat setiap bilangan bulat ganjil adalah ganjil. <br /><strong>Gaya simbolik:</strong> Ambil $n\in\mathbb Z$. Jika $n$ ganjil, maka ada $k\in\mathbb Z$ sehingga $n=2k+1$. Karena itu, $n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$. Karena $2k^2+2k\in\mathbb Z$, bentuk terakhir adalah dua kali bilangan bulat ditambah satu; jadi $n^2$ ganjil. <br /><strong>Gaya naratif:</strong> Misalkan $n$ adalah bilangan bulat ganjil. Menurut definisi bilangan ganjil, terdapat bilangan bulat $k$ sehingga $n=2k+1$. Kuadratnya adalah $n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$. Bilangan $2k^2+2k$ adalah bilangan bulat, sehingga $n^2$ berbentuk dua kali bilangan bulat ditambah satu. Menurut definisi, $n^2$ ganjil. Kedua versi memakai hipotesis dan perhitungan yang sama; versi naratif menyatakan acuan definisi dengan kalimat, sedangkan versi simbolik memadatkannya.</li>
-  <li><strong>Latihan 1:</strong> Sajikan argumen bahwa jumlah dua bilangan bulat genap adalah genap dalam gaya simbolik dan naratif. <strong>Kunci:</strong> <em>Simbolik:</em> Ambil $a,b\in\mathbb Z$ dengan $a=2r$ dan $b=2s$ untuk $r,s\in\mathbb Z$. Maka $a+b=2r+2s=2(r+s)$; karena $r+s\in\mathbb Z$, $a+b$ genap. <em>Naratif:</em> Misalkan $a$ dan $b$ bilangan bulat genap. Terdapat $r,s\in\mathbb Z$ sehingga $a=2r$ dan $b=2s$. Maka $a+b=2(r+s)$. Karena $r+s$ bilangan bulat, jumlah tersebut genap menurut definisi.</li>
-  <li><strong>Latihan 2:</strong> Periksa apakah kalimat “Jika $n=2k$, maka $n^2=4k^2$, sehingga genap” sudah sepadan dengan argumen lengkap bahwa kuadrat bilangan bulat genap adalah genap. Lengkapi jika perlu. <strong>Kunci:</strong> Kalimat itu belum lengkap karena belum menyatakan domain $n$ dan $k$, serta belum menjelaskan mengapa $4k^2$ genap. Versi lengkap: Misalkan $n\in\mathbb Z$ genap. Maka ada $k\in\mathbb Z$ sehingga $n=2k$. Jadi $n^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb Z$, menurut definisi bilangan genap, $n^2$ genap.</li>
+<li><strong>Contoh:</strong> Klaim: fungsi $f:\mathbb R\to\mathbb R$, $f(x)=ax+b$ dengan $a\ne0$, satu-satu. Versi simbolik: $\forall x_1,x_2\in\mathbb R,\ f(x_1)=f(x_2)\Rightarrow ax_1+b=ax_2+b\Rightarrow a(x_1-x_2)=0\Rightarrow x_1=x_2$. Versi naratif: Ambil $x_1,x_2\in\mathbb R$ dan anggap $f(x_1)=f(x_2)$. Dengan rumus fungsi, $ax_1+b=ax_2+b$, sehingga $a(x_1-x_2)=0$. Karena $a\ne0$, diperoleh $x_1-x_2=0$, jadi $x_1=x_2$. Maka $f$ satu-satu. Kedua versi memakai asumsi yang sama; versi naratif menyebut alasan pembagian implisit oleh koefisien tak nol, sedangkan versi simbolik lebih ringkas.</li>
+<li><strong>Latihan 1:</strong> Sajikan klaim bahwa setiap kelipatan 12 adalah kelipatan 4 dalam dua gaya. <strong>Kunci:</strong> Simbolik: $12\mid n\Rightarrow4\mid n$, sebab $n=12k=4(3k)$ untuk suatu $k\in\mathbb Z$. Naratif: Jika $n$ kelipatan 12, maka $n=12k$ untuk suatu bilangan bulat $k$. Karena $n=4(3k)$ dan $3k$ bilangan bulat, $n$ kelipatan 4.</li>
+<li><strong>Latihan 2:</strong> Bandingkan bentuk simbolik dan naratif untuk $A\setminus B\subseteq A$. <strong>Kunci:</strong> Simbolik: $\forall x,\ x\in A\setminus B\Rightarrow x\in A$. Naratif: Setiap anggota $A\setminus B$ adalah anggota $A$, berdasarkan definisi selisih himpunan. Kedua bentuk menyatakan inklusi yang sama.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membandingkan cara penyajian, bukan memperkenalkan metode pembuktian baru. Pemilihan strategi pembuktian termasuk Buku 15–19, sedangkan teori kuantor dan logika formal termasuk Rumpun 01–02.</p>
+<p>Perbandingan berfokus pada representasi sebuah argumen, bukan pengajaran metode pembuktian baru. Pemilihan metode langsung, kontraposisi, kontradiksi, kasus, konstruktif, atau induksi mengikuti cakupan Buku 15–19; simbolisasi logis formal termasuk Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab A dan B menyediakan ciri masing-masing gaya yang dibandingkan di sini. Sesudah perbandingan ini, subbab D membahas cara mencampur simbol dan kalimat tanpa merusak tata bahasa; buku-buku rumpun 03 yang membahas metode pembuktian dapat memanfaatkan kedua bentuk penyajian ini. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
+<p>Subbab ini menerapkan karakteristik simbolik dan naratif dari subbab A–B, lalu menyiapkan kaidah pencampuran pada subbab D. Perhatian pada kesepadanan dan penyuntingan sejalan dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2–3, dan Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 3. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menganggap versi simbolik selalu lebih ringkas tanpa kehilangan informasi; perbaikannya adalah memastikan saksi, domain, dan alasan tetap dapat dibaca. Kesalahan kedua ialah mengubah hipotesis saat mengalihkan gaya; perbaikannya adalah mencocokkan klaim awal, asumsi, dan kesimpulan pada kedua versi sebelum menyunting kalimat.</p>
+<p>Kesalahan umum ialah membandingkan dua versi yang ternyata memakai asumsi berbeda. Cantumkan hipotesis lengkap pada keduanya dan cocokkan setiap langkah, bukan hanya kalimat kesimpulan.</p>
 
-<p><strong>Catatan:</strong> Sajikan kedua versi dengan klaim dan asumsi identik agar perbandingan gaya tidak tertukar dengan perbandingan strategi pembuktian.</p>
+<p><strong>Catatan:</strong> Perbandingan gaya berguna sebagai pemeriksaan isi sekaligus penyuntingan.</p>
 
 </details>
 
@@ -3529,38 +3465,38 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat menyusun kalimat matematis yang menggabungkan notasi dan bahasa Indonesia dengan rujukan serta tanda baca yang jelas. Pembaca dapat memperbaiki kalimat yang salah secara tata bahasa atau menyamarkan hubungan matematis.</p>
+<p>Pembaca dapat merangkai notasi di dalam kalimat Indonesia yang gramatikal dan tepat. Pembaca dapat menghindari kalimat yang menjadikan simbol sebagai pengganti hubungan antargagasan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Pengenalan variabel sebelum simbol itu dipakai sebagai subjek atau objek kalimat.</li>
-  <li>Penempatan frasa seperti “untuk setiap”, “terdapat”, dan “sehingga” sesuai makna kuantor.</li>
-  <li>Penggunaan tanda baca dan kata penghubung agar persamaan menjadi bagian yang tertata dalam kalimat.</li>
+<li>Simbol ditempatkan setelah objek atau hubungan diperkenalkan.</li>
+<li>Kata penghubung dan tanda baca menjaga alur kalimat tetap terbaca.</li>
+<li>Notasi didefinisikan sebelum digunakan dan konsisten sepanjang uraian.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Kalimat campuran simbol dan kata adalah kalimat yang memuat notasi matematika di dalam struktur bahasa, misalnya “Untuk setiap $n\in\mathbb Z$, jika $n$ genap, maka $n^2$ genap.” Variabel, indeks, dan lambang relasi seperti $=$ atau $\in$ menyampaikan informasi matematis, sedangkan kata-kata di sekitarnya harus membentuk kalimat yang gramatikal dan tidak mengubah cakupan kuantor.</p>
+<p>Campuran simbol dan kata adalah kalimat matematis yang memakai istilah bahasa Indonesia bersama notasi untuk mempertahankan ketepatan. Misalnya, “Karena $x\in A\setminus B$, definisi selisih memberi $x\in A$.” Simbol $x\in A\setminus B$ berfungsi sebagai bagian kalimat, bukan rangkaian yang dibiarkan tanpa hubungan gramatikal.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan prosedur berikut: (1) tempatkan simbol setelah objek atau domain diperkenalkan; (2) gunakan kata yang sesuai dengan fungsi simbol, misalnya “adalah anggota” untuk $\in$ atau “sama dengan” untuk $=$ jika persamaan dibaca dalam kalimat; (3) pastikan kata “setiap” atau “terdapat” mencakup variabel yang benar; (4) gunakan koma untuk memisahkan anak kalimat pembuka; (5) baca kalimat dengan lantang dan periksa apakah acuan setiap simbol tetap jelas.</p>
+<p>Gunakan urutan berikut: (1) tulis pokok kalimat dengan kata; (2) sisipkan notasi tepat pada bagian yang diringkasnya; (3) tambahkan penghubung yang menyatakan alasan atau akibat; (4) baca kalimat dengan lantang; (5) ubah notasi menjadi kata untuk memastikan maksudnya tidak hilang. Hindari menempatkan beberapa persamaan berurutan tanpa penjelasan hubungan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Perhatikan kalimat “Ambil $n\in\mathbb Z$ genap sehingga $n=2k$ untuk suatu $k\in\mathbb Z$.” Kalimat ini dapat diperjelas menjadi “Ambil bilangan bulat genap $n$. Menurut definisi, terdapat $k\in\mathbb Z$ sehingga $n=2k$.” Bentuk perbaikan memisahkan pengenalan objek dari keberadaan saksi $k$, serta menempatkan “sehingga” tepat sebelum hubungan yang dipenuhi. Jika dilanjutkan untuk membuktikan bahwa $n^2$ genap, tulis: “Maka $n^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb Z$, diperoleh bahwa $n^2$ genap.”</li>
-  <li><strong>Latihan 1:</strong> Perbaiki kalimat “Untuk $a,b$ bilangan bulat, $a+b=2k$ genap” agar maknanya tepat sebagai pernyataan bahwa jumlah dua bilangan genap adalah genap. <strong>Kunci:</strong> “Misalkan $a$ dan $b$ adalah bilangan bulat genap. Maka terdapat $r,s\in\mathbb Z$ sehingga $a=2r$ dan $b=2s$. Akibatnya, $a+b=2(r+s)$. Karena $r+s\in\mathbb Z$, jumlah $a+b$ genap.” Kalimat awal tidak memperkenalkan syarat bahwa $a$ dan $b$ genap dan tidak menjelaskan peran $k$.</li>
-  <li><strong>Latihan 2:</strong> Tulis kalimat baku yang menyatakan bahwa ada bilangan bulat yang kuadratnya sama dengan 9. <strong>Kunci:</strong> “Terdapat $n\in\mathbb Z$ sehingga $n^2=9$.” Pernyataan ini benar, misalnya dengan saksi $n=3$, sebab $3\in\mathbb Z$ dan $3^2=9$.</li>
+<li><strong>Contoh:</strong> Misalkan $A$ dan $B$ adalah himpunan, serta ambil $x\in A\setminus B$. Menurut definisi selisih, $x\in A$ dan $x\notin B$. Oleh karena itu, $x\in A$, sehingga setiap anggota $A\setminus B$ merupakan anggota $A$. Kalimat ini menggunakan notasi untuk menyebut kondisi secara ringkas, lalu memakai kata “menurut definisi” dan “oleh karena itu” untuk menghubungkan kondisi dengan kesimpulan. Bentuknya tidak menggantung karena subjek, predikat, dan hubungan antarbagian dinyatakan.</li>
+<li><strong>Latihan 1:</strong> Perbaiki kalimat “$n=12k$ jadi 4 membagi n” menjadi kalimat baku. <strong>Kunci:</strong> Jika $n=12k$ untuk suatu $k\in\mathbb Z$, maka $n=4(3k)$. Karena $3k\in\mathbb Z$, diperoleh bahwa $4\mid n$; jadi $n$ merupakan kelipatan 4.</li>
+<li><strong>Latihan 2:</strong> Susun kalimat yang memuat $f(x)=ax+b$ dan syarat satu-satu. <strong>Kunci:</strong> Untuk fungsi $f:\mathbb R\to\mathbb R$ yang didefinisikan oleh $f(x)=ax+b$ dengan $a\ne0$, kesamaan $f(x_1)=f(x_2)$ mengakibatkan $x_1=x_2$; jadi $f$ satu-satu.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini mengatur keterbacaan kalimat yang memuat notasi, bukan mengajarkan sintaks lengkap LaTeX atau tata bahasa Indonesia secara menyeluruh. Makna formal kuantor dibahas dalam Rumpun 01–02; strategi pembuktian dan jenis argumen tertentu dibahas dalam Buku 15–19.</p>
+<p>Subbab ini mengatur tata bahasa dan integrasi notasi, bukan menguraikan teori ejaan matematika secara luas. Bentuk argumentasi tertentu tetap dibahas dalam Buku 15–19, sedangkan analisis sintaksis logika berada di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menerapkan hasil perbandingan pada subbab C ketika satu naskah menggabungkan simbol dan narasi. Kaidah ini juga mendukung subbab E, yang memilih kadar simbolisasi berdasarkan pembaca dan tujuan, serta dapat diterapkan pada penyuntingan bukti di seluruh rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
+<p>Kaidah ini menggabungkan kelebihan dua gaya yang dibandingkan pada subbab C dan mendukung penyesuaian gaya pada subbab E. Penyusunan prosa yang memuat notasi terkait dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2–3, serta penyajian matematika pada Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 3. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menulis “ada $n$ genap $n=2k$” tanpa kata penghubung atau penetapan $k$; perbaikannya adalah menulis “terdapat $k\in\mathbb Z$ sehingga $n=2k$.” Kesalahan kedua ialah menempatkan simbol dalam kalimat sehingga domainnya tidak jelas, misalnya “untuk setiap $n$” tanpa domain; perbaikannya adalah menyebutkan $n\in\mathbb Z$ atau domain lain yang dimaksud.</p>
+<p>Notasi yang ditempatkan setelah “maka” tanpa subjek atau hubungan yang jelas dapat menghasilkan kalimat patah. Tambahkan klausa, misalnya “maka diperoleh bahwa $x\in A$”, dan gunakan tanda baca secara konsisten.</p>
 
-<p><strong>Catatan:</strong> Periksa kalimat yang memuat kuantor dengan memastikan bahwa frasa verbalnya mengungkapkan secara tepat siapa yang dipilih dan sifat apa yang dipenuhi.</p>
+<p><strong>Catatan:</strong> Simbol membantu ketepatan, tetapi tata bahasa tetap mengatur kalimat yang memuatnya.</p>
 
 </details>
 
@@ -3570,38 +3506,38 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca dapat memilih kadar simbolik atau naratif berdasarkan tingkat kesiapan pembaca, kerumitan argumen, dan tujuan penyajian. Pembaca dapat membenarkan pilihan tersebut dengan kriteria keterbacaan, ketepatan, dan kemudahan pemeriksaan.</p>
+<p>Pembaca dapat memilih gaya utama berdasarkan kebutuhan pembaca dan tujuan bagian tulisan. Pembaca dapat menjelaskan kapan notasi perlu diurai menjadi narasi atau dipadatkan menjadi simbol.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Penggunaan narasi untuk memperkenalkan asumsi, definisi, dan alasan yang berpotensi tidak familier bagi pembaca.</li>
-  <li>Penggunaan simbol untuk merangkum pola berulang atau hubungan yang sudah didefinisikan.</li>
-  <li>Pemeriksaan konsistensi gaya dalam satu bab, termasuk penjelasan simbol dan transisi antarparagraf.</li>
+<li>Pengetahuan awal pembaca menentukan seberapa banyak simbol perlu diperkenalkan.</li>
+<li>Tujuan buku membedakan uraian pengajaran dari ringkasan hasil.</li>
+<li>Konsistensi istilah, notasi, dan kepadatan menjaga kenyamanan membaca.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Kesesuaian gaya adalah tingkat kecocokan cara penyajian dengan kemampuan pembaca yang dituju serta fungsi teks, misalnya memperkenalkan konsep, merangkum argumen, atau menyajikan rujukan formal. Kesesuaian tidak mengubah standar kebenaran: baik gaya simbolik maupun naratif harus mempertahankan domain, hipotesis, kesimpulan, dan alasan yang sah.</p>
+<p>Penyesuaian gaya adalah pemilihan kadar simbol dan uraian berdasarkan pembaca sasaran, fungsi teks, serta tingkat kerumitan langkah. Buku pengantar biasanya memberi penjelasan lebih banyak, sedangkan ringkasan teknis dapat lebih padat, asalkan notasi telah didefinisikan dan setiap kesimpulan tetap dapat ditelusuri.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan kriteria pemilihan berikut: (1) jika istilah atau notasi baru diperkenalkan, dahulukan kalimat naratif yang menjelaskannya; (2) jika struktur sudah dikenal dan polanya berulang, gunakan notasi untuk merangkum tanpa menghapus alasan yang diperlukan; (3) untuk argumen panjang, kombinasikan persamaan ringkas dengan kalimat penghubung; (4) uji draf pada pembaca sasaran dengan meminta mereka mengidentifikasi asumsi, langkah, dan kesimpulan; (5) revisi bagian yang membuat pembaca harus menebak makna simbol atau hubungan langkah.</p>
+<p>Pilih gaya melalui langkah berikut: (1) tentukan apa yang telah diketahui pembaca; (2) identifikasi tujuan paragraf, misalnya memperkenalkan definisi atau merangkum hasil; (3) uraikan langkah yang mungkin tidak langsung terlihat; (4) gunakan simbol untuk pengulangan atau hubungan ringkas; (5) periksa konsistensi gaya pada bagian sekitar. Untuk pembaca pemula, jelaskan arti notasi saat pertama muncul.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh:</strong> Seorang penulis hendak menjelaskan kepada pembaca pemula bahwa hasil kali dua bilangan bulat genap adalah genap. Untuk tujuan pengajaran, ia dapat menulis: “Misalkan $a$ dan $b$ bilangan bulat genap. Menurut definisi, terdapat $r,s\in\mathbb Z$ sehingga $a=2r$ dan $b=2s$. Maka $ab=(2r)(2s)=4rs=2(2rs)$. Karena $2rs\in\mathbb Z$, hasil kali $ab$ genap.” Narasi menyebut definisi dan alasan keterbagian. Dalam ringkasan untuk pembaca yang telah menguasai definisi, penulis dapat memadatkan bagian akhir: “Dengan $a=2r$ dan $b=2s$, diperoleh $ab=2(2rs)$; karena $2rs\in\mathbb Z$, maka $ab$ genap.” Kedua bentuk tetap menyatakan langkah yang diperlukan, tetapi versi pertama memberi transisi lebih lengkap untuk pembaca pemula.</li>
-  <li><strong>Latihan 1:</strong> Pilih gaya yang lebih sesuai untuk memperkenalkan notasi baru $n=2k+1$ sebagai definisi bilangan ganjil kepada siswa pemula, lalu tulis satu kalimatnya. <strong>Kunci:</strong> Gaya naratif lebih sesuai karena notasinya baru diperkenalkan. Contoh kalimat: “Bilangan bulat $n$ disebut ganjil jika terdapat bilangan bulat $k$ sehingga $n=2k+1$.” Kalimat ini menyebut objek, syarat keberadaan $k$, dan bentuk yang harus dipenuhi.</li>
-  <li><strong>Latihan 2:</strong> Sebuah buku lanjutan telah menetapkan bahwa $a,b\in\mathbb Z$ dan $a=2r$, $b=2s$ dengan $r,s\in\mathbb Z$. Tulis satu baris simbolik ringkas yang menunjukkan bahwa $a+b$ genap, beserta alasan minimal yang perlu dipertahankan. <strong>Kunci:</strong> $a+b=2r+2s=2(r+s)$, dan karena $r+s\in\mathbb Z$, definisi bilangan genap memberi bahwa $a+b$ genap. Baris ini ringkas, tetapi tetap menyatakan alasan bahwa faktor dalam kurung adalah bilangan bulat.</li>
+<li><strong>Contoh:</strong> Dalam buku pengantar, klaim tentang $f:\mathbb R\to\mathbb R$, $f(x)=ax+b$, $a\ne0$, sebaiknya dijelaskan melalui kalimat dan perhitungan: andaikan $f(x_1)=f(x_2)$; maka $ax_1+b=ax_2+b$, sehingga $a(x_1-x_2)=0$. Karena $a\ne0$, diperoleh $x_1=x_2$, jadi $f$ satu-satu. Dalam ringkasan hasil untuk pembaca yang sudah mengenal notasi, bentuk $\forall x_1,x_2\in\mathbb R,\ f(x_1)=f(x_2)\Rightarrow x_1=x_2$ lebih ringkas, dengan syarat $a\ne0$ dan definisi fungsi tetap disebutkan. Pilihan gaya mengubah kadar penjelasan, bukan isi klaim.</li>
+<li><strong>Latihan 1:</strong> Pilih gaya untuk pertama kali menjelaskan bahwa kelipatan 12 adalah kelipatan 6. <strong>Kunci:</strong> Gunakan narasi dengan perhitungan $n=12k=6(2k)$ dan jelaskan bahwa $2k$ bilangan bulat. Pembaca pemula mendapat alasan untuk kesimpulan, bukan hanya simbol $12\mid n\Rightarrow6\mid n$.</li>
+<li><strong>Latihan 2:</strong> Pilih notasi ringkas untuk mencatat hasil yang telah dijelaskan, yaitu $A\setminus B\subseteq A$. <strong>Kunci:</strong> Setelah definisi selisih diperkenalkan, tulis $A\setminus B\subseteq A$, atau $\forall x,\ x\in A\setminus B\Rightarrow x\in A$ bila cakupan anggota perlu ditegaskan.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas keputusan editorial tentang gaya, bukan standar kurikulum, teori pembelajaran, atau cara memilih strategi pembuktian matematis. Metode langsung dan kontraposisi, kontradiksi, contoh penyangkal, kasus, konstruktif, serta induksi termasuk Buku 15–19; teori logika termasuk Rumpun 01–02.</p>
+<p>Subbab ini memberi pertimbangan editorial untuk memilih gaya, bukan aturan universal bahwa satu gaya selalu lebih baik. Pemilihan metode bukti tetap berada di Buku 15–19 dan penjabaran teori logika di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini merangkum pilihan yang dibahas pada subbab A–D: simbolik dapat memadatkan bentuk, naratif dapat menjelaskan hubungan, dan campuran dapat melayani kedua fungsi. Kriteria ini berlaku saat membaca, menulis, serta menelaah bukti dalam buku-buku lain pada rumpun 03. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
+<p>Subbab E menyatukan keterampilan simbolisasi, narasi, perbandingan, dan pencampuran notasi pada subbab A–D. Pertimbangan pembaca dan tujuan penulisan selaras dengan Krantz, S. G. (2015), <em>A Primer of Mathematical Writing</em>, Bab 2–3, serta penyajian argumen untuk pembaca dalam Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 3. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2–3; Velleman, D. J. (2019), How to Prove It, Bab 3.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah memilih gaya simbolik hanya demi membuat teks tampak ringkas sehingga pembaca tidak mengetahui alasan suatu langkah; perbaikannya adalah menambahkan kalimat yang menyebut definisi atau sifat yang digunakan. Kesalahan kedua ialah menganggap narasi harus menghindari simbol; perbaikannya adalah memperkenalkan simbol dengan jelas lalu menggunakannya secara konsisten untuk mengurangi pengulangan.</p>
+<p>Simbol padat tidak otomatis lebih cermat, dan uraian panjang tidak otomatis lebih jelas. Sesuaikan kepadatan dengan pembaca, definisikan notasi, lalu hapus pengulangan yang tidak menambah alasan.</p>
 
-<p><strong>Catatan:</strong> Editor naskah perlu menetapkan pembaca sasaran dan fungsi setiap bagian sebelum menyeragamkan kadar simbolik dan naratif.</p>
+<p><strong>Catatan:</strong> Gaya terbaik ialah gaya yang membuat pembaca sasaran memahami isi tanpa kehilangan ketepatan.</p>
 
 </details>
 
@@ -4325,7 +4261,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p>Subbab ini mengajarkan diagnosis dan penyuntingan draf, bukan teori lengkap tentang metode pembuktian. Pembuktian langsung dan kontraposisi dibahas di Buku 15, kontradiksi di Buku 16, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, sedangkan logika proposisional dan predikat berada di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Diagnosis pada subbab ini menjadi dasar perapian notasi di subbab B dan penyisipan alasan di subbab C. Pemeriksaan struktur juga mendukung pembahasan penulisan serta telaah bukti dalam Buku 14. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Diagnosis pada subbab ini menjadi dasar perapian notasi di subbab B dan penyisipan alasan di subbab C. Pemeriksaan struktur juga mendukung pembahasan penulisan serta telaah bukti dalam Buku 14. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama adalah menganggap semua masalah draf sekadar masalah bahasa; perbaikannya ialah memeriksa kebenaran tiap persamaan sebelum memperhalus kalimat. Kesalahan kedua adalah menerima variabel tanpa semesta; perbaikannya ialah menuliskan, misalnya, “Ambil $n\in\mathbb{Z}$”.</p>
@@ -4374,7 +4310,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p>Subbab ini membahas pemilihan dan konsistensi notasi, semesta, serta rujukan persamaan, bukan aturan formal semua sistem notasi matematika. Pembuktian langsung dan kontraposisi dibahas di Buku 15, kontradiksi di Buku 16, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika proposisional dan predikat di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Notasi yang tertib mempermudah penyisipan definisi dan alasan pada subbab C. Perapian ini juga menyediakan bentuk naskah yang siap ditulis ulang dalam paragraf baku pada subbab D. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Notasi yang tertib mempermudah penyisipan definisi dan alasan pada subbab C. Perapian ini juga menyediakan bentuk naskah yang siap ditulis ulang dalam paragraf baku pada subbab D. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama adalah menggunakan $m$ tanpa menyatakan bahwa $m$ bilangan bulat; perbaikannya ialah menuliskan $m\in\mathbb{Z}$ ketika variabel itu diperkenalkan. Kesalahan kedua adalah memberi nomor pada setiap baris tanpa kebutuhan; berilah nomor pada persamaan yang memang akan dirujuk kembali.</p>
@@ -4415,7 +4351,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p>Subbab ini menekankan penulisan alasan dan transisi dalam argumen singkat; subbab ini tidak mengembangkan teori metode pembuktian. Metode langsung dan kontraposisi merupakan cakupan Buku 15, kontradiksi Buku 16, contoh penyangkal, kasus, dan konstruktif Buku 17, induksi Buku 18–19, sedangkan logika proposisional dan predikat termasuk Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini melanjutkan diagnosis draf pada subbab A dan penerapan notasi pada subbab B. Kalimat-kalimat yang memiliki alasan lengkap kemudian dapat disusun menjadi paragraf final pada subbab D. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Subbab ini melanjutkan diagnosis draf pada subbab A dan penerapan notasi pada subbab B. Kalimat-kalimat yang memiliki alasan lengkap kemudian dapat disusun menjadi paragraf final pada subbab D. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama adalah menulis “jelas” untuk menggantikan sifat distributif atau definisi yang diperlukan; perbaikannya ialah menyebutkan dasar perubahan secara konkret. Kesalahan kedua adalah memakai bentuk $2(k+1)+1$ tanpa memastikan $k+1\in\mathbb{Z}$; perbaikannya ialah menyatakan bahwa bilangan bulat tertutup terhadap penjumlahan.</p>
@@ -4456,7 +4392,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p>Subbab ini membahas mutu bahasa dan susunan paragraf bukti, bukan pembelajaran metode pembuktian baru. Metode langsung dan kontraposisi dibahas di Buku 15, kontradiksi di Buku 16, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika proposisional dan predikat di Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyatukan diagnosis, notasi, dan alasan yang dibahas pada subbab A–C menjadi paragraf final. Hasilnya menjadi naskah yang siap dinilai dengan rubrik pada subbab E. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Subbab ini menyatukan diagnosis, notasi, dan alasan yang dibahas pada subbab A–C menjadi paragraf final. Hasilnya menjadi naskah yang siap dinilai dengan rubrik pada subbab E. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama adalah membuat paragraf berisi simbol tanpa menjelaskan asal variabel bantu; perbaikannya ialah memperkenalkan variabel melalui definisi. Kesalahan kedua adalah menutup bukti dengan “terbukti” tanpa mengulang kesimpulan yang dituju; perbaikannya ialah menyatakan kesimpulan secara eksplisit.</p>
@@ -4497,7 +4433,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p>Subbab ini memberi alat evaluasi dan umpan balik untuk naskah bukti, bukan menggantikan pemeriksaan matematis oleh pembaca. Cakupannya bukan pengajaran metode langsung atau kontraposisi dari Buku 15, kontradiksi dari Buku 16, contoh penyangkal, kasus, dan konstruktif dari Buku 17, induksi dari Buku 18–19, atau logika proposisional dan predikat dari Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
-<p>Rubrik ini mengevaluasi hasil penyuntingan yang dikerjakan pada subbab A–D dan dapat digunakan dalam telaah sejawat. Dalam lingkup Rumpun 03, rubrik melengkapi perhatian Buku 14 terhadap bahasa, alasan, dan keterbacaan bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing; Hammack, R. (2018), Book of Proof, Bab 4.</p>
+<p>Rubrik ini mengevaluasi hasil penyuntingan yang dikerjakan pada subbab A–D dan dapat digunakan dalam telaah sejawat. Dalam lingkup Rumpun 03, rubrik melengkapi perhatian Buku 14 terhadap bahasa, alasan, dan keterbacaan bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2; Hammack, R. (2018), Book of Proof, Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan pertama adalah memberi nilai keterbacaan tinggi sebagai pengganti pemeriksaan kebenaran; perbaikannya ialah menilai keabsahan secara terpisah sebelum memberi penilaian bahasa. Kesalahan kedua adalah memberi komentar “kurang jelas” tanpa menunjukkan bagian yang dimaksud; perbaikannya ialah menunjuk langkah tertentu dan menyarankan alasan atau definisi yang harus ditambahkan.</p>
