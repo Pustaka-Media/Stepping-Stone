@@ -289,7 +289,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Buktikan $\sqrt{3}$ irasional. Andaikan $\sqrt{3}=p/q$ dengan $p,q\in\mathbb Z$, $q\ne0$, dan $\gcd(p,q)=1$. Kuadratkan: $p^2=3q^2$, sehingga $3\mid p^2$ dan akibatnya $3\mid p$. Tulis $p=3k$. Substitusi memberi $9k^2=3q^2$, jadi $q^2=3k^2$ dan $3\mid q$. Ini bertentangan dengan $\gcd(p,q)=1$. Maka $\sqrt{3}$ irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan $\sqrt{7}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt7=a/b$ dalam bentuk sederhana, dengan $b\ne0$. Maka $a^2=7b^2$, jadi $7\mid a$; tulis $a=7c$. Substitusi menghasilkan $b^2=7c^2$, sehingga $7\mid b$. Ini bertentangan dengan $\gcd(a,b)=1$.</li>
+<li><strong>Latihan 1:</strong> Buktikan $\sqrt{31}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{31}=a/b$ dalam bentuk sederhana, dengan $b\ne0$. Maka $a^2=31b^2$, jadi $31\mid a$; tulis $a=31c$. Substitusi menghasilkan $b^2=31c^2$, sehingga $31\mid b$. Ini bertentangan dengan $\gcd(a,b)=1$.</li>
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt{11}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{11}=r/s$ dengan $\gcd(r,s)=1$ dan $s\ne0$. Maka $r^2=11s^2$, sehingga $11\mid r$. Dengan $r=11j$, diperoleh $s^2=11j^2$, jadi $11\mid s$, bertentangan dengan bentuk sederhana.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -381,7 +381,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Andaikan $\sqrt{2}=p/q$ dalam bentuk sederhana. Maka $p^2=2q^2$, jadi $2 \mid p$ dan $p=2t$. Dengan substitusi, $4t^2=2q^2$, sehingga $q^2=2t^2$ dan $2 \mid q$. Pembilang dan penyebut sama-sama genap, bertentangan dengan bentuk sederhana. Jadi $\sqrt2$ irasional.</li>
-<li><strong>Latihan 1:</strong> Buktikan $\sqrt3$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt3=p/q$ sederhana. Maka $p^2=3q^2$, sehingga $3 \mid p$; tulis $p=3t$. Diperoleh $q^2=3t^2$, jadi $3 \mid q$. Kontradiksi dengan kesederhanaan pecahan.</li>
+<li><strong>Latihan 1:</strong> Buktikan $\sqrt{37}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{37}=p/q$ sederhana. Maka $p^2=37q^2$, sehingga $37 \mid p$; tulis $p=37t$. Diperoleh $q^2=37t^2$, jadi $37 \mid q$. Kontradiksi dengan kesederhanaan pecahan.</li>
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt5$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt5=p/q$ sederhana. Persamaan $p^2=5q^2$ memberi $5 \mid p$. Dengan $p=5t$, diperoleh $q^2=5t^2$, sehingga $5 \mid q$. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -1547,7 +1547,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Buktikan x + y = 5 tidak mungkin jika x dan y keduanya genap. Misalkan x = 2a dan y = 2b, dengan a,b bilangan bulat. Maka 5 = 2(a + b), sehingga 5 genap, padahal 5 ganjil. Jadi, tidak ada solusi dengan x dan y keduanya genap.</li>
-<li><strong>Latihan 1:</strong> Dapatkah dua bilangan genap berjumlah 9? <strong>Kunci:</strong> Tidak; jumlahnya berbentuk 2(a + b), jadi genap.</li>
+<li><strong>Latihan 1:</strong> Dapatkah dua bilangan genap berjumlah 13? <strong>Kunci:</strong> Tidak; jumlahnya berbentuk 2(a + b), jadi genap.</li>
 <li><strong>Latihan 2:</strong> Dapatkah dua bilangan ganjil berjumlah 8? <strong>Kunci:</strong> Ya, misalnya 3 + 5 = 8; dugaan tidak adanya solusi salah.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -1634,12 +1634,12 @@
 <li>Pisahkan asumsi awal dari sasaran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk membuktikan bahwa tidak ada bilangan bulat $n$ dengan $n^2=2$, andaikan sebaliknya bahwa terdapat bilangan bulat $n$ yang memenuhi persamaan itu. Penyangkal harus mempertahankan seluruh syarat pada pernyataan asal.</p>
+<p>Untuk membuktikan bahwa tidak ada bilangan bulat $n$ dengan $n^2=38$, andaikan sebaliknya bahwa terdapat bilangan bulat $n$ yang memenuhi persamaan itu. Penyangkal harus mempertahankan seluruh syarat pada pernyataan asal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tulis sasaran, bentuk penyangkalnya, lalu tetapkan penyangkal sebagai asumsi sementara. Periksa bahwa asumsi tersebut benar-benar menyangkal sasaran, bukan hanya mengubah sebagian syaratnya.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan ada bilangan bulat $n$ dengan $n^2=2$. Jika $n$ genap, tulis $n=2k$, sehingga $n^2=4k^2$ dan bukan $2$ untuk bilangan bulat $k$; jika $n$ ganjil, tulis $n=2k+1$, sehingga $n^2=4k(k+1)+1$ ganjil. Kedua kemungkinan bertentangan dengan $n^2=2$, jadi bilangan bulat itu tidak ada.</li>
+<li><strong>Contoh:</strong> Andaikan ada bilangan bulat $n$ dengan $n^2=38$. Jika $n$ genap, tulis $n=2k$, sehingga $4k^2=38$ dan $2k^2=19$, mustahil untuk bilangan bulat $k$; jika $n$ ganjil, tulis $n=2k+1$, sehingga $n^2=4k(k+1)+1$ ganjil. Kedua kemungkinan bertentangan dengan $n^2=38$, jadi bilangan bulat itu tidak ada.</li>
 <li><strong>Latihan 1:</strong> Nyatakan asumsi penyangkal untuk klaim tidak ada bilangan bulat terbesar. <strong>Kunci:</strong> Andaikan ada bilangan bulat terbesar $N$.</li>
 <li><strong>Latihan 2:</strong> Nyatakan asumsi penyangkal untuk klaim setiap bilangan bulat ganjil bukan kelipatan dua. <strong>Kunci:</strong> Andaikan ada bilangan bulat ganjil yang merupakan kelipatan dua.</li>
 </ul>
@@ -1697,7 +1697,7 @@
 <p>Mulailah dari asumsi penyangkal, tuliskan akibatnya secara berurutan, dan sertakan alasan seperti definisi, sifat bilangan, atau substitusi. Jangan melompat dari asumsi ke kesimpulan yang belum didukung.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan ada bilangan bulat terbesar $N$. Karena $N$ bilangan bulat, $N+1$ juga bilangan bulat, dan $N+1&gt;N$. Ini bertentangan dengan anggapan bahwa $N$ terbesar. Maka tidak ada bilangan bulat terbesar.</li>
+<li><strong>Contoh:</strong> Andaikan ada kelipatan 3 positif terbesar $3k$ ($k\in\mathbb{Z}^+$). Karena $3k+3=3(k+1)$ juga kelipatan 3 positif dan $3k+3&gt;3k$, ini bertentangan dengan anggapan bahwa $3k$ terbesar. Maka tidak ada kelipatan 3 positif terbesar.</li>
 <li><strong>Latihan 1:</strong> Dari $a \mid b$, apa bentuk persamaan yang dapat digunakan? <strong>Kunci:</strong> $b=ak$ untuk suatu bilangan bulat $k$, dengan $a \ne 0$.</li>
 <li><strong>Latihan 2:</strong> Andaikan $x$ bilangan bulat terbesar yang genap. Tunjukkan satu akibat yang menyalahi anggapan itu. <strong>Kunci:</strong> $x+2$ genap dan lebih besar daripada $x$.</li>
 </ul>
@@ -1784,7 +1784,7 @@
 <p>Setelah menunjukkan kontradiksi, tulis simpulan dengan menyebut klaim yang dibuktikan. Baca ulang bukti dari asumsi hingga penutup untuk memastikan setiap langkah beralasan dan tidak ada syarat yang berubah.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan bilangan bulat $n$ memenuhi $n^2=2$. Jika $n=2k$, persamaan memberi $4k^2=2$, sehingga $2k^2=1$, mustahil untuk bilangan bulat $k$. Jika $n=2k+1$, kuadratnya $4k^2+4k+1$, yang ganjil, bukan $2$. Kedua bentuk bilangan bulat menghasilkan kemustahilan; jadi tidak ada bilangan bulat dengan kuadrat $2$.</li>
+<li><strong>Contoh:</strong> Andaikan bilangan bulat $n$ memenuhi $n^2=18$. Jika $n=2k$, persamaan memberi $4k^2=18$, sehingga $2k^2=9$, mustahil untuk bilangan bulat $k$. Jika $n=2k+1$, kuadratnya $4k^2+4k+1$, yang ganjil, bukan $18$. Kedua bentuk bilangan bulat menghasilkan kemustahilan; jadi tidak ada bilangan bulat dengan kuadrat $18$.</li>
 <li><strong>Latihan 1:</strong> Lengkapi penutup: asumsi bahwa ada bilangan bulat terbesar menghasilkan $N+1&gt;N$. <strong>Kunci:</strong> Hal itu bertentangan dengan sifat terbesar, jadi tidak ada bilangan bulat terbesar.</li>
 <li><strong>Latihan 2:</strong> Apa yang diperiksa setelah menemukan kontradiksi? <strong>Kunci:</strong> Pastikan simpulan kembali pada klaim awal dan semua langkah beralasan.</li>
 </ul>
@@ -3077,8 +3077,8 @@
 <p>Andaikan pernyataan yang hendak dibuktikan salah, lalu tulis bilangan terkait dalam bentuk genap atau ganjil. Turunkan akibat aljabarnya sampai bertentangan dengan asumsi awal atau paritas yang telah ditetapkan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=2. Andaikan ada. Jika n genap, n=2k sehingga 2k²=1, mustahil karena ruas kiri genap. Jika n ganjil, n=2k+1 sehingga 4k(k+1)=1; karena k dan k+1 berurutan, salah satunya genap, jadi ruas kiri habis dibagi 4, bertentangan dengan nilainya 1. Jadi tidak ada n demikian.</li>
-<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n²=6. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k dan 2k²=3, mustahil karena ruas kiri genap. Jika n ganjil, kuadratnya ganjil, sedangkan 6 genap. Kedua kemungkinan bertentangan, jadi tidak ada solusi bulat.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=22. Andaikan ada. Jika n genap, n=2k sehingga 4k²=22 dan 2k²=11, mustahil karena ruas kiri genap. Jika n ganjil, n=2k+1 sehingga 4k(k+1)+1=22 atau 4k(k+1)=21; ruas kiri habis dibagi 4, bertentangan dengan 21 yang ganjil. Jadi tidak ada n demikian.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n²=34. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k dan 2k²=17, mustahil karena ruas kiri genap. Jika n ganjil, kuadratnya ganjil, sedangkan 34 genap. Kedua kemungkinan bertentangan, jadi tidak ada solusi bulat.</li>
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n²=10. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k memberi 2k²=5, mustahil karena ruas kiri genap. Jika n ganjil, n² ganjil, bertentangan dengan 10 yang genap. Jadi tidak ada solusi bulat.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -3227,7 +3227,7 @@
 <p>Tulis klaim dalam bentuk yang jelas, kemudian bentuk negasinya dengan memperhatikan kuantor dan syarat. Periksa bahwa asumsi lawan benar-benar menyangkal klaim, bukan sekadar mengulangnya dengan istilah berbeda.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Sunting bukti bahwa tidak ada bilangan bulat terbesar. Asumsi lawan menyatakan ada bilangan bulat terbesar $M$. Karena $M+1$ juga bilangan bulat dan $M+1&gt;M$, asumsi bahwa $M$ terbesar menghasilkan pertentangan.</li>
+<li><strong>Contoh:</strong> Sunting bukti bahwa tidak ada kelipatan 6 positif terbesar. Asumsi lawan menyatakan ada kelipatan 6 positif terbesar $6m$. Karena $6m+6=6(m+1)$ juga kelipatan 6 positif dan $6m+6&gt;6m$, asumsi bahwa $6m$ terbesar menghasilkan pertentangan.</li>
 <li><strong>Latihan 1:</strong> Nyatakan negasi dari “setiap bilangan bulat positif memiliki kuadrat yang tidak negatif”. <strong>Kunci:</strong> Ada bilangan bulat positif yang kuadratnya negatif.</li>
 <li><strong>Latihan 2:</strong> Nyatakan asumsi lawan untuk “tidak ada bilangan bulat terkecil”. <strong>Kunci:</strong> Ada bilangan bulat terkecil.</li>
 </ul>
@@ -3256,7 +3256,7 @@
 <p>Untuk setiap baris, tulis asumsi atau teorema yang dipakai dan pastikan syaratnya terpenuhi. Jika kesimpulan belum mengikuti, tambahkan penjelasan atau revisi langkah tersebut sebelum menyatakan kontradiksi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Periksa bahwa tidak ada bilangan bulat $n$ dengan $n^2=2$. Jika $n$ genap, tulis $n=2k$, sehingga $n^2=4k^2$ dan $2k^2=1$, mustahil karena ruas kiri genap. Jika $n$ ganjil, tulis $n=2k+1$, sehingga $n^2=4k(k+1)+1$ ganjil dan tidak mungkin sama dengan 2. Kedua kemungkinan untuk bilangan bulat menghasilkan pertentangan.</li>
+<li><strong>Contoh:</strong> Periksa bahwa tidak ada bilangan bulat $n$ dengan $n^2=46$. Jika $n$ genap, tulis $n=2k$, sehingga $n^2=4k^2$ dan $2k^2=23$, mustahil karena ruas kiri genap. Jika $n$ ganjil, tulis $n=2k+1$, sehingga $n^2=4k(k+1)+1$ ganjil dan tidak mungkin sama dengan 46. Kedua kemungkinan untuk bilangan bulat menghasilkan pertentangan.</li>
 <li><strong>Latihan 1:</strong> Jika $3 \mid n$, apa bentuk $n$ menurut definisi? <strong>Kunci:</strong> $n=3k$ untuk suatu bilangan bulat $k$.</li>
 <li><strong>Latihan 2:</strong> Untuk $n=2k+1$, tentukan paritas $n^2$. <strong>Kunci:</strong> $n^2=4k(k+1)+1$, jadi ganjil.</li>
 </ul>
@@ -3343,7 +3343,7 @@
 <p>Susun paragraf dari asumsi lawan menuju pertentangan, kemudian tutup dengan kesimpulan tentang klaim awal. Lakukan pemeriksaan akhir atas kuantor, syarat, definisi, dan rujukan alasan pada setiap langkah.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat terkecil. Andaikan ada bilangan bulat terkecil $m$. Karena $m-1$ juga bilangan bulat dan $m-1&lt;m$, maka $m$ bukan bilangan bulat terkecil. Ini bertentangan dengan asumsi, sehingga bilangan bulat terkecil tidak ada.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat $k$ dengan $4k+2=15$. Andaikan ada bilangan bulat $k$ yang memenuhinya. Ruas kiri $4k+2=2(2k+1)$ selalu genap, sedangkan ruas kanan $15$ ganjil. Ini bertentangan dengan sifat paritas bilangan bulat, sehingga bilangan bulat $k$ tersebut tidak ada.</li>
 <li><strong>Latihan 1:</strong> Perbaiki penutup “hasilnya aneh, maka terbukti”. <strong>Kunci:</strong> Nyatakan pertentangan spesifik, lalu simpulkan asumsi lawan salah dan klaim berlaku.</li>
 <li><strong>Latihan 2:</strong> Sebutkan dua hal yang diperiksa dalam penyuntingan akhir. <strong>Kunci:</strong> Kecocokan negasi dengan klaim dan alasan yang mendukung setiap langkah.</li>
 </ul>
