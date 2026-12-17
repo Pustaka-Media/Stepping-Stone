@@ -1796,7 +1796,7 @@
   <p>Menyandingkan konsep PostgreSQL (14A) dengan SQL Server.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang <code>OPTION (RECOMPILE)</code> di setiap kueri tanpa mengukur biaya CPU kompilasinya.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 14 (Performance Tips) dan Bab 19.7 (Query Planning).</p>
+  <p><strong>Sumber:</strong> Microsoft Learn, SQL Server Query Processing Architecture Guide (Parameter Sniffing &amp; Query Hints OPTION RECOMPILE).</p>
   </details>
   <details>
   <summary><h3>C. Mengukur Rasio Planning Time vs Execution Time</h3></summary>
