@@ -1,5860 +1,3135 @@
 <h1>Data Warehouse: Snowflake dan BigQuery</h1>
 
+<p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Rekayasa Data dan Pipeline</code> &rsaquo; <code>Blueprint Buku 15.md</code>.</p>
+<p><strong>Batas Cakupan:</strong> Data warehouse (Snowflake, BigQuery, Redshift; star schema, snowflake schema; columnar; OLAP; data mart); aplikasi (BI, reporting); aplikasi di industri Indonesia (perbankan, telco). TIDAK membahas NoSQL (dibahas di Buku 07-12, rumpun Basis Data NoSQL)</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Insinyur data, arsitek analitik, pengembang BI, serta mahasiswa tingkat akhir ilmu komputer dan sistem informasi yang telah menguasai dasar SQL relasional, pemodelan entitas-relasi, dan konsep komputasi awan.</p>
+
 <h2>Daftar Bab Buku 15</h2>
 
-<p><strong>Batas Cakupan:</strong> Data warehouse (Snowflake, BigQuery, Redshift; star schema, snowflake schema; columnar; OLAP; data mart); aplikasi (BI, reporting); aplikasi di industri Indonesia (perbankan, telco). TIDAK membahas NoSQL (dibahas di Buku 07-12, rumpun Basis Data NoSQL)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</h2></summary>
+<summary><h2>Bab 1: Fondasi dan Evolusi Data Warehouse Modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menetapkan kedudukan data warehouse modern terhadap sistem transaksional, membandingkan paradigma Inmon dan Kimball, serta memetakan pergeseran ke arsitektur awan.</p>
 
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>A. Karakteristik Beban Kerja OLTP vs OLAP</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Karakteristik Beban Kerja OLTP vs OLAP — Membedakan pola akses tulis-intensif sistem operasional terhadap pemindaian agregasi analitik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1A: Membedakan pola akses tulis-intensif sistem operasional terhadap pemindaian agregasi analitik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Fokus pada latensi sub-detik versus throughput pindaian gigabita hingga petabita, rasio baca-tulis, normalisasi 3NF terhadap denormalisasi dimensi, serta isolasi dampak beban kerja.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>OLTP (Online Transaction Processing), OLAP (Online Analytical Processing), normalisasi 3NF, throughput pindaian ($B/\text{s}$), konkurensi kueri analitik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio selektivitas pindaian $s = \frac{R_{\text{hasil}}}{R_{\text{tabel}}}$; estimasi I/O $T_{\text{io}} = \frac{V_{\text{scan}}}{\text{BW}_{\text{disk}}}$. Langkah audit: profil kueri 7 hari, pisahkan SELECT agregat berat dari transaksi INSERT/UPDATE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bank dengan 12 juta rekening mencatat 3.500 TPS ATM pada OLTP sementara tim risiko memindai 4 tahun histori saldo; isolasi warehouse mencegah lock contention. Latihan: klasifikasikan 10 kueri operasional dan analitik menurut pola I/O.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi pembahasan pada perbandingan OLTP dan OLAP dalam lingkup data warehouse relasional serta tidak mencakup penyimpanan dokumen atau key-value NoSQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar pemisahan penyimpanan kolumnar di Bab 3 serta arsitektur komputasi awan di Bab 4 dan Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjalankan dashboard agregasi historis langsung di replika utama OLTP sehingga transaksi inti ikut melambat pada jam sibuk.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Paradigma Arsitektur Inmon (CIF) vs Kimball (Bus Architecture)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Paradigma Arsitektur Inmon (CIF) vs Kimball (Bus Architecture) — Menilai kelebihan dan kompromi pendekatan top-down enterprise normalized terhadap bottom-up dimensional data mart.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1B: Menilai kelebihan dan kompromi pendekatan top-down enterprise normalized terhadap bottom-up dimensional data mart.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Corporate Information Factory (CIF), Enterprise Data Warehouse (EDW) 3NF, Enterprise Data Warehouse Bus Matrix, kecepatan pengiriman nilai bisnis, dan beban pemeliharaan ETL.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CIF (Inmon), Bus Matrix (Kimball), dimensi terkonformasi (conformed dimensions), atomic grain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun Bus Matrix dengan baris proses bisnis (pembukaan rekening, mutasi kartu, klaim) dan kolom dimensi (nasabah, produk, tanggal, cabang). Tandai persimpangan dengan huruf X untuk mengidentifikasi dimensi berbagi pakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Operator seluler ingin meluncurkan laporan churn prabayar dalam 6 minggu; pendekatan Kimball membangun data mart CDR terlebih dahulu dengan dimensi pelanggan terkonformasi. Latihan: rancang Bus Matrix untuk 4 proses ritel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perancangan skema logis data warehouse analitik dan tidak merinci perangkat lunak orkestrasi pesan streaming.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berlanjut langsung ke perancangan teknis star schema, snowflake schema, dan SCD di Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membangun silo data mart tanpa kesepakatan definisi pelanggan sehingga angka pendapatan berbeda antar divisi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Evolusi dari On-Premises Appliance ke Cloud-Native Warehouse</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Evolusi dari On-Premises Appliance ke Cloud-Native Warehouse — Menguraikan pendorong migrasi dari perangkat keras terpadu menuju layanan awan elastis dengan pemisahan penyimpanan dan komputasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1C: Menguraikan pendorong migrasi dari perangkat keras terpadu menuju layanan awan elastis dengan pemisahan penyimpanan dan komputasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Batas penskalaan perangkat keras statis, biaya modal (CapEx) versus operasional (OpEx), elastisitas komputasi per detik, pemeliharaan indeks manual versus optimasi otomatis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MPP (Massively Parallel Processing), decoupled storage-compute, elastisitas horizontal, autoscaling.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan Total Cost of Ownership (TCO) 3 tahun: $\text{TCO}_{\text{onprem}} = C_{\text{hw}} + 3(C_{\text{lisensi}} + C_{\text{ops}})$ terhadap $\text{TCO}_{\text{cloud}} = \sum_{t=1}^{36} (V_t \cdot p_{\text{gb}} + K_t \cdot p_{\text{compute}})$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Migrasi 80 TB data historis transaksi dari rack lokal dengan utilisasi CPU rata-rata 18% ke warehouse awan menurunkan kapasitas menganggur secara drastis. Latihan: hitung titik impas migrasi berdasarkan pertumbuhan data 25% per tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup analisis arsitektur Snowflake, BigQuery, dan Redshift; migrasi database dokumen NoSQL berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan konteks teknis bagi Bab 4 (Snowflake), Bab 7 (BigQuery), dan Bab 10 (Redshift).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memindahkan skema lama secara lift-and-shift tanpa menyesuaikan pola elastisitas sehingga tagihan komputasi awan membengkak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Komponen Inti Ekosistem Data Warehouse dan Data Mart</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Komponen Inti Ekosistem Data Warehouse dan Data Mart — Memetakan alur data dari sumber operasional, lapisan staging, penyimpanan inti, data mart departemen, hingga lapisan penyajian BI.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery.</p>
+  <p>Hasil belajar 1D: Memetakan alur data dari sumber operasional, lapisan staging, penyimpanan inti, data mart departemen, hingga lapisan penyajian BI.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ekstraksi sumber, zona staging sementara, lapisan terintegrasi, data mart fungsional, metadata katalog, dan antarmuka SQL untuk alat pelaporan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Staging layer, EDW core, dependent data mart, independent data mart, metadata teknis dan bisnis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tetapkan kontrak SLA tiap lapisan: $\text{Freshness} = t_{\text{now}} - \max(t_{\text{event\_loaded}})$. Verifikasi checksum jumlah baris dan total nominal antara staging dan tabel fakta inti sebelum promosi ke data mart.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perusahaan multifinance memisahkan staging mentah 7 hari, tabel fakta angsuran historis 10 tahun, dan data mart kolektibilitas untuk dashboard harian. Latihan: gambar diagram alir 5 lapisan dengan titik pemeriksaan mutu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup pipeline batch/micro-batch ke warehouse analitik; topik NoSQL operasional berada di buku terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: data Warehouse: Snowflake dan BigQuery untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi kerangka kerja bagi Bab 11 (pola ELT) dan Bab 12 (data mart dan semantic layer).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan pengguna BI membaca langsung tabel staging mentah yang belum selesai divalidasi atau masih mengandung duplikat.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kriteria Pemilihan Platform: Snowflake, BigQuery, dan Redshift</h3></summary>
+
+  <p><strong>Brief:</strong> Kriteria Pemilihan Platform: Snowflake, BigQuery, dan Redshift — Menyusun kerangka evaluasi objektif untuk memilih platform data warehouse awan sesuai profil tim, ekosistem, dan pola kueri.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 1E: Menyusun kerangka evaluasi objektif untuk memilih platform data warehouse awan sesuai profil tim, ekosistem, dan pola kueri.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Model penetapan harga (kredit komputasi, slot/byte, node terkelola), dukungan multi-cloud, ekosistem keamanan IAM, konkurensi puncak, dan kurva belajar SQL/admin.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Multi-cluster shared data (Snowflake), serverless Dremel/Capacitor (BigQuery), RA3 managed storage (Redshift).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skor terbobot platform $S_p = \sum_{i} w_i \cdot s_{p,i}$ dengan $\sum w_i = 1$. Contoh bobot: elastisitas 0,25; prediktabilitas biaya 0,25; integrasi ekosistem cloud 0,20; tata kelola keamanan 0,20; beban admin 0,10.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tim data kecil di perusahaan fintech tanpa administrator basis data khusus cenderung mengutamakan operasi serverless BigQuery atau auto-managed Snowflake. Latihan: isi matriks skor 3 platform untuk 2 skenario industri berbeda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan berfokus pada kapabilitas data warehouse SQL/OLAP dan mengecualikan evaluasi engine NoSQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Ditelusuri secara teknis mendalam per platform pada Bab 4–10 dan aspek biaya pada Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih platform semata berdasarkan harga unit termurah per terabita tanpa memperhitungkan biaya komputasi, egress, dan beban pemeliharaan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
+<summary><h2>Bab 2: Pemodelan Dimensi: Star Schema, Snowflake Schema, dan SCD</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift; Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah; Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data warehouse (Snowflake dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membangun cetak biru skema dimensional yang ketat mulai dari penetapan grain fakta, dimensi terkonformasi, hingga penanganan perubahan historis atribut dimensi.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>A. Prinsip Grain dan Empat Langkah Desain Dimensional Kimball</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Prinsip Grain dan Empat Langkah Desain Dimensional Kimball — Menetapkan tingkat atomisitas paling rinci pada tabel fakta agar seluruh metrik dapat diagregasi secara akurat dan konsisten.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift.</p>
+  <p>Hasil belajar 2A: Menetapkan tingkat atomisitas paling rinci pada tabel fakta agar seluruh metrik dapat diagregasi secara akurat dan konsisten.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok hubungan dasar data warehouse (Snowflake pada subbab ini</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pemilihan proses bisnis, deklarasi grain satu baris, identifikasi dimensi kontekstual, dan pemilihan metrik numerik aditif, semi-aditif, serta non-aditif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Grain (butir data), additive fact, semi-additive fact, non-additive fact, surrogate key.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan verifikasi: jumlah seluruh baris pada satu fakta harus memetakan unik ke kombinasi foreign key plus nomor degenerasi (jika ada). Contoh semi-aditif: saldo rekening tidak boleh dijumlahkan lintas waktu, gunakan rata-rata atau posisi akhir periode.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada transaksi POS ritel, grain yang benar adalah satu baris per item produk pada satu struk belanja, bukan satu baris per struk. Latihan: tentukan grain dan klasifikasikan 6 metrik perbankan menjadi aditif, semi-aditif, atau non-aditif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup teknik pemodelan dimensi relasional Kimball; pemodelan dokumen bersarang NoSQL tidak dibahas di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi prasyarat wajib bagi seluruh desain tabel fakta dan data mart pada Bab 12, Bab 17, dan Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur dua tingkat grain berbeda (misalnya harian dan bulanan) dalam satu tabel fakta yang memicu penghitungan ganda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah</h3></summary>
+  <summary><h3>B. Desain Star Schema dan Dimensi Terkonformasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Desain Star Schema dan Dimensi Terkonformasi — Merancang tabel fakta pusat yang dikelilingi tabel dimensi denormalisasi untuk meminimalkan jumlah operasi join.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 2B: Merancang tabel fakta pusat yang dikelilingi tabel dimensi denormalisasi untuk meminimalkan jumlah operasi join.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data warehouse (Snowflake dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Keunggulan keterbacaan bagi pengguna bisnis, pemangkasan kedalaman join, peran date dimension khusus, role-playing dimension, dan dimensi terkonformasi lintas mart.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Star schema, conformed dimension, role-playing dimension (mis. tanggal pesan, tanggal kirim), junk dimension.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung rasio ukuran fakta terhadap dimensi: umumnya fakta mencakup >90% volume penyimpanan sementara dimensi kecil dapat direplikasi/di-broadcast saat join. Pastikan setiap foreign key di fakta bernilai valid (gunakan baris -1 untuk Unknown/Not Applicable).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah bank menggunakan satu `dim_tanggal` yang direferensikan oleh `sk_tgl_transaksi` dan `sk_tgl_posting` pada `fact_mutasi`. Latihan: susun DDL star schema untuk penjualan e-commerce dengan 5 dimensi termasuk junk dimension.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pola star schema untuk beban kerja OLAP SQL dan bukan normalisasi operasional OLTP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dibandingkan langsung dengan trade-off normalisasi snowflake schema pada subbab F bab ini.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Flink memproses aliran berdasar waktu kejadian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan NULL pada foreign key fakta sehingga baris transaksi hilang diam-diam saat pengguna BI memakai INNER JOIN.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>C. Snowflake Schema dan Trade-Off Normalisasi Dimensi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data warehouse (Snowflake pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah") dan subbab berikutnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Snowflake Schema dan Trade-Off Normalisasi Dimensi — Memahami kapan menormalisasi dimensi menjadi sub-dimensi bertingkat dan bagaimana dampaknya pada performa kueri analitik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 2C: Memahami kapan menormalisasi dimensi menjadi sub-dimensi bertingkat dan bagaimana dampaknya pada performa kueri analitik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data warehouse (Snowflake dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pengurangan redundansi atribut deskriptif, kompleksitas kueri SQL akibat rantai join panjang, kompresi kolumnar modern yang menekan manfaat hemat ruang snowflake.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Snowflake schema, normalized hierarchy (mis. kota -> provinsi -> pulau), join fan-out risk.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ukur tambahan latensi join $\Delta T = \sum_{j=1}^{k} T_{\text{join},j}$. Pada penyimpanan kolumnar dengan dictionary encoding, nilai string berulang seperti nama provinsi sudah terkompresi sangat efisien di dalam star schema.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dimensi geografis nasional di perusahaan distribusi memiliki 500 kota dan 38 provinsi; menormalisasi ke 3 tabel menambah 2 join pada setiap kueri regional. Latihan: bandingkan jumlah join dan konsumsi memori pada star versus snowflake untuk 3 kueri KPI.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Istilah snowflake schema adalah pola pemodelan dimensional dan tidak merujuk pada platform Snowflake yang dibahas di Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
+  <p>Mengaitkan analisis kompresi kolumnar di Bab 3 dengan keputusan denormalisasi dimensi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada data warehouse (Snowflake, BigQuery, Redshift rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menormalisasi seluruh dimensi secara berlebihan demi menghemat beberapa megabita padahal memperlambat seluruh dashboard BI.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>D. Tiga Jenis Tabel Fakta: Transaksional, Periodic Snapshot, Accumulating</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tiga Jenis Tabel Fakta: Transaksional, Periodic Snapshot, Accumulating — Memilih pola tabel fakta yang tepat untuk menangkap kejadian sesaat, potret saldo berkala, maupun siklus proses bertahap.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 2D: Memilih pola tabel fakta yang tepat untuk menangkap kejadian sesaat, potret saldo berkala, maupun siklus proses bertahap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data warehouse (Snowflake dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Kejadian diskret (transaction fact), potret akhir hari/bulan (periodic snapshot), serta tonggak siklus hidup pesanan/kredit (accumulating snapshot).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Factless fact table, periodic snapshot, accumulating snapshot, lag metric.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada accumulating snapshot, hitung durasi antar tonggak: $\Delta d_{12} = t_{\text{setuju}} - t_{\text{aju}}$. Pada periodic snapshot, simpan jumlah baris tetap per entitas aktif per periode untuk query tren cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengajuan KPR perbankan memakai accumulating snapshot dengan kolom tanggal pengajuan, verifikasi dokumen, analisis kredit, akad, dan pencairan. Latihan: pilih jenis fakta yang sesuai untuk 5 kasus bisnis asuransi dan telco.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perancangan skema logis fakta di warehouse; implementasi streaming CDC dibahas pada buku terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
+  <p>Mendasari implementasi model inkremental ELT pada Bab 11 dan studi kasus KPR/churn pada Bab 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa metrik siklus hidup yang terus diperbarui ke dalam transaction fact sehingga penghitungan durasi menjadi lambat dan rapuh.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Slowly Changing Dimensions (SCD) Tipe 0, 1, 2, 3, 4, dan 6</h3></summary>
+
+  <p><strong>Brief:</strong> Slowly Changing Dimensions (SCD) Tipe 0, 1, 2, 3, 4, dan 6 — Mengelola perubahan atribut dimensi dari waktu ke waktu sambil menjaga akurasi pelaporan historis.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2E: Mengelola perubahan atribut dimensi dari waktu ke waktu sambil menjaga akurasi pelaporan historis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tipe 0 (pertahankan asli), Tipe 1 (timpa), Tipe 2 (baris historis baru dengan rentang efektif), Tipe 3 (kolom sebelumnya), Tipe 4 (mini-dimension), dan Tipe 6 (hibrida 1+2+3).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Surrogate key (`sk`), natural key (`nk`), `effective_from`, `effective_to`, `is_current`, hash diff kolom atribut.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur SCD Tipe 2: deteksi perubahan via `SHA256(concat_ws('|', attr_1, attr_2)) != old_hash`. Tutup baris lama dengan `effective_to = t_change - 1` dan `is_current = FALSE`, lalu sisipkan baris baru dengan `sk` baru dan `is_current = TRUE`.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nasabah pindah segmen dari Reguler ke Prioritas pada 15 Maret; transaksi sebelum 15 Maret tetap tercatat di segmen Reguler berkat join ke `sk` historis yang berlaku saat transaksi terjadi. Latihan: tulis SQL MERGE untuk pembaruan SCD Tipe 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada dimensi relasional data warehouse; mekanisme versioned document store NoSQL di luar cakupan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Terhubung erat dengan strategi deduplikasi ELT pada Bab 11 dan kepatuhan audit historis di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan natural key langsung sebagai foreign key di fakta ketika menerapkan SCD Tipe 2 sehingga relasi menjadi many-to-many dan melipatgandakan total nilai.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Bridge Table dan Hierarki Many-to-Many dalam Model Dimensi</h3></summary>
+
+  <p><strong>Brief:</strong> Bridge Table dan Hierarki Many-to-Many dalam Model Dimensi — Menangani relasi banyak-ke-banyak (seperti rekening bersama atau kelompok produk) tanpa mendistorsi agregasi tabel fakta.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2F: Menangani relasi banyak-ke-banyak (seperti rekening bersama atau kelompok produk) tanpa mendistorsi agregasi tabel fakta.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Weighting factor (faktor bobot alokasi), impact report versus weighted report, serta pola bridge table untuk hierarki pohon kedalaman variabel.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bridge table, group key, allocation weight ($w_i$), double-counting prevention.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat keseimbangan bobot: untuk setiap grup entitas $g$, pastikan $\sum_{i \in g} w_i = 1{,}00$. Laporan berbobot menghitung $\sum (\text{nilai} \times w_i)$ agar total portofolio tetap tepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu polis asuransi atau rekening giro dapat dimiliki oleh 2 nasabah dengan porsi 60% dan 40%; bridge table mencegah nilai saldo terhitung 200%. Latihan: buat kueri SQL yang menghasilkan laporan berbobot dan laporan keterpaparan total tanpa duplikasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas solusi bridge table SQL dalam skema dimensional, bukan graph database NoSQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian desain dimensional Bab 2 dan digunakan langsung pada pemodelan kepemilikan akun perbankan di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan join langsung fakta ke bridge table tanpa faktor bobot lalu menjumlahkan kolom moneter seolah-olah masih aditif murni.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
+<summary><h2>Bab 3: Arsitektur Penyimpanan Kolumnar, Kompresi, dan Encoding</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift; Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift; Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data warehouse (Snowflake dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membedah alasan fisik penyimpanan berbasis kolom unggul drastis untuk beban kerja analitik OLAP dibanding format baris tradisional.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>A. Penyimpanan Row-Oriented vs Column-Oriented</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Penyimpanan Row-Oriented vs Column-Oriented — Menganalisis perbedaan tata letak byte pada disk dan pengaruhnya terhadap efisiensi baca kueri agregasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3A: Menganalisis perbedaan tata letak byte pada disk dan pengaruhnya terhadap efisiensi baca kueri agregasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok hubungan dasar data warehouse (Snowflake pada subbab ini</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Eliminasi baca kolom tidak terpakai (projection pushdown), lokalitas cache CPU untuk satu atribut, serta tingginya biaya rekonstruksi satu baris penuh pada operasi tulis acak.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>NSM (N-ary Storage Model / row), DSM (Decomposition Storage Model / column), projection pushdown.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika tabel memiliki 120 kolom berukuran rata-rata sama dan kueri hanya meminta 3 kolom, rasio penghematan I/O teoritis adalah $1 - \frac{3}{120} = 97{,}5\%$. Bandingkan total byte dibaca terhadap kapasitas NVMe/cloud object storage.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan total pendapatan harian dari tabel 80 kolom cukup memindai 2 kolom (`tgl_trx` dan `nominal`). Latihan: estimasi volume I/O untuk 1 miliar baris pada format baris versus kolom.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas format penyimpanan kolumnar internal warehouse (micro-partitions, Capacitor) dan format file analitik, bukan document store NoSQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi landasan teknis micro-partitions Snowflake (Bab 4) dan Capacitor BigQuery (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai `SELECT *` pada tabel lebar kolumnar yang membatalkan seluruh manfaat penghematan I/O projection pushdown.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>B. Teknik Encoding: Dictionary, Run-Length (RLE), dan Delta Encoding</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data warehouse (Snowflake pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Teknik Encoding: Dictionary, Run-Length (RLE), dan Delta Encoding — Mengidentifikasi skema pengodean nilai kolom yang tepat untuk memaksimalkan rasio kompresi sekaligus mempercepat komputasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3B: Mengidentifikasi skema pengodean nilai kolom yang tepat untuk memaksimalkan rasio kompresi sekaligus mempercepat komputasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data warehouse (Snowflake dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Dictionary encoding untuk kardinalitas rendah, RLE untuk deretan nilai berulang terurut, delta/frame-of-reference untuk deret waktu dan bilangan monoton.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cardinality, compression ratio $CR = \frac{\text{raw}}{\text{compressed}}$, RLE, dictionary ID.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Dengan dictionary encoding pada kolom 16 negara ($\lceil \log_2 16 \rceil = 4$ bit per baris), ukuran 100 juta baris menyusut dari $\sim 1{,}2$ GB teks mentah menjadi $\sim 50$ MB indeks bit sebelum kompresi umum seperti Zstd/LZ4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengurutkan tabel CDR berdasarkan `kode_menara` membuat jutaan baris berurutan bernilai sama sehingga RLE mencapai kompresi ekstrem. Latihan: pilih encoding ideal untuk kolom status, timestamp, UUID acak, dan nominal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada encoding kolom OLAP; kompresi lampiran biner atau blob tak terstruktur berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berkaitan langsung dengan pemilihan sort key di Redshift (Bab 10) dan clustering key di Snowflake/BigQuery (Bab 5 & 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Flink memproses aliran berdasar waktu kejadian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyimpan UUID acak sebagai teks panjang pada kunci clustering sehingga dictionary meledak dan kompresi RLE gagal total.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>C. Zone Maps, Min-Max Metadata, dan Predicate Pushdown</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data warehouse (Snowflake dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Zone Maps, Min-Max Metadata, dan Predicate Pushdown — Memanfaatkan ringkasan statistik per blok kolom untuk melewati jutaan baris tanpa perlu mendekode isinya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3C: Memanfaatkan ringkasan statistik per blok kolom untuk melewati jutaan baris tanpa perlu mendekode isinya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan data warehouse (Snowflake dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Metadata `min`, `max`, jumlah `NULL`, jumlah nilai unik perkiraan per blok, serta filter predikat (`WHERE`) yang didorong langsung ke lapisan penyimpanan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zone map, block pruning, predicate pushdown, sargable predicate.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Blok $b$ dilewati jika kondisi `WHERE x = c` memenuhi $c < \min(b)$ atau $c > \max(b)$. Efektivitas pruning diukur dari $P_{\text{prune}} = 1 - \frac{B_{\text{scan}}}{B_{\text{total}}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Predikat `YEAR(tgl_trx) = 2025` membungkus kolom dalam fungsi sehingga optimizer gagal memanfaatkan zone map; ubah menjadi `tgl_trx >= '2025-01-01' AND tgl_trx < '2026-01-01'`. Latihan: tulis ulang 5 predikat non-sargable.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas metadata pemangkasan blok penyimpanan kolumnar SQL, bukan indeks sekunder B-tree OLTP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai secara nyata pada pruning micro-partition Snowflake (Bab 5) dan partition pruning BigQuery (Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melakukan konversi tipe data implisit atau membungkus kolom filter dalam fungsi string/tanggal di klausa WHERE.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>D. Eksekusi Tervektorisasi dan Instruksi SIMD</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Eksekusi Tervektorisasi dan Instruksi SIMD — Menjelaskan bagaimana mesin kueri modern memproses array nilai secara batch di register CPU untuk mengurangi overhead interpretasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3D: Menjelaskan bagaimana mesin kueri modern memproses array nilai secara batch di register CPU untuk mengurangi overhead interpretasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data warehouse (Snowflake dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Perbedaan model iterator Volcano baris-demi-baris melawan vektor 1.024–4.096 nilai, pemanfaatan cache L1/L2, dan late materialization.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Vectorized execution, SIMD (Single Instruction Multiple Data), late materialization.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika overhead pemanggilan fungsi per baris adalah 30 ns, model vektor batch 1.024 baris memangkas overhead menjadi $\sim 0{,}03$ ns per nilai—percepatan signifikan pada filter dan agregasi numerik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Operasi `SUM(nominal * (1 - diskon))` pada jutaan baris kolumnar terkompresi berjalan pada blok array kontigu tanpa menyentuh kolom nama pelanggan. Latihan: bandingkan jumlah cache miss teoritis model baris terhadap batch.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada konsep eksekusi mesin kueri kolumnar OLAP tingkat konseptual dan analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan efisiensi CPU virtual warehouse Snowflake dan slot BigQuery pada bab-bab berikutnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis User-Defined Function (UDF) baris-demi-baris yang tidak dapat divektorisasi pada kueri agregasi miliaran baris.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penghapusan, Pembaruan, dan Immutabilitas Blok Kolumnar</h3></summary>
+
+  <p><strong>Brief:</strong> Penghapusan, Pembaruan, dan Immutabilitas Blok Kolumnar — Menguraikan mekanisme mutasi data pada penyimpanan objek awan yang bersifat immutable melalui copy-on-write dan tombstone.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 3E: Menguraikan mekanisme mutasi data pada penyimpanan objek awan yang bersifat immutable melalui copy-on-write dan tombstone.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengapa operasi `UPDATE`/`DELETE` satu baris mahal di warehouse kolumnar, strategi micro-batch MERGE, dan dampak fragmentasi terhadap performa baca.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Immutable storage, copy-on-write, delete vector, compaction / background reclustering.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pembaruan 1 baris pada micro-partition 16 MB memicu penulisan ulang seluruh partisi 16 MB tersebut. Akumulasi pembaruan kecil meningkatkan write amplification factor $WAF = \frac{V_{\text{tulis\_fisik}}}{V_{\text{ubah\_logis}}}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melakukan 5.000 pernyataan `UPDATE` tunggal berurutan pada Snowflake atau BigQuery menghabiskan komputasi berlipat dibanding menggabungkannya dalam satu batch `MERGE`. Latihan: rancang pola batching staging untuk perubahan harian.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas mutasi pada tabel warehouse kolumnar, bukan operasi update dokumen pada basis data NoSQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar praktik ELT idempotent di Bab 11 serta retensi Time Travel di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan data warehouse kolumnar seperti basis data OLTP dengan mengirim ribuan pernyataan UPDATE/INSERT satu baris per detik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
+<summary><h2>Bab 4: Arsitektur Snowflake: Pemisahan Storage, Compute, dan Cloud Services</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift; Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata; Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data warehouse (Snowflake dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membedah arsitektur tiga lapis Snowflake dan mekanisme kerja virtual warehouse serta micro-partitions.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>A. Tiga Lapisan Utama: Storage, Compute, dan Cloud Services</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data warehouse (Snowflake pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tiga Lapisan Utama: Storage, Compute, dan Cloud Services — Memahami peran terpisah ketiga lapisan agar tim dapat menskalakan kapasitas penyimpanan dan komputasi secara independen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 4A: Memahami peran terpisah ketiga lapisan agar tim dapat menskalakan kapasitas penyimpanan dan komputasi secara independen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data warehouse (Snowflake dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Cloud object storage terkelola terkompresi, klaster virtual warehouse terisolasi untuk eksekusi kueri, dan lapisan layanan awan untuk autentikasi, optimizer, metadata, dan transaksi ACID.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Multi-cluster shared data, cloud services layer, ACID transaction manager, metadata store.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Layanan komputasi dan penyimpanan ditagih terpisah: $\text{Biaya} = (C_{\text{wh}} \cdot r_{\text{kredit}}) + (S_{\text{tb}} \cdot r_{\text{storage}}) + C_{\text{cs\_overage}}$ (layanan awan dikenakan hanya jika melebihi 10% kredit komputasi harian).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tim keuangan dan tim data science membaca tabel `fact_transaksi` yang sama secara bersamaan melalui dua virtual warehouse berbeda tanpa saling memperebutkan CPU atau memori. Latihan: petakan 6 aktivitas sistem ke lapisan Snowflake yang sesuai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada arsitektur resmi Snowflake untuk SQL data warehouse dan bukan platform eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi konteks wajib sebelum masuk ke manajemen sizing warehouse dan optimasi pruning di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira memperbesar ukuran virtual warehouse akan otomatis mempercepat proses autentikasi atau metadata commit murni di Cloud Services.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>B. Micro-Partitions: Ukuran, Kompresi, dan Immutabilitas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok kegagalan model data warehouse (Snowflake pada subbab ini</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Micro-Partitions: Ukuran, Kompresi, dan Immutabilitas — Mengenal unit penyimpanan fisik otomatis Snowflake yang tidak memerlukan penentuan partisi manual.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift.</p>
+  <p>Hasil belajar 4B: Mengenal unit penyimpanan fisik otomatis Snowflake yang tidak memerlukan penentuan partisi manual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai data warehouse (Snowflake dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Setiap micro-partition menyimpan antara 50 MB hingga 500 MB data tak terkompresi dalam format kolumnar terkompresi dan immutable.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Micro-partition (50–500 MB uncompressed), automatic metadata, pruning statistics.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perkirakan jumlah micro-partition: $N_{\text{mp}} \approx \frac{\text{Ukuran\_Uncompressed}}{100\text{–}500\text{ MB}}$. Snowflake mencatat nilai min, max, jumlah nilai unik, dan metadata lain per kolom pada setiap micro-partition.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tabel 1 TB tak terkompresi otomatis terbagi ke ribuan micro-partition yang dipangkas secara dinamis saat kueri memfilter `tgl_trx`. Latihan: hitung rasio pruning jika kueri hanya membaca 42 dari 2.100 micro-partition.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya merujuk spesifikasi terdokumentasi micro-partitions Snowflake.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan zone maps di Bab 3 dan menjadi dasar clustering key di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba mendefinisikan partisi harian manual seperti di sistem lama pada tabel Snowflake yang justru tidak mendukung sintaks partisi manual.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>C. Virtual Warehouse: Ukuran, Penagihan Kredit, dan Auto-Suspend</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data warehouse (Snowflake dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Virtual Warehouse: Ukuran, Penagihan Kredit, dan Auto-Suspend — Menentukan ukuran virtual warehouse (`X-Small` hingga `6X-Large`) secara presisi berdasarkan profil memori dan paralelisme.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 4C: Menentukan ukuran virtual warehouse (`X-Small` hingga `6X-Large`) secara presisi berdasarkan profil memori dan paralelisme.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan data warehouse (Snowflake dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Penggandaan node linear tiap tingkat ukuran (1, 2, 4, 8, 16 kredit/jam), penagihan per detik dengan minimum 60 detik saat start/resume, dan kebijakan `AUTO_SUSPEND`/`AUTO_RESUME`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Virtual warehouse size, credit per hour, `AUTO_SUSPEND`, local SSD cache.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika kueri selesai dalam 15 menit pada `Medium` (4 kredit/jam) atau 7,5 menit pada `Large` (8 kredit/jam), konsumsi kredit identik ($1{,}0$ kredit). Pilih ukuran terkecil yang bebas disk spillage.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dashboard BI ringan cukup memakai `X-Small` dengan `AUTO_SUSPEND = 60`, sedangkan job ETL rekonsiliasi berat memakai `Medium` terpisah. Latihan: hitung selisih kredit harian untuk 3 variasi setting auto-suspend.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup konfigurasi virtual warehouse standar di Snowflake; model biaya BigQuery dibahas di Bab 7 dan 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Teknik analisis terkait columnar". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berpasangan langsung dengan manajemen FinOps Snowflake di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mematikan `AUTO_SUSPEND` sehingga warehouse menganggur semalaman dan menghabiskan kredit tanpa menjalankan satu pun kueri.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Multi-Cluster Warehouses dan Strategi Auto-Scaling</h3></summary>
+
+  <p><strong>Brief:</strong> Multi-Cluster Warehouses dan Strategi Auto-Scaling — Menangani lonjakan konkurensi pengguna BI agar kueri tidak mengantre lama di satu klaster.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 4D: Menangani lonjakan konkurensi pengguna BI agar kueri tidak mengantre lama di satu klaster.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan scale-up (memperbesar ukuran node untuk kueri kompleks) versus scale-out (menambah jumlah klaster untuk banyak pengguna bersamaan), mode `Standard` dan `Economy`.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Scale-up vs scale-out, `MIN_CLUSTER_COUNT`, `MAX_CLUSTER_COUNT`, `SCALING_POLICY`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada mode `Standard`, klaster baru segera ditambahkan begitu kueri mulai mengantre atau beban melebihi ambang sistem; mode `Economy` menunggu estimasi antrean bertahan sekitar 6 menit untuk menghemat kredit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Senin pagi pukul 08.00–09.30, 80 manajer cabang membuka dashboard serentak; multi-cluster `Small` (1–4 klaster, mode `Standard`) meredam antrean lalu otomatis menyusut kembali ke 1 klaster pukul 10.00. Latihan: pilih kebijakan scaling untuk laporan internal versus API pelanggan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas kapabilitas multi-cluster Snowflake untuk konkurensi SQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjang performa SLA serving BI pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan ukuran dari `Small` ke `2X-Large` untuk mengatasi antrean konkurensi 100 pengguna kueri ringan padahal yang dibutuhkan adalah scale-out.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tiga Lapisan Cache: Result, Local SSD, dan Remote Storage</h3></summary>
+
+  <p><strong>Brief:</strong> Tiga Lapisan Cache: Result, Local SSD, dan Remote Storage — Memaksimalkan penggunaan ulang hasil kueri dan blok kolumnar tanpa membayar ulang komputasi penuh.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 4E: Memaksimalkan penggunaan ulang hasil kueri dan blok kolumnar tanpa membayar ulang komputasi penuh.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Result cache 24 jam di Cloud Services, data cache lokal SSD pada virtual warehouse yang aktif, serta ketahanan remote storage permanen.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Result cache, local disk cache (SSD), cache invalidation, cold vs warm warehouse.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Result cache dipakai ulang bila teks kueri identik (atau ekuivalen), tabel dasar tidak berubah, peran/hak akses mengizinkan, dan hasil tidak memakai fungsi non-deterministik seperti `CURRENT_TIMESTAMP()`.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat 30 eksekutif membuka dashboard laporan mingguan yang sama berturut-turut, eksekusi kedua hingga ke-30 dilayani langsung dari result cache tanpa memakan kredit warehouse. Latihan: uji pengaruh `AUTO_SUSPEND` singkat terhadap hilangnya SSD cache.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada mekanisme caching bawaan Snowflake yang terdokumentasi resmi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempengaruhi strategi pengujian performa di Bab 5 dan SLA dashboard BI di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur kecepatan optimasi kueri SQL hanya dari eksekusi kedua tanpa mematikan result cache sehingga angka benchmark menyesatkan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik analisis terkait columnar</h2></summary>
+<summary><h2>Bab 5: Clustering, Pruning, dan Optimasi Kueri di Snowflake</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme columnar langkah demi langkah; Salah tafsir yang lazim mengenai columnar; Pertanyaan terbuka terkait columnar; Perbandingan dengan pendekatan lain dalam columnar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait columnar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerapkan teknik pengelompokan data dan pembacaan Query Profile agar pemindaian tabel multi-terabita tetap cepat dan hemat kredit.</p>
 
   <details>
-  <summary><h3>A. Mekanisme columnar langkah demi langkah</h3></summary>
+  <summary><h3>A. Pengertian Clustering Key dan Automatic Clustering</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengertian Clustering Key dan Automatic Clustering — Menentukan kapan sebuah tabel besar membutuhkan clustering key eksplisit di atas pengurutan alami waktu masuk data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian teknik analisis terkait columnar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5A: Menentukan kapan sebuah tabel besar membutuhkan clustering key eksplisit di atas pengurutan alami waktu masuk data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme columnar langkah demi langkah dalam teknik analisis terkait columnar</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Konsep clustering depth, clustering overlap, beban kredit background automatic clustering, serta aturan batas maksimal 3–4 kolom/ekspresi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait columnar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Clustering key, average clustering depth, overlap count, `SYSTEM$CLUSTERING_INFORMATION`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rumus ideal pemilihan kolom: letakkan kolom kardinalitas lebih rendah atau paling sering muncul di predikat kesetaraan/rentang di posisi pertama (mis. `tgl_trx`, lalu `kode_produk`). Evaluasi `total_partition_count` terhadap `average_depth`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tabel `fact_mutasi` 15 TB yang sering difilter oleh `tgl_trx` dan `id_cabang` mengalami degradasi pruning setelah banyak update; menambahkan clustering key `(tgl_trx, id_cabang)` memulihkan pruning di atas 95%. Latihan: interpretasi keluaran `SYSTEM$CLUSTERING_INFORMATION`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait columnar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus fitur clustering pada Snowflake; clustering BigQuery dibahas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, columnar meletakkan bekal bagi seluruh rangkaian teknik analisis terkait columnar. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan materi micro-partitions Bab 4 dan membantu mengurangi biaya pindaian pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada columnar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dbt mentransformasi dengan SQL di dalam gudang data); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasang clustering key pada tabel kecil (<100 GB) atau memakai kolom UUID acak yang memicu biaya automatic clustering tinggi tanpa hasil pruning.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai columnar</h3></summary>
+  <summary><h3>B. Diagnosis Query Profile: Spillage, Join Explosion, dan Pruning</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Diagnosis Query Profile: Spillage, Join Explosion, dan Pruning — Membaca grafik eksekusi Snowflake Query Profile untuk menemukan hambatan utama performa kueri.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian teknik analisis terkait columnar. Pada akhir subbab, pembaca sanggup membedakan columnar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait columnar.</p>
+  <p>Hasil belajar 5B: Membaca grafik eksekusi Snowflake Query Profile untuk menemukan hambatan utama performa kueri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai columnar dalam teknik analisis terkait columnar</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Bytes spilled to local storage, bytes spilled to remote storage, persentase `Partitions scanned / Partitions total`, serta deteksi ledakan baris pada operator Join.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — columnar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait columnar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Local spillage, remote spillage, pruning ratio, join cardinality explosion.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika `Bytes spilled to remote storage > 0`, memori warehouse tidak cukup dan data meluap ke object storage yang jauh lebih lambat; naikkan ukuran warehouse satu tingkat atau perbaiki filter sebelum join.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu kueri bulanan melambat dari 20 detik menjadi 9 menit karena join tanpa kunci unik menghasilkan 400 juta baris dari 2 juta baris awal. Latihan: diagnosis 3 skenario Query Profile bermasalah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait columnar. Ruang subbab sebelumnya ("Mekanisme columnar langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi profil eksekusi kueri SQL Snowflake.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme columnar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Digunakan saat melakukan tuning pipeline ELT Bab 11 dan optimasi dashboard BI Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada columnar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait columnar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung menaikkan ukuran virtual warehouse ke `2X-Large` untuk kueri yang sebenarnya mengalami join explosion karena kunci join duplikat.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait columnar</h3></summary>
+  <summary><h3>C. Search Optimization Service untuk Kueri Selektif</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Search Optimization Service untuk Kueri Selektif — Mempercepat pencarian titik (point lookup) dan filter selektivitas tinggi tanpa harus mengubah urutan fisik clustering.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian teknik analisis terkait columnar. Pada akhir subbab, pembaca sanggup membedakan columnar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait columnar.</p>
+  <p>Hasil belajar 5C: Mempercepat pencarian titik (point lookup) dan filter selektivitas tinggi tanpa harus mengubah urutan fisik clustering.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait columnar dalam teknik analisis terkait columnar</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Struktur akses pencarian terkelola di belakang layar, perbandingan kegunaan terhadap clustering key, serta biaya pemeliharaan storage dan compute tambahan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — columnar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait columnar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Search Optimization Service (SOS), point lookup, equality predicate, substring search.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cocok bila kueri mengembalikan sebagian sangat kecil baris (mis. <0,1%) berdasarkan ID transaksi atau email pada tabel multi-terabita yang tidak di-cluster menurut kolom tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim layanan nasabah bank mencari satu `nomor_referensi` di antara 20 miliar baris histori transaksi dalam sub-detik berkat SOS. Latihan: putuskan antara clustering key atau SOS untuk 4 pola kueri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait columnar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai columnar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kapabilitas Search Optimization di platform Snowflake.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem dbt mentransformasi dengan SQL di dalam gudang data; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Melengkapi strategi akses data operasional di studi kasus perbankan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan Search Optimization pada tabel yang kuerinya mayoritas melakukan agregasi rentang luas tanpa filter selektif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam columnar</h3></summary>
+  <summary><h3>D. Materialized Views dan Dynamic Tables untuk Pra-Agregasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Materialized Views dan Dynamic Tables untuk Pra-Agregasi — Mempercepat metrik yang berulang kali dihitung dengan menyimpan hasil pra-agregasi yang diperbarui otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian teknik analisis terkait columnar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5D: Mempercepat metrik yang berulang kali dihitung dengan menyimpan hasil pra-agregasi yang diperbarui otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam columnar dalam teknik analisis terkait columnar</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Perbedaan view standar (virtual), materialized view (satu tabel dasar, rewrite otomatis oleh optimizer), dan dynamic table untuk pipeline transformasi deklaratif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — columnar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait columnar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Standard view, materialized view, query rewrite, lag target.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung trade-off: jika biaya refresh berkala lebih rendah daripada penghematan total kredit dari ratusan eksekusi kueri BI harian, maka pra-agregasi bernilai ekonomis positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ringkasan KPI transaksi per jam per kanal perbankan di-refresh berkala sehingga dashboard eksekutif tidak memindai tabel atomik miliaran baris setiap 5 menit. Latihan: tentukan jenis view terbaik untuk 3 kasus pelaporan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait columnar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait columnar") dan subbab berikutnya ("Sintesis sementara mengenai columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup objek pra-agregasi SQL pada data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berhubungan erat dengan pola ELT di Bab 11 dan serving BI di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat materialized view di atas tabel yang berubah setiap beberapa detik sehingga biaya pemeliharaan melebihi biaya kueri langsung.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai columnar</h3></summary>
+  <summary><h3>E. Strategi Tuning SQL Khusus Mesin Kolumnar Snowflake</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Tuning SQL Khusus Mesin Kolumnar Snowflake — Menerapkan pola penulisan SQL yang bersih dan ramah optimizer agar eksekusi tetap paralel dan hemat memori.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian teknik analisis terkait columnar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok columnar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5E: Menerapkan pola penulisan SQL yang bersih dan ramah optimizer agar eksekusi tetap paralel dan hemat memori.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai columnar dalam teknik analisis terkait columnar</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menghindari `SELECT *`, memanfaatkan `QUALIFY` untuk deduplikasi window function, CTE yang tepat, serta penyederhanaan subquery korelasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait columnar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>`QUALIFY`, window function (`ROW_NUMBER`), `UNION ALL` vs `UNION`, early aggregation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ganti pola `SELECT DISTINCT` lebar atau subquery bertingkat dengan `QUALIFY ROW_NUMBER() OVER (PARTITION BY id ORDER BY updated_at DESC) = 1` agar pemangkasan baris terjadi langsung setelah pengurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem dbt mentransformasi dengan SQL di dalam gudang data pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengganti `UNION` dengan `UNION ALL` ketika dua sumber sudah pasti disjoint menghilangkan tahap sort-deduplication yang memakan memori besar. Latihan: refaktor 3 kueri lambat menjadi pola kolumnar efisien.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait columnar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penulisan SQL analitik Snowflake; dialek BigQuery dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait columnar untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar data mart)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Diterapkan pada tahap Silver-to-Gold ELT di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis `ORDER BY` di dalam CTE perantara atau view tanpa `LIMIT` sehingga memaksa pengurutan global yang mahal dan tidak perlu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Pertanyaan terbuka seputar data mart)</h2></summary>
+<summary><h2>Bab 6: Perlindungan Data, Time Travel, dan Zero-Copy Cloning di Snowflake</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data mart) dan kedudukannya dalam bab ini; Mekanisme data mart) langkah demi langkah; Bukti, data, dan contoh pendukung data mart); Pertanyaan terbuka terkait data mart). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar data mart) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data mart) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian pertanyaan terbuka seputar data mart). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data mart) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data mart) dalam pertanyaan terbuka seputar data mart)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data mart) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data mart) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data mart). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data mart) bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data mart) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar data mart) diambil kasus yang memuat data mart), lalu data mart) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data mart) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data mart) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar data mart). Ruang subbab berikutnya ("Mekanisme data mart) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data mart) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar data mart). Ke depan, hasilnya diteruskan ke "Mekanisme data mart) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar data mart) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menjaga ketersediaan dan ketahanan data melalui fitur Time Travel, Fail-safe, cloning berbasis metadata, serta otomatisasi CDC.</p>
 
   <details>
-  <summary><h3>B. Mekanisme data mart) langkah demi langkah</h3></summary>
+  <summary><h3>A. Arsitektur Time Travel dan Konfigurasi Retensi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur Time Travel dan Konfigurasi Retensi — Mengakses, membandingkan, dan memulihkan keadaan tabel historis akibat kesalahan pengguna atau bug pipeline.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian pertanyaan terbuka seputar data mart). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data mart) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6A: Mengakses, membandingkan, dan memulihkan keadaan tabel historis akibat kesalahan pengguna atau bug pipeline.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data mart) langkah demi langkah dalam pertanyaan terbuka seputar data mart)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Periode retensi 0–1 hari pada edisi Standard hingga 90 hari pada edisi Enterprise ke atas, sintaks `AT`/`BEFORE`, dan `UNDROP TABLE`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data mart) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data mart) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar data mart), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>`DATA_RETENTION_TIME_IN_DAYS`, Time Travel, `UNDROP`, query ID snapshot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data mart) bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data mart) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sintaks pemulihan: `SELECT * FROM t AT(OFFSET => -3600);` atau `CREATE TABLE t_pulih CLONE t BEFORE(STATEMENT => '<query_id>');`. Biaya penyimpanan mencakup seluruh micro-partition lama yang masih ditahan selama jendela retensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar data mart) diambil kasus yang memuat data mart), lalu data mart) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data mart) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data mart) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Job ELT keliru menjalankan `DELETE` tanpa klausa `WHERE` pada tabel `dim_nasabah`; tim memulihkan keadaan 10 menit sebelumnya dalam hitungan detik menggunakan `BEFORE(STATEMENT => ...)`. Latihan: hitung tambahan biaya penyimpanan bila 20% tabel 10 TB berubah harian dengan retensi 30 hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar data mart). Ruang subbab sebelumnya ("Pengertian data mart) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fitur spesifik berdasarkan dokumentasi resmi Snowflake Data Availability.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data mart) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar data mart) dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berkaitan langsung dengan keamanan operasional dan audit data pada Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data mart), kekeliruan khas pembaca adalah tertukar antara data mart) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menetapkan retensi 90 hari pada tabel staging sementara yang terus di-truncate dan di-reload harian sehingga biaya storage historis membengkak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung data mart)</h3></summary>
+  <summary><h3>B. Fail-Safe dan Perbedaan Tabel Permanent, Transient, dan Temporary</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fail-Safe dan Perbedaan Tabel Permanent, Transient, dan Temporary — Memilih tipe tabel yang sesuai agar perlindungan bencana selaras dengan anggaran penyimpanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian pertanyaan terbuka seputar data mart). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data mart) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6B: Memilih tipe tabel yang sesuai agar perlindungan bencana selaras dengan anggaran penyimpanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar data mart)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data mart) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Periode Fail-safe 7 hari yang tidak dapat dikonfigurasi untuk tabel Permanent, versus 0 hari Fail-safe untuk Transient dan Temporary.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data mart) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data mart) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data mart). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fail-safe (7 hari), Permanent table, Transient table, Temporary table.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data mart) diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data mart) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Total retensi penyimpanan maksimum tabel Permanent = `DATA_RETENTION_TIME_IN_DAYS` + 7 hari Fail-safe. Gunakan tabel `TRANSIENT` untuk data staging/intermediate yang dapat dibangun ulang dari sumber.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data mart) dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data mart), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data mart) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data mart) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Memindahkan 40 TB tabel staging harian dari `PERMANENT` ke `TRANSIENT` memangkas seluruh biaya penyimpanan Fail-safe 7 hari tanpa menurunkan kemampuan pemulihan. Latihan: klasifikasikan 8 tabel warehouse ke tipe tabel optimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar data mart) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme data mart) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Merujuk langsung pada kebijakan resmi penyimpanan dan ketersediaan data Snowflake.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data mart) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data mart) sebagai bahan mentahnya.</p>
+  <p>Berdampak langsung pada optimasi FinOps penyimpanan di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pengguna dapat mengkueri data di dalam periode Fail-safe secara mandiri seperti halnya Time Travel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait data mart)</h3></summary>
+  <summary><h3>C. Zero-Copy Cloning untuk Dev, QA, dan Pengujian Rilis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Zero-Copy Cloning untuk Dev, QA, dan Pengujian Rilis — Membuat salinan instan basis data, skema, atau tabel besar tanpa menggandakan penyimpanan fisik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian pertanyaan terbuka seputar data mart). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data mart) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 6C: Membuat salinan instan basis data, skema, atau tabel besar tanpa menggandakan penyimpanan fisik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data mart) dalam pertanyaan terbuka seputar data mart)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Penyalinan penunjuk metadata ke micro-partition yang sama, copy-on-write saat ada perubahan pada klon atau sumber, serta isolasi hak akses.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data mart) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data mart)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar data mart) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Zero-copy clone, copy-on-write storage divergence, metadata pointer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data mart) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data mart) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada saat pembuatan ($t=0$), ukuran penyimpanan tambahan klon $\Delta S = 0$. Seiring pembaruan sebesar $f$ pada klon, penyimpanan tambahan tumbuh proporsional hanya untuk micro-partition yang dimodifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar data mart) diambil kasus yang memuat data mart), lalu data mart) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data mart) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data mart) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebelum menjalankan migrasi skema besar akhir pekan, tim membuat `CLONE prod_dw` ke `qa_dw` dalam 3 detik untuk pengujian penuh dengan volume realistis. Latihan: susun SOP rilis CI/CD berbasis zero-copy clone dan swap skema.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar data mart). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data mart)") dan subbab berikutnya ("Sintesis sementara mengenai data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada fitur zero-copy cloning Snowflake.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data mart)" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar data mart) dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu pengujian mutu otomatis Bab 13 dan kontrol akses lingkungan non-produksi Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghapus klon pengujian setelah selesai sehingga divergensi data harian lama-kelamaan memakan ruang penyimpanan setara produksi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai data mart)</h3></summary>
+  <summary><h3>D. Streams dan Tasks untuk Change Data Capture (CDC) Internal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Streams dan Tasks untuk Change Data Capture (CDC) Internal — Mengotomatiskan pemrosesan inkremental di dalam Snowflake menggunakan pelacakan perubahan tabel dan penjadwalan task.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian pertanyaan terbuka seputar data mart). Pada akhir subbab, pembaca sanggup membedakan data mart) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar data mart).</p>
+  <p>Hasil belajar 6D: Mengotomatiskan pemrosesan inkremental di dalam Snowflake menggunakan pelacakan perubahan tabel dan penjadwalan task.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data mart) dalam pertanyaan terbuka seputar data mart)</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Jenis stream (standard, append-only), konsumsi offset stream di dalam transaksi DML, dan rantai DAG Task tanpa server (serverless tasks).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data mart), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data mart) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar data mart), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stream offset, `METADATA$ACTION`, `METADATA$ISUPDATE`, Task DAG.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data mart).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data mart), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Stream hanya maju (advance) ketika dikonsumsi oleh pernyataan DML yang sukses; gunakan `WHEN SYSTEM$STREAM_HAS_DATA('s_nama')` pada definisi Task agar warehouse tidak menyala saat tidak ada data baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar data mart) yang memuat data mart): diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data mart) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data mart) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data mart), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Alur staging-ke-mart memproses hanya baris yang masuk atau berubah sejak eksekusi terakhir tiap 15 menit tanpa pemindaian penuh tabel sumber. Latihan: rancang DAG 3 Task dengan kondisi stream.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar data mart). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada CDC internal antar tabel Snowflake, bukan broker streaming eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data mart)" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar data mart) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami star schema, snowflake schema". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung arsitektur ELT inkremental Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan stream tidak dikonsumsi melewati batas retensi data tabel sehingga stream menjadi stale dan harus dibuat ulang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi Pemulihan Bencana, Replikasi Lintas Region, dan Biaya Historis</h3></summary>
+
+  <p><strong>Brief:</strong> Strategi Pemulihan Bencana, Replikasi Lintas Region, dan Biaya Historis — Merancang kontinuitas bisnis lintas region awan dengan target RPO dan RTO yang terukur.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 6E: Merancang kontinuitas bisnis lintas region awan dengan target RPO dan RTO yang terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Replikasi basis data asinkron, failover group lintas region atau lintas penyedia cloud, serta perhitungan trade-off latensi replikasi terhadap biaya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>RPO (Recovery Point Objective), RTO (Recovery Time Objective), failover group.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat biaya ganda penyimpanan pada region sekunder serta biaya komputasi transfer replikasi berkala. Jadwal replikasi 10 menit memberi RPO sekitar 10–15 menit dengan biaya komputasi lebih tinggi dibanding replikasi per jam.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bank berizin OJK menyiapkan replikasi baca lintas region agar laporan risiko tetap tersedia bila region utama mengalami gangguan besar. Latihan: susun tabel target RPO/RTO untuk 3 tingkat kekritisan data mart.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup konsep replikasi dan pemulihan bencana pada tingkat data warehouse SQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tata kelola keandalan dan kepatuhan regulasi perbankan di Bab 14 dan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tidak pernah menguji prosedur failover ke region sekunder sehingga skrip koneksi BI gagal saat insiden nyata terjadi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami star schema, snowflake schema</h2></summary>
+<summary><h2>Bab 7: Arsitektur BigQuery: Dremel, Colossus, Jupiter, dan Borg</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme star schema, snowflake schema langkah demi langkah; Bukti, data, dan contoh pendukung star schema, snowflake schema; Penerapan star schema, snowflake schema pada kasus nyata; Teknik pengukuran yang terkait dengan star schema, snowflake schema. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami star schema, snowflake schema sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan bagaimana Google BigQuery menghadirkan eksekusi SQL serverless berskala petabita tanpa pengelolaan server atau indeks manual.</p>
 
   <details>
-  <summary><h3>A. Mekanisme star schema, snowflake schema langkah demi langkah</h3></summary>
+  <summary><h3>A. Pohon Eksekusi Dremel dan Shuffling Terdistribusi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pohon Eksekusi Dremel dan Shuffling Terdistribusi — Memahami pemrosesan paralel massif pada arsitektur serverless tree Dremel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 7A: Memahami pemrosesan paralel massif pada arsitektur serverless tree Dremel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme star schema dalam perbandingan pendekatan dalam memahami star schema, snowflake schema</li>
-    <li>Pokok snowflake schema langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pembagian kueri ke root server, mixer, dan ribuan leaf node; pemrosesan in-memory shuffle tier terpisah untuk join dan agregasi berskala besar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dremel serving tree, leaf node, mixer, in-memory shuffle layer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pola eksekusi membagi pemindaian $N$ byte ke $M$ slot pekerja paralel: $T_{\text{scan}} \approx \frac{N}{M \cdot \text{BW}_{\text{slot}}}$, di luar latensi koordinasi pohon dan shuffle antar tahap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Agregasi log jaringan telco 500 GB dipecah oleh ribuan slot Dremel sehingga selesai dalam hitungan detik tanpa perlu menyalakan klaster terlebih dahulu. Latihan: jelaskan perbedaan bottleneck tahap scan dan tahap shuffle.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami star schema, snowflake schema dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada arsitektur resmi BigQuery berdasarkan dokumentasi Google Cloud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, star schema, snowflake schema meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi konteks wajib bagi strategi partitioning/clustering Bab 8 dan optimasi slot Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan BigQuery bekerja seperti server basis data tunggal yang memerlukan penyesuaian parameter buffer pool manual.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung star schema, snowflake schema</h3></summary>
+  <summary><h3>B. Penyimpanan Colossus dan Format Kolumnar Capacitor</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami star schema, snowflake schema</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung star schema pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti star schema, snowflake schema sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur star schema, snowflake schema diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi star schema, snowflake schema pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus star schema dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada star schema, snowflake schema, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data star schema yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang star schema, snowflake schema dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Ruang subbab sebelumnya ("Mekanisme star schema, snowflake schema langkah demi langkah") dan subbab berikutnya ("Penerapan star schema, snowflake schema pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme star schema, snowflake schema langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan star schema, snowflake schema pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil star schema, snowflake schema sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan star schema, snowflake schema pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Penyimpanan Colossus dan Format Kolumnar Capacitor — Menjelaskan ketahanan penyimpanan terdistribusi Google serta efisiensi struktur file Capacitor.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai star schema — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 7B: Menjelaskan ketahanan penyimpanan terdistribusi Google serta efisiensi struktur file Capacitor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan star schema dalam perbandingan pendekatan dalam memahami star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Replikasi lintas domain kegagalan di Colossus, kompresi kolumnar Capacitor, serta dukungan kolom `STRUCT` dan `ARRAY` (nested/repeated) bawaan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (star schema; snowflake schema) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami star schema, snowflake schema umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Colossus, Capacitor, nested & repeated fields (`STRUCT`, `ARRAY`), durability.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Menyimpan detail item struk sebagai `ARRAY<STRUCT<sku, qty, harga>>` di dalam tabel pesanan menghindari join mahal sekaligus mempertahankan keunggulan pemindaian kolumnar saat field diakses.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Event transaksi e-commerce direpresentasikan secara denormalisasi menggunakan `ARRAY<STRUCT>` sehingga kueri jumlah pesanan per pelanggan tidak perlu menyentuh array item. Latihan: ubah desain tabel header-detail menjadi skema nested.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung star schema, snowflake schema") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas skema nested/repeated SQL di BigQuery, bukan penyimpanan dokumen NoSQL independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berhubungan erat dengan materi format kolumnar Bab 3 dan partitioning Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melakukan `UNNEST` di awal kueri terhadap array besar sebelum menerapkan filter tanggal sehingga volume data yang diproses meledak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan star schema, snowflake schema</h3></summary>
+  <summary><h3>C. Jaringan Jupiter dan Orkestrasi Komputasi Borg</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Jaringan Jupiter dan Orkestrasi Komputasi Borg — Memahami peran jaringan berkecepatan tinggi dan orkestrasi kontainer dalam memisahkan komputasi dari penyimpanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Pada akhir subbab, pembaca sanggup membedakan star schema dari snowflake schema dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema.</p>
+  <p>Hasil belajar 7C: Memahami peran jaringan berkecepatan tinggi dan orkestrasi kontainer dalam memisahkan komputasi dari penyimpanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan star schema dalam perbandingan pendekatan dalam memahami star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Bandwidth petabit/detik jaringan Jupiter yang menghilangkan bottleneck transfer storage-ke-compute serta isolasi tugas dinamis oleh Borg.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti star schema, snowflake schema sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jupiter fabric, Borg cluster manager, decoupled compute-storage.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur star schema, snowflake schema diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi star schema, snowflake schema pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kecepatan baca agregat tidak lagi dibatasi oleh kapasitas disk lokal tiap server, melainkan oleh alokasi slot dan bandwidth jaringan antar rak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus star schema dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada star schema, snowflake schema, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data star schema yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang star schema, snowflake schema dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat tim analitik menjalankan backfill 2 tahun secara mendadak, Borg mengalokasikan pekerja komputasi baru di rak yang berbeda yang membaca blok Capacitor langsung melalui jaringan Jupiter. Latihan: bandingkan batasan arsitektur MPP lokal versus Jupiter-Colossus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Ruang subbab sebelumnya ("Penerapan star schema, snowflake schema pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada gambaran arsitektur resmi BigQuery untuk pemrosesan OLAP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan star schema, snowflake schema pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil star schema, snowflake schema sebagai bahan mentahnya.</p>
+  <p>Melengkapi perbandingan arsitektur terhadap Snowflake (Bab 4) dan Redshift (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada star schema, snowflake schema rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Berupaya mengoptimalkan lokasi disk fisik seperti pada sistem shared-nothing tradisional padahal penyimpanan Colossus sudah sepenuhnya terkelola.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai star schema, snowflake schema</h3></summary>
+  <summary><h3>D. Model Komputasi: On-Demand vs BigQuery Editions (Capacity)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Model Komputasi: On-Demand vs BigQuery Editions (Capacity) — Memilih model penagihan komputasi BigQuery yang paling hemat berdasarkan pola pemakaian byte dan slot.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian perbandingan pendekatan dalam memahami star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 7D: Memilih model penagihan komputasi BigQuery yang paling hemat berdasarkan pola pemakaian byte dan slot.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai star schema dalam perbandingan pendekatan dalam memahami star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Penagihan on-demand berbasis byte terproses (TiB scanned) versus reservasi kapasitas slot (`Standard`, `Enterprise`, `Enterprise Plus`) dengan autoscaling.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: star schema, snowflake schema dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (star schema; snowflake schema) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami star schema, snowflake schema umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>On-demand bytes billed, BigQuery slot, capacity autoscaling, baseline & max slots.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada star schema, snowflake schema bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal star schema, snowflake schema dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan biaya bulanan: $\text{Biaya}_{\text{od}} = B_{\text{TiB}} \cdot p_{\text{TiB}}$ terhadap $\text{Biaya}_{\text{cap}} = \sum (\text{slot\_jam}_t \cdot p_{\text{slot\_jam}})$. Workload stabil sepanjang hari biasanya lebih hemat memakai kapasitas slot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami star schema, snowflake schema diambil kasus yang memuat star schema, lalu star schema, snowflake schema dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data star schema dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga star schema, snowflake schema harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perusahaan dengan ribuan kueri kecil berulang memindai 120 TB per bulan; memindahkannya ke reservasi kapasitas autoscaling menekan lonjakan tagihan tak terduga. Latihan: hitung titik impas antara model on-demand dan reservasi slot.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami star schema, snowflake schema. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada konsep resmi penagihan BigQuery tanpa menyertakan tarif dinamis regional yang dapat berubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami star schema, snowflake schema untuk dipakai pada bab berikutnya, "Data warehouse (Snowflake, BigQuery, Redshift". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami star schema, snowflake schema dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ditelusuri lebih lanjut pada tata kelola FinOps Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan pengguna ad-hoc memakai proyek on-demand tanpa batas maksimum `maximum_bytes_billed` sehingga satu kueri salah filter menghabiskan anggaran bulanan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Dataset, Region, Multi-Region, dan Manajemen Penyimpanan</h3></summary>
+
+  <p><strong>Brief:</strong> Dataset, Region, Multi-Region, dan Manajemen Penyimpanan — Menentukan lokasi penyimpanan dataset yang tepat untuk latensi, ketersediaan, serta kepatuhan residensi data.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 7E: Menentukan lokasi penyimpanan dataset yang tepat untuk latensi, ketersediaan, serta kepatuhan residensi data.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan lokasi regional (mis. `asia-southeast2` Jakarta) versus multi-region (`US`, `EU`), serta diskon otomatis active storage ke long-term storage setelah 90 hari tidak dimodifikasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Regional dataset, multi-region dataset, active storage, long-term storage (90 hari).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap partisi atau tabel yang tidak mengalami modifikasi selama 90 hari berturut-turut otomatis beralih ke kategori biaya long-term storage tanpa mengubah kinerja atau ketersediaan baca.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Instansi perbankan dan telekomunikasi Indonesia memilih region `asia-southeast2` (Jakarta) untuk memenuhi kepatuhan residensi data nasional sekaligus menekan latensi ke layanan awan lokal. Latihan: audit dampak modifikasi kecil yang mereset argo 90 hari.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas tata letak region dataset BigQuery untuk kepatuhan data warehouse SQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut langsung ke perancangan partisi tabel di Bab 8 dan kepatuhan regulasi Bab 14 & 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat satu dataset di region berbeda dengan sistem sumber sehingga proses join lintas lokasi gagal dan transfer lintas region berbiaya tinggi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
+<summary><h2>Bab 8: Partitioning dan Clustering di BigQuery</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift; Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata; Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam data warehouse (Snowflake, BigQuery, Redshift.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data warehouse (Snowflake dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan data warehouse (Snowflake, BigQuery, Redshift dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Mengoptimalkan penghematan byte pindaian dan waktu eksekusi BigQuery melalui kombinasi partitioning dan clustering yang presisi.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>A. Jenis Partitioned Tables: Ingestion-Time, Time-Unit, dan Integer-Range</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data warehouse (Snowflake pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Jenis Partitioned Tables: Ingestion-Time, Time-Unit, dan Integer-Range — Memilih strategi partisi yang selaras dengan pola filter utama dan batasan resmi BigQuery.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 8A: Memilih strategi partisi yang selaras dengan pola filter utama dan batasan resmi BigQuery.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data warehouse (Snowflake dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Partisi berbasis waktu masuk (`_PARTITIONTIME`), kolom `DATE`/`DATETIME`/`TIMESTAMP` (jam, hari, bulan, tahun), serta rentang bilangan bulat (`RANGE_BUCKET`).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ingestion-time partitioning, time-unit column partitioning, integer-range partitioning, batas 4.000 partisi per tabel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rencanakan granularitas agar total partisi tidak melampaui batas platform (mis. 4.000 partisi per tabel pada dokumentasi standar): 10 tahun histori harian $\approx 3.650$ partisi masih aman, tetapi 10 tahun histori per jam melebihi batas sehingga harus memakai harian atau bulanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tabel `fact_transaksi_harian` dipartisi menurut `DATE(tgl_transaksi)` dengan `require_partition_filter = TRUE` agar setiap kueri wajib menyertakan filter tanggal. Latihan: pilih jenis partisi untuk 5 tabel dengan rentang histori 1–15 tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Merujuk langsung pada dokumentasi resmi Google BigQuery partitioned tables.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar optimasi biaya pindaian sebelum menambahkan clustering pada subbab berikutnya.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data warehouse (Snowflake, BigQuery, Redshift ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih partisi per jam untuk data histori multi-tahun sehingga menabrak batas maksimum partisi tabel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/creating-clustered-tables">BigQuery: Creating Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>B. Mekanisme Partition Pruning dan Estimasi Bytes Billed</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam data warehouse (Snowflake, BigQuery, Redshift.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok kegagalan model data warehouse (Snowflake pada subbab ini</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data warehouse (Snowflake, BigQuery, Redshift pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mekanisme Partition Pruning dan Estimasi Bytes Billed — Memastikan predikat filter benar-benar memangkas partisi sebelum kueri dieksekusi dan menagih byte.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8B: Memastikan predikat filter benar-benar memangkas partisi sebelum kueri dieksekusi dan menagih byte.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai data warehouse (Snowflake dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Penggunaan dry-run validator, perbedaan estimasi static pruning terhadap dynamic pruning, serta peran `require_partition_filter`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Partition pruning, `maximum_bytes_billed`, dry run, `require_partition_filter`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat memakai filter pada kolom `TIMESTAMP` bertipe partisi harian, hindari `FORMAT_DATE` atau cast rumit; gunakan ekspresi rentang langsung `tgl_ts >= '2026-01-01' AND tgl_ts < '2026-02-01'`. Periksa hasil estimasi byte sebelum menjalankan kueri mahal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengubah kueri tanpa filter tanggal pada tabel 20 TB menjadi filter 30 hari terakhir memangkas byte yang ditagih sebesar $\sim 99\%$. Latihan: verifikasi perubahan estimasi bytes billed melalui 3 variasi klausa WHERE.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perilaku pruning SQL BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan data warehouse (Snowflake, BigQuery, Redshift dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berkaitan langsung dengan pengendalian biaya ad-hoc Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan fungsi pembungkus seperti `EXTRACT(YEAR FROM tgl)` di klausa WHERE sehingga BigQuery gagal memangkas partisi dan memindai seluruh tabel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/creating-clustered-tables">BigQuery: Creating Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>C. Cara Kerja Clustered Tables dan Batas Kolom Clustering</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Cara Kerja Clustered Tables dan Batas Kolom Clustering — Mengelompokkan data secara otomatis di dalam setiap partisi berdasarkan urutan hingga 4 kolom untuk mempercepat filter dan agregasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam data warehouse (Snowflake, BigQuery, Redshift.</p>
+  <p>Hasil belajar 8C: Mengelompokkan data secara otomatis di dalam setiap partisi berdasarkan urutan hingga 4 kolom untuk mempercepat filter dan agregasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data warehouse (Snowflake dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pengurutan blok internal berbasis hingga 4 kolom clustering, automatic re-clustering tanpa biaya komputasi pengguna, serta sinergi filter berurutan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Clustered table (maks 4 kolom), block pruning, automatic re-clustering.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Letakkan kolom dengan frekuensi filter tertinggi dan selektivitas besar di posisi 1, diikuti kolom yang sering digabungkan dalam `WHERE` atau `GROUP BY` di posisi 2–4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tabel `cdr_harian` dipartisi `tanggal` lalu di-cluster oleh `(kode_provinsi, kode_layanan, id_pelanggan)`. Kueri yang memfilter `tanggal` dan `kode_provinsi` memangkas blok jauh lebih kecil dibanding partisi saja. Latihan: urutkan 4 kandidat kolom clustering untuk tabel penjualan bank.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada dokumentasi resmi BigQuery clustered tables.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan data warehouse (Snowflake, BigQuery, Redshift dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi materi partitioning subbab A dan perbandingan dengan clustering Snowflake di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan kolom yang jarang difilter di urutan pertama daftar clustering sehingga kueri yang hanya memfilter kolom ketiga gagal memperoleh manfaat pruning.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/creating-clustered-tables">BigQuery: Creating Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>D. Kombinasi Partitioning dan Clustering pada Tabel Skala Besar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kombinasi Partitioning dan Clustering pada Tabel Skala Besar — Merancang strategi hibrida partisi-plus-klaster untuk menghadapi tabel puluhan terabita sekaligus menjaga ukuran tiap partisi tetap sehat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam data warehouse (Snowflake, BigQuery, Redshift.</p>
+  <p>Hasil belajar 8D: Merancang strategi hibrida partisi-plus-klaster untuk menghadapi tabel puluhan terabita sekaligus menjaga ukuran tiap partisi tetap sehat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data warehouse (Snowflake dalam data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Risiko over-partitioning (banyak partisi kecil < 1 GB), pilihan partisi bulanan plus clustering tanggal, dan efisiensi pemindaian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Over-partitioning, coarse partitioning + fine clustering, block size efficiency.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika volume harian hanya 200 MB, partisi harian menciptakan ribuan partisi terlalu kecil; gunakan partisi bulanan (~6 GB/partisi) lalu cluster berdasarkan `(tgl_trx, kategori)` untuk tetap mendapat efisiensi blok sekaligus pruning cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Startup pembayaran memiliki 100 juta baris per tahun (~50 GB total); partisi bulanan dengan clustering `(merchant_id, status_trx)` lebih optimal daripada partisi harian. Latihan: desain kombinasi partisi dan klaster untuk 3 skala tabel (50 GB, 5 TB, 200 TB).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada desain fisik tabel BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjang desain pipeline ELT Bab 11 dan arsitektur CDR telco Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat partisi terlalu halus tanpa memeriksa ukuran fisik per partisi sehingga biaya metadata meningkat dan pruning blok menjadi kurang efektif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/creating-clustered-tables">BigQuery: Creating Clustered Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemantauan Efektivitas Partisi dan Re-Clustering pada Produksi</h3></summary>
+
+  <p><strong>Brief:</strong> Pemantauan Efektivitas Partisi dan Re-Clustering pada Produksi — Mengaudit pemakaian kueri nyata lewat `INFORMATION_SCHEMA` untuk memastikan konfigurasi partisi dan klaster masih relevan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 8E: Mengaudit pemakaian kueri nyata lewat `INFORMATION_SCHEMA` untuk memastikan konfigurasi partisi dan klaster masih relevan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemanfaatan `INFORMATION_SCHEMA.JOBS` dan `INFORMATION_SCHEMA.PARTITIONS`, deteksi kueri yang memindai penuh, serta jadwal peninjauan ulang skema.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>`INFORMATION_SCHEMA.JOBS`, `total_bytes_billed`, `total_slot_ms`, partition skew.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio efisiensi bulanan: $\eta = 1 - \frac{\text{avg\_bytes\_scanned}}{\text{table\_total\_bytes}}$. Audit 20 kueri penyumbang byte/slot terbesar setiap minggu untuk menemukan kandidat clustering baru.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setelah tim bisnis meluncurkan fitur segmentasi wilayah baru, audit `JOBS` menunjukkan 65% kueri kini memfilter `kode_area`; menambahkan kolom tersebut ke cluster memangkas total byte bulanan secara signifikan. Latihan: tulis kueri audit top-10 tabel paling mahal di `INFORMATION_SCHEMA`.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada ekosistem metadata BigQuery SQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung dengan dashboard FinOps Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan strategi partisi dan klaster sekali di awal proyek lalu tidak pernah meninjau ulang ketika pola kueri bisnis berubah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/creating-clustered-tables">BigQuery: Creating Clustered Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</h2></summary>
+<summary><h2>Bab 9: Optimasi Kueri, Materialized Views, dan BI Engine di BigQuery</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di industri Indonesia (perbankan, telco); Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco); Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyempurnakan efisiensi komputasi kueri BigQuery melalui pembacaan Execution Graph, reduksi shuffle, fungsi aproksimasi, dan akselerasi in-memory.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>A. Membaca Query Execution Details dan Stage Contention</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membaca Query Execution Details dan Stage Contention — Mendiagnosis bottleneck tahap eksekusi BigQuery melalui metrik wait, read, compute, dan write.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia (perbankan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9A: Mendiagnosis bottleneck tahap eksekusi BigQuery melalui metrik wait, read, compute, dan write.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok hubungan dasar aplikasi di industri Indonesia (perbankan pada subbab ini</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Identifikasi ketidakseimbangan pekerja (data skew), batas shuffle spilling ke disk, dan lonjakan rasio `records_read` terhadap `records_written`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Unsur istilah yang menyusunnya (aplikasi di industri Indonesia (perbankan; telco)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Execution graph, slot time ms, data skew, repartition stage.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Amati rasio waktu `wait` dan `compute`: jika satu pekerja membutuhkan waktu 10x lebih lama dari rata-rata, besar kemungkinan terjadi skew pada kunci `JOIN` atau `GROUP BY` (misalnya nilai `NULL` atau akun sistem raksasa).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kueri agregasi `GROUP BY id_user` melambat drastis karena 18% transaksi berasal dari nilai `id_user = 'GUEST'`; memisahkan nilai khusus sebelum join menyelesaikan bottleneck skew. Latihan: uraikan 4 indikator utama pada tab Execution Details.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada diagnostik mesin kueri BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia (perbankan, telco) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Berpasangan dengan pembahasan Query Profile Snowflake di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri Indonesia (perbankan, telco) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dbt mentransformasi dengan SQL di dalam gudang data, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira durasi wall-clock tinggi selalu berarti kekurangan slot padahal penyebab sebenarnya adalah satu kunci skew ekstrem.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>B. Fungsi Aproksimasi (`APPROX_COUNT_DISTINCT`) dan HyperLogLog</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia (perbankan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di industri Indonesia (perbankan pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia (perbankan, telco) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — registri skema Avro menegakkan evolusi skema peristiwa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia (perbankan; telco) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia (perbankan, telco), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri Indonesia (perbankan, telco) bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri Indonesia (perbankan, telco) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) diambil kasus yang memuat aplikasi di industri Indonesia (perbankan, lalu aplikasi di industri Indonesia (perbankan, telco) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia (perbankan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia (perbankan, telco) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia (perbankan, telco)") dan subbab berikutnya ("Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fungsi Aproksimasi (`APPROX_COUNT_DISTINCT`) dan HyperLogLog — Menghemat konsumsi slot dan memori secara besar-besaran pada metrik kardinalitas tinggi yang menoleransi galat kecil.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia (perbankan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 9B: Menghemat konsumsi slot dan memori secara besar-besaran pada metrik kardinalitas tinggi yang menoleransi galat kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri Indonesia (perbankan dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Perbedaan `COUNT(DISTINCT x)` eksak yang memaksa shuffle penuh versus `APPROX_COUNT_DISTINCT(x)` dan sketch `HLL_COUNT` yang dapat digabung lintas periode.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia (perbankan; telco) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia (perbankan, telco), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>HyperLogLog (HLL), `APPROX_COUNT_DISTINCT`, `HLL_COUNT.INIT` / `MERGE`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>HLL mempertahankan ukuran sketch tetap kecil ($\sim$ beberapa kilobita) dengan simpangan baku relatif tipikal di bawah 1–2%. Sketch harian dapat dijumlahkan ulang (`HLL_COUNT.MERGE`) untuk mendapatkan pengguna unik mingguan/bulanan tanpa memindai baris mentah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menghitung unique active subscribers harian lalu mingguan pada 120 juta pengguna telco memakai `HLL_COUNT` menurunkan penggunaan slot lebih dari 70%. Latihan: rancang tabel rollup harian HLL untuk laporan MAU.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas algoritma aproksimasi SQL analitik bawaan BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Diterapkan pada kasus metrik analitik telco Bab 18 dan serving BI Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri Indonesia (perbankan, telco) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dbt mentransformasi dengan SQL di dalam gudang data, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai `APPROX_COUNT_DISTINCT` untuk angka pelaporan audit keuangan atau rekonsiliasi saldo regulator yang mewajibkan ketepatan eksak 100%.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>C. Materialized Views dan Smart Tuning di BigQuery</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia (perbankan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok kegagalan model aplikasi di industri Indonesia (perbankan pada subbab ini</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia (perbankan; telco)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Ruang subbab sebelumnya ("Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Materialized Views dan Smart Tuning di BigQuery — Menyediakan pra-agregasi terkelola yang secara otomatis menjaga konsistensi inkremental dan menulis ulang kueri pengguna.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia (perbankan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9C: Menyediakan pra-agregasi terkelola yang secara otomatis menjaga konsistensi inkremental dan menulis ulang kueri pengguna.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Mekanisme incremental refresh, syarat sintaks agregasi yang didukung, serta fitur smart tuning yang mengarahkan kueri tabel dasar ke materialized view.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — aplikasi di industri Indonesia (perbankan; telco) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Materialized view, smart tuning, staleness window (`max_staleness`).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan bahwa `max_staleness` memungkinkan pembacaan data sedikit tertunda demi memangkas komputasi sinkronisasi ulang terhadap perubahan menit terakhir di tabel dasar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dashboard penjualan per menit membaca tabel dasar tetapi smart tuning otomatis mengalihkan kueri ke materialized view agregasi jam sehingga latensi turun dari 8 detik ke <1 detik. Latihan: evaluasi kapan materialized view gagal memenuhi syarat incremental refresh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada kapabilitas SQL materialized view BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Mendukung layer penyajian cepat di Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri Indonesia (perbankan, telco) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengharapkan materialized view bekerja efisien di atas kueri dengan banyak join kompleks non-inkremental yang memicu recompute penuh.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>D. BI Engine untuk Akselerasi Dashboard In-Memory</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> BI Engine untuk Akselerasi Dashboard In-Memory — Mengurangi latensi dashboard BI sub-detik dengan menempatkan kolom paling sering diakses dalam reservasi memori terkelola.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia (perbankan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9D: Mengurangi latensi dashboard BI sub-detik dengan menempatkan kolom paling sering diakses dalam reservasi memori terkelola.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Integrasi mulus dengan alat BI berbasis SQL, ukuran reservasi memori, pemanfaatan metadata statistik untuk query acceleration otomatis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia (perbankan; telco) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia (perbankan, telco), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>BI Engine, in-memory vectorized reservation, sub-second latency.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pantau metrik `bi_engine_statistics` pada job kueri untuk memastikan mode akselerasi bernilai `FULL` atau `PARTIAL` dan mendeteksi alasan fallback ke eksekusi BigQuery standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dashboard eksekutif BOD dengan 20 filter interaktif melayani 50 pengguna bersamaan dengan respons di bawah 500 ms menggunakan reservasi memori BI Engine. Latihan: identifikasi fungsi SQL yang dapat menonaktifkan akselerasi penuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada fitur akselerasi analitik BI Engine di ekosistem BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Langsung diterapkan pada optimasi serving layer BI di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membeli kapasitas memori BI Engine terlalu kecil untuk tabel kerja utama sehingga sebagian besar kueri terus mengalami cache eviction dan fallback.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>E. Pola Join, CTE, dan Scripting SQL Efisien di BigQuery</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pola Join, CTE, dan Scripting SQL Efisien di BigQuery — Menerapkan disiplin penulisan SQL BigQuery agar optimizer memaksimalkan pruning dan meminimalkan pembacaan berulang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia (perbankan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9E: Menerapkan disiplin penulisan SQL BigQuery agar optimizer memaksimalkan pruning dan meminimalkan pembacaan berulang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri Indonesia (perbankan dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menempatkan tabel terbesar di sisi kiri pada join tertentu, menghindari pemanggilan CTE mahal berkali-kali, penggunaan temp table untuk hasil antara kompleks.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia (perbankan, telco), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia (perbankan; telco) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia (perbankan, telco), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Broadcast join, CTE materialization, `TEMP TABLE`, `QUALIFY`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia (perbankan, telco).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia (perbankan, telco), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada BigQuery, CTE yang dirujuk di beberapa tempat dalam satu kueri bisa dievaluasi ulang; simpan ke `TEMP TABLE` bila hasilnya besar dan dipakai berulang dalam skrip prosedur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) yang memuat aplikasi di industri Indonesia (perbankan: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada aplikasi di industri Indonesia (perbankan, telco) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia (perbankan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia (perbankan, telco), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengganti self-join ganda dengan satu pass window function (`LAG`/`LEAD`) pada tabel 800 juta baris memangkas byte terproses menjadi setengahnya. Latihan: refaktor skrip ELT multi-CTE menjadi terstruktur dengan pemeriksaan byte.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia (perbankan, telco). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada dialek GoogleSQL di BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi di industri Indonesia (perbankan, telco) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pedoman langsung bagi implementasi transformasi ELT di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis join silang tersirat (`CROSS JOIN` tanpa filter ketat) saat memperkaya tabel transaksi dengan kalender yang melipatgandakan baris.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</h2></summary>
+<summary><h2>Bab 10: Arsitektur Amazon Redshift dan Perbandingan Tiga Platform</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme aplikasi di industri Indonesia (perbankan, telco) langkah demi langkah; Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco); Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memahami arsitektur MPP Redshift beserta teknik distribution/sort key, lalu menyusun perbandingan objektif terhadap Snowflake dan BigQuery.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi di industri Indonesia (perbankan, telco) langkah demi langkah</h3></summary>
+  <summary><h3>A. Arsitektur MPP Redshift: Leader Node, Compute Nodes, dan RA3</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur MPP Redshift: Leader Node, Compute Nodes, dan RA3 — Mengenal peran koordinasi kueri dan pemrosesan slice paralel pada Amazon Redshift modern.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia (perbankan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10A: Mengenal peran koordinasi kueri dan pemrosesan slice paralel pada Amazon Redshift modern.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri Indonesia (perbankan dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Perbedaan tipe node generasi lama (lokal terikat) melawan RA3 managed storage berbasis S3, fungsi leader node menyusun rencana eksekusi, dan slice paralel compute node.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia (perbankan, telco) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia (perbankan; telco)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>MPP (Massively Parallel Processing), leader node, compute node, slice, RA3 managed storage.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri Indonesia (perbankan, telco) bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri Indonesia (perbankan, telco) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setiap compute node dibagi menjadi beberapa slice pekerja; kueri terdistribusi memproses potongan data secara serentak lalu menggabungkan hasil akhir di leader node.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) diambil kasus yang memuat aplikasi di industri Indonesia (perbankan, lalu aplikasi di industri Indonesia (perbankan, telco) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia (perbankan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia (perbankan, telco) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perusahaan e-commerce memindahkan klaster padat disk ke RA3 agar kapasitas histori 5 tahun dapat bertambah di managed storage tanpa harus terus menambah jumlah node komputasi. Latihan: petakan tugas eksekusi antara leader dan compute nodes.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Ruang subbab berikutnya ("Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada arsitektur resmi Amazon Redshift SQL warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia (perbankan, telco) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pembahasan Snowflake (Bab 4) dan BigQuery (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri Indonesia (perbankan, telco), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia (perbankan dan telco), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan peran leader node sehingga kueri yang mengembalikan jutaan baris mentah langsung ke klien menyebabkan bottleneck pada satu node koordinator.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html">Redshift: Sort Keys</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata</h3></summary>
+  <summary><h3>B. Distribution Style: AUTO, EVEN, KEY, dan ALL</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Distribution Style: AUTO, EVEN, KEY, dan ALL — Memilih strategi penyebaran baris antar slice node untuk meminimalkan lalu lintas data jaringan saat operasi JOIN.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia (perbankan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10B: Memilih strategi penyebaran baris antar slice node untuk meminimalkan lalu lintas data jaringan saat operasi JOIN.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri Indonesia (perbankan dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Kapan memakai `KEY` pada kolom join terbesar, `ALL` untuk dimensi kecil statis, `EVEN` untuk tabel tanpa pola join dominan, dan `AUTO` sebagai default adaptif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia (perbankan; telco) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>`DISTSTYLE`, `DISTKEY`, data redistribution (`DS_DIST_BOTH`, `DS_BCAST_INNER`), skew.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus distribusi sehat: pada `DISTKEY`, jumlah baris per slice tidak boleh timpang jauh (rasio maks/rata-rata mendekati 1). Gunakan `SVV_TABLE_INFO` untuk mendeteksi persentase skew antar slice.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menempatkan `DISTKEY(id_nasabah)` pada `fact_transaksi` dan `dim_nasabah` membuat join berlangsung lokal di dalam slice masing-masing tanpa reshuffle jaringan. Latihan: tentukan `DISTSTYLE` optimal untuk 6 tabel dalam satu star schema.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Ruang subbab sebelumnya ("Mekanisme aplikasi di industri Indonesia (perbankan, telco) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada dokumentasi resmi Amazon Redshift data distribution styles.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri Indonesia (perbankan, telco) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Menjadi analog teknis terhadap partitioning/clustering Snowflake dan BigQuery.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri Indonesia (perbankan, telco) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih `DISTKEY` pada kolom ber-kardinalitas sangat rendah (mis. jenis kelamin hanya 2 nilai) sehingga seluruh data menumpuk di 2 slice saja.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html">Redshift: Sort Keys</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>C. Sort Key: Compound, Interleaved, dan Pemeliharaan VACUUM</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Sort Key: Compound, Interleaved, dan Pemeliharaan VACUUM — Mengurutkan data fisik di dalam blok penyimpanan Redshift untuk mengaktifkan zone map pruning.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia (perbankan dari telco) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco).</p>
+  <p>Hasil belajar 10C: Mengurutkan data fisik di dalam blok penyimpanan Redshift untuk mengaktifkan zone map pruning.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Perbedaan compound sort key (urut hierarkis, cocok untuk filter prefiks/rentang) versus interleaved sort key (bobot setara untuk banyak kombinasi filter), serta perawatan `VACUUM` dan `ANALYZE`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia (perbankan, telco) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia (perbankan; telco)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>`SORTKEY`, `COMPOUND`, `INTERLEAVED`, `VACUUM`, `ANALYZE`, unsorted percentage.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia (perbankan, telco) diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri Indonesia (perbankan, telco) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk compound sort key `(a, b, c)`, kueri paling cepat bila memfilter `a`, `(a, b)`, atau `(a, b, c)`. Periksa metrik `unsorted` dan `stats_off` di `SVV_TABLE_INFO` agar optimizer tetap akurat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia (perbankan dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada aplikasi di industri Indonesia (perbankan, telco), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia (perbankan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri Indonesia (perbankan, telco) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tabel `fact_log_harian` memakai `COMPOUND SORTKEY(tgl_log, kode_region)` sehingga laporan mingguan melewati 96% blok penyimpanan lama. Latihan: bandingkan performa compound dan interleaved untuk 3 pola filter dashboard.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada dokumentasi resmi Amazon Redshift sorting data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri Indonesia (perbankan, telco) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia (perbankan, telco) sebagai bahan mentahnya.</p>
+  <p>Berhubungan langsung dengan materi zone maps di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri Indonesia (perbankan, telco) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melakukan banyak `UPDATE`/`DELETE` rutin tanpa menjaga pemeliharaan `VACUUM` sehingga persentase unsorted naik dan zone map kehilangan efektivitas.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html">Redshift: Sort Keys</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>D. Redshift Serverless dan Concurrency Scaling</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Redshift Serverless dan Concurrency Scaling — Menangani beban kerja tak terduga dan lonjakan kueri BI tanpa mengelola ukuran klaster statis secara manual.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia (perbankan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 10D: Menangani beban kerja tak terduga dan lonjakan kueri BI tanpa mengelola ukuran klaster statis secara manual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Alokasi kapasitas otomatis berbasis RPU (Redshift Processing Units), kredit concurrency scaling harian untuk klaster terkelola, serta isolasi antrean WLM.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia (perbankan, telco) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi di industri Indonesia (perbankan; telco) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RPU (Redshift Processing Unit), Concurrency Scaling, WLM (Workload Management).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri Indonesia (perbankan, telco) bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri Indonesia (perbankan, telco) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Atur batas kapasitas maksimum RPU dan batas biaya kueri WLM agar satu kueri ad-hoc berat tidak menahan slot antrean seluruh tim bisnis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) diambil kasus yang memuat aplikasi di industri Indonesia (perbankan, lalu aplikasi di industri Indonesia (perbankan, telco) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia (perbankan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia (perbankan, telco) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Job ETL akhir bulan memicu tambahan klaster sementara lewat concurrency scaling sehingga pengguna dashboard pagi tidak mengalami antrean panjang. Latihan: rancang 3 antrean WLM (ETL, BI, ad-hoc) beserta porsi memorinya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kapabilitas elastisitas Redshift modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia (perbankan, telco)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahan perbandingan langsung terhadap multi-cluster Snowflake (Bab 4) dan BigQuery Editions (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri Indonesia (perbankan, telco), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia (perbankan dan telco), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan semua pengguna dan job ETL berbagi satu antrean default tanpa batas waktu eksekusi atau isolasi memori.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html">Redshift: Sort Keys</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia (perbankan, telco)</h3></summary>
+  <summary><h3>E. Matriks Perbandingan Teknis: Snowflake vs BigQuery vs Redshift</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Matriks Perbandingan Teknis: Snowflake vs BigQuery vs Redshift — Menyintesis perbedaan arsitektural, operasional, dan optimasi ketiga platform data warehouse utama dalam satu acuan keputusan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia (perbankan, telco) secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia (perbankan dari telco) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco).</p>
+  <p>Hasil belajar 10E: Menyintesis perbedaan arsitektural, operasional, dan optimasi ketiga platform data warehouse utama dalam satu acuan keputusan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia (perbankan dalam bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco)</li>
-    <li>Pokok telco) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Perbandingan unit penyimpanan, model elastisitas komputasi, strategi pruning/indexing, kurva operasi, dan ekosistem integrasi cloud.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia (perbankan, telco) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia (perbankan; telco)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Micro-partitions vs Capacitor vs RA3 blocks; credit vs slot/TiB vs node/RPU.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri Indonesia (perbankan, telco) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri Indonesia (perbankan, telco) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun matriks evaluasi 8 dimensi: (1) pemisahan storage-compute, (2) otomatisitas tuning, (3) dukungan multi-cloud, (4) konkurensi puncak, (5) model harga, (6) fitur CDC/Time Travel, (7) keamanan baris/kolom, (8) kedalaman integrasi BI/ML.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) diambil kasus yang memuat aplikasi di industri Indonesia (perbankan, lalu aplikasi di industri Indonesia (perbankan, telco) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia (perbankan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia (perbankan, telco) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Organisasi multi-cloud (AWS + GCP) menilai Snowflake karena konsistensi tata kelola lintas cloud, sementara perusahaan yang seluruh stack-nya di GCP atau AWS condong pada integrasi native BigQuery atau Redshift. Latihan: buat rekomendasi tertulis untuk 2 profil perusahaan Indonesia.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membandingkan layanan SQL data warehouse; tidak mencakup layanan NoSQL dari ketiga penyedia cloud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia (perbankan, telco)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia (perbankan, telco) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi (BI, reporting)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia (perbankan, telco) dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup blok arsitektur platform (Bab 4–10) dan mengantar ke praktik lintas-platform pada Bab 11–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih platform berdasarkan popularitas semata tanpa memetakan kecocokan ekosistem cloud, kemampuan tim, dan profil konkurensi aktual.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/t_Sorting_data.html">Redshift: Sort Keys</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang aplikasi (BI, reporting)</h2></summary>
+<summary><h2>Bab 11: Pola ELT, Staging Layer, dan Transformasi SQL</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (BI, reporting); Penerapan aplikasi (BI, reporting) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi (BI, reporting); Salah tafsir yang lazim mengenai aplikasi (BI, reporting). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi (BI, reporting) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merancang alur pemrosesan data modern dari ekstraksi mentah hingga lapisan konsumsi analitik yang idempotent, tahan gagal, dan mudah diaudit.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (BI, reporting)</h3></summary>
+  <summary><h3>A. Pergeseran ETL ke ELT dan Arsitektur Medallion (Bronze-Silver-Gold)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pergeseran ETL ke ELT dan Arsitektur Medallion (Bronze-Silver-Gold) — Memanfaatkan daya komputasi elastis warehouse awan untuk menjalankan transformasi langsung di dalam platform.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Pada akhir subbab, pembaca sanggup membedakan aplikasi (BI dari reporting) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi (BI, reporting).</p>
+  <p>Hasil belajar 11A: Memanfaatkan daya komputasi elastis warehouse awan untuk menjalankan transformasi langsung di dalam platform.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok hubungan dasar aplikasi (BI pada subbab ini</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pemisahan tegas antara zona mentah tak diubah (Bronze), zona bersih terstandarisasi (Silver), dan zona dimensional/agregat bisnis (Gold).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (BI, reporting) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (BI; reporting) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (BI, reporting), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ELT (Extract, Load, Transform), Medallion architecture, Bronze/Silver/Gold.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (BI, reporting) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (BI, reporting) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setiap lapisan memiliki tanggung jawab tunggal dan dapat dibangun ulang: jika logika bisnis Gold berubah, tim cukup memproses ulang dari Silver tanpa mengekstrak ulang sumber OLTP.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (BI, reporting) diambil kasus yang memuat aplikasi (BI, lalu aplikasi (BI, reporting) dikerjakan mengikuti pakem dbt mentransformasi dengan SQL di dalam gudang data sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (BI dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (BI, reporting) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bank menyimpan dump tabel core banking harian di Bronze (retensi ketat), melakukan pembersihan tipe data serta deduplikasi di Silver, lalu membentuk `fact_mutasi` dan `dim_nasabah` di Gold. Latihan: petakan 7 tabel pipeline ke tiga lapisan Medallion.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi (BI, reporting) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (BI, reporting) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas alur transformasi SQL di data warehouse; orkestrasi pesan streaming dibahas di buku terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (BI, reporting) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (BI, reporting) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (BI, reporting) dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi standar teknis penyusunan data mart pada Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (BI, reporting), kekeliruan khas pembaca adalah tertukar antara aplikasi (BI dan reporting), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencampurkan aturan perhitungan KPI keuangan langsung di skrip ekstraksi sumber sehingga logika bisnis sulit dilacak dan diaudit.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan aplikasi (BI, reporting) pada kasus nyata</h3></summary>
+  <summary><h3>B. Model Inkremental dan Prinsip Idempotensi Pipeline</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Model Inkremental dan Prinsip Idempotensi Pipeline — Memastikan job pemuatan data dapat dijalankan ulang berkali-kali tanpa menciptakan duplikat atau kehilangan baris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 11B: Memastikan job pemuatan data dapat dijalankan ulang berkali-kali tanpa menciptakan duplikat atau kehilangan baris.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (BI dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pola delete-then-insert per partisi, pola `MERGE`, watermark timestamp, serta jaminan deterministik ketika job mengalami retry otomatis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (BI, reporting) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (BI; reporting) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (BI, reporting), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Idempotency, incremental load, high-watermark, lookback window.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (BI, reporting) diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (BI, reporting) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada pemuatan partisi harian tanggal $d$, hapus dulu seluruh baris tanggal $d$ pada target (dalam satu transaksi atomik) atau jalankan `MERGE` memakai kunci unik stabil, lalu muat ulang data tanggal $d$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (BI dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada aplikasi (BI, reporting), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (BI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (BI, reporting) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pipeline tagihan telco gagal di menit ke-40 karena gangguan jaringan sementara; karena bersifat idempotent, eksekusi ulang langsung menghasilkan angka identik tanpa transaksi ganda. Latihan: ubah kueri `INSERT INTO` biasa menjadi prosedur idempotent.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (BI, reporting)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada keandalan transformasi batch SQL data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (BI, reporting) sebagai bahan mentahnya.</p>
+  <p>Mendasari pengujian kualitas data Bab 13 dan operasional produksi perbankan/telco Bab 17–18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (BI, reporting) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai `INSERT INTO target SELECT ...` tanpa pengecekan duplikat sehingga setiap retry pipeline melipatgandakan nilai metrik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (BI, reporting)</h3></summary>
+  <summary><h3>C. Deduplikasi dan Penanganan Late-Arriving Data</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (BI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok kegagalan model aplikasi (BI pada subbab ini</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (BI, reporting) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — aplikasi (BI; reporting) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (BI, reporting) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (BI, reporting) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (BI dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada aplikasi (BI, reporting), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (BI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (BI, reporting) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi (BI, reporting) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (BI, reporting) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (BI, reporting) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (BI, reporting) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deduplikasi dan Penanganan Late-Arriving Data — Menangani catatan transaksi yang terkirim ulang atau tiba terlambat melewati batas jadwal penutupan harian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (BI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 11C: Menangani catatan transaksi yang terkirim ulang atau tiba terlambat melewati batas jadwal penutupan harian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (BI dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Jendela lookback bergeser (mis. 3–7 hari), urutan prioritas timestamp kejadian versus timestamp muat, dan penggunaan `ROW_NUMBER()` di lapisan Silver.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (BI, reporting), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Unsur istilah yang menyusunnya (aplikasi (BI; reporting)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (BI, reporting) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Late-arriving fact, late-arriving dimension, lookback window, tie-breaker key.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (BI, reporting).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (BI, reporting), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih catatan terbaru dengan `QUALIFY ROW_NUMBER() OVER (PARTITION BY event_id ORDER BY updated_at DESC, ingested_at DESC) = 1`. Jika fakta merujuk dimensi yang belum tiba, gunakan baris placeholder sementara dan perbarui saat dimensi datang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (BI, reporting) yang memuat aplikasi (BI: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada aplikasi (BI, reporting) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (BI diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (BI, reporting), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Transaksi EDC luar jaringan (offline settlement) baru masuk 48 jam setelah kejadian; jendela lookback 3 hari menangkap seluruh transaksi tersebut ke partisi tanggal kejadian asli. Latihan: susun strategi lookback untuk 2 kasus settlement berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (BI, reporting)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup penanganan data terlambat dalam pipeline batch warehouse SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sangat krusial untuk rekonsiliasi perbankan Bab 17 dan CDR telco Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (BI, reporting) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Flink memproses aliran berdasar waktu kejadian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya memproses watermark `t > max(t_target)` tanpa jendela lookback sehingga transaksi yang tiba terlambat hilang permanen dari laporan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (BI, reporting)</h3></summary>
+  <summary><h3>D. Modularisasi Transformasi SQL dan Kontrol Versi (CI/CD)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (BI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (BI dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (BI, reporting) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (BI; reporting) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (BI, reporting), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (BI, reporting) diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (BI, reporting) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (BI dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi (BI, reporting), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (BI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (BI, reporting) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (BI, reporting)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (BI, reporting) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Modularisasi Transformasi SQL dan Kontrol Versi (CI/CD) — Menerapkan praktik rekayasa perangkat lunak standar pada kode SQL transformasi warehouse.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 11D: Menerapkan praktik rekayasa perangkat lunak standar pada kode SQL transformasi warehouse.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (BI dalam salah tafsir yang lazim tentang aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pemecahan model menjadi staging, intermediate, dan marts; pengujian unit otomatis di skema sementara; review Pull Request dan dokumentasi katalog.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (BI, reporting) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (BI; reporting) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (BI, reporting), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Staging model, DAG dependensi, CI/CD schema isolation, code review.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (BI, reporting) bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (BI, reporting) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hindari satu file SQL monolitik >500 baris; pecah menjadi modul kecil yang masing-masing mudah diuji jumlah baris dan keunikan kunci utamanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (BI, reporting) diambil kasus yang memuat aplikasi (BI, lalu aplikasi (BI, reporting) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (BI dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (BI, reporting) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Setiap Pull Request perubahan definisi pendapatan memicu build otomatis di skema pratinjau (memanfaatkan zero-copy clone atau dataset staging) sebelum diizinkan masuk ke produksi. Latihan: susun struktur folder repository transformasi SQL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (BI, reporting). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada disiplin modularisasi transformasi SQL lintas platform.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi (BI, reporting) untuk dipakai pada bab berikutnya, "Model teoretis untuk OLAP". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (BI, reporting) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terhubung erat dengan kontrol mutu otomatis Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (BI, reporting), kekeliruan khas pembaca adalah tertukar antara aplikasi (BI dan reporting), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengedit langsung view atau prosedur SQL produksi lewat konsol web tanpa kontrol versi sehingga perubahan tidak dapat dilacak atau di-rollback.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penanganan Schema Evolution dan Backward Compatibility</h3></summary>
+
+  <p><strong>Brief:</strong> Penanganan Schema Evolution dan Backward Compatibility — Mengelola penambahan, perubahan tipe, atau penghapusan kolom sumber tanpa mematahkan dashboard hilir.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 11E: Mengelola penambahan, perubahan tipe, atau penghapusan kolom sumber tanpa mematahkan dashboard hilir.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Strategi schema contract, penambahan kolom opsional yang aman (additive change), deprecation window untuk kolom lama, dan view kompatibilitas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Schema drift, breaking change, schema contract, deprecation notice.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan aman perubahan nama kolom: (1) tambah kolom baru sambil mempertahankan kolom lama; (2) migrasikan seluruh pengguna BI ke kolom baru selama masa transisi 30 hari; (3) baru hapus kolom lama setelah tidak ada kueri aktif.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sistem core banking menambah kolom `kode_kanal_qris`; karena pipeline menerapkan additive schema evolution, seluruh laporan historis tetap berjalan tanpa henti. Latihan: identifikasi 4 perubahan skema yang tergolong breaking change.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas evolusi skema tabel relasional data warehouse.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tata kelola metadata dan pemantauan kualitas Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti nama atau tipe data kolom langsung di tabel fakta produksi sehingga puluhan dashboard eksekutif mendadak gagal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Model teoretis untuk OLAP</h2></summary>
+<summary><h2>Bab 12: Orkestrasi Data Mart, Semantic Layer, dan Reverse ETL</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar OLAP; Mekanisme OLAP langkah demi langkah; Bukti, data, dan contoh pendukung OLAP; Salah tafsir yang lazim mengenai OLAP. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk OLAP sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengubah tabel warehouse yang bersih menjadi produk data departemen yang konsisten, bebas konflik definisi KPI, dan siap digunakan lintas tim.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar OLAP</h3></summary>
+  <summary><h3>A. Desain Dependent Data Mart per Fungsi Bisnis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Desain Dependent Data Mart per Fungsi Bisnis — Menyediakan subset data yang fokus, cepat, dan terisolasi hak akses bagi tiap divisi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OLAP secara tepat dalam rangkaian model teoretis untuk OLAP. Pada akhir subbab, pembaca sanggup membedakan OLAP dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk OLAP.</p>
+  <p>Hasil belajar 12A: Menyediakan subset data yang fokus, cepat, dan terisolasi hak akses bagi tiap divisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk OLAP</li>
-    <li>Pokok hubungan dasar OLAP pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Data mart Keuangan, Risiko Kredit, Pemasaran, dan Operasional yang semuanya bersumber dari tabel fakta dan dimensi terkonformasi di EDW.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah OLAP, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — OLAP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk OLAP. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dependent data mart, conformed metric, subject area isolation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OLAP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada OLAP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi rekonsiliasi: jumlah metrik utama di seluruh data mart departemen harus sama persis dengan tabel fakta inti pada irisan waktu dan filter yang setara ($\Delta = 0$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk OLAP yang memuat OLAP: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada OLAP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OLAP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada OLAP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Divisi pemasaran hanya mengakses `mart_crm_pelanggan` yang sudah disamarkan nomor rekeningnya, sementara tim keuangan memakai `mart_rekonsiliasi_buku_besar` dengan akses penuh teraudit. Latihan: petakan hak akses dan tabel untuk 4 data mart bank.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk OLAP. Ruang subbab berikutnya ("Mekanisme OLAP langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada arsitektur dependent data mart berbasis EDW Kimball.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, OLAP meletakkan bekal bagi seluruh rangkaian model teoretis untuk OLAP. Ke depan, hasilnya diteruskan ke "Mekanisme OLAP langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Langsung melanjutkan paradigma Bus Matrix Bab 1 dan desain dimensional Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada OLAP ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan setiap divisi membangun data mart independen langsung dari salinan CSV atau sumber OLTP berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme OLAP langkah demi langkah</h3></summary>
+  <summary><h3>B. Semantic Layer dan Tata Kelola Definisi KPI Tunggal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Semantic Layer dan Tata Kelola Definisi KPI Tunggal — Menghilangkan perdebatan 'angka siapa yang benar' dengan memusatkan rumus metrik bisnis di satu lapisan bersama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OLAP secara tepat dalam rangkaian model teoretis untuk OLAP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OLAP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12B: Menghilangkan perdebatan 'angka siapa yang benar' dengan memusatkan rumus metrik bisnis di satu lapisan bersama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme OLAP langkah demi langkah dalam model teoretis untuk OLAP</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Definisi deklaratif metrik (seperti Churn Rate, Net Revenue, ARPU, NPL), grain agregasi sah, dan pencegahan kesalahan agregasi ulang rasio.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti OLAP sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (OLAP) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk OLAP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Semantic layer, metric governance, single source of truth, ratio re-aggregation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur OLAP diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi OLAP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Aturan rasio: rata-rata dari rasio tidak sama dengan rasio dari total ($\frac{1}{n}\sum \frac{a_i}{b_i} \neq \frac{\sum a_i}{\sum b_i}$). Simpan pembilang dan penyebut secara terpisah di semantic layer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OLAP dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada OLAP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data OLAP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang OLAP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim finansial menghitung NPL sebagai rasio saldo macet terhadap total plafon cair, sementara cabang keliru memakai jumlah rekening; semantic layer menyatukan satu rumus resmi di semua alat BI. Latihan: definisikan 5 KPI beserta pembilang, penyebut, dan grain validnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk OLAP. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar OLAP") dan subbab berikutnya ("Bukti, data, dan contoh pendukung OLAP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada konsistensi metrik analitik SQL untuk BI dan pelaporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar OLAP" sebagai bekal masuk; tanpa bekal itu, OLAP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung OLAP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem dbt mentransformasi dengan SQL di dalam gudang data; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OLAP sebagai bahan mentahnya.</p>
+  <p>Menjadi tulang punggung lapisan BI serving Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada OLAP rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk OLAP. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyalin rumus KPI kompleks secara manual ke puluhan workbook BI terpisah sehingga setiap revisi aturan bisnis menciptakan ketidaksinkronan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung OLAP</h3></summary>
+  <summary><h3>C. Wide Tables / One Big Table (OBT) vs Star Schema di Lapisan Serving</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OLAP secara tepat dalam rangkaian model teoretis untuk OLAP. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OLAP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk OLAP</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung OLAP pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: OLAP dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — OLAP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk OLAP. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada OLAP bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal OLAP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk OLAP diambil kasus yang memuat OLAP, lalu OLAP dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OLAP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga OLAP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk OLAP. Ruang subbab sebelumnya ("Mekanisme OLAP langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai OLAP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme OLAP langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, OLAP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai OLAP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk OLAP dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai OLAP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Wide Tables / One Big Table (OBT) vs Star Schema di Lapisan Serving — Menilai secara objektif kapan tabel denormalisasi lebar cocok melengkapi star schema di data mart akhir.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OLAP secara tepat dalam rangkaian model teoretis untuk OLAP. Pada akhir subbab, pembaca sanggup membedakan OLAP dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk OLAP.</p>
+  <p>Hasil belajar 12C: Menilai secara objektif kapan tabel denormalisasi lebar cocok melengkapi star schema di data mart akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai OLAP dalam model teoretis untuk OLAP</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Kecepatan kueri tanpa join bagi alat BI sederhana atau ekstraksi fitur ML versus biaya penyimpanan ulang dan risiko update lambat jika digunakan sebagai lapisan inti.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti OLAP sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (OLAP) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk OLAP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>OBT (One Big Table), denormalized serving layer, storage-maintenance trade-off.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur OLAP diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi OLAP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan star schema sebagai lapisan penyimpanan inti Gold yang tahan pembaruan, lalu materialisasikan OBT hanya untuk kebutuhan konsumsi spesifik seperti satu dashboard berkecepatan tinggi atau dataset pelatihan model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OLAP dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada OLAP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data OLAP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang OLAP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dashboard penjualan nasional 15 metrik berjalan 2x lebih cepat saat disuplai oleh `obt_penjualan_harian` yang direfresh tiap malam dari 4 tabel star schema. Latihan: bandingkan biaya refresh OBT terhadap biaya join langsung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk OLAP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung OLAP") dan subbab berikutnya ("Sejarah singkat pemahaman tentang OLAP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas kompromi serving table di warehouse kolumnar SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung OLAP" sebagai bekal masuk; tanpa bekal itu, OLAP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang OLAP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OLAP sebagai bahan mentahnya.</p>
+  <p>Melengkapi analisis star vs snowflake schema di Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada OLAP rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk OLAP. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadikan OBT sebagai satu-satunya lapisan penyimpanan tanpa star schema inti sehingga perubahan satu atribut dimensi memaksa penulisan ulang seluruh histori fakta.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang OLAP</h3></summary>
+  <summary><h3>D. Reverse ETL: Menyalurkan Wawasan Warehouse ke Sistem Operasional</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Reverse ETL: Menyalurkan Wawasan Warehouse ke Sistem Operasional — Menutup siklus analitik dengan mengirim skor, segmen, dan indikator hasil pengolahan warehouse kembali ke aplikasi bisnis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OLAP secara tepat dalam rangkaian model teoretis untuk OLAP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OLAP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12D: Menutup siklus analitik dengan mengirim skor, segmen, dan indikator hasil pengolahan warehouse kembali ke aplikasi bisnis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang OLAP dalam model teoretis untuk OLAP</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Sinkronisasi skor churn atau segmen pelanggan ke CRM/kampanye, kontrol rate limit API tujuan, serta pemisahan tanggung jawab sistem pencatatan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah OLAP, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — OLAP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk OLAP. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Reverse ETL, activation layer, diff-based sync, API rate limit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OLAP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada OLAP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kirim hanya baris yang nilainya berubah (delta diff) sejak sinkronisasi terakhir untuk menghemat kuota API CRM dan menjaga waktu sinkronisasi singkat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk OLAP yang memuat OLAP: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada OLAP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OLAP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada OLAP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Segmen pelanggan berisiko churn hasil perhitungan data mart telco disinkronkan setiap pagi ke aplikasi retensi agen call center. Latihan: rancang mekanisme validasi pra-kirim agar tidak ada ribuan pesan kosong terkirim akibat bug query.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk OLAP. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai OLAP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pola keluaran data warehouse; bukan integrasi transaksional dua arah real-time.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai OLAP" sebagai bekal masuk; tanpa bekal itu, OLAP kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk OLAP untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami columnar". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan data mart analitik ke nilai bisnis nyata pada kasus telco Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis balik hasil Reverse ETL langsung ke tabel inti sistem OLTP tanpa melalui antarmuka API resmi dan validasi kontrak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Katalog Data, Kontrak Data, dan Kepemilikan Produk Data</h3></summary>
+
+  <p><strong>Brief:</strong> Katalog Data, Kontrak Data, dan Kepemilikan Produk Data — Menjaga keberlanjutan data mart skala enterprise dengan dokumentasi, pemilik jelas, dan perjanjian tingkat layanan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 12E: Menjaga keberlanjutan data mart skala enterprise dengan dokumentasi, pemilik jelas, dan perjanjian tingkat layanan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Data owner versus data steward, kamus definisi kolom, kontrak skema hulu-hilir, dan jadwal ulasan masa pakai tabel (lifecycle).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data owner, data steward, data contract, SLA freshness, deprecation.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap tabel Gold wajib memiliki 4 metadata inti: pemilik bisnis, pemilik teknis, SLA keterbaruan (mis. pukul 06.00 WIB), dan deskripsi setiap kolom KPI.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat jumlah tabel warehouse melewati 1.200 objek, penerapan katalog dan penandaan pemilik berhasil mengarsipkan 340 tabel usang yang tidak pernah dikueri selama 180 hari. Latihan: susun template kontrak data satu halaman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada tata kelola data warehouse SQL.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut langsung ke pengujian mutu otomatis Bab 13 dan keamanan akses Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tabel mart yatim piatu terus diperbarui setiap malam tanpa ada pemilik yang memantau kebenaran nilainya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Perbandingan pendekatan dalam memahami columnar</h2></summary>
+<summary><h2>Bab 13: Kualitas Data, Pengujian Otomatis, dan Data Lineage</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian columnar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar columnar; Mekanisme columnar langkah demi langkah; Bukti, data, dan contoh pendukung columnar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami columnar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian columnar dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian columnar dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — columnar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami columnar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami columnar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, columnar meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami columnar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membangun jaring pengaman otomatis agar anomali data terdeteksi di hulu sebelum sempat merusak keputusan eksekutif atau laporan regulator.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar columnar</h3></summary>
+  <summary><h3>A. Enam Dimensi Kualitas Data pada Data Warehouse</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Enam Dimensi Kualitas Data pada Data Warehouse — Mengukur mutu data secara objektif melalui indikator kuantitatif yang dapat diuji otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai columnar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 13A: Mengukur mutu data secara objektif melalui indikator kuantitatif yang dapat diuji otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Pokok hubungan dasar columnar pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Kelengkapan (completeness), keunikan (uniqueness), keakuratan (accuracy), konsistensi (consistency), ketepatan waktu (timeliness), dan validitas domain (validity).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami columnar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Null rate, duplicate rate, referential integrity, freshness SLA, range check.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tetapkan ambang alert terukur: mis. `null_rate(id_nasabah) == 0%`, `duplicate_rate(trx_id) == 0%`, serta `freshness <= 2 jam` pada hari kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bank memantau `sum(debet) - sum(kredit) = 0` di akhir setiap batch harian untuk membuktikan integritas akuntansi sebelum laporan dibuka manajemen. Latihan: tulis 6 aturan pengujian kualitas untuk tabel pembayaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Pengertian columnar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme columnar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada kualitas data analitik warehouse SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian columnar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme columnar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Menjadi syarat kelulusan promosi data dari staging/Silver ke Gold pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada columnar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami columnar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya mengecek 'apakah job selesai tanpa error sintaks' tanpa pernah menguji apakah isinya kosong atau bernilai aneh.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme columnar langkah demi langkah</h3></summary>
+  <summary><h3>B. Uji Skema, Integritas Referensial, dan Rekonsiliasi Sumber</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Skema, Integritas Referensial, dan Rekonsiliasi Sumber — Mencegah kesalahan senyap (silent corruption) dengan membandingkan metrik ringkas antara sistem sumber dan warehouse.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok columnar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 13B: Mencegah kesalahan senyap (silent corruption) dengan membandingkan metrik ringkas antara sistem sumber dan warehouse.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme columnar langkah demi langkah dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Uji `not_null`, `unique`, `accepted_values`, `relationships` (foreign key valid), serta rekonsiliasi jumlah baris dan total nominal lintas sistem.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — columnar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami columnar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Referential integrity test, source-to-target reconciliation, control total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung selisih relatif: $\delta = \frac{|M_{\text{dw}} - M_{\text{src}}|}{\max(1, |M_{\text{src}}|)}$. Untuk metrik keuangan, toleransi wajib $\delta = 0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perubahan format mata uang di sumber menyebabkan nilai desimal bergeser 100x; uji rekonsiliasi total nominal langsung memblokir publikasi tabel sebelum masuk dashboard. Latihan: buat kueri rekonsiliasi 3 tingkat (row count, sum, hash).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar columnar") dan subbab berikutnya ("Bukti, data, dan contoh pendukung columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup verifikasi data warehouse SQL terhadap sumber relasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penting untuk kepatuhan pelaporan OJK/BI pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada columnar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Flink memproses aliran berdasar waktu kejadian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menonaktifkan pengujian `relationships` karena 'terlalu lambat' sehingga ribuan baris fakta menjadi yatim tanpa referensi dimensi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung columnar</h3></summary>
+  <summary><h3>C. Deteksi Anomali Volume, Freshness, dan Distribusi Nilai</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Anomali Volume, Freshness, dan Distribusi Nilai — Menangkap masalah tak terduga yang tidak tertangkap oleh aturan statis melalui pemantauan pola historis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai columnar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 13C: Menangkap masalah tak terduga yang tidak tertangkap oleh aturan statis melalui pemantauan pola historis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung columnar pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pemantauan lonjakan/penurunan jumlah baris (volume drop), keterlambatan update tabel (freshness lag), serta pergeseran rata-rata/persentil fitur.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami columnar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Volume anomaly, freshness monitoring, Z-score, rolling baseline.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sinyal anomali sederhana: jika volume harian $V_t$ berada di luar rentang $\mu_{28} \pm 3\sigma_{28}$ (dibedakan antara hari kerja dan akhir pekan), picu peringatan ke kanal operasional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada hari gajian, volume transaksi tetap tercatat namun rata-rata nominal turun drastis ke nol akibat bug mapping kolom; deteksi distribusi nilai langsung memberi alarm. Latihan: rancang ambang alert yang bebas dari alarm palsu akhir pekan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Mekanisme columnar langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada observabilitas data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme columnar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Melengkapi tata kelola operasional serving BI Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai ambang statis tunggal untuk hari kerja dan hari libur sehingga tim mengalami alert fatigue lalu mengabaikan alarm nyata.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model columnar</h3></summary>
+  <summary><h3>D. Data Lineage Tingkat Tabel dan Tingkat Kolom</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Data Lineage Tingkat Tabel dan Tingkat Kolom — Memetakan asal-usul serta dampak hilir setiap perubahan kolom sehingga analisis dampak dapat dilakukan cepat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai columnar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 13D: Memetakan asal-usul serta dampak hilir setiap perubahan kolom sehingga analisis dampak dapat dilakukan cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Pokok kegagalan model columnar pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Lineage otomatis dari parsing SQL/query log, analisis dampak pra-perubahan (impact analysis), dan pelacakan akar masalah insiden (root cause analysis).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami columnar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Table-level lineage, column-level lineage, upstream source, downstream consumer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sebelum mengubah kolom `status_rekening`, telusuri graf ketergantungan ke kanan untuk melihat seluruh view, data mart, dan dashboard BI yang bergantung pada kolom tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saat regulator meminta bukti asal perhitungan metrik rasio likuiditas, diagram lineage kolom-ke-kolom menelusuri kembali secara transparan hingga tabel buku besar asli. Latihan: buat peta lineage 4 tingkat untuk satu KPI pendapatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung columnar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pelacakan lineage dalam ekosistem SQL data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung kepatuhan audit dan privasi Bab 14 serta perbankan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan refaktorisasi kolom besar tanpa memeriksa graf ketergantungan hilir sehingga dashboard eksekutif rusak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang columnar</h3></summary>
+  <summary><h3>E. Alur Penanganan Insiden Data dan Post-Mortem Tanpa Menyalahkan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Pada akhir subbab, pembaca sanggup membedakan columnar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami columnar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang columnar dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — columnar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami columnar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model columnar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam columnar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Alur Penanganan Insiden Data dan Post-Mortem Tanpa Menyalahkan — Membangun prosedur respons cepat ketika data salah terlanjur terdeteksi di lingkungan produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami columnar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 13E: Membangun prosedur respons cepat ketika data salah terlanjur terdeteksi di lingkungan produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam columnar dalam perbandingan pendekatan dalam memahami columnar</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Klasifikasi tingkat keparahan insiden (SEV-1 hingga SEV-3), komunikasi proaktif kepada pengguna BI, isolasi/rollback (Time Travel/clone), dan perbaikan pencegahan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — columnar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami columnar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Incident severity, rollback snapshot, blameless post-mortem, preventive test.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Standar respons: (1) tampilkan penanda peringatan di dashboard terdampak; (2) hentikan job hilir; (3) pulihkan versi bersih atau backfill; (4) tambahkan pengujian otomatis baru agar insiden serupa tidak berulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami columnar yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tim mendapati angka penutupan akhir bulan ganda di satu regional; dalam 45 menit dashboard ditandai, penyebab duplikat diperbaiki di lapisan Silver, data direload idempotent, dan uji `unique` diperketat. Latihan: susun checklist respons insiden 5 langkah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami columnar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada operasional data warehouse enterprise.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami columnar untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem dbt mentransformasi dengan SQL di dalam gudang data dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pilar reliabilitas data sebelum masuk ke keamanan dan kepatuhan di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperbaiki angka produksi secara diam-diam tanpa memberi tahu pengguna BI yang mungkin sudah mengunduh laporan lama.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
+<summary><h2>Bab 14: Keamanan, Tata Kelola, RBAC, dan Kepatuhan Privasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah; Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift; Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift; Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Melindungi data sensitif pada warehouse melalui kontrol akses berlapis, masking dinamis, enkripsi, audit log, dan kepatuhan regulasi privasi Indonesia.</p>
 
   <details>
-  <summary><h3>A. Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah</h3></summary>
+  <summary><h3>A. Role-Based Access Control (RBAC) dan Prinsip Least Privilege</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Role-Based Access Control (RBAC) dan Prinsip Least Privilege — Merancang hierarki peran yang rapi agar setiap pengguna hanya memperoleh hak akses minimum yang dibutuhkan pekerjaannya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift.</p>
+  <p>Hasil belajar 14A: Merancang hierarki peran yang rapi agar setiap pengguna hanya memperoleh hak akses minimum yang dibutuhkan pekerjaannya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data warehouse (Snowflake dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemisahan peran fungsional (pembaca BI, insinyur data, administrator keamanan) terhadap peran akses objek, serta larangan memakai akun superuser untuk beban harian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RBAC, least privilege, separation of duties, functional role vs access role.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun rantai pewarisan peran: `Objek -> Access Role (RO/RW) -> Functional Role -> User`. Hindari pemberian hak langsung ke individu agar pencabutan akses saat mutasi pegawai instan dan bebas celah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tim pemasaran menerima peran `ROLE_ANALIS_PEMASARAN` yang hanya berhak `SELECT` pada skema `mart_pemasaran` melalui warehouse khusus beranggaran terkendali. Latihan: gambar hierarki peran 3 tingkat untuk sebuah bank digital.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada prinsip keamanan akses data warehouse SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berpasangan dengan isolasi data mart Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memberikan peran `ACCOUNTADMIN` atau `Owner` proyek kepada seluruh analis agar tidak repot mengatur izin akses.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>B. Row-Level Security (RLS) dan Column-Level Security (CLS)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Row-Level Security (RLS) dan Column-Level Security (CLS) — Menegakkan pembatasan akses data halus langsung di level mesin kueri sehingga satu tabel dapat melayani banyak profil pengguna.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14B: Menegakkan pembatasan akses data halus langsung di level mesin kueri sehingga satu tabel dapat melayani banyak profil pengguna.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai data warehouse (Snowflake dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Kebijakan filter baris otomatis (mis. berdasarkan kode cabang atau regional) dan pembatasan akses kolom sensitif (seperti gaji, NIK, atau saldo).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Row-Level Security (row access policy), Column-Level Security (policy tag), mapping table.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan tabel pemetaan `user_branch_access(user_role, kode_cabang)` agar kebijakan baris dapat diubah secara dinamis tanpa menyunting definisi kebijakan kueri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kepala cabang Medan dan Surabaya membuka dashboard yang persis sama, namun RLS memastikan masing-masing hanya melihat nasabah di wilayahnya sendiri. Latihan: rancang kebijakan RLS untuk struktur wilayah nasional.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada mekanisme policy-based SQL Snowflake, BigQuery, dan Redshift.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Wajib diterapkan pada sistem perbankan multi-cabang Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengandalkan filter manual di sisi antarmuka BI saja sebagai mekanisme keamanan padahal pengguna masih bisa menembus tabel lewat koneksi SQL langsung.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>C. Dynamic Data Masking, Tokenisasi, dan Pseudonimisasi PII</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data warehouse (Snowflake dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data warehouse (Snowflake; bigQuery; redshift — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Dynamic Data Masking, Tokenisasi, dan Pseudonimisasi PII — Melindungi identitas pribadi (PII) agar tetap dapat dianalisis secara agregat tanpa memaparkan nilai sensitif asli.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14C: Melindungi identitas pribadi (PII) agar tetap dapat dianalisis secara agregat tanpa memaparkan nilai sensitif asli.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan data warehouse (Snowflake dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Penyamaran dinamis berdasarkan peran saat kueri dieksekusi (`****-****-1234`), hashing bergaram (salted hash), dan penyimpanan kunci pemetaan token terpisah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>PII (Personally Identifiable Information), dynamic data masking, tokenization, salted SHA-256.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan token acak tak dapat dibalik (atau hashing bergaram dengan kunci KMS) untuk kebutuhan join `id_nasabah` di lingkungan analitik/non-produksi agar pola perilaku tetap utuh tanpa membocorkan NIK atau nomor HP.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Analis produk melihat nomor kartu tersamarkan sebagai `XXXX-XXXX-XXXX-8821`, sementara tim pencegahan fraud resmi dengan audit log aktif melihat nilai penuh. Latihan: klasifikasikan 10 kolom nasabah ke level Publik, Internal, Rahasia, dan Sangat Rahasia.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada perlindungan kolom PII di dalam data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung kepatuhan UU PDP Indonesia pada subbab E bab ini.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan hash MD5/SHA-256 tanpa salt pada nomor telepon atau NIK karena nilai input pendek sangat mudah ditebak ulang memakai rainbow table.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
+  <summary><h3>D. Enkripsi at-Rest, in-Transit, KMS, dan Audit Logging</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Enkripsi at-Rest, in-Transit, KMS, dan Audit Logging — Menjamin kerahasiaan data dalam penyimpanan serta perjalanan sekaligus merekam seluruh aktivitas pembacaan untuk pemeriksaan forensik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data warehouse (Snowflake dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 14D: Menjamin kerahasiaan data dalam penyimpanan serta perjalanan sekaligus merekam seluruh aktivitas pembacaan untuk pemeriksaan forensik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data warehouse (Snowflake dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Enkripsi TLS saat transmisi, AES-256 di penyimpanan, opsi Customer-Managed Encryption Keys (CMEK/Tri-Secret Secure), dan pemantauan log akses.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TLS, AES-256, KMS/CMEK, access history / audit log.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Simpan log audit akses kueri di lokasi terpisah yang bersifat append-only dengan akses baca khusus tim keamanan/compliance untuk mencegah modifikasi jejak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Inspeksi keamanan triwulanan melacak setiap pengguna yang mengeksekusi kueri berisi lebih dari 10.000 baris kolom PII dalam satu minggu untuk memverifikasi keabsahan tugasnya. Latihan: susun daftar 4 alert anomali keamanan berbasis audit log.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas standar enkripsi dan pencatatan audit tingkat platform cloud data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Keterkaitan columnar dengan bahasan lain di buku ini". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi syarat wajib kepatuhan industri teregulasi Bab 17 dan Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencatat siapa yang mengubah skema tetapi lupa mengaktifkan pencatatan siapa yang membaca/mengekspor data sensitif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kepatuhan UU Pelindungan Data Pribadi (UU PDP) dan Tata Kelola Retensi</h3></summary>
+
+  <p><strong>Brief:</strong> Kepatuhan UU Pelindungan Data Pribadi (UU PDP) dan Tata Kelola Retensi — Menerjemahkan prinsip regulasi privasi data Indonesia ke dalam desain teknis penyimpanan dan penghapusan warehouse.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 14E: Menerjemahkan prinsip regulasi privasi data Indonesia ke dalam desain teknis penyimpanan dan penghapusan warehouse.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Minimalisasi data, pembatasan tujuan pemrosesan, kebijakan retensi otomatis, dan mekanisme penanganan hak penghapusan data (right to erasure).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>UU No. 27 Tahun 2022 (UU PDP), minimalisasi data, jadwal retensi, penghapusan PII.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan PII asli ke satu tabel terenkripsi terpusat agar jika ada permintaan penghapusan data yang sah, cukup menghapus/meng-crypto-shred satu catatan kunci tanpa harus menulis ulang jutaan baris fakta historis agregat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perusahaan telekomunikasi mengonfigurasi kedaluwarsa otomatis 24 bulan untuk log lokasi rinci pelanggan sambil tetap mempertahankan agregat trafik anonim jangka panjang. Latihan: rancang alur teknis penghapusan data subjek dengan arsitektur kunci terpisah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan pedoman arsitektur teknis data warehouse dan bukan nasihat hukum formal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pijakan kepatuhan bagi studi kasus perbankan (Bab 17) dan telco (Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin salinan mentah penuh tabel produksi berisi NIK ke laptop lokal atau skema QA terbuka tanpa penyamaran PII.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Keterkaitan columnar dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 15: Manajemen Biaya (FinOps) untuk Data Warehouse Cloud</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian columnar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar columnar; Bukti, data, dan contoh pendukung columnar; Batas keabsahan dan kegagalan model columnar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan columnar dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian columnar dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian columnar dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — columnar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan columnar dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan columnar dengan bahasan lain di buku ini yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan columnar dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, columnar meletakkan bekal bagi seluruh rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Mengendalikan anggaran komputasi dan penyimpanan awan melalui visibilitas biaya per tim, pagar pengaman kuota otomatis, dan optimasi kapasitas.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar columnar</h3></summary>
+  <summary><h3>A. Anatomi Biaya Warehouse Cloud: Compute, Storage, dan Network</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Anatomi Biaya Warehouse Cloud: Compute, Storage, dan Network — Memecah komponen tagihan bulanan ke dalam pendorong utama agar optimasi diarahkan pada pos terbesar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai columnar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 15A: Memecah komponen tagihan bulanan ke dalam pendorong utama agar optimasi diarahkan pada pos terbesar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar columnar pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Porsi komputasi (sering 70–85% dari total tagihan), biaya penyimpanan aktif versus historis/Time Travel/Fail-safe, serta biaya transfer lintas region.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: columnar dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada keterkaitan columnar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>FinOps, cost attribution, compute dominance, egress cost.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada columnar bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal columnar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan persamaan biaya per unit wawasan: $\text{Biaya/Kueri} = \frac{\text{Total\_Komputasi\_Tim}}{N_{\text{kueri\_tim}}}$. Lakukan tagging kueri (`QUERY_TAG` di Snowflake, `labels` di BigQuery) agar tiap rupiah terpetakan ke proyek atau divisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan columnar dengan bahasan lain di buku ini diambil kasus yang memuat columnar, lalu columnar dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data columnar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga columnar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Audit menunjukkan 62% total tagihan warehouse berasal dari satu job ETL rekonsiliasi yang dijalankan tiap 15 menit padahal datanya hanya berubah satu kali sehari. Latihan: petakan porsi biaya 4 kategori beban kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan columnar dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian columnar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup model penghematan biaya lintas platform data warehouse SQL tanpa mengunci harga dinamis sementara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian columnar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan columnar dengan bahasan lain di buku ini dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan keputusan arsitektur Bab 4–10 dengan disiplin anggaran operasional.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada columnar, kekeliruan khas pembaca adalah tertukar antara columnar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Fokus menghapus beberapa gigabita tabel lama demi menghemat penyimpanan receh sembari membiarkan kebocoran komputasi puluhan kali lebih besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung columnar</h3></summary>
+  <summary><h3>B. Resource Monitors, Quotas, dan Circuit Breaker Biaya</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan columnar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan columnar dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung columnar pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada keterkaitan columnar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan columnar dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar columnar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model columnar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Resource Monitors, Quotas, dan Circuit Breaker Biaya — Mencegah tagihan meledak akibat kesalahan skrip atau loop kueri menggunakan batas keras otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai columnar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 15B: Mencegah tagihan meledak akibat kesalahan skrip atau loop kueri menggunakan batas keras otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model columnar pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Snowflake Resource Monitor (notify, suspend, suspend immediate), BigQuery `maximum_bytes_billed` dan kuota per pengguna/proyek, serta alert anggaran cloud.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada keterkaitan columnar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Resource Monitor, `maximum_bytes_billed`, budget alert (50%/80%/100%), circuit breaker.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan tiga ambang eskalasi: 70% kirim notifikasi peringatan ke tim data, 90% kirim eskalasi ke manajer dan batasi kueri berat, 100% hentikan eksekusi non-kritis otomatis (kecuali beban produksi inti).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Analis baru tidak sengaja menulis kueri tanpa filter tanggal pada tabel 80 TB di BigQuery; parameter `maximum_bytes_billed` 500 GB langsung menggagalkan kueri sebelum menagih biaya besar. Latihan: susun kebijakan kuota untuk 3 jenis lingkungan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan columnar dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung columnar") dan subbab berikutnya ("Pertanyaan terbuka terkait columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada fitur pagar pengaman biaya resmi Snowflake dan BigQuery.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait columnar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil columnar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait columnar dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah columnar, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Unsur istilah yang menyusunnya (columnar) diurai lebih dulu, sebab kekeliruan pada keterkaitan columnar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks columnar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada columnar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan columnar dengan bahasan lain di buku ini yang memuat columnar: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada columnar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada columnar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada columnar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan columnar dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model columnar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan columnar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan columnar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan columnar secara tepat dalam rangkaian keterkaitan columnar dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok columnar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan columnar dalam keterkaitan columnar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti columnar sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — columnar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan columnar dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur columnar diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi columnar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus columnar dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada columnar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data columnar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang columnar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan columnar dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait columnar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait columnar" sebagai bekal masuk; tanpa bekal itu, columnar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan columnar dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Mekanisme di balik data mart)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil columnar sebagai bahan mentahnya.</p>
+  <p>Melengkapi tata kelola kueri ad-hoc dan BI serving Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada columnar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan columnar dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dbt mentransformasi dengan SQL di dalam gudang data, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya mengandalkan email peringatan tagihan harian yang terlambat dibaca saat akhir pekan ketika skrip salah sudah menghabiskan kuota bulanan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Optimasi Jadwal Refresh, Auto-Suspend, dan Right-Sizing</h3></summary>
+
+  <p><strong>Brief:</strong> Optimasi Jadwal Refresh, Auto-Suspend, dan Right-Sizing — Menyesuaikan frekuensi komputasi dengan kebutuhan bisnis nyata guna memangkas pemborosan kapasitas menganggur.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 15C: Menyesuaikan frekuensi komputasi dengan kebutuhan bisnis nyata guna memangkas pemborosan kapasitas menganggur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Evaluasi SLA segar data (apakah perlu tiap 5 menit atau cukup tiap jam/harian), pemisahan warehouse ETL batch dari BI interaktif, serta penyesuaian auto-suspend agresif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Right-sizing, refresh cadence, idle credit burn, workload separation.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Penghematan frekuensi: menurunkan jadwal refresh job 4 menit dari tiap 15 menit menjadi tiap 1 jam memangkas jumlah eksekusi sebesar 75% tanpa mengganggu laporan pagi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan mengelompokkan 12 pipeline laporan pagi ke dalam satu jendela eksekusi berurutan, virtual warehouse tidak perlu menyala-mati berulang kali sehingga overhead minimum 60 detik jauh berkurang. Latihan: audit jadwal 5 job untuk mencari peluang konsolidasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada optimasi jadwal dan ukuran komputasi data warehouse.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung dengan desain SLA ETL Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan pipeline setiap 5 menit hanya agar terlihat 'hampir real-time' padahal pengguna bisnis hanya membuka laporan satu kali setiap hari Senin.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Manajemen Biaya Penyimpanan Historis dan Arsip</h3></summary>
+
+  <p><strong>Brief:</strong> Strategi Manajemen Biaya Penyimpanan Historis dan Arsip — Menekan pertumbuhan biaya penyimpanan jangka panjang tanpa mengorbankan kepatuhan audit.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 15D: Menekan pertumbuhan biaya penyimpanan jangka panjang tanpa mengorbankan kepatuhan audit.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Transisi otomatis ke long-term storage (BigQuery 90 hari), pemakaian tabel Transient untuk staging (Snowflake), dan pembersihan tabel klon/sandbox usang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Long-term storage, table lifecycle expiration, orphan clone cleanup, zero-usage table.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat kueri inventaris mingguan untuk mengidentifikasi tabel di atas 100 GB yang tidak pernah dibaca selama 90 hari terakhir, lalu konfirmasi ke pemilik bisnis untuk diarsipkan atau diturunkan masa retensinya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Program pembersihan otomatis sandbox dan tabel staging sementara berumur >30 hari memangkas 38% ukuran penyimpanan total tanpa menghapus satu pun tabel produksi. Latihan: buat aturan retensi 4 tingkat (Temp, Staging, Mart, Arsip).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas pengelolaan siklus hidup penyimpanan SQL warehouse.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan Time Travel/Fail-safe Bab 6 dan dataset lifecycle Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tabel backup manual bernama `fact_trx_backup_final_v2_old` tersimpan permanen bertahun-tahun tanpa tanggal kedaluwarsa.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Showback, Chargeback, dan Dashboard Pemantauan FinOps</h3></summary>
+
+  <p><strong>Brief:</strong> Showback, Chargeback, dan Dashboard Pemantauan FinOps — Menumbuhkan budaya tanggung jawab biaya melalui transparansi penggunaan sumber daya per divisi.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 15E: Menumbuhkan budaya tanggung jawab biaya melalui transparansi penggunaan sumber daya per divisi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Laporan pemakaian komputasi mingguan berbasis query tag, membedakan showback (transparansi informasi) dari chargeback (pembebanan anggaran internal), serta KPI efisiensi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Showback, chargeback, cost per TB scanned, top-10 expensive queries.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lacak 4 metrik mingguan di dashboard FinOps: total konsumsi terhadap anggaran, biaya per divisi, daftar 10 kueri termahal, dan tren pertumbuhan penyimpanan bulanan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Begitu tiap kepala tim menerima ringkasan mingguan 5 kueri termahal miliknya, tim analitik secara sukarela memperbaiki join silang dan memangkas biaya komputasi divisi sebesar 29% dalam sebulan. Latihan: rancang tata letak dashboard FinOps satu halaman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada tata kelola biaya data warehouse internal organisasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi siklus pengelolaan platform sebelum membahas konsumsi BI di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan seluruh tagihan warehouse di satu pos anggaran IT terpusat sehingga tim bisnis tidak melihat dampak biaya dari kueri boros yang mereka minta.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Mekanisme di balik data mart)</h2></summary>
+<summary><h2>Bab 16: Integrasi Business Intelligence (BI), Reporting, dan Serving Layer</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar data mart); Mekanisme data mart) langkah demi langkah; Penerapan data mart) pada kasus nyata; Pertanyaan terbuka terkait data mart). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik data mart) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghubungkan data warehouse ke alat BI dan pelaporan manajemen dengan latensi rendah, angka yang akurat, serta tata kelola self-service yang aman.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar data mart)</h3></summary>
+  <summary><h3>A. Arsitektur Koneksi BI: Live Query vs Scheduled Extract</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur Koneksi BI: Live Query vs Scheduled Extract — Memilih mode koneksi yang tepat antara pembacaan langsung ke warehouse atau pemuatan ekstrak terkompresi di sisi alat BI.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Pada akhir subbab, pembaca sanggup membedakan data mart) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik data mart).</p>
+  <p>Hasil belajar 16A: Memilih mode koneksi yang tepat antara pembacaan langsung ke warehouse atau pemuatan ekstrak terkompresi di sisi alat BI.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik data mart)</li>
-    <li>Pokok hubungan dasar data mart) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Trade-off kesegaran data, biaya komputasi per klik filter, batasan ukuran memori server BI, dan keamanan baris (RLS).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data mart), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data mart)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik data mart) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Live connection, BI extract, cache TTL, concurrency trade-off.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data mart).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data mart), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan extract terjadwal untuk dashboard ringkasan eksekutif dengan data harian stabil yang dibuka ratusan orang; gunakan live query (dengan semantic/materialized view cepat) untuk eksplorasi detail berskala besar atau kebutuhan data segar per jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik data mart) yang memuat data mart): diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data mart) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data mart) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data mart), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan kinerja harian nasional 120 cabang disajikan dari extract pagi agar tidak menyalakan komputasi warehouse berulang kali setiap kali filter wilayah diganti. Latihan: pilih mode koneksi ideal untuk 4 skenario dashboard.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik data mart). Ruang subbab berikutnya ("Mekanisme data mart) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas integrasi alat BI SQL ke data warehouse tanpa mempromosikan vendor tunggal tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data mart) meletakkan bekal bagi seluruh rangkaian mekanisme di balik data mart). Ke depan, hasilnya diteruskan ke "Mekanisme data mart) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan kapabilitas result cache Snowflake (Bab 4) dan BI Engine BigQuery (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data mart) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghubungkan 100 dashboard operasional dengan mode live query langsung ke tabel fakta mentah tanpa pra-agregasi sehingga biaya dan antrean melonjak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme data mart) langkah demi langkah</h3></summary>
+  <summary><h3>B. Desain Data Mart Khusus Dashboard Berkinerja Tinggi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Desain Data Mart Khusus Dashboard Berkinerja Tinggi — Menyesuaikan bentuk tabel serving agar setiap grafik di halaman utama termuat dalam target SLA 1–3 detik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data mart) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 16B: Menyesuaikan bentuk tabel serving agar setiap grafik di halaman utama termuat dalam target SLA 1–3 detik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data mart) langkah demi langkah dalam mekanisme di balik data mart)</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Tabel pra-agregasi harian/mingguan, pembatasan jumlah kolom hanya yang dipakai visualisasi, penghindaran ekspresi regex berat saat runtime dashboard.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data mart), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data mart) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik data mart), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pre-aggregated mart, SLA load time (<3 s), pushed-down filter.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data mart).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data mart), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung rasio klik-ke-baris: jika dashboard hanya menampilkan grafik 12 bulan terakhir, batasi sumber tabel ke partisi 13–24 bulan alih-alih memindai histori 10 tahun penuh setiap filter dibuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik data mart) yang memuat data mart): diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data mart) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data mart) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data mart), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Membuat `mart_dashboard_direksi` berisi 15 metrik agregat harian memangkas ukuran baca per buka halaman dari 40 GB menjadi 12 MB dengan waktu muat stabil di bawah 1,5 detik. Latihan: optimalkan satu desain dashboard lambat yang berisi 8 grafik berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik data mart). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar data mart)") dan subbab berikutnya ("Penerapan data mart) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada desain sisi warehouse untuk performa BI.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar data mart)" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data mart) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan teknik materialized view (Bab 5 & 9) serta semantic layer (Bab 12).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data mart) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasukkan logika `CASE WHEN` 80 baris dan join 12 tabel langsung sebagai custom SQL di dalam alat BI sehingga tidak bisa dioptimalkan atau dipakai ulang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan data mart) pada kasus nyata</h3></summary>
+  <summary><h3>C. Tata Kelola Self-Service BI dan Pencegahan Spreadmart</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tata Kelola Self-Service BI dan Pencegahan Spreadmart — Memberdayakan analis bisnis melakukan eksplorasi mandiri tanpa mengorbankan konsistensi definisi atau keamanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Pada akhir subbab, pembaca sanggup membedakan data mart) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik data mart).</p>
+  <p>Hasil belajar 16C: Memberdayakan analis bisnis melakukan eksplorasi mandiri tanpa mengorbankan konsistensi definisi atau keamanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data mart) pada kasus nyata dalam mekanisme di balik data mart)</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Penggunaan dataset terkurasi (certified datasets), pelatihan literasi SQL/filter dasar, larangan unduh masal PII ke spreadsheet lokal (spreadmart).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data mart) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data mart) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik data mart), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Self-service BI, certified dataset, spreadmart, row export cap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data mart) diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data mart) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan tiga lapis akses: pengguna umum cukup memfilter dashboard tersertifikasi; analis terlatih memakai semantic layer terkurasi; hanya insinyur data yang mengakses lapisan Silver/Bronze.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data mart) dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data mart), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data mart) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data mart) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Setelah mensertifikasi 12 dataset utama lengkap dengan kamus metriknya, jumlah pertanyaan 'mengapa angka kita beda?' antar rapat mingguan turun drastis. Latihan: susun panduan singkat 5 aturan emas eksplorasi mandiri bagi analis bisnis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik data mart). Ruang subbab sebelumnya ("Mekanisme data mart) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada tata kelola konsumsi data warehouse oleh pengguna bisnis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data mart) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data mart) sebagai bahan mentahnya.</p>
+  <p>Melengkapi tata kelola RBAC dan masking PII Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada data mart) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik data mart). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuka seluruh skema warehouse mentah ke ratusan pengguna bisnis tanpa dataset tersertifikasi sehingga muncul puluhan versi laporan saling bertentangan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait data mart)</h3></summary>
+  <summary><h3>D. Pelaporan Terjadwal, Audit Versi Laporan, dan Distribusi Aman</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pelaporan Terjadwal, Audit Versi Laporan, dan Distribusi Aman — Mengirimkan laporan rutin eksekutif maupun regulasi secara tepat waktu dengan jejak verifikasi yang dapat dipertanggungjawabkan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data mart) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16D: Mengirimkan laporan rutin eksekutif maupun regulasi secara tepat waktu dengan jejak verifikasi yang dapat dipertanggungjawabkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data mart) dalam mekanisme di balik data mart)</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ketergantungan pengiriman laporan pada selesainya uji kualitas data (event-driven trigger), penanda waktu data (`as_of_timestamp`), dan kontrol distribusi PDF/link aman.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data mart) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data mart)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik data mart) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Event-driven reporting, `as_of_timestamp`, sign-off checkpoint, access-controlled link.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data mart) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data mart) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jangan jadwalkan pengiriman email laporan berdasarkan jam buta (mis. pukul 07.00 tepat); kaitkan pemicu kirim dengan sinyal `PASS` dari job rekonsiliasi dan uji kualitas data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik data mart) diambil kasus yang memuat data mart), lalu data mart) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data mart) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data mart) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Ketika pemuatan data pagi tertunda 30 menit akibat gangguan sumber, mekanisme event-driven menahan email laporan hingga data terverifikasi lengkap sehingga direksi tidak menerima grafik kosong. Latihan: susun alur validasi pra-kirim laporan bulanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik data mart) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan data mart) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup otomasi distribusi pelaporan dari data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data mart) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik data mart) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berkaitan langsung dengan pemantauan kualitas data Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengirimkan PDF laporan berisikan angka parsial setiap pukul 06.00 pagi ketika proses penutupan batch masih berjalan di latar belakang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang data mart)</h3></summary>
+  <summary><h3>E. Pengukuran Adopsi, Pengamatan Kueri BI, dan Pensiun Dashboard</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data mart) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data mart) dalam mekanisme di balik data mart)</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data mart), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data mart)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik data mart) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data mart).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data mart), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik data mart) yang memuat data mart): diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data mart) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data mart) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data mart), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data mart). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data mart)") dan subbab berikutnya ("Sintesis sementara mengenai data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data mart)" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data mart)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai data mart)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengukuran Adopsi, Pengamatan Kueri BI, dan Pensiun Dashboard — Menjaga lingkungan pelaporan tetap ramping dengan melacak dashboard mana yang benar-benar dipakai dan mengarsipkan sisanya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data mart) secara tepat dalam rangkaian mekanisme di balik data mart). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data mart) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 16E: Menjaga lingkungan pelaporan tetap ramping dengan melacak dashboard mana yang benar-benar dipakai dan mengarsipkan sisanya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data mart) dalam mekanisme di balik data mart)</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Log kunjungan dashboard, rasio kueri lambat (>10 detik), survei kebutuhan pengguna berkala, dan siklus pensiun dashboard usang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data mart) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data mart) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik data mart). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dashboard adoption, P95 query latency, deprecation cycle.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data mart) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data mart) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lakukan audit per kuartal: setiap dashboard tanpa kunjungan pengguna aktif selama 90 hari dimasukkan ke daftar arsip 30 hari sebelum dihentikan jadwal refresh-nya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data mart) dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data mart), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data mart) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data mart) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penghentian refresh otomatis terhadap 65 dashboard kampanye lama yang sudah tidak dibuka selama 6 bulan menghemat 18% konsumsi komputasi warehouse BI. Latihan: susun daftar 4 metrik kesehatan portofolio BI.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data mart). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang data mart)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pengelolaan siklus hidup produk pelaporan berbasis data warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang data mart)" sebagai bekal masuk; tanpa bekal itu, data mart) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik data mart) untuk dipakai pada bab berikutnya, "Teknik analisis terkait star schema, snowflake schema". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data mart) sebagai bahan mentahnya.</p>
+  <p>Mengakhiri bab teknis umum sebelum masuk ke dua studi kasus industri Indonesia (Bab 17 dan Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mempertahankan ratusan dashboard lama aktif selamanya sehingga tim data habis waktu memperbaiki kerusakan yang tidak lagi dibaca siapa pun.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/warehouses">Snowflake: Warehouses</a>; <a href="https://cloud.google.com/blog/products/data-analytics/new-blog-series-bigquery-explained-overview">BigQuery Explained</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Teknik analisis terkait star schema, snowflake schema</h2></summary>
+<summary><h2>Bab 17: Studi Kasus Industri Indonesia: Perbankan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian star schema, snowflake schema dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar star schema, snowflake schema; Mekanisme star schema, snowflake schema langkah demi langkah; Bukti, data, dan contoh pendukung star schema, snowflake schema. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait star schema, snowflake schema sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian star schema, snowflake schema dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai star schema — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian star schema dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — star schema; snowflake schema — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait star schema, snowflake schema, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, star schema, snowflake schema meletakkan bekal bagi seluruh rangkaian teknik analisis terkait star schema, snowflake schema. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menerapkan seluruh prinsip data warehouse awan pada tantangan nyata perbankan Indonesia: rekonsiliasi core banking, KYC/AML, skor kredit, pelaporan OJK/BI, dan kepatuhan UU PDP.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar star schema, snowflake schema</h3></summary>
+  <summary><h3>A. Arsitektur Rekonsiliasi Core Banking dan Buku Besar (GL)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur Rekonsiliasi Core Banking dan Buku Besar (GL) — Membangun pusat kebenaran finansial yang menyatukan mutasi rekening dari kanal ATM, mobile banking, QRIS, dan core banking.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok star schema tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 17A: Membangun pusat kebenaran finansial yang menyatukan mutasi rekening dari kanal ATM, mobile banking, QRIS, dan core banking.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok hubungan dasar star schema pada subbab ini</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Struktur transaksi dua sisi (debet-kredit), pencocokan referensi lintas kanal (switch vs core), penanganan transaksi menggantung (in-flight settlement), dan jendela cutoff H+0/H+1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Core banking, General Ledger (GL), three-way reconciliation, cutoff time WIB.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan keseimbangan wajib pada setiap tanggal posting: $\sum \text{Debet}_{d} - \sum \text{Kredit}_{d} = 0$. Pisahkan kolom `tgl_transaksi` (kejadian nasabah) dari `tgl_posting` (pencatatan buku besar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah bank nasional memproses puluhan juta transaksi QRIS dan transfer harian; pipeline rekonsiliasi otomatis mengidentifikasi 140 transaksi selisih dalam 12 menit dibandingkan proses manual sebelumnya yang memakan waktu setengah hari. Latihan: rancang star schema rekonsiliasi multi-kanal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab sebelumnya ("Pengertian star schema, snowflake schema dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme star schema, snowflake schema langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus konseptual arsitektur data warehouse perbankan Indonesia; tidak menampilkan data nasabah nyata maupun detail internal lembaga tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian star schema, snowflake schema dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme star schema, snowflake schema langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan pola grain Bab 2, idempotensi Bab 11, dan uji rekonsiliasi Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dbt mentransformasi dengan SQL di dalam gudang data); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur tanggal transaksi waktu lokal perangkat dengan tanggal posting server tanpa konversi zona waktu standar sehingga posisi saldo harian tidak pernah cocok.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme star schema, snowflake schema langkah demi langkah</h3></summary>
+  <summary><h3>B. Data Mart KYC, Anti-Money Laundering (AML), dan Pemantauan Fraud</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Data Mart KYC, Anti-Money Laundering (AML), dan Pemantauan Fraud — Menyediakan konteks historis nasabah dan agregasi perilaku transaksi untuk mendeteksi anomali pencucian uang atau penipuan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai star schema — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 17B: Menyediakan konteks historis nasabah dan agregasi perilaku transaksi untuk mendeteksi anomali pencucian uang atau penipuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme star schema dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok snowflake schema langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Riwayat profil KYC dengan SCD Tipe 2, agregasi velocity transaksi (harian, 7 hari, 30 hari), pencocokan daftar sanksi/PEP, dan auditabilitas alasan flag.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>KYC (Know Your Customer), AML (Anti-Money Laundering), velocity feature, SCD Tipe 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan sliding window SQL (`RANGE BETWEEN INTERVAL 7 DAY PRECEDING AND CURRENT ROW`) di atas tabel fakta terpartisi tanggal untuk menghitung lonjakan frekuensi dan total nominal per rekening.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Aturan pemantauan AML menandai rekening yang menerima puluhan transfer masuk kecil lalu segera meneruskannya keluar ke satu akun tujuan baru di luar profil penghasilan KYC. Latihan: tulis kueri window function deteksi pola structuring sederhana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar star schema, snowflake schema") dan subbab berikutnya ("Bukti, data, dan contoh pendukung star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada analitik batch/micro-batch di data warehouse SQL; mesin scoring real-time sub-10 ms berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan langsung konsep SCD Tipe 2 Bab 2 dan tata kelola akses ketat Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dbt mentransformasi dengan SQL di dalam gudang data); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan SCD Tipe 1 pada profil pekerjaan/risiko KYC sehingga auditor tidak dapat melihat status risiko nasabah pada tanggal terjadinya transaksi mencurigakan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung star schema, snowflake schema</h3></summary>
+  <summary><h3>C. Pipeline Fitur Skor Kredit dan Pemantauan Portofolio KPR/Kredit</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung star schema pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: star schema, snowflake schema dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada star schema, snowflake schema bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal star schema, snowflake schema dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait star schema, snowflake schema diambil kasus yang memuat star schema, lalu star schema, snowflake schema dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data star schema dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga star schema, snowflake schema harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab sebelumnya ("Mekanisme star schema, snowflake schema langkah demi langkah") dan subbab berikutnya ("Penerapan star schema, snowflake schema pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme star schema, snowflake schema langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan star schema, snowflake schema pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait star schema, snowflake schema dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan star schema, snowflake schema pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pipeline Fitur Skor Kredit dan Pemantauan Portofolio KPR/Kredit — Menyusun tabel fitur historis yang konsisten antara tahap pelatihan model risiko dan pelaporan kualitas portofolio kredit.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Pada akhir subbab, pembaca sanggup membedakan star schema dari snowflake schema dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait star schema, snowflake schema.</p>
+  <p>Hasil belajar 17C: Menyusun tabel fitur historis yang konsisten antara tahap pelatihan model risiko dan pelaporan kualitas portofolio kredit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan star schema dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Accumulating snapshot siklus hidup pinjaman, periodic snapshot akhir bulan kolektibilitas (Lancar hingga Macet), serta pencegahan data leakage masa depan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti star schema, snowflake schema sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>DPD (Days Past Due), Kolektibilitas 1–5, NPL ratio, point-in-time join, data leakage.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur star schema, snowflake schema diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi star schema, snowflake schema pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan seluruh fitur pelatihan pada tanggal observasi $t$ hanya mengambil data dengan `tgl_tersedia <= t` (point-in-time correctness) agar kinerja model di produksi tidak jatuh drastis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus star schema dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada star schema, snowflake schema, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data star schema yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang star schema, snowflake schema dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim risiko menggabungkan histori DPD 24 bulan dengan tren arus kas saldo rata-rata untuk membangun skor kredit segmen UMKM yang stabil dan terdokumentasi. Latihan: rancang DDL `fact_snapshot_kredit_bulanan` beserta metrik NPL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung star schema, snowflake schema") dan subbab berikutnya ("Batas keabsahan dan kegagalan model star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penyediaan fitur dan pelaporan kredit di data warehouse SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil star schema, snowflake schema sebagai bahan mentahnya.</p>
+  <p>Menggunakan accumulating dan periodic snapshot dari Bab 2 serta semantic layer rasio NPL dari Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada star schema, snowflake schema rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait star schema, snowflake schema. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dbt mentransformasi dengan SQL di dalam gudang data, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung fitur pelatihan memakai nilai status pembayaran akhir saat ini sehingga informasi masa depan bocor ke dalam model.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model star schema, snowflake schema</h3></summary>
+  <summary><h3>D. Otomasi Pelaporan Regulator (OJK / Bank Indonesia)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok star schema tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok kegagalan model star schema pada subbab ini</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: star schema, snowflake schema dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada star schema, snowflake schema bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal star schema, snowflake schema dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait star schema, snowflake schema diambil kasus yang memuat star schema, lalu star schema, snowflake schema dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data star schema dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga star schema, snowflake schema harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait star schema, snowflake schema. Ruang subbab sebelumnya ("Penerapan star schema, snowflake schema pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan star schema, snowflake schema pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait star schema, snowflake schema dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Salah tafsir yang lazim mengenai star schema, snowflake schema</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Otomasi Pelaporan Regulator (OJK / Bank Indonesia) — Membangun jalur terverifikasi yang dapat diaudit dari tabel fakta inti hingga berkas pelaporan berkala regulator.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian teknik analisis terkait star schema, snowflake schema. Pada akhir subbab, pembaca sanggup membedakan star schema dari snowflake schema dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait star schema, snowflake schema.</p>
+  <p>Hasil belajar 17D: Membangun jalur terverifikasi yang dapat diaudit dari tabel fakta inti hingga berkas pelaporan berkala regulator.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai star schema dalam teknik analisis terkait star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Konsistensi definisi kategori sektor ekonomi, pembekuan snapshot posisi akhir bulan (month-end freeze), kontrol maker-checker, dan lineage penuh tiap baris laporan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — star schema; snowflake schema — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait star schema, snowflake schema, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Month-end snapshot freeze, maker-checker approval, regulator lineage, control total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap kali laporan periode bulan $m$ disahkan, bekukan snapshot tabel sumber memakai zero-copy clone atau partisi terkunci read-only agar nilai historis pelaporan dapat direproduksi persis kapan saja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bank mengubah alur pelaporan manual berbasis puluhan lembar kerja spreadsheet menjadi mart regulator terstandar dengan validasi silang otomatis sebelum disetujui pejabat kepatuhan. Latihan: petakan alur kontrol 4 tahap sebelum rilis laporan bulanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait star schema, snowflake schema dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uraian konseptual arsitektur pelaporan data warehouse; kewajiban detail peraturan mengacu pada dokumen resmi OJK/BI terkini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait star schema, snowflake schema untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada star schema, snowflake schema". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem dbt mentransformasi dengan SQL di dalam gudang data dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan prinsip Time Travel/clone Bab 6, lineage Bab 13, dan auditability Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengirimkan laporan regulator dari kueri dinamis langsung ke tabel mutable tanpa membekukan snapshot posisi penutupan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Isolasi Data Sensitif, Residensi Cloud, dan Kepatuhan UU PDP di Bank</h3></summary>
+
+  <p><strong>Brief:</strong> Isolasi Data Sensitif, Residensi Cloud, dan Kepatuhan UU PDP di Bank — Mengamankan seluruh siklus hidup data nasabah dalam ekosistem warehouse awan sesuai standar keamanan dan privasi nasional.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 17E: Mengamankan seluruh siklus hidup data nasabah dalam ekosistem warehouse awan sesuai standar keamanan dan privasi nasional.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemilihan region data lokal (mis. Jakarta), enkripsi CMEK, pemisahan akses ketat antara tim analitik umum dan pemegang kunci PII, serta pencatatan audit penuh.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data residency, CMEK/KMS, dynamic masking, UU PDP, segregation of duties.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan aturan nol-salinan mentah: tidak ada PII terbuka di lingkungan dev/QA/sandbox; seluruh pengujian menggunakan tokenisasi atau data sintetis yang menjaga distribusi statistik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit keamanan internal memastikan hanya 3 peran resmi anti-fraud yang dapat membuka atribut NIK/nomor kontak lengkap, itu pun tercatat dalam access history yang dimonitor harian. Latihan: susun matriks kontrol keamanan 5 lapis untuk warehouse perbankan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada rancangan teknis pengamanan data warehouse dan bukan opini hukum kepatuhan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh materi keamanan Bab 14 ke dalam kasus perbankan nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan dump tabel produksi berisi data nasabah utuh di dataset pengujian sementara tanpa kebijakan kedaluwarsa atau masking.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">Kimball Group</a>; <a href="https://docs.snowflake.com/en/user-guide/data-availability">Snowflake: Data Availability</a>; <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Besaran dan hubungan kunci pada star schema, snowflake schema</h2></summary>
+<summary><h2>Bab 18: Studi Kasus Industri Indonesia: Telekomunikasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme star schema, snowflake schema langkah demi langkah; Penerapan star schema, snowflake schema pada kasus nyata; Batas keabsahan dan kegagalan model star schema, snowflake schema; Salah tafsir yang lazim mengenai star schema, snowflake schema. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada star schema, snowflake schema sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerapkan arsitektur data warehouse modern untuk volume petabita industri telekomunikasi Indonesia: ingesti CDR, prediksi churn, KPI jaringan QoS, ARPU, dan migrasi hybrid.</p>
 
   <details>
-  <summary><h3>A. Mekanisme star schema, snowflake schema langkah demi langkah</h3></summary>
+  <summary><h3>A. Ingesti dan Pemodelan Call Detail Records (CDR) Skala Petabita</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ingesti dan Pemodelan Call Detail Records (CDR) Skala Petabita — Menangani miliaran catatan panggilan, SMS, dan sesi data harian tanpa meledakkan anggaran penyimpanan atau waktu kueri.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18A: Menangani miliaran catatan panggilan, SMS, dan sesi data harian tanpa meledakkan anggaran penyimpanan atau waktu kueri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme star schema dalam besaran dan hubungan kunci pada star schema, snowflake schema</li>
-    <li>Pokok snowflake schema langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pemilihan format kolumnar terkompresi, partisi harian/bulanan berdasarkan waktu kejadian, clustering berdasarkan ID menara dan layanan, serta pemisahan data panas dan dingin.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: star schema, snowflake schema dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>CDR (Call Detail Record), XDR data session, hot-warm-cold tiering, compression ratio.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada star schema, snowflake schema bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal star schema, snowflake schema dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Dengan volume 2–5 miliar baris CDR per hari, pemangkasan 1 kolom teks berlebih menghemat ratusan gigabita mentah per hari. Terapkan long-term storage otomatis dan agregasi rollup setelah 90 hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada star schema, snowflake schema diambil kasus yang memuat star schema, lalu star schema, snowflake schema dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data star schema dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga star schema, snowflake schema harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Operator seluler nasional memodelkan `fact_cdr_harian` terpartisi `tgl_kejadian` dan ter-cluster `(kode_provinsi, kode_layanan)` sehingga analitik regional tetap selesai di bawah 10 detik. Latihan: estimasi volume tahunan dan pilih kombinasi partisi-klaster.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Ruang subbab berikutnya ("Penerapan star schema, snowflake schema pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penyimpanan dan pemodelan batch/micro-batch CDR di data warehouse SQL; bukan antrean broker streaming atau basis data NoSQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, star schema, snowflake schema meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Ke depan, hasilnya diteruskan ke "Penerapan star schema, snowflake schema pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada star schema, snowflake schema dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaplikasikan encoding kolumnar Bab 3 dan partitioning/clustering Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada star schema, snowflake schema, kekeliruan khas pembaca adalah tertukar antara star schema dan snowflake schema, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyimpan seluruh atribut mentah JSON panjang tanpa ekstraksi kolom kunci ke dalam struktur kolumnar sehingga pemindaian agregasi menjadi sangat mahal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan star schema, snowflake schema pada kasus nyata</h3></summary>
+  <summary><h3>B. Data Mart Prediksi Churn dan Retensi Pelanggan Prabayar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Data Mart Prediksi Churn dan Retensi Pelanggan Prabayar — Menyatukan pola isi ulang, pemakaian kuota, keluhan call center, dan masa aktif nomor untuk mengidentifikasi risiko churn lebih awal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18B: Menyatukan pola isi ulang, pemakaian kuota, keluhan call center, dan masa aktif nomor untuk mengidentifikasi risiko churn lebih awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan star schema dalam besaran dan hubungan kunci pada star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Definisi operasional churn (mis. tidak ada aktivitas berbayar 30/60/90 hari), pembuatan fitur mingguan ber-snapshot, dan penyaluran segmen ke sistem kampanye retensi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Churn definition, RFM features (Recency, Frequency, Monetary), Reverse ETL activation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung fitur perilaku per pelanggan dalam jendela bergulir 7, 14, dan 30 hari dibanding rata-rata sebelumnya; penurunan drastis pemakaian kuota diiringi berakhirnya masa aktif menjadi sinyal kuat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tabel `mart_churn_mingguan` memasok daftar prioritas pelanggan bernilai tinggi ke aplikasi CRM retensi setiap Senin pagi sehingga tim kampanye dapat menawarkan paket yang relevan. Latihan: rancang daftar 8 fitur utama prediksi churn prabayar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Ruang subbab sebelumnya ("Mekanisme star schema, snowflake schema langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus konseptual analitik data warehouse telco dengan data abstrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme star schema, snowflake schema langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan periodic snapshot Bab 2, semantic layer Bab 12, dan Reverse ETL Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan definisi churn pelanggan prabayar dan pascabayar padahal pola penagihan dan siklus masa tenggang keduanya sangat berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model star schema, snowflake schema</h3></summary>
+  <summary><h3>C. Analitik Kualitas Layanan Jaringan (QoS) dan Pemetaan Menara BTS</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Pada akhir subbab, pembaca sanggup membedakan star schema dari snowflake schema dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada star schema, snowflake schema.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada star schema, snowflake schema</li>
-    <li>Pokok kegagalan model star schema pada subbab ini</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — star schema; snowflake schema — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada star schema, snowflake schema, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada star schema, snowflake schema dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan star schema, snowflake schema pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan star schema, snowflake schema pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai star schema, snowflake schema</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Analitik Kualitas Layanan Jaringan (QoS) dan Pemetaan Menara BTS — Memproses metrik kinerja ribuan menara BTS lintas kepulauan untuk mempercepat deteksi penurunan kualitas layanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok star schema tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 18C: Memproses metrik kinerja ribuan menara BTS lintas kepulauan untuk mempercepat deteksi penurunan kualitas layanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai star schema dalam besaran dan hubungan kunci pada star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Penggabungan log teknis cell-site dengan dimensi geografis hierarkis, perhitungan persentil latensi dan drop-call rate menggunakan fungsi aproksimasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah star schema, snowflake schema, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>QoS (Quality of Service), drop-call rate, latency P95, `APPROX_QUANTILES`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks star schema, snowflake schema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada star schema, snowflake schema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan fungsi `APPROX_QUANTILES(latency_ms, 100)[OFFSET(95)]` pada agregasi per jam per menara untuk memangkas biaya memori dibandingkan pengurutan eksak lintas ratusan juta sesi data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada star schema, snowflake schema yang memuat star schema: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada star schema, snowflake schema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada star schema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada star schema, snowflake schema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peta panas gangguan jaringan mendeteksi peningkatan lonjakan latensi di satu klaster kecamatan dalam 15 menit setelah gangguan daya listrik lokal terjadi. Latihan: susun skema agregasi rollup menara per jam dan per hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada star schema, snowflake schema. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model star schema, snowflake schema") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pengolahan analitik KPI jaringan pada data warehouse SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan star schema, snowflake schema", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan fungsi aproksimasi Bab 9 dan desain serving cepat Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada star schema, snowflake schema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dbt mentransformasi dengan SQL di dalam gudang data); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menampilkan rata-rata latensi saja tanpa persentil P95/P99 sehingga gangguan parah yang dialami 5% pengguna padat tertutup oleh angka rata-rata normal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan star schema, snowflake schema</h3></summary>
+  <summary><h3>D. Perhitungan ARPU, Rekonsiliasi Billing, dan Deteksi Kebocoran Pendapatan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Perhitungan ARPU, Rekonsiliasi Billing, dan Deteksi Kebocoran Pendapatan — Memastikan seluruh pemakaian jaringan tercatat, ditagihkan, dan diakui sebagai pendapatan secara akurat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan star schema, snowflake schema secara tepat dalam rangkaian besaran dan hubungan kunci pada star schema, snowflake schema. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil star schema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18D: Memastikan seluruh pemakaian jaringan tercatat, ditagihkan, dan diakui sebagai pendapatan secara akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan star schema dalam besaran dan hubungan kunci pada star schema, snowflake schema</li>
-    <li>Pokok snowflake schema pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pencocokan silang antara catatan pemakaian jaringan (mediation/CDR) dan sistem penagihan (billing), perhitungan ARPU/AMPU yang konsisten, serta pelacakan anomali rating.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: star schema, snowflake schema dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — star schema; snowflake schema — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada star schema, snowflake schema. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ARPU (Average Revenue Per User), Revenue Assurance, mediation-to-billing reconciliation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada star schema, snowflake schema bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal star schema, snowflake schema dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rumus baku: $\text{ARPU}_m = \frac{\sum \text{Pendapatan\_Bersih}_m}{\text{Pelanggan\_Aktif\_Rata2}_m}$. Pastikan pembilang dan penyebut disatukan di semantic layer agar angka konsisten antar laporan direksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada star schema, snowflake schema diambil kasus yang memuat star schema, lalu star schema, snowflake schema dikerjakan mengikuti pakem dbt mentransformasi dengan SQL di dalam gudang data sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data star schema dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga star schema, snowflake schema harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rekonsiliasi harian menemukan selisih rating pada satu kode paket promo baru yang belum terpetakan di sistem penagihan sehingga potensi kebocoran pendapatan berhasil dihentikan pada hari yang sama. Latihan: rancang uji rekonsiliasi CDR terhadap tagihan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada star schema, snowflake schema dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai star schema, snowflake schema") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada arsitektur analitik revenue assurance di warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai star schema, snowflake schema" sebagai bekal masuk; tanpa bekal itu, star schema, snowflake schema kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada star schema, snowflake schema untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi (BI, reporting)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada star schema, snowflake schema dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan tata kelola metrik rasio Bab 12 dan rekonsiliasi otomatis Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada star schema, snowflake schema, kekeliruan khas pembaca adalah tertukar antara star schema dan snowflake schema, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung ARPU dengan membagi total pendapatan kotor terhadap jumlah seluruh nomor SIM yang pernah aktif tanpa mengecualikan kartu hangus.</p>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Teknik analisis terkait aplikasi (BI, reporting)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi (BI, reporting); Salah tafsir yang lazim mengenai aplikasi (BI, reporting); Pertanyaan terbuka terkait aplikasi (BI, reporting); Teknik pengukuran yang terkait dengan aplikasi (BI, reporting). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi (BI, reporting) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian teknik analisis terkait aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait aplikasi (BI, reporting)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (BI pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (BI, reporting), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (BI; reporting)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (BI, reporting) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (BI, reporting).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (BI, reporting), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi (BI, reporting) yang memuat aplikasi (BI: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada aplikasi (BI, reporting) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (BI diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (BI, reporting), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi (BI, reporting). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (BI, reporting) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi (BI, reporting). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi (BI, reporting)</h3></summary>
+  <summary><h3>E. Strategi Migrasi On-Premises ke Arsitektur Cloud Hybrid</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Migrasi On-Premises ke Arsitektur Cloud Hybrid — Menjalankan perpindahan bertahap dari gudang data lokal berkapasitas besar menuju awan tanpa mengganggu operasional bisnis harian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian teknik analisis terkait aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 18E: Menjalankan perpindahan bertahap dari gudang data lokal berkapasitas besar menuju awan tanpa mengganggu operasional bisnis harian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (BI dalam teknik analisis terkait aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pola dual-run paralel, pengujian kesetaraan hasil (parity validation), pemindahan bertahap per data mart, manajemen bandwidth transfer awal, dan penutupan terukur sistem lama.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (BI, reporting) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (aplikasi (BI; reporting)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (BI, reporting) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Strangler fig migration, dual-run parity, shadow traffic, decommissioning checklist.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (BI, reporting) bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (BI, reporting) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kriteria perpindahan satu mart ke produksi awan: selisih nilai KPI utama terhadap sistem lama wajib 0% selama minimal 14 hari kerja berturut-turut, SLA waktu selesai terpenuhi, dan biaya komputasi harian berada dalam anggaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (BI, reporting) diambil kasus yang memuat aplikasi (BI, lalu aplikasi (BI, reporting) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (BI dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (BI, reporting) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Operator migrasikan 12 data mart utama secara bertahap selama 9 bulan dimulai dari laporan manajemen risiko yang paling sedikit ketergantungannya, lalu diakhiri dengan arsip CDR historis. Latihan: susun peta jalan migrasi 4 fase beserta kriteria lulus tiap fase.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (BI, reporting). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (BI, reporting)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada migrasi data warehouse SQL ke platform awan; migrasi aplikasi OLTP atau NoSQL di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (BI, reporting) dengan pakem dbt mentransformasi dengan SQL di dalam gudang data; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup keseluruhan buku dengan memadukan evaluasi platform Bab 1, keamanan Bab 14, dan disiplin FinOps Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (BI, reporting), kekeliruan khas pembaca adalah tertukar antara aplikasi (BI dan reporting), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan big-bang cutover satu malam sekaligus mematikan sistem lokal lama tanpa masa uji paralel sehingga tidak ada jalur kembali saat terjadi selisih angka.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian teknik analisis terkait aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (BI dalam teknik analisis terkait aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (BI, reporting) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (BI; reporting) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi (BI, reporting), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (BI, reporting) diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (BI, reporting) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (BI dari awal sampai akhir: rumusan soal, penerapan pakem dbt mentransformasi dengan SQL di dalam gudang data pada aplikasi (BI, reporting), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (BI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (BI, reporting) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi (BI, reporting) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (BI, reporting)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (BI, reporting) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian teknik analisis terkait aplikasi (BI, reporting). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (BI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (BI dalam teknik analisis terkait aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (BI, reporting), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — aplikasi (BI; reporting) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (BI, reporting). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (BI, reporting).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (BI, reporting), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi (BI, reporting) yang memuat aplikasi (BI: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada aplikasi (BI, reporting) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (BI diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (BI, reporting), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi (BI, reporting) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (BI, reporting)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (BI, reporting)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (BI, reporting) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (BI, reporting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (BI, reporting) secara tepat dalam rangkaian teknik analisis terkait aplikasi (BI, reporting). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (BI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (BI dalam teknik analisis terkait aplikasi (BI, reporting)</li>
-    <li>Pokok reporting) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (BI, reporting) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — aplikasi (BI; reporting) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (BI, reporting). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (BI, reporting) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (BI, reporting) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (BI, reporting) diambil kasus yang memuat aplikasi (BI, lalu aplikasi (BI, reporting) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (BI dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (BI, reporting) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi (BI, reporting) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (BI, reporting)" sebagai bekal masuk; tanpa bekal itu, aplikasi (BI, reporting) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi (BI, reporting) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (BI, reporting) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini; Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah; Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift; Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data warehouse (Snowflake tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data warehouse (Snowflake, BigQuery, Redshift, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data warehouse (Snowflake, BigQuery, Redshift.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift yang memuat data warehouse (Snowflake: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data warehouse (Snowflake, BigQuery, Redshift baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data warehouse (Snowflake diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data warehouse (Snowflake, BigQuery, Redshift, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data warehouse (Snowflake, BigQuery, Redshift meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ke depan, hasilnya diteruskan ke "Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data warehouse (Snowflake, BigQuery, Redshift dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data warehouse (Snowflake, BigQuery, Redshift langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada data warehouse (Snowflake, BigQuery, Redshift, kekeliruan khas pembaca adalah tertukar antara data warehouse (Snowflake dan bigQuery, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Pada akhir subbab, pembaca sanggup membedakan data warehouse (Snowflake dari bigQuery dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data warehouse (Snowflake, BigQuery, Redshift sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data warehouse (Snowflake; bigQuery; redshift) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data warehouse (Snowflake, BigQuery, Redshift diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data warehouse (Snowflake, BigQuery, Redshift pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data warehouse (Snowflake dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data warehouse (Snowflake, BigQuery, Redshift, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data warehouse (Snowflake yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data warehouse (Snowflake, BigQuery, Redshift dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift") dan subbab berikutnya ("Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data warehouse (Snowflake, BigQuery, Redshift sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai data warehouse (Snowflake, BigQuery, Redshift</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data warehouse (Snowflake, BigQuery, Redshift secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data warehouse (Snowflake — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data warehouse (Snowflake dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift</li>
-    <li>Pokok bigQuery pada subbab ini</li>
-    <li>Pokok redshift pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: data warehouse (Snowflake, BigQuery, Redshift dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data warehouse (Snowflake; bigQuery; redshift — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada data warehouse (Snowflake, BigQuery, Redshift bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal data warehouse (Snowflake, BigQuery, Redshift dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift diambil kasus yang memuat data warehouse (Snowflake, lalu data warehouse (Snowflake, BigQuery, Redshift dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data data warehouse (Snowflake dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga data warehouse (Snowflake, BigQuery, Redshift harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam data warehouse (Snowflake, BigQuery, Redshift") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam data warehouse (Snowflake, BigQuery, Redshift" sebagai bekal masuk; tanpa bekal itu, data warehouse (Snowflake, BigQuery, Redshift kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang data warehouse (Snowflake, BigQuery, Redshift dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Warehouse: Snowflake dan BigQuery" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Rekayasa Data dan Pipeline. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: data Warehouse: Snowflake dan BigQuery dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p><strong>Sumber:</strong> <a href="https://docs.cloud.google.com/bigquery/docs/partitioned-tables">BigQuery: Partitioned Tables</a>; <a href="https://docs.cloud.google.com/bigquery/docs/clustered-tables">BigQuery: Clustered Tables</a>; <a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">Snowflake: Micro-partitions</a>; <a href="https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html">Redshift: Distribution Styles</a>.</p>
 
   </details>
 
