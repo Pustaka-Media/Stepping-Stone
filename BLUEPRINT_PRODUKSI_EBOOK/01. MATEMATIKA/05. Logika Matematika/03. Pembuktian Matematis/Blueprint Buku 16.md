@@ -137,9 +137,9 @@
 <p>Andaikan bilangan itu rasional dan pilih $\frac{p}{q}$ dalam bentuk sederhana. Kuadratkan persamaan, gunakan keterbagian untuk menyimpulkan faktor prima membagi $p$ dan $q$, lalu nyatakan pertentangannya.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan $\sqrt2$ irasional. Andaikan $\sqrt2=p/q$ dengan $\gcd(p,q)=1$ dan $q\ne0$. Maka $p^2=2q^2$, sehingga $p^2$ genap dan karenanya $p$ genap. Tulis $p=2r$. Substitusi memberi $q^2=2r^2$, sehingga $q$ juga genap. Jadi 2 membagi $p$ dan $q$, bertentangan dengan $\gcd(p,q)=1$.</li>
-<li><strong>Latihan 1:</strong> Buktikan $\sqrt3$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt3=p/q$ dalam bentuk sederhana. Maka $p^2=3q^2$, sehingga 3 membagi $p^2$ dan karena 3 prima, 3 membagi $p$. Tulis $p=3r$; substitusi menghasilkan $q^2=3r^2$, sehingga 3 membagi $q$. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
-<li><strong>Latihan 2:</strong> Buktikan $\sqrt5$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt5=p/q$ dengan $\gcd(p,q)=1$. Persamaan $p^2=5q^2$ menunjukkan 5 membagi $p^2$, maka 5 membagi $p$. Dengan $p=5r$, diperoleh $q^2=5r^2$, sehingga 5 membagi $q$. Pertentangan dengan bentuk sederhana membuktikan klaim.</li>
+<li><strong>Contoh:</strong> Buktikan $\sqrt{7}$ irasional. Andaikan $\sqrt{7}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan $\gcd(p,q)=1$. Maka $p^2=7q^2$, sehingga $7\mid p^2$. Karena $7$ prima, $7\mid p$; tulis $p=7r$. Substitusi memberi $49r^2=7q^2$, lalu $q^2=7r^2$, sehingga $7\mid q$. Jadi $7$ membagi $p$ dan $q$, bertentangan dengan $\gcd(p,q)=1$.</li>
+<li><strong>Latihan 1:</strong> Buktikan $\sqrt{13}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{13}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Maka $p^2=13q^2$, sehingga $13\mid p$. Tulis $p=13r$; substitusi menghasilkan $q^2=13r^2$, sehingga $13\mid q$. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
+<li><strong>Latihan 2:</strong> Buktikan $\sqrt{17}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{17}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Persamaan $p^2=17q^2$ menunjukkan $17\mid p$, lalu tulis $p=17r$ sehingga $q^2=17r^2$ dan $17\mid q$. Pertentangan dengan $\gcd(p,q)=1$ membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menerapkan kontradiksi pada pecahan sederhana dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -186,7 +186,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas susunan bukti kontradiksi, dari penyangkalan kesimpulan hingga penarikan simpulan, agar pembaca dapat menerapkannya secara teratur.</p>
 
 <details><summary><h3>A. Menyangkal kesimpulan yang hendak dibuktikan</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menyusun langkah awal bukti kontradiksi dengan menyatakan secara tepat negasi dari kesimpulan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menuliskan negasi kesimpulan tanpa mengubah domain atau kuantornya. Pembaca dapat membedakan kesimpulan yang dinegasikan dari asumsi awal soal.</p>
 <h4>Poin bahasan</h4>
@@ -215,7 +215,7 @@
 </details>
 
 <details><summary><h3>B. Menetapkan asumsi sementara</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menunjukkan cara memasukkan negasi kesimpulan sebagai asumsi sementara tanpa mencampuradukkannya dengan hipotesis soal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat mencatat hipotesis dan negasi kesimpulan secara terpisah. Pembaca dapat merujuk keduanya dengan benar dalam rangkaian deduksi.</p>
 <h4>Poin bahasan</h4>
@@ -244,7 +244,7 @@
 </details>
 
 <details><summary><h3>C. Menurunkan pertentangan dengan fakta dasar</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membahas cara memperoleh pertentangan yang nyata dari definisi, sifat bilangan, atau hasil yang telah dibuktikan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menunjukkan dua pernyataan yang tidak mungkin benar bersamaan. Pembaca dapat menyebutkan fakta matematika yang membuat pertentangan itu sah.</p>
 <h4>Poin bahasan</h4>
@@ -273,7 +273,7 @@
 </details>
 
 <details><summary><h3>D. Menyusun rantai deduksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengatur beberapa langkah perantara agar hubungan antara asumsi negasi dan kontradiksi terlihat jelas.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun deduksi berurutan dari asumsi sementara menuju pertentangan. Pembaca dapat memberi alasan matematis pada setiap langkah yang tidak langsung.</p>
 <h4>Poin bahasan</h4>
@@ -302,7 +302,7 @@
 </details>
 
 <details><summary><h3>E. Memilih jenis kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membandingkan beberapa bentuk pertentangan agar pembaca dapat memilih sasaran yang sederhana dan tepat.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengenali pertentangan berupa ketaksamaan, persamaan mustahil, atau pelanggaran definisi. Pembaca dapat memilih bentuk yang paling langsung mengikuti asumsi sementara.</p>
 <h4>Poin bahasan</h4>
@@ -331,7 +331,7 @@
 </details>
 
 <details><summary><h3>F. Menutup bukti dengan simpulan yang tepat</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menghubungkan kontradiksi yang telah diperoleh dengan simpulan yang diminta, tanpa memperluas klaim.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyatakan asumsi mana yang gugur setelah pertentangan ditemukan. Pembaca dapat merumuskan kembali kesimpulan sesuai hipotesis dan domain awal.</p>
 <h4>Poin bahasan</h4>
@@ -515,7 +515,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas pembuktian bahwa beberapa himpunan bilangan tidak berhingga dengan mengandaikan sebaliknya lalu memperoleh kontradiksi.</p>
 
 <details><summary><h3>A. Tidak adanya bilangan genap terbesar</h3></summary>
-<p><strong>Brief:</strong> Gunakan sifat bilangan genap untuk menunjukkan bahwa tidak ada anggota terbesar dalam himpunan bilangan genap.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan dengan kontradiksi bahwa bilangan genap positif tidak memiliki anggota terbesar.</p>
 <h4>Poin bahasan</h4>
@@ -544,7 +544,7 @@
 </details>
 
 <details><summary><h3>B. Ketakhinggaan bilangan prima</h3></summary>
-<p><strong>Brief:</strong> Gunakan argumen Euclid untuk menunjukkan bahwa bilangan prima tidak dapat didaftar sebagai himpunan berhingga.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menjelaskan pembuktian Euclid dan alasan bilangan N yang dibentuk tidak harus prima.</p>
 <h4>Poin bahasan</h4>
@@ -573,7 +573,7 @@
 </details>
 
 <details><summary><h3>C. Ketakhinggaan himpunan bilangan ganjil dan kelipatan</h3></summary>
-<p><strong>Brief:</strong> Tunjukkan bahwa beberapa himpunan bilangan yang memiliki pola tetap tidak memiliki anggota terbesar.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan dengan kontradiksi bahwa bilangan ganjil positif, kelipatan 7 positif, dan bilangan positif berbentuk 4k+1 berjumlah tak hingga.</p>
 <h4>Poin bahasan</h4>
@@ -602,7 +602,7 @@
 </details>
 
 <details><summary><h3>D. Ketakhinggaan bilangan rasional di antara dua bilangan real</h3></summary>
-<p><strong>Brief:</strong> Gunakan sifat bilangan rasional dan titik tengah untuk menunjukkan bahwa interval memuat tak hingga banyak bilangan rasional.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa interval terbuka yang dicontohkan memuat tak hingga banyak bilangan rasional.</p>
 <h4>Poin bahasan</h4>
@@ -631,7 +631,7 @@
 </details>
 
 <details><summary><h3>E. Strategi membuktikan suatu himpunan tidak berhingga dengan kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Terapkan strategi mengandaikan himpunan berhingga, lalu membangun anggota yang lebih besar untuk memperoleh kontradiksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menggunakan asumsi adanya anggota terbesar untuk membuktikan ketakhinggaan himpunan bilangan yang teratur.</p>
 <h4>Poin bahasan</h4>
@@ -844,7 +844,7 @@
 <p><strong>Catatan:</strong> Bab ini membedakan pembuktian kontradiksi dari pembuktian kontraposisi serta membantu pembaca memilih dan mengenali keduanya.</p>
 
 <details><summary><h3>A. Pola dasar pembuktian kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Memahami cara memperoleh kemustahilan dengan menganggap kesimpulan salah.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun pembuktian kontradiksi dengan menyatakan asumsi penyangkal dan menunjukkan pertentangannya.</p>
 <h4>Poin bahasan</h4>
@@ -873,7 +873,7 @@
 </details>
 
 <details><summary><h3>B. Kontradiksi dan kontraposisi pada implikasi</h3></summary>
-<p><strong>Brief:</strong> Membedakan asumsi yang dipakai dalam dua strategi pembuktian implikasi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan asumsi awal pada pembuktian kontradiksi dan kontraposisi untuk implikasi.</p>
 <h4>Poin bahasan</h4>
@@ -902,7 +902,7 @@
 </details>
 
 <details><summary><h3>C. Mengenali asumsi penyangkal</h3></summary>
-<p><strong>Brief:</strong> Melatih pembaca merumuskan negasi kesimpulan secara tepat sebelum mencari pertentangan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyatakan asumsi penyangkal untuk klaim keunikan dan klaim ketidakmungkinan secara tepat.</p>
 <h4>Poin bahasan</h4>
@@ -931,7 +931,7 @@
 </details>
 
 <details><summary><h3>D. Memilih strategi bukti yang sesuai</h3></summary>
-<p><strong>Brief:</strong> Menggunakan bentuk pernyataan untuk memilih kontradiksi atau kontraposisi secara terarah.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih strategi kontradiksi atau kontraposisi dan menjelaskan alasannya berdasarkan bentuk pernyataan.</p>
 <h4>Poin bahasan</h4>
@@ -960,7 +960,7 @@
 </details>
 
 <details><summary><h3>E. Membandingkan dan memeriksa bukti</h3></summary>
-<p><strong>Brief:</strong> Meninjau struktur bukti dan memastikan kesimpulan benar-benar mengikuti pertentangan yang ditemukan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengklasifikasikan strategi bukti dan memeriksa validitas pertentangan yang menjadi penutupnya.</p>
 <h4>Poin bahasan</h4>
@@ -994,7 +994,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas cara memilih asumsi sementara dan fakta yang menghasilkan kontradiksi yang relevan dengan klaim.</p>
 
 <details><summary><h3>A. Menentukan asumsi sementara</h3></summary>
-<p><strong>Brief:</strong> Kontradiksi yang efektif dimulai dengan menyangkal kesimpulan secara tepat. Pembaca perlu membedakan klaim yang hendak dibuktikan, asumsi sementara, dan fakta yang sudah diketahui agar pertentangan benar-benar membantah kemungkinan yang sedang diuji.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menuliskan asumsi sementara yang merupakan negasi tepat dari kesimpulan dalam sedikitnya dua soal.</p>
 <h4>Poin bahasan</h4>
@@ -1023,7 +1023,7 @@
 </details>
 
 <details><summary><h3>B. Memanfaatkan paritas</h3></summary>
-<p><strong>Brief:</strong> Paritas mengelompokkan bilangan bulat menjadi genap dan ganjil. Pola ini berguna ketika asumsi sementara menghasilkan jumlah atau hasil kali yang paritasnya tidak cocok dengan syarat soal, sehingga kontradiksi dapat ditunjukkan dengan perhitungan singkat.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memakai definisi genap dan ganjil untuk membangun kontradiksi dalam dua pembuktian bilangan bulat.</p>
 <h4>Poin bahasan</h4>
@@ -1052,7 +1052,7 @@
 </details>
 
 <details><summary><h3>C. Memilih sisa bagi yang efektif</h3></summary>
-<p><strong>Brief:</strong> Sisa bagi dapat membedakan bilangan yang tampak serupa tetapi tidak mungkin sama. Pembaca memilih pembagi yang membuat syarat soal menghasilkan sisa tertentu, lalu menunjukkan bahwa asumsi sementara menghasilkan sisa lain yang bertentangan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih pembagi yang sesuai dan membuktikan ketidakmungkinan suatu persamaan bilangan bulat dengan sisa bagi.</p>
 <h4>Poin bahasan</h4>
@@ -1081,7 +1081,7 @@
 </details>
 
 <details><summary><h3>D. Menggunakan batas dan ketaksamaan</h3></summary>
-<p><strong>Brief:</strong> Pertentangan tidak selalu berupa paritas atau sisa bagi. Batas atas dan batas bawah dapat menunjukkan bahwa asumsi sementara menuntut suatu bilangan sekaligus lebih besar dan lebih kecil daripada nilai yang sama, atau melanggar batas yang ditetapkan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memakai ketaksamaan untuk memperoleh kontradiksi dari asumsi sementara dalam sedikitnya dua soal.</p>
 <h4>Poin bahasan</h4>
@@ -1110,7 +1110,7 @@
 </details>
 
 <details><summary><h3>E. Memeriksa kecocokan pertentangan</h3></summary>
-<p><strong>Brief:</strong> Tidak setiap fakta yang tampak berlawanan menghasilkan bukti yang sah. Pembaca perlu memastikan bahwa pertentangan mengikuti asumsi sementara dan syarat soal, bukan sekadar menunjukkan sesuatu yang mustahil dalam keadaan lain atau mengabaikan kemungkinan yang tersisa.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menilai apakah rantai alasan dalam bukti kontradiksi benar-benar meniadakan asumsi sementara.</p>
 <h4>Poin bahasan</h4>
@@ -1143,10 +1143,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membahas pembuktian kontradiksi dengan membandingkan sifat genap dan ganjil bilangan bulat.</p>
 
-<details><summary><h3>A. Membuktikan irasionalitas akar dua</h3></summary>
+<details><summary><h3>A. Membuktikan irasionalitas akar enam</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa akar dua bukan bilangan rasional dengan menggunakan kontradiksi dan paritas.</p>
+<p>Pembaca dapat membuktikan bahwa akar enam ($\sqrt{6}$) bukan bilangan rasional dengan menggunakan kontradiksi dan paritas.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Menulis dugaan rasional dalam bentuk pecahan paling sederhana.</li>
@@ -1156,12 +1156,12 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Bilangan bulat genap berbentuk 2k, sedangkan bilangan bulat ganjil berbentuk 2k+1, untuk suatu bilangan bulat k. Pecahan rasional p/q memiliki p dan q bilangan bulat serta q &ne; 0; bentuk paling sederhana berarti pembilang dan penyebut tidak memiliki faktor persekutuan positif selain 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan akar dua sama dengan p/q dalam bentuk paling sederhana. Dari p²=2q², simpulkan p genap, lalu substitusikan p=2k untuk menyimpulkan q genap; ini bertentangan dengan bentuk paling sederhana.</p>
+<p>Andaikan $\sqrt{6}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Dari p²=2q², simpulkan p genap, lalu substitusikan p=2k untuk menyimpulkan q genap; ini bertentangan dengan bentuk paling sederhana.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Andaikan akar dua=p/q dengan p/q paling sederhana. Maka p²=2q², sehingga p² genap. Jika p ganjil, p=2k+1 dan p²=4k²+4k+1 ganjil; jadi p genap. Tulis p=2k. Persamaan memberi 4k²=2q², sehingga q²=2k² dan q genap dengan alasan yang sama. Jadi p dan q sama-sama genap, bertentangan dengan pecahan paling sederhana.</li>
-<li><strong>Latihan 1:</strong> Jika p²=2q² untuk p,q bilangan bulat, tunjukkan p genap. <strong>Kunci:</strong> p ganjil akan membuat p² ganjil, bertentangan dengan p²=2q².</li>
-<li><strong>Latihan 2:</strong> Mengapa p dan q sama-sama genap bertentangan dengan bentuk paling sederhana? <strong>Kunci:</strong> Keduanya memiliki faktor persekutuan 2.</li>
+<li><strong>Contoh:</strong> Buktikan $\sqrt{6}$ irasional dengan paritas. Andaikan $\sqrt{6}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan pecahan paling sederhana. Maka $p^2=6q^2=2(3q^2)$, sehingga $p^2$ genap. Jika $p$ ganjil, tulis $p=2k+1$ sehingga $p^2=4k^2+4k+1$ ganjil; jadi $p$ genap. Tulis $p=2k$, maka $4k^2=6q^2$, sehingga $2k^2=3q^2$. Ruas kiri genap sehingga $3q^2$ genap; karena $3$ ganjil, $q^2$ dan $q$ harus genap. Jadi $p$ dan $q$ sama-sama genap, bertentangan dengan bentuk paling sederhana.</li>
+<li><strong>Latihan 1:</strong> Jika $p^2=6q^2$ untuk $p,q\in\mathbb{Z}$, tunjukkan $p$ genap dengan kontradiksi. <strong>Kunci:</strong> Andaikan $p$ ganjil, sehingga $p=2k+1$ dan $p^2=2(2k^2+2k)+1$ ganjil. Ini bertentangan dengan $p^2=2(3q^2)$ yang genap.</li>
+<li><strong>Latihan 2:</strong> Jika $2k^2=3q^2$ untuk $k,q\in\mathbb{Z}$, tunjukkan $q$ genap dengan kontradiksi. <strong>Kunci:</strong> Andaikan $q$ ganjil, sehingga $q^2$ ganjil dan hasil kali $3q^2$ ganjil. Ini bertentangan dengan ruas kiri $2k^2$ yang genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -1323,7 +1323,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas pembuktian kontradiksi tentang batas bilangan real dan rasional serta penggunaan prinsip keterurutan baik.</p>
 
 <details><summary><h3>A. Tidak ada batas ekstrem pada bilangan real</h3></summary>
-<p><strong>Brief:</strong> Menggunakan bilangan antara untuk menyangkal keberadaan ekstrem.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan ketiadaan nilai ekstrem pada himpunan bilangan real dengan kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -1352,7 +1352,7 @@
 </details>
 
 <details><summary><h3>B. Prinsip keterurutan baik</h3></summary>
-<p><strong>Brief:</strong> Memakai prinsip keterurutan baik untuk menyusun bukti dengan elemen terkecil.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menggunakan prinsip keterurutan baik untuk memperoleh elemen terkecil dari himpunan bilangan bulat positif tak kosong.</p>
 <h4>Poin bahasan</h4>
@@ -1381,7 +1381,7 @@
 </details>
 
 <details><summary><h3>C. Tidak ada ekstrem pada bilangan rasional</h3></summary>
-<p><strong>Brief:</strong> Menggunakan kerapatan bilangan rasional untuk menyangkal adanya ekstrem.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan ketiadaan ekstrem pada bilangan rasional positif dan pada interval terbuka.</p>
 <h4>Poin bahasan</h4>
@@ -1410,7 +1410,7 @@
 </details>
 
 <details><summary><h3>D. Batas bawah dan batas atas</h3></summary>
-<p><strong>Brief:</strong> Menyangkal dugaan ekstrem dengan memeriksa batas himpunan secara langsung.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan batas himpunan dari anggota ekstrem dan membuktikan klaim batas dengan kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -1425,10 +1425,9 @@
 <p>Untuk menguji klaim batas, andaikan batas itu gagal lalu pilih anggota yang melanggar ketaksamaan. Untuk menyangkal batas ekstrem, bangun batas lain yang lebih ketat dan tetap memenuhi definisi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Himpunan S={x∈ℝ: x&lt;0} tidak memiliki batas atas real. Andaikan M batas atas. Jika M&lt;0, maka M/2∈S dan M/2&gt;M. Jika M≥0, maka M−1&lt;0 sehingga M−1∈S, tetapi M−1≤M tidak melanggar; ambil M+1∈S hanya jika negatif, yang belum tentu. Lebih tepat, S memuat M−1−|M|, yang negatif dan lebih kecil daripada M, jadi ini tidak menyangkal batas atas. Sebaliknya, S memang tidak berbatas atas karena untuk setiap M, bilangan −|M|−1 anggota S, tetapi bukan lebih besar. Klaim contoh ini tidak terbukti.
-</li>
-<li><strong>Latihan 1:</strong> Buktikan himpunan bilangan real x dengan x&gt;0 tidak memiliki batas atas. <strong>Kunci:</strong> Andaikan M batas atas. Pilih x=|M|+1. Maka x&gt;0 dan x&gt;M, kontradiksi.</li>
-<li><strong>Latihan 2:</strong> Tunjukkan bahwa 0 adalah batas bawah himpunan {x∈ℝ: x≥0}. <strong>Kunci:</strong> Andaikan 0 bukan batas bawah. Maka ada anggota x himpunan dengan x&lt;0. Namun setiap anggota ditentukan memenuhi x≥0, kontradiksi.</li>
+<li><strong>Contoh:</strong> Buktikan himpunan $S=\{x\in\mathbb{R}: x&gt;0\}$ tidak memiliki batas atas real. Andaikan ada batas atas real $M$ bagi $S$, sehingga $x\leq M$ untuk setiap $x\in S$. Pilih $x=|M|+1$. Karena $|M|\geq 0$, maka $x\geq 1&gt;0$, sehingga $x\in S$. Namun $|M|\geq M$ memberi $x=|M|+1\geq M+1&gt;M$, bertentangan dengan syarat $M$ sebagai batas atas $S$. Jadi $S$ tidak memiliki batas atas real.</li>
+<li><strong>Latihan 1:</strong> Buktikan himpunan $T=\{x\in\mathbb{R}: x&lt;0\}$ tidak memiliki batas bawah real. <strong>Kunci:</strong> Andaikan $m$ batas bawah real $T$. Pilih $x=-|m|-1$. Karena $-|m|\leq 0$, maka $x\leq -1&lt;0$, sehingga $x\in T$. Namun $-|m|\leq m$ memberi $x=-|m|-1\leq m-1&lt;m$, bertentangan dengan $m\leq x$. Jadi $T$ tidak memiliki batas bawah real.</li>
+<li><strong>Latihan 2:</strong> Tunjukkan bahwa $0$ adalah batas bawah himpunan $\{x\in\mathbb{R}: x\geq 0\}$. <strong>Kunci:</strong> Andaikan $0$ bukan batas bawah. Maka ada anggota $x$ himpunan dengan $x&lt;0$. Namun setiap anggota ditentukan memenuhi $x\geq 0$, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -1440,7 +1439,7 @@
 </details>
 
 <details><summary><h3>E. Batas infimum dan supremum</h3></summary>
-<p><strong>Brief:</strong> Menelaah batas terkecil dan terbesar melalui definisi dan kontradiksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa batas atas terkecil atau batas bawah terbesar memenuhi sifat ketat yang diperlukan.</p>
 <h4>Poin bahasan</h4>
@@ -1457,7 +1456,7 @@
 <ul>
 <li><strong>Contoh:</strong> Supremum S={x∈ℝ: 0&lt;x&lt;1} adalah 1. Bilangan 1 batas atas. Andaikan ada batas atas terkecil M&lt;1. Bilangan y=(M+1)/2 memenuhi M&lt;y&lt;1; selain itu y&gt;0 bila M≥0. Karena M batas atas S dan y∈S, seharusnya y≤M, kontradiksi. Jika M&lt;0, M bukan batas atas karena 1/2∈S.</li>
 <li><strong>Latihan 1:</strong> Buktikan infimum T={x∈ℝ: 2&lt;x&lt;4} adalah 2. <strong>Kunci:</strong> 2 batas bawah. Andaikan batas bawah terbesar m&gt;2. Ambil y=(m+2)/2. Maka 2&lt;y&lt;m. Karena m batas bawah, harus m≤y, kontradiksi.</li>
-<li><strong>Latihan 2:</strong> Buktikan supremum U={x∈ℝ: x≤3} adalah 3. <strong>Kunci:</strong> 3 batas atas. Andaikan supremum M&lt;3. Jika M&lt;3, bilangan M+1 bukan anggota yang diperlukan; gunakan bahwa M bukan batas atas jika M&lt;3, sebab 3∈U dan 3&gt;M. Kontradiksi.</li>
+<li><strong>Latihan 2:</strong> Buktikan supremum U={x∈ℝ: x≤3} adalah 3. <strong>Kunci:</strong> 3 batas atas. Andaikan supremum M&lt;3. Karena 3∈U dan 3&gt;M, maka M bukan batas atas U, kontradiksi. Jadi supremum U adalah 3.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -1474,7 +1473,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas pembuktian dengan menunjukkan bahwa persamaan atau dugaan tentang persamaan menghasilkan pertentangan.</p>
 
 <details><summary><h3>A. Persamaan tanpa solusi melalui langkah setara</h3></summary>
-<p><strong>Brief:</strong> Pembaca menelusuri persamaan yang diduga memiliki solusi dan memeriksa apakah langkah setara mengarah pada pertentangan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa suatu persamaan tidak memiliki solusi dengan memperoleh pertentangan melalui transformasi yang mempertahankan himpunan solusi.</p>
 <h4>Poin bahasan</h4>
@@ -1503,7 +1502,7 @@
 </details>
 
 <details><summary><h3>B. Persamaan kuadrat dan pembatasan domain</h3></summary>
-<p><strong>Brief:</strong> Pembaca menggunakan sifat bilangan real untuk membuktikan bahwa dugaan solusi persamaan kuadrat bertentangan dengan domain yang ditetapkan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan ketiadaan solusi real dengan mengasumsikan solusi ada dan memperoleh syarat yang tidak mungkin dipenuhi.</p>
 <h4>Poin bahasan</h4>
@@ -1532,7 +1531,7 @@
 </details>
 
 <details><summary><h3>C. Persamaan bilangan bulat dan paritas</h3></summary>
-<p><strong>Brief:</strong> Pembaca menguji dugaan solusi bilangan bulat dengan menurunkan syarat paritas yang saling bertentangan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa persamaan tertentu tidak memiliki solusi bilangan bulat dengan menggunakan definisi genap dan ganjil secara tepat.</p>
 <h4>Poin bahasan</h4>
@@ -1561,7 +1560,7 @@
 </details>
 
 <details><summary><h3>D. Persamaan rasional dan syarat penyebut</h3></summary>
-<p><strong>Brief:</strong> Pembaca membuktikan ketidakmungkinan solusi persamaan rasional dengan tetap menjaga syarat bahwa penyebut tidak nol.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memeriksa persamaan rasional dan menyusun kontradiksi tanpa memasukkan nilai yang membuat penyebut nol.</p>
 <h4>Poin bahasan</h4>
@@ -1590,7 +1589,7 @@
 </details>
 
 <details><summary><h3>E. Persamaan dengan parameter dan syarat perlu</h3></summary>
-<p><strong>Brief:</strong> Pembaca menggunakan syarat yang wajib dipenuhi oleh solusi untuk membantah klaim keberadaan solusi pada persamaan berparameter.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa persamaan berparameter tidak memiliki solusi untuk nilai parameter tertentu dengan menunjukkan syarat perlu yang mustahil.</p>
 <h4>Poin bahasan</h4>
@@ -1669,9 +1668,9 @@
 <p>Setelah memilih asumsi penyangkal, sebutkan domain setiap variabel dan tuliskan syaratnya. Jika memakai pecahan paling sederhana, nyatakan juga bahwa pembilang dan penyebut tidak memiliki faktor persekutuan positif selain satu.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan bahwa $\sqrt{2}$ bukan rasional. Andaikan $\sqrt{2}=\frac{p}{q}$, dengan $p,q$ bilangan bulat, $q \ne 0$, dan pecahan paling sederhana. Kuadratkan untuk memperoleh $p^2=2q^2$. Maka $p^2$ genap, sehingga $p$ genap; tulis $p=2k$. Substitusi memberi $q^2=2k^2$, sehingga $q$ juga genap. Ini bertentangan dengan pecahan paling sederhana.</li>
-<li><strong>Latihan 1:</strong> Lengkapi syarat pada $r=\frac{u}{v}$. <strong>Kunci:</strong> $u,v$ bilangan bulat dan $v \ne 0$.</li>
-<li><strong>Latihan 2:</strong> Tuliskan arti $5 \mid m$. <strong>Kunci:</strong> Terdapat bilangan bulat $k$ sehingga $m=5k$.</li>
+<li><strong>Contoh:</strong> Buktikan bahwa $\sqrt[3]{2}$ bukan bilangan rasional. Andaikan $\sqrt[3]{2}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan $\gcd(p,q)=1$. Pangkatkan tiga untuk memperoleh $p^3=2q^3$, sehingga $p^3$ genap dan karenanya $p$ genap; tulis $p=2k$. Substitusi memberi $8k^3=2q^3$, lalu $q^3=4k^3$, sehingga $q^3$ dan $q$ juga genap. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
+<li><strong>Latihan 1:</strong> Lengkapi syarat pada penulisan bilangan rasional $r=\frac{u}{v}$. <strong>Kunci:</strong> $u,v\in\mathbb{Z}$, $v\ne 0$, dan jika diambil bentuk paling sederhana tambahkan $\gcd(u,v)=1$.</li>
+<li><strong>Latihan 2:</strong> Tuliskan arti notasi keterbagian $5\mid m$ secara lengkap. <strong>Kunci:</strong> Karena $5\ne 0$, terdapat bilangan bulat $k$ sehingga $m=5k$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -1805,7 +1804,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas kekeliruan dalam menyusun asumsi, penalaran, dan simpulan pada pembuktian kontradiksi.</p>
 
 <details><summary><h3>A. Negasi pernyataan yang tidak tepat</h3></summary>
-<p><strong>Brief:</strong> Pembaca perlu menegasikan pernyataan sasaran dengan tepat sebelum memulai pembuktian kontradiksi; negasi yang keliru membuat bukti tidak menjawab klaim semula.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menuliskan negasi yang tepat untuk dua klaim sederhana sebelum menyusun bukti kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -1834,7 +1833,7 @@
 </details>
 
 <details><summary><h3>B. Mengklaim kontradiksi tanpa pertentangan</h3></summary>
-<p><strong>Brief:</strong> Menyebut suatu langkah sebagai kontradiksi tidak cukup; asumsi dan simpulan yang diperoleh harus benar-benar saling bertentangan atau bertentangan dengan fakta yang telah ditetapkan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengidentifikasi klaim kontradiksi yang tidak menghasilkan pertentangan dan menjelaskan letak kegagalannya.</p>
 <h4>Poin bahasan</h4>
@@ -1863,7 +1862,7 @@
 </details>
 
 <details><summary><h3>C. Menambahkan asumsi yang tidak diberikan</h3></summary>
-<p><strong>Brief:</strong> Kontradiksi harus diturunkan dari negasi klaim sasaran bersama premis yang sah; menyisipkan asumsi tambahan dapat menciptakan pertentangan semu dan merusak bukti.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan premis yang tersedia dari asumsi tambahan dalam satu argumen kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -1892,7 +1891,7 @@
 </details>
 
 <details><summary><h3>D. Membagi dengan nol dalam penalaran</h3></summary>
-<p><strong>Brief:</strong> Operasi aljabar yang tidak sah dapat menghasilkan pertentangan palsu; perhatian khusus diperlukan ketika suatu langkah membagi dengan ekspresi yang mungkin bernilai nol.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menemukan pembagian dengan nol dalam argumen aljabar dan menjelaskan mengapa argumen itu tidak membuktikan klaim.</p>
 <h4>Poin bahasan</h4>
@@ -1921,7 +1920,7 @@
 </details>
 
 <details><summary><h3>E. Menarik simpulan terlalu luas</h3></summary>
-<p><strong>Brief:</strong> Pertentangan yang diperoleh harus menolak negasi klaim yang sedang dibuktikan; hasil yang hanya menyingkirkan satu contoh atau satu kemungkinan tidak cukup untuk membuktikan klaim yang lebih luas.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat mencocokkan simpulan akhir bukti kontradiksi dengan klaim sasaran dan cakupan kuantornya.</p>
 <h4>Poin bahasan</h4>
@@ -2028,12 +2027,12 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Bilangan rasional dapat ditulis $\frac{p}{q}$ dengan $p,q$ bilangan bulat dan $q\ne 0$. Pecahan paling sederhana memiliki pembilang dan penyebut yang tidak mempunyai faktor persekutuan positif selain 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan $\sqrt{2}=\frac{p}{q}$ dalam bentuk paling sederhana, lalu kuadratkan untuk memperoleh $p^2=2q^2$. Dari paritas kedua kuadrat, turunkan bahwa $p$ dan $q$ sama-sama genap, bertentangan dengan bentuk paling sederhana.</p>
+<p>Andaikan $\log_2 3=\frac{p}{q}$ dengan $q&gt;0$ (sehingga $p&gt;0$), ubah menjadi $2^p=3^q$, lalu bandingkan paritas kedua ruas.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan $\sqrt{2}$ irasional. Andaikan $\sqrt{2}=\frac{p}{q}$ dengan $q\ne0$ dan pecahan paling sederhana. Maka $p^2=2q^2$, sehingga $p^2$ genap. Jika $p$ ganjil, tulis $p=2k+1$; kuadratnya $4k^2+4k+1$ ganjil. Jadi $p$ genap, misalnya $p=2r$. Substitusi memberi $q^2=2r^2$, sehingga dengan alasan yang sama $q$ genap. Ini bertentangan dengan pecahan paling sederhana.</li>
-<li><strong>Latihan 1:</strong> Mengapa pecahan paling sederhana tidak dapat memiliki pembilang dan penyebut genap? <strong>Kunci:</strong> Keduanya memiliki faktor persekutuan 2, jadi pecahan belum paling sederhana.</li>
-<li><strong>Latihan 2:</strong> Jika $p^2=2q^2$, apa paritas $p$? <strong>Kunci:</strong> $p$ genap; jika ganjil, kuadratnya ganjil.</li>
+<li><strong>Contoh:</strong> Buktikan $\log_2 3$ irasional. Andaikan $\log_2 3=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$ dan $q&gt;0$. Karena $\log_2 3&gt;0$, maka $p&gt;0$. Dari definisi logaritma diperoleh $2^{p/q}=3$, lalu pangkatkan $q$ menjadi $2^p=3^q$. Untuk $p,q\geq 1$, ruas kiri genap sedangkan ruas kanan ganjil, kontradiksi. Jadi $\log_2 3$ irasional.</li>
+<li><strong>Latihan 1:</strong> Mengapa dari $\log_2 3=\frac{p}{q}$ dengan $q&gt;0$ kita dapat memastikan $p&gt;0$? <strong>Kunci:</strong> Karena $3&gt;1=2^0$, maka $\log_2 3&gt;0$, sehingga pembilang $p$ harus positif ketika penyebut $q&gt;0$.</li>
+<li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat positif $p,q$ dengan $2^p=5^q$. <strong>Kunci:</strong> Untuk $p,q\geq 1$, ruas kiri $2^p$ selalu genap sedangkan ruas kanan $5^q$ selalu ganjil. Tidak ada bilangan bulat yang sekaligus genap dan ganjil, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya pembuktian kontradiksi tentang irasionalitas di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
@@ -2289,7 +2288,7 @@
 <p><strong>Catatan:</strong> Bab ini melatih pembuktian kekosongan irisan himpunan tak hingga, interval real, dan himpunan yang didefinisikan dengan syarat aljabar.</p>
 
 <details><summary><h3>A. Himpunan kongruensi modulo tiga</h3></summary>
-<p><strong>Brief:</strong> Pembaca membuktikan dua kelas bilangan bulat yang berbeda modulo tiga tidak memiliki anggota bersama dengan mengandaikan sebaliknya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa irisan dua kelas kongruensi modulo tiga tertentu kosong dengan memperoleh pertentangan aritmetis.</p>
 <h4>Poin bahasan</h4>
@@ -2318,7 +2317,7 @@
 </details>
 
 <details><summary><h3>B. Interval real yang saling terpisah</h3></summary>
-<p><strong>Brief:</strong> Pembaca menggunakan batas interval untuk menunjukkan bahwa tidak ada bilangan real yang dapat menjadi anggota dua interval terpisah sekaligus.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan kekosongan irisan interval dengan mengubah keanggotaan bersama menjadi dua batas yang bertentangan.</p>
 <h4>Poin bahasan</h4>
@@ -2347,7 +2346,7 @@
 </details>
 
 <details><summary><h3>C. Himpunan yang ditentukan oleh kuadrat</h3></summary>
-<p><strong>Brief:</strong> Pembaca membuktikan himpunan solusi kosong dengan mengandaikan ada bilangan real yang kuadratnya negatif.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan kekosongan himpunan bilangan real yang didefinisikan oleh syarat kuadrat negatif.</p>
 <h4>Poin bahasan</h4>
@@ -2376,7 +2375,7 @@
 </details>
 
 <details><summary><h3>D. Irisan bilangan rasional dan irasional</h3></summary>
-<p><strong>Brief:</strong> Pembaca menyanggah adanya anggota bersama dengan menunjukkan bahwa bilangan tersebut akan sekaligus rasional dan tidak rasional.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa bilangan real tidak mungkin menjadi rasional dan irasional sekaligus.</p>
 <h4>Poin bahasan</h4>
@@ -2405,7 +2404,7 @@
 </details>
 
 <details><summary><h3>E. Himpunan bilangan bulat genap dan ganjil</h3></summary>
-<p><strong>Brief:</strong> Pembaca menguji irisan definisi genap dan ganjil dengan menyamakan dua bentuk bilangan bulat dan memperoleh persamaan yang mustahil.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa himpunan bilangan bulat genap dan ganjil tidak mempunyai anggota bersama.</p>
 <h4>Poin bahasan</h4>
@@ -2439,7 +2438,7 @@
 <p><strong>Catatan:</strong> Bab ini membandingkan bukti langsung, kontraposisi, dan kontradiksi serta membantu pembaca memilih cara yang sesuai.</p>
 
 <details><summary><h3>A. Kerangka membandingkan cara bukti</h3></summary>
-<p><strong>Brief:</strong> Subbab ini memperkenalkan tiga cara membuktikan pernyataan bersyarat. Pembaca membandingkan titik awal, sasaran, dan bentuk kesimpulan tiap cara, dengan perhatian utama pada bukti kontradiksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan tiga cara bukti dengan menyebutkan asumsi awal dan sasaran masing-masing secara tepat.</p>
 <h4>Poin bahasan</h4>
@@ -2468,7 +2467,7 @@
 </details>
 
 <details><summary><h3>B. Bukti langsung dan bukti kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membandingkan pembuktian yang mengolah hipotesis secara langsung dengan pembuktian yang menguji negasi kesimpulan. Pembaca melihat bahwa pilihan kontradiksi bermanfaat ketika asumsi sebaliknya menghasilkan batas atau sifat yang mustahil.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun satu bukti langsung dan menjelaskan asumsi tambahan yang diperlukan untuk mengubahnya menjadi bukti kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -2497,7 +2496,7 @@
 </details>
 
 <details><summary><h3>C. Kontraposisi dan kontradiksi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membedakan kontraposisi dari bukti kontradiksi, meskipun keduanya melibatkan negasi. Kontraposisi membuktikan pernyataan baru yang setara, sedangkan kontradiksi menggabungkan hipotesis dengan negasi kesimpulan untuk memperoleh kemustahilan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menuliskan kontraposisi \(P \Rightarrow Q\) dan membedakannya dari asumsi yang digunakan dalam bukti kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -2526,7 +2525,7 @@
 </details>
 
 <details><summary><h3>D. Membuktikan satu hasil dengan cara berbeda</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menguji perbedaan cara bukti dengan memakai hasil yang sama. Pembaca membandingkan panjang langkah, bentuk asumsi, dan titik ketika kesimpulan diperoleh, tanpa menganggap satu cara selalu lebih baik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memeriksa dua bukti atas satu pernyataan dengan memastikan bahwa setiap langkah memenuhi definisi dan bahwa kesimpulan mengikuti asumsi.</p>
 <h4>Poin bahasan</h4>
@@ -2555,7 +2554,7 @@
 </details>
 
 <details><summary><h3>E. Memilih cara bukti yang sesuai</h3></summary>
-<p><strong>Brief:</strong> Subbab ini merangkum pertimbangan praktis untuk memilih bukti langsung, kontraposisi, atau kontradiksi. Pilihan didasarkan pada bentuk pernyataan dan kemudahan memperoleh langkah yang sah, bukan pada kesan bahwa satu cara selalu lebih kuat.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih satu cara bukti untuk pernyataan bersyarat dan menjelaskan alasan pilihannya melalui bentuk hipotesis serta sasaran bukti.</p>
 <h4>Poin bahasan</h4>
@@ -2589,7 +2588,7 @@
 <p><strong>Catatan:</strong> Bab ini melatih pembaca menerjemahkan klaim ketiadaan dalam soal cerita menjadi pembuktian kontradiksi yang terarah.</p>
 
 <details><summary><h3>A. Memformalkan klaim ketiadaan</h3></summary>
-<p><strong>Brief:</strong> Pembaca mengenali struktur klaim bahwa tidak ada objek yang memenuhi syarat tertentu. Kunci awalnya ialah menentukan semesta objek dan sifat yang sedang diuji sebelum menyusun kontradiksi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menuliskan klaim ketiadaan sebagai pernyataan bahwa setiap objek dalam semesta tidak memenuhi sifat yang ditentukan.</p>
 <h4>Poin bahasan</h4>
@@ -2618,7 +2617,7 @@
 </details>
 
 <details><summary><h3>B. Klaim tidak ada pembagi tertentu</h3></summary>
-<p><strong>Brief:</strong> Soal cerita tentang pengelompokan sering menyatakan bahwa tidak ada jumlah tertentu yang dapat membagi banyak benda secara rata. Pembaca menguji klaim tersebut dengan menganggap pembagian rata terjadi, lalu memeriksa konsekuensinya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menguji klaim ketiadaan pembagi dengan menggunakan definisi keterbagian dan perhitungan bilangan bulat.</p>
 <h4>Poin bahasan</h4>
@@ -2647,7 +2646,7 @@
 </details>
 
 <details><summary><h3>C. Klaim tidak ada pasangan jumlah tertentu</h3></summary>
-<p><strong>Brief:</strong> Cerita pencampuran, penggabungan, atau pembentukan pasangan dapat memuat klaim bahwa jumlah tertentu tidak mungkin dicapai. Anggapan bahwa jumlah itu tercapai perlu diterjemahkan menjadi persamaan yang sesuai dengan batas nilai dalam cerita.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan ketidakmungkinan suatu jumlah dengan membentuk persamaan dan menunjukkan bahwa persamaan itu tidak mempunyai solusi yang memenuhi syarat cerita.</p>
 <h4>Poin bahasan</h4>
@@ -2676,7 +2675,7 @@
 </details>
 
 <details><summary><h3>D. Klaim tidak ada ukuran yang memenuhi syarat</h3></summary>
-<p><strong>Brief:</strong> Ukuran dalam cerita dapat dibatasi oleh syarat bilangan bulat, kelipatan, atau rentang nilai. Bukti kontradiksi dimulai dengan menganggap ukuran yang dilarang itu ada, kemudian menggunakan syarat ukuran untuk memperoleh hasil yang mustahil.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menguji klaim ketiadaan ukuran dengan menggabungkan definisi bilangan bulat, keterbagian, dan batas yang diberikan.</p>
 <h4>Poin bahasan</h4>
@@ -2705,7 +2704,7 @@
 </details>
 
 <details><summary><h3>E. Klaim tidak ada susunan yang memenuhi aturan</h3></summary>
-<p><strong>Brief:</strong> Soal penjadwalan atau susunan dapat menyatakan bahwa tidak ada susunan yang memenuhi seluruh aturan. Untuk kontradiksi, pembaca menganggap susunan itu ada dan memperlihatkan bahwa aturan yang berlaku sekaligus tidak mungkin dipenuhi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan ketidakmungkinan susunan dengan menurunkan dua syarat yang saling bertentangan dari asumsi keberadaan susunan tersebut.</p>
 <h4>Poin bahasan</h4>
@@ -2734,7 +2733,7 @@
 </details>
 
 <details><summary><h3>F. Menyusun bukti cerita secara utuh</h3></summary>
-<p><strong>Brief:</strong> Bukti soal cerita yang baik menyatakan klaim, asumsi lawan, dan sumber pertentangan secara berurutan. Penutup harus kembali pada klaim ketiadaan yang hendak dibuktikan, bukan berhenti pada hitungan tanpa kesimpulan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menulis bukti kontradiksi soal cerita dalam urutan klaim, asumsi lawan, penurunan akibat, pertentangan, dan kesimpulan.</p>
 <h4>Poin bahasan</h4>
@@ -2768,7 +2767,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji klaim jadwal yang mustahil dengan menyusun asumsi dan menunjukkan bahwa asumsi tersebut menghasilkan pertentangan.</p>
 
 <details><summary><h3>A. Memodelkan jadwal dan slot waktu</h3></summary>
-<p><strong>Brief:</strong> Pembaca menerjemahkan klaim jadwal menjadi model sederhana agar setiap syarat dapat diperiksa secara terpisah.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyatakan komponen jadwal dan mengenali syarat yang membatasi penempatannya.</p>
 <h4>Poin bahasan</h4>
@@ -2797,7 +2796,7 @@
 </details>
 
 <details><summary><h3>B. Membuktikan konflik dua kegiatan</h3></summary>
-<p><strong>Brief:</strong> Pembaca menggunakan asumsi bahwa jadwal valid ada, lalu menunjukkan bahwa dua kegiatan berkonflik tidak mungkin menempati satu slot yang sama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun pembuktian kontradiksi untuk klaim bahwa dua kegiatan berkonflik dijadwalkan pada waktu yang sama.</p>
 <h4>Poin bahasan</h4>
@@ -2826,7 +2825,7 @@
 </details>
 
 <details><summary><h3>C. Kapasitas slot dan batas jumlah kegiatan</h3></summary>
-<p><strong>Brief:</strong> Pembaca memeriksa apakah jumlah kegiatan yang wajib menempati slot tertentu melampaui kapasitas slot itu.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa penempatan sejumlah kegiatan pada satu slot mustahil ketika jumlahnya melebihi kapasitas.</p>
 <h4>Poin bahasan</h4>
@@ -2855,7 +2854,7 @@
 </details>
 
 <details><summary><h3>D. Menggabungkan konflik dan pilihan slot</h3></summary>
-<p><strong>Brief:</strong> Pembaca menelusuri beberapa syarat konflik untuk menunjukkan bahwa klaim jadwal memaksa dua kegiatan bertentangan memakai slot yang sama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun rantai alasan yang menghubungkan pilihan slot terbatas dengan pelanggaran konflik.</p>
 <h4>Poin bahasan</h4>
@@ -2884,7 +2883,7 @@
 </details>
 
 <details><summary><h3>E. Menilai klaim jadwal secara utuh</h3></summary>
-<p><strong>Brief:</strong> Pembaca menguji klaim jadwal secara utuh dengan membedakan data yang cukup untuk kontradiksi dari data yang masih menyisakan kemungkinan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyatakan secara tepat apakah syarat yang diberikan membuktikan kemustahilan atau hanya menunjukkan satu jadwal tertentu gagal.</p>
 <h4>Poin bahasan</h4>
@@ -2918,7 +2917,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas prinsip sarang merpati, penerapannya, dan pembuktian kontradiksi dalam masalah berhingga.</p>
 
 <details><summary><h3>A. Prinsip sarang merpati dasar</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengenalkan prinsip dasar melalui argumen bahwa jumlah merpati yang melebihi jumlah sarang memaksa suatu sarang berisi lebih dari satu merpati.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyatakan dan membuktikan prinsip sarang merpati dasar serta menerapkannya pada situasi berhingga.</p>
 <h4>Poin bahasan</h4>
@@ -2947,7 +2946,7 @@
 </details>
 
 <details><summary><h3>B. Prinsip sarang merpati umum</h3></summary>
-<p><strong>Brief:</strong> Subbab ini memperluas prinsip dasar untuk menentukan banyaknya merpati yang harus berada dalam sarang tertentu, bukan hanya memastikan adanya dua merpati bersama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan batas bawah isi suatu sarang dengan membandingkan jumlah objek dan jumlah sarang melalui kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -2976,7 +2975,7 @@
 </details>
 
 <details><summary><h3>C. Lantai, plafon, dan pembagian kelompok</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menggunakan fungsi lantai dan plafon untuk menuliskan batas pembagian secara tepat, terutama ketika jumlah objek tidak terbagi rata.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menentukan batas bawah banyak objek dalam suatu kelompok dengan notasi lantai atau plafon dan membuktikannya melalui kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -3005,7 +3004,7 @@
 </details>
 
 <details><summary><h3>D. Prinsip sarang merpati untuk fungsi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menyatakan prinsip sarang merpati dalam bahasa fungsi: pemetaan dari himpunan yang lebih besar ke himpunan yang lebih kecil tidak mungkin satu-satu.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa fungsi dari domain berhingga yang lebih besar ke kodomain berhingga tidak injektif dengan kontradiksi.</p>
 <h4>Poin bahasan</h4>
@@ -3034,7 +3033,7 @@
 </details>
 
 <details><summary><h3>E. Sisa pembagian sebagai sarang</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menerapkan prinsip sarang merpati pada sisa pembagian, dengan setiap kemungkinan sisa diperlakukan sebagai sarang bagi bilangan-bilangan yang menghasilkan sisa tersebut.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan adanya pengulangan atau batas frekuensi sisa dengan mengelompokkan bilangan dan menggunakan kontradiksi.</p>
 <h4>Poin bahasan</h4>
