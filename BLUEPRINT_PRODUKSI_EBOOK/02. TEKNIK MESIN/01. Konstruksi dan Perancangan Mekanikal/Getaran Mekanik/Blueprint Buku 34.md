@@ -2,274 +2,220 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-<p><strong>Batas Cakupan:</strong> Sinyal deterministik versus acak; kepadatan spektral daya (PSD), nilai RMS, dan kurtosis; spektrum pita lebar; respon sistem terhadap eksitasi acak tingkat pengantar; fenomena beating dan superposisi harmonik; spring nonlinier (hardening dan softening) dan jump resonance secara kualitatif; harmonisa listrik dan mekanis. TIDAK membahas teori probabilitas penuh (milik cabang Probabilitas di Bidang 01. MATEMATIKA), pengujian random vibration produk lengkap dan identifikasi sistem nonlinier tingkat lanjut (belum dialokasikan — kandidat buku baru).</p>
+<p><strong>Batas Cakupan:</strong> Sinyal deterministik versus acak; kepadatan spektral daya (PSD), nilai RMS, dan kurtosis; spektrum pita lebar dan pita sempit; respon sistem satu derajat kebebasan terhadap eksitasi acak tingkat pengantar (persamaan Miles); fenomena beating dan superposisi harmonik; pegas nonlinier (hardening dan softening) dan jump resonance secara kualitatif; harmonisa listrik dan mekanis. TIDAK membahas teori probabilitas penuh (milik cabang Probabilitas di Bidang 01. MATEMATIKA), pengujian random vibration produk lengkap dan identifikasi sistem nonlinier tingkat lanjut (belum dialokasikan, kandidat buku baru).</p>
 
 <details>
 <summary><h2>Bab 1: Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin; Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin; Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin; Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedakan komponen getaran yang dapat diprediksi secara analitik (deterministik) dari getaran fluktuatif tak terduga (acak) agar pengguna tidak salah memilih alat analisis spektrum.</p>
 
   <details>
-  <summary><h3>A. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>A. Ciri Sinyal Deterministik Periodik dan Kuasi-Periodik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali sinyal getaran yang nilainya di masa depan dapat diprediksi persis dari fungsi waktu sinusoid atau jumlahan harmonik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: batas suhu operasi, batas suhu operasi, batas suhu operasi</li>
+    <li>Sinyal periodik memenuhi x(t + T) = x(t).</li>
+    <li>Contoh mesin: ketidakseimbangan poros 1× RPM dan frekuensi gigi (GMF).</li>
+    <li>Kuasi-periodik: campuran beberapa sinusoid berasio irasional.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>x(t) sinyal waktu; T periode dasar (s); f = 1/T frekuensi (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>x(t) = Σ A_k sin(2π f_k t + φ_k).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Poros 1.500 RPM menghasilkan gelombang sinus bersih f = 25 Hz (T = 0,040 s) yang bentuknya berulang identik setiap putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Dalam rekaman lapangan nyata, sinyal deterministik hampir selalu bercampur derau acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Ke depan, hasilnya diteruskan ke "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Dasar pemisahan puncak diskrit vs lantai derau di Bab 5.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 1.2, hal. 1-6.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>B. Definisi Sinyal Acak dan Karakteristik Stasionernya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan sinyal yang hanya dapat dideskripsikan secara statistik (rata-rata, varians, PSD) bukan dengan satu persamaan waktu pasti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, keausan berlebih, pitting atau skor</li>
+    <li>Contoh mesin: turbulensi aliran fluida, kavitasi pompa, derau jalan raya.</li>
+    <li>Stasioner lemah: rata-rata μ dan autokorelasi R(τ) tidak berubah terhadap waktu.</li>
+    <li>Ergodik: statistik satu rekaman panjang mewakili seluruh ansambel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>μ = E[x(t)] rata-rata; σ² = E[(x - μ)²] varians; R_xx(τ) fungsi autokorelasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk sinyal getaran tanpa bias DC (μ = 0): x_rms² = σ² = E[x²].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin diambil kasus yang memuat sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah, lalu sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rekaman getaran pipa akibat aliran turbulen tunak selama 60 detik menunjukkan nilai RMS konsisten di tiap blok 10 detik (cirinya stasioner).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak berlaku pada fase start-up, pengereman, atau kejut tunggal (non-stasioner).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan syarat penggunaan PSD pada Bab 2.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>C. Uji Visual Cepat Domain Waktu: Periodik vs Acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Pada akhir subbab, pembaca sanggup membedakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin.</p>
+  <p>Membedakan karakter rekaman waktu getaran sinusoidal bersih, acak Gaussian, dan impak berulang dengan inspeksi sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, alasan kandidat gugur</li>
+    <li>Sinus bersih: selubung datar, puncak sama tinggi berulang.</li>
+    <li>Acak Gaussian: simpangan naik-turun tak beraturan seperti garis acak rapat.</li>
+    <li>Impak berulang: lonjakan tajam sesekali di atas lantai sinyal kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Crest factor CF = x_peak / x_rms (sinus murni 1,414; acak Gaussian tipikal ~3–4; impak &gt; 5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung CF sebagai saringan awal bentuk sinyal sebelum membuka spektrum.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Rekaman getaran memiliki x_rms = 2,0 mm/s dan x_peak = 2,83 mm/s memberi CF = 1,415 (sinus murni), sedangkan CF = 6,5 langsung menandakan dominasi lonjakan impak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Inspeksi visual perlu dikonfirmasi dengan spektrum FFT atau PSD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Terkait erat dengan indikator kurtosis pada Bab 4.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>D. Campuran Sinyal Deterministik + Acak pada Mesin Nyata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Pada akhir subbab, pembaca sanggup membedakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin.</p>
+  <p>Memahami bahwa hampir seluruh data industri adalah superposisi sinyal periodik poros dan energi acak lingkungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, toleransi selisih persen, toleransi selisih persen</li>
+    <li>Komponen periodik tampak sebagai garis tajam pada FFT.</li>
+    <li>Komponen acak tampak sebagai lantai lebar datar atau bukit lebar.</li>
+    <li>Sifat linearitas memungkinkan penjumlahan daya: RMS_tot² = RMS_det² + RMS_acak².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>x(t) = x_d(t) + x_r(t) dengan korelasi silang nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>RMS_total = √(RMS_det² + RMS_acak²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sinyal poros 1× = 3,0 mm/s RMS dan turbulensi acak = 4,0 mm/s RMS, totalnya adalah √(9 + 16) = 5,00 mm/s RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pemisahan yang tidak akurat terjadi jika resolusi FFT terlalu kasar (Bab 23).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjelaskan kesalahan pembacaan puncak acak di Bab 12.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 1.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>E. Alat Analisis yang Tepat: Spektrum Amplitudo vs PSD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih representasi frekuensi yang tidak bergantung resolusi Δf untuk sinyal deterministik maupun acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, satuan tertukar, pemeriksaan sebelum rakit</li>
+    <li>Sinyal deterministik: gunakan Spektrum Amplitudo (mm/s RMS atau g).</li>
+    <li>Sinyal acak: wajib gunakan Power Spectral Density (g²/Hz atau (mm/s)²/Hz).</li>
+    <li>Pada PSD, tinggi spektrum acak tetap stabil walaupun jumlah garis N_lines diubah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>G_xx(f) kepadatan spektral daya satu sisi (one-sided PSD).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Sinyal periodik tidak berubah tingginya pada spektrum amplitudo saat Δf berubah; sinyal acak tidak berubah tingginya pada PSD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat Δf dipersempit dari 2 Hz ke 0,5 Hz, puncak acak pada spektrum amplitudo turun √4 = 2× lipat, namun tinggi PSD-nya (g²/Hz) tetap persis sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan mencampur satuan g dan g²/Hz merusak perbandingan lintas laporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jembatan langsung ke definisi matematis PSD pada Bab 2.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>F. Batas Cakupan Terhadap Teori Probabilitas Penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menegaskan batas buku ini yang hanya memakai statistik deskriptif praktis untuk analisis getaran acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: rekaman alasan teknis, biaya dan ketersediaan, margin keamanan terpilih</li>
+    <li>Konsep ruang probabilitas aksiomatik dan teorema limit pusat dibahas di cabang Probabilitas (Bidang 01. MATEMATIKA).</li>
+    <li>Buku ini berfokus pada estimasi PSD, RMS, kurtosis, dan respons mekanik.</li>
+    <li>Cukup untuk pekerjaan pengujian dan evaluasi lapangan dasar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Statistik praktis: μ, σ, RMS, CF, dan kurtosis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan rumus energi dan momen statistik standar tanpa pembuktian teori ukur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Insinyur getaran cukup mengetahui bahwa sinyal Gaussian memiliki peluang ~0,27% berada di luar ±3σ tanpa menurunkan integral fungsi error dari nol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai Batas Cakupan header buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin untuk dipakai pada bab berikutnya, "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sinyal Deterministik versus Sinyal Acak pada Rekaman Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Mengarahkan pembaca yang membutuhkan teori probabilitas formal ke Bidang 01.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.1-14.3.</p>
 
   </details>
 
@@ -278,322 +224,250 @@
 <details>
 <summary><h2>Bab 2: Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya; Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya; Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya; Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Power Spectral Density (PSD) adalah bahasa standar getaran acak karena menyamakan kepadatan energi per Hertz sehingga bebas dari pengaturan resolusi alat ukur.</p>
 
   <details>
-  <summary><h3>A. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>A. Definisi Fisik dan Satuan PSD Satu Sisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kepadatan Spektral Daya (PSD) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan PSD sebagai rata-rata kuadrat sinyal dibagi lebar pita resolusi frekuensi (mean square per Hz).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, sumber selisih utama, kondisi batas idealisasi</li>
+    <li>PSD percepatan bersatuan g²/Hz atau (m/s²)²/Hz.</li>
+    <li>PSD kecepatan bersatuan (mm/s)²/Hz.</li>
+    <li>One-sided PSD G_xx(f) mencakup frekuensi positif 0 ≤ f &lt; ∞.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>G_xx(f) = lim_{Δf→0} E[x²(f, Δf)] / Δf.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Estimasi diskrit: G_xx(f_k) = A_rms²(f_k) / Δf_eff (dengan Δf_eff lebar pita ekuivalen jendela).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kepadatan Spektral Daya (PSD) dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kepadatan Spektral Daya (PSD) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika getaran acak dalam pita 1 Hz memiliki nilai 0,20 g RMS, maka densitas spektral dayanya adalah 0,20² / 1 = 0,040 g²/Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu cantumkan apakah PSD menggunakan format satu sisi (G_xx, umum di teknik) atau dua sisi (S_xx).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dasar perhitungan luasan RMS pada Bab 3 dan latihan Bab 15.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 5.2, hal. 117-125.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>B. Arti Fisik Luas Area di Bawah Kurva PSD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kepadatan Spektral Daya (PSD) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami bahwa integral luas daerah kurva PSD dari f₁ ke f₂ sama tepat dengan kuadrat nilai RMS pada pita tersebut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, daftar periksa satu halaman</li>
+    <li>Luas kurva total ∫₀^∞ G_xx(f) df = σ² = RMS².</li>
+    <li>Akar kuadrat dari luas total menghasilkan nilai overall RMS.</li>
+    <li>Luas segmen pita tertentu menunjukkan kontribusi energi pita tersebut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Area_12 = ∫_{f₁}^{f₂} G_xx(f) df (g²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>x_rms(f₁..f₂) = √[∫_{f₁}^{f₂} G_xx(f) df].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kepadatan Spektral Daya (PSD) dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kepadatan Spektral Daya (PSD) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>PSD datar 0,05 g²/Hz dari 20 Hz hingga 220 Hz (lebar 200 Hz) memiliki luas 0,05 × 200 = 10,0 g², sehingga overall RMS = √10 = 3,16 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pada plot log-log, mata mudah tertipu; hitung luas dalam skala linier atau memakai rumus lereng logaritmik!</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diterapkan langsung pada latihan segi empat Bab 15.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>C. Mengapa Plot PSD Umumnya Berskala Log-Log</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kepadatan Spektral Daya (PSD) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan keuntungan skala logaritmik pada kedua sumbu agar puncak energi rendah dan tinggi terbaca dalam satu grafik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: penentu akhir suku cadang, angka terpilih untuk gambar kerja, perbandingan antar-kandidat</li>
+    <li>Rentang amplitudo PSD industri sering membentang 4 sampai 6 dekade (10⁻⁶ hingga 10⁰ g²/Hz).</li>
+    <li>Garis lurus miring pada log-log menyatakan hukum pangkat f^m (dalam dB/oktaf).</li>
+    <li>Hati-hati menghitung luas secara visual pada kertas log-log.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Slope (dB/oktaf) = 10 log₁₀(G₂ / G₁) / log₂(f₂ / f₁).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Kenaikan +3 dB/oktaf berarti PSD berlipat 2× tiap frekuensi naik 2× (kemiringan +1 pada log-log).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya diambil kasus yang memuat kepadatan Spektral Daya (PSD), lalu kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kepadatan Spektral Daya (PSD) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari f₁ = 10 Hz (0,01 g²/Hz) ke f₂ = 20 Hz (0,02 g²/Hz), kemiringannya adalah +10 log₁₀(2) = +3,01 dB/oktaf.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus integrasi luas untuk lereng dB/oktaf berbeda dari rumus segitiga biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi cara membaca profil uji random vibration Bab 18.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>D. Hubungan PSD dengan Fungsi Autokorelasi (Wiener-Khinchin)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kepadatan Spektral Daya (PSD) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenalkan kaitan transformasi Fourier antara domain waktu acak (autokorelasi) dan domain frekuensi (PSD).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: sudut tekan (derajat), kekasaran permukaan Ra (µm), gaya tangensial (N)</li>
+    <li>R_xx(τ) mengukur seberapa mirip sinyal dengan dirinya sendiri yang digeser waktu τ.</li>
+    <li>Transformasi Fourier dari R_xx(τ) adalah PSD S_xx(f).</li>
+    <li>Nilai autokorelasi di τ = 0 tepat sama dengan nilai mean-square E[x²] = RMS².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_xx(τ) = E[x(t) x(t + τ)]; S_xx(f) = ∫_{-∞}^{∞} R_xx(τ) e^{-j2πfτ} dτ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk derau putih ideal: R_xx(τ) berupa impuls Dirac di τ = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kepadatan Spektral Daya (PSD) dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kepadatan Spektral Daya (PSD) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sinyal acak pita sempit berpusat di 50 Hz menunjukkan kurva autokorelasi berbentuk kosinus 50 Hz yang meluruh perlahan seiring τ membesar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Disajikan konseptual tanpa pembuktian integral kompleks mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Dasar teoretis perbedaan sinyal pita lebar vs pita sempit di Bab 5.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 4 &amp; 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>E. Efek Normalisasi ENBW Jendela pada Estimasi PSD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kepadatan Spektral Daya (PSD) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan alat ukur membagi energi bin dengan lebar pita derau ekuivalen (ENBW), bukan sekadar Δf mentah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, sifat material pada suhu kerja</li>
+    <li>Setiap fungsi jendela melebarkan pita derau: ENBW = k_w × Δf.</li>
+    <li>Jendela Hanning memiliki faktor ENBW = 1,50.</li>
+    <li>Jendela Flat-Top memiliki faktor ENBW = 3,77.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ENBW = k_w · Δf equivalent noise bandwidth (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>G_xx(f_k) = |X(f_k)|²_rms / (ENBW).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya yang memuat kepadatan Spektral Daya (PSD): diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kepadatan Spektral Daya (PSD) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila memakai jendela Hanning pada Δf = 1,0 Hz, energi derau acak dibagi oleh 1,50 Hz agar tinggi PSD tetap akurat dan tidak menggelembung +50%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Software analyzer modern mengoreksi ENBW otomatis, namun skrip manual Python/MATLAB wajib menyertakannya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terhubung dengan pengaturan akuisisi Bab 21 dan Bab 23.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>F. Perbedaan PSD G_xx vs Spektrum Daya Linier (Power Spectrum)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kepadatan Spektral Daya (PSD) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah kesalahan besar mengonversi angka dB atau g²/Hz langsung menjadi g² tanpa mengalikan lebar pita.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pencatatan hasil antara, pemeriksaan defleksi atau kekakuan</li>
+    <li>Power Spectrum bersatuan g² (luas sudah terintegrasi per bin Δf).</li>
+    <li>PSD bersatuan g²/Hz (kepadatan per Hertz).</li>
+    <li>Untuk sinyal sinus murni tunggal, gunakan Power Spectrum; untuk derau acak, gunakan PSD.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>PS(f_k) = G_xx(f_k) × ENBW.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Verifikasi selalu satuan sumbu Y grafik sebelum membandingkan dua laporan berbeda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kepadatan Spektral Daya (PSD) dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kepadatan Spektral Daya (PSD) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Melihat angka &#x27;0,01&#x27; pada sumbu Y PSD berarti 0,01 g²/Hz; pada Δf = 0,5 Hz energi bin tersebut hanya 0,005 g² (RMS bin = 0,071 g).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan mencampur keduanya menyebabkan galat perhitungan RMS sebesar √Δf.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Peringatan langsung sebelum perhitungan RMS di Bab 3.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 11.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>G. Kesalahan Umum Memasukkan Puncak Sinus ke dalam Skala PSD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Pada akhir subbab, pembaca sanggup membedakan kepadatan Spektral Daya (PSD) dari arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya.</p>
+  <p>Menjelaskan mengapa puncak deterministik murni pada kurva PSD tidak memiliki arti densitas tetap karena makin halus Δf makin tinggi puncaknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kepadatan Spektral Daya (PSD)</li>
-    <li>Pokok arti Luasan di Bawah Kurvanya pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: interpolasi antarbaris, pembulatan ke arah aman, satuan kepala kolom</li>
+    <li>Energi sinus terkonsentrasi pada satu garis frekuensi nol-lebar (delta Dirac).</li>
+    <li>Saat Δf dibelah 2, tinggi sinus pada plot PSD melonjak 2× lipat.</li>
+    <li>Untuk sinyal campuran, laporkan sinus dalam satuan RMS dan derau dalam PSD.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — kepadatan Spektral Daya (PSD); arti Luasan di Bawah Kurvanya: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Puncak sinus (g RMS) vs lantai acak (g²/Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Uji dengan mengubah N_lines: bila puncak naik proporsional N_lines, ia adalah sinyal deterministik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya yang memuat kepadatan Spektral Daya (PSD): diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kepadatan Spektral Daya (PSD) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sinyal 1,0 g RMS pada 50 Hz tampil sebesar 1,0 g²/Hz pada Δf = 1 Hz, namun melonjak menjadi 4,0 g²/Hz saat resolusi diperhalus menjadi Δf = 0,25 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pola uji ini adalah trik paling ampuh memisahkan puncak asli dari lantai derau acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kepadatan Spektral Daya (PSD) dan Arti Luasan di Bawah Kurvanya untuk dipakai pada bab berikutnya, "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipertegas kembali pada Bab 12.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 5.</p>
 
   </details>
 
@@ -602,228 +476,181 @@
 <details>
 <summary><h2>Bab 3: Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar; Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar; Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar; Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Nilai RMS adalah ukuran tunggal energi getaran acak yang paling mudah dikomunikasikan, sedangkan integrasi segmen PSD mengungkapkan frekuensi mana yang paling banyak menyumbangkan energi tersebut.</p>
 
   <details>
-  <summary><h3>A. Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>A. Integrasi PSD Datar untuk Menghitung RMS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai RMS Sinyal Acak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai RMS sinyal acak pita lebar ketika profil PSD konstan pada rentang f₁ sampai f₂.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk nilai RMS Sinyal Acak</li>
-    <li>Pokok hubungannya dengan PSD Pita Lebar pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), modul atau diametral pitch, sudut tekan (derajat)</li>
+    <li>Luas persegi panjang = G₀ × (f₂ - f₁).</li>
+    <li>RMS = √[G₀ × (f₂ - f₁)].</li>
+    <li>Trik cepat untuk estimasi orde magnitudo energi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS Sinyal Acak; hubungannya dengan PSD Pita Lebar: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>G₀ tingkat PSD konstan (g²/Hz); BW = f₂ - f₁ lebar pita (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>x_rms = √(G₀ × BW).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS Sinyal Acak dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS Sinyal Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Profil PSD datar G₀ = 0,02 g²/Hz dari 20 Hz hingga 520 Hz (BW = 500 Hz) memberi RMS = √(0,02 × 500) = 3,16 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Eksak bila nilai PSD datar; untuk kurva miring gunakan rumus trapesium linier atau logaritmik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Ke depan, hasilnya diteruskan ke "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Diterapkan lebih rinci dalam latihan Bab 15.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>B. Integrasi PSD Segmen Miring (dB/oktaf)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Pada akhir subbab, pembaca sanggup membedakan nilai RMS Sinyal Acak dari hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar.</p>
+  <p>Menghitung luas area di bawah garis lurus pada grafik log-log PSD tanpa galat trapesium kasar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk nilai RMS Sinyal Acak</li>
-    <li>Pokok hubungannya dengan PSD Pita Lebar pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, beban kerja terukur, batas tegangan izin</li>
+    <li>Kemiringan m = 10 log₁₀(G₂/G₁) / log₂(f₂/f₁).</li>
+    <li>Definisikan eksponen daya s = m / (10 log₁₀ 2) ≈ m / 3,0103.</li>
+    <li>Integrasi eksak membedakan kasus s = -1 (kemiringan -3 dB/oktaf) vs s ≠ -1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — nilai RMS Sinyal Acak; hubungannya dengan PSD Pita Lebar: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>G(f) = G₁ (f / f₁)^s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika s ≠ -1: Area = [G₁ f₁ / (s + 1)] × [(f₂/f₁)^{s+1} - 1].</li>
+    <li>Jika s = -1 (-3 dB/oktaf): Area = G₁ f₁ ln(f₂ / f₁).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS Sinyal Acak dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS Sinyal Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Segmen lereng -3 dB/oktaf dari f₁ = 100 Hz (G₁ = 0,04 g²/Hz) ke f₂ = 200 Hz (G₂ = 0,02 g²/Hz) memiliki luas 0,04×100×ln(2) = 2,773 g² (RMS = 1,67 g).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan memakai rata-rata aritmetika pada rentang dekade lebar dapat meleset &gt; 30%.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Standar perhitungan profil uji getaran acak transportasi Bab 18.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>C. Penjumlahan RMS dari Beberapa Pita Frekuensi Terpisah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai RMS Sinyal Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan nilai RMS dari beberapa sub-pita frekuensi menggunakan metode akar jumlah kuadrat (RSS).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk nilai RMS Sinyal Acak</li>
-    <li>Pokok hubungannya dengan PSD Pita Lebar pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan, pencatatan hasil antara</li>
+    <li>Energi (luas PSD) selalu dijumlahkan secara linier.</li>
+    <li>RMS tidak pernah dijumlahkan langsung secara aljabar.</li>
+    <li>Berguna untuk melacak persentase energi tiap pita (misal rendah, tengah, tinggi).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS Sinyal Acak; hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>RMS_i kontribusi RMS sub-pita ke-i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>RMS_total = √(RMS₁² + RMS₂² + ... + RMS_k²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar diambil kasus yang memuat nilai RMS Sinyal Acak, lalu nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai RMS Sinyal Acak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tiga pita memiliki RMS 1,2 g, 2,0 g, dan 1,6 g. Totalnya adalah √(1,44 + 4,00 + 2,56) = 2,83 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sub-pita tidak boleh saling tumpang tindih agar energi tidak terhitung ganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara nilai RMS Sinyal Acak dan hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Prinsip yang sama dengan hukum Parseval pada FFT.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>D. Batas Kepercayaan Statistik Nilai RMS Rekaman Pendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai RMS Sinyal Acak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa nilai RMS dari rekaman sinyal acak berdurasi terlalu singkat masih berfluktuasi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk nilai RMS Sinyal Acak</li>
-    <li>Pokok hubungannya dengan PSD Pita Lebar pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: catatan kaki tabel, catatan kaki tabel, daerah larangan ekstrapolasi</li>
+    <li>Galat relatif acak ε_r = 1 / (2 √(BT)).</li>
+    <li>B = lebar pita analisis (Hz), T = durasi rekaman total (s).</li>
+    <li>Makin besar produk BT, makin stabil angka RMS terukur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (nilai RMS Sinyal Acak; hubungannya dengan PSD Pita Lebar: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>BT produk bandwidth-waktu (jumlah derajat kebebasan statistik n = 2BT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk galat standar ≤ 5%: BT ≥ 100.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar yang memuat nilai RMS Sinyal Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai RMS Sinyal Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk sinyal pita lebar B = 100 Hz yang direkam T = 2 detik (BT = 200), galat relatif acak taksiran RMS adalah 1/(2√200) = 3,5%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk sinyal pita sempit (B = 1 Hz), dibutuhkan perekaman jauh lebih panjang (T ≥ 100 detik).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar penentuan panjang rekaman pada Bab 21.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 8, hal. 249-260.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>E. Hubungan RMS dengan Simpangan Puncak 3σ (Distribusi Gaussian)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Pada akhir subbab, pembaca sanggup membedakan nilai RMS Sinyal Acak dari hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar.</p>
+  <p>Menaksir beban maksimum sesaat yang hampir pasti tidak terlampaui selama getaran acak Gaussian tunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk nilai RMS Sinyal Acak</li>
-    <li>Pokok hubungannya dengan PSD Pita Lebar pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: pencatatan angka penentu, syarat diterima atau ditolak, faktor keamanan beban tak pasti</li>
+    <li>Peluang sinyal berada di dalam ±1σ adalah 68,3%.</li>
+    <li>Di dalam ±2σ adalah 95,4%.</li>
+    <li>Di dalam ±3σ adalah 99,73% (standar praktis puncak desain).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS Sinyal Acak; hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>σ = x_rms (bila μ = 0); batas desain puncak = 3 × x_rms.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>a_peak,design ≈ 3 × G_rms.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS Sinyal Acak dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS Sinyal Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Komponen elektronik yang mengalami getaran acak 6,0 g RMS sebaiknya dirancang mampu menahan beban puncak statistik setara 3 × 6,0 = 18,0 g.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk sinyal non-Gaussian berimpak (kurtosis &gt; 3), puncak nyata sering menembus 4σ hingga 6σ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar untuk dipakai pada bab berikutnya, "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS Sinyal Acak dan Hubungannya dengan PSD Pita Lebar: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Digunakan bersama kurtosis Bab 4 dan kelelahan tiga-pita Bab 19.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 3.5.</p>
 
   </details>
 
@@ -832,269 +659,215 @@
 <details>
 <summary><h2>Bab 4: Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas; Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas; Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas; Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Nilai RMS bisa tetap tampak tenang ketika bantalan mulai retak ringan dan memicu tumbukan mikro sesaat. Kurtosis menangkap keekoran puncak tajam sinyal tersebut jauh lebih dini.</p>
 
   <details>
-  <summary><h3>A. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Definisi Momen Keempat dan Nilai Kurtosis Baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Pada akhir subbab, pembaca sanggup membedakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas.</p>
+  <p>Merumuskan kurtosis sebagai ukuran ketajaman distribusi amplitudo dan beratnya ekor (tail heaviness) sinyal waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, catatan kaki tabel</li>
+    <li>Kurtosis baku (Pearson) K = E[(x - μ)⁴] / σ⁴.</li>
+    <li>Excess kurtosis = K - 3 (bernilai 0 untuk distribusi Gaussian).</li>
+    <li>Selalu pastikan perangkat lunak memakai definisi baku (3) atau excess (0).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>K kurtosis tanpa dimensi; μ rata-rata; σ standar deviasi (RMS bila μ = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>K = [ (1/N) Σ (x_i - μ)⁴ ] / [ (1/N) Σ (x_i - μ)² ]².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas yang memuat kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sinyal derau acak Gaussian murni memiliki K = 3,0, sedangkan gelombang sinus murni memiliki K = 1,5 (lebih tumpul dari lonceng Gaussian).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Karena berpangkat 4, satu glitch listrik atau ketukan sensor dapat mendongkrak K melonjak tajam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Ke depan, hasilnya diteruskan ke "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diterapkan sebagai pelengkap crest factor Bab 1C.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Interpretasi Nilai Kurtosis pada Kondisi Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan rentang kurtosis tipikal untuk sinyal sehat, acak, hingga cacat impak dini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, margin terhadap beban puncak</li>
+    <li>K ≈ 1,5: didominasi sinus murni (unbalance).</li>
+    <li>K ≈ 3,0: derau acak Gaussian normal.</li>
+    <li>K &gt; 3,5–5,0+: keberadaan lonjakan impak tajam (misal goresan awal bantalan/gigi).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ambang perhatian awal K ≥ 4,0 (definisi baku).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pantau nilai K bersama RMS; K sensitif pada tahap dini cacat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas diambil kasus yang memuat kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman, lalu kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat cacat kulit bantalan pertama kali muncul, RMS mungkin hanya naik dari 1,2 menjadi 1,3 mm/s, tetapi kurtosis dapat melonjak dari 3,0 menjadi 6,5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pada tahap cacat lanjut yang sudah sangat kasar, tumbukan saling bertindih sehingga K dapat kembali turun mendekati 3,0!</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan keterbatasan kurtosis bila dilihat sendirian tanpa RMS.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Wiley, Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Mengapa Kurtosis Peka pada Impak Pendek Berenergi Kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami pengaruh aljabar pangkat empat terhadap rasio lonjakan tinggi sesaat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, pitting atau skor, deformasi permanen</li>
+    <li>Puncak 5σ menyumbang 5⁴ = 625× pada pembilang kurtosis, tetapi hanya 5² = 25× pada pembilang RMS.</li>
+    <li>Impak jarang selama 1% durasi tetap mendongkrak K drastis.</li>
+    <li>Lebih stabil terhadap satu puncak tunggal ekstrem dibanding crest factor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio sensitivitas puncak: pangkat 4 (K) vs pangkat 2 (RMS).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Uji pengaruh outlier: buang satu sampel artefak listrik dan hitung ulang K.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu lonjakan 10σ pada 1 sampel dari 10.000 sampel menambah varians hanya 1%, tetapi menaikkan nilai kurtosis sebesar +1,0 penuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Wajib memeriksa sinyal waktu untuk memastikan kenaikan K bukan berasal dari sentuhan kabel atau gangguan listrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Kaitan langsung dengan pencegahan artefak kabel Buku 33 Bab 12.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 3.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Perbandingan Kurtosis vs Crest Factor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kelebihan statistik kurtosis yang merata-ratakan seluruh rekaman terhadap crest factor yang hanya memakai satu puncak tertinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: perkakas pemasangan, kapasitas beban dinamis, perkakas pemasangan</li>
+    <li>Crest factor hanya bergantung pada satu titik |x|_max (sangat rapuh oleh outlier).</li>
+    <li>Kurtosis mengikutsertakan seluruh N sampel rekaman.</li>
+    <li>Keduanya ideal dipakai berdampingan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CF = x_peak / x_rms; K = momen ke-4 / σ⁴.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk sinyal sinus murni: CF = 1,414 dan K = 1,5.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada rekaman uji yang memiliki satu glitch besar, CF melesat tidak wajar sementara kurtosis berubah lebih proporsional sesuai kepadatan impuls.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai CF dan K sama-sama kehilangan makna bila sinyal mengalami clipping ADC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Diterapkan pada pemeriksaan statistik amplitudo Bab 16.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Pengaruh Bandpass Filter pada Nilai Kurtosis (Pengantar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan secara singkat mengapa kurtosis dihitung pada pita frekuensi tinggi lebih tajam mengungkap impak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, pemeriksaan orde besaran, catatan pada lembar hitung</li>
+    <li>Di pita lebar penuh, sinus besar 1× RPM mengaburkan impuls mikro frekuensi tinggi (menarik K turun ke 1,5).</li>
+    <li>Menyaring sinyal di atas 1–2 kHz mengisolasi impuls sehingga K melonjak.</li>
+    <li>Dasar konseptual teknik spectral kurtosis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Filtered kurtosis pada pita frekuensi resonansi bantalan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Selalu catat pita frekuensi yang dipakai saat melaporkan nilai kurtosis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas diambil kasus yang memuat kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bantalan rusak pada kipas dengan unbalance kuat mungkin hanya memiliki K = 2,2 pada pita 10–1.000 Hz, namun melonjak ke K = 9,0 setelah difilter di pita 2–8 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis spectral kurtosis / kurtogram mendalam berada di ranah Perawatan Prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjaga disiplin batas cakupan analisis spektrum lanjut.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>F. Kesalahan Umum Mengabaikan Jumlah Sampel dan Bias DC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Pada akhir subbab, pembaca sanggup membedakan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas.</p>
+  <p>Memastikan rekaman cukup panjang dan nilai rata-rata μ dikurangkan (detrend) sebelum menghitung kurtosis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, tanda tegangan terbalik, diameter dalam dan luar tertukar</li>
+    <li>Offset DC besar mendistorsi momen ke-2 dan ke-4 bila tidak dihilangkan.</li>
+    <li>Rekaman terlalu pendek menghasilkan varians estimasi K yang besar.</li>
+    <li>Gunakan minimal beberapa ribu sampel independen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Detrending pengurangan nilai rata-rata μ sebelum pemangkatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Selalu hitung σ dan K pada sinyal y_i = x_i - mean(x).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas diambil kasus yang memuat kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menghitung kurtosis pada rekaman pendek 200 sampel derau Gaussian dapat memberi nilai acak antara 2,2 hingga 4,5 tanpa ada cacat fisik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan durasi rekaman panjang yang dibahas pada Bab 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas untuk dipakai pada bab berikutnya, "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kurtosis Sinyal Getaran sebagai Petunjuk Impak Berkala Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsistensi akuisisi data statistik yang sahih.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 4.</p>
 
   </details>
 
@@ -1103,322 +876,250 @@
 <details>
 <summary><h2>Bab 5: Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak; Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak; Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak; Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedakan energi acak pita lebar (white noise, turbulensi) dari proses acak pita sempit (struktur teresonansi) sangat penting karena keduanya memberi bentuk sinyal waktu dan respons lelah berbeda.</p>
 
   <details>
-  <summary><h3>A. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>A. Karakteristik Proses Acak Pita Lebar (Broadband)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Pita Lebar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali sinyal acak yang energinya tersebar merata melintasi rentang frekuensi luas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, perkakas pemasangan</li>
+    <li>Derau putih ideal memiliki PSD konstan untuk semua frekuensi.</li>
+    <li>Dalam praktik, band-limited white noise datar pada rentang tertentu (misal 20–2.000 Hz).</li>
+    <li>Bentuk gelombang waktu tampak padat dan tidak teratur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>BW / f_c rasio lebar pita terhadap frekuensi pusat besar (≫ 0,2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cek kerataan kurva PSD melintasi satu dekade frekuensi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Pita Lebar dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Pita Lebar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Getaran kavitasi atau aliran fluida turbulen dalam pipa bertekanan menghasilkan PSD broadband mendatar di rentang 200–2.000 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Derau putih ideal tak berhingga tidak ada di alam karena energinya tak terbatas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Pembanding utama terhadap spektrum pita sempit pada Subbab 5B.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>B. Karakteristik Proses Acak Pita Sempit (Narrowband)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrum Pita Lebar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali sinyal acak yang energinya terkumpul di sekitar satu frekuensi pusat f_0 (misalnya respons resonansi struktur).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, pemeriksaan orde besaran, pemeriksaan orde besaran</li>
+    <li>Bentuk sinyal waktu mirip sinusoid berfrekuensi f_0 tetapi amplitudonya mengembang-kempis secara acak.</li>
+    <li>Satu siklus waktu hanya berpotongan dengan sumbu nol sekitar 2× f_0 per detik.</li>
+    <li>Selubung amplitudo mengikuti distribusi Rayleigh (bila sinyal Gaussian).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BW_3dB = 2ζ f_n lebar pita setengah daya pada resonansi SDOF.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Rasio lebar pita relatif = Δf_3dB / f_n = 2ζ = 1 / Q.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak diambil kasus yang memuat spektrum Pita Lebar, lalu spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Pita Lebar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Struktur berfrekuensi alami 100 Hz (ζ = 0,02) yang diterpa white noise menghasilkan output pita sempit berlebar pita hanya 4 Hz (98–102 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Diperlukan durasi perekaman jauh lebih panjang untuk menstabilkan estimasi PSD puncak sempit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara spektrum Pita Lebar dan pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan sifat filter resonansi pada Bab 6.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>C. Derau Putih vs Derau Merah/Merah Muda (Pink Noise)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Pita Lebar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenal pola penurunan energi PSD terhadap frekuensi pada sinyal alam dan lingkungan industri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, pemeriksaan sebelum rakit, daftar periksa satu halaman</li>
+    <li>White noise: 0 dB/oktaf (PSD datar).</li>
+    <li>Pink noise: -3 dB/oktaf (energi sama tiap pita oktaf).</li>
+    <li>Brownian/red noise: -6 dB/oktaf (didominasi frekuensi sangat rendah).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kemiringan spektrum PSD dalam dB/oktaf.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Konversi kecepatan ke percepatan menaikkan kemiringan PSD sebesar +6 dB/oktaf (pengali ω²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak diambil kasus yang memuat spektrum Pita Lebar, lalu spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Pita Lebar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>PSD perpindahan datar (0 dB/oktaf) setara dengan PSD kecepatan +6 dB/oktaf dan PSD percepatan +12 dB/oktaf.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penting diperhatikan saat mengonversi profil uji lintas satuan x, v, a.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara spektrum Pita Lebar dan pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Terkait langsung dengan integrasi sinyal Bab 2C.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>D. Frekuensi Lintas-Nol (Zero-Crossing) dan Jumlah Puncak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Pita Lebar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan statistik rata-rata laju lintas-nol (f_0+) dan rasio ketidakteraturan α untuk menilai apakah sinyal mendekati pita sempit atau lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: rekaman alasan teknis, kemudahan pasang dan ganti, perbandingan antar-kandidat</li>
+    <li>Sinyal pita sempit: jumlah puncak positif per detik ≈ f_0+ (α ≈ 1).</li>
+    <li>Sinyal pita lebar: banyak puncak kecil menumpang di atas gelombang utama (α ≪ 1).</li>
+    <li>Digunakan sebagai masukan perhitungan umur lelah (fatigue).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>α = f_0+ / ν_p faktor ketidakteraturan (irregularity factor) ∈ [0, 1].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung momen spektral m_k = ∫ f^k G(f) df; f_0+ = √(m₂ / m₀), ν_p = √(m₄ / m₂).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak yang memuat spektrum Pita Lebar: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Pita Lebar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk respons resonansi murni berredaman kecil, nilai α sangat dekat dengan 0,98–0,99 sehingga siklus tegangan mudah dihitung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk sinyal pita lebar (α &lt; 0,7), perhitungan lelah wajib memakai metode rainflow atau Dirlik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar pengantar analisis kelelahan acak Bab 19.</p>
+  <p><strong>Sumber:</strong> Dirlik, T. (1985) &amp; Newland, D. E. (1993), Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>E. Distribusi Selubung Rayleigh pada Proses Pita Sempit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Pita Lebar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peluang puncak amplitudo sinyal acak pita sempit Gaussian mengikuti kurva Rayleigh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: jari-jari fillet (mm), sudut tekan (derajat), lebar muka (mm)</li>
+    <li>Puncak sesaat selalu positif dengan rata-rata puncak = 1,253 σ.</li>
+    <li>Peluang puncak melebihi level a adalah exp(-a² / (2σ²)).</li>
+    <li>Berguna untuk memprediksi berapa kali puncak melampaui batas kritis dalam 1 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>p(A) = (A/σ²) exp(-A²/(2σ²)) fungsi rapat probabilitas Rayleigh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>P(A &gt; kσ) = exp(-k² / 2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak diambil kasus yang memuat spektrum Pita Lebar, lalu spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Pita Lebar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Peluang satu puncak melampaui 3σ adalah exp(-4,5) = 1,11%, dan melampaui 4σ hanya exp(-8) = 0,0335%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya sahih untuk sinyal acak Gaussian pita sempit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diterapkan pada estimasi puncak rekaman panjang Bab 16.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>F. Perbandingan Pita Lebar vs Pita Sempit pada Resolusi FFT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Pada akhir subbab, pembaca sanggup membedakan spektrum Pita Lebar dari pita Sempit pada Data Getaran Acak: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak.</p>
+  <p>Memastikan resolusi Δf jauh lebih sempit daripada lebar pita setengah daya Δf_3dB puncak resonansi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, koefisien gesek permukaan kontak, kondisi tumpuan ujung</li>
+    <li>Bila Δf &gt; Δf_3dB, puncak resonansi terpotong dan tinggi PSD terukur jauh lebih rendah dari aslinya.</li>
+    <li>Aturan praktis: gunakan minimal 4–8 bin frekuensi di dalam puncak 3 dB (Δf ≤ BW_3dB / 4).</li>
+    <li>Mengurangi bias error estimasi PSD.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bias error spektral akibat resolusi terlalu kasar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek Δf ≤ (2ζ f_n) / 4 = 0,5 ζ f_n.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak diambil kasus yang memuat spektrum Pita Lebar, lalu spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Pita Lebar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Puncak resonansi f_n = 100 Hz dengan ζ = 0,02 memiliki BW_3dB = 4 Hz; resolusi FFT wajib diatur Δf ≤ 1,0 Hz (lebih baik 0,5 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan ini menjadi inti pemilihan lebar pita analisis pada Bab 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori pita sempit ke praktik setting analyzer.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 8.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>G. Mengapa Analisis Pita Oktaf Dipakai pada Getaran Lingkungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrum Pita Lebar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami penggunaan pita 1/1 dan 1/3 oktaf untuk merangkum energi lebar pita pada kabin kendaraan dan akustik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk spektrum Pita Lebar</li>
-    <li>Pokok pita Sempit pada Data Getaran Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pencatatan hasil antara, pembulatan ukuran ke standar</li>
+    <li>Lebar pita 1/3 oktaf bertambah sebanding frekuensi pusat (23% f_c).</li>
+    <li>Menyederhanakan kurva PSD bergerigi menjadi batang-batang bersih.</li>
+    <li>Kurang tajam untuk memisahkan harmonik mesin rapat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — spektrum Pita Lebar; pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_upper = 2^{1/3} f_lower ≈ 1,26 f_lower (1/3 oktaf).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan 1/3 oktaf untuk kenyamanan lingkungan dan PSD pita sempit untuk evaluasi resonansi komponen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak diambil kasus yang memuat spektrum Pita Lebar, lalu spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Pita Lebar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada f_c = 100 Hz, satu pita 1/3 oktaf mencakup frekuensi 89,1 Hz hingga 112,2 Hz (lebar pita 23,1 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan memakai pita 1/3 oktaf untuk diagnosis celah bantalan atau 2× RPM vs 100 Hz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak untuk dipakai pada bab berikutnya, "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektrum Pita Lebar dan Pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara spektrum Pita Lebar dan pita Sempit pada Data Getaran Acak: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup pembahasan lebar pita spektrum sebelum respons SDOF Bab 6.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 21.</p>
 
   </details>
 
@@ -1427,223 +1128,180 @@
 <details>
 <summary><h2>Bab 6: Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar; Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar; Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar; Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sistem linier bertindak sebagai pengali fungsi transfer |H(f)|² terhadap PSD masukan. Bab ini memperkenalkan relasi input-output acak dan persamaan Miles sebagai alat hitung cepat klasik.</p>
 
   <details>
-  <summary><h3>A. Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>A. Relasi Input-Output PSD pada Sistem Linier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan hubungan mendasar antara PSD masukan G_xx(f) dan PSD keluaran G_yy(f) melalui kuadrat fungsi respons frekuensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, penentu akhir suku cadang, alasan kandidat gugur</li>
+    <li>G_yy(f) = |H(f)|² · G_xx(f).</li>
+    <li>Tidak bergantung pada informasi fasa masukan.</li>
+    <li>Resonansi sistem memperkuat energi masukan lokal sebesar Q² = 1/(2ζ)².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H(f) fungsi respons frekuensi (FRF); Q = 1/(2ζ) faktor amplifikasi kualitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk sistem linier tanpa korelasi antar sumber: G_out(f) = |H(f)|² G_in(f).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar diambil kasus yang memuat respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir, lalu respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika struktur memiliki Q = 10 (ζ = 0,05) di f_n = 50 Hz, PSD percepatan keluaran tepat di 50 Hz melonjak hingga 10² = 100× lebih tinggi dari PSD masukan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk sistem linier invarian waktu (LTI).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Ke depan, hasilnya diteruskan ke "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Landasan penurunan persamaan Miles pada Subbab 6B.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 6.1, hal. 173-179.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>B. Persamaan Miles untuk Estimasi Cepat G_rms Keluaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai percepatan RMS keluaran sistem SDOF ketika diterpa masukan white noise datar di sekitar f_n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), jari-jari fillet (mm), putaran poros (rpm)</li>
+    <li>Rumus Miles: G_rms,out = √[(π/2) · f_n · Q · P_in].</li>
+    <li>Cocok untuk saringan cepat desain dudukan komponen elektronik atau braket.</li>
+    <li>Sangat akurat bila PSD masukan datar dalam ±1 oktaf di sekitar f_n.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_n frekuensi alami (Hz); Q = 1/(2ζ); P_in PSD percepatan masukan di f_n (g²/Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>G_rms,out = √[(π / 2) × f_n × Q × P_in].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar yang memuat respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Braket elektronik (f_n = 200 Hz, Q = 10) dikenai PSD datar P_in = 0,04 g²/Hz menghasilkan keluaran G_rms = √[(π/2)×200×10×0,04] = √125,66 = 11,21 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan Miles mengasumsikan redaman ringan dan spektrum masukan datar; tidak bekerja terbalik dari output ke input.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Alat verifikasi cepat terhadap hasil simulasi random vibration FEA.</p>
+  <p><strong>Sumber:</strong> Miles, J. W. (1954), J. Aeronaut. Sci. 21(11) &amp; Rao, S. S. (2018), Subbab 14.6.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>C. Koreksi Nilai Desain 3σ dari Hasil Persamaan Miles</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengubah G_rms hasil persamaan Miles menjadi beban percepatan puncak statistik 3σ untuk pemeriksaan tegangan statik ekuivalen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, rentang putaran operasi, koefisien gesek permukaan kontak</li>
+    <li>G_peak,3σ = 3 × G_rms,out.</li>
+    <li>Peluang beban sesaat berada di bawah nilai ini adalah 99,73%.</li>
+    <li>Gaya ekuivalen F_eq = m × G_peak,3σ × g.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>G_peak,3σ beban puncak 3-sigma (g).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>G_peak,3σ = 3 × √[(π/2) · f_n · Q · P_in].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk braket 6B (G_rms = 11,21 g RMS), beban puncak desain 3σ adalah 33,63 g.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bersifat konservatif untuk satu mode tunggal, namun tidak memperhitungkan kontribusi mode-mode tinggi pada sistem MDOF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Dihubungkan ke analisis kelelahan 3-pita Bab 19.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 3.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>D. Estimasi Simpangan Relatif RMS (X_rms)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung celah gerak bebas minimum agar komponen di atas isolator tidak membentur casing selama getaran acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pemeriksaan satuan tiap langkah</li>
+    <li>z_rms (m) = 9,81 × G_rms,out / (2π f_n)².</li>
+    <li>Dalam milimeter: z_rms (mm) ≈ 248,4 × G_rms,out / f_n².</li>
+    <li>Celah bebas desain minimum disarankan ≥ 3 × z_rms.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>z_rms simpangan relatif RMS (mm); f_n frekuensi alami (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>z_3σ (mm) = 3 × 248,4 × G_rms,out / f_n².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar yang memuat respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dudukan isolator elektronik (f_n = 25 Hz) dengan G_rms,out = 2,0 g memiliki z_rms = 0,79 mm dan simpangan puncak 3σ = 2,38 mm (siapkan celah ≥ 2,5 mm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan ini akurat untuk mode pertama dominan berredaman kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pencegahan benturan stopper seperti pada Buku 33 Bab 3G.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.6.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>E. Kapan Persamaan Miles Meleset (Aturan Satu Oktaf)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Pada akhir subbab, pembaca sanggup membedakan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar.</p>
+  <p>Menentukan kondisi saat spektrum PSD masukan miring tajam atau berlekuk sehingga wajib integrasi numerik penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, skala sumbu grafik, nomor tabel dan edisi standar</li>
+    <li>Jika PSD berubah drastis di rentang [0,5 f_n; 2 f_n], rumus Miles dapat meleset besar.</li>
+    <li>Pada sistem berredaman besar (Q &lt; 5), energi di luar puncak f_n ikut mendominasi.</li>
+    <li>Lakukan integrasi numerik Σ |H(f_k)|² G_in(f_k) Δf untuk akurasi penuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan satu oktaf (one-octave rule): cek kerataan PSD dari f_n/√2 ke √2·f_n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bila rasio PSD maksimum/minimum di pita satu oktaf &gt; 2, gunakan integrasi numerik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar diambil kasus yang memuat respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel, lalu respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika f_n berada tepat di tepi tebing cutoff PSD masukan (misal 20 Hz), Miles menaksir terlalu tinggi karena tidak tahu energi di bawah 20 Hz bernilai nol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Miles hanyalah estimasi awal yang cepat, bukan pengganti analisis akhir untuk spektrum berbentuk kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar untuk dipakai pada bab berikutnya, "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan respon Sistem Satu Derajat Kebebasan terhadap Eksitasi Acak Tingkat Pengantar dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi verifikasi hasil getaran acak Bab 18.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 6.1.</p>
 
   </details>
 
@@ -1652,269 +1310,215 @@
 <details>
 <summary><h2>Bab 7: Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan; Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan; Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan; Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Suara dengung &#x27;wuu-wuu-wuu&#x27; pada ruangan berisi dua pompa kembar yang berputar sedikit berbeda adalah wujud nyata fenomena beating. Bab ini menjelaskan matematika dan bahaya salah ukurnya.</p>
 
   <details>
-  <summary><h3>A. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>A. Persamaan Matematika dan Frekuensi Denyut f_beat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan identitas penjumlahan trigonometri untuk dua gelombang sinus berfrekuensi f₁ dan f₂ yang berdekatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
+    <li>A sin(2πf₁t) + A sin(2πf₂t) = 2A cos[π(f₁-f₂)t] sin[π(f₁+f₂)t].</li>
+    <li>Frekuensi pembawa (carrier): f_avg = (f₁ + f₂) / 2.</li>
+    <li>Frekuensi selubung denyut (beat): f_beat = |f₁ - f₂|.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_beat = |f₁ - f₂| (Hz); T_beat = 1 / f_beat periode denyut (s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Amplitudo puncak total naik hingga 2A saat sefasa, lalu turun ke nol saat berlawanan fasa 180°.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan yang memuat fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua pompa identik berputar pada 1.480 RPM (24,67 Hz) dan 1.495 RPM (24,92 Hz) menciptakan denyutan keras setiap T_beat = 1 / 0,25 = 4,0 detik (f_beat = 0,25 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku paling dramatis bila kedua sumber memiliki amplitudo yang sebanding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Ke depan, hasilnya diteruskan ke "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Terhubung dengan superposisi harmonik Bab 8.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 3.2, hal. 270-273.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>B. Efek Amplitudo Tidak Sama (Beat Modulasi Parsial)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas maksimum dan minimum selubung ketika dua sumber memiliki amplitudo berbeda A₁ dan A₂.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, daerah larangan ekstrapolasi</li>
+    <li>Amplitudo puncak maksimum: A_max = A₁ + A₂.</li>
+    <li>Amplitudo lembah minimum: A_min = |A₁ - A₂|.</li>
+    <li>Persen modulasi = [(A_max - A_min)/(A_max + A_min)] × 100%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>A₁, A₂ amplitudo kedua komponen sinus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>RMS gabungan rata-rata jangka panjang = √[(A₁² + A₂²)/2] (bila A₁, A₂ adalah 0-P).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Campuran gelombang 3,0 mm/s dan 1,0 mm/s berfrekuensi selisih 0,5 Hz menghasilkan selubung berayun antara 2,0 mm/s dan 4,0 mm/s setiap 2 detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pembacaan sesaat pada vibrometer saku dapat tampak berubah-ubah liar bila waktu rata-rata lebih pendek dari T_beat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Mencegah salah catat nilai ISO 20816 saat mesin kembar berjalan.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>C. Mengapa Pengukuran Beating Memerlukan Waktu Rekam Panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan durasi minimum perekaman spektrum FFT agar dua puncak f₁ dan f₂ tidak menyatu menjadi satu puncak lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, margin terhadap beban puncak, syarat diterima atau ditolak</li>
+    <li>Resolusi wajib lebih halus daripada f_beat: Δf ≤ f_beat / 3.</li>
+    <li>Karena T = 1/Δf, waktu rekam minimal T ≥ 3 / f_beat.</li>
+    <li>Contoh: selisih 0,25 Hz butuh T ≥ 12 detik per blok!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Δf ≤ |f₁ - f₂| / 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan N_lines besar (3.200 atau 6.400) dengan f_max rendah agar Δf cukup halus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan diambil kasus yang memuat fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman, lalu fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada f_beat = 0,5 Hz, merekam blok hanya 1 detik (Δf = 1,0 Hz) menyatukan kedua puncak menjadi satu bukit tunggal; merekam 6 detik (Δf = 0,167 Hz) memisahkan kedua puncak secara tajam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan langsung kriteria resolusi Bab 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga akurasi identifikasi dua mesin kembar atau frekuensi slip motor (Bab 11).</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>D. Beating pada Motor Induksi (Slip Frequency vs 2× Line Freq)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan penyebab klasik denyut bunyi dan getaran pada motor listrik 2 kutub.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, pola kegagalan tipikal, deformasi permanen</li>
+    <li>Frekuensi sinkron 2-kutub (50 Hz) = 3.000 RPM; motor berputar di bawahnya (misal 2.970 RPM = 49,5 Hz).</li>
+    <li>2× RPM (99,0 Hz) berdekatan dengan 2× frekuensi listrik (100,0 Hz).</li>
+    <li>Menghasilkan f_beat = 1,0 Hz (atau 2× frekuensi slip f_s).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_slip = (N_sync - N_actual) / 60; f_p = p × f_slip (pole pass frequency).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Uji matikan daya listrik sesaat: komponen 2× line freq hilang instan (&lt; 0,1 s), sedangkan komponen mekanik meluruh lambat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 2.970 RPM pada grid 50 Hz menunjukkan denyut amplitudo 1 kali per detik akibat interferensi 99 Hz mekanis dan 100 Hz elektromagnetik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menghubungkan fenomena beating dengan harmonisa listrik Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Rujukan penting pada analisis spektrum motor listrik.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>E. Cara Mengurangi Gangguan Beating di Lapangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Pada akhir subbab, pembaca sanggup membedakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan.</p>
+  <p>Memberikan solusi operasional cepat untuk menghilangkan fenomena denyut yang mengganggu penghuni atau sensor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: perkakas pemasangan, kelas toleransi komponen, alternatif merek setara</li>
+    <li>Ubah kecepatan salah satu unit VFD sebesar 2–5% untuk menjauhkan f_beat ke rentang tidak mengganggu.</li>
+    <li>Pasang isolator getaran agar energi dari unit A tidak merambat ke rangka unit B.</li>
+    <li>Lakukan balancing presisi pada unit beramplitudo terbesar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Decoupling getaran mekanis antar dua fondasi mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Verifikasi dengan uji ON/OFF tunggal masing-masing unit terlebih dahulu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan yang memuat fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menggeser frekuensi VFD pompa kedua dari 49,0 Hz ke 47,0 Hz mengubah denyut lambat menjengkelkan 0,5 Hz menjadi 2,0 Hz yang jauh lebih tenang secara persepsi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa agar frekuensi baru tidak jatuh tepat pada kecepatan kritis atau resonansi pipa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait langsung dengan isolasi rangka Buku 33.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 3.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>F. Beating pada Respons Getaran Transien Mendekati Resonansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Pada akhir subbab, pembaca sanggup membedakan fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan.</p>
+  <p>Menjelaskan beating yang terjadi saat gaya eksitasi harmonik ω sedikit berbeda dari frekuensi alami ω_n sistem berredaman sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, pemeriksaan orde besaran</li>
+    <li>Solusi lengkap = respons transien bebas (ω_n) + respons tunak paksa (ω).</li>
+    <li>Interferensi keduanya membentuk denyut f_beat = |ω - ω_n|/(2π).</li>
+    <li>Denyut akhirnya menghilang seiring peluruhan redaman e^{-ζω_n t}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>τ_decay = 1 / (ζ ω_n) konstanta waktu peluruhan transien.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Amplitudo puncak sesaat beat dapat mencapai hampir 2× amplitudo tunak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sistem berredaman kecil (ζ = 0,01, f_n = 10 Hz) yang didorong gaya 10,5 Hz mengalami denyut 0,5 Hz yang baru tenang setelah sekitar 50 detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pada sistem berredaman sedang (ζ &gt; 0,05), transien cepat menghilang sehingga beating resonan jarang terlihat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan untuk dipakai pada bab berikutnya, "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fenomena Berdenyut (Beating) dari Dua Harmonik Berfrekuensi Berdekatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dasar pemahaman respons transien sebelum nonlinier Bab 9.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 3.2.</p>
 
   </details>
 
@@ -1923,319 +1527,250 @@
 <details>
 <summary><h2>Bab 8: Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya; Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya; Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya; Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Satu spektrum FFT dengan 1× dan 2× RPM dapat menghasilkan bentuk gelombang waktu yang sangat berbeda tergantung beda fasa relatifnya. Bab ini menghubungkan spektrum frekuensi dengan bentuk gelombang waktu.</p>
 
   <details>
-  <summary><h3>A. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>A. Pengaruh Beda Fasa pada Superposisi 1× dan 2×</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok superposisi Harmonik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa amplitudo puncak (dan crest factor) sinyal waktu bergantung tajam pada sudut fasa φ di antara harmonik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, panas berlebih, keausan berlebih</li>
+    <li>x(t) = A₁ sin(ωt) + A₂ sin(2ωt + φ).</li>
+    <li>Walaupun RMS total tetap sama untuk semua nilai φ, puncak positif/negatif berubah drastis.</li>
+    <li>Fasa φ penting saat membaca bentuk gelombang misalignment atau retak poros.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>φ beda fasa relatif harmonik ke-2 terhadap fundamental.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>RMS_total = √[(A₁² + A₂²)/2] tidak bergantung pada φ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus superposisi Harmonik dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data superposisi Harmonik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada A₁ = 2,0 mm/s dan A₂ = 1,0 mm/s, RMS selalu 1,58 mm/s, tetapi puncak maksimum berubah dari ~2,6 mm/s menjadi ~3,0 mm/s saat φ digeser.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Spektrum amplitudo FFT biasa membuang informasi fasa φ sehingga tidak bisa membedakan kedua sinyal tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan pembaca memaknai spektrum non-linier dan kelonggaran Bab 17.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>B. Konstruksi Gelombang Kotak dan Segitiga dari Deret Fourier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai superposisi Harmonik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara kualitatif mengapa gaya kejut periodik atau tumbukan menghasilkan deret harmonik ganjil/genap panjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, kelas toleransi komponen, perkakas pemasangan</li>
+    <li>Gelombang kotak simetris tersusun dari harmonik ganjil (1, 3, 5, 7, ...) beramplitudo 1/n.</li>
+    <li>Sudut tajam pada gelombang waktu selalu membutuhkan harmonik frekuensi tinggi.</li>
+    <li>Ciri penting untuk mengenali benturan kelonggaran atau gesekan (rubbing).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Deret Fourier: x(t) = a₀ + Σ [a_n cos(nωt) + b_n sin(nωt)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Makin tajam puncak gelombang waktu (truncated/clipped), makin panjang ekor harmoniknya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya diambil kasus yang memuat superposisi Harmonik, lalu superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi Harmonik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sinyal sinus yang terpotong rata di puncak atas (karena benturan stopper atau clipping ADC) langsung memunculkan deret puncak 3×, 5×, 7×, dan 9× RPM pada spektrum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan inspeksi gelombang waktu untuk membedakan clipping alat dari kelonggaran mekanik nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Jembatan langsung ke ketidaklinieran kelonggaran Bab 17 dan Bab 22.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 1.11.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>C. Prinsip Superposisi pada Sistem Linier vs Runtuhnya pada Nonlinier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi Harmonik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan syarat sahih superposisi: sistem linier memberi respons f(x₁ + x₂) = f(x₁) + f(x₂), sementara sistem nonlinier menciptakan frekuensi baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, kondisi batas idealisasi, sumber selisih utama</li>
+    <li>Pada sistem linier, input 10 Hz + 25 Hz hanya menghasilkan output di 10 Hz dan 25 Hz.</li>
+    <li>Pada sistem nonlinier, muncul frekuensi kombinasi penjumlahan/selisih (15 Hz, 35 Hz) dan harmonik baru (20 Hz, 30 Hz, 50 Hz).</li>
+    <li>Ciri khas utama untuk mendeteksi perilaku nonlinier.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Frekuensi kombinasi: |m·f₁ ± n·f₂| (intermodulation products).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Uji superposisi: gandakan amplitudo gaya masukan; jika keluaran tidak naik tepat 2× lipat, sistem bersifat nonlinier.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya yang memuat superposisi Harmonik: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi Harmonik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua frekuensi 10 Hz dan 25 Hz yang masuk ke bantalan longgar dapat membangkitkan puncak baru pada 15 Hz (25-10) dan 35 Hz (25+10) yang tidak ada pada masing-masing sumber.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Superposisi gagal penuh bila terdapat celah benturan atau pegas nonlinier kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi pengantar langsung ke Bab 9 (pegas nonlinier).</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>D. Asimetri Gelombang Waktu (Truncated Waveform)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Pada akhir subbab, pembaca sanggup membedakan superposisi Harmonik dari bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya.</p>
+  <p>Mengenali puncak gelombang waktu yang terpotong hanya di satu sisi (atas atau bawah) sebagai tanda fisik pembatas gerak satu arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, pemeriksaan sebelum rakit, pembacaan alat ukur</li>
+    <li>Bila poros membentur dinding/bantalan di sisi bawah saja, bagian bawah gelombang tampak rata/terpotong.</li>
+    <li>Menciptakan komponen harmonik genap (2×, 4×, 6×) dan ganjil sekaligus.</li>
+    <li>Nilai kemiringan distribusi (skewness) menyimpang dari nol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Skewness S_k = E[(x - μ)³] / σ³ (simetris = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa gelombang waktu mentah tanpa rata-rata saat terlihat banyak harmonik 1×–10× pada FFT.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya diambil kasus yang memuat superposisi Harmonik, lalu superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi Harmonik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Poros yang mengangkat dan memukul rumah bantalan hanya pada setengah siklus menghasilkan skewness negatif/positif mencolok beserta tangga harmonik panjang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa juga polaritas sensor bila melihat asimetri tak terduga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara superposisi Harmonik dan bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kaitan langsung dengan kelonggaran mekanik pada Bab 17 &amp; Bab 22.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>E. Penjumlahan Vektor Fasor Dua Sumber Satu Frekuensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi Harmonik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan penjumlahan dua gelombang sinus berfrekuensi sama menggunakan diagram fasor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, penentu akhir suku cadang, kemudahan pasang dan ganti</li>
+    <li>R = √(A₁² + A₂² + 2 A₁ A₂ cos φ).</li>
+    <li>Sefasa (φ = 0°): R = A₁ + A₂ (saling menguatkan).</li>
+    <li>Berlawanan fasa (φ = 180°): R = |A₁ - A₂| (saling meniadakan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>A₁, A₂ amplitudo fasor; φ sudut beda fasa (derajat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan aturan kosinus saat menggabungkan dua sinyal sinkron.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya yang memuat superposisi Harmonik: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi Harmonik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua sumber 2,0 mm/s dengan beda fasa 120° menghasilkan resultan √(4 + 4 + 2×4×(-0,5)) = 2,00 mm/s (tetap 2,0 mm/s).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip ini juga melandasi teknik active vibration control dan balancing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup dasar penjumlahan harmonik sebelum memasuki materi nonlinier.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>F. Perbedaan Amplitudo RMS vs Peak-to-Peak pada Sinyal Multi-Harmonik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai superposisi Harmonik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa hubungan √2 tidak lagi berlaku bila sinyal terdiri dari beberapa harmonik sekaligus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: lebar muka (mm), modul atau diametral pitch, kekasaran permukaan Ra (µm)</li>
+    <li>Faktor puncak (CF) sinyal dua harmonik dapat jauh melampaui 1,414 maupun turun di bawahnya.</li>
+    <li>Selalu ukur RMS sejati (true RMS) dari domain waktu atau akar jumlah kuadrat FFT.</li>
+    <li>Hindari membagi nilai P-P sembarang dengan 2,828.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>True RMS vs konversi sinus tunggal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>RMS = √(Σ A_k,rms²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya yang memuat superposisi Harmonik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi Harmonik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sinyal 2,0 mm/s (1×) + 2,0 mm/s (2×) sefasa memiliki RMS = 2,83 mm/s, namun puncak sesaatnya bisa melampaui 3,5× lebih tinggi dari satu komponen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Relevan terhadap evaluasi ISO 20816 dan batas simpangan mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat disiplin satuan Buku 33 Bab 8F.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 1.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>G. Latihan Membaca Pola Harmonik Singkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok superposisi Harmonik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan latihan cepat membedakan pola gelombang waktu sinus tunggal, beating, dan multi-harmonik terpotong.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk superposisi Harmonik</li>
-    <li>Pokok bentuk Gelombang Hasil Gabungannya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: asumsi beban statis ekivalen, rentang putaran operasi, asumsi beban statis ekivalen</li>
+    <li>Sinus murni: 1 puncak FFT, CF ≈ 1,41, K ≈ 1,5.</li>
+    <li>Beating: 2 puncak rapat FFT, selubung mengayun teratur.</li>
+    <li>Terpotong/benturan: deret panjang harmonik FFT, K &gt; 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — superposisi Harmonik; bentuk Gelombang Hasil Gabungannya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Triad diagnosis visual: FFT + Waveform + Statistik (CF, K).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Biasakan selalu membuka ketiga grafik bersama saat mengevaluasi data lapangan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya yang memuat superposisi Harmonik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi Harmonik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan memeriksa gelombang waktu 1 detik di samping spektrum FFT, teknisi langsung membedakan sinyal unbalance murni dari deretan benturan kelonggaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Merangkum bagian deterministik-acak sebelum beralih ke dinamika nonlinier Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal superposisi Harmonik dan Bentuk Gelombang Hasil Gabungannya untuk dipakai pada bab berikutnya, "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening)". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Jembatan konseptual menuju Bab 9 sampai Bab 10.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 1 &amp; 10.</p>
 
   </details>
 
@@ -2244,231 +1779,180 @@
 <details>
 <summary><h2>Bab 9: Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening); Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening); Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening); Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pada amplitudo besar, banyak elemen mesin tidak lagi mematuhi hukum Hooke linier. Bab ini memperkenalkan persamaan Duffing untuk membedakan pegas mengeras (hardening) dan melunak (softening).</p>
 
   <details>
-  <summary><h3>A. Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>A. Persamaan Pegas Duffing dan Tanda Parameter α</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pegas Nonlinier Mengeras (Hardening) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan gaya pemulih kubik F(x) = k·x + α·x³ untuk memodelkan ketidaklinieran elastik simetris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk pegas Nonlinier Mengeras (Hardening)</li>
-    <li>Pokok melunak (Softening) pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, koreksi setempat yang sah, jejak kesalahan pada angka lain</li>
+    <li>α &gt; 0: pegas mengeras (hardening spring), kekakuan bertambah saat simpangan membesar.</li>
+    <li>α &lt; 0: pegas melunak (softening spring), kekakuan melemah saat simpangan membesar.</li>
+    <li>α = 0: mereduksi menjadi hukum Hooke linier.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pegas Nonlinier Mengeras (Hardening); melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>k kekakuan linier (N/m); α koefisien nonlinier kubik (N/m³).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>m·ẍ + c·ẋ + k·x + α·x³ = F₀ cos(ωt).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pegas Nonlinier Mengeras (Hardening) dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pegas Nonlinier Mengeras (Hardening) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bantalan karet kompresi berdefleksi besar umumnya bersifat hardening (α &gt; 0), sedangkan pendulum gravitasi (sin θ ≈ θ - θ³/6) bersifat softening (α &lt; 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Model kubik paling akurat untuk simpangan sedang dan penampang simetris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Ke depan, hasilnya diteruskan ke "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi dasar langsung bagi kurva resonansi loncat pada Bab 10.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.2-13.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>B. Ketergantungan Frekuensi Alami terhadap Amplitudo</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pegas Nonlinier Mengeras (Hardening) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa pada sistem nonlinier, frekuensi alami ω_eff bukan konstanta tetap melainkan bergantung pada amplitudo gerak A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk pegas Nonlinier Mengeras (Hardening)</li>
-    <li>Pokok melunak (Softening) pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: syarat pembatal keputusan, perbandingan antar-kandidat, penentu akhir suku cadang</li>
+    <li>Hardening (α &gt; 0): makin besar amplitudo, makin tinggi frekuensi alami (kurva tulang belakang melengkung ke kanan).</li>
+    <li>Softening (α &lt; 0): makin besar amplitudo, makin rendah frekuensi alami (melengkung ke kiri).</li>
+    <li>Pendekatan orde satu: ω_eff² ≈ ω₀² + (3α / (4m)) A².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (pegas Nonlinier Mengeras (Hardening); melunak (Softening): Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ω₀ = √(k/m) frekuensi linier amplitudo kecil; A amplitudo puncak (m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>ω_eff ≈ ω₀ √[1 + (3α / (4k)) A²].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pegas Nonlinier Mengeras (Hardening) dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pegas Nonlinier Mengeras (Hardening) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila pada amplitudo A = 0,02 m rasio αA²/k = 0,20 (hardening), maka frekuensi efektif naik menjadi ω₀ × √(1 + 0,15) = 1,072 ω₀ (+7,2%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pada getaran kecil (A → 0), pengaruh αA²/k menghilang sehingga teori linier kembali akurat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Menjelaskan pergeseran puncak uji impak keras vs pelan.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.9, hal. 86-90.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>C. Contoh Fisik Pegas Hardening di Dunia Industri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pegas Nonlinier Mengeras (Hardening) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali komponen mesin nyata yang menunjukkan kurva gaya-defleksi melengkung naik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk pegas Nonlinier Mengeras (Hardening)</li>
-    <li>Pokok melunak (Softening) pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), torsi terpasang (N·m), tegangan izin (MPa)</li>
+    <li>Bantalan elastomer tebal yang hampir mencapai batas kompresi.</li>
+    <li>Poros dengan tegangan membran akibat kedua ujung terkunci aksial.</li>
+    <li>Isolator wire rope atau pegas yang mulai menyentuh stopper karet.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — pegas Nonlinier Mengeras (Hardening); melunak (Softening): Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hardening spring: dF/dx meningkat seiring naiknya |x|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa kurva F(x) statik katalog pabrikan; bila kemiringan meningkat tajam di atas 50% defleksi, anggap hardening.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) diambil kasus yang memuat pegas Nonlinier Mengeras (Hardening), lalu pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pegas Nonlinier Mengeras (Hardening) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pegas daun kendaraan yang menyentuh bumper karet (jounce bumper) mengalami kenaikan kekakuan tajam ketika beban melewati lubang jalan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hindari memaksa operasi tunak pada zona hardening ekstrem tanpa evaluasi lelah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terkait dengan perilaku stopper pada Buku 33 Bab 3G.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>D. Contoh Fisik Pegas Softening di Dunia Industri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pegas Nonlinier Mengeras (Hardening) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali situasi mekanis ketika kekakuan efektif turun seiring bertambahnya amplitudo getar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk pegas Nonlinier Mengeras (Hardening)</li>
-    <li>Pokok melunak (Softening) pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, asumsi beban statis ekivalen, beban kerja terukur</li>
+    <li>Bandul/ayunan gravitasi bersudut besar.</li>
+    <li>Gaya magnetik tarik yang melemah tidak linier terhadap jarak celah.</li>
+    <li>Pegas kolom yang mulai mendekati tekuk elastis (buckling).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — pegas Nonlinier Mengeras (Hardening); melunak (Softening): Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Softening spring: dF/dx menurun seiring naiknya |x|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pada softening kuat (α &lt; 0), pastikan amplitudo tidak melampaui titik puncak gaya pemulih agar tidak jatuh tak stabil (snap-through).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pegas Nonlinier Mengeras (Hardening) dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pegas Nonlinier Mengeras (Hardening) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mesin pengayun berayun pada sudut 45° memiliki periode lebih lama sekitar ~4% dibanding sudut kecil karena sifat softening sinus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kelonggaran baut juga dapat tampak seperti softening sementara di sekitar titik nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Menjelaskan kemiringan puncak kiri pada Bab 10.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 1.10 &amp; 2.9.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>E. Cara Cepat Mendeteksi Nonlinieritas dalam Uji Laboratorium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pegas Nonlinier Mengeras (Hardening) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan uji dua tingkat gaya (low force vs high force) untuk membuktikan apakah sistem bersikap linier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk pegas Nonlinier Mengeras (Hardening)</li>
-    <li>Pokok melunak (Softening) pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemilihan ukuran awal dari tabel, pencatatan hasil antara</li>
+    <li>Ukur FRF pada gaya rendah (misal 10 N) dan gaya tinggi (misal 50 N).</li>
+    <li>Pada sistem linier, kedua kurva FRF (X/F) berimpit identik.</li>
+    <li>Pada sistem nonlinier, puncak resonansi bergeser ke kanan (hardening) atau ke kiri (softening).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (pegas Nonlinier Mengeras (Hardening); melunak (Softening): Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Homogeneity test (uji homogenitas linearitas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat pergeseran frekuensi puncak Δf_n saat amplitudo eksitasi dinaikkan 2–5×.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) diambil kasus yang memuat pegas Nonlinier Mengeras (Hardening), lalu pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pegas Nonlinier Mengeras (Hardening) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila frekuensi puncak braket karet bergeser dari 42 Hz (uji pelan) menjadi 48 Hz (uji keras), itu bukti langsung perilaku hardening.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening). Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Batas pemodelan linier diuraikan lanjut pada Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) untuk dipakai pada bab berikutnya, "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening) dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pegas Nonlinier Mengeras (Hardening) dan Melunak (Softening): Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pegas Nonlinier Mengeras (Hardening) dan melunak (Softening): Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi verifikasi linearitas uji modal Buku 31.</p>
+  <p><strong>Sumber:</strong> Ewins, D. J. (2000), Modal Testing (Ed. 2), Bab 1.</p>
 
   </details>
 
@@ -2477,266 +1961,215 @@
 <details>
 <summary><h2>Bab 10: Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif; Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif; Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif; Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kemiringan kurva resonansi sistem Duffing menciptakan daerah multi-nilai di mana satu frekuensi eksitasi dapat memiliki dua amplitudo stabil berbeda. Inilah sumber fenomena lompatan mendadak saat sweep naik dan turun.</p>
 
   <details>
-  <summary><h3>A. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>A. Mekanisme Kurva Resonansi Membengkok (Overhang)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan secara kualitatif mengapa puncak kurva amplitudo-frekuensi miring mengikuti kurva tulang belakang (backbone curve).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, asumsi beban statis ekivalen</li>
+    <li>Hardening: puncak miring ke kanan menciptakan daerah lipatan di sisi frekuensi tinggi.</li>
+    <li>Softening: puncak miring ke kiri menciptakan daerah lipatan di sisi frekuensi rendah.</li>
+    <li>Cabang tengah kurva bersifat tidak stabil sehingga tidak pernah muncul secara fisik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Backbone curve kurva frekuensi alami ω_eff(A) tanpa redaman dan gaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tiga akar amplitudo muncul di pita lipatan: atas stabil, tengah tidak stabil, bawah stabil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif diambil kasus yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja, lalu resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada kipas berpegas hardening yang dinaikkan putarannya pelan, amplitudo terus merangkak tinggi melampaui f₀ sebelum tiba-tiba jatuh bebas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Disajikan secara kualitatif tanpa penurunan perturbasi panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Ke depan, hasilnya diteruskan ke "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pengantar langsung fenomena hysteresis pada Subbab 10B.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>B. Fenomena Histeresis: Perbedaan Sweep Naik vs Sweep Turun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan titik lompatan saat kecepatan mesin dinaikkan (run-up) terhadap saat diturunkan (coast-down).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pemilihan ukuran awal dari tabel, pemeriksaan satuan tiap langkah</li>
+    <li>Hardening run-up: mengikuti cabang atas hingga ujung kanan lalu melompat TURUN mendadak.</li>
+    <li>Hardening coast-down: mengikuti cabang bawah lalu melompat NAIK pada frekuensi lebih rendah.</li>
+    <li>Membentuk lup histeresis tertutup yang khas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jump-down frequency (ω_down) dan jump-up frequency (ω_up).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Lakukan selalu perekaman baik saat run-up maupun coast-down untuk mendeteksi histeresis resonansi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif diambil kasus yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah, lalu resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji penggetar shaker pada bantalan karet keras menunjukkan lompatan turun di 68 Hz saat sweep naik, tetapi baru melompat naik kembali di 58 Hz saat sweep turun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sistem linier selalu memberikan kurva run-up dan coast-down yang berimpit sempurna (tanpa lup).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Terkait dengan perilaku lompatan kelonggaran Bab 22.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 2.9.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>C. Mengapa Gangguan Kecil Dapat Memicu Lompatan di Pita Multi-Nilai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Pada akhir subbab, pembaca sanggup membedakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif.</p>
+  <p>Menjelaskan sensitivitas sistem di dalam zona dua amplitudo stabil terhadap sentuhan, hentakan beban, atau lonjakan arus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: skala sumbu grafik, pembulatan ke arah aman, daerah larangan ekstrapolasi</li>
+    <li>Mesin yang tenang di cabang bawah dapat terlempar ke cabang atas oleh satu guncangan kecil.</li>
+    <li>Setelah berada di cabang atas, getaran tetap tinggi walaupun guncangan sudah hilang.</li>
+    <li>Perlu menurunkan putaran di bawah ω_up untuk mengembalikannya ke cabang tenang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Domain of attraction wilayah kondisi awal menuju masing-masing cabang stabil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hindari mengoperasikan mesin terus-menerus tepat di dalam pita histeresis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif diambil kasus yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel, lalu resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu kejutan katup pada pompa nonlinier yang sedang tenang di 2,0 mm/s dapat melemparkannya ke kondisi stabil baru di 7,5 mm/s sampai mesin sempat dimatikan atau diperlambat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Peningkatan redaman ζ dapat memperkecil atau menghilangkan seluruh daerah lipatan multi-nilai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan bahaya operasional praktis pada Bab 22.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>D. Peran Redaman dan Amplitudo Gaya dalam Menghilangkan Jump</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Pada akhir subbab, pembaca sanggup membedakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif.</p>
+  <p>Menunjukkan bagaimana gaya kecil atau redaman lebih besar meluruskan kembali kurva resonansi nonlinier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, batas suhu operasi, batas defleksi fungsional</li>
+    <li>Makin besar gaya eksitasi F₀, makin miring kurva dan makin lebar pita jump.</li>
+    <li>Makin besar redaman ζ, makin tumpul puncak sehingga lipatan menghilang.</li>
+    <li>Bila amplitudo kecil, perilaku nonlinier tidak sempat terpancing.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio eksitasi terhadap kekakuan nonlinier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk meredam jump resonance, turunkan sumber gaya (balancing) atau naikkan redaman isolator.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif diambil kasus yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman, lalu resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bantalan karet teredam tinggi (ζ = 0,15) hampir tidak memperlihatkan fenomena jump meskipun memiliki sedikit ketidaklinieran kekakuan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis nilai ambang batas eksak berada di luar cakupan buku pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sejalan dengan trade-off redaman Buku 33 Bab 1C.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>E. Subharmonik dan Superharmonik pada Sistem Nonlinier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali kemunculan puncak setengah atau kelipatan bulat frekuensi eksitasi (½ω, 2ω, 3ω) sebagai penanda nonlinieritas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, keausan berlebih, jadwal pemeriksaan berkala</li>
+    <li>Gaya tunggal ω dapat memicu respons superharmonik di 2ω, 3ω.</li>
+    <li>Pada kondisi khusus, muncul subharmonik di ½ω atau ⅓ω.</li>
+    <li>Ciri khas penting saat mengevaluasi spektrum mesin longgar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Superharmonik (n·f₀) dan subharmonik (f₀/n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa apakah amplitudo puncak ½ω muncul mendadak saat putaran melewati kelipatan 2× frekuensi alami.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif diambil kasus yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah, lalu resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor 3.000 RPM (50 Hz) dengan kelonggaran bantalan berat terkadang memperlihatkan lonjakan tajam di 25 Hz (½× RPM) tepat di atas setengah putaran kritis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Identifikasi sistem nonlinier tingkat lanjut dan analisis chaos bukan cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesuai Batas Cakupan header buku ini.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 3.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>F. Perbedaan Resonansi Loncat vs Beating di Lapangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan ciri khas waktu dan frekuensi agar dua fenomena unik ini tidak tertukar saat inspeksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, perkakas pemasangan, alternatif merek setara</li>
+    <li>Beating: amplitudo naik-turun periodik teratur pada kecepatan mesin tetap.</li>
+    <li>Jump resonance: lompatan satu arah mendadak saat kecepatan naik/turun atau akibat gangguan.</li>
+    <li>Periksa perubahan RPM aktual di tachometer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji tachometer selama anomali getaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bila amplitudo berubah berulang saat RPM konstan → curigai beating. Bila berpindah tingkat dan bertahan saat sweep → curigai jump.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif yang memuat resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Merekam grafik tren RPM berdampingan dengan mm/s RMS langsung membedakan keduanya dalam satu layar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Melengkapi disiplin pencatatan operasi Bab 24.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resonansi Loncat (Jump Resonance) pada Sistem Nonlinier secara Kualitatif untuk dipakai pada bab berikutnya, "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kaitan langsung dengan Bab 7 (beating).</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 3 &amp; 13.</p>
 
   </details>
 
@@ -2745,319 +2178,250 @@
 <details>
 <summary><h2>Bab 11: Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor; Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor; Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor; Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Motor listrik menyumbangkan puncak elektromagnetik (f_L, 2 f_L, frekuensi slot rotor) di samping harmonik mekanis (1×, 2×, 3× RPM). Kemampuan memisahkannya mencegah pembongkaran mekanis yang sia-sia.</p>
 
   <details>
-  <summary><h3>A. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>A. Frekuensi Jala-Jala Listrik f_L dan Gaya Tarik 2 f_L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil harmonisa Listrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan timbulnya puncak getaran elektromagnetik pada dua kali frekuensi listrik (100 Hz di grid 50 Hz; 120 Hz di grid 60 Hz).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, pencatatan angka penentu, margin terhadap beban puncak</li>
+    <li>Gaya tarik magnetik celah udara proporsional kuadrat fluks (B²), sehingga berpulsa 2× tiap siklus listrik.</li>
+    <li>Pada grid 50 Hz muncul di 100 Hz (6.000 CPM).</li>
+    <li>Sensitif terhadap ketidakseimbangan tegangan fasa dan celah udara eksentris.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_L frekuensi jala-jala listrik (50 Hz di Indonesia); 2 f_L = 100 Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Catat 2 f_L pada spektrum setiap motor induksi sebagai penanda tetap.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor yang memuat harmonisa Listrik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada harmonisa Listrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor induksi 4-kutub 1.485 RPM (24,75 Hz) pada jaringan PLN 50 Hz sering memperlihatkan puncak kecil 100 Hz tepat di sebelah 4× RPM (99,0 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan resolusi Δf cukup halus (≤ 0,3 Hz) agar 99 Hz dan 100 Hz tidak menyatu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung kriteria resolusi Bab 23.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022 &amp; Mobley, R. K. (2002), An Introduction to Predictive Maintenance.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>B. Uji Putus Daya Seketika (Power-Off Test)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil harmonisa Listrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan metode paling pasti dan cepat untuk membedakan puncak elektromagnetik dari getaran mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, umur pakai tersisa</li>
+    <li>Rekam spektrum saat motor bekerja stabil.</li>
+    <li>Matikan sakelar listrik dan amati layar real-time selama 1–2 detik pertama.</li>
+    <li>Puncak listrik (100 Hz) lenyap seketika saat arus putus; puncak mekanik (1× RPM) meluruh perlahan mengikuti penurunan putaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Instant drop-off vs gradual coast-down decay.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Lakukan hanya bila aman secara operasional dan tidak mengganggu proses kritis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus harmonisa Listrik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data harmonisa Listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat breaker motor kipas diputus, puncak 100 Hz turun dari 3,2 mm/s menjadi 0,05 mm/s dalam sekejap sementara puncak 1× RPM turun bertahap dari 25 Hz ke 0 Hz selama 30 detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tindakan paling efektif sebelum mengeluarkan perintah kerja perbaikan mekanis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Disebut pula pada rujukan standar ISO 20816-3.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022 &amp; Mobley, R. K. (2002).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>C. Pita Samping Frekuensi Kutub (Pole Pass Sidebands)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Pada akhir subbab, pembaca sanggup membedakan harmonisa Listrik dari mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor.</p>
+  <p>Mengenali pola pita samping f_p di kiri-kanan puncak 1× RPM atau 100 Hz sebagai ciri modulasi elektromagnetik motor induksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, perkakas pemasangan, perkakas pemasangan</li>
+    <li>f_slip = f_sync - f_actual.</li>
+    <li>Pole pass frequency: f_p = P × f_slip (P = jumlah kutub motor).</li>
+    <li>Sideband tampak di f_1x ± f_p atau 2 f_L ± f_p.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P jumlah kutub (2, 4, 6, ...); N_sync = 120 f_L / P.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Contoh motor 4 kutub 50 Hz: N_sync = 1.500 RPM (25 Hz). Jika N = 1.485 RPM (24,75 Hz), maka f_slip = 0,25 Hz dan f_p = 4 × 0,25 = 1,0 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus harmonisa Listrik dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data harmonisa Listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kemunculan sideband ±1,0 Hz di sekeliling puncak 24,75 Hz menuntut resolusi spektrum halus (Δf ≤ 0,25 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Konfirmasi masalah kelistrikan lebih dalam dilakukan dengan analisis arus motor (MCSA).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Terkait erat dengan fenomena beating Bab 7D.</p>
+  <p><strong>Sumber:</strong> Mobley, R. K. (2002), An Introduction to Predictive Maintenance (Ed. 2), Bab 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>D. Harmonisa Mekanis (1×, 2×, 3× RPM) pada Motor &amp; Beban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok harmonisa Listrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum pola umum kelipatan putaran poros untuk dibandingkan berdampingan dengan puncak listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, kondisi batas idealisasi, rumus perkiraan kasar</li>
+    <li>1× RPM berasal dari ketidakseimbangan atau eksentrisitas.</li>
+    <li>2× RPM sering muncul pada ketidaksejajaran kopling (misalignment).</li>
+    <li>Harmonik panjang (1×–8×) dapat menandakan kelonggaran atau gaya nonlinier.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Orders = f / f_1x.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan tampilan kursor harmonik berbasis kecepatan RPM aktual, bukan RPM nominal pelat nama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus harmonisa Listrik dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data harmonisa Listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 1.480 RPM (24,67 Hz) memiliki 4× RPM di 98,7 Hz; memakai angka nominal 1.500 RPM akan salah menempatkan kursor tepat di 100 Hz listrik!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pemisahan diagnosis detail masuk ke ranah Perawatan Prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menindaklanjuti Bab 8B.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>E. Pengaruh Inverter VFD terhadap Spektrum Harmonisa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Pada akhir subbab, pembaca sanggup membedakan harmonisa Listrik dari mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor.</p>
+  <p>Memahami kemunculan puncak frekuensi switching PWM dan harmonisa listrik pada motor berpenggerak Variable Frequency Drive.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, jejak kesalahan pada angka lain</li>
+    <li>VFD mengubah frekuensi dasar f_out sesuai kecepatan target (misal 35 Hz).</li>
+    <li>Harmonisa listrik bergeser mengikuti 2 × f_out (70 Hz).</li>
+    <li>Energi switching frekuensi tinggi (2–8 kHz) dapat menimbulkan bunyi desing halus pada lilitan motor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_PWM frekuensi pembawa (carrier) VFD (umumnya 2–12 kHz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Selalu catat frekuensi keluaran VFD pada lembar kondisi operasi Bab 24.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor yang memuat harmonisa Listrik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada harmonisa Listrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor yang dijalankan VFD pada 40 Hz (sekitar 1.180 RPM untuk 4-kutub) memiliki puncak listrik 2 f_out di 80 Hz, bukan lagi di 100 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hindari salah tafsir puncak switching 4 kHz sebagai kerusakan bantalan dini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menekankan disiplin pencatatan operasi Bab 24.</p>
+  <p><strong>Sumber:</strong> IEEE Std 519 / Praktik Analisis Motor VFD.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>F. Memisahkan Harmonisa Listrik dari Lantai Derau Pita Lebar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai harmonisa Listrik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan zoom-FFT resolusi tinggi guna melihat apakah puncak listrik tunggal menyembunyikan modulasi acak di sekitarnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: perbandingan antar-kandidat, rekaman alasan teknis, syarat pembatal keputusan</li>
+    <li>Puncak listrik ideal sangat tajam (lebar hanya sesuai fungsi jendela).</li>
+    <li>Puncak yang &#x27;berbahu lebar&#x27; (skirt) dapat menandakan fluktuasi beban listrik atau modulasi kecepatan.</li>
+    <li>Gunakan jendela Hanning dengan 3.200–6.400 garis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zoom-FFT / High-resolution baseband FFT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bandingkan ketajaman puncak di 100 Hz terhadap sinyal kalibrasi sinus bersih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor yang memuat harmonisa Listrik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada harmonisa Listrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Puncak 100 Hz dengan dasar melebar 96–104 Hz pada beban kompresor menandakan modulasi arus akibat gaya kompresi bolak-balik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menggabungkan puncak listrik dengan lantai derau acak saat menghitung PSD latar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani Bab 11 ke Bab 12.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>G. Kesalahan Umum Mengukur Motor Tanpa Tahu Jumlah Kutub &amp; RPM Aktual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor. Pada akhir subbab, pembaca sanggup membedakan harmonisa Listrik dari mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor.</p>
+  <p>Mencegah salah identifikasi antara 2× RPM, 4× RPM, dan 2 f_L akibat tidak mengecek tachometer atau pelat nama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk harmonisa Listrik</li>
-    <li>Pokok mekanis pada Spektrum Mesin Berpenggerak Motor pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, sudut tekan (derajat)</li>
+    <li>Motor 2-kutub 50 Hz: 2× RPM ≈ 99 Hz (nyaris menempel 100 Hz!).</li>
+    <li>Motor 4-kutub 50 Hz: 4× RPM ≈ 99 Hz (nyaris menempel 100 Hz!).</li>
+    <li>Gunakan tachometer optik/laser untuk memastikan f_1x presisi ±0,05 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — harmonisa Listrik; mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tachometer optik / strobo.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ukur selalu RPM aktual sebelum mengaktifkan kursor harmonik perangkat lunak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor yang memuat harmonisa Listrik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada harmonisa Listrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada motor 4-kutub, beda 1,5 Hz antara 98,5 Hz (4× RPM) dan 100,0 Hz (2× listrik) tidak dapat dipisahkan tanpa tachometer akurat dan Δf ≤ 0,3 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hindari mengandalkan angka RPM di pelat nama saat motor bekerja di bawah beban variabel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal harmonisa Listrik dan Mekanis pada Spektrum Mesin Berpenggerak Motor untuk dipakai pada bab berikutnya, "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kunci akurasi pencatatan kondisi operasi Bab 24.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4.</p>
 
   </details>
 
@@ -3066,226 +2430,180 @@
 <details>
 <summary><h2>Bab 12: Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik; Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik; Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik; Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sinyal acak stasioner yang direkam terlalu singkat selalu tampak penuh gerigi tajam mirip kumpulan puncak harmonik. Bab ini mengajarkan cara membedakan puncak asli dari ilusi statistik.</p>
 
   <details>
-  <summary><h3>A. Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>A. Mengapa Spektrum Tunggal Sinyal Acak Selalu Bergerigi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan varians statistik 100% pada satu blok FFT mentah sinyal Gaussian acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, toleransi selisih persen, data ukur lapangan</li>
+    <li>Untuk 1 blok tunggal (N_avg = 1), standar deviasi estimasi PSD sama dengan nilainya sendiri (ε_r = 100%!).</li>
+    <li>Akibatnya grafik tampak penuh puncak-puncak tajam acak.</li>
+    <li>Puncak tajam tersebut berpindah lokasi secara acak setiap kali rekaman diulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ε_r = 1 / √N_avg galat acak relatif estimasi PSD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk N_avg = 1: ε_r = 100%. Untuk N_avg = 16: ε_r = 25%. Untuk N_avg = 100: ε_r = 10%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik yang memuat kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menurunkan galat estimasi PSD acak ke ≤ 10% menuntut perataan minimal N_avg = 100 blok rata-rata linier.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Angka rata-rata 4–8 blok yang cukup untuk puncak sinus tidak cukup halus untuk kurva PSD acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Ke depan, hasilnya diteruskan ke "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Terkait langsung dengan durasi rekam panjang Bab 21.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 8, hal. 262-270.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>B. Uji Dua Rekaman Independen (Repeatability Test)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik.</p>
+  <p>Membedakan puncak harmonik nyata dari duri derau acak dengan membandingkan dua rekaman terpisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, satuan tertukar, jejak kesalahan pada angka lain</li>
+    <li>Puncak deterministik asli selalu muncul di frekuensi tepat sama pada kedua rekaman.</li>
+    <li>Duri derau acak muncul di lokasi berbeda dan tingginya melompat liar.</li>
+    <li>Cara termudah menguji keaslian puncak lemah di dekat noise floor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Overlay plot dua spektrum terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tumpuk dua spektrum dengan warna berbeda sebelum menandai puncak kecil sebagai harmonik mesin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah &#x27;puncak misterius&#x27; di 312 Hz pada rekaman pertama yang bergeser ke 318 Hz pada rekaman kedua langsung terbukti hanya gerigi acak biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Terutama wajib dilakukan saat mengevaluasi pipa turbulen (Bab 14).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Prinsip validasi data lapangan yang sangat praktis.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>C. Uji Perubahan Resolusi Δf (Sinus vs Acak)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik.</p>
+  <p>Memakai efek perubahan lebar pita Δf terhadap tinggi puncak untuk memastikan jenis sumber energi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, perbandingan antar-kandidat, margin keamanan terpilih</li>
+    <li>Pada skala spektrum amplitudo (g RMS): sinus tetap tingginya; acak turun sebagai √Δf.</li>
+    <li>Pada skala PSD (g²/Hz): acak tetap tingginya; sinus naik sebagai 1/Δf.</li>
+    <li>Uji kuantitatif pasti terhadap ilusi puncak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pola penskalaan energi terhadap resolusi Δf.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Ulangi pengukuran dengan N_lines digandakan 2× (Δf dibagi 2) dan bandingkan tinggi puncak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat Δf dipersempit 4×, puncak asli 1× RPM di plot g RMS tetap 1,0 g, sementara bukit derau acak menyusut menjadi separuhnya (0,5×).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sinyal sinus berfrekuensi goyang sedikit (smearing) berperilaku di antara keduanya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung konsep Bab 1E dan Bab 2G.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 11.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>D. Kesalahan Menggunakan Peak Hold pada Sinyal Acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik.</p>
+  <p>Menjelaskan bagaimana mode Peak Hold memperbesar gerigi lantai derau dan menyesatkan pembacaan tingkat getaran sebenarnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), modul atau diametral pitch, gaya tangensial (N)</li>
+    <li>Peak Hold mempertahankan nilai tertinggi dari tiap bin sepanjang banyak blok.</li>
+    <li>Pada sinyal acak, kurva naik merata +6 sampai +10 dB di atas rata-rata RMS sebenarnya.</li>
+    <li>Hanya cocok untuk uji run-up/coast-down transien, bukan PSD tunak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Linear RMS Averaging vs Peak Hold.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan selalu Linear Averaging untuk estimasi PSD dan evaluasi derau stasioner.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik diambil kasus yang memuat kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, lalu kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengaktifkan Peak Hold selama 1 menit pada pompa normal dapat membuat lantai derau tampak menakutkan seakan dua kali lebih tinggi dari kondisi sesungguhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Catat mode averaging di metadata laporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindari alarm palsu dalam pembacaan spektrum.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>E. Efek Pengaturan Skala Linier vs Logaritmik pada Persepsi Visual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyadari bagaimana skala logaritmik (dB) membesar-besarkan gerigi lantai derau yang sebenarnya berenergi sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: beban kerja terukur, sifat material pada suhu kerja, distribusi beban tidak merata</li>
+    <li>Pada skala logaritmik, noise 0,01 g dan 0,03 g tampak berbeda jauh (+10 dB) padahal keduanya nyaris nol dibanding puncak 1,0 g.</li>
+    <li>Pada skala linier, lantai derau rendah tampak nyaris datar di garis nol.</li>
+    <li>Periksa selalu keduanya sebelum membuat kesimpulan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rentang dinamis visual dB vs linier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan selalu porsi energi (%) tiap puncak terhadap overall RMS sebelum mencemaskan puncak kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik diambil kasus yang memuat kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja, lalu kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Puncak kecil 0,05 g di samping puncak utama 1,0 g hanya menyumbang 0,05² / 1,0² = 0,25% dari total energi getaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan skala logaritmik untuk menemukan cacat dini berenergi kecil, lalu skala linier untuk menilai energi dominan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik untuk dipakai pada bab berikutnya, "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Membaca Lantai Derau Acak sebagai Kumpulan Puncak Harmonik dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 2C.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
@@ -3294,266 +2612,217 @@
 <details>
 <summary><h2>Bab 13: Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35; Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35; Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35; Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Buku 34 ini menyiapkan kosakata dan alat ukur sinyal acak (PSD, RMS, kurtosis) serta nonlinier agar pembaca siap memahami spektrum diagnosis kerusakan yang dibahas tuntas pada Buku 35.</p>
 
   <details>
-  <summary><h3>A. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>A. Batas Peran Buku 34 terhadap Buku 35</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Pada akhir subbab, pembaca sanggup membedakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35.</p>
+  <p>Memetakan posisi Buku 34 sebagai jembatan teori sinyal acak-nonlinier menuju spektrum diagnosis mesin Buku 35.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), jari-jari fillet (mm), putaran poros (rpm)</li>
+    <li>Buku 34: membedakan acak vs deterministik, menghitung PSD/RMS/kurtosis, beating, dan nonlinier kualitatif.</li>
+    <li>Buku 35: identifikasi pola cacat spesifik dari spektrum (bantalan, roda gigi, kavitasi, kelonggaran lanjut).</li>
+    <li>Mencegah tumpang tindih materi lintas buku.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pembagian cakupan seri Getaran Mekanik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan metrik dasar Buku 34 sebagai langkah prapemrosesan sebelum masuk ke tabel diagnosis Buku 35.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat menemui kenaikan lantai derau broadband di atas 1 kHz, Buku 34 mengukurnya secara akurat dalam g²/Hz; Buku 35 kemudian memakainya untuk mendiagnosis apakah penyebabnya kavitasi atau gesekan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Konsisten dengan struktur seri Stepping-Stone.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Menjaga alur belajar bertahap dari Buku 33 → 34 → 35.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 10, 13 &amp; 14.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>B. Lantai Derau Tinggi sebagai Petunjuk Awal Aliran/Kavitasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara ringkas mengapa energi acak pita lebar menjadi ciri umum fenomena fluida seperti kavitasi pompa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, kondisi tumpuan ujung</li>
+    <li>Gelembung uap yang pecah (implosion) menghasilkan ribuan mikro-impak acak per detik.</li>
+    <li>Tampak di spektrum sebagai kenaikan merata lantai derau (karpet energi) terutama &gt; 500–2.000 Hz.</li>
+    <li>Kurtosis biasanya ikut meningkat bila impak masih jarang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Broadband noise carpet kenaikan lantai derau merata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laporkan rasio energi pita tinggi terhadap pita rendah sebagai indikator awal bagi diagnosis Buku 35.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 diambil kasus yang memuat hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja, lalu hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pompa yang mengalami kavitasi dapat menaikkan PSD pada rentang 1–5 kHz sebesar +15 hingga +25 dB di atas baseline normal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi dengan perubahan tekanan hisap atau bukaan katup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diperdalam langsung dalam studi kasus pipa Bab 14.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>C. Keluarga Puncak Nonlinier sebagai Petunjuk Kelonggaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan deret harmonik panjang dan subharmonik dari Bab 8–10 ke pengenalan awal kelonggaran mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pemeriksaan defleksi atau kekakuan, data beban dan putaran</li>
+    <li>Bantalan atau baut kaki kendor menciptakan ketukan satu sisi tiap putaran.</li>
+    <li>Melahirkan tangga harmonik 1×–10× dan terkadang ½× RPM.</li>
+    <li>Buku 35 akan memperdalam pola fase untuk membedakan kelonggaran struktural vs internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Harmonic ladder deret puncak kelipatan bulat panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Simpan selalu sinyal waktu dan spektrum bersama-sama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 yang memuat hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kehadiran deret harmonik 1× sampai 8× disertai kurtosis &gt; 4,5 adalah tanda kuat nonlinieritas benturan yang perlu ditindaklanjuti di Buku 35.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan langsung menyimpulkan kelonggaran sebelum mengecek sinyal bebas clipping ADC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kaitan langsung ke Bab 17 &amp; Bab 22.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>D. Menjaga Kualitas Baseline PSD untuk Perbandingan Masa Depan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan data acak disimpan dalam format PSD berparameter konsisten (Δf, window, N_avg) agar valid dipakai perbandingan tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, satuan kepala kolom, satuan kepala kolom</li>
+    <li>Simpan metadata lengkap bersamaan dengan kurva PSD.</li>
+    <li>Catat kondisi beban fluida karena derau turbulen sangat peka laju alir.</li>
+    <li>Bandingkan selalu terhadap kondisi beban sepadan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Normalized baseline PSD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan satu templat akuisisi standar untuk tiap keluarga aset.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Membandingkan PSD pompa saat beban 100% terhadap baseline beban 50% menghasilkan alarm palsu kenaikan lantai derau yang sebenarnya hanya akibat perubahan aliran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Terhubung dengan disiplin pencatatan operasi Bab 24.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 33 (rute ukur) ke Buku 35 (diagnosis).</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>E. Mengapa Analisis Kurtosis + RMS Menjadi Pasangan Wajib</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Pada akhir subbab, pembaca sanggup membedakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35.</p>
+  <p>Menggabungkan kedua metrik untuk memetakan empat kuadran kondisi awal mesin secara cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, faktor keamanan beban tak pasti, tegangan luluh material</li>
+    <li>RMS rendah + K rendah (≈1,5–3): tenang/sehat atau sinus ringan.</li>
+    <li>RMS rendah + K tinggi (&gt; 4): awal impak lokal berenergi kecil.</li>
+    <li>RMS tinggi + K tinggi (&gt; 4): impak parah berkembang.</li>
+    <li>RMS tinggi + K rendah: getaran besar kontinu (unbalance/misalignment atau cacat sudah merata).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Matriks saring 2×2 (RMS vs Kurtosis).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Plot tren waktu kedua metrik secara paralel di laporan pemantauan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 yang memuat hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Transisi dari kuadran RMS rendah/K tinggi menuju RMS tinggi/K tinggi adalah sinyal perkembangan kerusakan klasik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis pasti komponen tetap mengikuti prosedur Buku 35.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sintesis Bab 3 dan Bab 4.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>F. Ringkasan Alur Analisis Sinyal Campuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun urutan kerja praktis 4 langkah saat menerima rekaman getaran lapangan campuran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, jadwal pemeriksaan berkala, retak permukaan</li>
+    <li>1. Periksa sinyal waktu bebas clipping dan bias DC.</li>
+    <li>2. Hitung metrik statistik (RMS, CF, Kurtosis).</li>
+    <li>3. Pisahkan puncak deterministik (spektrum amplitudo) vs pita acak (PSD).</li>
+    <li>4. Periksa pola beating, harmonik listrik, atau indikasi nonlinier sebelum masuk diagnosis Buku 35.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Protokol standar triase sinyal getaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jangan melompat langsung ke kesimpulan kerusakan tanpa melalui keempat langkah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Protokol ini mencegah kesalahan klasik mengira lonjakan akibat kabel sensor atau gerigi derau acak sebagai kerusakan bantalan mahal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku umum untuk pompa, kipas, kompresor, dan perpipaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35 untuk dipakai pada bab berikutnya, "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Acak dengan Spektrum Diagnosis Buku 35: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembaca menjalankan studi kasus Bab 14.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 10.</p>
 
   </details>
 
@@ -3562,319 +2831,250 @@
 <details>
 <summary><h2>Bab 14: Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya; Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya; Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya; Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Studi kasus terpadu ini menganalisis pipa discharge pompa proses yang bergetar keras akibat campuran turbulensi acak pita lebar dan denyutan dari dua pompa kembar yang bekerja berdekatan.</p>
 
   <details>
-  <summary><h3>A. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Deskripsi Sistem Pipa dan Kondisi Operasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Getaran Acak Pipa akibat Aliran dari denyut Mesin di Dekatnya: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya.</p>
+  <p>Mendata geometri pipa, laju alir, tekanan kerja, serta dua mesin pompa kembar yang beroperasi serentak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kurva faktor koreksi, daerah larangan ekstrapolasi</li>
+    <li>Pipa baja DN150 bertumpu pada dua penyangga berjarak 4,0 m (bentang bebas).</li>
+    <li>Pompa A berjalan 1.480 RPM (24,67 Hz) dan Pompa B berjalan 1.498 RPM (24,97 Hz).</li>
+    <li>Keluhan operator: bunyi gemuruh acak disertai denyutan getaran pipa setiap ~3 detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_1A = 24,67 Hz; f_1B = 24,97 Hz; f_beat = 0,30 Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung periode denyut perkiraan: T_beat = 1 / 0,30 = 3,33 detik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya diambil kasus yang memuat studi Penutup: Getaran Acak Pipa akibat Aliran, lalu studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Getaran Acak Pipa akibat Aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Periode denyut 3,33 detik langsung cocok dengan laporan operator di lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pipa diukur menggunakan akselerometer ringan (pad epoxy) agar tidak membebani dinding pipa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan disiplin dokumentasi operasi Bab 24.</p>
+  <p><strong>Sumber:</strong> Blevins, R. D. (2015), Formulas for Dynamics, Acoustics and Vibration, Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Rencana Akuisisi Data Panjang untuk Sinyal Campuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Getaran Acak Pipa akibat Aliran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan pengaturan analyzer agar mampu menstabilkan PSD acak sekaligus memisahkan dua puncak berjarak 0,30 Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: batas defleksi fungsional, pencatatan angka penentu, batas suhu operasi</li>
+    <li>Untuk memisahkan 24,67 Hz dan 24,97 Hz dibutuhkan Δf ≤ 0,10 Hz (T ≥ 10 detik per blok).</li>
+    <li>Untuk menstabilkan PSD pita lebar, lakukan rata-rata linear minimal 20 blok dengan overlap 50%.</li>
+    <li>Rekam pita 5–1.000 Hz menggunakan jendela Hanning.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_max = 1.000 Hz; Δf = 0,10 Hz (10.000 garis atau zoom 5–200 Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan mode Zoom-FFT pada pita 0–100 Hz (Δf = 0,0625 Hz) dan PSD pita lebar 5–1.000 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya diambil kasus yang memuat studi Penutup: Getaran Acak Pipa akibat Aliran, lalu studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Getaran Acak Pipa akibat Aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengaturan dual-mode ini menangkap ketajaman beating tanpa memperlambat perhitungan PSD pita lebar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Cegah aliasing dan bias akibat kabel bergoyang di sekitar aliran fluida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan aturan akuisisi Bab 7C, Bab 21, dan Bab 23.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Hasil Pengukuran Domain Waktu &amp; Statistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Getaran Acak Pipa akibat Aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis bentuk gelombang waktu, nilai overall RMS, crest factor, dan kurtosis pada titik tengah bentang pipa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, perubahan warna permukaan</li>
+    <li>Overall percepatan: 0,45 g RMS; kecepatan: 4,8 mm/s RMS.</li>
+    <li>Crest factor = 3,6; Kurtosis = 3,3 (mendekati acak Gaussian dengan sedikit modulasi).</li>
+    <li>Selubung amplitudo mengayun naik-turun teratur setiap 3,3 detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>a_rms = 0,45 g; v_rms = 4,8 mm/s; CF = 3,6; K = 3,3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bandingkan kurtosis terhadap batas 3,0 (Gaussian) dan &gt; 4,0 (impak).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya yang memuat studi Penutup: Getaran Acak Pipa akibat Aliran: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Getaran Acak Pipa akibat Aliran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Nilai K = 3,3 menegaskan bahwa getaran didominasi turbulensi acak stasioner dan modulasi harmonik, bukan benturan logam tajam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Cek kedua sumbu tegak lurus pipa (horizontal dan vertikal) untuk mencari arah dominan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan matriks evaluasi Bab 13E.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 14.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Hasil Pemisahan PSD Pita Lebar vs Puncak Harmonik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Getaran Acak Pipa akibat Aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengukur persentase energi yang berasal dari turbulensi fluida acak dibanding energi denyut dari kedua pompa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kode seri katalog, alternatif merek setara</li>
+    <li>Zoom-FFT mengungkap dua puncak tajam di 24,67 Hz (2,9 mm/s) dan 24,97 Hz (2,5 mm/s).</li>
+    <li>Pita acak 150–600 Hz memiliki PSD kecepatan rata-rata ≈ 0,02 (mm/s)²/Hz (luas = 9,0 (mm/s)² → 3,0 mm/s RMS).</li>
+    <li>Energi total RSS: √(2,9² + 2,5² + 3,0²) = √23,66 = 4,86 mm/s RMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RSS kombinasi deterministik dan acak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung porsi energi acak: 9,0 / 23,66 = 38,0% dari total energi getaran pipa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya diambil kasus yang memuat studi Penutup: Getaran Acak Pipa akibat Aliran, lalu studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Getaran Acak Pipa akibat Aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hasil pemisahan membuktikan 62% energi berasal dari interferensi dua pompa (beating) dan 38% berasal dari aliran turbulen acak di dalam pipa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi dengan uji matikan satu pompa secara bergantian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung penjumlahan energi Bab 1D dan Bab 3C.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Evaluasi Risiko Resonansi Lokal &amp; Kelelahan Pipa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Getaran Acak Pipa akibat Aliran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa apakah bentang pipa 4,0 m berada dekat dengan frekuensi pompa ~25 Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, keputusan terima atau hitung ulang</li>
+    <li>Uji ketuk (bump test) sederhana menunjukkan frekuensi alami lentur pipa berisi air ≈ 23,8 Hz.</li>
+    <li>Sangat dekat dengan 24,67 Hz dan 24,97 Hz (rasio ~1,04×!).</li>
+    <li>Memicu amplifikasi tinggi terhadap kedua pompa maupun turbulensi acak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio f_op / f_n = 24,8 / 23,8 = 1,04 (zona resonansi!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan metode Miles untuk memperkirakan penguatan energi acak di sekitar 23,8 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya yang memuat studi Penutup: Getaran Acak Pipa akibat Aliran: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Getaran Acak Pipa akibat Aliran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Karena frekuensi alami pipa nyaris tepat menyentuh kecepatan kedua pompa, energi acak dan denyut kecil diperkuat berkali-kali lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis lelah pipa lengkap memerlukan evaluasi tegangan dinamis elbow dan sambungan las.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kaitan langsung dengan teori balok Buku 32 dan analisis Miles Bab 6B.</p>
+  <p><strong>Sumber:</strong> Blevins, R. D. (2015), Formulas for Dynamics, Acoustics and Vibration, Bab 8.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>F. Rencana Mitigasi Praktis dan Verifikasi Ulang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Getaran Acak Pipa akibat Aliran dari denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya.</p>
+  <p>Menyusun tindakan korektif berbiaya rendah untuk menjauhkan resonansi pipa dan meredam denyutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, jejak kesalahan pada angka lain, pemeriksaan sebelum rakit</li>
+    <li>Pasang satu penyangga pipa tambahan (pipe support) di dekat x = 1,8 m untuk menaikkan f_n pipa &gt; 45 Hz.</li>
+    <li>Periksa dan sesuaikan bukaan katup untuk mengurangi turbulensi aliran.</li>
+    <li>Ukur ulang spektrum dan bandingkan terhadap baseline awal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stiffening bentang bebas pipa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan penyangga tambahan memakai alas elastomer bila pipa terhubung ke rangka gedung.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Getaran Acak Pipa akibat Aliran dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Getaran Acak Pipa akibat Aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penambahan satu klem penyangga menggeser frekuensi alami pipa ke atas 50 Hz, memangkas getaran keseluruhan dari 4,8 mm/s turun menjadi &lt; 1,2 mm/s RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Perhatikan ekspansi termal pipa bila fluida bersuhu tinggi sebelum mengunci klem mati.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menerapkan prinsip isolasi Buku 33 Bab 4B.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>G. Pelajaran Utama dari Studi Kasus Sinyal Campuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Getaran Acak Pipa akibat Aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum mengapa pemisahan komponen deterministik, beating, dan acak menghasilkan solusi jauh lebih tepat sasaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Getaran Acak Pipa akibat Aliran</li>
-    <li>Pokok denyut Mesin di Dekatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, perbandingan antar-kandidat, syarat pembatal keputusan</li>
+    <li>Bila hanya membaca overall 4,8 mm/s, tim mungkin keliru membongkar pompa.</li>
+    <li>Analisis dual-mode membuktikan masalah utama adalah resonansi bentang pipa + beating kembar.</li>
+    <li>Pengukuran panjang yang stabil menjaga akurasi keputusan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Getaran Acak Pipa akibat Aliran; denyut Mesin di Dekatnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data-driven mitigation decision.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Selalu pisahkan komponen deterministik dan acak sebelum mengusulkan perbaikan mahal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Getaran Acak Pipa akibat Aliran dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Getaran Acak Pipa akibat Aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Solusi klem pipa hanya berbiaya kecil dibanding penggantian bantalan atau balancing ulang pompa yang sebenarnya masih sehat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menjadi standar berpikir sebelum memasuki latihan hitung Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya untuk dipakai pada bab berikutnya, "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Getaran Acak Pipa akibat Aliran dan Denyut Mesin di Dekatnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Menutup bagian studi kasus utama Buku 34.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 14.</p>
 
   </details>
 
@@ -3883,235 +3083,180 @@
 <details>
 <summary><h2>Bab 15: Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana; Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana; Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana; Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab latihan terpandu ini memandu pembaca menghitung overall G_rms dari profil PSD berbentuk segi empat tunggal, bertingkat (tangga), dan gabungan lereng sederhana.</p>
 
   <details>
-  <summary><h3>A. Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>A. Kasus 1: Satu Segi Empat Datar (Single Plateau)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung luas dan G_rms dari satu pita PSD konstan sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, kode seri katalog, alternatif merek setara</li>
+    <li>Data: G₀ = 0,04 g²/Hz dari f₁ = 20 Hz hingga f₂ = 220 Hz.</li>
+    <li>Lebar pita BW = f₂ - f₁ = 200 Hz.</li>
+    <li>Luas = G₀ × BW; RMS = √Luas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>G₀ = 0,04 g²/Hz; BW = 200 Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>G_rms = √(0,04 × 200).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Luas = 0,04 × 200 = 8,0 g². Hasilnya G_rms = √8,0 = 2,83 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Satuan akhir adalah g RMS (bukan g²).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Ke depan, hasilnya diteruskan ke "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penerapan langsung Bab 3A.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>B. Kasus 2: Profil Tangga Dua Tingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan luas dua segmen PSD datar bersebelahan untuk memperoleh G_rms total.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, toleransi selisih persen, pemeriksaan orde besaran</li>
+    <li>Segmen 1: 0,02 g²/Hz pada 20–120 Hz (BW = 100 Hz → Luas = 2,0 g²).</li>
+    <li>Segmen 2: 0,05 g²/Hz pada 120–320 Hz (BW = 200 Hz → Luas = 10,0 g²).</li>
+    <li>Jumlahkan luas dulu baru tarik akar!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Area_tot = Area₁ + Area₂ = 12,0 g².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>G_rms = √(Area₁ + Area₂).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana yang memuat latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Total luas = 2,0 + 10,0 = 12,0 g², sehingga G_rms = √12,0 = 3,46 g RMS (bukan √2 + √10 = 4,58 g!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan paling sering adalah menjumlahkan RMS tiap segmen secara aritmetika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menguatkan hukum penjumlahan energi Bab 3C.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>C. Kasus 3: Menentukan Proporsi Energi (%) Tiap Pita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana.</p>
+  <p>Menghitung kontribusi persentase tiap segmen frekuensi terhadap total energi getaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, diameter dalam dan luar tertukar, satuan tertukar</li>
+    <li>Gunakan perbandingan luas Area_i / Area_total × 100%.</li>
+    <li>Bukan perbandingan RMS_i / RMS_total!</li>
+    <li>Menunjukkan pita mana yang paling penting ditangani.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>% Energi_i = (Area_i / Area_tot) × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jumlah persentase seluruh pita harus tepat 100%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada Kasus 2 (Area_tot = 12,0 g²): Segmen 1 menyumbang 16,7% dan Segmen 2 menyumbang 83,3% total energi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan metrik persentase energi ini untuk memprioritaskan isolasi atau pengaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dipakai pada studi kasus Bab 14D.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>D. Kasus 4: Konversi Satuan dari g²/Hz ke (m/s²)²/Hz</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih konversi satuan PSD antara g²/Hz dan satuan SI murni (m/s²)²/Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, kemudahan pasang dan ganti</li>
+    <li>Karena 1 g = 9,80665 m/s², maka 1 g² = 96,17 (m/s²)².</li>
+    <li>Pengali konversi PSD sering terlupakan pangkat duanya!</li>
+    <li>Gunakan faktor ≈ 96,2 (atau 9,81²).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>1 g²/Hz ≈ 96,17 (m/s²)²/Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>G_SI = G_g × 9,80665².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana diambil kasus yang memuat latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir, lalu latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>PSD 0,04 g²/Hz setara dengan 0,04 × 96,17 = 3,85 (m/s²)²/Hz (bukan 0,39!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa ulang dimensi kuadrat sebelum memasukkan data ke skrip FEA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencegah kesalahan orde magnitudo ~10× lipat.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>E. Latihan Mandiri dan Kunci Verifikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana.</p>
+  <p>Memberikan satu soal profil tiga segmen segi empat lengkap dengan kunci jawaban cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: putaran poros (rpm), diameter nominal (mm), modul atau diametral pitch</li>
+    <li>Segmen A: 0,01 g²/Hz (10–60 Hz); Segmen B: 0,04 g²/Hz (60–260 Hz); Segmen C: 0,005 g²/Hz (260–1.000 Hz).</li>
+    <li>Hitung luas tiap segmen, total G_rms, dan nilai desain puncak 3σ.</li>
+    <li>Periksa terhadap kunci di bawah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Area_A = 0,50 g²; Area_B = 8,00 g²; Area_C = 3,70 g².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>G_rms = √(0,50 + 8,00 + 3,70); G_peak,3σ = 3 × G_rms.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana diambil kasus yang memuat latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, lalu latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kunci: Area_tot = 12,20 g² → G_rms = 3,49 g RMS; puncak desain 3σ = 10,48 g. Segmen B mendominasi 65,6% energi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlatih pada profil datar sebelum mencoba profil miring dB/oktaf Bab 3B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana untuk dipakai pada bab berikutnya, "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung RMS dari Kurva PSD Segi Empat Sederhana: Notasi dan simbol, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup rangkaian latihan inti PSD-RMS.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 14.</p>
 
   </details>
 
@@ -4120,272 +3265,217 @@
 <details>
 <summary><h2>Bab 16: Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas; Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas; Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas; Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sinyal acak tidak memiliki satu nilai puncak tetap. Makin lama mesin beroperasi, makin besar peluang terjadinya satu puncak ekstrem langka. Bab ini memperkenalkan hukum pertumbuhan nilai puncak ekstrem.</p>
 
   <details>
-  <summary><h3>A. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>A. Fungsi Kerapatan Peluang (PDF) Gaussian dan Histogram</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik Amplitudo Sesaat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membaca bentuk kurva distribusi amplitudo sesaat sinyal waktu untuk menilai apakah proses benar-benar Gaussian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, tanggal serta pemberi persetujuan</li>
+    <li>Plot histogram sampel waktu x(t) membentuk kurva lonceng simetris.</li>
+    <li>Lebar lonceng ditentukan oleh standar deviasi σ (= RMS bila μ = 0).</li>
+    <li>Bentuk lonceng dengan ekor melebar menandakan kurtosis &gt; 3 (non-Gaussian).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>p(x) = [1 / (σ√(2π))] exp[-(x - μ)² / (2σ²)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Cek simetri kiri-kanan (skewness ≈ 0) dan ketajaman puncak (kurtosis ≈ 3).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas yang memuat statistik Amplitudo Sesaat: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik Amplitudo Sesaat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Histogram getaran pipa turbulen (Bab 14) membentuk lonceng simetris rapi dengan 95,4% data jatuh di rentang ±2σ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sinyal sinus murni membentuk kurva berbentuk huruf U (dua puncak di ±A), bukan lonceng.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Ke depan, hasilnya diteruskan ke "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi konsep kurtosis Bab 4.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 3.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>B. Mengapa Puncak Terukur Makin Besar Bila Rekaman Makin Lama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik Amplitudo Sesaat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep nilai ekstrem yang diharapkan (expected maximum peak) sebagai fungsi jumlah siklus N.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, sudut tekan (derajat)</li>
+    <li>Dalam 10 detik mungkin muncul puncak 3,2σ.</li>
+    <li>Dalam 1 jam (jutaan sampel) dapat muncul puncak 4,2σ hingga 4,5σ.</li>
+    <li>Pendekatan cepat: Faktor puncak rata-rata CF_max ≈ √[2 ln(f_0+ · T)].</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_0+ frekuensi lintas-nol (Hz); T durasi operasi total (s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>CF_exp ≈ √[2 ln(f_0+ T)] + 0,5772 / √[2 ln(f_0+ T)].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik Amplitudo Sesaat dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik Amplitudo Sesaat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada getaran 100 Hz: selama T = 10 detik (1.000 siklus), puncak ekstrem ≈ 3,72σ; selama 10 jam (3,6×10⁶ siklus) naik ke ≈ 5,49σ!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan kaget bila puncak 4,5σ muncul sesekali pada uji ketahanan durasi panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Relevan untuk batas aman tegangan lelah Bab 19.</p>
+  <p><strong>Sumber:</strong> Newland, D. E. (1993), An Introduction to Random Vibrations (Ed. 3), Bab 8.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>C. Konsep Peluang Terlampauinya Ambang (Level Crossing Rate)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik Amplitudo Sesaat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung rata-rata berapa kali per detik sinyal acak melintasi suatu batas amplitudo kritis a (Rumus Rice).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, pengaruh beban kejut</li>
+    <li>ν_a+ = f_0+ × exp[-a² / (2σ²)].</li>
+    <li>Makin tinggi ambang a, makin jarang sinyal melintasinya secara eksponensial.</li>
+    <li>Digunakan untuk memperkirakan frekuensi benturan stopper isolator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ν_a+ laju lintas-atas ambang a per detik (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>T_tunggu rata-rata antara dua pelampauan = 1 / ν_a+ (detik).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas yang memuat statistik Amplitudo Sesaat: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik Amplitudo Sesaat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk getaran 50 Hz (σ = 1 mm), ambang a = 3 mm dilintasi rata-rata 50 × exp(-4,5) = 0,56 kali/detik (kira-kira sekali tiap 1,8 detik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk proses Gaussian stasioner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membantu penentuan jarak aman celah stopper Bab 6D.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 14.3 &amp; 14.7.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>D. Batas Puncak Non-Gaussian (Sinyal Impulsif/Terkonstriksi)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik Amplitudo Sesaat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa rumus 3σ meremehkan puncak nyata pada jalan berlubang atau mesin berbenturan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
+    <li>Sinyal dengan kurtosis K = 6–10 sering mengalami puncak 6σ–8σ.</li>
+    <li>Penggunaan aturan baku 3σ pada desain braket kendaraan berisiko patah dini.</li>
+    <li>Gunakan pengukuran rekaman lapangan untuk menentukan faktor puncak sebenarnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Heavy-tailed distribution distribusi berekor panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bila K &gt; 4, laporkan nilai persentil 99,9% terukur sebagai acuan puncak tambahan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik Amplitudo Sesaat dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik Amplitudo Sesaat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Getaran truk melintasi jalan berbatu bisa menghasilkan K = 8 dengan puncak sesaat 7× lebih tinggi dari nilai RMS rata-rata perjalanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Terkait erat dengan pengujian lingkungan kendaraan Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kaitan langsung ke kurtosis Bab 4.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>E. Stabilitas Pengukuran Nilai RMS vs Nilai Puncak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Pada akhir subbab, pembaca sanggup membedakan statistik Amplitudo Sesaat dari nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas.</p>
+  <p>Menekankan mengapa standar evaluasi mesin (seperti ISO 20816) memilih RMS alih-alih nilai puncak tunggal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: nomor tabel dan edisi standar, satuan kepala kolom, skala sumbu grafik</li>
+    <li>RMS konvergen cepat dan stabil terhadap durasi rekaman.</li>
+    <li>Nilai puncak tunggal selalu terus merangkak naik tanpa batas saat rekaman diperpanjang.</li>
+    <li>Bandingkan puncak hanya pada durasi rekam yang persis sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stabilitas estimasi statistik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan selalu RMS sebagai indikator utama kondisi mesin tunak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas yang memuat statistik Amplitudo Sesaat: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik Amplitudo Sesaat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengubah durasi ukur dari 2 detik menjadi 60 detik hanya menggeser RMS &lt; 2%, tetapi dapat menaikkan pembacaan puncak maksimum sebesar +30%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Konsisten dengan Buku 33 Bab 8F.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar reliabilitas pencatatan Bab 21.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>F. Ringkasan Angka Statistik Minimum untuk Laporan Getaran Acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik Amplitudo Sesaat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan lima angka wajib yang merangkum domain waktu sinyal acak secara lengkap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk statistik Amplitudo Sesaat</li>
-    <li>Pokok nilai Puncak Sinyal Acak Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, kriteria kekakuan, kriteria kekakuan</li>
+    <li>1. Mean (harus ≈ 0 setelah detrend).</li>
+    <li>2. RMS (energi utama).</li>
+    <li>3. Peak absolut dan Crest Factor.</li>
+    <li>4. Kurtosis (deteksi impak).</li>
+    <li>5. Durasi total T rekaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — statistik Amplitudo Sesaat; nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Summary statistics card.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Lampirkan kelima angka ini di pojok grafik spektrum PSD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik Amplitudo Sesaat dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik Amplitudo Sesaat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menyertakan T = 60 s bersama nilai Peak dan Kurtosis membuat pembaca dapat menilai keandalan statistik laporan secara instan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Cukup untuk keperluan verifikasi dan dokumentasi industri umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas untuk dipakai pada bab berikutnya, "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik Amplitudo Sesaat dan Nilai Puncak Sinyal Acak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembahasan batas analisis linear Bab 17.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 10.</p>
 
   </details>
 
@@ -4394,322 +3484,250 @@
 <details>
 <summary><h2>Bab 17: Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan; Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan; Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan; Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Asumsi linearitas runtuh begitu poros menabrak celah bantalan atau kaki mesin terangkat dari pelat dasar. Bab ini memetakan gejala yang menandakan perlunya kewaspadaan terhadap analisis linear.</p>
 
   <details>
-  <summary><h3>A. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>A. Model Kekakuan Sepotong-Sepotong (Piecewise-Linear Gap)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Pada akhir subbab, pembaca sanggup membedakan batas Analisis Linear untuk Mesin dengan Kelonggaran dari benturan: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan.</p>
+  <p>Menjelaskan secara kualitatif gaya pemulih yang bernilai nol di dalam celah bebas ±d lalu melonjak kaku saat menyentuh dinding.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, data beban dan putaran, pengulangan hitung bila margin tipis</li>
+    <li>Dalam rentang |x| &lt; d, gaya pegas F(x) = 0 (zona mati / deadband).</li>
+    <li>Di luar |x| ≥ d, gaya melonjak curam k·(|x| - d).</li>
+    <li>Ciri khas bantalan longgar atau baut jangkar kendor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>d setengah celah bebas (clearance, m); k kekakuan kontak dinding (N/m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>F(x) = 0 bila |x| ≤ d; F(x) = k·(x - d·sign(x)) bila |x| &gt; d.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan diambil kasus yang memuat batas Analisis Linear untuk Mesin dengan Kelonggaran, lalu batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Linear untuk Mesin dengan Kelonggaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Baut kaki pompa yang longgar 0,3 mm memungkinkan pelat bergerak bebas lalu membentur mur dengan suara ketukan tajam tiap putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Model eksak memerlukan simulasi numerik langkah waktu (time-stepping).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Analisis Linear untuk Mesin dengan Kelonggaran dan benturan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diperdalam khusus mengenai lompatan amplitudo di Bab 22.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>B. Runtuhnya Uji Resiprositas dan Homogenitas Linear</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Pada akhir subbab, pembaca sanggup membedakan batas Analisis Linear untuk Mesin dengan Kelonggaran dari benturan: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan.</p>
+  <p>Menggunakan dua uji praktis untuk mendeteksi kegagalan asumsi linear dalam analisis modal maupun pengujian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, kurva faktor koreksi</li>
+    <li>Homogenitas: menggandakan gaya input tidak lagi menggandakan output.</li>
+    <li>Resiprositas: FRF H_ij ≠ H_ji akibat celah atau gesekan kering.</li>
+    <li>Bentuk kurva FRF tampak miring atau pecah-pecah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H_ij = H_ji syarat resiprositas Maxwell-Betti untuk sistem linear.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Uji dua arah dengan palu impak (titik A → B dan B → A); selisih besar menandakan nonlinieritas kuat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Linear untuk Mesin dengan Kelonggaran dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Linear untuk Mesin dengan Kelonggaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila memukul keras memberi frekuensi alami berbeda 10% dari memukul pelan, pemodelan modal linear tidak lagi akurat untuk memprediksi respons.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan ini wajib sebelum memakai data FRF untuk korelasi model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Terkait erat dengan pengujian modal Buku 31.</p>
+  <p><strong>Sumber:</strong> Ewins, D. J. (2000), Modal Testing (Ed. 2), Bab 1.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>C. Pengaruh Koherensi Rendah pada Pengukuran FRF</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Analisis Linear untuk Mesin dengan Kelonggaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan nilai koherensi γ²(f) di bawah 0,8 sebagai indikator gangguan derau atau nonlinieritas lokal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, tegangan kerja terbesar, syarat diterima atau ditolak</li>
+    <li>Koherensi γ²(f) bernilai 0 sampai 1 mengukur hubungan linear input-output.</li>
+    <li>γ² ≈ 1 menandakan hubungan linear bersih.</li>
+    <li>Penurunan γ² di puncak resonansi sering menandakan benturan celah atau kelonggaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>γ²(f) = |G_xy(f)|² / [G_xx(f) G_yy(f)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek selalu grafik koherensi berdampingan dengan FRF.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan diambil kasus yang memuat batas Analisis Linear untuk Mesin dengan Kelonggaran, lalu batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Linear untuk Mesin dengan Kelonggaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penurunan koherensi menjadi 0,45 tepat pada frekuensi 25 Hz walaupun energi input kuat merupakan tanda khas benturan nonlinier pada sambungan baut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Derau lingkungan juga menurunkan koherensi; lakukan uji ulang dengan rata-rata lebih banyak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kaitan langsung dengan verifikasi uji homogenitas Bab 9E.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 6.1.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>D. Peran Gesekan Kering (Coulomb) pada Sambungan Kendor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Analisis Linear untuk Mesin dengan Kelonggaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan redaman viskos linear terhadap gesekan kering yang memiliki gaya konstan berlawanan arah kecepatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, panas berlebih, pola kegagalan tipikal</li>
+    <li>Pada redaman viskos, amplitudo bebas meluruh eksponensial.</li>
+    <li>Pada gesekan kering, amplitudo meluruh lurus (linier) dan dapat berhenti sebelum nol.</li>
+    <li>Menyebabkan ketidakkonsistenan puncak pada getaran kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F_f = μ_k N sign(ẋ) gaya gesek Coulomb.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Peluruhan tiap setengah siklus: ΔA = 2 μ_k N / k (konstan).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan yang memuat batas Analisis Linear untuk Mesin dengan Kelonggaran: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Analisis Linear untuk Mesin dengan Kelonggaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Poros ringan pada bantalan kering menunjukkan peluruhan segitiga linier saat dipukul, bukan kurva melengkung eksponensial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Perilaku gesekan ini lazim dijumpai pada isolator kabel baja (wire rope).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi sifat peredaman isolator Buku 33 Bab 2C.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 2.6 &amp; 3.6.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>E. Mengapa Rumus Zona ISO 20816 Tetap Boleh Dipakai sebagai Saringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Analisis Linear untuk Mesin dengan Kelonggaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan bahwa meskipun sistem nonlinier melanggar teori linear, nilai mm/s RMS tetap sah dipakai sebagai indikator keparahan awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, kapasitas beban dinamis, ukuran pasang dan suaian</li>
+    <li>Energi total tetap membesar saat benturan celah menguat.</li>
+    <li>Namun spektrum FFT menampakkan deret harmonik panjang dan kurtosis melonjak.</li>
+    <li>Gunakan tanda tersebut untuk segera memeriksa baut/celah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Severity screening vs linear modal prediction.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laporkan status zona ISO 20816 disertai catatan adanya indikasi nonlinieritas (harmonik panjang / K &gt; 4).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan diambil kasus yang memuat batas Analisis Linear untuk Mesin dengan Kelonggaran, lalu batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Linear untuk Mesin dengan Kelonggaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mesin dengan baut longgar mungkin masih terukur 4,2 mm/s RMS (Zona C) tetapi nilai itu cukup memicu pemeriksaan kunci torsi tanpa perlu analisis nonlinier rumit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi zona bukan diagnosis akhir akar masalah mekanis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga relevansi praktis dengan Buku 33 Bab 9.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>F. Batas Frekuensi Terpengaruh oleh Benturan Mikro</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Analisis Linear untuk Mesin dengan Kelonggaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bagaimana energi benturan cepat tersebar melebar melampaui pita ISO 10–1.000 Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, pemeriksaan orde besaran</li>
+    <li>Makin singkat durasi benturan Δt, makin lebar spektrum frekuensinya (≈ 1 / Δt).</li>
+    <li>Tumbukan logam-ke-logam (Δt ≈ 0,5 ms) melepaskan energi hingga &gt; 2.000 Hz.</li>
+    <li>Akselerometer stud atau lem keras wajib dipakai bila ingin melihatnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_max,imp ≈ 1 / Δt.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan overall percepatan (g) pita lebar terhadap kecepatan (mm/s) pita 10–1.000 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Linear untuk Mesin dengan Kelonggaran dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Linear untuk Mesin dengan Kelonggaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tumbukan durasi 0,2 ms dapat membangkitkan frekuensi hingga ~5 kHz yang hampir tidak menggerakkan angka mm/s pada pita 10–1.000 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pemasangan magnet lemah menyaring habis energi benturan frekuensi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengaitkan pemasangan sensor Buku 33 Bab 6 dengan fisika benturan.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>G. Kapan Memerlukan Simulasi Nonlinier Lanjutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Analisis Linear untuk Mesin dengan Kelonggaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan kondisi saat analisis linear sudah gagal total dan perancang perlu beralih ke perangkat lunak dinamika nonlinier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Analisis Linear untuk Mesin dengan Kelonggaran</li>
-    <li>Pokok benturan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, jejak kesalahan pada angka lain, koreksi setempat yang sah</li>
+    <li>Benturan rutin pada komponen presisi atau penggerak roda gigi bebas beban (backlash).</li>
+    <li>Fenomena jump resonance yang membahayakan operasi normal.</li>
+    <li>Analisis identifikasi sistem nonlinier tingkat lanjut berada di luar cakupan Buku 34.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (batas Analisis Linear untuk Mesin dengan Kelonggaran; benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Time-integration (Runge-Kutta / Newmark-β) untuk persamaan nonlinier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Mulai selalu dengan memperbaiki sumber fisik kelonggaran (kencangkan baut, ganti bantalan) sebelum membuat model nonlinier rumit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan yang memuat batas Analisis Linear untuk Mesin dengan Kelonggaran: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Analisis Linear untuk Mesin dengan Kelonggaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dalam 90% kasus mesin industri, kelonggaran diperbaiki secara mekanis, bukan dimodelkan matematis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai Batas Cakupan header buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan untuk dipakai pada bab berikutnya, "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Analisis Linear untuk Mesin dengan Kelonggaran dan Benturan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan pembahasan kendaraan Bab 18.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 3.</p>
 
   </details>
 
@@ -4718,231 +3736,180 @@
 <details>
 <summary><h2>Bab 18: Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya; Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya; Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya; Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Produk yang diangkut truk, kereta, atau pesawat mengalami getaran acak pita lebar terus-menerus selama perjalanan. Bab ini memperkenalkan lingkungan PSD transportasi secara ringkas.</p>
 
   <details>
-  <summary><h3>A. Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>A. Karakteristik PSD Jalan Raya (Truk &amp; Mobil)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai getaran Acak pada Kendaraan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali rentang frekuensi dominan getaran sasis kendaraan dari ketidakrataan jalan dan sistem suspensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk getaran Acak pada Kendaraan</li>
-    <li>Pokok peralatan Angkut Sekilas Lingkungan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, umur pakai tersisa, pola kegagalan tipikal</li>
+    <li>Puncak rendah 1–3 Hz: gerak bodi di atas suspensi utama (sprung mass).</li>
+    <li>Puncak 10–20 Hz: resonansi ban dan poros roda (unsprung mass).</li>
+    <li>Lantai acak lebar meluruh menuju 200–500 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — getaran Acak pada Kendaraan; peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Profil PSD transportasi (g²/Hz) menurut standar uji seperti ASTM D4169 / ISTA 3A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan profil PSD standar hanya untuk saringan desain awal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya diambil kasus yang memuat getaran Acak pada Kendaraan, lalu getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran Acak pada Kendaraan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Getaran bak truk umum memiliki overall percepatan di kisaran 0,5–0,8 g RMS dengan puncak energi terbesar di pita 3–5 Hz dan 12–18 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bukan pengganti uji random vibration produk lengkap sesuai standar resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Ke depan, hasilnya diteruskan ke "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesuai batas cakupan header buku ini.</p>
+  <p><strong>Sumber:</strong> ASTM D4169 / ISO 16750-3 (Road vehicles - Mechanical loads).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>B. Perbedaan Lingkungan Kereta, Kapal, dan Pesawat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran Acak pada Kendaraan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan sebaran energi frekuensi dominan lintas moda transportasi utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk getaran Acak pada Kendaraan</li>
-    <li>Pokok peralatan Angkut Sekilas Lingkungan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, batas putaran katalog</li>
+    <li>Kereta: energi rendah kuat disertai tumbukan sambungan rel.</li>
+    <li>Kapal: energi rendah dari gelombang laut plus harmonik mesin diesel.</li>
+    <li>Pesawat: energi acak frekuensi tinggi (100–2.000 Hz) dari aliran jet dan turbulensi udara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — getaran Acak pada Kendaraan; peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Envelope PSD lintas moda transportasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Sesuaikan uji kemasan atau dudukan elektronik dengan moda angkut terberat yang akan dilalui.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran Acak pada Kendaraan dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran Acak pada Kendaraan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Komponen avionik umumnya diuji pada rentang 20–2.000 Hz dengan G_rms tinggi (3–10 g RMS), jauh lebih lebar daripada truk darat (1–200 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Data spesifik selalu mengacu pada spesifikasi klien atau standar industri terkait.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Melengkapi profil jalan raya Subbab 18A.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>C. Resonansi Kemasan dan Bahaya Amplifikasi di Atas Bak Truk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Pada akhir subbab, pembaca sanggup membedakan getaran Acak pada Kendaraan dari peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya.</p>
+  <p>Menjelaskan mengapa menempatkan barang berfrekuensi alami ~15 Hz langsung di atas truk memicu kerusakan cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk getaran Acak pada Kendaraan</li>
-    <li>Pokok peralatan Angkut Sekilas Lingkungan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, catatan pada lembar hitung, kondisi batas idealisasi</li>
+    <li>Bila frekuensi alami suspensi kemasan cocok dengan puncak 10–18 Hz jalan raya, gaya diperkuat berkali-kali.</li>
+    <li>Gunakan bantalan busa/karet agar frekuensi sistem jauh di atas atau jauh di bawah puncak jalan.</li>
+    <li>Periksa simpangan relatif agar tidak menekan dus hingga kempis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — getaran Acak pada Kendaraan; peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Transmissibilitas kemasan pada eksitasi acak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan rumus Miles (Bab 6B) untuk menaksir G_rms yang sampai ke produk di dalam kotak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran Acak pada Kendaraan dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran Acak pada Kendaraan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Produk f_n = 15 Hz (Q = 4) di atas truk ber-PSD 0,01 g²/Hz pada 15 Hz mengalami respons √[(π/2)×15×4×0,01] = 0,97 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu uji prototipe fisik bila produk bernilai tinggi dan mudah rusak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penerapan langsung persamaan Miles Bab 6B.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 41.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>D. Komponen Kejut Non-Stasioner (Lubang Jalan / Handling Drop)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran Acak pada Kendaraan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan getaran jalan tunak (PSD) dari guncangan tajam sesaat saat truk menghantam polisi tidur atau barang dijatuhkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk getaran Acak pada Kendaraan</li>
-    <li>Pokok peralatan Angkut Sekilas Lingkungan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: satuan tertukar, tanda tegangan terbalik, pembacaan alat ukur</li>
+    <li>PSD merata-ratakan energi sepanjang jam perjalanan sehingga menyamarkan satu hentakan keras.</li>
+    <li>Hentakan singkat dicatat oleh kurtosis tinggi dan diuji terpisah dengan shock/SRS (Bab 20).</li>
+    <li>Keduanya wajib ditinjau berdampingan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (getaran Acak pada Kendaraan; peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Stasioner (PSD) vs non-stasioner impulsif (Shock).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ukur kurtosis rekaman jalan; bila K &gt; 4,5 pisahkan kejadian kejut dari PSD tunak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya yang memuat getaran Acak pada Kendaraan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran Acak pada Kendaraan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menghilangkan rekaman polisi tidur mencegah PSD jalan raya tampak melenceng terlalu tinggi sepanjang perjalanan normal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Data kejut tetap disimpan terpisah untuk analisis SRS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan pembahasan SRS pada Bab 20.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 12.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>E. Ringkasan Batas Cakupan Pengujian Random Vibration Produk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Pada akhir subbab, pembaca sanggup membedakan getaran Acak pada Kendaraan dari peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya.</p>
+  <p>Menegaskan bahwa pelaksanaan uji getar acak produk penuh di shaker elektrodinamik berada di luar lingkup buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk getaran Acak pada Kendaraan</li>
-    <li>Pokok peralatan Angkut Sekilas Lingkungan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan</li>
+    <li>Buku ini hanya memperkenalkan cara membaca profil PSD dan menaksir respons dasar.</li>
+    <li>Perancangan fixture, notching, dan protokol uji penuh (MIL-STD-810H / ISO 16750-3) membutuhkan panduan uji tersendiri.</li>
+    <li>Berguna sebagai wawasan sebelum berkolaborasi dengan laboratorium uji.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — getaran Acak pada Kendaraan; peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notching pembatasan daya shaker pada resonansi utama produk uji.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Siapkan selalu profil PSD beserta nilai G_rms total dan durasi tiap sumbu (X, Y, Z) saat meminta layanan lab.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran Acak pada Kendaraan dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran Acak pada Kendaraan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Melampirkan profil 20–2.000 Hz, 4,5 g RMS, 2 jam/sumbu memudahkan komunikasi teknis dengan laboratorium pengujian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai Batas Cakupan header buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya untuk dipakai pada bab berikutnya, "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran Acak pada Kendaraan dan Peralatan Angkut Sekilas Lingkungan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Lanjut ke dampak lelah jangka panjang Bab 19.</p>
+  <p><strong>Sumber:</strong> ISO 16750-3 / MIL-STD-810H (Method 514.8).</p>
 
   </details>
 
@@ -4951,275 +3918,215 @@
 <details>
 <summary><h2>Bab 19: Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas; Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas; Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas; Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Komponen mesin jarang patah oleh satu beban puncak tunggal, melainkan oleh jutaan siklus tegangan acak yang menumpuk perlahan. Bab ini mengenalkan teknik tiga-pita Steinberg dan aturan Miner.</p>
 
   <details>
-  <summary><h3>A. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>A. Aturan Akumulasi Kerusakan Palmgren-Miner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Pada akhir subbab, pembaca sanggup membedakan lelah akibat Getaran Acak dari penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas.</p>
+  <p>Menjelaskan konsep penjumlahan fraksi umur lelah D dari berbagai tingkat tegangan acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, baris tabel bergeser</li>
+    <li>Setiap tingkat tegangan σ_i memicu n_i siklus dari kapasitas batas N_i pada kurva S-N.</li>
+    <li>Kerusakan total: D = Σ (n_i / N_i).</li>
+    <li>Kegagalan diprediksi terjadi saat D ≥ 1,0 (desain aman umumnya D ≤ 0,5).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>D indeks kerusakan lelah kumulatif (Miner sum); n_i siklus aktual; N_i siklus batas S-N.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>D = n₁/N₁ + n₂/N₂ + n₃/N₃.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas yang memuat lelah akibat Getaran Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lelah akibat Getaran Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila suatu braket menghabiskan 0,30 umur pada tegangan tinggi dan 0,25 pada tegangan sedang, total kerusakan kumulatifnya D = 0,55 (masih menyisakan 45% umur teoretis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan Miner mengabaikan urutan kejadian beban tinggi vs rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Ke depan, hasilnya diteruskan ke "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dasar bagi teknik tiga-pita Steinberg pada Subbab 19B.</p>
+  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Vibration Analysis for Electronic Equipment (Ed. 3), Wiley, Bab 8.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>B. Teknik Tiga-Pita Steinberg (1σ, 2σ, dan 3σ)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lelah akibat Getaran Acak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menaksir cepat umur lelah getaran acak Gaussian menggunakan tiga pita probabilitas baku Steinberg.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, syarat pembatal keputusan</li>
+    <li>Tingkat 1σ (RMS) berlangsung 68,3% dari total waktu.</li>
+    <li>Tingkat 2σ berlangsung 27,1% dari total waktu.</li>
+    <li>Tingkat 3σ berlangsung 4,33% dari total waktu (sisa 0,27% &gt; 3σ diabaikan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>n₁ = 0,683·f_0+·T; n₂ = 0,271·f_0+·T; n₃ = 0,0433·f_0+·T.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>D = n₁/N₁ + n₂/N₂ + n₃/N₃, di mana N_i diambil dari kurva S-N material pada tegangan 1σ, 2σ, dan 3σ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas yang memuat lelah akibat Getaran Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lelah akibat Getaran Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada frekuensi 100 Hz selama T = 1 jam (360.000 siklus): n₁ = 245880, n₂ = 97560, dan n₃ = 15588 siklus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Walaupun hanya muncul 4,33% waktu, pita 3σ biasanya menyumbang kerusakan terbesar akibat kemiringan kurva S-N yang curam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memakai nilai σ dari hasil Miles Bab 6B.</p>
+  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Vibration Analysis for Electronic Equipment (Ed. 3), Bab 8.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>C. Mengapa Siklus Kecil di Bawah Batas Lelah Tetap Berbahaya pada Logam Tertentu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lelah akibat Getaran Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan baja karbon (memiliki endurance limit jelas) terhadap aluminium/kuningan (tidak memiliki batas lelah mendatar).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), lebar muka (mm), torsi terpasang (N·m)</li>
+    <li>Pada baja, tegangan di bawah endurance limit hampir tidak menambah kerusakan.</li>
+    <li>Pada aluminium dan lasan baja korosif, siklus kecil tetap mengikis umur lelah.</li>
+    <li>Jangan membuang siklus 1σ pada komponen aluminium tanpa verifikasi S-N.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Endurance limit (batas lelah tak terhingga) vs kurva S-N terus menurun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan eksponen kemiringan Basquin m (umumnya 5–8 untuk baja/aluminium) untuk menghitung rasio kerusakan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas yang memuat lelah akibat Getaran Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lelah akibat Getaran Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kurva S-N dengan eksponen m = 6, menaikkan tegangan sebesar 2× lipat mempercepat laju kerusakan lelah menjadi 2⁶ = 64× lebih cepat!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Efek konsentrasi tegangan (takik/lasan) memperparah sensitivitas tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pertimbangan kritis bagi desain braket ringan dan papan PCB.</p>
+  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Bab 8 &amp; Budynas-Nisbett, Shigley&#x27;s Mechanical Engineering Design.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>D. Hubungan Umur Lelah dan Nilai RMS (Hukum Pangkat Curam)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lelah akibat Getaran Acak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan sensitivitas ekstrem umur lelah komponen terhadap sedikit kenaikan level G_rms.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, koefisien gesek permukaan kontak</li>
+    <li>Untuk uji dipercepat (accelerated testing): T₁ / T₂ = (G₂ / G₁)^m.</li>
+    <li>Umumnya eksponen m antara 4 hingga 8 (sering dipakai m = 4–6 dalam standar uji).</li>
+    <li>Menurunkan getaran 20% saja dapat melipatgandakan umur lelah menjadi 3× lipat!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m eksponen akselerasi lelah (Basquin slope).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>G₂ = G₁ × (T₁ / T₂)^{1/m}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas yang memuat lelah akibat Getaran Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lelah akibat Getaran Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika komponen harus bertahan 1.000 jam pada 1,0 g RMS dan diuji dipercepat selama 10 jam dengan m = 4, level uji yang diperlukan adalah 1,0 × (1000/10)^0.25 = 3,16 g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan m yang terlalu tinggi dalam uji dipercepat dapat memicu mode gagal yang tidak realistis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan praktis untuk perencanaan uji ketahanan produk.</p>
+  <p><strong>Sumber:</strong> MIL-STD-810H (Method 514.8, Annex A).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>E. Pengenalan Metode Hitung Siklus (Rainflow vs Dirlik)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lelah akibat Getaran Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyebutkan secara ringkas dua pendekatan standar saat sinyal acak bersifat pita lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
+    <li>Domain waktu: algoritma Rainflow counting menghitung pasangan siklus tertutup dari data mentah.</li>
+    <li>Domain frekuensi: rumus analitik Dirlik menaksir distribusi siklus langsung dari momen spektral m₀, m₁, m₂, m₄ PSD.</li>
+    <li>Keduanya dihitung oleh perangkat lunak FEA/fatigue modern.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m_k = ∫ f^k G(f) df momen spektral ke-k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan Steinberg untuk estimasi cepat pita sempit; gunakan Dirlik atau Rainflow untuk pita lebar kritis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas diambil kasus yang memuat lelah akibat Getaran Acak, lalu lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lelah akibat Getaran Acak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada spektrum ganda (dua puncak resonansi jauh terpisah), Rainflow dan Dirlik jauh lebih akurat daripada Steinberg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan detail algoritma pemrograman berada di luar ruang lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara lelah akibat Getaran Acak dan penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi konsep momen spektral Bab 5D.</p>
+  <p><strong>Sumber:</strong> Dirlik, T. (1985), PhD Thesis, University of Warwick.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>F. Peran Redaman dalam Memperpanjang Umur Lelah Acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lelah akibat Getaran Acak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa menaikkan redaman (menurunkan Q) secara langsung memangkas G_rms dan memperpanjang umur lelah drastis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk lelah akibat Getaran Acak</li>
-    <li>Pokok penumpukan Siklus Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: pembulatan ke arah aman, baris beban terdekat, nomor tabel dan edisi standar</li>
+    <li>Dari Miles: G_rms ∝ √Q.</li>
+    <li>Maka menaikkan redaman 4× (Q turun 4×) memangkas G_rms menjadi separuhnya.</li>
+    <li>Dengan eksponen lelah m = 6, umur lelah melonjak menjadi 2⁶ = 64× lebih lama!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (lelah akibat Getaran Acak; penumpukan Siklus Kecil Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Redaman viskoelastik / constrained layer damping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Evaluasi apakah lapisan peredam murah lebih efektif daripada menebalkan pelat logam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lelah akibat Getaran Acak dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lelah akibat Getaran Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menempelkan lapisan karet peredam pada panel tipis dapat menggandakan ζ dan memperpanjang umur lelah sambungan las berkali-kali lipat tanpa menambah banyak berat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sejalan dengan manfaat desain pengurangan Q pada Bab 6B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas untuk dipakai pada bab berikutnya, "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lelah akibat Getaran Acak dan Penumpukan Siklus Kecil Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Menutup pengantar kelelahan sebelum beralih ke kejut SRS Bab 20.</p>
+  <p><strong>Sumber:</strong> Steinberg, D. S. (2000), Bab 8.</p>
 
   </details>
 
@@ -5228,312 +4135,250 @@
 <details>
 <summary><h2>Bab 20: Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner; Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner; Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner; Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Guncangan singkat seperti jatuh, ledakan, atau tumbukan palu bersifat transien non-stasioner sehingga tidak cocok diringkas dengan PSD. Industri memakai Shock Response Spectrum (SRS) untuk menilainya.</p>
 
   <details>
-  <summary><h3>A. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>A. Mengapa PSD Gagal Mendeskripsikan Pulsa Kejut Tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Pada akhir subbab, pembaca sanggup membedakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner.</p>
+  <p>Menjelaskan hilangnya ketajaman puncak energi akibat perataan waktu pada estimasi PSD untuk sinyal transien singkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: pengaruh beban kejut, kondisi tumpuan ujung, beban kerja terukur</li>
+    <li>PSD mengasumsikan sinyal berlanjut stabil tanpa henti.</li>
+    <li>Satu pulsa kejut 5 ms di dalam rekaman 10 detik akan terencerkan oleh faktor 2.000×.</li>
+    <li>Kebutuhan alat ukur yang langsung menangkap respons puncak maksimum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Transien kejut (shock pulse) vs stasioner acak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan SRS untuk peristiwa berdurasi sangat pendek (milidetik hingga puluhan milidetik).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji jatuh telepon genggam setinggi 1 m berlangsung hanya beberapa milidetik dan wajib dievaluasi dengan percepatan puncak/SRS, bukan nilai g RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bila pulsa kejut berulang periodik rapat, tetap cek spektrum energi total.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Menegaskan batas pemakaian PSD dari Bab 1B.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 23.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>B. Konsep Fisik Shock Response Spectrum (SRS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami SRS sebagai kumpulan nilai puncak percepatan maksimum yang dialami oleh deretan osilator SDOF berfrekuensi alami berbeda f_n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan defleksi atau kekakuan, ukuran akhir siap gambar</li>
+    <li>Sumbu X: frekuensi alami osilator f_n (Hz).</li>
+    <li>Sumbu Y: percepatan puncak maksimum |ẍ|_max (g).</li>
+    <li>Umumnya dihitung dengan redaman standar Q = 10 (ζ = 0,05).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Maximax SRS nilai terbesar dari respons positif dan negatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Setiap titik di kurva SRS menjawab: berapa g puncak yang dirasakan komponen berfrekuensi alami f_n?</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika komponen elektronik memiliki f_n = 300 Hz, cukup baca sumbu Y grafik SRS di 300 Hz untuk mengetahui beban puncak efektifnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>SRS tidak menyimpan informasi durasi atau jumlah siklus, hanya puncak maksimum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Perbandingan langsung terhadap kurva respon frekuensi acak Bab 6.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 3.6, hal. 255-260.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>C. Tiga Zona Kurva SRS (Rendah, Tengah, dan Tinggi)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali pola klasik kurva SRS saat melintasi tiga rentang frekuensi dibanding durasi pulsa τ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: satuan kepala kolom, nomor tabel dan edisi standar, pembulatan ke arah aman</li>
+    <li>Frekuensi rendah (f_n τ ≪ 1): sistem lambat; respons naik miring proporsional f_n.</li>
+    <li>Frekuensi menengah (f_n τ ≈ 0,5–1): zona amplifikasi maksimum (puncak bisa 1,5–2× puncak pulsa!).</li>
+    <li>Frekuensi tinggi (f_n τ ≫ 1): sistem sangat kaku; respons mendatar tepat sama dengan puncak pulsa masukan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>τ durasi pulsa kejut (s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pada frekuensi sangat tinggi, percepatan massa hampir sama persis dengan percepatan dasar (a_out ≈ a_in).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner diambil kasus yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel, lalu spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pulsa setengah-sinus 100 g berdurasi τ = 10 ms mengalami amplifikasi puncak ~175 g pada komponen berfrekuensi alami sekitar 70–100 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip penting untuk menghindari frekuensi komponen tepat di puncak amplifikasi SRS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan resonansi kejut terhadap batas aman isolator.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>D. Hubungan Pulsa Klasik (Half-Sine, Haversine, Sawtooth)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenal bentuk pulsa kejut baku dalam spesifikasi pengujian mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, faktor keamanan beban tak pasti</li>
+    <li>Half-sine: karakteristik benturan elastis lunak/pabrik.</li>
+    <li>Terminal peak sawtooth: banyak dipakai dalam uji militer untuk menghasilkan spektrum SRS merata.</li>
+    <li>Setiap bentuk memiliki kurva SRS berbeda meski puncak g-nya sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ΔV luas area di bawah kurva percepatan-waktu (perubahan kecepatan, m/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk half-sine: ΔV = (2/π) × a_peak × τ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pulsa half-sine 50 g berdurasi τ = 0,011 s menghasilkan ΔV = (2/π)×50×9,81×0,011 = 3,43 m/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>SRS dari pulsa singkat hanya dapat dipercaya hingga frekuensi maksimum di bawah batas aliasing f_s.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Acuan standar uji transportasi dan penanganan barang Bab 18D.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Bab 23.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>E. Pengaruh Laju Sampel Tinggi pada Pengukuran Kejut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan laju sampel f_s minimal 10× frekuensi tertinggi SRS agar puncak kejut tidak terlewat di antara sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, perubahan warna permukaan</li>
+    <li>Berbeda dari aturan Nyquist 2,56× untuk FFT, kejut membutuhkan oversampling tinggi.</li>
+    <li>Aturan praktis ISO 18431-4: f_s ≥ 10 × f_max,SRS.</li>
+    <li>Filter anti-aliasing tidak boleh meredam ujung depan pulsa terlalu tajam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Oversampling perekaman domain waktu kejut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk melihat SRS hingga 2.000 Hz, gunakan f_s ≥ 20.000 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila f_s terlalu rendah (hanya 5.000 Hz untuk kejut tajam 2 kHz), puncak aktual pulsa dapat lolos di antara dua titik sampling dan meremehkan SRS hingga 25%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu periksa sinyal bebas saturasi/clipping ADC (terutama sensor IEPE).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait langsung dengan Bab 21.</p>
+  <p><strong>Sumber:</strong> ISO 18431-4 (Mechanical vibration and shock - Signal processing - Part 4: Shock-response spectrum analysis).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>F. Perbandingan Cepat PSD vs SRS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum perbedaan utama tujuan, satuan, dan kondisi pemakaian kedua spektrum dalam satu panduan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alternatif merek setara, alasan kandidat gugur</li>
+    <li>PSD: getaran acak tunak kontinu, satuan g²/Hz, untuk kelelahan (fatigue).</li>
+    <li>SRS: pulsa kejut singkat, satuan g puncak, untuk ketahanan patah sesaat.</li>
+    <li>Keduanya tidak dapat saling dipertukarkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemilihan spektrum sesuai sifat waktu kejadian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Cek rekaman waktu mentah sebelum memutuskan menghitung PSD atau SRS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Guncangan start-up pompa berulang masuk ke analisis transien/kejut, sedangkan dengung pompa selama 8 jam dihitung sebagai PSD stasioner.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan pengantar buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan akuisisi data panjang Bab 21.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>G. Batas Cakupan Terhadap Uji Kejut Pyrotechnic &amp; Produk Penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan batas wawasan SRS pada Buku 34 terhadap pengujian kejut ekstrem dirgantara.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: pemeriksaan orde besaran, keputusan terima atau hitung ulang, rumus perkiraan kasar</li>
+    <li>Pyroshock mencapai puluhan ribu g di frekuensi puluhan kHz dan butuh akselerometer khusus.</li>
+    <li>Buku ini hanya memberikan pemahaman dasar kurva SRS standar.</li>
+    <li>Protokol uji lengkap merujuk ke MIL-STD-810H Method 516.8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pyroshock di luar cakupan buku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rujuk standar khusus jika spesifikasi produk menuntut uji jatuh ekstrem atau pyroshock.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner yang memuat spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Cukup untuk membedakan konsep PSD vs SRS dalam diskusi teknis teknik mesin umum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga disiplin batas cakupan Buku 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner untuk dipakai pada bab berikutnya, "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrum Kejut (Shock Response Spectrum) Sekilas di Luar PSD Stasioner: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi Bab 18E.</p>
+  <p><strong>Sumber:</strong> MIL-STD-810H (Method 516.8).</p>
 
   </details>
 
@@ -5542,231 +4387,180 @@
 <details>
 <summary><h2>Bab 21: Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak; Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak; Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak; Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mencapai estimasi PSD acak yang halus dan jujur secara statistik menuntut perekaman data panjang, pemotongan ke segmen-segmen stasioner, serta perataan linear dengan overlap.</p>
 
   <details>
-  <summary><h3>A. Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>A. Menghitung Durasi Rekaman Total dari Target Galat ε_r</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Pada akhir subbab, pembaca sanggup membedakan perekaman Data Panjang dari pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak.</p>
+  <p>Menggunakan hubungan ε_r = 1 / √N_avg untuk merancang berapa lama perekaman yang wajib dilakukan di lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk perekaman Data Panjang</li>
-    <li>Pokok pemotongan Rekaman untuk Rata-Rata Spektrum Acak pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, tegangan luluh material, batas defleksi fungsional</li>
+    <li>Makin kecil galat acak yang diinginkan, makin banyak segmen independen yang dibutuhkan.</li>
+    <li>Durasi total tanpa overlap: T_total = N_avg / Δf.</li>
+    <li>Overlap 50% memangkas waktu rekam hampir setengahnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — perekaman Data Panjang; pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ε_r = 1 / √N_avg; N_avg ≈ 1 / ε_r².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk Δf = 1,0 Hz dan target galat ≤ 10% (N_avg = 100): butuh T_total ≈ 50,5 detik (overlap 50%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak yang memuat perekaman Data Panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perekaman Data Panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika ingin Δf = 0,5 Hz dan galat acak ≤ 15% (N_avg = 45), durasi tanpa overlap adalah 90 detik (atau ~46 detik dengan overlap 50%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan kondisi operasi mesin benar-benar stasioner sepanjang waktu rekam tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Ke depan, hasilnya diteruskan ke "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait langsung dengan pengurangan gerigi derau Bab 12A.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 8 &amp; 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>B. Pemotongan Rekaman ke Segmen Stasioner (Editing Transien)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Pada akhir subbab, pembaca sanggup membedakan perekaman Data Panjang dari pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak.</p>
+  <p>Membersihkan rekaman panjang dari kejadian tak terduga (orang tersandung kabel, pintu terbanting, atau lonjakan beban) sebelum menghitung PSD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk perekaman Data Panjang</li>
-    <li>Pokok pemotongan Rekaman untuk Rata-Rata Spektrum Acak pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, perubahan warna permukaan, pola kegagalan tipikal</li>
+    <li>Satu benturan asing dapat merusak seluruh rata-rata PSD.</li>
+    <li>Tandai dan potong segmen anomali secara manual di domain waktu.</li>
+    <li>Gunakan hanya segmen bersih yang stasioner untuk perhitungan akhir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — perekaman Data Panjang; pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data editing / stationary segment selection.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat dalam laporan berapa detik data yang dibuang dan alasannya agar transparan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perekaman Data Panjang dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perekaman Data Panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari rekaman 120 detik getaran pipa, membuang 3 detik saat teknisi lain memukul flange menjaga kurva PSD tetap murni mewakili aliran fluida.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan membuang puncak asli proses hanya untuk mempercantik grafik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Mencegah kesalahan interpretasi kurtosis dan PSD.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 10.6.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>C. Manfaat dan Batas Overlap 50% dengan Jendela Hanning</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perekaman Data Panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa menumpuk segmen 50% mengembalikan energi di tepi jendela Hanning sekaligus mempercepat konvergensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk perekaman Data Panjang</li>
-    <li>Pokok pemotongan Rekaman untuk Rata-Rata Spektrum Acak pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, alasan kandidat gugur, kapasitas beban dinamis</li>
+    <li>Jendela Hanning menekan nilai sinyal mendekati nol di kedua ujung segmen.</li>
+    <li>Overlap 50% menempatkan bagian tengah segmen berikutnya tepat di ujung segmen sebelumnya.</li>
+    <li>Overlap di atas 75% tidak lagi banyak menambah informasi independen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (perekaman Data Panjang; pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Overlap ratio = 50% (standar Welch method).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Metode Welch adalah standar baku hampir semua analyzer dan pustaka SciPy (scipy.signal.welch).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak diambil kasus yang memuat perekaman Data Panjang, lalu perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perekaman Data Panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan 50% overlap, rekaman 60 detik dengan panjang blok 2 detik menghasilkan 59 segmen rata-rata (bukan hanya 30 segmen).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan selalu mengoreksi energi jendela (ENBW) saat menghitung PSD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori jendela Bab 2E dengan praktik komputasi.</p>
+  <p><strong>Sumber:</strong> Welch, P. D. (1967), IEEE Trans. Audio Electroacoust. 15(2).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>D. Menyimpan Rekaman Domain Waktu Mentah (Raw Time History)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perekaman Data Panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pentingnya menyimpan data mentah alih-alih hanya gambar tangkapan layar PSD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk perekaman Data Panjang</li>
-    <li>Pokok pemotongan Rekaman untuk Rata-Rata Spektrum Acak pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, catatan pada lembar hitung, nama pemeriksa dan tanggal</li>
+    <li>Dengan data mentah, pengguna dapat memproses ulang dengan Δf baru, menghitung kurtosis, atau membuang glitch kapan saja.</li>
+    <li>Gambar PDF/PNG tidak dapat diintegrasikan ulang atau di-zoom.</li>
+    <li>Ukuran berkas digital modern sudah sangat murah disimpan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — perekaman Data Panjang; pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format terbuka seperti WAV/CSV/HDF5 beserta metadata laju sampel f_s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Selalu arsipkan minimal f_s, satuan kalibrasi (m/s² atau g per unit), dan tanggal/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak diambil kasus yang memuat perekaman Data Panjang, lalu perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perekaman Data Panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat muncul pertanyaan baru tentang beating sebulan setelah inspeksi, rekaman waktu mentah 60 detik dapat diolah ulang ke Zoom-FFT tanpa perlu kembali ke pabrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai disiplin pengarsipan Buku 33 Bab 16E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara perekaman Data Panjang dan pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjaga kualitas riset dan jejak audit data.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>E. Pemeriksaan Stasioneritas Sederhana (Uji RMS per Sub-Blok)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perekaman Data Panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memverifikasi apakah rekaman panjang layak diperlakukan sebagai stasioner dengan membagi menjadi 5–10 sub-blok berurutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk perekaman Data Panjang</li>
-    <li>Pokok pemotongan Rekaman untuk Rata-Rata Spektrum Acak pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, pemeriksaan sebelum rakit, diameter dalam dan luar tertukar</li>
+    <li>Hitung RMS masing-masing sub-blok (misal per 10 detik).</li>
+    <li>Bila nilai RMS antar blok stabil dalam rentang ±10–15%, proses cukup stasioner.</li>
+    <li>Bila naik/turun drastis seiring waktu, proses bersifat non-stasioner.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — perekaman Data Panjang; pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Run-test sederhana berbasis variasi RMS antar sub-blok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Laporkan rentang min–maks RMS sub-blok bersama rata-rata total.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perekaman Data Panjang dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perekaman Data Panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Rekaman 60 detik dengan RMS sub-blok berturut-turut 2,1; 2,0; 2,2; 2,1; 2,0; 2,1 mm/s terbukti stasioner sangat baik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk perubahan beban bertahap, pisahkan analisis per tingkat beban.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak untuk dipakai pada bab berikutnya, "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perekaman Data Panjang dan Pemotongan Rekaman untuk Rata-Rata Spektrum Acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mendukung syarat pencatatan kondisi operasi Bab 24.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 4.8.</p>
 
   </details>
 
@@ -5775,272 +4569,215 @@
 <details>
 <summary><h2>Bab 22: Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas; Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas; Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas; Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di bengkel dan pabrik, penyebab paling umum lompatan getaran mendadak bukanlah pegas Duffing ideal, melainkan kelonggaran mekanis (baut kaki, celah bantalan, poros aus) yang memicu perilaku nonlinier tajam.</p>
 
   <details>
-  <summary><h3>A. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>A. Mekanisme Baut Kaki Longgar (Structural Looseness)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bagaimana hilangnya gaya jepit baut memungkinkan rangka mesin terangkat dan menampar pelat dasar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: pemeriksaan orde besaran, data ukur lapangan, catatan pada lembar hitung</li>
+    <li>Menghasilkan bentuk kurva kekakuan asimetris (jauh lebih lunak ke atas daripada ke bawah).</li>
+    <li>Membangkitkan deret harmonik panjang (1×, 2×, 3×, 4×, ... hingga 10×).</li>
+    <li>Arah vertikal umumnya jauh lebih besar daripada horizontal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Soft foot vs structural looseness.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa kekencangan seluruh baut kaki dengan kunci torsi sebelum mengambil keputusan besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas yang memuat ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Satu baut pengikat motor 30 kW yang kendor dapat menaikkan getaran vertikal dari 1,5 mm/s menjadi 6,5 mm/s secara tiba-tiba saat beban berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kencangkan baut dengan pola silang sesuai torsi spesifikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Ke depan, hasilnya diteruskan ke "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kaitan langsung ke ketidaklinieran celah Bab 17A.</p>
+  <p><strong>Sumber:</strong> Mobley, R. K. (2002), An Introduction to Predictive Maintenance (Ed. 2), Bab 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>B. Lompatan Amplitudo Mendadak Saat Beban Berubah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami mengapa mesin yang semula berjalan tenang bisa tiba-tiba melompat ke getaran tinggi hanya karena perubahan kecil tekanan/beban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, baris tabel bergeser</li>
+    <li>Gaya statik proses sebelumnya menekan poros rapat ke satu sisi celah bantalan.</li>
+    <li>Saat beban turun atau berubah arah, poros bebas melayang dan membentur dinding celah.</li>
+    <li>Menciptakan lompatan amplitudo mendadak yang membingungkan operator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Preload kehilangan beban tekan awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Catat korelasi tajam antara perubahan arus/tekanan proses dan lonjakan getaran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas yang memuat ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pompa sentrifugal dapat tenang di aliran 100%, namun tiba-tiba menghentak kasar pada aliran 40% saat gaya radial hidrolik berbalik dan membangkitkan kelonggaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa tanda serupa saat katup dibuka/tutup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Terhubung dengan fenomena jump Bab 10C.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Bab 2 &amp; 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>C. Kelonggaran Bantalan Putar (Internal Rotating Looseness)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali ciri khas munculnya subharmonik (½×, ⅓×) dan deret harmonik panjang akibat celah berlebih antara poros dan bantalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, alasan kandidat gugur, tanggal serta pemberi persetujuan</li>
+    <li>Bila celah dalam bantalan membesar akibat aus, poros menari membentuk lintasan tak teratur.</li>
+    <li>Sinyal waktu menunjukkan potongan tajam berulang tidak simetris.</li>
+    <li>Kurtosis melonjak tajam (&gt; 4,5).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rotating looseness kelonggaran pada ring dalam/luar bantalan terhadap poros/rumah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bandingkan tren arah horizontal vs vertikal serta periksa suhu rumah bantalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas yang memuat ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Munculnya puncak ½× RPM yang kuat disertai harmonik 1× hingga 6× adalah penanda klasik untuk segera merencanakan inspeksi dudukan bantalan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis mendalam jenis kelonggaran dilanjutkan pada Buku 35.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan peralihan dari Buku 34 ke Buku 35.</p>
+  <p><strong>Sumber:</strong> Mobley, R. K. (2002), An Introduction to Predictive Maintenance (Ed. 2), Bab 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>D. Fenomena Chaotic-Like pada Benturan Berulang Berat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Pada akhir subbab, pembaca sanggup membedakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas.</p>
+  <p>Mengenali gejala sinyal yang tampak seperti lantai derau acak tinggi padahal sumbernya adalah benturan mekanis tak teratur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), gaya tangensial (N), putaran poros (rpm)</li>
+    <li>Ketika kelonggaran sangat parah, selang waktu antar benturan menjadi tidak konsisten.</li>
+    <li>Puncak harmonik melebar dan dasar spektrum terangkat naik (raised noise floor).</li>
+    <li>Suara mesin terdengar seperti kaleng berisi kerikil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Broadband noise akibat tumbukan tidak periodik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan gelombang waktu mentah untuk melihat impuls-impuls tajam yang berjarak tak beraturan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bantalan yang sangat kendor di dalam rumah cornya dapat menaikkan lantai derau di seluruh pita 50–1.500 Hz sehingga sekilas menyerupai kavitasi fluida.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dinamika chaos formal berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 13B.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 13.9.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>E. Uji Ketuk dan Cek Visual Saat Mesin Berhenti</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan pemeriksaan mekanik sederhana (feeler gauge, dial indicator) untuk mengonfirmasi kelonggaran fisik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: batas tegangan izin, asumsi beban statis ekivalen, faktor beban aplikasi</li>
+    <li>Pasang dial indicator di kaki motor lalu kendurkan satu baut untuk mendeteksi celah soft foot (&gt; 0,05 mm).</li>
+    <li>Angkat poros perlahan dengan tuas aman (LOTO aktif) untuk merasakan celah bantalan.</li>
+    <li>Cek keretakan las rangka skid.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>LOTO Lockout/Tagout prosedur keselamatan wajib sebelum menyentuh mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jangan pernah memasukkan alat ukur celah ke dekat komponen berputar saat mesin masih berenergi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas diambil kasus yang memuat ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja, lalu ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menemukan celah 0,25 mm di bawah kaki depan motor langsung menjelaskan getaran nonlinier yang muncul sejak awal komisioning.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Langkah ini murah dan cepat sebelum melakukan uji spektrum lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sejalan dengan checklist eksternal Buku 33 Bab 23D.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>F. Ringkasan Perbedaan Kelonggaran vs Resonansi Linier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Pada akhir subbab, pembaca sanggup membedakan ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas.</p>
+  <p>Membedakan cepat kedua gejala agar tindakan perbaikan tidak salah arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pengulangan hitung bila margin tipis, pemilihan ukuran awal dari tabel</li>
+    <li>Resonansi linier: satu puncak besar dominan di f_n, sensitif perubahan RPM, kurva simetris.</li>
+    <li>Kelonggaran nonlinier: banyak harmonik (1×–10×) dan subharmonik, waveform terpotong, K &gt; 4.</li>
+    <li>Pengukuran fasa dan run-up/coast-down mempertegas perbedaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Perbandingan gejala frekuensi dan waktu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Cek selalu jumlah harmonik dan nilai kurtosis sebelum menyimpulkan resonansi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas yang memuat ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pemasangan pengaku rangka hanya memperbaiki resonansi, tetapi tidak menyembuhkan baut yang patah atau celah bantalan yang sudah aus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup pembahasan nonlinier praktis sebelum bab pengaturan akuisisi Bab 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas untuk dipakai pada bab berikutnya, "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketidaklinieran Kelonggaran yang Menghasilkan Lompatan Amplitudo Mendadak Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghubungkan seluruh Bab 9, 10, 17, dan 22.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 13.</p>
 
   </details>
 
@@ -6049,327 +4786,251 @@
 <details>
 <summary><h2>Bab 23: Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak; Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak; Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak; Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengaturan f_max dan jumlah garis N_lines menentukan resolusi frekuensi Δf. Bab ini merangkum cara menyeimbangkan resolusi tajam, durasi rekam, dan stabilitas statistik pada sinyal acak.</p>
 
   <details>
-  <summary><h3>A. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>A. Rumus Dasar Pemilihan Δf, f_max, dan N_lines</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung jumlah garis spektrum minimum yang diperlukan untuk memisahkan dua puncak berdekatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: sudut tekan (derajat), sudut tekan (derajat), sudut tekan (derajat)</li>
+    <li>Δf = f_max / N_lines = 1 / T.</li>
+    <li>Aturan praktis Hanning: gunakan minimal 3–4 bin di antara dua puncak (Δf ≤ |f₂ - f₁| / 3).</li>
+    <li>Pilih N_lines standar daya dua (400, 800, 1.600, 3.200, 6.400).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Δf resolusi frekuensi (Hz); N_lines jumlah garis spektrum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>N_lines ≥ 3 × f_max / |f₂ - f₁|.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak yang memuat memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk memisahkan 99 Hz (2× RPM) dari 100 Hz (2 f_L) pada f_max = 1.000 Hz: Δf ≤ 0,33 Hz → pilih N_lines = 3.200 garis (Δf = 0,3125 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan memperbesar N_lines sembarangan tanpa mengecek lamanya waktu perekaman T.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Penerapan langsung pada Bab 7C dan Bab 11A.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>B. Trade-Off Resolusi Δf vs Galat Acak ε_r</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Pada akhir subbab, pembaca sanggup membedakan memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak.</p>
+  <p>Menjelaskan dilema klasik: memperhalus Δf memperpanjang waktu per blok sehingga menurunkan jumlah rata-rata N_avg dalam durasi yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: pengaruh beban kejut, distribusi beban tidak merata, rentang putaran operasi</li>
+    <li>Dalam total waktu ukur tetap T_tot, memperkecil Δf mengurangi N_avg.</li>
+    <li>Akibatnya puncak menjadi lebih terpisah tetapi lantai derau acak menjadi lebih bergerigi.</li>
+    <li>Atasi dengan perekaman dua mode (broadband PSD + zoom FFT).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T_tot ≈ N_avg / (2 Δf) pada overlap 50%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pilih Δf cukup halus untuk memisahkan puncak target, lalu tambah durasi agar ε_r ≤ 15%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada waktu ukur tetap 30 detik: dengan Δf = 1 Hz didapat ~59 blok (ε_r = 13%), sedangkan dengan Δf = 0,1 Hz hanya didapat ~5 blok (ε_r = 45%, sangat bergerigi!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Keseimbangan ini sangat vital dalam pengujian lapangan berjadwal padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan Bab 12A dengan Bab 21A.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 8.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>C. Pemakaian Zoom-FFT untuk Memisahkan Pita Sempit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memfokuskan seluruh resolusi garis analyzer pada jendela frekuensi kecil (misal 80–120 Hz) tanpa menaikkan ukuran FFT utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan satuan tiap langkah, pemeriksaan satuan tiap langkah</li>
+    <li>Zoom-FFT menggeser pita tinjau ke 0 Hz secara digital lalu melakukan decimating.</li>
+    <li>Memisahkan sideband halus (0,1–0,5 Hz) di sekitar puncak 1×, 2×, atau 100 Hz.</li>
+    <li>Jauh lebih hemat memori dibanding FFT baseband raksasa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zoom factor rasio f_span penuh terhadap lebar jendela zoom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan rentang zoom sekitar 20–50 Hz di sekeliling puncak target untuk mendiagnosis sideband slip motor atau beating.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak diambil kasus yang memuat memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah, lalu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Zoom 90–110 Hz dengan 400 garis memberi resolusi Δf = 0,05 Hz (sangat tajam untuk memisahkan 99,0 Hz dari 100,0 Hz dengan 20 bin pemisah!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Waktu rekam tetap mengikuti T = 1/Δf (20 detik per blok pada Δf = 0,05 Hz).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Dipakai dalam studi kasus pipa Bab 14B.</p>
+  <p><strong>Sumber:</strong> Randall, R. B. (2011), Vibration-Based Condition Monitoring, Bab 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>D. Batas Resolusi untuk Puncak Resonansi (BW_3dB)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan tidak terjadi underestimation tinggi puncak PSD resonansi akibat bin frekuensi terlalu lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kurva faktor koreksi</li>
+    <li>Puncak resonansi tajam (redaman kecil ζ) mudah terpotong bila Δf terlalu besar.</li>
+    <li>Gunakan syarat Δf ≤ BW_3dB / 4 = 0,5 ζ f_n.</li>
+    <li>Bias error berkurang drastis di bawah 2%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>BW_3dB = 2 ζ f_n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung estimasi lebar puncak 3 dB sebelum mengatur N_lines.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Puncak resonansi 50 Hz dengan ζ = 0,01 memiliki BW_3dB = 1,0 Hz; atur Δf ≤ 0,25 Hz agar puncak tergambar utuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi Δf menjadi keharusan bila puncak terlihat melandai tidak tajam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penerapan langsung Bab 5F.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Subbab 8.5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>E. Efek Pengaturan Window Hanning terhadap Lebar Puncak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Pada akhir subbab, pembaca sanggup membedakan memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak.</p>
+  <p>Mengingat bahwa jendela Hanning melebarkan puncak sinus tunggal sebesar ~1,5–2 bin sehingga perlu jarak pisah ekstra.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, batas defleksi fungsional, kriteria kekakuan</li>
+    <li>Pada jendela Hanning, energi puncak tunggal tersebar di 3 bin utama.</li>
+    <li>Karena itu dua puncak hanya terpisah bersih bila berjarak ≥ 3–4 bin.</li>
+    <li>Flat-Top membutuhkan jarak pisah lebih lebar lagi (~5 bin).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Main-lobe width lebar cuping utama fungsi jendela.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hindari memakai Flat-Top saat memisahkan dua puncak sangat rapat (seperti beating).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak diambil kasus yang memuat memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman, lalu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua puncak berjarak 2 bin pada jendela Hanning masih terlihat menyatu sebagai satu bukit tumpul berujung rata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu pilih Hanning untuk analisis spektrum campuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan faktor Keamanannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Terkait langsung dengan Bab 2E.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>F. Pengaturan Pita Lebar Minimum untuk Deteksi Energi Acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan batas bawah dan atas frekuensi analisis (f_min dan f_max) sesuai jenis sumber acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: keausan berlebih, retak permukaan, keausan berlebih</li>
+    <li>Aliran/turbulensi pipa dan pompa: 5–2.000 Hz.</li>
+    <li>Kendaraan/jalan raya: 1–500 Hz.</li>
+    <li>Kavitasi/impak awal: 500–10.000 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bandwidth seleksi sesuai fisika sumber.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan batas f_max tidak melebihi batas frekuensi andal pemasangan sensor (Buku 33 Bab 6).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Memasang f_max = 10 kHz saat memakai magnet datar biasa hanya menangkap resonansi magnet palsu di atas 1,5 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga keterpaduan dengan standar pemasangan ISO 5348:2021.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Rujukan silang ke Buku 33 Bab 6G.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>G. Tabel Panduan Cepat Pengaturan Δf Berdasarkan Kasus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Pada akhir subbab, pembaca sanggup membedakan memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak.</p>
+  <p>Merangkum empat resep siap pakai untuk memudahkan teknisi memilih pengaturan di lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, alasan kandidat gugur</li>
+    <li>Evaluasi umum &amp; ISO 20816: f_max = 1.000 Hz, 800–1.600 garis.</li>
+    <li>Pemisahan 2× RPM vs 2 f_L: Zoom 80–120 Hz, Δf ≤ 0,25 Hz.</li>
+    <li>PSD acak pipa: f_max = 2.000 Hz, Δf = 1–2 Hz, N_avg ≥ 30.</li>
+    <li>Beating lambat (0,3 Hz): Zoom ±10 Hz, Δf ≤ 0,10 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Field quick-reference setup table.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Simpan keempat pengaturan sebagai preset di dalam alat ukur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Preset meminimalkan kesalahan manusia saat mengambil data di ruang mesin yang bising dan panas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuaikan jumlah rata-rata bila waktu proses berubah cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak untuk dipakai pada bab berikutnya, "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Lebar Pita Analisis untuk Memisahkan Puncak Berdekatan pada Sinyal Acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyiapkan pencatatan kondisi operasi pada bab penutup Bab 24.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 11.</p>
 
   </details>
 
@@ -6378,235 +5039,180 @@
 <details>
 <summary><h2>Bab 24: Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Getaran Acak dan Nonlinier: PSD, RMS, Beating, dan Respon Nonlinier" (rumpun Getaran Mekanik). Isi bab bergerak melalui pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan; Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan; Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan; Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran acak dan nonlinier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Getaran acak dan nonlinier sangat peka terhadap beban proses, kecepatan, suhu, dan sumber lingkungan sekitar. Bab penutup ini menetapkan daftar pencatatan wajib agar data lapangan dapat dibandingkan secara adil.</p>
 
   <details>
-  <summary><h3>A. Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Parameter Proses Wajib (Beban, Aliran, Tekanan, dan Arus)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Pada akhir subbab, pembaca sanggup membedakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan.</p>
+  <p>Menyimpan indikator beban aktual agar kenaikan energi turbulen acak dapat dibedakan dari kerusakan mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: nomor tabel dan edisi standar, nomor tabel dan edisi standar, skala sumbu grafik</li>
+    <li>Pompa: tekanan hisap, tekanan buang, laju alir, bukaan katup.</li>
+    <li>Kompresor/kipas: tekanan diferensial, posisi damper.</li>
+    <li>Motor: arus beban (Ampere) dan frekuensi VFD (Hz).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Operating point titik kerja pada kurva karakteristik mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Catat nilai proses tepat bersamaan dengan dimulainya perekaman waktu panjang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan yang memuat pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pompa sentrifugal, laju alir 30% di bawah BEP menaikkan lantai derau acak 5–10 dB meski tidak ada kerusakan komponen baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Lengkapi standar pencatatan Buku 33 Bab 10B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Ke depan, hasilnya diteruskan ke "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghindari alarm palsu saat membandingkan tren PSD.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Pencatatan Kecepatan Putar Aktual &amp; Mesin Tetangga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat RPM aktual mesin target serta status ON/OFF seluruh mesin besar di sekelilingnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: margin terhadap beban puncak, faktor keamanan akibat gagal, faktor keamanan beban tak pasti</li>
+    <li>Ukur RPM memakai tachometer optik, terutama pada motor beban berubah atau VFD.</li>
+    <li>Catat apakah unit kembar (pompa B, kompresor B) sedang menyala bersamaan.</li>
+    <li>Kunci penting untuk melacak sumber beating dan puncak non-sinkron.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Background status catatan lingkungan sekitar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis keterangan Pompa B: ON (1.498 RPM) langsung di lembar metadata.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan yang memuat pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saat muncul puncak baru 24,97 Hz pada rekaman Pompa A, catatan status mesin sebelah langsung mengungkap sumbernya tanpa tebak-tebakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menerapkan pelajaran studi kasus Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kaitan langsung dengan Bab 7 (beating).</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Kondisi Suhu, Pelumasan, dan Lingkungan Fisik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat suhu rumah bantalan, suhu fluida, serta faktor eksternal seperti cuaca atau lalu lintas berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, perubahan warna permukaan</li>
+    <li>Perubahan viskositas oli dan kekakuan elastomer karet sangat peka terhadap suhu.</li>
+    <li>Getaran luar (truk lewat, derek beroperasi) dapat mencemari lantai derau frekuensi rendah.</li>
+    <li>Catat apabila ada anomali bunyi atau bau panas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Environmental context metadata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis suhu ruang dan suhu rumah bantalan bersama waktu pencatatan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan yang memuat pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pengujian getaran pipa di luar ruangan, hembusan angin kencang dapat menambah energi acak frekuensi rendah pada struktur tipis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Mencegah salah tafsir fluktuasi musiman sebagai kerusakan jangka panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi verifikasi kualitas data Bab 21B.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Dokumentasi Parameter Akuisisi &amp; Statistik Kunci</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan seluruh pengaturan perangkat lunak tersimpan bersama data agar analisis dapat direproduksi persis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, alternatif merek setara, kode seri katalog</li>
+    <li>Catat f_s, f_max, N_lines, Δf, jenis window, N_avg, dan % overlap.</li>
+    <li>Catat mode averaging (linear RMS vs peak hold) dan definisi kurtosis (baku vs excess).</li>
+    <li>Catat nilai mean, RMS, CF, dan K pada ringkasan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Reproducible measurement record.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jangan hanya menyimpan screenshot grafik tanpa sumbu dan parameter setting.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Laporan yang menyertakan f_max = 1.000 Hz, 1.600 garis, Hanning, 30 rata-rata linear, dan overlap 50% siap direplikasi dengan galat minimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku sama baiknya untuk uji pabrik maupun pemantauan berkala.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengikat kembali seluruh Bab 2, 4, 21, dan 23.</p>
+  <p><strong>Sumber:</strong> Bendat, J. S., &amp; Piersol, A. G. (2010), Random Data (Ed. 4), Bab 10 &amp; 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Sintesis Penutup Buku 34 dan Peta Jalan Menuju Buku 35</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum seluruh kemampuan inti Buku 34 yang siap dibawa ke tahap diagnosis spektrum lanjutan di Buku 35.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, rumus perkiraan kasar</li>
+    <li>Pembaca mampu membedakan sinyal deterministik vs acak dan memilih satuan (RMS vs PSD).</li>
+    <li>Pembaca mampu menghitung G_rms, Miles, kurtosis, beating, dan mengenali gejala nonlinier (hardening/softening/jump/kelonggaran).</li>
+    <li>Menjaga batas cakupan dengan teori probabilitas Bidang 01 dan diagnosis rinci Buku 35.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peta jalan pembelajaran Getaran Mekanik (Buku 33 → 34 → 35).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan selalu protokol triase 4 langkah (Bab 13F) pada setiap rekaman lapangan baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan bekal Buku 34, insinyur tidak lagi tertipu oleh gerigi derau acak, fenomena beating, maupun puncak listrik saat mengevaluasi kesehatan mesin industri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Hal-hal di luar itu, termasuk perluasan ke teori probabilitas penuh (milik cabang Probabilitas di Bidang 01, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup keseluruhan cakupan 24 bab Buku 34 secara utuh dan konsisten.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Getaran Mekanik. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pencatatan Kondisi Operasi saat Mengambil Data Getaran Acak Lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Transisi mulus menuju spektrum diagnosis Buku 35.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 13-14 &amp; Bendat &amp; Piersol (2010).</p>
 
   </details>
 
