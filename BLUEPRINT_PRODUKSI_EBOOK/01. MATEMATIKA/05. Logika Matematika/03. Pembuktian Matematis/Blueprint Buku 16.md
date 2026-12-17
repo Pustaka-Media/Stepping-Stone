@@ -1096,7 +1096,7 @@
 <p>Andaikan klaim yang hendak dibuktikan salah, lalu turunkan batas numerik dari asumsi itu dan dari syarat soal. Jika keduanya menuntut nilai yang mustahil, misalnya x&lt;0 sekaligus x≥0, asumsi tersebut menghasilkan kontradiksi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat x,y yang memenuhi x²+y²=3. Untuk bilangan bulat, kuadrat bernilai 0 atau sekurang-kurangnya 1. Jika salah satu kuadrat sekurang-kurangnya 1 dan yang lain juga sekurang-kurangnya 1, jumlahnya sekurang-kurangnya 2; pemeriksaan nilai 0 dan 1 saja belum cukup untuk menyingkirkan 3. Gunakan sisa bagi 4: setiap kuadrat bersisa 0 atau 1, sehingga jumlahnya bersisa 0, 1, atau 2, bukan 3. Maka persamaan mustahil.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan real x yang memenuhi x²−4x+5≤0. Andaikan ada bilangan real x sehingga x²−4x+5≤0. Lengkapi kuadrat menjadi (x−2)²+1≤0, lalu kurangkan 1 dari kedua ruas sehingga diperoleh (x−2)²≤−1. Namun kuadrat setiap bilangan real selalu memenuhi (x−2)²≥0. Tidak ada bilangan real yang sekaligus ≤−1 dan ≥0; kontradiksi. Jadi pertidaksamaan tersebut tidak memiliki solusi real.</li>
 <li><strong>Latihan 1:</strong> Jika x bilangan bulat dan x²&lt;0, tunjukkan kontradiksi. <strong>Kunci:</strong> Kuadrat bilangan real, termasuk bilangan bulat, selalu x²≥0. Asumsi x²&lt;0 bertentangan dengan batas tersebut.</li>
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 2n&lt;0 dan n≥0. <strong>Kunci:</strong> Dari n≥0 diperoleh 2n≥0. Ini bertentangan dengan asumsi 2n&lt;0, sehingga kedua syarat tidak dapat berlaku bersamaan.</li>
 </ul>
@@ -2121,7 +2121,7 @@
 <ul>
 <li><strong>Contoh:</strong> √23 irasional. Andaikan √23=a/b paling sederhana. Maka a²=23b², sehingga 23|a. Tulis a=23c; diperoleh b²=23c², sehingga 23|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 <li><strong>Latihan 1:</strong> Buktikan √19 irasional. <strong>Kunci:</strong> Andaikan √19=a/b paling sederhana. Persamaan a²=19b² memaksa 19|a. Dengan a=19c, diperoleh b²=19c², sehingga 19|b. Pertentangan dengan kesederhanaan pecahan membuktikan √19 irasional.</li>
-<li><strong>Latihan 2:</strong> Buktikan √23 irasional. <strong>Kunci:</strong> Andaikan √23=a/b paling sederhana. Dari a²=23b², 23|a; tulis a=23c. Maka b²=23c², sehingga 23|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
+<li><strong>Latihan 2:</strong> Buktikan √29 irasional. <strong>Kunci:</strong> Andaikan √29=a/b paling sederhana. Dari a²=29b², 29|a; tulis a=29c. Maka b²=29c², sehingga 29|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
@@ -2158,7 +2158,7 @@
 <p>Contoh menerapkan sifat pembagi prima pada kuadrat bilangan bulat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
 <p>Pembaca dapat keliru menganggap bahwa setiap akar kuadrat bilangan komposit irasional tanpa memeriksa pangkat faktor primanya.</p>
-<p><strong>Catatan:</strong> Argumen ini berlaku karena 14, 26, dan 33 masing-masing memiliki faktor prima berpangkat ganjil.</p>
+<p><strong>Catatan:</strong> Argumen ini berlaku karena 42, 26, dan 33 masing-masing memiliki faktor prima berpangkat ganjil.</p>
 </details>
 
 <details><summary><h3>C. Akar pangkat tiga bilangan prima</h3></summary>
