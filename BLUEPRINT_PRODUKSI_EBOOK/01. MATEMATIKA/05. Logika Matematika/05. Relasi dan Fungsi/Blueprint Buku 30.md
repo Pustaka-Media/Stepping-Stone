@@ -228,7 +228,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2+1$ dan $g(x)=2x$, dengan domain bilangan real. Tentukan $(f \circ g)(3)$. <strong>Kunci:</strong> $g(3)=6$, lalu $f(6)=6^2+1=37$, sehingga $(f \circ g)(3)=37$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Notasi ini menjadi dasar untuk membaca urutan pengerjaan pada subbab berikutnya; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <i>Precalculus</i>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -256,7 +256,7 @@
 <li><strong>Latihan 2:</strong> Dengan fungsi yang sama, hitung $(g \circ f)(5)$. <strong>Kunci:</strong> $f(5)=11$, lalu $g(11)=11-3=8$. Jadi, $(g \circ f)(5)=8$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemahaman urutan ini membantu saat menghitung komposisi secara aljabar pada subbab C; Sumber: Larson, R. (2018), <i>Precalculus</i>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -284,7 +284,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=3x+2$ dan $g(x)=x^2$. Hitung $(g \circ f)(2)$. <strong>Kunci:</strong> $f(2)=3(2)+2=8$, lalu $g(8)=8^2=64$. Jadi, $(g \circ f)(2)=64$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penghitungan bertahap ini menjadi bekal untuk memeriksa nilai komposisi dengan substitusi langsung pada subbab D; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <i>Precalculus</i>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -312,7 +312,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2+1$ dan $g(x)=2x-1$. Periksa nilai $(f \circ g)(3)$. <strong>Kunci:</strong> Bertahap, $g(3)=5$ dan $f(5)=25+1=26$. Rumus langsungnya $(2x-1)^2+1$; pada $x=3$ hasilnya $5^2+1=26$. Jadi, nilai tersebut benar.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan domain dan hasil menjadi prasyarat untuk membandingkan dua urutan komposisi pada subbab E; Sumber: Epp, S. S. (2020), <i>Discrete Mathematics with Applications</i>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -340,7 +340,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=3x$ dan $g(x)=x-4$. Hitung kedua komposisi pada $x=6$. <strong>Kunci:</strong> $(f \circ g)(6)=f(2)=6$, sedangkan $(g \circ f)(6)=g(18)=14$. Jadi, pertukaran urutan mengubah hasil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan urutan ini menegaskan bahwa urutan komposisi perlu diperhatikan saat menyusun fungsi gabungan; Sumber: Rosen, K. H. (2019), <i>Discrete Mathematics and Its Applications</i>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -372,7 +372,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(t)=t^2+2$ dan $g(x)=2x$, tentukan $(f\circ g)(3)$. <strong>Kunci:</strong> $g(3)=6$, lalu $f(6)=36+2=38$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Substitusi bertahap menjadi dasar untuk menghitung nilai pada subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -400,7 +400,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(t)=t+6$ dan $g(x)=4x$, tentukan $(g\circ f)(2)$. <strong>Kunci:</strong> $f(2)=8$, lalu $g(8)=4(8)=32$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh numerik memperjelas pentingnya urutan yang telah diperkenalkan pada subbab A; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -428,7 +428,7 @@
 <li><strong>Latihan 2:</strong> Untuk $f(t)=t^2+1$ dan $g(x)=3x$, hitung serta periksa $(f\circ g)(2)$. <strong>Kunci:</strong> Bertahap: $g(2)=6$, lalu $f(6)=37$. Bentuk komposisinya $(3x)^2+1=9x^2+1$; pada $x=2$ hasilnya $37$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan hasil memanfaatkan substitusi bertahap dari subbab A dan membantu menguji rumus pada subbab E; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -456,7 +456,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(t)=t-4$ dan $g(x)=2x+1$, simpulkan nilai $(g\circ f)(7)$. <strong>Kunci:</strong> $f(7)=3$, lalu $g(3)=7$, jadi $(g\circ f)(7)=7$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan yang menyebutkan urutan fungsi menyiapkan pembaca untuk menuliskan bentuk umum komposisi pada subbab E; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -484,7 +484,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(t)=\frac{1}{t-1}$ dan $g(x)=x+2$, tentukan rumus dan domain $(f\circ g)(x)$. <strong>Kunci:</strong> $f(g(x))=\frac{1}{(x+2)-1}=\frac{1}{x+1}$. Syarat penyebut tidak nol memberi $x\ne -1$, sehingga domainnya $\mathbb{R}\setminus\{-1\}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Rumus komposisi merangkum evaluasi bertahap pada subbab A dan dapat digunakan untuk pemeriksaan pada subbab C; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -517,7 +517,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x+7$ dan $g(x)=2x$. Hitung kedua komposisi pada $x=6$. <strong>Kunci:</strong> $(f \circ g)(6)=f(12)=19$ dan $(g \circ f)(6)=g(13)=26$; hasilnya berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh dua urutan menjadi dasar untuk menilai kesamaan fungsi pada subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -546,7 +546,7 @@
 <li><strong>Latihan 2:</strong> Ambil $f(x)=2x+1$ dan $g(x)=3x+4$. Tentukan kedua bentuk komposisi. <strong>Kunci:</strong> $(f \circ g)(x)=2(3x+4)+1=6x+9$; $(g \circ f)(x)=3(2x+1)+4=6x+7$. Bentuknya berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan bentuk simbolis memperkuat pemeriksaan nilai numerik pada subbab A; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -575,7 +575,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x+6$ dan $g(x)=x^2$, keduanya berdomain $\mathbb{R}$. Periksa $(g \circ f)(2)$. <strong>Kunci:</strong> $(g \circ f)(x)=(x+6)^2$, sehingga $(g \circ f)(2)=8^2=64$. Langsung: $f(2)=8$ dan $g(8)=64$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dengan substitusi dan nilai uji membantu menguji perhitungan sebelum menarik kesimpulan pada subbab D; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -604,7 +604,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x+5$ dan $g(x)=x$ pada $\mathbb{R}$. Tentukan apakah kedua urutan komposisi sama. <strong>Kunci:</strong> $(f \circ g)(x)=f(x)=x+5$ dan $(g \circ f)(x)=g(x+5)=x+5$. Jadi, kedua fungsi komposisi sama untuk setiap $x \in \mathbb{R}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh tandingan merangkum perhitungan dua urutan pada subbab A dan B; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -633,7 +633,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=\dfrac{1}{x}$ dengan domain $\mathbb{R}\setminus\{0\}$ dan $g(x)=x-4$ dengan domain $\mathbb{R}$. Tentukan $(f \circ g)(x)$ beserta domainnya. <strong>Kunci:</strong> $(f \circ g)(x)=\dfrac{1}{x-4}$. Syarat $g(x)\ne0$ memberi $x\ne4$, sehingga domainnya $\mathbb{R}\setminus\{4\}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menerapkan definisi komposisi sekaligus syarat domain yang diperlukan sebelum membandingkan urutan; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -662,7 +662,7 @@
 <li><strong>Latihan 2:</strong> Dengan fungsi yang sama, hitung $(g \circ f)(3)$. <strong>Kunci:</strong> Kerjakan $f$ dahulu: $f(3)=5$. Lalu $g(5)=5+8=13$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan urutan ini menguatkan cara membaca notasi komposisi yang digunakan dalam seluruh bab; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.9.</p>
 <h4>Kesalahan umum</h4>
@@ -694,7 +694,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(h(x)=x-1\), \(g(x)=x^2\), dan \(f(x)=x+5\), tentukan fungsi hasil komposisi. <strong>Kunci:</strong> \(f(g(h(x)))=f((x-1)^2)=(x-1)^2+5=x^2-2x+6\); pengelompokan \((f\circ g)\circ h\) memberikan hasil yang sama.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Konsep ini menjadi dasar untuk menghitung dan memeriksa komposisi pada subbab B dan C; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -722,7 +722,7 @@
 <li><strong>Latihan 2:</strong> Ambil \(h(x)=2x\), \(g(x)=x+3\), dan \(f(x)=x^2-1\). Tentukan hasil komposisi. <strong>Kunci:</strong> \(g(h(x))=2x+3\), sehingga \(f(g(h(x)))=(2x+3)^2-1=4x^2+12x+8\); menghitung \(f\circ g\) lebih dahulu lalu memasukkan \(2x\) juga menghasilkan bentuk tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Perhitungan eksplisit ini menerapkan notasi tiga fungsi dari subbab A dan menyiapkan pemeriksaan hasil di subbab C; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -750,7 +750,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(h(x)=x^2\), \(g(x)=x+1\), dan \(f(x)=2x-5\), periksa hasil serta nilainya pada \(x=3\). <strong>Kunci:</strong> \(f(g(h(x)))=2(x^2+1)-5=2x^2-3\). Pengelompokan kiri memberi \((f\circ g)(u)=2(u+1)-5=2u-3\), lalu \(2x^2-3\); pada \(x=3\), nilainya \(15\) pada kedua bentuk.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan identitas fungsi menguatkan perhitungan pada subbab B dan mendukung simpulan umum pada subbab D; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -778,7 +778,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(h(x)=x-3\), \(g(x)=x^2\), dan \(f(x)=2x+4\), tentukan hasil komposisi dan simpulkan kesamaannya. <strong>Kunci:</strong> Kedua pengelompokan bernilai \(2(x-3)^2+4=2x^2-12x+22\) untuk setiap \(x\in\mathbb{R}\), sehingga kedua fungsi sama.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Simpulan formal ini merangkum verifikasi di subbab C dan menjadi landasan untuk membahas urutan pengerjaan pada subbab E; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -806,7 +806,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(f(x)=2x-1\) dan \(g(x)=x+4\), bandingkan kedua komposisi. <strong>Kunci:</strong> \((f\circ g)(x)=2(x+4)-1=2x+7\), sedangkan \((g\circ f)(x)=(2x-1)+4=2x+3\); pada \(x=0\), nilainya \(7\) dan \(3\).</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pembedaan urutan ini melengkapi sifat asosiatif yang disimpulkan pada subbab D dan mencegah kekeliruan dalam komposisi bertingkat; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -838,7 +838,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=32-x$ dan $f(u)=1/(u-25)$. Tentukan domain $f\circ g$. <strong>Kunci:</strong> Domain $g$ semua real dan syarat $32-x\ne25$ memberi $x\ne7$. Domainnya $\mathbb{R}\setminus\{7\}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Syarat masukan dan keluaran ini memakai pengertian domain fungsi yang dipelajari sebelum komposisi; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -866,7 +866,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=x^2+1$ dan $f(u)=\sqrt{u-17}$. Tentukan domain komposisi. <strong>Kunci:</strong> Syarat fungsi luar ialah $x^2+1-17\ge0$, sehingga $x^2\ge16$. Domainnya $(-\infty,-4]\cup[4,\infty)$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kasus ini memperlihatkan penerapan komposisi pada fungsi akar dan rasional yang domainnya dibatasi; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -894,7 +894,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=25-x$ dan $f(u)=\sqrt{u-9}$. Periksa apakah $x=16$ dan $x=17$ termasuk domain. <strong>Kunci:</strong> Syarat $25-x-9\ge0$ memberi $x\le16$. Jadi $16$ termasuk karena radikannya nol, sedangkan $17$ tidak karena radikannya $-1$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan ini mengubah hasil aljabar menjadi verifikasi pernyataan tentang setiap anggota domain; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -922,7 +922,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=x^2+1$ dan $f(u)=1/(u+25)$. Tentukan domain komposisi. <strong>Kunci:</strong> Syarat $x^2+1+25\ne0$ selalu terpenuhi karena $x^2+26>0$ untuk semua real $x$. Domainnya $\mathbb{R}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Notasi prapeta membantu membedakan domain komposisi dari penggunaan fungsi invers; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -950,7 +950,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=(x^2-16)/(x-4)$ dan $f(u)=\sqrt{u+17}$. Tuliskan rumus dan domain komposisi. <strong>Kunci:</strong> Domain $g$ mensyaratkan $x\ne4$. Pada domain itu $g(x)=x+4$, dan syarat akar $x+4+17\ge0$ memberi $x\ge-21$. Jadi $(f\circ g)(x)=\sqrt{x+21}$ dengan domain $[-21,4)\cup(4,\infty)$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penulisan rumus dan domain secara bersamaan menjadi dasar saat fungsi komposisi digunakan dalam pembahasan invers; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1154,7 +1154,7 @@
 <li><strong>Latihan 2:</strong> Untuk $T=\{(-2,7),(0,8),(4,10)\}$, tentukan $T^{-1}$ dan periksa apakah hasilnya fungsi. <strong>Kunci:</strong> $T^{-1}=\{(7,-2),(8,0),(10,4)\}$. Hasilnya merupakan fungsi karena setiap komponen pertama berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pembalikan pasangan menjadi dasar untuk memahami fungsi invers pada subbab berikutnya; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1182,7 +1182,7 @@
 <li><strong>Latihan 2:</strong> Tentukan apakah $h:\mathbb{R}\to\mathbb{R}$, $h(x)=5x+2$, bijektif. <strong>Kunci:</strong> Ya. Jika $5x_1+2=5x_2+2$, maka $x_1=x_2$, sehingga injektif. Untuk setiap $y\in\mathbb{R}$, $x=(y-2)/5$ memenuhi $h(x)=y$, sehingga surjektif.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Syarat bijektif menjelaskan kapan hasil pembalikan pasangan menjadi fungsi invers, yang digunakan pada subbab C; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1210,7 +1210,7 @@
 <li><strong>Latihan 2:</strong> Tentukan invers $h(x)=-2x+42$. <strong>Kunci:</strong> Dari $y=-2x+42$ diperoleh $x=(42-y)/2$, sehingga $h^{-1}(x)=(42-x)/2=21-x$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Rumus invers linear dapat diuji dengan komposisi pada subbab D; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -1238,7 +1238,7 @@
 <li><strong>Latihan 2:</strong> Apakah $\sqrt{x}$ merupakan invers fungsi $q(x)=x^2$ jika domain $q$ adalah seluruh $\mathbb{R}$ dan kodomainnya $[0,\infty)$? <strong>Kunci:</strong> Tidak. $q$ tidak injektif pada $\mathbb{R}$ karena $q(3)=q(-3)=9$; selain itu $\sqrt{q(x)}=|x|$, yang tidak sama dengan $x$ untuk $x&lt;0$. Pembatasan domain $q$ menjadi $[0,\infty)$ membuat inversnya $\sqrt{x}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dengan dua komposisi memanfaatkan urutan operasi fungsi yang dibahas pada subbab E; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.9.</p>
 <h4>Kesalahan umum</h4>
@@ -1266,7 +1266,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x-7$ dan $g(u)=4u$. Tentukan invers $g\circ f$. <strong>Kunci:</strong> $f^{-1}(x)=x+7$ dan $g^{-1}(x)=x/4$. Maka $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$, sehingga $(x/4)+7=x/4+7$. Pemeriksaan: $(g\circ f)(x/4+7)=4((x/4+7)-7)=x$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Aturan pembalikan urutan ini memperluas pemeriksaan komposisi pada subbab D; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1293,12 +1293,12 @@
 <p>Tulis $y=f(x)$, tukar $x$ dan $y$ sehingga diperoleh $x=f(y)$, lalu selesaikan persamaan itu untuk $y$. Ganti $y$ dengan $f^{-1}(x)$; pastikan domain dan kodomain yang dipilih membuat fungsi asal bijektif.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Tentukan invers $f(x)=3x-26$ dengan domain dan kodomain $\mathbb{R$. Tulis $y=3x-26$, tukar variabel menjadi $x=3y-26$, lalu peroleh $3y=x+26$ dan $y=\frac{x+26}{3}$. Jadi, $f^{-1}(x)=\frac{x+26}{3}$; karena koefisien $x$ pada fungsi asal tidak nol, fungsi linear ini bijektif pada $\mathbb{R}$.</li>
+<li><strong>Contoh:</strong> Tentukan invers $f(x)=3x-26$ dengan domain dan kodomain $\mathbb{R}$. Tulis $y=3x-26$, tukar variabel menjadi $x=3y-26$, lalu peroleh $3y=x+26$ dan $y=\frac{x+26}{3}$. Jadi, $f^{-1}(x)=\frac{x+26}{3}$; karena koefisien $x$ pada fungsi asal tidak nol, fungsi linear ini bijektif pada $\mathbb{R}$.</li>
 <li><strong>Latihan 1:</strong> Tentukan invers $g(x)=5x-37$ pada $\mathbb{R}$. <strong>Kunci:</strong> $y=5x-37$ menjadi $x=5y-37$, sehingga $5y=x+37$ dan $g^{-1}(x)=\frac{x+37}{5}$.</li>
 <li><strong>Latihan 2:</strong> Tentukan invers $h(x)=\frac{x-47}{2}$ pada $\mathbb{R}$. <strong>Kunci:</strong> $y=\frac{x-47}{2}$ menjadi $x=\frac{y-47}{2}$; maka $2x=y-47$, sehingga $h^{-1}(x)=2x+47$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Langkah menukar variabel menghubungkan penentuan invers dengan definisi fungsi invers sebagai pemetaan balik; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -1326,7 +1326,7 @@
 <li><strong>Latihan 2:</strong> Tentukan invers $h(x)=3x+47$ pada $\mathbb{R}$. <strong>Kunci:</strong> $x=3y+47$ menghasilkan $3y=x-47$, sehingga $h^{-1}(x)=\frac{x-47}{3}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Rumus invers fungsi linear menjadi penerapan langsung dari prosedur pertukaran variabel pada subbab A; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1354,7 +1354,7 @@
 <li><strong>Latihan 2:</strong> Periksa apakah $g(x)=\frac{x-47}{5}$ merupakan invers dari $f(x)=5x+47$ pada $\mathbb{R}$. <strong>Kunci:</strong> $f(g(x))=5\left(\frac{x-47}{5}\right)+47=x$ dan $g(f(x))=\frac{5x+47-47}{5}=x$; jadi keduanya saling invers.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dua komposisi menggunakan gagasan fungsi identitas yang menjadi pasangan bagi fungsi dan inversnya; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1379,10 +1379,10 @@
 <ul>
 <li><strong>Contoh:</strong> Tentukan apakah $f(x)=5x-47$ mempunyai invers pada $\mathbb{R}$ dan tuliskan rumusnya. Koefisien $5$ tidak nol, sehingga untuk setiap $y\in\mathbb{R}$ persamaan $y=5x-47$ mempunyai tepat satu solusi $x=\frac{y+47}{5}$. Jadi, fungsi ini bijektif pada $\mathbb{R}$ dan $f^{-1}(x)=\frac{x+47}{5}$.</li>
 <li><strong>Latihan 1:</strong> Tentukan apakah $g(x)=26$ mempunyai invers sebagai fungsi $\mathbb{R}\to\mathbb{R}$. <strong>Kunci:</strong> Tidak. Fungsi konstan tidak injektif, dan citranya hanya $\{26\}$, sehingga tidak surjektif ke $\mathbb{R}$.</li>
-<li><strong>Latihan 2:</strong> Tentukan apakah $h(x)=-2x+37$ mempunyai invers pada $\mathbb{R$ dan tuliskan rumusnya. <strong>Kunci:</strong> Koefisien $-2\ne0$, maka $h$ bijektif; dari $x=-2y+37$ diperoleh $y=\frac{37-x}{2}$, sehingga $h^{-1}(x)=\frac{37-x}{2}$.</li>
+<li><strong>Latihan 2:</strong> Tentukan apakah $h(x)=-2x+37$ mempunyai invers pada $\mathbb{R}$ dan tuliskan rumusnya. <strong>Kunci:</strong> Koefisien $-2\ne0$, maka $h$ bijektif; dari $x=-2y+37$ diperoleh $y=\frac{37-x}{2}$, sehingga $h^{-1}(x)=\frac{37-x}{2}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan tentang bijektivitas menjelaskan syarat agar prosedur mencari invers pada subbab A dan B menghasilkan fungsi; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1410,7 +1410,7 @@
 <li><strong>Latihan 2:</strong> Tentukan rumus akhir invers $h(x)=\frac{x-26}{5}$ pada $\mathbb{R}$. <strong>Kunci:</strong> $y=\frac{x-26}{5}$ menjadi $x=\frac{y-26}{5}$, sehingga $5x=y-26$ dan $y=5x+26$. Jadi, $h^{-1}(x)=5x+26$, dengan domain dan kodomain $\mathbb{R}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penulisan rumus akhir merangkum prosedur invers dan pemeriksaan komposisi yang telah dibahas pada subbab sebelumnya; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1443,7 +1443,7 @@
 <li><strong>Latihan 2:</strong> Apakah $f(x)=x^2$ pada domain $\mathbb{R}$ memiliki invers yang berupa fungsi pada seluruh hasilnya? <strong>Kunci:</strong> Tidak, sebab $f(2)=f(-2)=4$, sehingga fungsi tidak satu-satu; pembatasan domain, misalnya menjadi $x\geq 0$, diperlukan agar inversnya berupa fungsi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pencerminan grafik membantu memvisualisasikan definisi invers yang dibahas pada subbab C; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -1472,7 +1472,7 @@
 <li><strong>Latihan 2:</strong> Tentukan invers $g(x)=(x+2)^2$ dengan domain $x\leq -2$. <strong>Kunci:</strong> Range-nya $[0,\infty)$. Dari $y=(x+2)^2$, cabang yang memenuhi $x\leq -2$ adalah $x=-2-\sqrt{y}$, sehingga $g^{-1}(x)=-2-\sqrt{x}$ untuk $x\geq 0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pembatasan domain menjadikan fungsi kuadrat satu-satu sehingga dapat dihubungkan dengan pemeriksaan identitas invers pada subbab C; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.9.</p>
 <h4>Kesalahan umum</h4>
@@ -1501,7 +1501,7 @@
 <li><strong>Latihan 2:</strong> Periksa apakah $h^{-1}(x)=x+3$ merupakan invers dari $h(x)=x-3$ pada $\mathbb{R}$. <strong>Kunci:</strong> $h^{-1}(h(x))=(x-3)+3=x$ dan $h(h^{-1}(x))=(x+3)-3=x$; ya, kedua komposisi menghasilkan identitas.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dengan komposisi menerapkan definisi invers dan melengkapi pembacaan grafik pada subbab A; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1530,7 +1530,7 @@
 <li><strong>Latihan 2:</strong> Apakah $h(x)=x^2$ memiliki invers sebagai fungsi dari $\mathbb{R}$ ke $[0,\infty)$? <strong>Kunci:</strong> Tidak, sebab $h(1)=h(-1)=1$ sehingga tidak satu-satu; membatasi domain menjadi $[0,\infty)$ menghasilkan invers $h^{-1}(x)=\sqrt{x}$ untuk $x\geq 0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan tentang dua identitas komposisi mengantar pembaca ke latihan menghitung komposisi pada subbab E; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1559,7 +1559,7 @@
 <li><strong>Latihan 2:</strong> Jika $r(x)=3x-2$ dan $s(x)=x^2+1$, hitung $(s\circ r)(x)$. <strong>Kunci:</strong> $s(r(x))=(3x-2)^2+1=9x^2-12x+5$, dengan domain $\mathbb{R}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Perbedaan $f\circ g$ dan $g\circ f$ mempersiapkan pembahasan urutan pengerjaan pada subbab F; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1588,7 +1588,7 @@
 <li><strong>Latihan 2:</strong> Jika $u(x)=2x+1$ dan $v(x)=x-3$, tentukan $(u\circ v)^{-1}(x)$. <strong>Kunci:</strong> $(u\circ v)(x)=u(x-3)=2x-5$, sehingga inversnya diperoleh dari $y=2x-5$, yaitu $(u\circ v)^{-1}(x)=(x+5)/2$. Aturan komposisi invers juga memberi $v^{-1}(u^{-1}(x))=(x-1)/2+3=(x+5)/2$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Aturan membalik urutan pada invers komposisi menggunakan definisi invers yang diperiksa pada subbab C; Sumber: Hammack, R. (2018), <em>Book of Proof</em>, Bab 12.5.</p>
 <h4>Kesalahan umum</h4>
@@ -1764,7 +1764,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(x)=2x+1$ dan $g(x)=x-6$ pada $\mathbb{R}$, tentukan $(f\circ g)^{-1}$. <strong>Kunci:</strong> $f(g(x))=2x-11$, jadi inversnya $(y+11)/2$. Urutan terbalik memberi $g^{-1}(f^{-1}(y))=( (y-1)/2)+6=(y+11)/2$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Urutan pembatalan ini menjadi dasar pemeriksaan dua arah pada subbab C; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1792,7 +1792,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $g(x)=x+2$ untuk $x\geq0$ dan $f(u)=u^2$ untuk $u\geq2$. Tentukan invers $f\circ g$. <strong>Kunci:</strong> $(f\circ g)(x)=(x+2)^2$ dan bernilai pada $[4,\infty)$. Karena $f^{-1}(y)=\sqrt{y}$ untuk $y\geq4$ serta $g^{-1}(u)=u-2$, inversnya ialah $\sqrt{y}-2$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pembatasan domain pada fungsi kuadrat memperjelas syarat bijektif yang diperlukan dalam rumus subbab A; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.9.</p>
 <h4>Kesalahan umum</h4>
@@ -1820,7 +1820,7 @@
 <li><strong>Latihan 2:</strong> Periksa apakah $k(y)=(y+5)/4$ merupakan invers dari $h(x)=4x-5$ pada $\mathbb{R}$. <strong>Kunci:</strong> Ya. $k(h(x))=((4x-5)+5)/4=x$ dan $h(k(y))=4((y+5)/4)-5=y$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan identitas ini menguatkan rumus pembalikan urutan pada subbab A; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1848,7 +1848,7 @@
 <li><strong>Latihan 2:</strong> Untuk $f(x)=x+6$ dan $g(x)=4x-3$ pada $\mathbb{R}$, tentukan invers $f\circ g$. <strong>Kunci:</strong> $f(g(x))=4x+3$, sehingga inversnya $(y-3)/4$. Dengan urutan terbalik, $g^{-1}(f^{-1}(y))=((y-6)+3)/4=(y-3)/4$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan tentang syarat bijektif menyiapkan penulisan rumus umum pada subbab E; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1876,7 +1876,7 @@
 <li><strong>Latihan 2:</strong> Jika $h$, $g$, dan $f$ bijektif serta komposisinya $f\circ g\circ h$, tuliskan inversnya. <strong>Kunci:</strong> $(f\circ g\circ h)^{-1}=h^{-1}\circ g^{-1}\circ f^{-1}$; urutan dibalik karena $f$ bekerja paling akhir pada komposisi asal sehingga dibatalkan paling awal.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penulisan rumus umum ini merangkum alasan pembalikan yang dibuktikan pada subbab D; Sumber: Velleman, D. J. (2019), <em>How to Prove It</em>, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -1908,7 +1908,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2$ dan $g(x)=x-1$. Hitung $(g\circ f)(4)$. <strong>Kunci:</strong> $f(4)=16$, lalu $g(16)=15$, jadi $(g\circ f)(4)=15$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemahaman urutan komposisi menjadi dasar untuk menentukan domain fungsi komposit pada subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -1936,7 +1936,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=\sqrt{x-1}$ dan $g(x)=2x$. Tentukan domain $f\circ g$. <strong>Kunci:</strong> $(f\circ g)(x)=\sqrt{2x-1}$; syarat $2x-1\geq 0$ memberi $x\geq \frac12$, sehingga domainnya $[\frac12,\infty)$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan domain komposisi melanjutkan pemahaman urutan fungsi dari subbab A; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -1964,7 +1964,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2$ dan $g(x)=x+1$. Hitung kedua komposisi pada $x=2$. <strong>Kunci:</strong> $(f\circ g)(2)=f(3)=9$, sedangkan $(g\circ f)(2)=g(4)=5$; hasilnya berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi komposisi dari subbab A untuk menguji apakah pertukaran urutan mempertahankan hasil; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1992,7 +1992,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=2x+1$ dan $g(x)=x^2$. Hitung $(f\circ g)(-2)$ dengan langkah yang benar. <strong>Kunci:</strong> $g(-2)=4$, lalu $f(4)=9$, jadi $(f\circ g)(-2)=9$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Daftar pemeriksaan dalam subbab ini membantu menghindari kekeliruan urutan pada subbab A dan kekeliruan domain pada subbab B; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2020,7 +2020,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2-1$ dan $g(x)=x-2$. Hitung $(f\circ g)(3)$. <strong>Kunci:</strong> $g(3)=1$, lalu $f(1)=1^2-1=0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Latihan substitusi ini menerapkan urutan pengerjaan yang dibahas pada subbab A; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -2048,7 +2048,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=x^2$, $g(x)=x+1$, dan $h(x)=2x$. Hitung $(f\circ g\circ h)(2)$. <strong>Kunci:</strong> $h(2)=4$, $g(4)=5$, lalu $f(5)=25$; hasilnya $25$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan tahap demi tahap memperluas prosedur menghitung komposisi pada subbab E ke tiga fungsi; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2080,7 +2080,7 @@
 <li><strong>Latihan 2:</strong> Jika $f(x)=\sqrt{x}$ dengan domain $x\geq 0$ dan $g(x)=x-7$, tentukan $(f\circ g)(x)$ beserta domainnya. <strong>Kunci:</strong> $(f\circ g)(x)=\sqrt{x-7}$; syarat $x-7\geq 0$ memberi domain $x\geq 7$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Komposisi dua fungsi menjadi dasar untuk menyusun komposisi berlapis pada subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <i>Precalculus</i>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -2108,7 +2108,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=\sqrt{x}$, $g(x)=x-1$, dan $h(x)=x+3$, dengan domain alami masing-masing. Tentukan rumus dan domain $(f\circ g\circ h)(x)$. <strong>Kunci:</strong> $f(g(h(x)))=\sqrt{(x+3)-1}=\sqrt{x+2}$; syarat $x+2\geq 0$ memberi domain $x\geq -2$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penyusunan tiga fungsi memperluas keterampilan komposisi dua fungsi dari subbab A; Sumber: Rosen, K. H. (2019), <i>Discrete Mathematics and Its Applications</i>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2136,7 +2136,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=\sqrt{x}$ dan $g(x)=x+5$. Tentukan $(f\circ g)(4)$. <strong>Kunci:</strong> $g(4)=9$, lalu $f(9)=\sqrt{9}=3$, sehingga $(f\circ g)(4)=3$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penghitungan nilai komposisi menerapkan substitusi bertahap yang menjadi dasar pembahasan solusi pada subbab D; Sumber: Larson, R. (2018), <i>Precalculus</i>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -2164,7 +2164,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(u)=\sqrt{u}$ dan $g(x)=2x-6$. Tentukan $(f\circ g)(x)$ dan domainnya. <strong>Kunci:</strong> $(f\circ g)(x)=\sqrt{2x-6}$; syarat $2x-6\geq 0$ memberi domain $x\geq 3$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan domain dalam pembahasan ini menyiapkan pembaca untuk menguji urutan fungsi pada subbab E; Sumber: Epp, S. S. (2020), <i>Discrete Mathematics with Applications</i>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2192,7 +2192,7 @@
 <li><strong>Latihan 2:</strong> Misalkan $f(x)=\frac{1}{x}$ dengan domain $x\neq 0$ dan $g(x)=x+1$. Tentukan domain $f\circ g$ dan $g\circ f$. <strong>Kunci:</strong> $(f\circ g)(x)=\frac{1}{x+1}$, sehingga domainnya $x\neq -1$; $(g\circ f)(x)=\frac{1}{x}+1$, sehingga domainnya $x\neq 0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan urutan menggabungkan notasi dan perhitungan dari subbab A sampai D; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <i>Precalculus</i>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -2545,7 +2545,7 @@
 <li><strong>Latihan 2:</strong> Sebuah layanan mengubah $x$ kilogram bahan menjadi $2x+1$ paket, lalu setiap paket berisi 6 unit. Tentukan banyak unit untuk 8 kilogram. <strong>Kunci:</strong> Jumlah paket $2(8)+1=17$, sehingga banyak unit $6(17)=102$ unit.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pencocokan keluaran satu fungsi dengan masukan fungsi berikutnya menjadi dasar menyusun komposisi pada subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -2573,7 +2573,7 @@
 <li><strong>Latihan 2:</strong> Setiap peserta mengumpulkan $f(x)=x+4$ stempel, lalu setiap stempel bernilai 6 poin. Tentukan poin untuk 9 peserta jika $x$ menyatakan jumlah peserta dan seluruh stempel digabung. <strong>Kunci:</strong> $f(9)=9+4=13$ stempel; $g(13)=6(13)=78$ poin.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Komposisi yang telah disusun dapat diuji dengan memasukkan nilai ke tahap-tahap asal seperti pada subbab C; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2601,7 +2601,7 @@
 <li><strong>Latihan 2:</strong> Suatu alat mengubah $x$ menit menjadi $f(x)=60x$ detik, lalu mengelompokkan setiap 5 detik menjadi satu unit penuh dengan aturan $g(y)=y/5$. Periksa hasil untuk 7 menit. <strong>Kunci:</strong> $f(7)=420$ detik dan $g(420)=84$ unit; komposisi $(g\circ f)(x)=60x/5=12x$, sehingga $12(7)=84$ unit.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dua cara mendukung penarikan kesimpulan tentang arti keluaran komposisi pada subbab D; Sumber: Larson, R. (2018), <em>Precalculus</em>, Bab 1.8.</p>
 <h4>Kesalahan umum</h4>
@@ -2625,11 +2625,11 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Sebuah toko memberi $f(x)=2x+1$ kupon untuk pembelian $x$ barang. Setiap kupon mengurangi tagihan sebesar Rp3.000, sehingga penghematan untuk $y$ kupon adalah $g(y)=3.000y$ rupiah. Untuk 20 barang, $f(20)=2(20)+1=41$ kupon dan $g(41)=3.000(41)=\text{Rp123.000}$. Kesimpulannya, pembelian 20 barang menghasilkan penghematan Rp123.000.</li>
-<li><strong>Latihan 1:</strong> Sebuah kelompok mengemas $f(x)=4x$ bibit ke dalam kotak, lalu setiap kotak memuat 6 bibit. Berapa kotak yang diperlukan untuk 30 bibit? <strong>Kunci:</strong> Jika aturan pertama mengubah banyak bibit menjadi jumlah kelompok berisi 4, maka $f(30)=30/4=7{,}5$ kelompok, sehingga konteks kotak utuh tidak cocok. Dengan syarat kotak harus utuh, 30 bibit memerlukan 8 kotak berkapasitas 4 bibit, dan 2 tempat tersisa.</li>
+<li><strong>Latihan 1:</strong> Setiap paket memuat $f(x)=4x$ bibit dari $x$ baki semai, lalu setiap bibit dijual seharga Rp2.500 dengan aturan $g(y)=2.500y$. Berapa total nilai jual bibit dari 7 baki semai? <strong>Kunci:</strong> Hitung $f(7)=4(7)=28$ bibit, lalu $g(28)=2.500(28)=\text{Rp70.000}$. Kesimpulannya, 7 baki semai menghasilkan 28 bibit dengan nilai jual Rp70.000.</li>
 <li><strong>Latihan 2:</strong> Sebuah perjalanan menempuh $f(x)=50x$ kilometer dalam $x$ jam, lalu biaya bahan bakar dihitung sebesar Rp200 per kilometer. Tentukan kesimpulan untuk perjalanan 3 jam. <strong>Kunci:</strong> Jaraknya $f(3)=150$ km dan biaya $g(150)=200(150)=\text{Rp30.000}$. Kesimpulannya, perjalanan 3 jam menempuh 150 km dan biaya bahan bakarnya Rp30.000.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penafsiran keluaran akhir menjadi lebih kuat setelah urutan penerapan fungsi diuji pada subbab E; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2657,7 +2657,7 @@
 <li><strong>Latihan 2:</strong> Suhu Celsius diubah ke Fahrenheit dengan $f(x)=\frac{9}{5}x+32$, lalu dinaikkan 5 derajat Fahrenheit dengan $g(y)=y+5$. Bandingkan kedua urutan untuk $x=10$. <strong>Kunci:</strong> $g(f(10))=g(50)=55$ derajat Fahrenheit. Sebaliknya, $f(g(10))=f(15)=\frac{9}{5}(15)+32=59$; urutan terbalik juga mengubah masukan sebelum konversi Celsius, sehingga maknanya berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Perbedaan urutan memperjelas bahwa komposisi mengikuti arah perubahan besaran yang telah dibaca pada subbab A; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
@@ -2689,7 +2689,7 @@
 <li><strong>Latihan 2:</strong> Berapa IDR untuk 2,5 EUR menurut fungsi \(g\)? <strong>Kunci:</strong> \(g(2{,}5)=17.200(2{,}5)=43.000\), jadi hasilnya 43.000 IDR.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Penyusunan fungsi ini menjadi dasar untuk mengomposisikan konversi USD ke EUR dan EUR ke IDR pada Subbab B; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.7.</p>
 <h4>Kesalahan umum</h4>
@@ -2717,7 +2717,7 @@
 <li><strong>Latihan 2:</strong> Hitung hasil komposisi untuk 73 USD. <strong>Kunci:</strong> \((g\circ f)(73)=15.824(73)=1.155.152\) IDR.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Komposisi pada subbab ini menggunakan dua fungsi yang disusun di Subbab A dan akan diuji melalui perhitungan berurutan pada Subbab C; Sumber: Epp, S. S. (2020), <em>Discrete Mathematics with Applications</em>, Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2740,12 +2740,12 @@
 <p>Pilih nilai \(x\), hitung \(f(x)\) dalam EUR, lalu hitung \(g(f(x))\) dalam IDR. Secara terpisah, hitung \(15.824x\); pastikan kedua hasil sama dan catat bahwa faktor satuan EUR saling menjadi satuan perantara.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Periksa konversi 73 USD. Cara bertahap: \(f(73)=67{,}16\) EUR, lalu \(g(67{,}16)=17.200(67{,}16)=1.154. +\) . Perhitungan tepatnya \(67{,}16(17.200)=1.155.152\) IDR. Cara langsung: \(15.824(73)=1.155.152\) IDR. Kedua cara memberi hasil sama.</li>
+<li><strong>Contoh:</strong> Periksa konversi 73 USD. Cara bertahap: \(f(73)=67{,}16\) EUR, lalu \(g(67{,}16)=17.200(67{,}16)=1.155.152\) IDR. Cara langsung: \(15.824(73)=1.155.152\) IDR. Kedua cara memberi hasil sama.</li>
 <li><strong>Latihan 1:</strong> Periksa hasil konversi 53 USD dengan kedua cara. <strong>Kunci:</strong> Bertahap, \(f(53)=48{,}76\) EUR dan \(g(48{,}76)=838.672\) IDR; langsung, \(15.824(53)=838.672\) IDR.</li>
 <li><strong>Latihan 2:</strong> Periksa hasil konversi 92 USD dengan kedua cara. <strong>Kunci:</strong> Bertahap, \(f(92)=84{,}64\) EUR dan \(g(84{,}64)=1.455.808\) IDR; langsung, \(15.824(92)=1.455.808\) IDR.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan dua cara ini menguji rumus komposisi pada Subbab B dan mendukung penarikan kesimpulan pada Subbab D; Sumber: Rosen, K. H. (2019), <em>Discrete Mathematics and Its Applications</em>, Bab 2.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2773,7 +2773,7 @@
 <li><strong>Latihan 2:</strong> Dapatkah fungsi \(T(C)=\frac{9}{5}C+32\) langsung menjadi fungsi pertama dalam komposisi dengan \(g\), yang menerima EUR? <strong>Kunci:</strong> Tidak, sebab keluaran \(T\) berunit °F, sedangkan domain bermakna \(g\) adalah EUR; diperlukan fungsi tambahan yang mendefinisikan hubungan antara besaran tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Kesimpulan ini menghubungkan syarat domain pada Subbab A dengan pemeriksaan hasil pada Subbab C; Sumber: Hammack, R. (2018), <em>Book of Proof</em>, Bab 12.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2801,7 +2801,7 @@
 <li><strong>Latihan 2:</strong> Jika hasil konversi adalah 1.155.152 IDR, berapa nilai awal dalam USD? <strong>Kunci:</strong> \(h^{-1}(1.155.152)=\frac{1.155.152}{15.824}=73\) USD.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus: komposisi dan invers fungsi (Buku 30); sifat dasar fungsi (Buku 29), relasi (Buku 26–28), aljabar komputasi (Rumpun 02).</p>
+<p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
 <h4>Keterkaitan</h4>
 <p>Rumus akhir merangkum komposisi pada Subbab B dan pemeriksaan pada Subbab C sekaligus menunjukkan cara membalik konversi; Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), <em>Precalculus</em>, Bab 2.8.</p>
 <h4>Kesalahan umum</h4>
