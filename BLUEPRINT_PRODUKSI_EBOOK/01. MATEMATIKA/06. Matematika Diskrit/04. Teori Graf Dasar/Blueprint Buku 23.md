@@ -1113,7 +1113,7 @@
   <p>Susun satu graf bipartit (χ=2) di mana dua simpul dari partisi berbeda memiliki derajat tertinggi sehingga sama-sama mendapat urutan awal dan memicu konflik pada warna ke-3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh konkret: ambil graf 6 simpul K_{3,3}−M (isomorfik dengan C_6; sisi: a_1-b_2, a_1-b_3, a_2-b_1, a_2-b_3, a_3-b_1, a_3-b_2) di mana seluruh simpul berderajat 2. Dengan urutan seri (a_1, b_1, a_2, b_2, a_3, b_3), Welsh-Powell memberi Warna 1={a_1, b_1}, Warna 2={a_2, b_2}, Warna 3={a_3, b_3} sehingga menghasilkan 3 warna, padahal partisi bipartit {a_1, a_2, a_3} dan {b_1, b_2, b_3} memberi χ = 2. Latihan: uji contoh graf 7 simpul tak reguler di mana Welsh-Powell menghasilkan lebih dari χ(G) warna.</p>
+  <p>Contoh konkret (graf bipartit tak reguler 8 simpul): himpunan simpul L = {a, b, c, d} dan R = {p, q, r, s} dengan 8 sisi {aq, ar, as, pb, pc, pd, br, cq}. Karena seluruh sisi menghubungkan L ke R, graf ini bipartit sehingga χ(G) = 2 (pewarnaan optimal: warna 1 untuk L, warna 2 untuk R). Derajat tiap simpul berurut tak naik (pemecahan seri alfabetis): a(3), p(3), b(2), c(2), q(2), r(2), d(1), s(1). Pelacakan Welsh-Powell: warna 1 mengambil a lalu p (tidak bertetangga); warna 2 mengambil b, c, d, dan s (seluruhnya saling tak bertetangga); simpul tersisa q (tetangga c di warna 2) dan r (tetangga b di warna 2) terpaksa mendapat warna 3. Total keluar 3 warna walau χ(G) = 2, membuktikan bahwa hasil Welsh-Powell hanya merupakan batas atas χ(G) ≤ 3. Latihan: ulangi pelacakan dengan urutan pemecahan seri (a, p, b, q, c, r, d, s) dan catat perubahan anggota kelas warna ke-2 dan ke-3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menegaskan bahwa Welsh-Powell adalah heuristik, bukan algoritme eksak.</p>
