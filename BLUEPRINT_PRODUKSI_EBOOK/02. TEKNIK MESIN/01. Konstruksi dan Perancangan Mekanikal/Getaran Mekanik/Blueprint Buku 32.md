@@ -1120,7 +1120,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Lendutan statik maksimum berat sendiri balok sendi-sendi δ_max = 5 q L⁴ / (384 EI).</li>
-    <li>Pendekatan energi Rayleigh sederhana memberi f₁ ≈ 15,76 / √δ_mm (δ_mm dalam mm).</li>
+    <li>Pendekatan energi Rayleigh sederhana memberi f₁ ≈ 17,76 / √δ_mm (δ_mm dalam mm).</li>
     <li>Galat terhadap solusi eksak kurang dari 0,1%.</li>
   </ul>
 
@@ -1130,7 +1130,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <ul>
     <li>Hitung δ_max = 5(ρAg)L⁴ / (384 EI).</li>
-    <li>Hitung f_est ≈ 17,77 / √δ_mm untuk beban terpusat atau 17,77 × √(0,786) = 15,76 / √δ_mm untuk berat sendiri terdistribusi (sesuai faktor Rayleigh balok sendi-sendi).</li>
+    <li>Hitung f_est ≈ 15,76 / √δ_mm untuk beban terpusat (SDOF) dan 17,76 / √δ_mm untuk berat sendiri terdistribusi pada balok sendi-sendi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2299,7 +2299,7 @@
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi analisis margin aman di Subbab 10C.</p>
-  <p><strong>Sumber:</strong> ASME Boiler &amp; Pressure Vessel Code / Properti Baja Karbon pada Suhu Tinggi.</p>
+  <p><strong>Sumber:</strong> ASME BPVC Section II Part D, Tabel TM-1 (Modulus Elastisitas Baja Karbon terhadap Suhu).</p>
 
   </details>
 
@@ -2928,7 +2928,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena f₁_loaded = 11.15 Hz berada di bawah 1× RPM (24,67 Hz) pada rasio 0,45×, motor akan melintasi resonansi balok selama start-up dan berhenti. Jika diinginkan desain kaku di atas 1× RPM (≥ 30 Hz), kekakuan EI perlu dinaikkan minimal ~8× (misalnya dua profil WF lebih tinggi) atau bentang diperpendek dari 4,0 m menjadi 2,6 m (f₁ naik 2.37× ke 26.40 Hz) atau dilengkapi peredam.</p>
+  <p>Karena f₁_loaded = 11.15 Hz berada di bawah 1× RPM (24,67 Hz) pada rasio 0,45×, motor akan melintasi resonansi balok selama start-up dan berhenti. Jika diinginkan desain kaku di atas 1× RPM (≥ 30 Hz), kekakuan EI perlu dinaikkan minimal ~7,5× pada L = 4,0 m (f₁ naik ke 30,54 Hz) atau bentang diperpendek dari 4,0 m menjadi 2,1 m (k_tengah = 12,44 MN/m, m_eff = 311,2 kg, f₁_loaded = 31,82 Hz) atau dilengkapi peredam.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Periksa penurunan frekuensi lebih lanjut akibat kelenturan pelat kolom penumpu.</p>
@@ -2964,7 +2964,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Paket akhir poros 2 bentang (L = 1,5 m, N_cr1 = 4229 RPM) dan balok jembatan berbentang pendek L = 2,6 m atau penampang diperkaku (f₁ &gt; 30 Hz) seluruhnya memenuhi margin aman ≥ 20% di atas operasi 1.480 RPM (24,67 Hz).</p>
+  <p>Paket akhir poros 2 bentang (L = 1,5 m, N_cr1 = 4229 RPM) dan balok jembatan berbentang pendek L = 2,1 m (f₁_loaded = 31,82 Hz) atau penampang diperkaku minimal 7,5× (f₁ &gt; 30 Hz) seluruhnya memenuhi margin aman ≥ 20% di atas operasi 1.480 RPM (24,67 Hz).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Seluruh kesimpulan berlaku untuk kondisi baut kencang sesuai torsi spesifikasi.</p>
@@ -3111,7 +3111,7 @@
 
   <h4>Rumus &amp; prosedur</h4>
   <ul>
-    <li>Karena k_eq ∝ h³, untuk menaikkan f₁ dari ~11,9 Hz ke ≥ 34 Hz, h harus naik signifikan atau bentang L diperpendek.</li>
+    <li>Karena k_eq ∝ h³, untuk menaikkan f₁ dari 15,41 Hz ke ≥ 34 Hz, h harus naik signifikan atau bentang L diperpendek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
