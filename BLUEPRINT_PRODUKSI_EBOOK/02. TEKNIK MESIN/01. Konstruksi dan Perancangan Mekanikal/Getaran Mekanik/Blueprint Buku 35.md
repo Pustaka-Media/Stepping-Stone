@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 35</h2>
 
-<p><strong>Batas Cakupan:</strong> Studi kasus diagnosis getaran: ketidakseimbangan massa (komponen 1x RPM), misalignment (komponen 2x RPM, terutama aksial), mechanical loosening (harmonik banyak dan noise floor naik), kerusakan bantalan gelinding (BPFO, BPFI, BSF, FTF tingkat pengantar), dan gear mesh fault; membaca pola spektrum dan tren; mekanisme eksitasi unbalance dan kurva resonansi dibahas di Buku 27 (Konstruksi dan Perancangan Mekanikal) ,  di sini polanya dibaca untuk diagnosis; batasan diagnosis getaran di lapangan. TIDAK membahas penyusunan program predictive maintenance (milik rumpun Perawatan Prediktif dan Condition Monitoring), analisis kegagalan dan FMEA (milik rumpun Analisis Kegagalan Mesin dan FMEA), serta desain ulang komponen.</p>
+<p><strong>Batas Cakupan:</strong> Studi kasus diagnosis getaran: ketidakseimbangan massa (komponen 1x RPM), misalignment (komponen 2x RPM, terutama aksial), mechanical loosening (harmonik banyak dan noise floor naik), kerusakan bantalan gelinding (BPFO, BPFI, BSF, FTF tingkat pengantar), dan gear mesh fault; membaca pola spektrum dan tren; mekanisme eksitasi unbalance dan kurva resonansi dibahas di Buku 27 (Konstruksi dan Perancangan Mekanikal), di sini polanya dibaca untuk diagnosis; batasan diagnosis getaran di lapangan. TIDAK membahas penyusunan program predictive maintenance (milik rumpun Perawatan Prediktif dan Condition Monitoring), analisis kegagalan dan FMEA (milik rumpun Analisis Kegagalan Mesin dan FMEA), serta desain ulang komponen.</p>
 
 <details>
 <summary><h2>Bab 1: Pola Spektrum Ketidakseimbangan Massa pada Komponen Satu Kali RPM</h2></summary>
@@ -89,7 +89,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk m = 0,020 kg, e = 0,001 m, dan N = 1.800 RPM, U = 0,000020 kg·m; ω ≈ 188,5 rad/s; F_u ≈ 0,000020 × 188,5² = 0,71 N. Latihan: jika RPM turun separuh, berapa gaya relatifnya? (kunci: seperempat).</p>
 <h4>Batas Cakupan</h4><p>Model mengabaikan kekakuan, redaman, resonansi, kopling, dan kondisi dudukan. Karena itu gaya hasil hitung tidak boleh dikonversi langsung menjadi mm/s tanpa model respons tervalidasi.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini memberi konteks fisik bagi puncak 1× yang diamati, sementara kurva resonansi dan mekanisme eksitasi dirujuk ke Buku 27.</p>
-<p><strong>Sumber:</strong> Rao, Mechanical Vibrations; ISO 13373-3:2015; ISO 13373-5:2020 untuk pendekatan pemantauan getaran mesin.</p>
+<p><strong>Sumber:</strong> Rao, Mechanical Vibrations; ISO 13373-3:2015; ISO 13373-3:2015 untuk pendekatan pemantauan getaran mesin.</p>
 </details>
 </details>
 <details>
@@ -169,7 +169,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada motor 1.500 rpm, f₁ = 1.500/60 = 25 Hz dan f₂ = 50 Hz. Jika simpangan aksial puncak pada 50 Hz sebesar 10 µm, kecepatan RMS = 2π × 50 × 0,000010/√2 = 0,00222 m/s atau 2,22 mm/s. Latihan: berapa f₂ pada 1.800 rpm? (kunci: 60 Hz).</p>
 <h4>Batas Cakupan</h4><p>Jangan menafsirkan amplitudo 2× sebagai besaran misalignment geometris. Kekakuan penyangga, resonansi lokal, beban, dan sumber gaya lain dapat mengubah respons terukur.</p>
 <h4>Keterkaitan</h4><p>Untuk pembacaan lapangan, sandingkan orde 2× aksial dengan komponen radial, fase, kondisi kopling, serta riwayat sebelum dan sesudah perubahan operasi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi analisis getaran; Piotrowski, Shaft Alignment Handbook.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi analisis getaran; Piotrowski, Shaft Alignment Handbook.</p>
 </details>
 <details>
 <summary><h3>B. Pola Ketidaksejajaran (Misalignment) pada Komponen Dua Kali RPM Aksial: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -181,7 +181,7 @@
 <h4>Contoh &amp; latihan</h4><p>Mesin berputar 1.800 rpm memiliki f₁ = 30 Hz. Puncak aksial tercatat 59,8 Hz, sehingga orde = 59,8/30 = 1,993 dan selisih dari 2f₁ adalah −0,2 Hz. Hasil itu konsisten dengan orde kedua, tetapi belum membuktikan misalignment. Latihan: jika puncak 90 Hz, berapa ordonya? (kunci: 3,00).</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan ini mengandaikan tachometer mewakili putaran poros yang dianalisis. Pada penggerak berkecepatan berubah, gunakan referensi putaran yang tersinkron dan hindari membandingkan rekaman dengan kondisi berbeda.</p>
 <h4>Keterkaitan</h4><p>Sesudah identifikasi orde, periksa tren amplitudo, fase, serta spektrum radial. Puncak yang mengikuti rpm berbeda dari frekuensi listrik atau frekuensi elemen mesin yang relatif tetap.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Wowk, Machinery Vibration: Measurement and Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>C. Pola Ketidaksejajaran (Misalignment) pada Komponen Dua Kali RPM Aksial: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -205,7 +205,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika batas alarm proyek yang telah divalidasi ialah 4,5 mm/s RMS dan hasil aksial terukur 3,0 mm/s RMS, margin = 1,5 mm/s dan S = 1,50. Latihan: untuk V = 4,0 mm/s dengan L tetap, berapa margin? (kunci: 0,5 mm/s).</p>
 <h4>Batas Cakupan</h4><p>Contoh angka tersebut bukan ambang universal ISO. Jangan menyatakan mesin aman hanya karena berada di bawah suatu batas; periksa batas kopling, bantalan, tren, temperatur, dan konsekuensi gangguan.</p>
 <h4>Keterkaitan</h4><p>Gunakan penilaian tingkat getaran sesuai ruang lingkup ISO 20816-3 dan rekomendasi pabrikan. Keputusan penghentian, alarm, atau inspeksi mengikuti prosedur lokasi yang berwenang.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; dokumentasi operasi dan batas penerimaan pabrikan mesin.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; dokumentasi operasi dan batas penerimaan pabrikan mesin.</p>
 </details>
 <details>
 <summary><h3>E. Pola Ketidaksejajaran (Misalignment) pada Komponen Dua Kali RPM Aksial: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -217,7 +217,7 @@
 <h4>Contoh &amp; latihan</h4><p>Poros berputar 1.800 rpm memiliki f₂ = 60 Hz. Puncak aksial pada 60 Hz disertai kenaikan temperatur rumah bantalan dari 58 °C menjadi 67 °C. Kombinasi tersebut membenarkan pemeriksaan segera, tetapi tidak menentukan komponen penyebab tanpa inspeksi. Latihan: berapa perubahan temperatur? (kunci: 9 °C).</p>
 <h4>Batas Cakupan</h4><p>Diagnosis getaran tidak mengukur langsung tegangan poros, keausan internal, atau sisa umur. Kebocoran, pelumasan, beban proses, dan kondisi fondasi dapat menghasilkan gejala yang bertumpang tindih.</p>
 <h4>Keterkaitan</h4><p>Catat temuan inspeksi dan ukur keselarasan dengan metode yang sesuai. Analisis akar penyebab, FMEA, serta rekayasa ulang berada di luar cakupan bab ini.</p>
-<p><strong>Sumber:</strong> Piotrowski, Shaft Alignment Handbook; SKF Handbook; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> Piotrowski, Shaft Alignment Handbook; SKF Handbook; ISO 13373-3:2015.</p>
 </details>
 <details>
 <summary><h3>F. Pola Ketidaksejajaran (Misalignment) pada Komponen Dua Kali RPM Aksial: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -226,7 +226,7 @@
 <h4>Poin bahasan</h4><ul><li>Cocokkan torsi nominal dan puncak, rpm maksimum, diameter poros, serta lingkungan kerja.</li><li>Periksa kapasitas misalignment sudut, paralel, dan aksial menurut definisi katalog.</li><li>Pastikan faktor layanan berasal dari aplikasi yang dinilai, bukan dipilih untuk menutupi ketidakpastian diagnosis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kapasitas misalignment katalog adalah batas gerak relatif yang diizinkan untuk tipe dan ukuran kopling tertentu, biasanya bergantung pada kecepatan, torsi, serta kombinasi arah pergeseran.</p>
 <h4>Rumus &amp; prosedur</h4><p>T = 9550P/n, dengan T dalam N·m, P dalam kW, dan n dalam rpm. Nilai ini menghitung torsi dari daya dan kecepatan; pemilihan akhir juga harus mengikuti faktor layanan dan batas pabrikan.</p>
-<h4>Contoh &amp; latihan</h4><p>Motor 7,5 kW pada 1.500 rpm menghasilkan T = 9550 × 7,5/1.500 = 47,75 N·m. Jika katalog mensyaratkan faktor layanan 1,5 untuk aplikasi tersebut, torsi pemilihan menjadi 71,63 N·m. Latihan: berapa torsi untuk 5,5 kW pada 1.800 rpm? (kunci: 29,15 N·m).</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 7,5 kW pada 1.500 rpm menghasilkan T = 9550 × 7,5/1.500 = 47,75 N·m. Jika katalog mensyaratkan faktor layanan 1,5 untuk aplikasi tersebut, torsi pemilihan menjadi 71,63 N·m. Latihan: berapa torsi untuk 5,5 kW pada 1.800 rpm? (kunci: 29,18 N·m).</p>
 <h4>Batas Cakupan</h4><p>Data katalog tidak membuktikan bahwa kopling lama adalah sumber getaran. Jangan menjumlahkan kapasitas tiap arah tanpa izin pabrikan; kombinasi gerak dapat menurunkan kemampuan yang diizinkan.</p>
 <h4>Keterkaitan</h4><p>Gunakan hasil pengukuran keselarasan aktual, dimensi poros, dan kondisi operasi saat membandingkan alternatif. Perubahan konfigurasi harus ditinjau pihak berwenang dan tidak menggantikan diagnosis lapangan.</p>
 <p><strong>Sumber:</strong> Katalog teknis pabrikan kopling; ISO 13373-3:2015; Piotrowski, Shaft Alignment Handbook.</p>
@@ -257,7 +257,7 @@
 <h4>Contoh &amp; latihan</h4><p>Motor 1.470 RPM memiliki f_r = 24,5 Hz. Puncak pada 24,5; 49,0; dan 98,0 Hz masing-masing setara 1x, 2x, dan 4x. Bila muncul pula derau lantai spektrum yang meningkat, catat sebagai kombinasi petunjuk, lalu periksa pengikat dan tapak saat mesin dihentikan aman. Latihan: berapa 3x pada putaran tersebut? (kunci: 73,5 Hz).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyimpulkan baut tertentu gagal hanya dari puncak 1x atau harmonik; unbalance dan gangguan lain dapat memberi komponen serupa.</p>
 <h4>Keterkaitan</h4><p>Pencatatan mode yang mungkin terjadi membantu menentukan titik pemeriksaan, bukan menyusun FMEA atau analisis kegagalan.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>C. Kelonggaran Mekanis (Mechanical Loosening) dan Harmonik Majemuknya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -305,7 +305,7 @@
 <h4>Contoh &amp; latihan</h4><p>Tren pada titik yang sama naik dari 1,6 menjadi 2,0 mm/s RMS: Δx = (2,0 − 1,6)/1,6 × 100% = 25%. Jika harmonik bertambah dan derau melebar, keputusan yang wajar ialah memverifikasi pengikat serta dudukan ketika mesin aman dihentikan, bukan langsung mengubah komponen. Latihan: berapa kenaikan dari 2,0 ke 2,5 mm/s? (kunci: 25%).</p>
 <h4>Batas Cakupan</h4><p>Persentase tren bukan kriteria penerimaan universal dan sensitif terhadap perubahan kondisi operasi maupun instrumen.</p>
 <h4>Keterkaitan</h4><p>Rangkuman ini menghubungkan pola spektrum dengan pemeriksaan konfirmasi di bengkel.</p>
-<p><strong>Sumber:</strong> ISO 13373-5:2020; ISO 20816-3:2022; Mobius Institute.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 20816-3:2022; Mobius Institute.</p>
 </details>
 <details>
 <summary><h3>G. Kelonggaran Mekanis (Mechanical Loosening) dan Harmonik Majemuknya: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -345,7 +345,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada SKF 6312 dan 1800 RPM, masukan 30 Hz memberi BPFO katalog 91,9 Hz. Jika operator keliru memasukkan 1800 sebagai Hz, hasil proporsionalnya menjadi 5514 Hz, jelas tidak sebanding. Latihan: sensor menunjukkan 92,5 Hz; berapa selisih relatif terhadap 91,9 Hz? (kunci: sekitar 0,65%).</p>
 <h4>Batas Cakupan</h4><p>Kecocokan frekuensi dapat terjadi secara kebetulan, dan harmonik dari sumber lain dapat berimpit. Kebisingan, beban berubah, serta pemasangan sensor yang longgar juga mengubah tampilan spektrum.</p>
 <h4>Keterkaitan</h4><p>Sebelum menyimpulkan, ulangi pengukuran pada titik dan arah yang terdokumentasi, pastikan putaran aktual, lalu tinjau spektrum beresolusi memadai dan riwayat tren.</p>
-<p><strong>Sumber:</strong> ISO 13373-5:2020; ISO 13373-3:2015; Mobius Institute, materi pelatihan analisis getaran.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi pelatihan analisis getaran.</p>
 </details>
 <details>
 <summary><h3>C. Kerusakan Bantalan Gelinding: Frekuensi BPFO, BPFI, BSF, dan FTF Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -357,7 +357,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6205 pada 30 Hz, nilai BPFI 162,8 Hz memiliki harmonik kedua 325,6 Hz secara aritmetika. Kemunculan puncak pada kedua posisi memperkuat kecocokan pola, tetapi belum membuktikan kerusakan lintasan dalam. Latihan: berapa harmonik ketiga BPFO 107,2 Hz? (kunci: 321,6 Hz).</p>
 <h4>Batas Cakupan</h4><p>Bab tidak menetapkan ambang penerimaan universal, umur sisa, tindakan penggantian, ataupun diagnosis berbasis satu spektrum. Penilaian memerlukan kompetensi, konteks mesin, dan pemeriksaan pendukung.</p>
 <h4>Keterkaitan</h4><p>Pendekatan ini mempertahankan fokus buku pada pembacaan pola getaran; penyusunan program pemeliharaan, FMEA, dan desain ulang berada di luar cakupan.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; Rao, Mechanical Vibrations.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; Rao, Mechanical Vibrations.</p>
 </details>
 <details>
 <summary><h3>D. Kerusakan Bantalan Gelinding: Frekuensi BPFO, BPFI, BSF, dan FTF Tingkat Pengantar: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -381,7 +381,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6205 pada 30 Hz, acuan yang diberikan menempatkan FTF pada 11,9 Hz dan BSF pada 69,7 Hz. Rasio BSF/FTF = 69,7/11,9 ≈ 5,86. Latihan: berapa selisih kedua frekuensi tersebut? (kunci: 57,8 Hz).</p>
 <h4>Batas Cakupan</h4><p>Model mengandaikan geometri tetap dan gerak ideal; selip, variasi beban, perubahan kecepatan, serta ketidakpastian dimensi dapat menggeser puncak. Rumus tidak memprediksi tingkat keparahan cacat.</p>
 <h4>Keterkaitan</h4><p>Cocokkan rentang perkiraan dengan spektrum dan tren, kemudian nilai pengulangan serta kondisi ukur sebelum menghubungkan pola dengan bantalan.</p>
-<p><strong>Sumber:</strong> SKF Rolling Bearings Catalogue; Rao, Mechanical Vibrations; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> SKF Rolling Bearings Catalogue; Rao, Mechanical Vibrations; ISO 13373-3:2015.</p>
 </details>
 </details>
 <details>
@@ -397,7 +397,7 @@
 <h4>Contoh &amp; latihan</h4><p>Roda bergigi 24 gigi pada poros 1.800 rpm memiliki f_r = 1.800/60 = 30 Hz dan f_gm = 24 × 30 = 720 Hz. Jika puncak samping berjarak 30 Hz, jarak itu konsisten dengan modulasi pada putaran poros tersebut, tetapi bukan bukti tunggal kerusakan. Latihan: berapa GMF roda 36 gigi pada 1.500 rpm? (kunci: 900 Hz).</p>
 <h4>Batas Cakupan</h4><p>Resolusi, kebocoran spektral, variasi putaran, dan pemilihan satuan amplitudo dapat mengaburkan atau mengubah tampilan puncak.</p>
 <h4>Keterkaitan</h4><p>Notasi ini melengkapi pembacaan komponen 1× dan harmoniknya tanpa membahas mekanisme eksitasi atau rancangan roda gigi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi analisis spektrum.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi analisis spektrum.</p>
 </details>
 <details>
 <summary><h3>B. Cacat Jalinan Roda Gigi (Gear Mesh Fault) dan Pita Sampingnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -409,7 +409,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pasangan 24/48 gigi berputar dengan poros kecil pada 1.800 rpm. GMF = 24 × 1.800/60 = 720 Hz; poros besar berputar 900 rpm, sehingga pemeriksaan silang memberi 48 × 900/60 = 720 Hz. Pita samping berjarak 30 Hz dapat mengikuti poros kecil. Latihan: berapa jarak pita jika modulasi mengikuti poros besar? (kunci: 15 Hz).</p>
 <h4>Batas Cakupan</h4><p>Persamaan tidak menentukan tingkat keparahan, lokasi cacat, atau umur sisa. Slip, perubahan beban, serta kecepatan yang berubah-ubah dapat menyebarkan energi dan menggeser puncak.</p>
 <h4>Keterkaitan</h4><p>Perhitungan ini menjadi pemeriksaan awal sebelum menafsirkan bentuk spektrum atau membandingkan tren.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; SKF Handbook, bagian pemantauan kondisi.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; SKF Handbook, bagian pemantauan kondisi.</p>
 </details>
 <details>
 <summary><h3>C. Cacat Jalinan Roda Gigi (Gear Mesh Fault) dan Pita Sampingnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -421,7 +421,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada roda 32 gigi yang berputar 1.500 rpm, f_r = 25 Hz dan GMF = 32 × 25 = 800 Hz. Puncak samping terukur pada 775 dan 825 Hz memberi jarak 25 Hz dari pembawa, sesuai satu kali putaran poros tersebut. Latihan: untuk roda 20 gigi pada 1.200 rpm, tentukan GMF. (kunci: 400 Hz).</p>
 <h4>Batas Cakupan</h4><p>Jangan menganggap pasangan puncak simetris sebagai kepastian cacat gigi; frekuensi listrik, poros lain, atau resonansi dapat berimpit. Catat lokasi sensor dan kondisi beban agar pengukuran berulang sebanding.</p>
 <h4>Keterkaitan</h4><p>Hasil hitung menyediakan label frekuensi bagi tahap pembacaan pola dan tren pada bagian berikutnya.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Piotrowski, Vibration Analysis of Rotating Machinery.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Scheffer & Girdhar, Practical Machinery Vibration Analysis and Predictive Maintenance.</p>
 </details>
 <details>
 <summary><h3>D. Cacat Jalinan Roda Gigi (Gear Mesh Fault) dan Pita Sampingnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -433,7 +433,7 @@
 <h4>Contoh &amp; latihan</h4><p>Tabel mesin mencatat roda 40 gigi pada 900 rpm: f_r = 15 Hz dan GMF = 600 Hz. Spektrum yang menunjukkan puncak sekitar 600 Hz dengan pasangan pada 585 dan 615 Hz memiliki jarak 15 Hz. Tren amplitudo yang meningkat patut diperiksa, tetapi angka tersebut sendiri tidak menyatakan ambang gagal. Latihan: berapa GMF roda 30 gigi pada 1.200 rpm? (kunci: 600 Hz).</p>
 <h4>Batas Cakupan</h4><p>ISO 20816-3:2022 memberikan panduan evaluasi getaran mesin tertentu, bukan ambang universal khusus GMF. Grafik contoh dari pabrikan juga dapat memakai sensor, pita frekuensi, dan skala berbeda.</p>
 <h4>Keterkaitan</h4><p>Pembacaan visual ini mengarahkan pemeriksaan lanjutan, bukan penentuan batas aman secara terpisah.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; ISO 13373-3:2015.</p>
 </details>
 <details>
 <summary><h3>E. Cacat Jalinan Roda Gigi (Gear Mesh Fault) dan Pita Sampingnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -457,7 +457,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada roda 25 gigi dengan kecepatan 1.440 rpm, GMF = 25 × 24 = 600 Hz. Pita samping berjarak 24 Hz konsisten dengan laju poros itu; pemeriksaan lanjutan dapat menilai pelumasan dan pola kontak sebelum menyimpulkan mode gagal. Latihan: berapa GMF roda 40 gigi pada 750 rpm? (kunci: 500 Hz).</p>
 <h4>Batas Cakupan</h4><p>Diagnosis getaran lapangan dibatasi akses sensor, perubahan beban, resonansi struktur, dan kemungkinan beberapa sumber pada frekuensi berdekatan. Bab ini tidak mencakup FMEA, analisis kegagalan terperinci, atau desain ulang komponen.</p>
 <h4>Keterkaitan</h4><p>Pola ini melengkapi diagnosis unbalance, misalignment, kelonggaran, dan bantalan gelinding dalam lingkup buku.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Wowk, Machinery Vibration: Measurement and Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 </details>
 <details>
@@ -497,7 +497,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada dudukan pompa, puncak 40 Hz terukur saat poros berputar 1.200 RPM. Karena 40/20 = 2, komponen itu adalah 2× putaran; hasil tersebut sendiri belum memastikan misalignment maupun retak. Latihan: sebutkan harmonik ketiga pada 1.200 RPM. (kunci: 60 Hz).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyimpulkan umur sisa atau tingkat keretakan dari amplitudo spektrum saja. Penilaian kerusakan struktural perlu metode inspeksi yang sesuai dan personel berwenang.</p>
 <h4>Keterkaitan</h4><p>Pola harmonik banyak dan kenaikan noise floor dapat mengarahkan pemeriksaan ke kelonggaran, sedangkan komponen bantalan atau mesh memerlukan pencocokan frekuensi tersendiri.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015 untuk diagnosis getaran; ISO 13373-5:2020 untuk pemantauan kondisi mesin; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015 untuk diagnosis getaran; ISO 13373-3:2015 untuk pemantauan kondisi mesin; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>D. Resonansi Struktur yang Memperbesar Satu Komponen Frekuensi Mesin: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -533,7 +533,7 @@
 <h4>Contoh &amp; latihan</h4><p>Teknisi mencatat 6 mm/s tanpa menyebut RMS atau puncak, lalu membandingkannya dengan tren lama yang memakai RMS. Perbandingan itu tidak sah sebelum format amplitudo dipastikan. Latihan: berapa ω untuk 10 Hz? (kunci: sekitar 62,8 rad/s).</p>
 <h4>Batas Cakupan</h4><p>Panduan ini tidak menggantikan instruksi keselamatan, kalibrasi alat, atau prosedur pengukuran pabrikan. Hindari inspeksi dekat bagian berputar tanpa pengamanan yang disetujui.</p>
 <h4>Keterkaitan</h4><p>Pencatatan yang konsisten menjaga mutu tren dan mendukung batas diagnosis lapangan yang diuraikan pada bab ini, tanpa menyusun program pemeliharaan prediktif.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi pengukuran dan analisis getaran.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi pengukuran dan analisis getaran.</p>
 </details>
 <details>
 <summary><h3>G. Resonansi Struktur yang Memperbesar Satu Komponen Frekuensi Mesin: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -545,7 +545,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada titik yang sama, amplitudo 1× meningkat dari 2,0 menjadi 2,8 mm/s RMS; ΔA% = (0,8/2,0) × 100% = 40%. Kenaikan ini membenarkan pemeriksaan kondisi operasi dan struktur, bukan keputusan desain otomatis. Latihan: jika nilai turun dari 5 menjadi 4 mm/s, berapa ΔA%? (kunci: −20%).</p>
 <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan perubahan geometri, pemilihan ulang struktur, atau izin operasi. Keputusan teknis berisiko harus mengikuti otoritas rekayasa, standar relevan, dan prosedur keselamatan fasilitas.</p>
 <h4>Keterkaitan</h4><p>Gunakan simpulan ini untuk menutup diagnosis getaran secara transparan; desain ulang komponen, analisis kegagalan, FMEA, dan program pemeliharaan berada di luar cakupan buku.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; ISO 13373-5:2020; SKF Handbook.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; ISO 13373-3:2015; SKF Handbook.</p>
 </details>
 </details>
 <details>
@@ -561,7 +561,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada n = 1.800 RPM, f_r = 30 Hz. Jika katalog SKF 6205 cocok dengan unit terpasang, frekuensi acuannya BPFO 107,2 Hz, BPFI 162,8 Hz, BSF 69,7 Hz, dan FTF 11,9 Hz. Latihan: berapa f_r pada 1.500 RPM? (kunci: 25 Hz).</p>
 <h4>Batas Cakupan</h4><p>Kode katalog yang keliru, bantalan pengganti, atau perubahan kecepatan dapat membuat pencocokan frekuensi menyesatkan. Pola aksial saja tidak memastikan poros bengkok maupun kopling terkunci.</p>
 <h4>Keterkaitan</h4><p>Gunakan acuan katalog untuk memeriksa apakah puncak spektrum masuk akal, lalu cocokkan dengan tren, pengukuran radial, dan inspeksi aman oleh personel berwenang.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; SKF Rolling Bearings Catalogue; Mobius Institute, materi analisis getaran.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; SKF Rolling Bearings Catalogue; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
 <summary><h3>B. Poros Bengkok dan Kopling Terkunci Sekilas dari Pola Fasa Aksial: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -585,7 +585,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan f_s = 2.560 Hz dan N = 2.048, Δf = 1,25 Hz. Puncak 60 Hz dapat tampak kurang tepat bila pengaturan akuisisi tidak memadai. Latihan: jika N dinaikkan menjadi 4.096 pada f_s tetap, berapa Δf? (kunci: 0,625 Hz).</p>
 <h4>Batas Cakupan</h4><p>Penambahan resolusi tidak memperbaiki sensor longgar, referensi takometer buruk, atau variasi kecepatan. Jangan menyentuh bagian bergerak saat mengambil data.</p>
 <h4>Keterkaitan</h4><p>Catat lokasi, arah sensor, kecepatan, beban, dan pengaturan instrumen agar pengukuran berikutnya dapat dibandingkan secara sahih.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Wowk, Machinery Vibration: Measurement and Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>D. Poros Bengkok dan Kopling Terkunci Sekilas dari Pola Fasa Aksial: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -597,7 +597,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika amplitudo aksial pada titik yang sama naik dari 1,2 menjadi 2,4 mm/s RMS, R = 2,4/1,2 = 2,0. Kenaikan dua kali layak ditinjau terhadap tren dan keadaan proses, tetapi tidak menunjuk penyebab tunggal. Latihan: A₁ = 0,8 dan A₂ = 1,6 mm/s, berapa R? (kunci: 2,0).</p>
 <h4>Batas Cakupan</h4><p>Nilai getaran tidak boleh ditafsirkan terpisah dari jenis mesin, lokasi ukur, dan kriteria evaluasi yang berlaku. Bab ini tidak menetapkan batas penerimaan universal.</p>
 <h4>Keterkaitan</h4><p>ISO 20816-3:2022 memberi kerangka evaluasi getaran mesin tertentu, tetapi klasifikasi dan kondisi penerapannya harus diperiksa sebelum dipakai.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; Mobius Institute, materi diagnosis getaran.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; Mobius Institute, materi diagnosis getaran.</p>
 </details>
 <details>
 <summary><h3>E. Poros Bengkok dan Kopling Terkunci Sekilas dari Pola Fasa Aksial: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -624,8 +624,8 @@
 <h4>Rumus &amp; prosedur</h4><p>Rasio perubahan amplitudo: R = A_t/A_0. Perubahan relatif: ΔA% = 100(A_t − A_0)/A_0, dengan A_0 sebagai amplitudo rujukan dan A_t sebagai hasil terbaru.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada pompa 1.480 RPM, amplitudo 1x meningkat dari 1,2 menjadi 1,8 mm/s RMS. R = 1,8/1,2 = 1,50 dan ΔA = 50%. Latihan: jika komponen 2x tetap 0,4 mm/s, berapa kenaikan 1x? (kunci: 0,6 mm/s).</p>
 <h4>Batas Cakupan</h4><p>Kenaikan rasio tidak membuktikan unbalance. Verifikasi perubahan fase, beban, kekencangan sensor, dan pembacaan pada arah radial maupun aksial sebelum menetapkan sumber.</p>
-<h4>Keterkaitan</h4><p>Pemilihan indikator mengikuti prinsip evaluasi getaran dan diagnosis spektrum dalam ISO 13373-3:2015 serta ISO 13373-5:2020; mekanisme eksitasi dibahas di Buku 27.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi analisis getaran.</p>
+<h4>Keterkaitan</h4><p>Pemilihan indikator mengikuti prinsip evaluasi getaran dan diagnosis spektrum dalam ISO 13373-3:2015 serta ISO 13373-3:2015; mekanisme eksitasi dibahas di Buku 27.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
 <summary><h3>B. Membaca Tren Spektrum Berkala terhadap Baseline Mesin yang Sama: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -649,7 +649,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada gearbox, puncak gear mesh naik dari 0,50 menjadi 0,65 mm/s dalam 14 hari. r = 0,15/14 = 0,0107 mm/s per hari. Latihan: jika kenaikannya 0,08 mm/s selama 8 hari, berapa r? (kunci: 0,010 mm/s per hari).</p>
 <h4>Batas Cakupan</h4><p>Persamaan mengasumsikan titik ukur, sensor, pemrosesan, dan kondisi operasi sebanding. Dua titik tidak membuktikan tren linear; data anomali atau nol memerlukan penanganan tersendiri.</p>
 <h4>Keterkaitan</h4><p>Analisis statistik sederhana melengkapi diagnosis, tetapi keputusan kondisi tetap memerlukan konteks spektrum, tren, inspeksi, serta kriteria mesin yang berlaku.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; Piotrowski, Vibration Analysis; Wowk, Machinery Vibration.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis; Wowk, Machinery Vibration.</p>
 </details>
 <details>
 <summary><h3>D. Membaca Tren Spektrum Berkala terhadap Baseline Mesin yang Sama: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -673,7 +673,7 @@
 <h4>Contoh &amp; latihan</h4><p>Puncak terukur 108 Hz pada motor 1.800 RPM berada dekat BPFO 107,2 Hz, dengan selisih 0,8 Hz. Latihan: berapa persentase selisih terhadap BPFO? (kunci: sekitar 0,75%).</p>
 <h4>Batas Cakupan</h4><p>Kedekatan frekuensi saja tidak memastikan kerusakan bantalan. Periksa harmonik, sideband, modulasi, envelope bila tersedia, serta pengaruh slip dan resolusi spektrum.</p>
 <h4>Keterkaitan</h4><p>Gear mesh lazim terkait frekuensi jumlah gigi dikalikan frekuensi putar; perubahan komponen dan sideband dibaca bersama tren, bukan dari tabel saja.</p>
-<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-5:2020; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>F. Membaca Tren Spektrum Berkala terhadap Baseline Mesin yang Sama: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -701,7 +701,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pompa menunjukkan puncak radial 24,6 Hz pada putaran 1.470 r/min. Selisih kecil dari 1× mendukung dugaan komponen sinkron, tetapi tidak membuktikan unbalance; runout, kelonggaran, atau respons struktur tetap mungkin. Latihan: berapa orde puncak 73,5 Hz? (kunci: 3,00×).</p>
 <h4>Batas Cakupan</h4><p>Resolusi, aliasing, pemasangan sensor, dan variasi putaran dapat menggeser atau menyamarkan puncak. Jangan menetapkan tindakan korektif hanya dari kecocokan frekuensi.</p>
 <h4>Keterkaitan</h4><p>Gunakan alur ini sebagai penyaring awal sebelum pembacaan pola pada Subbab B; mekanisme eksitasi dan kurva resonansi bukan cakupan bab ini.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015 dan ISO 13373-5:2020 memberi kerangka pengukuran serta interpretasi, bukan pengganti verifikasi kondisi mesin.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015 dan ISO 13373-3:2015 memberi kerangka pengukuran serta interpretasi, bukan pengganti verifikasi kondisi mesin.</p>
 </details>
 <details>
 <summary><h3>B. Batasan Diagnosis Getaran Lapangan tanpa Data Fasa dan Riwayat Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -713,7 +713,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada SKF 6205 di 1.800 r/min (30 Hz), nilai acuan yang diberikan ialah BPFO 107,2 Hz, BPFI 162,8 Hz, BSF 69,7 Hz, dan FTF 11,9 Hz. Puncak 107 Hz dekat BPFO, tetapi belum membuktikan cacat cincin luar tanpa konfirmasi pola dan kondisi ukur. Latihan: puncak 162,8 Hz paling dekat dengan frekuensi apa? (kunci: BPFI).</p>
 <h4>Batas Cakupan</h4><p>Nilai frekuensi berubah akibat slip, beban, dan toleransi geometri. Jangan menafsirkan grafik umum sebagai ambang universal atau sebagai bukti tunggal kerusakan.</p>
 <h4>Keterkaitan</h4><p>Pola-pola tersebut melengkapi prosedur hitung Subbab A; trennya memerlukan pengukuran berulang dengan titik dan kondisi yang sebanding.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015, ISO 13373-5:2020, SKF Handbook, dan panduan diagnosis Mobius Institute.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015, ISO 13373-3:2015, SKF Handbook, dan panduan diagnosis Mobius Institute.</p>
 </details>
 <details>
 <summary><h3>C. Batasan Diagnosis Getaran Lapangan tanpa Data Fasa dan Riwayat Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -789,7 +789,7 @@
 <h4>Contoh &amp; latihan</h4><p>Motor pompa 30 Hz menunjukkan 1× sebesar 4,0 mm/s dan puncak 2× serta 3×, sementara derau lebar meningkat. Pola ini belum membuktikan unbalance; periksa kekencangan baut dan kondisi kaki sebelum koreksi massa. Latihan: berapa frekuensi 3× pada 1.500 RPM? (kunci: 75 Hz).</p>
 <h4>Batas Cakupan</h4><p>Spektrum tidak selalu memisahkan kelonggaran dan unbalance secara tegas. Penilaian perlu dikaitkan dengan inspeksi, pengukuran berulang, dan keadaan operasi yang sama.</p>
 <h4>Keterkaitan</h4><p>Bagian ini menetapkan konsekuensi salah diagnosis; bagian berikutnya menilai penggunaan data katalog sebagai pembanding frekuensi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi analisis getaran.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
 <summary><h3>B. Kesalahan Menukar Gejala Kelonggaran dengan Ketidakseimbangan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -801,7 +801,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6205 pada 1.800 RPM atau 30 Hz, data acuan yang diberikan adalah BPFO 107,2 Hz, BPFI 162,8 Hz, BSF 69,7 Hz, dan FTF 11,9 Hz. Puncak 107,2 Hz saja belum cukup untuk menyatakan kerusakan; periksa harmonik dan pengulangan pada tren. Latihan: hitung r BPFO. (kunci: 107,2/30 ≈ 3,57).</p>
 <h4>Batas Cakupan</h4><p>Nilai aktual dapat bergeser akibat variasi geometri, beban, slip, dan ketelitian pengukuran. Jangan menyimpulkan diagnosis hanya dari kecocokan satu garis spektrum dengan angka katalog.</p>
 <h4>Keterkaitan</h4><p>Data pabrikan menyediakan rujukan frekuensi; bagian C membandingkan pembacaan tersebut dengan hitungan tangan yang independen.</p>
-<p><strong>Sumber:</strong> SKF, katalog dan panduan bantalan gelinding; ISO 13373-3:2015; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> SKF, katalog dan panduan bantalan gelinding; ISO 13373-3:2015; ISO 13373-3:2015.</p>
 </details>
 <details>
 <summary><h3>C. Kesalahan Menukar Gejala Kelonggaran dengan Ketidakseimbangan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -837,7 +837,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dua komponen RMS terpisah, 1× sebesar 2,4 mm/s dan 3× sebesar 1,8 mm/s, memberi gabungan √(2,4² + 1,8²) = 3,0 mm/s bila keduanya tak berkorelasi. Nilai gabungan tidak menentukan penyebab; periksa sambungan sebelum menyeimbangkan. Latihan: berapa gabungan komponen 3 dan 4 mm/s? (kunci: 5 mm/s).</p>
 <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan bobot koreksi, toleransi desain, atau ambang universal. Kriteria penerimaan harus sesuai mesin, pemasangan, dan ketentuan yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Keputusan akhir merangkum pembacaan pola dan pemeriksaan silang tanpa memasuki analisis kegagalan atau desain ulang komponen.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; SKF Handbook; Rao, Mechanical Vibrations.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; SKF Handbook; Rao, Mechanical Vibrations.</p>
 </details>
 </details>
 <details>
@@ -853,7 +853,7 @@
 <h4>Contoh &amp; latihan</h4><p>Poros 1.500 RPM memiliki f_r = 1.500/60 = 25 Hz; puncak 50 Hz adalah 2× dan layak memicu pemeriksaan misalignment, bukan vonis otomatis. Latihan: puncak 75 Hz berada pada orde berapa? (kunci: 3×).</p>
 <h4>Batas Cakupan</h4><p>Kecepatan berubah, sensor longgar, pantulan struktur, dan resolusi FFT rendah dapat mengaburkan pola. Ambang penerimaan tidak boleh ditetapkan dari contoh ini.</p>
 <h4>Keterkaitan</h4><p>Bagian ini menerjemahkan konsep eksitasi Buku 27 menjadi pemeriksaan silang lapangan, selaras dengan pendekatan pengukuran ISO 13373-3:2015.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 20816-3:2022; Piotrowski, Vibration Analysis for Electronic Equipment.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 20816-3:2022; Steinberg, Vibration Analysis for Electronic Equipment.</p>
 </details>
 <details>
 <summary><h3>B. Hubungan Mekanisme Eksitasi Buku 27 dengan Pola Baca Diagnosis Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -862,10 +862,10 @@
 <h4>Poin bahasan</h4><ul><li>Gunakan kecocokan beberapa petunjuk: frekuensi karakteristik, arah respons, kondisi operasi, dan konsistensi antarpengukuran.</li><li>Untuk bantalan gelinding, puncak dekat BPFO, BPFI, BSF, atau FTF merupakan petunjuk awal; sideband dan harmonik dapat memperkuat dugaan.</li><li>Gear mesh fault ditelaah melalui frekuensi mesh dan sideband terkait putaran poros, dengan perhatian pada perubahan tren.</li><li>Keputusan lapangan yang aman ialah mencatat dugaan dan meminta verifikasi yang sesuai, bukan menyatakan komponen pasti gagal.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan diagnosis awal adalah pemeringkatan hipotesis berdasarkan bukti terukur yang tersedia, dengan ketidakpastian dicatat secara eksplisit.</p>
 <h4>Rumus &amp; prosedur</h4><p>Frekuensi mesh f_m = z f_r, dengan z jumlah gigi dan f_r frekuensi putar poros terkait. Rumus menentukan lokasi nominal, bukan tingkat kerusakan.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Gearbox dengan pinion z = 28 gigi berputar pada 1.500 RPM (f_r = 25,0 Hz) menghasilkan frekuensi jalinan gigi f_m = z × f_r = 28 × 25,0 = 700 Hz. Jika pita samping muncul di 675 Hz dan 725 Hz (jarak 1× f_r), indikasi mengarah pada eksentrisitas pinion. Latihan: hitung f_m untuk roda gigi z = 36 gigi pada 1.200 RPM (kunci: f_r = 20,0 Hz; f_m = 720 Hz).</p>
 <h4>Batas Cakupan</h4><p>Keputusan desain akhir berada di luar cakupan bab dan memerlukan data beban, geometri, material, serta analisis rekayasa yang tidak disediakan spektrum saja.</p>
 <h4>Keterkaitan</h4><p>Rao membahas respons sistem terhadap eksitasi; bab ini memakai hubungan tersebut untuk menilai petunjuk diagnostik tanpa menghitung ulang desain mesin.</p>
-<p><strong>Sumber:</strong> Rao, Mechanical Vibrations; ISO 13373-5:2020; Mobius Institute, materi analisis getaran.</p>
+<p><strong>Sumber:</strong> Rao, Mechanical Vibrations; ISO 13373-3:2015; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
 <summary><h3>C. Hubungan Mekanisme Eksitasi Buku 27 dengan Pola Baca Diagnosis Buku Ini: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -889,7 +889,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada SKF 6205 dan 1.800 RPM, f_r = 30 Hz; nilai acuan yang diberikan ialah BPFO 107,2 Hz, BPFI 162,8 Hz, BSF 69,7 Hz, dan FTF 11,9 Hz. Latihan: berapa FTF acuan tersebut? (kunci: 11,9 Hz).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan mengasumsikan geometri diketahui dan putaran stabil; tanpa data internal bantalan, gunakan angka pabrikan atau katalog tepercaya.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini mengubah mekanisme kontak dalam Buku 27 menjadi lokasi frekuensi untuk pemeriksaan spektrum, bukan model umur bantalan.</p>
-<p><strong>Sumber:</strong> SKF, Rolling Bearings Catalogue/Handbook; ISO 13373-5:2020; Mobius Institute, materi bearing vibration.</p>
+<p><strong>Sumber:</strong> SKF, Rolling Bearings Catalogue/Handbook; ISO 13373-3:2015; Mobius Institute, materi bearing vibration.</p>
 </details>
 <details>
 <summary><h3>E. Hubungan Mekanisme Eksitasi Buku 27 dengan Pola Baca Diagnosis Buku Ini: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -901,7 +901,7 @@
 <h4>Contoh &amp; latihan</h4><p>SKF 6312 pada 1.800 RPM memiliki f_r = 30 Hz; acuan BPFO 91,9 Hz memberi orde 91,9/30 = 3,06×. Latihan: hitung orde BPFI 148,1 Hz pada putaran sama. (kunci: 4,94×, dibulatkan).</p>
 <h4>Batas Cakupan</h4><p>Selisih relatif bukan kriteria universal lulus-gagal. Resolusi spektrum, variasi putaran, slip, dan ketidakpastian sensor wajib dipertimbangkan.</p>
 <h4>Keterkaitan</h4><p>Urutan ini menerapkan mekanisme eksitasi pada pembacaan praktis, tanpa mengulang pembahasan kurva resonansi yang ditempatkan di Buku 27.</p>
-<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-3:2015; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-3:2015; ISO 13373-3:2015.</p>
 </details>
 <details>
 <summary><h3>F. Hubungan Mekanisme Eksitasi Buku 27 dengan Pola Baca Diagnosis Buku Ini: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -910,10 +910,10 @@
 <h4>Poin bahasan</h4><ul><li>Tabel bantalan memberi frekuensi nominal menurut tipe dan kecepatan; periksa nomor bantalan serta basis RPM sebelum membandingkan.</li><li>Grafik tren menunjukkan perubahan amplitudo terhadap waktu, tetapi lonjakan dapat berasal dari perubahan beban, sensor, atau prosedur ukur.</li><li>Spektrum memperlihatkan sebaran amplitudo terhadap frekuensi; perhatikan skala linear atau logaritmik dan satuan sumbu.</li><li>Standar evaluasi getaran memiliki ruang lingkup dan kategori mesin tertentu; pilih bagian yang cocok dengan mesin dan kondisi pengukuran.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Grafik tren adalah deret nilai ukur berurutan pada titik dan kondisi yang sebanding, digunakan untuk mengamati perubahan, bukan menetapkan sebab tunggal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kemiringan tren sederhana m = (A₂−A₁)/(t₂−t₁), dengan amplitudo A dan selang waktu t. Satuan m mengikuti satuan amplitudo per satuan waktu.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Data tren pompa mencatat kenaikan kecepatan getaran dari A₁ = 1,4 mm/s RMS menjadi A₂ = 2,6 mm/s RMS dalam Δt = 30 hari, sehingga kemiringan tren m = (2,6 - 1,4) / 30 = 0,04 mm/s per hari. Bila laju bertahan, ambang Zona C (4,5 mm/s) tercapai sekitar 47,5 hari lagi. Latihan: hitung m jika A naik dari 2,0 mm/s ke 3,5 mm/s dalam 25 hari (kunci: 0,06 mm/s per hari).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyamakan batas zona standar dengan diagnosis kerusakan; pemasangan, fondasi, lokasi sensor, dan ketentuan edisi standar memengaruhi interpretasi.</p>
 <h4>Keterkaitan</h4><p>Pembacaan rujukan melengkapi pengenalan pola dari Buku 27 dengan disiplin membandingkan data, tetapi tidak menggantikan inspeksi lapangan.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; SKF Handbook; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; SKF Handbook; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 </details>
 <details>
@@ -938,10 +938,10 @@
 <h4>Poin bahasan</h4><ul><li>Catat RPM, beban, titik sensor, arah ukur, satuan, dan jenis deteksi sebelum membandingkan spektrum.</li><li>Hitung frekuensi putar, lalu tandai orde 1×, 2×, serta harmonik yang tampak.</li><li>Untuk bantalan, cocokkan puncak dan sideband dengan frekuensi karakteristik berdasarkan geometri bantalan; variasi slip dapat menggeser puncak.</li><li>Nilai tren dan sinyal waktu sebelum mengusulkan inspeksi atau penghentian.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Frekuensi karakteristik bantalan adalah frekuensi kinematik perkiraan cacat elemen atau lintasan, bukan frekuensi yang wajib muncul tepat tanpa variasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk SKF 6205 pada 1.800 RPM: fᵣ = 30 Hz; BPFO = 107,2 Hz, BPFI = 162,8 Hz, BSF = 69,7 Hz, FTF = 11,9 Hz. Untuk SKF 6312 pada putaran sama: 91,9; 148,1; 60,6; 11,5 Hz, masing-masing.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Bantalan SKF 6308 (N = 8, B_d = 15,081 mm, P_d = 65,0 mm, β = 0°) berputar pada 1.480 RPM (f_r = 24,67 Hz) menghasilkan BPFO = (8/2)×24,67×(1 - 15,081/65,0) = 75,8 Hz dan BPFI = 121,6 Hz. Spektrum dengan puncak kuat di 75,8 Hz dan harmoniknya (151,6 Hz) mengonfirmasi cacat lintasan luar. Latihan: hitung BPFO + BPFI untuk SKF 6308 pada 1.480 RPM (kunci: 8 × 24,67 = 197,4 Hz).</p>
 <h4>Batas Cakupan</h4><p>Nilai katalog frekuensi dapat berbeda akibat toleransi geometri, beban, slip, dan akuisisi. Analisis envelope memerlukan konfigurasi sensor serta filter yang sesuai; hindari menyamakan hasilnya dengan spektrum kecepatan biasa.</p>
 <h4>Keterkaitan</h4><p>Setelah hitungan, konfirmasikan pada tren, bunyi, temperatur, pelumasan, dan pemeriksaan fisik. Prioritasnya ialah menguji dugaan, bukan menetapkan komponen pengganti secara otomatis.</p>
-<p><strong>Sumber:</strong> SKF, rolling bearings frequency data dan handbook; ISO 13373-5:2020; Piotrowski, Shaft Alignment Handbook.</p>
+<p><strong>Sumber:</strong> SKF, rolling bearings frequency data dan handbook; ISO 13373-3:2015; Piotrowski, Shaft Alignment Handbook.</p>
 </details>
 <details>
 <summary><h3>C. Studi Penutup: Tiga Mesin, Tiga Pola Spektrum, Tiga Keputusan Perbaikan: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -977,7 +977,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pasangan roda dengan Z = 24 pada poros 1.500 RPM memiliki fᵣ = 25 Hz dan fₘ = 24 × 25 = 600 Hz. Sideband berjarak 25 Hz dapat mengindikasikan modulasi terkait poros. Latihan: berapa fₘ untuk Z = 30 pada 25 Hz? (kunci: 750 Hz).</p>
 <h4>Batas Cakupan</h4><p>Satu spektrum tidak membuktikan retak gigi, kerusakan bantalan, atau kelonggaran. Pemeriksaan langsung dan data proses diperlukan; hentikan mesin hanya menurut prosedur keselamatan dan penilaian personel berwenang.</p>
 <h4>Keterkaitan</h4><p>Arahkan keputusan pada inspeksi terfokus, koreksi kondisi terkonfirmasi, lalu pengukuran ulang. Bab ini tidak menyusun program pemeliharaan atau analisis FMEA.</p>
-<p><strong>Sumber:</strong> ISO 13373-5:2020; SKF Handbook; Rao, Mechanical Vibrations; Mobius Institute, materi diagnosis mesin.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; SKF Handbook; Rao, Mechanical Vibrations; Mobius Institute, materi diagnosis mesin.</p>
 </details>
 <details>
 <summary><h3>F. Studi Penutup: Tiga Mesin, Tiga Pola Spektrum, Tiga Keputusan Perbaikan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -989,7 +989,7 @@
 <h4>Contoh &amp; latihan</h4><p>SKF 6205 pada 1.800 RPM memiliki FTF 11,9 Hz. Pada 900 RPM, estimasi proporsionalnya 11,9 × 900/1.800 = 5,95 Hz. Latihan: berapa perkiraan BPFO jika nilai acuan 107,2 Hz pada 900 RPM? (kunci: 53,6 Hz).</p>
 <h4>Batas Cakupan</h4><p>Jangan menerapkan angka SKF 6205 pada bantalan lain hanya karena dimensinya tampak serupa. Variasi internal, pemasangan, slip, dan sumber katalog memengaruhi hasil; konfirmasikan kode aktual pada komponen.</p>
 <h4>Keterkaitan</h4><p>Catat nomor katalog serta revisi dokumen dalam laporan pemeriksaan agar pembandingan dapat diulang. Pengadaan dan keputusan penggantian mengikuti otorisasi fasilitas, bukan pembacaan spektrum semata.</p>
-<p><strong>Sumber:</strong> SKF rolling bearings catalogue dan handbook; ISO 13373-5:2020; dokumentasi pabrikan mesin terkait.</p>
+<p><strong>Sumber:</strong> SKF rolling bearings catalogue dan handbook; ISO 13373-3:2015; dokumentasi pabrikan mesin terkait.</p>
 </details>
 <details>
 <summary><h3>G. Studi Penutup: Tiga Mesin, Tiga Pola Spektrum, Tiga Keputusan Perbaikan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1001,7 +1001,7 @@
 <h4>Contoh &amp; latihan</h4><p>Poros pada 1.500 RPM memberi f₁ hitung = 25 Hz. Jika puncak terbaca 25,4 Hz, e = |25,4 − 25|/25 × 100% = 1,6%. Latihan: hitung galat untuk puncak 24,5 Hz terhadap 25 Hz. (kunci: 2%).</p>
 <h4>Batas Cakupan</h4><p>Selisih kecil tidak membuktikan unbalance, dan selisih besar dapat berasal dari RPM yang berubah atau resolusi terbatas. Pastikan unit, sensor, sampling, dan kondisi beban sebelum menyimpulkan.</p>
 <h4>Keterkaitan</h4><p>Dokumentasikan data yang mendukung maupun yang bertentangan dengan dugaan. Jika bukti belum cukup, nyatakan diagnosis sebagai sementara dan tentukan pemeriksaan berikutnya bersama personel kompeten.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Rao, Mechanical Vibrations; Wowk, Machinery Vibration: Measurement and Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Rao, Mechanical Vibrations; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 </details>
 <details>
@@ -1017,7 +1017,7 @@
 <h4>Contoh &amp; latihan</h4><p>SKF 6205 pada 1.800 RPM memiliki fr = 30 Hz dan BPFO acuan 107,2 Hz. Bila puncak muncul pada 109,0 Hz, selisih relatifnya 1,68%; nilai ini layak ditinjau bersama resolusi spektrum dan kondisi operasi, bukan dinyatakan aman otomatis. Latihan: berapa BPFO untuk acuan yang sama jika putaran turun ke 1.500 RPM? (kunci: 89,3 Hz, dengan asumsi geometri dan rasio tetap).</p>
 <h4>Batas Cakupan</h4><p>Toleransi pencocokan harus ditentukan menurut mutu data, perubahan putaran, dan metode pengukuran; jangan memakai δ sebagai kriteria penerimaan mesin.</p>
 <h4>Keterkaitan</h4><p>Gunakan nilai ini untuk menandai kandidat frekuensi pada spektrum, kemudian periksa harmonik, pita sisi, tren, serta kondisi operasi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; SKF Bearing Maintenance Handbook.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; SKF Bearing Maintenance Handbook.</p>
 </details>
 <details>
 <summary><h3>B. Latihan Menghitung Frekuensi Cacat Bantalan dari Data Geometri dan Putaran: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1029,7 +1029,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada SKF 6312 yang berputar 1.800 RPM, acuan BPFI ialah 148,1 Hz. Puncak dekat nilai tersebut beserta pita sisi berjarak 30 Hz dapat mendukung dugaan cacat cincin dalam, terutama bila konsisten pada pengukuran berulang. Latihan: komponen apa yang diindikasikan oleh FTF 11,5 Hz pada bantalan ini? (kunci: sangkar).</p>
 <h4>Batas Cakupan</h4><p>Frekuensi karakteristik tidak menentukan tingkat keparahan secara langsung. Resonansi struktur, pelumasan, beban, dan jalur transmisi dapat mengubah amplitudo yang terukur.</p>
 <h4>Keterkaitan</h4><p>Pisahkan dugaan lokasi cacat dari penilaian kondisi; konfirmasi melalui tren, pengukuran yang dapat diulang, dan inspeksi yang sesuai prosedur kerja.</p>
-<p><strong>Sumber:</strong> ISO 13373-5:2020; SKF Rolling Bearings Catalogue; Mobius Institute, materi analisis bantalan.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; SKF Rolling Bearings Catalogue; Mobius Institute, materi analisis bantalan.</p>
 </details>
 <details>
 <summary><h3>C. Latihan Menghitung Frekuensi Cacat Bantalan dari Data Geometri dan Putaran: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -1065,7 +1065,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6312 pada 1.800 RPM, FTF acuan adalah 11,5 Hz. Jika operator memasukkan 1.800 sebagai Hz, hasil akan meleset dengan faktor 60; koreksinya memakai 30 Hz sebagai fr. Latihan: berapa putaran per detik pada 1.200 RPM? (kunci: 20 Hz).</p>
 <h4>Batas Cakupan</h4><p>Puncak yang berimpit dengan frekuensi hitung belum cukup untuk menyatakan bantalan rusak. Periksa kualitas sensor, pemasangan, spektrum, tren, dan keadaan mesin.</p>
 <h4>Keterkaitan</h4><p>Catat titik ukur, arah sensor, beban, serta putaran aktual; batas diagnosis lapangan tetap memerlukan bukti yang konsisten dan kompetensi teknisi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Piotrowski, Shaft Alignment Handbook.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Piotrowski, Shaft Alignment Handbook.</p>
 </details>
 </details>
 <details>
@@ -1105,7 +1105,7 @@
 <h4>Contoh &amp; latihan</h4><p>Puncak 100 Hz turun dari 3,0 menjadi 1,8 mm/s setelah kondisi beban berubah. ΔA = (1,8 − 3,0)/3,0 × 100% = −40%. Penurunan ini mendukung sensitivitas terhadap kondisi operasi, tetapi tidak membuktikan penyebab elektromagnetik karena beban juga dapat mengubah respons mekanis. Latihan: jika amplitudo naik dari 2,0 menjadi 2,5 mm/s, berapa ΔA? (kunci: 25%).</p>
 <h4>Batas Cakupan</h4><p>Nilai amplitudo tidak mengidentifikasi komponen rusak secara mandiri. Penerimaan getaran mengikuti konteks mesin dan standar yang berlaku, bukan ambang umum yang diterapkan ke semua motor.</p>
 <h4>Keterkaitan</h4><p>Keputusan tetap berada dalam diagnosis kondisi; program predictive maintenance, FMEA, dan rancangan ulang berada di luar cakupan buku ini.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022 untuk evaluasi getaran mesin tertentu; ISO 13373-5:2020 untuk diagnosis getaran mesin.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022 untuk evaluasi getaran mesin tertentu; ISO 13373-3:2015 untuk diagnosis getaran mesin.</p>
 </details>
 <details>
 <summary><h3>D. Getaran Elektrikal Motor dan Cara Membedakannya dengan Getaran Mekanis Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -1141,7 +1141,7 @@
 <h4>Contoh &amp; latihan</h4><p>Motor berjalan 1.800 RPM pada suplai 50 Hz. Langkah 1: f_rot = 1.800/60 = 30 Hz. Langkah 2: f_2L = 100 Hz. Langkah 3: puncak 99 Hz memiliki e = |99 − 100|/100 × 100% = 1%. Langkah 4: catat sebagai kandidat elektrikal, lalu periksa apakah amplitudo dan pola berubah konsisten pada pengukuran ulang. Latihan: puncak 30 Hz cocok dengan acuan apa? (kunci: 1×RPM).</p>
 <h4>Batas Cakupan</h4><p>Pekerjaan pada rangkaian listrik hanya dilakukan personel kompeten dengan prosedur keselamatan setempat. Hasil hitung tidak menggantikan pemeriksaan kondisi mekanis maupun elektrikal.</p>
 <h4>Keterkaitan</h4><p>Urutan ini menutup alur bab dengan pemisahan kandidat frekuensi sebelum diagnosis getaran mekanis lain diperdalam.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015 dan ISO 13373-5:2020 untuk diagnosis berbasis pengukuran; SKF Handbook sebagai rujukan umum kondisi mesin.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015 dan ISO 13373-3:2015 untuk diagnosis berbasis pengukuran; SKF Handbook sebagai rujukan umum kondisi mesin.</p>
 </details>
 </details>
 <details>
@@ -1157,7 +1157,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada poros 1.800 RPM, f_r = 1.800/60 = 30 Hz. Puncak 60 Hz berarti orde 2,0. Tulis pula arah ukur, misalnya aksial, dan nilai 2,8 mm/s RMS. Latihan: puncak 90 Hz pada poros 30 Hz berorde berapa? (kunci: 3,0).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyamakan amplitudo RMS, puncak, dan puncak-ke-puncak. Nilainya berbeda dan tidak dapat dibandingkan tanpa konversi serta asumsi bentuk gelombang yang sesuai.</p>
 <h4>Keterkaitan</h4><p>Notasi konsisten membantu pembaca menghubungkan spektrum, tren, keyakinan diagnosis, dan permintaan pemeriksaan tanpa menganggap satu puncak sebagai bukti tunggal.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; ISO 20816-3:2022.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; ISO 20816-3:2022.</p>
 </details>
 <details>
 <summary><h3>B. Pelaporan Diagnosis: Temuan, Keyakinan, dan Rekomendasi Pemeriksaan Lanjutan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1181,7 +1181,7 @@
 <h4>Contoh &amp; latihan</h4><p>Mesin berputar 1.500 RPM memiliki f_r = 25 Hz. Puncak 50 Hz memberi O = 50/25 = 2, sedangkan puncak 75 Hz memberi O = 3. Jika teramati banyak harmonik dan noise floor meningkat, catat dugaan kelonggaran sebagai hipotesis, lalu periksa kekencangan fondasi dan sambungan. Latihan: puncak 100 Hz pada 25 Hz berorde berapa? (kunci: 4).</p>
 <h4>Batas Cakupan</h4><p>Resolusi spektrum, kebocoran spektral, perubahan RPM, dan kesalahan pemasangan sensor dapat menggeser atau menyamarkan puncak. Jangan menghitung orde dari kecepatan nominal bila putaran aktual tersedia.</p>
 <h4>Keterkaitan</h4><p>Urutan ini menjadikan dasar numerik laporan dapat diaudit dan memandu pemeriksaan lanjutan yang membedakan kemungkinan penyebab.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 <details>
 <summary><h3>D. Pelaporan Diagnosis: Temuan, Keyakinan, dan Rekomendasi Pemeriksaan Lanjutan: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -1193,7 +1193,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6312 pada 1.800 RPM, acuan yang diberikan ialah BPFO 91,9 Hz, BPFI 148,1 Hz, BSF 60,6 Hz, dan FTF 11,5 Hz. Puncak terukur 92 Hz dekat dengan BPFO; kecocokan ini menjadi petunjuk, bukan konfirmasi tunggal. Latihan: berapa selisih 92 Hz dari acuan BPFO? (kunci: 0,1 Hz).</p>
 <h4>Batas Cakupan</h4><p>Grafik kecepatan getaran keseluruhan menurut ISO 20816-3 tidak menetapkan batas universal bagi setiap bantalan atau setiap puncak spektrum. Kelas mesin dan kondisi pemasangan berpengaruh.</p>
 <h4>Keterkaitan</h4><p>Pembacaan grafik yang benar mencegah rekomendasi berlebihan akibat skala terpotong, pembanding yang tidak setara, atau kesalahan identifikasi komponen.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; SKF Handbook.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; SKF Handbook.</p>
 </details>
 <details>
 <summary><h3>E. Pelaporan Diagnosis: Temuan, Keyakinan, dan Rekomendasi Pemeriksaan Lanjutan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1205,7 +1205,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika batas tindakan lokal yang tervalidasi adalah 4,5 mm/s RMS dan hasil 3,6 mm/s, M = (4,5 − 3,6)/4,5 = 0,20 atau 20%. Latihan: bila hasil 4,0 mm/s dengan ambang sama, berapa marginnya? (kunci: 11,1%).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyebut mesin aman hanya karena angka keseluruhan berada di bawah batas. Getaran lokal, impuls bantalan, resonansi, atau perubahan cepat dapat luput dari indikator tersebut.</p>
 <h4>Keterkaitan</h4><p>Laporan sebaiknya menyatakan ambang yang dipakai, sumbernya, konsekuensi ketidakpastian, dan alasan rekomendasi pemeriksaan segera atau terjadwal.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; Wowk, Machinery Vibration.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; Wowk, Machinery Vibration.</p>
 </details>
 <details>
 <summary><h3>F. Pelaporan Diagnosis: Temuan, Keyakinan, dan Rekomendasi Pemeriksaan Lanjutan: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1217,7 +1217,7 @@
 <h4>Contoh &amp; latihan</h4><p>Nilai acuan 2,0 mm/s dibandingkan dengan angka laporan 2,3 mm/s menghasilkan e = 100(0,3/2,0) = 15%. Selisih tersebut dapat berasal dari titik ukur atau pengaturan instrumen yang berbeda. Latihan: jika laporan 1,8 mm/s terhadap acuan 2,0 mm/s, berapa galat relatif? (kunci: 10%).</p>
 <h4>Batas Cakupan</h4><p>Galat angka kecil tidak menjamin interpretasi benar; identitas sensor, kalibrasi, satuan RMS atau puncak, dan kondisi beban tetap perlu diperiksa.</p>
 <h4>Keterkaitan</h4><p>Nyatakan temuan terukur, interpretasi, keyakinan, dan tindakan dalam bagian terpisah agar pembaca dapat menilai risiko salah simpul.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Rao, Mechanical Vibrations.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Rao, Mechanical Vibrations.</p>
 </details>
 <details>
 <summary><h3>G. Pelaporan Diagnosis: Temuan, Keyakinan, dan Rekomendasi Pemeriksaan Lanjutan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -1229,7 +1229,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6205 pada 1.800 RPM, BPFO acuan 107,2 Hz. Bila puncak terukur 108 Hz, δ = 100(108 − 107,2)/107,2 ≈ 0,75%. Latihan: apakah puncak 106 Hz lebih tinggi atau lebih rendah dari acuan? (kunci: lebih rendah).</p>
 <h4>Batas Cakupan</h4><p>Frekuensi katalog dapat berubah akibat geometri aktual, slip, beban, dan kondisi putar. Kecocokan frekuensi saja tidak memastikan lokasi cacat atau kelayakan komponen.</p>
 <h4>Keterkaitan</h4><p>Rekomendasi laporan dapat meminta verifikasi kode bantalan, pelumasan, kondisi dudukan, atau pemeriksaan roda gigi, sesuai pola yang ditemukan.</p>
-<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-3:2015; Piotrowski, Vibration Analysis.</p>
+<p><strong>Sumber:</strong> SKF Handbook; ISO 13373-3:2015; Wowk, Machinery Vibration: Measurement and Analysis.</p>
 </details>
 </details>
 <details>
@@ -1245,7 +1245,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada pompa 1.800 RPM, puncak 30 Hz adalah order 1; puncak 60 Hz adalah order 2. Jika amplitudo radial 1x naik dari 2,1 menjadi 3,0 mm/s, catat kenaikan 0,9 mm/s dan periksa konsistensi antar titik sebelum menyimpulkan unbalance. Latihan: puncak 90 Hz pada 1.800 RPM memiliki order berapa? (kunci: 3).</p>
 <h4>Batas Cakupan</h4><p>ISO 13373-3 memberi panduan interpretasi, tetapi grafik spektrum tunggal tidak mengidentifikasi sebab secara unik; resolusi, kebocoran spektral, dan perubahan beban dapat mengubah tampilan.</p>
 <h4>Keterkaitan</h4><p>Hasil tahap ini menentukan apakah data layak dipakai untuk penilaian batas, diagnosis pola, atau pengukuran ulang.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Mobius Institute, materi analisis getaran.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
 <summary><h3>B. Urutan Pemeriksaan dari Sensor sampai Keputusan Bongkar Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1269,7 +1269,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk SKF 6205 pada 1.800 RPM, nilai acuan pengantar BPFO 107,2 Hz dan BPFI 162,8 Hz. Puncak 106 Hz berbeda 1,12% dari BPFO, tetapi kecocokan itu belum membuktikan cacat cincin luar. Latihan: hitung selisih relatif untuk 106 Hz terhadap 107,2 Hz. (kunci: sekitar 1,12%).</p>
 <h4>Batas Cakupan</h4><p>Nilai frekuensi karakteristik bergantung pada geometri aktual, slip, beban, dan ketepatan putaran; pedoman ini bukan analisis kegagalan atau FMEA.</p>
 <h4>Keterkaitan</h4><p>Pencegahan salah simpul menyediakan dasar yang lebih andal untuk memutuskan apakah inspeksi internal layak dilakukan.</p>
-<p><strong>Sumber:</strong> ISO 13373-5:2020; SKF Handbook; Piotrowski, Shaft Alignment Handbook.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; SKF Handbook; Piotrowski, Shaft Alignment Handbook.</p>
 </details>
 <details>
 <summary><h3>D. Urutan Pemeriksaan dari Sensor sampai Keputusan Bongkar Mesin: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -1321,7 +1321,7 @@
 <h4>Contoh &amp; latihan</h4><p>Mesin 1.800 RPM memiliki fr = 30 Hz; puncak 60,4 Hz memberi orde 60,4/30 = 2,01, konsisten dengan komponen sekitar 2× putaran, tetapi belum membuktikan misalignment. Latihan: orde puncak 90 Hz? (kunci: 3×).</p>
 <h4>Batas Cakupan</h4><p>Kedekatan frekuensi terhadap orde tidak cukup untuk menetapkan penyebab. Periksa kemungkinan sumber lain, perubahan kecepatan, aliasing, dan kualitas pemasangan sensor.</p>
 <h4>Keterkaitan</h4><p>Hitungan tangan menguji interpretasi awal sebelum klasifikasi kondisi dipakai untuk memilih pemantauan atau eskalasi.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-5:2020; Rao, Mechanical Vibrations; Mobius Institute, materi analisis spektrum.</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015; ISO 13373-3:2015; Rao, Mechanical Vibrations; Mobius Institute, materi analisis spektrum.</p>
 </details>
 <details>
 <summary><h3>C. Etika Diagnosis: Kapan Harus Menghentikan Mesin dan Kapan Cukup Memantau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
@@ -1345,7 +1345,7 @@
 <h4>Contoh &amp; latihan</h4><p>Nilai radial naik dari 2,8 menjadi 3,4 mm/s selama 7 hari: laju rata-rata = 0,6/7 = 0,086 mm/s per hari. Kecenderungan ini menuntut penilaian risiko, bukan ambang universal. Latihan: kenaikan 0,5 mm/s dalam 5 hari memberi laju berapa? (kunci: 0,10 mm/s per hari).</p>
 <h4>Batas Cakupan</h4><p>ISO 20816-3:2022 memberi panduan evaluasi getaran mesin tertentu, bukan izin mengabaikan gejala berbahaya atau pengganti batas alarm spesifik fasilitas.</p>
 <h4>Keterkaitan</h4><p>Rekomendasi yang transparan menggunakan notasi dan satuan konsisten sebagaimana dijelaskan pada Subbab E.</p>
-<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-5:2020; prosedur keselamatan operasi fasilitas terkait.</p>
+<p><strong>Sumber:</strong> ISO 20816-3:2022; ISO 13373-3:2015; prosedur keselamatan operasi fasilitas terkait.</p>
 </details>
 <details>
 <summary><h3>E. Etika Diagnosis: Kapan Harus Menghentikan Mesin dan Kapan Cukup Memantau: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -1369,6 +1369,6 @@
 <h4>Contoh &amp; latihan</h4><p>SKF 6312 pada 1.800 RPM memiliki fr = 30 Hz; nilai rujukan BPFO 91,9 Hz atau 3,06× fr. Latihan: nilai rujukan BPFI-nya berapa? (kunci: 148,1 Hz).</p>
 <h4>Batas Cakupan</h4><p>Rumus mengidealkan geometri dan kinematika; slip, beban, sudut kontak, serta resolusi pengukuran menggeser puncak. Data katalog model tertentu lebih tepat daripada asumsi geometri umum.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini melengkapi identifikasi katalog dan pemeriksaan silang, bukan menetapkan sendiri keputusan menghentikan mesin.</p>
-<p><strong>Sumber:</strong> SKF Bearing Maintenance Handbook; ISO 13373-3:2015; ISO 13373-5:2020.</p>
+<p><strong>Sumber:</strong> SKF Bearing Maintenance Handbook; ISO 13373-3:2015; ISO 13373-3:2015.</p>
 </details>
 </details>
