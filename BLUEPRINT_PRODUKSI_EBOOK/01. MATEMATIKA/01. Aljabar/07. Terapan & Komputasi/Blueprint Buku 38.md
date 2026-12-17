@@ -109,7 +109,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Lema Gauss menyatakan bahwa jika f, g in D[x] keduanya primitif, maka hasil kalinya f * g juga primitif. Secara umum berlaku cont(f * g) = cont(f) * cont(g) dan pp(f * g) = pp(f) * pp(g) hingga faktor unit.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk f(x) = 6x^3 - 12x^2 + 18x - 24 di Z[x], gcd(6, -12, 18, -24) = 6, sehingga cont(f) = 6 dan pp(f) = x^3 - 2x^2 + 3x - 4. Untuk g(x) = 4x + 6, cont(g) = 2 dan pp(g) = 2x + 3. Hasil kali pp(f)*pp(g) = 2x^4 - x^3 + 3x - 12 memiliki gcd(2, -1, 3, -12) = 1 (primitif). Latihan: hitung cont dan pp dari h(x) = 15x^2 - 25x + 10. Kunci: cont(h) = 5, pp(h) = 3x^2 - 5x + 2.</p>
+<p>Contoh: untuk f(x) = 6x^3 - 12x^2 + 18x - 24 di Z[x], gcd(6, -12, 18, -24) = 6, sehingga cont(f) = 6 dan pp(f) = x^3 - 2x^2 + 3x - 4. Untuk g(x) = 4x + 6, cont(g) = 2 dan pp(g) = 2x + 3. Hasil kali pp(f)*pp(g) = 2x^4 - x^3 + x - 12 memiliki gcd(2, -1, 1, -12) = 1 (primitif). Latihan: hitung cont dan pp dari h(x) = 15x^2 - 25x + 10. Kunci: cont(h) = 5, pp(h) = 3x^2 - 5x + 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Konten dan bagian primitif memerlukan kemampuan menghitung GCD di domain koefisien D; untuk medan F, konten selalu dianggap 1 atau sebarang skalar unit tak-nol.</p>
 <h4>Keterkaitan</h4>
@@ -191,7 +191,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rekurensi T(n) = 3*T(n/2) + c*n menghasilkan T(n) = O(n^(log_2 3)) ~ O(n^1.585). Dalam praktik CAS, Karatsuba beralih ke perkalian klasik di bawah ambang batas tertentu (misalnya derajat 16-32) untuk menghindari overhead rekursi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kalikan f(x) = 2x^3 + x^2 + 3x + 4 dan g(x) = x^3 + 2x^2 + x + 1 dengan k = 2. f_0 = 3x+4, f_1 = 2x+1; g_0 = x+1, g_1 = x+2. P_0 = (3x+4)(x+1) = 3x^2+7x+4; P_1 = (2x+1)(x+2) = 2x^2+5x+2; P_2 = (5x+5)(2x+3) = 10x^2+25x+15. Suku tengah P_2 - P_0 - P_1 = 5x^2+13x+9. Jadi f*g = 2x^6 + 5x^5 + 7x^4 + 16x^3 + 12x^2 + 7x + 4. Latihan: hitung suku tengah P_2 - P_0 - P_1 untuk f = x+2, g = 3x+1 dengan k=1. Kunci: f_0=2, f_1=1, g_0=1, g_1=3; P_0=2, P_1=3, P_2=3*4=12, tengah = 12-2-3 = 7, hasil 3x^2 + 7x + 2.</p>
+<p>Contoh: kalikan f(x) = 2x^3 + x^2 + 3x + 4 dan g(x) = x^3 + 2x^2 + x + 1 dengan k = 2. f_0 = 3x+4, f_1 = 2x+1; g_0 = x+1, g_1 = x+2. P_0 = (3x+4)(x+1) = 3x^2+7x+4; P_1 = (2x+1)(x+2) = 2x^2+5x+2; P_2 = (5x+5)(2x+3) = 10x^2+25x+15. Suku tengah P_2 - P_0 - P_1 = 5x^2+13x+9. Jadi f*g = 2x^6 + 5x^5 + 7x^4 + 13x^3 + 12x^2 + 7x + 4. Latihan: hitung suku tengah P_2 - P_0 - P_1 untuk f = x+2, g = 3x+1 dengan k=1. Kunci: f_0=2, f_1=1, g_0=1, g_1=3; P_0=2, P_1=3, P_2=3*4=12, tengah = 12-2-3 = 7, hasil 3x^2 + 7x + 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Karatsuba memerlukan operasi pengurangan koefisien; oleh karena itu koefisien harus berada di gelanggang (bukan semiring tanpa invers aditif).</p>
 <h4>Keterkaitan</h4>
@@ -210,7 +210,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Perkalian f*g dilakukan dalam 3 langkah: (1) hitung DFT(f) dan DFT(g) dalam O(N log N); (2) kalikan titik demi titik C_j = A_j * B_j mod p dalam O(N); (3) hitung invers DFT dengan rumus c_i = N^(-1) * sum_{j=0}^{N-1} C_j omega^(-i*j) mod p.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: di F_5 (p = 5 = 1*4 + 1), N = 4 memiliki akar primitif omega = 2 (karena 2^1=2, 2^2=4≡-1, 2^4=16≡1 mod 5). Untuk f(x) = 1 + 2x dan g(x) = 3 + x, vektor panjang 4 adalah [1,2,0,0] dan [3,1,0,0]. Evaluasi pada (1, 2, 4, 3): DFT(f) = [3, 0, 4, 0] mod 5, DFT(g) = [4, 0, 2, 0] mod 5. Hasil kali titik demi titik: [2, 0, 3, 0]. Invers DFT dengan N^(-1) = 4^(-1) ≡ 4 mod 5 dan omega^(-1) = 3 menghasilkan [3, 2, 2, 0] mod 5, yakni 3 + 2x + 2x^2 ≡ (1+2x)(3+x) mod 5. Latihan: tentukan akar primitif ke-4 di F_13. Kunci: 5 (karena 5^2=25≡-1 mod 13, atau 8).</p>
+<p>Contoh: di F_5 (p = 5 = 1*4 + 1), N = 4 memiliki akar primitif omega = 2 (karena 2^1=2, 2^2=4≡-1, 2^4=16≡1 mod 5). Untuk f(x) = 1 + 2x dan g(x) = 3 + x, vektor panjang 4 adalah [1,2,0,0] dan [3,1,0,0]. Evaluasi pada (1, 2, 4, 3): DFT(f) = [3, 0, 4, 2] mod 5, DFT(g) = [4, 0, 2, 1] mod 5. Hasil kali titik demi titik: [2, 0, 3, 2]. Invers DFT dengan N^(-1) = 4^(-1) ≡ 4 mod 5 dan omega^(-1) = 3 menghasilkan [3, 2, 2, 0] mod 5, yakni 3 + 2x + 2x^2 ≡ (1+2x)(3+x) mod 5. Latihan: tentukan akar primitif ke-4 di F_13. Kunci: 5 (karena 5^2=25≡-1 mod 13, atau 8).</p>
 <h4>Batas Cakupan</h4>
 <p>NTT mensyaratkan N membagi p - 1; bila p tidak memiliki bentuk tersebut, diperlukan ekstensi atau trik beberapa prima (multi-modular NTT) dengan CRT.</p>
 <h4>Keterkaitan</h4>
@@ -273,7 +273,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bukti kebenaran: dari r_{i-1} = q_i * r_i + r_{i+1}, setiap pembagi persekutuan r_{i-1} dan r_i juga membagi r_{i+1}; sebaliknya setiap pembagi persekutuan r_i dan r_{i+1} membagi r_{i-1}. Terminasi pasti tercapai karena deg(r_1) &gt; deg(r_2) &gt; ... &gt;= 0 merupakan barisan bilangan bulat non-negatif menurun tegas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh di F_2[x]: f(x) = x^4 + x^3 + 1 dan g(x) = x^3 + x + 1. Pembagian 1: x^4+x^3+1 = (x+1)(x^3+x+1) + (x^2+x). Pembagian 2: x^3+x+1 = (x+1)(x^2+x) + 1. Pembagian 3: x^2+x = (x^2+x)(1) + 0. Sisa tak-nol terakhir adalah 1, sehingga f dan g koprima. Latihan: hitung gcd(x^3 - 1, x^2 - 1) di Q[x]. Kunci: r_2 = x - 1, r_3 = 0, jadi gcd = x - 1.</p>
+<p>Contoh di F_2[x]: f(x) = x^4 + x^3 + 1 dan g(x) = x^3 + x + 1. Pembagian 1: x^4+x^3+1 = (x+1)(x^3+x+1) + x^2. Pembagian 2: x^3+x+1 = x(x^2) + (x+1). Pembagian 3: x^2 = (x+1)(x+1) + 1. Pembagian 4: x+1 = (x+1)(1) + 0. Sisa tak-nol terakhir adalah 1, sehingga f dan g koprima. Latihan: hitung gcd(x^3 - 1, x^2 - 1) di Q[x]. Kunci: r_2 = x - 1, r_3 = 0, jadi gcd = x - 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Algoritma ini hanya dijamin efisien dalam jumlah operasi medan; pada Q[x], ukuran penyebut dan pembilang pecahan rasional dapat membengkak di tengah iterasi (ditangani di Bab 4).</p>
 <h4>Keterkaitan</h4>
@@ -311,7 +311,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Karena setiap hasil bagi q_i berderajat deg(r_{i-1}) - deg(r_i), penjumlahan teleskopik dari jumlah operasi seluruh langkah menghasilkan batas atas O((n - m + 1)*m + m^2) = O(n * m) operasi di F. Dengan pendekatan bagi-dan-kuasai berbasis matriks 2x2 (algoritma Half-GCD dari Knuth-Schönhage), kompleksitas turun menjadi O(M(n) log n).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: bila n = m = 1000 di F_p[x], algoritma klasik memerlukan sekitar beberapa juta operasi F_p. Dalam kasus acak atas medan berhingga besar, hampir semua hasil bagi q_i berderajat 1, sehingga jumlah iterasi mendekati m. Latihan: hitung jumlah pembagian panjang untuk f = x^4 + x^3 + 1 dan g = x^3 + x + 1 di F_2[x]. Kunci: 3 pembagian dengan derajat hasil bagi 1, 1, dan 2.</p>
+<p>Contoh: bila n = m = 1000 di F_p[x], algoritma klasik memerlukan sekitar beberapa juta operasi F_p. Dalam kasus acak atas medan berhingga besar, hampir semua hasil bagi q_i berderajat 1, sehingga jumlah iterasi mendekati m. Latihan: hitung jumlah pembagian panjang untuk f = x^4 + x^3 + 1 dan g = x^3 + x + 1 di F_2[x]. Kunci: 4 pembagian dengan derajat hasil bagi masing-masing 1 (hasil bagi berturut-turut x+1, x, x+1, dan x+1).</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis O(n * m) hanya menghitung operasi di F; bila F = Q, kompleksitas bit harus memperhitungkan pertumbuhan ukuran pembilang dan penyebut koefisien.</p>
 <h4>Keterkaitan</h4>
@@ -374,7 +374,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada setiap iterasi, pembagian oleh cont(prem(r_{i-1}, r_i)) menjamin setiap suku sisa berikutnya tetap primitif sehingga faktor skalar raksasa hasil perkalian lc tidak terakumulasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh pada pasangan Knuth (B38-04A) f = x^8 + x^6 - 3x^4 - 3x^3 + 8x^2 + 2x - 5 dan g = 3x^6 + 5x^4 - 4x^2 - 9x + 21: langkah 1 menghasilkan prem = -15x^4 + 3x^2 - 9, yang kontennya adalah 3 sehingga pp = -5x^4 + x^2 - 3. Langkah-langkah berikutnya tetap berkoefisien kecil (r_3 = 13x^2 - 25x + 49, r_4 = -4663x + 6150, hingga konstanta koprima). Latihan: jalankan 1 langkah PRS primitif untuk f = x^3 + 2x + 1 dan g = 2x^2 + 4x + 2. Kunci: 4(x^3+2x+1) = (2x-4)(2x^2+4x+2) + 16x+12, lalu pp(16x+12) = 4x+3.</p>
+<p>Contoh pada pasangan Knuth (B38-04A) f = x^8 + x^6 - 3x^4 - 3x^3 + 8x^2 + 2x - 5 dan g = 3x^6 + 5x^4 - 4x^2 - 9x + 21: langkah 1 menghasilkan prem = -15x^4 + 3x^2 - 9, yang kontennya adalah 3 sehingga pp = -5x^4 + x^2 - 3. Langkah-langkah berikutnya tetap berkoefisien kecil (r_3 = 13x^2 - 25x + 49, r_4 = -4663x + 6150, hingga konstanta koprima). Latihan: jalankan 1 langkah PRS primitif untuk f = x^3 + 2x + 1 dan g = 2x^2 + 4x + 2. Kunci: 4(x^3+2x+1) = (2x-4)(2x^2+4x+2) + 20x+12, lalu pp(20x+12) = 5x+3.</p>
 <h4>Batas Cakupan</h4>
 <p>Kelemahan PRS primitif adalah diperlukannya penghitungan GCD integer berulang kali pada setiap koefisien di setiap langkah reduksi.</p>
 <h4>Keterkaitan</h4>
@@ -1711,7 +1711,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika gcd(lm(f), lm(g)) = 1 (tidak memiliki faktor peubah bersama), maka S(f, g) selalu dapat direduksi menjadi 0 oleh {f, g}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bukti ringkas: tulis f = lt(f) + r_f dan g = lt(g) + r_g. Karena lcm(lm(f), lm(g)) = lm(f)*lm(g), maka S(f, g) = (g/lc(g))*r_f/lc(f) - (f/lc(f))*r_g/lc(g)? Tepatnya S(f, g) = (r_g/lc(g))*f? Bukan: (lt(g)*f - lt(f)*g)/(lc(f)*lc(g)) = r_f*lt(g)/(lc(f)*lc(g)) - r_g*lt(f)/(lc(f)*lc(g))... yang sama dengan -(r_g/lc(g))*f + (r_f/lc(f))*g setelah mereduksi dengan lt(g) dan lt(f) karena lm(f) dan lm(g) koprima!</p>
+<p>Bukti ringkas: tulis f = lt(f) + r_f dan g = lt(g) + r_g. Karena gcd(lm(f), lm(g)) = 1, maka lcm(lm(f), lm(g)) = lm(f)*lm(g), sehingga S(f, g) = (lm(g)/lc(f))*r_f - (lm(f)/lc(g))*r_g. Identitas aljabar (r_f/lc(f))*g - (r_g/lc(g))*f = S(f, g) langsung memberikan representasi reduksi S(f, g) ke 0 karena setiap suku pada ruas kanan memiliki monom pemimpin yang dibatasi oleh lm(S(f, g)).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: untuk f = x + y dan g = y^2 - 1 (lex, x &gt; y), lm(f) = x dan lm(g) = y^2 saling koprima (gcd = 1). S(f, g) = y^2(x+y) - x(y^2-1) = y^3 + x = (y^2-1)*y + (x+y) = 0 mod {f, g}! Latihan: apakah S(x^2*z + 1, y^3 - 2) perlu dihitung? Kunci: tidak, karena gcd(x^2*z, y^3) = 1.</p>
 <h4>Batas Cakupan</h4>
@@ -1875,7 +1875,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Saat elemen baru t ditambahkan ke G: (1) bentuk pasangan kandidat (g, t) untuk g in G; (2) buang (g_1, t) jika ada g_2 in G dengan lcm(g_2, t) membagi lcm(g_1, t); (3) buang pasangan lama (g_1, g_2) in B jika lm(t) membagi lcm(g_1, g_2) secara ketat terhadap salah satunya; (4) baru setelah itu buang pasangan (g, t) yang lm(g) dan lm(t) koprima.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh urutan penting: bila lm(g_1) = x, lm(g_2) = y, dan lm(t) = x*y, pasangan (g_1, g_2) dibuang karena lcm(x, y) = xy habis dibagi lm(t) = xy hanya jika... hati-hati, pasangan koprima (x, y) boleh dibuang setelah membantu memangkas pasangan lain. Latihan: mengapa penyaringan koprima harus dilakukan paling akhir pada langkah Gebauer-Möller? Kunci: karena pasangan koprima yang ber-lcm kecil masih boleh dipakai pada langkah (2) untuk menyingkirkan pasangan lain sebelum dirinya sendiri dibuang!</p>
+<p>Contoh urutan penting: bila lm(g_1) = x, lm(g_2) = y, dan lm(t) = x*y, pasangan lama (g_1, g_2) dibuang oleh kriteria rantai apabila lm(t) membagi lcm(lm(g_1), lm(g_2)) dengan syarat lcm(lm(g_1), lm(t)) != lcm(lm(g_1), lm(g_2)) dan lcm(lm(g_2), lm(t)) != lcm(lm(g_1), lm(g_2)); sementara itu, pasangan koprima (x, y) tetap dipakai lebih dulu untuk memangkas pasangan lain sebelum akhirnya dibuang. Latihan: mengapa penyaringan koprima harus dilakukan paling akhir pada langkah Gebauer-Möller? Kunci: karena pasangan koprima yang ber-lcm kecil masih boleh dipakai pada langkah (2) untuk menyingkirkan pasangan lain sebelum dirinya sendiri dibuang!</p>
 <h4>Batas Cakupan</h4>
 <p>Gebauer-Möller hanya mempercepat pencarian tanpa mengubah ideal atau basis Gröbner tereduksi akhirnya.</p>
 <h4>Keterkaitan</h4>
