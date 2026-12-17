@@ -60,7 +60,7 @@
     <li>Definisi kelas warna V_i = c⁻¹(i)</li>
     <li>Sifat bahwa setiap kelas warna merupakan himpunan bebas simpul</li>
     <li>Partisi himpunan simpul V(G) = V_1 ⊔ V_2 ⊔ … ⊔ V_k</li>
-    <li>Hubungan jumlah kelas warna nonempty dengan banyaknya warna terpakai</li>
+    <li>Hubungan jumlah kelas warna tak kosong dengan banyaknya warna terpakai</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1113,7 +1113,7 @@
   <p>Susun satu graf bipartit (χ=2) di mana dua simpul dari partisi berbeda memiliki derajat tertinggi sehingga sama-sama mendapat urutan awal dan memicu konflik pada warna ke-3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh konkret: graf 6 simpul H dengan sisi {a-d, a-e, b-c, b-f, c-e, d-f} (ini adalah C_6: a-d-f-b-c-e-a, sehingga χ(H)=2). Jika memakai contoh graf pohon dengan derajat (3,3,1,1,1,1) ditambah dua daun sehingga dua pusat bertetangga, misal graf S: u-v dengan u bertetangga ke u_1,u_2,u_3 dan v bertetangga ke v_1,v_2,v_3, tetap 2 warna. Ambil graf 6 simpul K_{3,3}−M (sisi: a_1-b_2, a_1-b_3, a_2-b_1, a_2-b_3, a_3-b_1, a_3-b_2): semua derajat 2. Dengan urutan seri (a_1, b_1, a_2, b_2, a_3, b_3), Welsh-Powell memberi Warna 1={a_1, b_1}, Warna 2={a_2, b_2}, Warna 3={a_3, b_3} → 3 warna! Padahal bipartit {a_1,a_2,a_3} dan {b_1,b_2,b_3} memberi χ = 2. Latihan: uji contoh graf 7 simpul tak reguler di mana Welsh-Powell gagal.</p>
+  <p>Contoh konkret: graf 6 simpul H dengan sisi {a-d, a-e, b-c, b-f, c-e, d-f} (ini adalah C_6: a-d-f-b-c-e-a, sehingga χ(H)=2). Ambil graf 6 simpul K_{3,3}−M (sisi: a_1-b_2, a_1-b_3, a_2-b_1, a_2-b_3, a_3-b_1, a_3-b_2): semua derajat 2. Dengan urutan seri (a_1, b_1, a_2, b_2, a_3, b_3), Welsh-Powell memberi Warna 1={a_1, b_1}, Warna 2={a_2, b_2}, Warna 3={a_3, b_3} → 3 warna! Padahal bipartit {a_1,a_2,a_3} dan {b_1,b_2,b_3} memberi χ = 2. Latihan: uji contoh graf 7 simpul tak reguler di mana Welsh-Powell gagal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menegaskan bahwa Welsh-Powell adalah heuristik, bukan algoritme eksak.</p>
@@ -1264,7 +1264,7 @@
   <p>Untuk memeriksa apakah sebuah peta butuh 4 warna, carilah satu wilayah pusat yang dikelilingi oleh rantai wilayah berjumlah ganjil (misal 3 atau 5 wilayah).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: peta negara bagian AS Nevada (atau ilustrasi wilayah pusat dikelilingi 5 tetangga berurutan) membentuk W_5 sehingga membutuhkan tepat 4 warna. Sebaliknya peta 4 wilayah melingkar tanpa pusat membentuk C_4 sehingga hanya butuh 2 warna. Latihan: rancang peta sederhana 5 wilayah yang wajib memakai 4 warna (struktur W_4 gagal; gunakan K_4 + 1 atau W_3+1 — yaitu 1 wilayah pusat + 3 melingkar = K_4 sudah cukup 4 warna!).</p>
+  <p>Contoh: peta negara bagian AS Nevada (atau ilustrasi wilayah pusat dikelilingi 5 tetangga berurutan) membentuk W_5 sehingga membutuhkan tepat 4 warna. Sebaliknya peta 4 wilayah melingkar tanpa pusat membentuk C_4 sehingga hanya butuh 2 warna. Latihan: rancang peta sederhana 5 wilayah yang wajib memakai 4 warna (misalnya 4 wilayah membentuk K_4 ditambah 1 wilayah ke-5 di luarnya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian bahwa batas maksimumnya 4 warna menjadi pokok Bab 8.</p>
@@ -2530,7 +2530,7 @@
   <p>Coret secara fisik warna yang dipakai tetangga terdahulu pada tiap baris tabel agar tidak terjadi salah pilih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada graf amplop (5 simpul: segitiga a-b-e + persegi a-b-c-d) dengan urutan (c, e, d, a, b): c=1, e=1, d=2, a=2 (tetangga {e=1,d=2} → wajib 3!), b=1 (tetangga {a=3,c=1,e=1} → wajib 2!). Total 3 warna. Latihan: uji ulang dengan urutan (a, b, e, c, d).</p>
+  <p>Contoh: pada graf amplop (5 simpul: segitiga a-b-e + persegi a-b-c-d) dengan urutan (c, e, d, a, b): c=1, e=1, d=2, a=3 (tetangga {e=1,d=2} terlarang), dan b=2 (tetangga {a=3,c=1,e=1} terlarang). Total 3 warna. Latihan: uji ulang dengan urutan (a, b, e, c, d).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membandingkan waktu eksekusi program.</p>
@@ -3302,13 +3302,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi singkat G □ H: simpul (u,v), bertetangga bila satu koordinat sama dan koordinat lain bertetangga</li>
-    <li>Bukti pewarnaan modular: c(u,v) = (c_G(u) + c_H(v)) mod k dengan k = max(χ(G), χ(H))</li>
+    <li>Bukti pewarnaan modular: c(u,v) = ((c_G(u) + c_H(v)) mod k) + 1 dengan k = max(χ(G), χ(H)) (menggunakan himpunan warna {1, 2, …, k})</li>
     <li>Penerapan pada kisi P_m □ P_n (χ=2), hiperkubus Q_d (χ=2), dan prisma C_n □ K_2</li>
     <li>Kontras terhadap hasil kali leksikografi atau join</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk hasil kali Kartesius dua graf G dan H berlaku χ(G □ H) = max(χ(G), χ(H)). Pewarnaan eksplisit memakai k = max(χ(G), χ(H)) warna adalah c(u, v) = (c_G(u) + c_H(v)) mod k. Sumber: West (2001, Bab 5.1).</p>
+  <p>Untuk hasil kali Kartesius dua graf G dan H berlaku χ(G □ H) = max(χ(G), χ(H)). Pewarnaan eksplisit memakai k = max(χ(G), χ(H)) warna adalah c(u, v) = ((c_G(u) + c_H(v)) mod k) + 1 (menghasilkan label dalam {1, 2, …, k}). Sumber: West (2001, Bab 5.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari χ(G) dan χ(H) terpisah, ambil k = max(χ(G), χ(H)), lalu gunakan penjumlahan modulo k untuk menghasilkan pewarnaan bebas konflik.</p>
