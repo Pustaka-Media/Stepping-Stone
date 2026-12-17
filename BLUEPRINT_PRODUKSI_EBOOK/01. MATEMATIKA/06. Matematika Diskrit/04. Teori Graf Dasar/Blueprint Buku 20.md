@@ -1,10 +1,10 @@
-<h1>Derangemen dan Aplikasi Inklusi-Eksklusi</h1>
+<h1>Jalur dan Sirkuit Euler</h1>
 
-<h2>Daftar Bab Buku 10</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA | Cabang 06. Matematika Diskrit | Rumpun 04. Teori Graf Dasar | Blueprint Buku 20</p>
 
-<p><strong>Batas Cakupan:</strong> derangemen (permutasi tanpa titik tetap), bilangan rencontres, polinomial benteng, masalah ménages, permanen matriks larangan, algoritma pembangkitan derangemen acak seragam, serta aplikasi prinsip inklusi-eksklusi pada surjeksi, teori bilangan, dan larangan berdampingan. Bukti dasar prinsip inklusi-eksklusi menjadi milik Buku 09, teorema binomial dan multinomial menjadi milik Buku 07–08, prinsip dan pemilihan dasar menjadi milik Buku 01–06, pembuktian bijektif umum menjadi milik Buku 11, teori fungsi pembangkit formal lengkap menjadi milik Buku 16, identitas operasi himpunan abstrak menjadi milik cabang Logika Matematika Buku 23, dan distribusi Poisson kontinu menjadi milik cabang Probabilitas Buku 03.</p>
+<p><strong>Batas Cakupan:</strong> jalur dan sirkuit Euler pada multigraf, pseudograf, serta graf berarah; Teorema Euler–Hierholzer dan bukti paritas derajat; algoritma Fleury (1883) dan Hierholzer (1873) beserta kompleksitasnya; masalah tujuh jembatan Königsberg (Euler, 1736/1741); graf de Bruijn dan pengantar teorema BEST; serta perluasan optimasi Chinese Postman Problem (Kwan, 1962; Edmonds &amp; Johnson, 1973) dan perakitan fragmen DNA (Pevzner et al., 2001). Definisi dasar graf menjadi milik Buku 17, representasi matriks menjadi milik Buku 18, isomorfisme dan keterhubungan lanjutan menjadi milik Buku 19, jalur/siklus Hamilton menjadi milik Buku 21, graf planar serta rumus polihedron V − E + F = 2 menjadi milik Buku 22, pewarnaan graf menjadi milik Buku 23, dan pohon maupun optimasi graf lanjutan menjadi milik Rumpun 05.</p>
 
-<p><strong>Standar Disiplin (01. Matematika):</strong> seluruh definisi formal, domain, notasi (<code>D_n</code>, <code>D_{n,k}</code>, <code>M_n</code>, <code>R_B(x)</code>, <code>S(m,n)</code>, <code>φ(n)</code>, <code>μ(d)</code>, <code>perm(A)</code>), contoh tandingan, dan verifikasi numerik diselaraskan dengan konvensi literatur kombinatorika akademik dan barisan OEIS A000166.</p>
+<h2>Daftar Bab Buku 20</h2>
 
 
 <details>
