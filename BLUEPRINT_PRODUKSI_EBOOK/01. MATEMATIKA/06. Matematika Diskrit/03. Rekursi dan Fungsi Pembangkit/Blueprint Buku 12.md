@@ -1330,7 +1330,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetap gunakan relasi P(m, n) = P(m-1, n) + P(m, n-1) untuk semua titik bukan halangan, dan paksa P(m, n) = 0 bila (m, n) ∈ B. Untuk sisi tertutup, cukup hilangkan suku dari arah sisi yang ditutup. (Rosen, 2019, Bab 8.1)</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari (0,0) ke (3,3) dengan (1,1) ditutup: P(1,1)=0, sehingga P(2,1)=P(2,0)=1, P(1,2)=P(0,2)=1, P(2,2)=2, dan P(3,3)=12 (turun dari 20). Latihan: tutup titik (2,0) di sumbu bawah dan periksa nilai P(3,0).</p>
+  <p>Contoh: dari (0,0) ke (3,3) dengan (1,1) ditutup: P(1,1)=0, sehingga P(2,1)=P(2,0)=1, P(1,2)=P(0,2)=1, P(2,2)=2, P(3,2)=4, P(2,3)=4, dan P(3,3)=8 (turun dari total 20 karena ada 12 lintasan yang melewati (1,1)). Latihan: tutup titik (2,0) di sumbu bawah dan periksa nilai P(3,0).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pencarian jalur terpendek berbobot (Dijkstra/A*).</p>
   <h4>Keterkaitan</h4>
