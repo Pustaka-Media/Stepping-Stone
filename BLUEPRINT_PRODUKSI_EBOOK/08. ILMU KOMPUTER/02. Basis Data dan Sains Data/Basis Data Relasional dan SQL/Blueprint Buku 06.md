@@ -1253,7 +1253,7 @@
   <p>Berkaitan dengan Bab 3B dan menjadi dasar Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah nilai <code>NEW</code> di dalam trigger <code>AFTER</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Trigger INSTEAD OF untuk View dan Pemisahan Logika DML</h3></summary>
@@ -1279,7 +1279,7 @@
   <p>Memperluas Bab 3C dengan fokus pada kontrak nilai kembali.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang trigger <code>BEFORE/AFTER ROW</code> pada view PostgreSQL yang tidak diizinkan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Granularitas FOR EACH ROW vs FOR EACH STATEMENT</h3></summary>
@@ -1305,7 +1305,7 @@
   <p>Menghubungkan Bab 1E dengan Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>FOR EACH ROW</code> untuk memperbarui tabel ringkasan global saat impor puluhan ribu baris.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Urutan Eksekusi Multi-Trigger dan Kontrol Prioritas</h3></summary>
@@ -1331,7 +1331,7 @@
   <p>Melengkapi Subbab 10B dan mendukung desain Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menamai trigger tanpa prefiks urutan lalu mengandalkan urutan waktu pembuatan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>F. Trigger Bersyarat (WHEN) vs Kondisi IF di Dalam Badan Fungsi</h3></summary>
@@ -1357,7 +1357,7 @@
   <p>Menghubungkan desain trigger efisien ke Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>&lt;&gt;</code> di klausa <code>WHEN</code> pada kolom nullable.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
 </details>
 
@@ -1389,7 +1389,7 @@
   <p>Melanjutkan Bab 10A–B dan dipakai di Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengakses <code>NEW</code> pada trigger <code>DELETE</code> tanpa cabang <code>TG_OP</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Variabel Metadata Trigger di PostgreSQL (TG_OP, TG_TABLE_NAME, TG_ARGV)</h3></summary>
@@ -1410,12 +1410,12 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 12 tabel memakai satu fungsi <code>fn_log_generik('KEUANGAN')</code>; saat tabel <code>jurnal</code> diubah, <code>TG_TABLE_NAME = 'jurnal'</code> dan <code>TG_ARGV[0] = 'KEUANGAN'</code> dicatat otomatis. Latihan: Berapa fungsi trigger yang perlu ditulis untuk 12 tabel dengan pola ini? Jawaban: Cukup 1 fungsi generik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membahas metadata trigger PostgreSQL (Bab 43.10 PL/pgSQL).</p>
+  <p>Membahas metadata trigger PostgreSQL (Bab 41.10 PL/pgSQL).</p>
   <h4>Keterkaitan</h4>
   <p>Berkaitan dengan Bab 7 dan Bab 14A.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <code>TG_ARGV[0]</code> otomatis bertipe integer tanpa casting <code>::int</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Memodifikasi Nilai NEW pada BEFORE Trigger dan Pola Normalisasi</h3></summary>
@@ -1441,7 +1441,7 @@
   <p>Menerapkan Bab 10B untuk integritas data.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menuliskan <code>RETURN NEW;</code> di akhir fungsi <code>BEFORE ROW</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Pembatalan Operasi: RETURN NULL vs RAISE EXCEPTION</h3></summary>
@@ -1467,7 +1467,7 @@
   <p>Melanjutkan teknik eksepsi Bab 6D–E.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>RETURN NULL</code> untuk menolak pelanggaran aturan bisnis kritis.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Menyampaikan Konteks Aplikasi ke Trigger (Session Variables / GUC)</h3></summary>
@@ -1493,7 +1493,7 @@
   <p>Menghubungkan GUC ke audit log Bab 14A dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan parameter <code>true</code> pada <code>current_setting</code> sehingga skrip migrasi manual langsung gagal error.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
 </details>
 
@@ -1524,7 +1524,7 @@
   <p>Melanjutkan Bab 10D.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang <code>REFERENCING NEW TABLE</code> pada trigger <code>BEFORE INSERT</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Agregasi Set-Based vs Pemrosesan Baris per Baris</h3></summary>
@@ -1550,7 +1550,7 @@
   <p>Menghubungkan Bab 10D dan strategi eager Bab 4D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis loop <code>FOR r IN SELECT * FROM new_table</code> di dalam statement trigger.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Menggabungkan Transition Tables dengan Audit Log Batch</h3></summary>
@@ -1576,7 +1576,7 @@
   <p>Melengkapi Bab 12A–B dan menjadi opsi performa tinggi bagi Bab 14A.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan cross join <code>FROM o, n</code> tanpa klausa <code>ON o.id = n.id</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Validasi Lintas Baris Setelah Pernyataan Selesai (Invariant Antar-Baris)</h3></summary>
@@ -1602,7 +1602,7 @@
   <p>Menghubungkan statement trigger ke validasi Bab 14B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung <code>SUM()</code> seluruh tabel jutaan baris tanpa menyaring ID dari transition table.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Compound Trigger di Oracle vs Constraint Trigger Deferrable di PostgreSQL</h3></summary>
@@ -1628,7 +1628,7 @@
   <p>Menjadi dasar pemecahan mutating table di Bab 13D dan studi kasus Bab 17A.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba memasang <code>DEFERRABLE</code> pada <code>CREATE TRIGGER</code> biasa tanpa kata kunci <code>CONSTRAINT</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
 </details>
 
@@ -1659,7 +1659,7 @@
   <p>Menghubungkan Bab 11C dengan kontrol kedalaman Subbab 13B.</p>
   <h4>Kesalahan umum</h4>
   <p>Memperbarui baris yang sama via <code>UPDATE</code> di dalam trigger <code>AFTER UPDATE</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Mengendalikan Kedalaman dengan pg_trigger_depth() dan Flag Sesi</h3></summary>
@@ -1685,7 +1685,7 @@
   <p>Menerapkan mekanisme GUC dari Bab 11E.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang <code>WHEN (pg_trigger_depth() = 0)</code> pada trigger audit sehingga perubahan dari trigger lain tidak tercatat.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Cascading Trigger dan Efek Samping Tersembunyi</h3></summary>
@@ -1763,7 +1763,7 @@
   <p>Menjembatani operasional trigger ke Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <code>DISABLE TRIGGER ALL</code> saat impor data produksi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
 </details>
 
@@ -1794,7 +1794,7 @@
   <p>Menggabungkan Bab 11B dan Bab 11E.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan salinan penuh seluruh kolom <code>OLD</code> dan <code>NEW</code> pada setiap <code>UPDATE</code> tanpa partisi log.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Pola Validasi Lintas Baris dan Lintas Tabel dengan Locking Eksplisit</h3></summary>
@@ -1872,7 +1872,7 @@
   <p>Memanfaatkan batch Bab 12C dan kontrol akses Bab 2B.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah skema tabel utama tanpa menyelaraskan struktur tabel arsip.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Pola Trigger Pengisian Kolom Pencarian Teks (tsvector) dan Penomoran</h3></summary>
@@ -1898,7 +1898,7 @@
   <p>Menghubungkan Bab 11C dengan locking Bab 14B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <code>SELECT MAX(nomor) + 1</code> tanpa penguncian di lingkungan multi-kasir.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
 </details>
 
@@ -1929,7 +1929,7 @@
   <p>Melanjutkan Bab 3D dan menjadi fondasi Bab 15B–E.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat seluruh fungsi aplikasi sebagai <code>SECURITY DEFINER</code> milik akun <code>postgres</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Serangan Pembajakan search_path dan Cara Menguncinya</h3></summary>
@@ -1955,7 +1955,7 @@
   <p>Melengkapi Subbab 15A dan berhubungan dengan Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira pengamanan skema cukup tanpa mengunci <code>search_path</code> di fungsi <code>SECURITY DEFINER</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. SQL Dinamis (EXECUTE ... USING) dan Pencegahan SQL Injection</h3></summary>
@@ -1981,7 +1981,7 @@
   <p>Melanjutkan Bab 5–9 dengan disiplin keamanan produksi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai spesifier <code>%s</code> mentah pada <code>format()</code> untuk menyisipkan input pengguna ke string SQL.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Pembatasan Hak Eksekusi (REVOKE/GRANT EXECUTE) dan Enkapsulasi Skema API</h3></summary>
@@ -2007,7 +2007,7 @@
   <p>Menghubungkan Bab 2B, 9C, dan 15A.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira fungsi baru otomatis tertutup bagi user lain tanpa <code>REVOKE FROM PUBLIC</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Row-Level Security (RLS) dan Interaksinya dengan View, Function, dan Trigger</h3></summary>
@@ -2033,7 +2033,7 @@
   <p>Melengkapi Bab 3D dan 15A.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat view di PostgreSQL atas tabel ber-RLS tanpa <code>security_invoker = true</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
 </details>
 
@@ -2057,14 +2057,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Jalankan <code>BEGIN; EXPLAIN (ANALYZE, BUFFERS) UPDATE ...; ROLLBACK;</code>. 2. Identifikasi trigger terlama. 3. Ubah ke statement-level atau perbaiki indeks kueri dalamnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pembaruan 2.000 baris awalnya memakan 1.840 ms (<code>Trigger trg_audit_row: time=1.620 ms calls=2000</code>); setelah diubah ke statement-level turun menjadi 35 ms (46 kali lebih cepat). Latihan: Mengapa uji <code>DELETE</code> dengan <code>EXPLAIN ANALYZE</code> harus diakhiri <code>ROLLBACK</code>? Jawaban: Karena <code>EXPLAIN ANALYZE</code> benar-benar mengeksekusi penghapusan data.</p>
+  <p>Contoh: Pembaruan 2.000 baris awalnya memakan 1.840 ms (<code>Trigger trg_audit_row: time=1.620 ms calls=2000</code>); setelah diubah ke statement-level turun menjadi 35 ms (52,6 kali lebih cepat dibanding total waktu awal 1.840 ms). Latihan: Mengapa uji <code>DELETE</code> dengan <code>EXPLAIN ANALYZE</code> harus diakhiri <code>ROLLBACK</code>? Jawaban: Karena <code>EXPLAIN ANALYZE</code> benar-benar mengeksekusi penghapusan data.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas profiling trigger/function; teori rencana kueri lengkap di Buku 03.</p>
   <h4>Keterkaitan</h4>
   <p>Mengukur dampak desain Bab 8D, 10D, dan 12B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <code>EXPLAIN</code> tanpa <code>ANALYZE</code> saat mendiagnosis trigger lambat.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Profiling Isi Fungsi: auto_explain dan pg_stat_statements</h3></summary>
@@ -2090,7 +2090,7 @@
   <p>Melengkapi Bab 16A.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganalisis hanya durasi total perintah <code>CALL</code> tanpa mengaktifkan pelacakan pernyataan bersarang.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Debugging Langkah-demi-Langkah: RAISE NOTICE, Stack Trace, dan DBMS_OUTPUT</h3></summary>
@@ -2116,7 +2116,7 @@
   <p>Memperluas Bab 5D dan 6D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis <code>EXCEPTION WHEN OTHERS THEN NULL;</code> yang menelan error tanpa mencatat konteks.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Pengujian Unit Otomatis: Kerangka pgTAP (PostgreSQL) dan utPLSQL (Oracle)</h3></summary>
@@ -2142,7 +2142,7 @@
   <p>Menghubungkan Bab 7–14 dengan CI/CD di Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji prosedur hanya sekali secara manual untuk skenario sukses saja.</p>
-  <p><strong>Sumber:</strong> Oracle Corporation, <em>Oracle Database 21c PL/SQL Packages and Types Reference</em> (<a href="https://docs.oracle.com/en/database/oracle/oracle-database/21/arpls/database-pl-sql-packages-and-types-reference.pdf">docs.oracle.com/en/database/oracle/oracle-database/21/arpls</a>)</p>
+  <p><strong>Sumber:</strong> pgTAP Documentation (<a href="https://pgtap.org/documentation.html">pgtap.org/documentation.html</a>); utPLSQL (<a href="https://www.utplsql.org/utPLSQL/">utplsql.org/utPLSQL</a>); Oracle Corporation, <em>Oracle Database 21c PL/SQL Packages and Types Reference</em> (<a href="https://docs.oracle.com/en/database/oracle/oracle-database/21/arpls/database-pl-sql-packages-and-types-reference.pdf">docs.oracle.com/en/database/oracle/oracle-database/21/arpls</a>)</p>
   </details>
   <details>
   <summary><h3>E. Daftar Periksa Optimasi Kode Prosedural dan Penghindaran Jebakan Umum</h3></summary>
@@ -2225,7 +2225,7 @@
   <p>Menerapkan Bab 9, Bab 14B, dan Bab 14A.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengunci rekening pengirim lalu penerima tanpa pengurutan ID.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Studi Kasus 3: Sistem ERP Inventaris Gudang dan View Pelaporan Eksekutif</h3></summary>
@@ -2251,7 +2251,7 @@
   <p>Mengintegrasikan Bab 2B, 4B, dan 14C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung <code>SUM(qty)</code> langsung dari jutaan baris <code>kartu_stok</code> di setiap transaksi kasir.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 39. Triggers</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 37 (Triggers)</em> (<a href="https://www.postgresql.org/docs/current/triggers.html">postgresql.org/docs/current/triggers.html</a>)</p>
   </details>
   <details>
   <summary><h3>D. Migrasi Logika Prosedural Antara Oracle PL/SQL dan PostgreSQL PL/pgSQL</h3></summary>
@@ -2303,7 +2303,7 @@
   <p>Menghubungkan Bab 14A dan Bab 15 ke kepatuhan enterprise.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat pemilik tabel <code>audit_log</code> sama dengan akun aplikasi sehingga aplikasi dapat menghapus jejaknya sendiri.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
 </details>
 
@@ -2323,7 +2323,7 @@
     <li>Larang edit objek langsung di server produksi untuk mencegah <em>schema drift</em>.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dari 40 file fungsi dan 15 view yang dikelola via <code>R__*.sql</code>, pembaruan pada 2 file hanya mengeksekusi ulang 2 file tersebut (efisiensi 95%).</p>
+  <p>Dari 40 file fungsi dan 15 view yang dikelola via <code>R__*.sql</code>, pembaruan pada 2 file hanya mengeksekusi ulang 2 file tersebut (efisiensi 96,4%).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simpan satu objek/modul per file SQL di Git dengan <code>CREATE OR REPLACE</code>. 2. Buat definisi trigger idempoten (<code>DROP TRIGGER IF EXISTS ...; CREATE TRIGGER ...;</code>). 3. Jalankan migrasi otomatis lewat CI/CD.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2334,7 +2334,7 @@
   <p>Mengatasi tantangan dependensi Bab 1D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengedit fungsi atau trigger langsung di server produksi tanpa memasukkannya ke Git.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>B. Deployment Zero-Downtime untuk View, Function, dan Trigger</h3></summary>
@@ -2360,7 +2360,7 @@
   <p>Melengkapi Bab 1D dan 18A.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <code>DROP FUNCTION ... CASCADE</code> di produksi yang ikut menghapus trigger dan view dependen.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>C. Penjadwalan Eksekusi Stored Procedure dan Refresh Materialized View</h3></summary>
@@ -2386,7 +2386,7 @@
   <p>Melanjutkan Bab 4E dan Bab 9B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjadwalkan job berat per menit tanpa advisory lock anti-tumpang-tindih.</p>
-  <p><strong>Sumber:</strong> Oracle Corporation, <em>Oracle Database 21c PL/SQL Packages and Types Reference</em> (<a href="https://docs.oracle.com/en/database/oracle/oracle-database/21/arpls/database-pl-sql-packages-and-types-reference.pdf">docs.oracle.com/en/database/oracle/oracle-database/21/arpls</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation: System Administration Functions (Advisory Locks); pg_cron (<a href="https://github.com/citusdata/pg_cron">github.com/citusdata/pg_cron</a>); Oracle Corporation, <em>Oracle Database 21c PL/SQL Packages and Types Reference</em> (<a href="https://docs.oracle.com/en/database/oracle/oracle-database/21/arpls/database-pl-sql-packages-and-types-reference.pdf">docs.oracle.com/en/database/oracle/oracle-database/21/arpls</a>)</p>
   </details>
   <details>
   <summary><h3>D. Dokumentasi Objek Terprogram dengan COMMENT ON dan Katalog Mandiri</h3></summary>
@@ -2412,7 +2412,7 @@
   <p>Melengkapi Bab 1D dan 18A.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan puluhan trigger dan fungsi produksi tanpa keterangan tujuan dan efek sampingnya.</p>
-  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Chapter 43. PL/pgSQL</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
+  <p><strong>Sumber:</strong> PostgreSQL Global Development Group, <em>PostgreSQL Documentation (current): Bab 41 (PL/pgSQL)</em> (<a href="https://www.postgresql.org/docs/current/plpgsql.html">postgresql.org/docs/current/plpgsql.html</a>)</p>
   </details>
   <details>
   <summary><h3>E. Daftar Periksa Audit Siap Produksi (Production Readiness Checklist)</h3></summary>
