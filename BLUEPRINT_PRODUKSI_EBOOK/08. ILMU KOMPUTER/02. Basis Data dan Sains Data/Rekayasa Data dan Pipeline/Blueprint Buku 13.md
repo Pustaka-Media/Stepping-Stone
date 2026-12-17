@@ -182,7 +182,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas throttling ekstraksi klien terhadap batasan HTTP API.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 3A dan berpadu dengan retry Bab 2C.</p>
+  <p>Melengkapi Bab 2A dan berpadu dengan retry Bab 2C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang permintaan seketika (tight loop) saat menerima HTTP 429 sehingga akun API terkena ban lebih lama.</p>
   <p><strong>Sumber:</strong> Kleppmann (2017), <em>Designing Data-Intensive Applications</em>, Bab 3 &amp; Bab 9 (Batch Processing)</p>
@@ -467,7 +467,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas pemilihan kompresi berkas untuk ekstraksi dan staging batch.</p>
   <h4>Keterkaitan</h4>
-  <p>Berkaitan dengan masalah small files di Subbab 5C.</p>
+  <p>Berkaitan dengan masalah small files di Bab 4C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengunggah satu file JSON.gz raksasa 20 GB ke object storage dan berharap worker paralel dapat membaginya otomatis.</p>
   <p><strong>Sumber:</strong> Kleppmann (2017), <em>Designing Data-Intensive Applications</em>, Bab 3 &amp; Bab 9 (Batch Processing)</p>
@@ -752,7 +752,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas pembersihan teks dan pola regex di tahap transformasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjang deduplikasi di Subbab 7D dan join di Bab 7.</p>
+  <p>Menunjang deduplikasi di Bab 6D dan join di Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <code>LOWER()</code> saja tanpa <code>TRIM()</code> saat mencocokkan alamat email lintas sistem.</p>
   <p><strong>Sumber:</strong> Kimball &amp; Caserta (2004), <em>Data Warehouse ETL Toolkit</em> (<a href="https://people.wou.edu/~chenz/ORACLE/Data%20Warehouse%20ETL%20Toolkit1.pdf">PDF</a>)</p>
@@ -775,9 +775,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua event untuk <code>order_id = 881</code> memiliki <code>updated_at</code> sama persis, tetapi salah satunya masuk lebih belakangan (<code>_ingested_at</code> lebih baru). Menambahkan <code>_ingested_at DESC</code> menjamin pemenang selalu deterministik. Latihan: Apa perbedaan <code>ROW_NUMBER()</code> dan <code>RANK()</code> saat melakukan deduplikasi? Jawaban: Jika dua baris seri pada kolom pengurutan, <code>RANK()</code> memberi nilai <code>1</code> ke keduanya sehingga duplikat tetap lolos, sedangkan <code>ROW_NUMBER()</code> selalu memberi <code>1</code> dan <code>2</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membahas deduplikasi tepat (exact deduplication) via SQL; fuzzy matching di 7F.</p>
+  <p>Membahas deduplikasi tepat (exact deduplication) via SQL; fuzzy matching berada di luar cakupan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan ekstraksi lookback Bab 2E/4B dengan integritas lapisan Silver.</p>
+  <p>Menghubungkan ekstraksi lookback Bab 2E/3B dengan integritas lapisan Silver.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>SELECT DISTINCT *</code> ketika baris duplikat hanya berbeda pada kolom <code>_ingested_at</code> atau status yang lebih baru.</p>
   <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Materializations &amp; Incremental Models</em> (<a href="https://docs.getdbt.com/best-practices/materializations/4-incremental-models">docs.getdbt.com</a>)</p>
@@ -905,7 +905,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: SKU baru <code>'SKU-NEW-88'</code> terjual pukul 01.15. Pipeline membuat stub di <code>dim_produk</code> (<code>sk=8801, nama='Pending', is_inferred=true</code>) sehingga fakta langsung mereferensi <code>sk=8801</code>. Pukul 03.00 master produk tiba; pipeline memperbarui <code>sk=8801</code> menjadi <code>nama='Kopi Gayo 250g', is_inferred=false</code>. Latihan: Mengapa surrogate key <code>sk=8801</code> tidak boleh diubah saat data master asli tiba? Jawaban: Karena baris fakta yang sudah dimuat telah menyimpan kunci asing <code>sk=8801</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membahas penyelesaian late-arriving dimensions; late-arriving facts dibahas di 8E.</p>
+  <p>Membahas penyelesaian late-arriving dimensions; late-arriving facts dibahas di Bab 7E.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 6A dengan mekanisme SCD Bab 10.</p>
   <h4>Kesalahan umum</h4>
@@ -1220,9 +1220,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Alamat email pelanggan diperbarui lewat Tipe 1 karena tim CRM selalu mengirim email ke alamat aktif terbaru dan tidak pernah menganalisis omzet berdasarkan email lama. Latihan: Mengapa SCD Tipe 1 salah jika dipakai untuk kolom <code>kota_cabang</code> sales yang berpindah kota tiap kuartal? Jawaban: Karena seluruh penjualan sales tersebut di kuartal lalu akan tercatat seolah-olah terjadi di kota barunya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membahas SCD Tipe 0 dan 1; SCD pelacakan riwayat dibahas di 11B–C.</p>
+  <p>Membahas SCD Tipe 0 dan 1; SCD pelacakan riwayat dibahas di Bab 10B–C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi langkah awal sebelum SCD Tipe 2 di Subbab 11B.</p>
+  <p>Menjadi langkah awal sebelum SCD Tipe 2 di Bab 10B.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai SCD Tipe 1 pada seluruh kolom dimensi karena lebih mudah dikodekan, lalu kehilangan sejarah perubahan segmen pelanggan.</p>
   <p><strong>Sumber:</strong> Kimball &amp; Ross (2013), <em>The Data Warehouse Toolkit</em> (ed. 3), Bab 1 &amp; 19 (<a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">kimballgroup.com</a>)</p>
@@ -1355,7 +1355,7 @@
   <p>Menghubungkan ukuran file optimal Bab 4C dengan teknik pemuatan tabel.</p>
   <h4>Kesalahan umum</h4>
   <p>Memuat jutaan baris ke cloud data warehouse memakai loop <code>INSERT INTO ... VALUES</code> lewat Python.</p>
-  <p><strong>Sumber:</strong> Snowflake Documentation, <em>SQL Reference: MERGE</em> (<a href="https://docs.snowflake.com/en/sql-reference/sql/merge">docs.snowflake.com</a>)</p>
+  <p><strong>Sumber:</strong> Snowflake Documentation, <em>SQL Reference: COPY INTO &lt;table&gt;</em> (<a href="https://docs.snowflake.com/en/sql-reference/sql/copy-into-table">docs.snowflake.com</a>)</p>
   </details>
   <details>
   <summary><h3>B. Pola Staging-to-Target MERGE (Upsert) dan Pencegahan Nondeterministik Error</h3></summary>
@@ -1402,7 +1402,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas pola Delete-Write / Insert Overwrite per partisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi <code>MERGE</code> (12B) dan menjadi dasar strategi dbt di Bab 12C.</p>
+  <p>Melengkapi <code>MERGE</code> (Bab 11B) dan menjadi dasar strategi dbt di Bab 12C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <code>DELETE</code> dan <code>INSERT</code> terpisah tanpa blok transaksi atau swap atomik di jam kerja analis.</p>
   <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Materializations &amp; Incremental Models</em> (<a href="https://docs.getdbt.com/best-practices/materializations/4-incremental-models">docs.getdbt.com</a>)</p>
@@ -1615,7 +1615,7 @@
   <p>Melanjutkan model dbt Bab 12 dan pencegahan fan-out Bab 7B.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menjalankan <code>dbt run</code> tanpa <code>dbt test</code> sehingga duplikat masuk ke mart.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>B. Singular Tests dan Tes Kustom Lintas Kolom/Tabel (dbt_expectations)</h3></summary>
@@ -1640,7 +1640,7 @@
   <p>Melengkapi tes generik Bab 13A dan rekonsiliasi Bab 8E.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis kueri tes yang mengembalikan baris valid alih-alih baris pelanggaran.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>C. Pemantauan Kesegaran Sumber (dbt source freshness) dan SLA Data Hulu</h3></summary>
@@ -1665,7 +1665,7 @@
   <p>Menghubungkan metadata ingesti Bab 5B dengan SLA Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan pemeriksaan kesegaran sumber sehingga dasbor terus menampilkan angka kemarin dengan cap tanggal hari ini.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>D. Tingkat Keparahan (WARN vs ERROR) dan Pola Store Failures untuk Investigasi</h3></summary>
@@ -1690,7 +1690,7 @@
   <p>Menghubungkan pengujian dbt dengan isolasi DLQ Bab 4D.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat semua tes bertipe <code>warn</code> sehingga tidak ada satu pun pelanggaran kualitas yang menghentikan publikasi data rusak.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/sources">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>E. Model Contracts di dbt dan Pengujian Unit Transformasi (dbt Unit Tests)</h3></summary>
@@ -1712,10 +1712,10 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas model contract dan unit testing bawaan dbt.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Data Contracts Bab 12E dan CI/CD Bab 18.</p>
+  <p>Melengkapi praktik materialisasi Bab 12A dan CI/CD Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan tes pada data produksi saja tanpa menguji kasus tepi logika SQL lewat unit test.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
 </details>
 
@@ -1767,7 +1767,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas Operator, Hook, dan TaskFlow API di Airflow.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 14A dan terhubung ke Sensor di 15C.</p>
+  <p>Melengkapi Bab 14A dan terhubung ke Sensor di Bab 14C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengembalikan DataFrame pandas berisi 1 juta baris dari fungsi <code>@task</code> ke XCom.</p>
   <p><strong>Sumber:</strong> Apache Airflow Docs, <em>Operators</em> (<a href="https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/operators.html">airflow.apache.org</a>)</p>
@@ -1947,7 +1947,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas manajemen Pool, prioritas, dan SLA di Airflow.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan pembatasan konkurensi load Bab 11F di tingkat orkestrator.</p>
+  <p>Menerapkan pembatasan konkurensi load Bab 3E dan Bab 11A di tingkat orkestrator.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan 30 DAG pagi bersaing tanpa Pool dan prioritas sehingga laporan direksi kalah antrean dari job riset ad-hoc.</p>
   <p><strong>Sumber:</strong> Apache Airflow Docs, <em>DAGs</em> (<a href="https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html">airflow.apache.org</a>)</p>
@@ -2030,7 +2030,7 @@
   <p>Menghubungkan <code>ref()/source()</code> Bab 12A dengan tata kelola Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan refactoring nama kolom di Silver tanpa memeriksa graf ketergantungan hilir terlebih dahulu.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>C. Optimasi Biaya Komputasi Cloud Warehouse (BigQuery &amp; Snowflake) dalam ETL</h3></summary>
@@ -2055,7 +2055,7 @@
   <p>Menghubungkan materialisasi Bab 12B–C dan partisi Bab 5C dengan efisiensi finansial (FinOps).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan model SQL berat dengan <code>SELECT *</code> setiap 15 menit tanpa memantau tagihan pemindaian.</p>
-  <p><strong>Sumber:</strong> Snowflake Documentation, <em>SQL Reference: MERGE &amp; Warehouse Management</em> (<a href="https://docs.snowflake.com/en/sql-reference/sql/merge">docs.snowflake.com</a>)</p>
+  <p><strong>Sumber:</strong> Snowflake Documentation, <em>Virtual Warehouses Overview</em> (<a href="https://docs.snowflake.com/en/user-guide/warehouses-overview">docs.snowflake.com</a>)</p>
   </details>
   <details>
   <summary><h3>D. Manajemen SLA, Alerting Terarah, dan Runbook Insiden</h3></summary>
@@ -2265,7 +2265,7 @@
   <p>Menjadi dasar proses CI/CD di Bab 18B.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengembangkan dan menguji perubahan model ETL langsung pada skema database produksi.</p>
-  <p><strong>Sumber:</strong> Snowflake Documentation, <em>SQL Reference: MERGE &amp; Warehouse Management</em> (<a href="https://docs.snowflake.com/en/sql-reference/sql/merge">docs.snowflake.com</a>)</p>
+  <p><strong>Sumber:</strong> Snowflake Documentation, <em>Zero-Copy Cloning &amp; Environment Isolation</em> (<a href="https://docs.snowflake.com/en/user-guide/object-clone">docs.snowflake.com</a>)</p>
   </details>
   <details>
   <summary><h3>B. CI/CD Pipeline Data: Linting SQL (SQLFluff), Slim CI dbt, dan Validasi DAG Airflow</h3></summary>
@@ -2290,7 +2290,7 @@
   <p>Melengkapi pengujian Bab 13 dan tata kelola Bab 18A.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan ulang seluruh 200 model <code>full-refresh</code> di setiap commit Pull Request kecil.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>C. Manajemen Perubahan Skema Berkelanjutan (Backwards-Compatible Schema Evolution)</h3></summary>
@@ -2340,7 +2340,7 @@
   <p>Melengkapi tata kelola lineage Bab 16B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan definisi metrik perusahaan hanya di kepala pembuat skrip tanpa dokumentasi YAML.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/materializations">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Testing &amp; Source Freshness</em> (<a href="https://docs.getdbt.com/docs/build/data-tests">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>E. Daftar Periksa Audit Siap Produksi Pipeline ETL (Production Readiness Checklist)</h3></summary>
