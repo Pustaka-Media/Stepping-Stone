@@ -1,1372 +1,2548 @@
 <h1>Induksi Kuat dan Definisi Rekursif</h1>
 
+<p><strong>Catatan:</strong> Blueprint ini merancang struktur buku <em>Induksi Kuat dan Definisi Rekursif</em> (Bidang 01. MATEMATIKA — Cabang 05. Logika Matematika — Rumpun 03. Pembuktian Matematis). Cakupan buku meliputi keterbatasan induksi biasa, Prinsip Induksi Kuat, Prinsip Terurut Baik (Well-Ordering Principle), faktorisasi dan Teorema Dasar Aritmetika, barisan Fibonacci dan rekurensi linear, permainan kombinatorik dan Sprague-Grundy, fondasi definisi rekursif, himpunan dan bahasa formal rekursif, fungsi Euclid/Ackermann/Catalan, induksi struktural pada string/pohon/ekspresi, diagnosis kesalahan klasik, workshop pembuktian, perbandingan strategi induksi, pemodelan rekursif termasuk Teorema Lamé, serta kajian kasus tukar uang koin dan Teorema Frobenius.</p>
+
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas prinsip induksi kuat, kesetaraannya dengan Prinsip Urutan Baik (<em>Well-Ordering Principle</em>), definisi rekursif (bilangan, barisan, himpunan, dan fungsi), induksi struktural dasar, serta kajian kasus pembagian koin dan soal cerita rekursif. Induksi matematika biasa (dasar) dibahas pada Buku 18, struktur sintaksis formula proposisi dibahas pada Buku 07, dan pemrograman rekursif tingkat lanjut berada pada cabang Ilmu Komputer.</p>
-
-<ol>
-  <li>Bab 1: Batas induksi biasa (6 subbab)</li>
-  <li>Bab 2: Gagasan induksi kuat (5 subbab)</li>
-  <li>Bab 3: Struktur bukti induksi kuat (5 subbab)</li>
-  <li>Bab 4: Induksi kuat pada faktorisasi dan bilangan (6 subbab)</li>
-  <li>Bab 5: Induksi kuat pada barisan Fibonacci (5 subbab)</li>
-  <li>Bab 6: Induksi kuat pada permainan dan invarian diskret (5 subbab)</li>
-  <li>Bab 7: Definisi rekursif (6 subbab)</li>
-  <li>Bab 8: Barisan yang didefinisikan rekursif (5 subbab)</li>
-  <li>Bab 9: Himpunan yang didefinisikan rekursif (5 subbab)</li>
-  <li>Bab 10: Fungsi rekursif pada bilangan dan struktur (6 subbab)</li>
-  <li>Bab 11: Membuktikan sifat definisi rekursif (5 subbab)</li>
-  <li>Bab 12: Hubungan induksi kuat dan definisi rekursif (5 subbab)</li>
-  <li>Bab 13: Kesalahan umum induksi kuat (6 subbab)</li>
-  <li>Bab 14: Latihan induksi kuat (5 subbab)</li>
-  <li>Bab 15: Latihan definisi rekursif (5 subbab)</li>
-  <li>Bab 16: Membandingkan induksi biasa, kuat, dan urutan baik (6 subbab)</li>
-  <li>Bab 17: Soal cerita rekursif (5 subbab)</li>
-  <li>Bab 18: Kajian kasus pembagian uang koin dan prangko (5 subbab)</li>
-</ol>
+<p><strong>Batas Cakupan:</strong> induksi kuat, Prinsip Terurut Baik, definisi rekursif, induksi struktural, dan pembuktian sifat formula/objek rekursif; induksi matematis dasar menjadi milik Buku 18, implementasi algoritma rekursif lanjut dan struktur data memori menjadi milik cabang Ilmu Komputer, serta semantik tabel kebenaran formula proposisi menjadi milik Buku 07.</p>
 
 <details>
-<summary><h2>Bab 1: Batas induksi biasa</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan keadaan ketika pembuktian induksi biasa tidak langsung cocok dengan ketergantungan suatu masalah. Fokusnya ialah mengenali kebutuhan akan informasi dari beberapa indeks sebelumnya, bukan mengembangkan teori induksi kuat secara lengkap.</p>
+<summary><h2>Bab 1: Batas Induksi Biasa dan Motivasi Asumsi Kuat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah secara presisi titik gagal induksi matematis biasa ketika langkah transisi menuntut lebih dari satu pendahulu, lalu memotivasi perluasan hipotesis induksi tanpa mengulang prosedur induksi dasar Buku 18.</p>
+
   <details>
-  <summary><h3>A. Mengapa hipotesis satu langkah P(k) tidak selalu cukup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan bentuk logis induksi biasa dari jenis informasi yang mungkin diperlukan pada langkah induksi. Perhatian utamanya ialah ketergantungan pada nilai selain indeks tepat sebelumnya.</p>
+  <summary><h3>A. Ketergantungan tunggal P(k) menuju P(k+1)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan kembali kontrak logis satu langkah pada induksi biasa sebagai patokan pembanding sebelum masuk ke kasus banyak pendahulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali bahwa hipotesis $P(k)$ hanya menyediakan klaim pada satu indeks, sehingga belum tentu dapat membenarkan klaim pada $k+1$.</p>
-  <h4>Poin bahasan</h4><ul><li>Langkah induksi biasa mengasumsikan $P(k)$ untuk membuktikan $P(k+1)$.</li><li>Rumus yang mengacu pada beberapa indeks dapat memerlukan beberapa klaim terdahulu.</li><li>Kegagalan penggunaan hipotesis bukan bukti bahwa pernyataan yang hendak dibuktikan salah.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pernyataan $P(n)$ pada bilangan bulat $n\ge n_0$, induksi biasa memakai basis $P(n_0)$ dan implikasi $P(k)\Rightarrow P(k+1)$. Hipotesis induksi pada langkah itu hanya menyatakan $P(k)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa bentuk objek pada indeks $k+1$. Jika rumusnya bergantung pada indeks yang lebih kecil dari $k$, tentukan apakah informasi tersebut dapat diturunkan dari $P(k)$; jika tidak, ubah strategi pembuktian atau gunakan prinsip yang sesuai. Kerangka ini sejalan dengan pembahasan induksi Hammack (2018), Bab 10, dan Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $a_0=2$ dan $a_1=3$, tetapkan $a_n=a_{n-1}+a_{n-2}$. Diperoleh $a_2=3+2=5$, $a_3=5+3=8$, dan $a_4=8+5=13$. Menghitung $a_3$ memerlukan $a_2$ dan $a_1$ secara serentak, bukan hanya data $a_2$ tanpa informasi suku sebelumnya.</li><li><strong>Latihan 1:</strong> Jelaskan informasi terdahulu yang diperlukan untuk menghitung $a_4$.</li><li><strong>Latihan 2:</strong> Bedakan masalah pada hipotesis induksi dari kesalahan aritmetika.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membuktikan teorema induksi kuat atau membahas algoritme rekursif.</p>
-  <h4>Keterkaitan</h4><p>Pembahasan mengantar ke induksi kuat pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Levin (2021), bagian *Induction*.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa mengetahui $P(k)$ otomatis memberi semua klaim $P(j)$ untuk $j&lt;k$. Kesimpulan tersebut memerlukan argumen tambahan.</p>
+  <h4>Tujuan</h4>
+  <p>Memetakan ketergantungan tunggal implikasi P(k) → P(k+1) pada suatu klaim aritmetika dan mengidentifikasi alasan rantai domino tersebut putus bila suku sebelumnya belum cukup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur implikasi lokal P(k) → P(k+1) yang hanya membuka satu kotak informasi.</li>
+    <li>Perbedaan peran basis tunggal n0 dengan sifat tertutup operasi suksesor k ↦ k+1.</li>
+    <li>Identifikasi predikat yang ekspresi langkah selanjutnya merujuk tepat pada indeks k.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Predikat P(n) berindeks n ∈ ℤ_{≥ n0}; hipotesis induksi lemah (HIL) mengasumsikan P(k) benar untuk satu bilangan bulat tetap k ≥ n0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis ulang bentuk eksplisit P(k) dan P(k+1). 2. Tandai setiap suku dalam P(k+1) yang indeksnya lebih kecil dari k+1. 3. Periksa apakah seluruh indeks yang muncul hanya {k}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada identitas jumlah deret 1+3+…+(2n−1)=n², langkah k+1 hanya memerlukan satu suku sebelumnya yaitu P(k): (k²)+(2k+1)=(k+1)². Latihan: Periksa himpunan indeks pendahulu yang dibutuhkan untuk membuktikan 2^n &gt; n untuk n ≥ 1. Kunci: Hanya {k}, sebab 2^{k+1}=2·2^k &gt; 2k ≥ k+1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau struktur ketergantungan indeks satu titik; teknik pengerjaan lengkap induksi biasa sudah tuntas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan langsung dari Buku 18 (Induksi Matematis Dasar) menuju keterbatasan pada Subbab 1.B. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kegagalan induksi biasa berarti pernyataan target pasti salah, padahal sering kali hanya asumsi hipotesisnya yang terlalu sempit.</p>
   </details>
+
   <details>
-  <summary><h3>B. Kasus barisan rekursif berketergantungan dua suku</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperlihatkan mengapa barisan yang didefinisikan dari dua suku sebelumnya biasanya memerlukan lebih dari satu kasus dasar. Contohnya berfungsi sebagai pemeriksaan struktur ketergantungan, bukan sebagai pengantar teori barisan yang luas.</p>
+  <summary><h3>B. Kebuntuan saat langkah bergantung pada dua kasus sebelumnya</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan kegagalan struktural HIL pada relasi yang menuntut dua nilai pendahulu sekaligus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan jumlah kasus dasar yang dibutuhkan ketika definisi rekursif memakai dua suku terdahulu.</p>
-  <h4>Poin bahasan</h4><ul><li>Definisi rekursif harus menyediakan nilai awal bagi semua indeks yang dirujuk.</li><li>Langkah pembuktian perlu mencocokkan hipotesis dengan ketergantungan definisi.</li><li>Kasus dasar tambahan mencegah langkah awal memakai suku yang belum didefinisikan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan barisan memenuhi $u_{n+2}=u_{n+1}+u_n$ untuk $n\ge0$. Untuk menentukan suku-sukunya, diperlukan nilai $u_0$ dan $u_1$; untuk pembuktian sifat umum, hipotesis dapat memuat kedua indeks terdahulu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan indeks awal, tulis secara eksplisit seluruh indeks yang dirujuk, lalu pilih basis dan hipotesis yang mencakup indeks tersebut. Definisi dan fungsi rekursif pada bilangan bulat nonnegatif dibahas oleh Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3; pembahasan umum relasi rekurensi juga tersedia dalam Levin (2021), bagian *Solving Recurrence Relations*.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Ambil $u_0=1$, $u_1=4$, dan $u_{n+2}=u_{n+1}+u_n$. Maka $u_2=4+1=5$, $u_3=5+4=9$, dan $u_4=9+5=14$. Untuk memperoleh $u_4$, dipakai dua suku sebelumnya.</li><li><strong>Latihan 1:</strong> Dengan data yang sama, hitung $u_5$.</li><li><strong>Latihan 2:</strong> Nyatakan dua kasus dasar untuk klaim yang berlaku mulai $n=0$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rumus tertutup, pertumbuhan asimtotik, atau pemrograman rekursif.</p>
-  <h4>Keterkaitan</h4><p>Topik ini menghubungkan induksi dengan definisi rekursif, tetapi tetap berbeda dari pembuktian struktur formula proposisi dalam Buku 07.</p>
-  <h4>Kesalahan umum</h4><p>Memulai langkah pembuktian pada indeks yang membuat salah satu suku terdahulu belum tercakup dalam basis atau hipotesis.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara eksplisit mengapa pembuktian klaim yang memuat relasi orde dua macet ketika hanya P(k) yang tersedia sebagai premis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Analisis barisan a_n = a_{n-1} + a_{n-2} dengan syarat awal a_0 = 1, a_1 = 2.</li>
+    <li>Munculnya dua variabel tak diketahui (a_k dan a_{k-1}) saat menilai P(k+1).</li>
+    <li>Kebutuhan minimum dua basis awal agar transisi pertama k=1 tidak melompat ke indeks negatif.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketergantungan orde dua berarti evaluasi P(k+1) membutuhkan kebenaran pasangan berurutan (P(k−1) ∧ P(k)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusikan n = k+1 ke dalam rumus rekurensi. 2. Kelompokkan seluruh suku berindeks &lt; k+1. 3. Jika muncul k−1, nyatakan HIL tak mencukupi tanpa asumsi tambahan P(k−1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a_0=1, a_1=2, a_n = 2a_{n-1} − a_{n-2}, klaim a_n = n+1 membutuhkan a_{k+1}=2a_k−a_{k-1}=2(k+1)−k=k+2; HIL saja tak memberi nilai a_{k-1}. Latihan: Tentukan pasangan indeks pendahulu untuk membuktikan b_n ganjil bila b_1=1, b_2=3, b_n = b_{n-1} + 2b_{n-2}. Kunci: {k, k−1}, dengan dua basis n=1 dan n=2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas diagnosis kebutuhan dua kasus saja; bukti penuh rumus eksplisit barisan Fibonacci dibahas khusus di Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan analisis satu-titik Subbab 1.A dan menyiapkan konsep basis rentang pada Bab 2. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Diam-diam memakai P(k−1) di dalam langkah induksi padahal di awal langkah hanya menyatakan asumsi untuk P(k).</p>
   </details>
+
   <details>
-  <summary><h3>C. Contoh faktorisasi bilangan bulat yang melompati k</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan faktorisasi untuk menunjukkan bahwa pemecahan objek berukuran $k+1$ dapat menghasilkan bagian yang lebih kecil dan tidak sama dengan $k$. Contoh tersebut menjelaskan ketidakcocokan hipotesis satu langkah dengan kebutuhan pembuktian.</p>
+  <summary><h3>C. Faktorisasi bilangan bulat yang melompat ke pembagi jauh lebih kecil</h3></summary>
+  <p><strong>Catatan:</strong> Mengilustrasikan situasi ketika indeks pendahulu tidak berjarak tetap (k−1 atau k−2), melainkan bergantung pada pembagi non-trivial bilangan komposit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa klaim mengenai semua bilangan bulat dapat memerlukan informasi pada indeks yang lebih kecil, bukan hanya indeks tepat sebelumnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Faktorisasi dapat menghasilkan faktor yang jauh lebih kecil daripada bilangan semula.</li><li>Hipotesis $P(k)$ sendiri tidak menyatakan $P(j)$ untuk setiap $j&lt;k$.</li><li>Argumen perlu menghubungkan faktor-faktor dengan rentang indeks yang benar.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ambil $P(n)$ sebagai pernyataan bahwa $n\ge2$ dapat ditulis sebagai hasil kali bilangan prima. Untuk membuktikan $P(n)$ melalui faktorisasi, faktor-faktor komposit yang muncul perlu memiliki faktorisasi prima.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika $n$ bukan prima, tulis $n=ab$ dengan $1&lt;a,b&lt;n$. Untuk meneruskan argumen, diperlukan kebenaran klaim pada faktor yang lebih kecil. Prinsip ini berkaitan dengan pembuktian melalui induksi kuat pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=12$, pilih $12=3\cdot4$. Bilangan $3$ prima, sedangkan $4=2\cdot2$, sehingga $12=2\cdot2\cdot3$. Mengembangkan faktor $4$ memakai informasi tentang $4$, bukan semata-mata pernyataan pada indeks $11$.</li><li><strong>Latihan 1:</strong> Faktorkan $18$ menjadi hasil kali bilangan prima.</li><li><strong>Latihan 2:</strong> Untuk $n=20=4\cdot5$, tentukan faktor mana yang masih perlu diuraikan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membuktikan keunikan faktorisasi prima dan tidak mengembangkan teorema aritmetika dasar. Rujukan: Lehman, Leighton, &amp; Meyer (2015), <em>Mathematics for Computer Science</em>, §5.2; Hammack (2018), <em>Book of Proof</em>, Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Contoh ini memotivasi penggunaan induksi kuat, yang memperbolehkan pemakaian semua klaim pada indeks lebih kecil.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap fakta bahwa $a,b&lt;n$ membuat $P(a)$ dan $P(b)$ tersedia dari hipotesis $P(n-1)$ tanpa pembuktian atau asumsi yang lebih luas.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi loncatan indeks dinamis a, b ∈ {2,…,k} pada pemecahan bilangan komposit k+1 = a·b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan jarak loncatan tetap (k−c) dengan loncatan bergantung-nilai (pembagi sejati).</li>
+    <li>Pemecahan 12 = 3 × 4 yang tidak menyentuh 11 sama sekali.</li>
+    <li>Ketidakmungkinan menetapkan jumlah basis tetap untuk menangkap semua lompatan faktorisasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan komposit m &gt; 1 memiliki pasangan faktor a, b ∈ ℤ dengan 1 &lt; a &lt; m dan 1 &lt; b &lt; m sehingga m = ab.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji apakah k+1 prima atau komposit. 2. Bila komposit, tulis k+1 = a·b dengan 2 ≤ a, b ≤ k. 3. Perhatikan bahwa a dan b dapat berjarak sangat jauh dari k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan m = 100 merupakan hasil kali prima, faktorisasi 100 = 4 × 25 melompat ke indeks 4 dan 25, melewati 74 nilai di antaranya. Latihan: Cari dua pemecahan non-trivial dari 36 dan tunjukkan bahwa keduanya tak pernah merujuk pada 35. Kunci: 36 = 4 × 9 dan 36 = 6 × 6; semua faktor berada pada rentang [2, 35] dan jauh di bawah 35.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum membuktikan Teorema Dasar Aritmetika secara lengkap; pembuktian eksistensi dan ketunggalan diserahkan ke Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas motivasi Bab 1 dari loncatan tetap (1.B) ke loncatan variabel acak terbatas. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan setiap pembuktian sifat bilangan bulat cukup memeriksa faktorisasi n+1 lewat n.</p>
   </details>
+
   <details>
-  <summary><h3>D. Membandingkan jangkauan P(k) dan himpunan P(n0..k)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan asumsi tunggal pada langkah induksi biasa dari kumpulan asumsi pada induksi kuat. Perbandingan dinyatakan secara logis agar jangkauan masing-masing hipotesis tidak tertukar.</p>
+  <summary><h3>D. Permainan pengurangan dan indeks lompat tak tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan analisis langkah permainan sebagai contoh intuitif lompatan mundur yang tidak seragam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dengan tepat perbedaan antara mengasumsikan $P(k)$ saja dan mengasumsikan semua klaim dari indeks awal hingga $k$.</p>
-  <h4>Poin bahasan</h4><ul><li>Induksi biasa menggunakan satu pernyataan sebagai hipotesis langkah.</li><li>Induksi kuat menggunakan rentang pernyataan terdahulu.</li><li>Keduanya dapat membuktikan kesimpulan yang sama apabila langkah pembuktiannya sesuai.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk indeks awal $n_0$, notasi $P(n_0..k)$ berarti konjungsi $P(n_0)\land P(n_0+1)\land\cdots\land P(k)$. Ini berbeda dari satu pernyataan $P(k)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk implikasi yang hendak dibuktikan: induksi biasa memakai $P(k)\Rightarrow P(k+1)$; bentuk kuat memakai $(P(n_0)\land\cdots\land P(k))\Rightarrow P(k+1)$. Perbedaan ini dibahas pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $P(n)$ menyatakan $n\ge0$. Untuk $k=3$ dan $n_0=0$, $P(k)$ hanya menyatakan $3\ge0$, sedangkan $P(0..3)$ memuat empat klaim: $0\ge0$, $1\ge0$, $2\ge0$, dan $3\ge0$. Kedua bentuk memiliki jangkauan asumsi berbeda.</li><li><strong>Latihan 1:</strong> Tuliskan isi $P(2..5)$ sebagai konjungsi.</li><li><strong>Latihan 2:</strong> Nyatakan hipotesis induksi biasa untuk langkah dari $k=6$ ke $k+1$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ekuivalensi formal berbagai prinsip induksi atau pembuktian melalui keterurutan baik.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 2, membahas prinsip keterurutan baik; hubungan lebih lanjut dengan induksi kuat berada di luar uraian perbandingan dasar ini.</p>
-  <h4>Kesalahan umum</h4><p>Membaca notasi $P(n_0..k)$ sebagai satu klaim pada $k$, padahal notasi itu mencakup setiap indeks dalam rentang tersebut.</p>
+  <h4>Tujuan</h4>
+  <p>Memetakan pohon keadaan berukuran kecil dari suatu permainan pengurangan sederhana untuk melihat rentang lompatan mundur ke banyak posisi awal sekaligus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan pengurangan 1, 2, atau 3 batu per giliran dari tumpukan n batu.</li>
+    <li>Keterhubungan posisi n dengan tiga posisi lebih kecil {n−1, n−2, n−3}.</li>
+    <li>Penggunaan label Menang (M) dan Kalah (K) mundur menuju keadaan terminal n=0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Posisi kalah (P-position) adalah keadaan ketika pemain yang akan melangkah tidak punya opsi menuju posisi kalah lawan; posisi menang (N-position) memiliki minimal satu langkah ke posisi kalah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai n=0 sebagai K (bila pemain tak bisa melangkah kalah). 2. Untuk n ≥ 1, periksa apakah ada d ∈ {1,2,3} sehingga n−d ≥ 0 berstatus K. 3. Jika ada, n berstatus M; jika tidak, n berstatus K.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada permainan ambil 1–3 batu (yang mengambil terakhir menang), n=0→K, n=1,2,3→M, n=4→K, n=5,6,7→M, n=8→K. Latihan: Tentukan status n=9 dan n=12 serta himpunan indeks pendahulu yang dirujuk pada langkah n=12. Kunci: n=9 berstatus M (ambil 1 ke 8); n=12 berstatus K sebab 11, 10, 9 semuanya M.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau contoh motivasi skala kecil; teori invarian dan strategi pemenang dibahas sistematis pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyajikan contoh aplikasi non-aljabar yang melengkapi faktorisasi (1.C). Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan posisi n=4 sebagai menang hanya karena n=1 dapat dikalahkan, tanpa memeriksa seluruh opsi {1,2,3}.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mengidentifikasi kebutuhan banyak kasus dasar sekaligus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memberi cara praktis untuk mengenali jumlah kasus dasar dari indeks yang dirujuk dalam definisi atau langkah pembuktian. Kasus dasar berganda dibahas sebagai kebutuhan logis, bukan sebagai aturan bahwa semua bukti harus memiliki jumlah basis yang sama.</p>
+  <summary><h3>E. Perbedaan logis implikasi satu-titik dan implikasi seluruh-pendahulu</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum perbandingan logika predikat antara hipotesis lemah dan hipotesis kuat sebagai penutup bab motivasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kapan lebih dari satu nilai awal harus diperiksa sebelum pola pembuktian dapat berjalan.</p>
-  <h4>Poin bahasan</h4><ul><li>Indeks awal menentukan titik mulai pembuktian.</li><li>Rentang ketergantungan menentukan banyaknya nilai terdahulu yang perlu dijamin.</li><li>Kasus dasar dan langkah induksi harus mencakup indeks tanpa celah.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika langkah untuk membuktikan $P(n)$ merujuk pada $P(n-1)$ dan $P(n-2)$, maka pembuktian yang dimulai pada $n_0$ umumnya memerlukan basis pada $n_0$ dan $n_0+1$, lalu langkah untuk indeks berikutnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daftarkan indeks yang dibutuhkan oleh langkah, tentukan nilai terkecil yang mungkin dirujuk, lalu verifikasi kasus awal sampai langkah dapat diterapkan tanpa keluar dari rentang yang telah dibuktikan. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, membahas bentuk induksi yang memakai himpunan klaim terdahulu; Levin (2021), bagian *Induction*, juga menguraikan pola pembuktian induktif.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisikan $v_0=2$, $v_1=7$, dan $v_n=v_{n-1}+v_{n-2}$. Maka $v_2=7+2=9$ dan $v_3=9+7=16$. Untuk memulai pola dari $n=2$, kedua basis, $v_0$ dan $v_1$, sudah tersedia.</li><li><strong>Latihan 1:</strong> Hitung $v_4$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa satu nilai awal tidak cukup untuk mendefinisikan seluruh barisan ini.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan rumus umum jumlah basis untuk setiap jenis relasi rekurensi.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dibahas pula oleh Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3, dengan konteks yang lebih luas daripada induksi dasar.</p>
-  <h4>Kesalahan umum</h4><p>Memeriksa basis pertama saja, lalu menggunakan langkah yang membutuhkan nilai awal kedua yang belum diperiksa.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan formula berkuantor untuk kedua bentuk implikasi induksi dan membandingkan kemudahan penurunan langkah induktifnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk kuantor HIL: ∀k ≥ n0, P(k) → P(k+1).</li>
+    <li>Bentuk kuantor HIK: ∀k ≥ n0, (∀j ∈ {n0,…,k}, P(j)) → P(k+1).</li>
+    <li>Alasan mengapa memperluas anteseden mempermudah penurunan konsekuen tanpa melemahkan ketepatan logis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Anteseden konjungtif pada induksi kuat ditulis ⋀_{j=n0}^{k} P(j); implikasi A → B makin mudah dibuktikan ketika A semakin kuat (mengandung lebih banyak informasi benar).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis implikasi HIL dan HIK berdampingan. 2. Bandingkan himpunan informasi yang tersedia di ruas kiri. 3. Pastikan himpunan kasus j selalu dibatasi di bawah oleh n0 agar tidak merujuk keluar domain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika P(k) benar dan kita juga tahu P(n0),…,P(k−1) benar, maka bukti P(k) → P(k+1) otomatis sah dipakai sebagai kasus khusus HIK. Latihan: Mengapa pernyataan HIK tidak berarti 'mengandaikan apa yang ingin dibuktikan' (circular reasoning)? Kunci: Karena untuk k+1, hipotesis hanya mencakup j ≤ k (strictly smaller), bukan j = k+1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian ekuivalensi penuh kedua prinsip tidak dituntaskan di sini; dikerjakan di Bab 2 dan Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup motivasi Bab 1 dan langsung melandasi definisi formal di Bab 2. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan rentang kuantor j ≤ k+1 di dalam hipotesis induksi kuat sehingga jatuh ke penalaran melingkar.</p>
   </details>
-  <details>
-  <summary><h3>F. Batas cakupan terhadap Buku 18 (induksi matematika dasar)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas materi bab dalam rangkaian buku. Tujuannya ialah memisahkan pengenalan keterbatasan induksi satu langkah dari pembahasan lengkap induksi dasar, struktur formula, dan pemrograman rekursif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan materi yang menjadi prasyarat atau kelanjutan, tanpa mengulang cakupan Buku 18 maupun mengambil materi dari buku lain.</p>
-  <h4>Poin bahasan</h4><ul><li>Buku 18 menempatkan pembahasan induksi matematika dasar.</li><li>Struktur formula proposisi termasuk cakupan Buku 07.</li><li>Rekursi tingkat lanjut dalam pemrograman termasuk cabang Ilmu Komputer.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dalam bab ini, “batas induksi biasa” berarti keterbatasan informasi hipotesis tunggal $P(k)$ untuk langkah tertentu, bukan penolakan terhadap validitas prinsip induksi biasa.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan kerangka dasar basis dan langkah untuk masalah yang memang menghubungkan $P(k)$ dengan $P(k+1)$. Jika dependensi memerlukan indeks lain, nyatakan kebutuhan itu secara eksplisit dan rujuk pembahasan induksi kuat atau rekursi yang relevan. Rujukan pokoknya ialah Hammack (2018), Bab 10; Lehman, Leighton, dan Meyer (2015), Bab 2, §5.2–5.3, Bab 6 §6.1 dan §6.3; serta Levin (2021), bagian *Induction* dan *Solving Recurrence Relations*.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $w_0=3$ dan $w_{n+1}=w_n+4$, diperoleh $w_1=3+4=7$ dan $w_2=7+4=11$. Perhitungan berurutan ini hanya memerlukan suku sebelumnya, sehingga sesuai dengan pola satu langkah.</li><li><strong>Latihan 1:</strong> Hitung $w_3$.</li><li><strong>Latihan 2:</strong> Tentukan apakah definisi $x_{n+2}=x_{n+1}+x_n$ memiliki pola ketergantungan yang sama.</li></ul>
-  <h4>Batas Cakupan</h4><p>Bab ini tidak menggantikan Buku 18, membahas konstruksi formula proposisi Buku 07, atau mengajarkan pemrograman rekursif tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Pembaca dapat memakai rujukan induksi dan rekursi yang disebutkan untuk memperdalam teknik sesuai kebutuhan materi berikutnya.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan contoh ketergantungan beberapa suku dengan bukti bahwa induksi matematika dasar tidak sah. Yang perlu disesuaikan ialah bentuk hipotesis dan strategi pembuktian.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Gagasan induksi kuat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas bentuk induksi kuat, pemilihan basis, dan hubungannya dengan Prinsip Urutan Baik. Pembahasan dibatasi pada pembuktian atas bilangan bulat, bukan induksi struktural atas formula atau pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 2: Prinsip Induksi Kuat dan Prinsip Terurut Baik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan Prinsip Induksi Kuat secara aksiomatis, menjelaskan kebutuhan basis rentang, serta membuktikan hubungannya dengan Prinsip Terurut Baik (Well-Ordering Principle) pada bilangan bulat nonnegatif.</p>
+
   <details>
-  <summary><h3>A. Pernyataan formal Prinsip Induksi Kuat pada bilangan bulat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merumuskan induksi kuat untuk membuktikan pernyataan pada semua bilangan bulat mulai dari suatu batas awal. Fokusnya adalah ketergantungan langkah induksi pada seluruh kasus sebelumnya, bukan hanya kasus tepat sebelumnya.</p>
+  <summary><h3>A. Perumusan formal Prinsip Induksi Kuat (Second Principle)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan versi resmi induksi kuat lengkap untuk domain integer mulai dari titik awal sembarang n0.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami syarat yang cukup untuk menyimpulkan bahwa suatu predikat berlaku bagi setiap bilangan bulat dalam rentang yang dimulai pada $n_0$.</p>
-  <h4>Poin bahasan</h4><ul><li>Predikat dan batas awal.</li><li>Asumsi semua kasus terdahulu.</li><li>Kesimpulan untuk kasus berikutnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $P(n)$ suatu pernyataan untuk bilangan bulat $n\ge n_0$. Prinsip Induksi Kuat menyatakan bahwa jika $P(n_0)$ benar dan, untuk setiap $k\ge n_0$, kebenaran $P(j)$ bagi semua $n_0\le j\le k$ mengakibatkan $P(k+1)$, maka $P(n)$ benar untuk semua $n\ge n_0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis basis, nyatakan hipotesis induksi untuk seluruh indeks dari $n_0$ sampai $k$, lalu gunakan hipotesis tersebut untuk membuktikan $P(k+1)$. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10, membahas pola pembuktian induksi ini.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Buktikan setiap bilangan bulat $n\ge2$ adalah hasil kali bilangan prima atau dirinya prima. Untuk $n=12$, faktorisasi yang dimaksud ialah $12=2\cdot2\cdot3$; pembuktian umum memakai induksi kuat: jika $n$ komposit, tulis $n=ab$ dengan $2\le a,b&lt;n$, lalu terapkan hipotesis pada faktor-faktor itu.</li><li><strong>Latihan 1:</strong> Buktikan setiap bilangan bulat $n\ge2$ memiliki faktor prima.</li><li><strong>Latihan 2:</strong> Nyatakan basis dan hipotesis induksi kuat untuk pernyataan tentang jumlah pembagi positif $n$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Faktorisasi di sini hanya digunakan untuk menjelaskan struktur bukti, bukan untuk mengembangkan teori bilangan prima.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), bagian *Induction*, menyajikan induksi dalam konteks matematika diskret; induksi dasar juga dibahas dalam Buku 18.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap hipotesis hanya menyatakan $P(k)$. Dalam induksi kuat, asumsi yang tersedia mencakup seluruh indeks terdahulu yang berada dalam rentang.</p>
+  <h4>Tujuan</h4>
+  <p>Menyatakan dua syarat formal Prinsip Induksi Kuat beserta bentuk logisnya dan membedakan varian dengan basis eksplisit vs basis implisit (kosong).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan resmi (P(n0) ∧ ∀k≥n0 [(∀j, n0≤j≤k → P(j)) → P(k+1)]) → ∀n≥n0 P(n).</li>
+    <li>Varian kompak tanpa basis eksplisit: ∀m≥n0 [(∀j, n0≤j&lt;m → P(j)) → P(m)].</li>
+    <li>Penggunaan terminologi baku: induksi kuat, induksi lengkap, atau prinsip kedua.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk n0 ∈ ℤ tetap dan predikat P(n) atas domain ℤ_{≥ n0}, himpunan kebenaran T = {n ∈ ℤ_{≥ n0} : P(n) benar}.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan domain terurut baik dengan elemen minimum n0. 2. Buktikan basis P(n0). 3. Ambil k ≥ n0 sembarang, asumsikan P(j) benar untuk setiap n0 ≤ j ≤ k, lalu buktikan P(k+1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada varian kompak, untuk m = n0 kondisi j &lt; n0 dalam ℤ_{≥ n0} adalah kosong (vacuously true), sehingga pembuktian implikasi langsung menuntut bukti P(n0) tanpa asumsi apa pun. Latihan: Tulis bentuk formal Prinsip Induksi Kuat untuk domain n ≥ 3. Kunci: [P(3) ∧ ∀k≥3 ((∀j, 3≤j≤k → P(j)) → P(k+1))] → ∀n≥3 P(n).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada domain bilangan bulat dengan batas bawah n0; tidak berlaku untuk himpunan ℝ atau ℚ dengan urutan biasa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengformalkan gagasan yang dimotivasi di Bab 1 dan dipakai sebagai template di Bab 3. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis bahwa Prinsip Induksi Kuat berlaku pada seluruh bilangan rasional positif karena setiap dua rasional masih bisa diurutkan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Peran langkah dasar tunggal vs langkah dasar ganda</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa banyaknya kasus dasar bergantung pada aturan peralihan yang digunakan. Contoh bilangan Fibonacci memperlihatkan mengapa satu kasus dasar kadang tidak cukup untuk memulai pembuktian.</p>
+  <summary><h3>B. Peran basis ganda atau basis rentang [n0, n1]</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan langkah induksi membutuhkan lebih dari satu kasus basis berturut-turut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan jumlah basis yang diperlukan agar langkah induksi mencakup kasus pertama yang hendak dibuktikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Hubungan antara indeks dan aturan rekurensi.</li><li>Basis tunggal untuk ketergantungan satu langkah.</li><li>Basis ganda untuk ketergantungan dua langkah.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisikan barisan Fibonacci dengan $F_0=0$, $F_1=1$, dan $F_n=F_{n-1}+F_{n-2}$ untuk $n\ge2$. Dua nilai awal dibutuhkan karena rumus untuk suku berikutnya merujuk pada dua suku sebelumnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan sifat $P(n)$ memakai aturan dua langkah, buktikan basis pada dua indeks awal yang sesuai. Pada langkah induksi, asumsikan sifat benar bagi indeks terdahulu yang diperlukan, lalu gunakan aturan rekurensi. Levin (2021), bagian *Induction* dan *Solving Recurrence Relations*, membahas konteks induksi dan rekurensi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dengan nilai awal tersebut, $F_2=F_1+F_0=1+0=1$, $F_3=F_2+F_1=1+1=2$, dan $F_4=F_3+F_2=2+1=3$. Untuk menunjukkan $F_n\ge1$ bagi $n\ge1$, periksa $F_1=1$ dan $F_2=1$; untuk $n\ge3$, jumlah dua suku positif sebelumnya juga positif.</li><li><strong>Latihan 1:</strong> Hitung $F_5$ dan tunjukkan nilai mana yang diperlukan untuk memperolehnya.</li><li><strong>Latihan 2:</strong> Untuk aturan $a_n=a_{n-1}+2$, tentukan apakah pembuktian sifatnya memerlukan satu atau dua basis.</li></ul>
-  <h4>Batas Cakupan</h4><p>Rekurensi dipakai untuk memperjelas kebutuhan basis, bukan untuk membahas teknik umum penyelesaian persamaan rekurensi.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), §5.2–5.3, menjelaskan induksi kuat; Levin (2021) menghubungkannya dengan rekurensi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memilih jumlah basis hanya berdasarkan kebiasaan. Cocokkan basis dengan indeks terendah yang dibutuhkan oleh aturan peralihan.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan secara tepat batas atas basis n1 berdasarkan selisih indeks terjauh pada langkah induktif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan penentuan lebar basis: jika langkah k+1 mundur sejauh r (memakai k+1−r), maka perlu r basis berturut-turut.</li>
+    <li>Verifikasi bahwa setiap k ≥ n1 menjamin k+1−r ≥ n0.</li>
+    <li>Perbedaan basis wajib dengan verifikasi ekstra untuk tujuan pedagogis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Basis rentang [n0, n1] terdiri atas pembuktian langsung P(n0), P(n0+1), …, P(n1) sehingga langkah induktif dimulai dari k ≥ n1 (yakni m = k+1 ≥ n1+1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan langkah mundur maksimum r pada argumen induktif. 2. Setel n1 = n0 + r − 1. 3. Uji P(n) langsung untuk n = n0, n0+1, …, n1. 4. Jalankan langkah induktif untuk m ≥ n1 + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk menunjukkan setiap n ≥ 8 dapat dibentuk dari koin 3 dan 5, argumen P(m) ← P(m−3) memiliki r = 3, sehingga butuh basis n ∈ {8, 9, 10}. Latihan: Berapa banyak basis minimal jika langkah induktif menggunakan P(m−4)? Kunci: 4 basis berturut-turut (n0, n0+1, n0+2, n0+3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Contoh koin di sini hanya untuk menghitung lebar basis; kajian menyeluruh Frobenius dan koin ada di Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung Subbab 2.A dengan ketelitian desain langkah induksi di Bab 3. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji n=8 dan n=9 lalu mengklaim P(m−3) sah untuk semua m ≥ 10, padahal saat m=10 nilai m−3=7 keluar dari domain.</p>
   </details>
+
   <details>
-  <summary><h3>C. Ilustrasi representasi bilangan dengan keping 3 dan 5</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan keping bernilai 3 dan 5 untuk memperlihatkan induksi kuat dalam masalah representasi bilangan. Pembuktian menentukan ambang mulai kapan semua bilangan bulat dapat dibentuk.</p>
+  <summary><h3>C. Prinsip Terurut Baik (Well-Ordering Principle) pada bilangan bulat nonnegatif</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan WOP sebagai sifat dasar himpunan bilangan cacah ℕ = {0, 1, 2, …}.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan induksi kuat untuk membuktikan keberadaan representasi sebagai jumlah keping bernilai tetap.</p>
-  <h4>Poin bahasan</h4><ul><li>Representasi sebagai kombinasi bilangan bulat tak negatif.</li><li>Penentuan basis berurutan.</li><li>Pengurangan nilai keping untuk langkah induksi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan $n$ dapat dibentuk dengan keping 3 dan 5 jika terdapat bilangan bulat tak negatif $a,b$ sehingga $n=3a+5b$. Keping boleh digunakan berulang kali.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buktikan bahwa setiap $n\ge8$ dapat dibentuk. Basisnya ialah $8=3+5$, $9=3+3+3$, dan $10=5+5$. Untuk $n\ge11$, hipotesis induksi memberi representasi bagi $n-3\ge8$; tambahkan satu keping 3. Prinsip ini sejalan dengan pembahasan induksi kuat dalam Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=14$, gunakan $14=3+3+3+5$, yaitu tiga keping 3 dan satu keping 5.</li><li><strong>Latihan 1:</strong> Tulis representasi 17 sebagai jumlah keping 3 dan 5.</li><li><strong>Latihan 2:</strong> Periksa apakah 7 dapat dibentuk, dan jelaskan alasannya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Argumen ini hanya membuktikan keberadaan representasi mulai dari 8, bukan menentukan representasi dengan jumlah keping minimum.</p>
-  <h4>Keterkaitan</h4><p>Contoh ini menunjukkan bahwa langkah induksi dapat mengurangi bilangan beberapa satuan, sehingga memerlukan rentang kasus terdahulu, bukan semata-mata kasus sebelumnya.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menghilangkan pemeriksaan 8, 9, dan 10. Ketiganya memastikan bahwa pengurangan 3 pada langkah induksi tetap berakhir pada bilangan yang sudah tercakup.</p>
+  <h4>Tujuan</h4>
+  <p>Mengenali himpunan mana yang terurut baik dan memakai WOP untuk menyusun strategi bukti elemen terkecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi: setiap himpunan bagian tak kosong S ⊆ ℕ mempunyai elemen terkecil m ∈ S.</li>
+    <li>Contoh tandingan: ℤ, ℚ_{&gt;0}, dan interval terbuka (0, 1) tidak terurut baik terhadap ≤.</li>
+    <li>Kaitan ketiadaan barisan turun tak hingga a_1 &gt; a_2 &gt; a_3 &gt; … di ℕ.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elemen m ∈ S disebut elemen minimum (least element) bila ∀x ∈ S berlaku m ≤ x. Himpunan (A, ≤) terurut baik bila setiap subhimpunan tak kosongnya memiliki elemen minimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Definisikan himpunan penyangkal S = {n ∈ ℕ : ¬P(n)}. 2. Andaikan S ≠ ∅. 3. Ambil elemen terkecil m = min(S). 4. Hasilkan elemen s ∈ S dengan s &lt; m untuk memperoleh kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Himpunan S = {3k + 1 : k ∈ ℕ, k ≥ 2} = {7, 10, 13, …} punya minimum 7. Sebaliknya, T = {1/n : n ∈ ℤ^+} ⊆ ℚ_{&gt;0} tak punya elemen minimum. Latihan: Buktikan tidak ada bilangan bulat positif x dengan 0 &lt; x &lt; 1 menggunakan WOP. Kunci: Misalkan S = {x ∈ ℤ^+ : 0 &lt; x &lt; 1} ≠ ∅ dan m = min(S). Maka 0 &lt; m² &lt; m &lt; 1, sehingga m² ∈ S namun m² &lt; m, kontradiksi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas WOP pada bilangan bulat dengan urutan biasa ≤; pengurutan baik transfinit dan Aksioma Pilihan di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat untuk pembuktian ekuivalensi pada Subbab 2.D. Sumber: Brilliant Math &amp; Science Wiki, 'The Well-ordering Principle' (https://brilliant.org/wiki/the-well-ordering-principle/).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan WOP pada himpunan S tanpa terlebih dahulu memastikan bahwa S ≠ ∅.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kesetaraan logis dengan Prinsip Urutan Baik (Well-Ordering)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan antara induksi kuat dan Prinsip Urutan Baik pada bilangan bulat tak negatif. Hubungan tersebut dapat dipahami melalui argumen kasus tandingan terkecil.</p>
+  <summary><h3>D. Pembuktian ekuivalensi WOP dengan induksi kuat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara formal bahwa WOP dan Prinsip Induksi Kuat sama-sama kuat secara logika.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami mengapa induksi kuat dan Prinsip Urutan Baik memberikan daya pembuktian yang setara.</p>
-  <h4>Poin bahasan</h4><ul><li>Setiap himpunan tak kosong bilangan bulat tak negatif memiliki anggota terkecil.</li><li>Kontradiksi dari kasus tandingan terkecil.</li><li>Konversi gagasan induksi menjadi argumen keterurutan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Prinsip Urutan Baik menyatakan bahwa setiap himpunan tak kosong bilangan bulat tak negatif mempunyai elemen terkecil. Untuk suatu predikat $P(n)$, kasus tandingan ialah indeks $n$ yang membuat $P(n)$ salah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Andaikan basis dan langkah induksi kuat berlaku, tetapi ada kasus tandingan. Pilih kasus tandingan terkecil $m$. Karena basis benar, $m$ bukan indeks basis. Semua indeks yang lebih kecil memenuhi $P$, sehingga langkah induksi membuktikan $P(m)$, kontradiksi. Sebaliknya, bila Prinsip Urutan Baik berlaku, himpunan kasus tandingan yang tidak kosong memiliki elemen terkecil; argumen yang sama menghasilkan kontradiksi. Lehman, Leighton, dan Meyer (2015), Bab 2, membahas Prinsip Urutan Baik, sedangkan §5.2–5.3 membahas induksi kuat.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk pernyataan “setiap $n\ge4$ dapat ditulis sebagai jumlah bilangan 1 dan 4”, kasus $n=6$ memiliki representasi $6=1+1+4$. Dalam argumen kasus terkecil, jika 6 dianggap kasus tandingan, indeks terdahulu yang relevan, termasuk 5, harus diperiksa sebelum langkah pengurangan diterapkan.</li><li><strong>Latihan 1:</strong> Rumuskan kontradiksi yang timbul jika kasus tandingan terkecil melebihi batas basis.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa himpunan kosong tidak memiliki kasus tandingan terkecil.</li></ul>
-  <h4>Batas Cakupan</h4><p>Uraian ini membahas kesetaraan pada bilangan bulat tak negatif, bukan generalisasi ke semua himpunan terurut.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Urutan Baik memberi bentuk alternatif bagi pembuktian induksi yang dijelaskan dalam sumber MIT 6.042J.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyebut kasus terkecil tanpa memastikan bahwa himpunan kasus tandingan tidak kosong dan seluruh indeksnya berada dalam domain yang memiliki Prinsip Urutan Baik.</p>
+  <h4>Tujuan</h4>
+  <p>Menyusun bukti dua arah WOP ⇒ Induksi Kuat dan Induksi Kuat ⇒ WOP tanpa penalaran melingkar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah 1 (WOP ⇒ SPI): misalkan himpunan penyangkal S tak kosong, ambil minimum m, lalu pakai hipotesis j &lt; m.</li>
+    <li>Arah 2 (SPI ⇒ WOP): ambil S ⊆ ℕ tanpa elemen minimum, buktikan ∀n ∈ ℕ, n ∉ S via induksi kuat.</li>
+    <li>Implikasi filosofis: WOP, induksi biasa, dan induksi kuat mengekspresikan sifat struktural yang sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua prinsip aksiomatis A dan B ekuivalen secara logis (A ⇔ B) bila A ⊢ B dan B ⊢ A sama-sama dapat diturunkan dalam logika predikat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. WOP ⇒ SPI: Asumsikan (1) P(0) dan (2) ∀k [(∀j≤k, P(j)) → P(k+1)]. Bentuk S={n:¬P(n)}; jika S≠∅, m=min(S)&gt;0; maka semua j&lt;m berada di luar S sehingga P(m) benar, kontradiksi. 2. SPI ⇒ WOP: Misalkan S tanpa minimum; definisikan P(n)≡(n∉S). Jika ∀j≤k, j∉S maka k+1 tak mungkin di S (bila ada, ia menjadi minimum), jadi ∀n, n∉S sehingga S=∅.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada langkah SPI ⇒ WOP untuk n=0, bila 0 ∈ S maka 0 otomatis menjadi elemen minimum S karena tidak ada anggota ℕ lebih kecil dari 0, bertentangan dengan asumsi S tak punya minimum. Latihan: Mengapa pada arah WOP ⇒ SPI, kita harus memeriksa m ≠ 0 sebelum menulis m = k + 1? Kunci: Agar k = m − 1 tetap berada dalam domain ℕ = {0, 1, 2, …}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menuntaskan ekuivalensi dua arah WOP ↔ SPI; siklus segitiga lengkap dengan induksi lemah disatukan pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung Subbab 2.A dan 2.C; menjadi dasar pertukaran metode di Bab 16 dan 18. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai WOP secara tersirat ketika membuktikan arah SPI ⇒ WOP sehingga buktinya menjadi sirkular.</p>
   </details>
+
   <details>
-  <summary><h3>E. Menentukan himpunan basis minimal dari aturan reduksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas cara memilih basis dari aturan yang mereduksi indeks menjadi beberapa indeks lebih kecil. Istilah minimal merujuk pada basis yang diperlukan oleh aturan yang ditetapkan, bukan pada klaim bahwa tidak ada skema pembuktian lain.</p>
+  <summary><h3>E. Ilustrasi representasi biner melalui asumsi seluruh bilangan lebih kecil</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan kekuatan induksi kuat pada satu teorema nyata bilangan bulat sebelum masuk ke teknik penulisan Bab 3.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kasus awal yang tidak dapat dijangkau oleh aturan reduksi dan memastikan setiap langkah berakhir pada kasus tersebut.</p>
-  <h4>Poin bahasan</h4><ul><li>Indeks yang dapat direduksi.</li><li>Kasus awal yang tersisa.</li><li>Kecukupan dan minimalitas relatif terhadap aturan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan predikat $P(n)$ hendak dibuktikan untuk $n\ge0$, dengan aturan bahwa untuk $n\ge3$, kasus $P(n)$ mengikuti dari $P(n-2)$ dan $P(n-3)$. Indeks yang nilainya di bawah 3 tidak dapat diproses oleh aturan itu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ambil basis $P(0)$, $P(1)$, dan $P(2)$. Untuk setiap $n\ge3$, kedua indeks $n-2$ dan $n-3$ tidak negatif serta lebih kecil dari $n$. Induksi kuat kemudian membuktikan semua kasus. Lehman, Leighton, dan Meyer (2015), Bab 6, khususnya §6.1 dan §6.3, membahas definisi rekursif dan fungsi rekursif pada bilangan bulat tak negatif; prinsip pemilihan basis di sini tetap dibatasi pada pembuktian induksi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=5$, aturan merujuk pada indeks $3$ dan $2$. Indeks 3, pada gilirannya, merujuk pada 1 dan 0. Jadi semua nilai yang diperlukan berada dalam rantai yang berakhir pada basis $0,1,2$.</li><li><strong>Latihan 1:</strong> Untuk aturan yang berlaku bagi $n\ge4$ dan merujuk pada $n-1$ serta $n-4$, tentukan basis yang aman pada domain $n\ge0$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa basis $P(0)$ saja belum cukup bagi aturan pada subbab ini.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan tidak mencakup konstruksi program rekursif atau analisis terminasi algoritma tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Pemilihan basis berkaitan langsung dengan panjang reduksi terbesar dan batas awal aturan, sementara induksi dasar dibahas dalam Buku 18.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyatakan basis minimal secara mutlak. Nyatakan selalu aturan reduksi dan domain yang menjadi dasar penilaian minimalitas tersebut.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan eksistensi penulisan setiap bilangan asli positif n sebagai jumlah pangkat dua berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus n = 1 = 2^0 sebagai titik awal.</li>
+    <li>Pembagian paritas: n genap (m = 2t) vs n ganjil (m = 2t + 1) dengan t &lt; m.</li>
+    <li>Penerapan hipotesis induksi kuat langsung pada t yang jauh lebih kecil dari m−1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Representasi biner n = ∑_{i=0}^{r} b_i 2^i dengan b_i ∈ {0, 1} dan b_r = 1; setara dengan menyatakan n sebagai jumlah bilangan pangkat dua berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=1: 1 = 2^0. 2. Langkah kuat: ambil m ≥ 2, asumsikan semua 1 ≤ j &lt; m punya representasi biner. 3. Jika m = 2t (1 ≤ t &lt; m), kalikan representasi t dengan 2 (semua pangkat naik 1 sehingga tetap berbeda). 4. Jika m = 2t+1, kalikan representasi t dengan 2 lalu tambahkan 2^0 (karena pangkat hasil kali minimal 2^1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk m = 13 (ganjil), t = 6. Karena 6 = 2^2 + 2^1, maka 13 = 2(2^2 + 2^1) + 2^0 = 2^3 + 2^2 + 2^0. Latihan: Ulangi langkah induksi untuk m = 22. Kunci: 22 = 2·11; 11 = 2^3+2^1+2^0; maka 22 = 2^4+2^2+2^1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas eksistensi representasi biner; pembuktian ketunggalan dan basis-b umum dikaji pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan bukti nyata pertama menggunakan Prinsip Induksi Kuat penuh. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membuktikan bahwa pangkat 2^0 tidak berbenturan dengan suku-suku pangkat dua hasil perkalian 2·t.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 3: Struktur bukti induksi kuat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara menyusun bukti induksi kuat, mulai dari penetapan predikat dan indeks awal hingga pemeriksaan setiap langkah reduksi. Pembahasan dibatasi pada struktur bukti; induksi dasar dibahas dalam Buku 18, sedangkan struktur formula proposisi dan pemrograman rekursif tingkat lanjut berada di luar cakupan buku ini.</p>
+<summary><h2>Bab 3: Struktur Penulisan Bukti Induksi Kuat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membakukan anatomi bukti induksi kuat dari penetapan predikat, rentang hipotesis, pemisahan kasus batas bawah, hingga penutupan formal yang dapat diaudit pembaca.</p>
+
   <details>
-  <summary><h3>A. Merumuskan predikat P(n) dan indeks awal n0 secara tegas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menekankan ketepatan pernyataan yang hendak dibuktikan dan penentuan indeks awal yang sesuai. Pemilihan keduanya menentukan dasar serta rentang sah bagi langkah induktif.</p>
+  <summary><h3>A. Pemilihan predikat P(n) dan penentuan titik awal n0</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pernyataan matematis diterjemahkan secara tepat menjadi fungsi proposisi P(n).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menyatakan predikat $P(n)$ dengan jelas serta menetapkan bilangan bulat awal $n_0$ yang membuat klaim bermakna dan dapat menjadi dasar bukti.</p>
-  <h4>Poin bahasan</h4><ul><li>Menentukan domain indeks, biasanya bilangan bulat.</li><li>Membedakan klaim umum dari kasus dasar.</li><li>Memastikan setiap kuantor dan syarat dalam predikat dinyatakan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Predikat $P(n)$ ialah pernyataan yang nilai kebenarannya bergantung pada indeks $n$. Indeks awal $n_0$ menandai bilangan terkecil dalam rentang yang hendak dibuktikan, sehingga sasaran bukti adalah $P(n)$ untuk setiap $n\ge n_0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tuliskan dahulu klaim sebagai “untuk setiap bilangan bulat $n\ge n_0$, berlaku $P(n)$”. Periksa bahwa rumus dalam $P(n)$ terdefinisi pada $n_0$, lalu buktikan kasus dasar sebelum merumuskan hipotesis induksi. Penetapan indeks awal dan perumusan klaim merupakan bagian penting dari pembuktian induksi dalam Hammack (2018), Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Klaim $P(n): 1+2+\cdots+n=n(n+1)/2$ dimulai pada $n_0=1$. Untuk kasus dasar, $1=1(2)/2=1$.</li><li><strong>Latihan 1:</strong> Rumuskan predikat dan indeks awal untuk klaim bahwa $n^2\ge n$ bagi bilangan bulat positif.</li><li><strong>Latihan 2:</strong> Tentukan apakah klaim $2^n\ge n+1$ dapat dimulai dari $n_0=0$, lalu periksa kasus dasarnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teknik induksi dasar secara lengkap. Materi induksi dasar dirujuk ke Buku 18.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), *Mathematics for Computer Science*, §5.2–5.3, membahas induksi dan induksi kuat; Hammack (2018), Bab 10, mengulas induksi matematis.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah tidak menyebutkan domain $n$, memilih indeks awal yang tidak membuat ekspresi terdefinisi, atau menulis klaim tanpa kuantor yang jelas.</p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan predikat P(n) secara eksplisit tanpa ambiguitas kuantor serta memilih nilai n0 terkecil yang membuat klaim bernilai benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah kalimat verbal universal menjadi ∀n ≥ n0, P(n).</li>
+    <li>Memeriksa apakah P(n) mengandung kuantor internal (seperti ∃x, y ∈ ℕ).</li>
+    <li>Uji empiris beberapa bilangan bulat awal untuk menemukan batas bawah n0 sejati.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Predikat P(n) adalah pernyataan terbuka atas variabel bulat n yang bernilai benar atau salah untuk tiap nilai n ≥ n0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Isolasi variabel induksi utama n (bila ada dua variabel, tetapkan yang lain sebagai parameter tetap atau universal). 2. Tulis: 'Misalkan P(n) menyatakan bahwa …'. 3. Cek nilai kebenaran pada n = 0, 1, 2, … hingga klaim stabil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pernyataan 'setiap bilangan bulat lebih dari 1 merupakan hasil kali bilangan prima' diterjemahkan menjadi P(n): '∃ prima p_1,…,p_t (t≥1) sehingga n = p_1…p_t', dengan n0 = 2. Latihan: Tentukan P(n) dan n0 untuk klaim 'n² &gt; 2n + 1'. Kunci: n=2 gagal (4 &gt; 5 salah); n=3 benar (9 &gt; 7); jadi n0 = 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemilihan strategi induksi struktural pada himpunan tak linear (dibahas di Bab 11).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti formalisme Bab 2 menjadi langkah pertama penulisan rapi. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'Misalkan P(n) = 2^n &gt; n' padahal P(n) adalah proposisi, bukan rumus bilangan; lebih baik gunakan tanda titik dua.</p>
   </details>
+
   <details>
-  <summary><h3>B. Menyusun hipotesis induksi kuat untuk seluruh m dengan n0 &lt;= m &lt;= k</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bentuk hipotesis induksi kuat sebagai kumpulan asumsi untuk semua indeks sebelumnya dalam rentang yang relevan. Rentang tersebut harus ditulis eksplisit agar penggunaannya dapat diperiksa.</p>
+  <summary><h3>B. Pernyataan hipotesis induksi kuat beserta rentang variabel j</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kekeliruan nama variabel yang sering membuat hipotesis terdengar seperti mengandaikan seluruh teorema.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan hipotesis induksi biasa dari hipotesis induksi kuat dan menggunakan hipotesis yang terakhir secara tepat.</p>
-  <h4>Poin bahasan</h4><ul><li>Menuliskan asumsi untuk setiap $m$ dalam rentang.</li><li>Menghubungkan rentang asumsi dengan sasaran $P(k+1)$.</li><li>Menggunakan satu atau lebih kasus terdahulu sesuai kebutuhan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk membuktikan $P(n)$ bagi setiap $n\ge n_0$, hipotesis induksi kuat pada tahap $k$ menyatakan bahwa $P(m)$ berlaku untuk semua bilangan bulat $m$ dengan $n_0\le m\le k$. Sasaran tahap itu ialah membuktikan $P(k+1)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Nyatakan asumsi sebagai “andaikan $P(m)$ benar untuk setiap $m$ dengan $n_0\le m\le k$”. Kemudian, tanpa menganggap kesimpulan $P(k+1)$, turunkan kesimpulan tersebut dari asumsi dan definisi masalah. Bentuk hipotesis ini sejalan dengan pembahasan induksi kuat dalam Lehman, Leighton, dan Meyer (2015), §5.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Setiap jumlah bulat $n\ge18$ dapat dibayar dengan perangko bernilai 4 dan 7. Kasus awal: $18=7+7+4$, $19=7+4+4+4$, $20=4+4+4+4+4$, dan $21=7+7+7$. Untuk $n=25$, pemecahan $25=4+21$ memakai kasus terdahulu $21$.</li><li><strong>Latihan 1:</strong> Tuliskan hipotesis kuat pada tahap $k=24$ untuk klaim perangko tersebut.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa asumsi hanya $P(k)$ belum tentu cukup ketika reduksi menghasilkan indeks lebih kecil dari $k$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh ini memperkenalkan bentuk hipotesis, tetapi belum membuktikan langkah induktif untuk seluruh nilai berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), §5.2–5.3, menjelaskan prinsip urutan baik serta induksi kuat sebagai metode pembuktian.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa hanya $P(k)$ yang diasumsikan jika argumen memerlukan $P(j)$ untuk suatu $j&lt;k$. Jangan pula memasukkan $P(k+1)$ ke dalam hipotesis.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan blok hipotesis induksi kuat dengan memisahkan variabel batas tetap k dari variabel indeks j.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan ketat peran n (kuantor teorema), k (batas sementara), dan j (indeks yang diasumsikan).</li>
+    <li>Penulisan eksplisit kedua batas interval: n0 ≤ j ≤ k.</li>
+    <li>Penandaan target pembuktian langsung sesudah hipotesis: 'Akan dibuktikan P(k+1)'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hipotesis Induksi Kuat (HIK): 'Ambil sembarang k ∈ ℤ dengan k ≥ n1. Andaikan P(j) benar untuk seluruh bilangan bulat j yang memenuhi n0 ≤ j ≤ k.'</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Deklarasikan variabel k sembarang di atas batas n1. 2. Nyatakan secara tegas himpunan {j ∈ ℤ : n0 ≤ j ≤ k}. 3. Hindari menulis 'Andaikan P(n) benar untuk semua n'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan klaim atas n ≥ 2, tulis: 'Ambil k ≥ 2 sembarang. Andaikan P(j) benar untuk setiap bilangan bulat j dengan 2 ≤ j ≤ k. Akan ditunjukkan P(k+1) benar.' Latihan: Koreksi kalimat cacat 'Andaikan P(n) benar untuk semua n ≤ k'. Kunci: Batas bawah hilang; perbaiki menjadi 'Andaikan P(j) benar untuk setiap bilangan bulat j dengan n0 ≤ j ≤ k'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada sintaksis hipotesis bilangan bulat; hipotesis untuk sub-objek pohon/string dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung penetapan P(n) (3.A) ke tahap eksekusi deduktif (3.C). Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan simbol yang sama (n) untuk parameter bebas di dalam HIK sekaligus kuantor global pada kesimpulan.</p>
   </details>
+
   <details>
-  <summary><h3>C. Membuktikan langkah induktif P(k+1) dengan pemecahan kasus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memusatkan perhatian pada strategi membuktikan kasus berikutnya dengan memecahnya menjadi kasus yang lebih kecil. Pemecahan harus menghasilkan indeks yang tercakup dalam hipotesis kuat.</p>
+  <summary><h3>C. Penyusunan langkah induktif dengan verifikasi syarat rentang j</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap pemanggilan HIK sah secara batas bawah maupun batas atas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memilih pemecahan kasus yang sesuai dengan struktur klaim dan menautkan setiap bagian pemecahan dengan hipotesis induksi.</p>
-  <h4>Poin bahasan</h4><ul><li>Mengidentifikasi alasan pemecahan kasus diperlukan.</li><li>Memilih objek atau indeks yang lebih kecil.</li><li>Menjelaskan bagaimana hasil pada kasus kecil membentuk kasus sasaran.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Langkah induktif kuat membuktikan $P(k+1)$ dengan mengandaikan $P(m)$ untuk semua $n_0\le m\le k$. Pemecahan kasus ialah penguraian sasaran menjadi satu atau beberapa bagian yang memungkinkan penerapan asumsi tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ambil objek yang memenuhi sasaran $k+1$. Pisahkan kasus sederhana, lalu uraikan kasus lainnya menjadi bagian berukuran lebih kecil. Buktikan setiap indeks yang muncul memenuhi rentang hipotesis, terapkan asumsi terkait, dan simpulkan $P(k+1)$. Metode induksi kuat dan contoh pembuktian bilangan dibahas dalam Lehman, Leighton, dan Meyer (2015), §5.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk klaim bahwa setiap bilangan bulat $n\ge2$ merupakan hasil kali bilangan prima, ambil $n=84$. Karena $84=2\cdot42$ dan $42=2\cdot3\cdot7$, diperoleh $84=2\cdot2\cdot3\cdot7$, hasil kali bilangan prima. Dalam bukti umum, jika $n$ bukan prima, tulis $n=ab$ dengan $2\le a,b&lt;n$.</li><li><strong>Latihan 1:</strong> Uraikan $45$ menjadi hasil kali bilangan prima melalui pemecahan faktor.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa bilangan prima menjadi kasus langsung dalam klaim tersebut.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh digunakan untuk menunjukkan bentuk reduksi, bukan untuk membahas teorema aritmetika secara lebih luas.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), §5.3, menyajikan induksi kuat; Levin (2021), bagian *Induction*, membahas penerapan induksi pada argumen matematis diskret.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menguraikan sasaran menjadi faktor yang sama dengan sasaran atau lebih besar darinya. Hal itu tidak memberi indeks terdahulu yang dapat digunakan.</p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi bahwa setiap argumen j* yang disubstitusikan ke HIK benar-benar memenuhi pertaksamaan n0 ≤ j* ≤ k.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kewajiban menulis justifikasi batas n0 ≤ j* ≤ k tepat sebelum mengutip HIK.</li>
+    <li>Penanganan pemanggilan banyak indeks j_1, j_2 sekaligus.</li>
+    <li>Pencegahan akses indeks negatif atau indeks k+1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemanggilan HIK sah (valid invocation) pada argumen j* terjadi jika dan hanya jika dua syarat serentak terbukti: j* ∈ ℤ dan n0 ≤ j* ≤ k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi nilai j* yang ingin diberi label P(j*). 2. Buktikan j* ≥ n0 (pakai syarat k ≥ n1). 3. Buktikan j* ≤ k (atau j* &lt; k+1). 4. Baru terapkan kesimpulan dari P(j*).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat membuktikan eksistensi faktorisasi prima untuk m = k+1 yang komposit, tulis m = a·b dengan a, b ∈ ℤ dan 1 &lt; a, b &lt; m; karena m ≥ 2 dan bulat, diperoleh 2 ≤ a ≤ k dan 2 ≤ b ≤ k, sehingga HIK sah dipakai pada a dan b. Latihan: Periksa sah atau tidaknya memanggil HIK pada j* = ⌊(k+1)/2⌋ bila n0 = 1 dan k ≥ 1. Kunci: Sah; karena k+1 ≥ 2 maka ⌊(k+1)/2⌋ ≥ 1 = n0, dan karena k+1 ≤ 2k untuk k ≥ 1 maka ⌊(k+1)/2⌋ ≤ k.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Verifikasi batas dilakukan pada domain ℤ; tidak mencakup ketaksamaan asimtotik real.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti Subbab 3.B dan mengantisipasi kesalahan celah basis di Bab 13. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memanggil P(⌊m/2⌋) saat m = 2 dengan n0 = 2 tanpa menyadari bahwa ⌊2/2⌋ = 1 &lt; 2.</p>
   </details>
+
   <details>
-  <summary><h3>D. Verifikasi lengkap bahwa seluruh cabang reduksi masuk rentang hipotesis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pemeriksaan formal atas setiap indeks yang dihasilkan oleh reduksi. Keabsahan langkah induktif bergantung pada bukti bahwa semua indeks tersebut berada dalam rentang hipotesis.</p>
+  <summary><h3>D. Kasus terpisah ketika k+1 masih berada di dekat batas bawah</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan teknik pemecahan kasus di dalam langkah induktif tunggal sebagai alternatif basis rentang panjang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memverifikasi batas bawah dan batas atas indeks pada setiap cabang reduksi sebelum menggunakan hipotesis induksi.</p>
-  <h4>Poin bahasan</h4><ul><li>Memeriksa bahwa indeks hasil reduksi tidak kurang dari $n_0$.</li><li>Memeriksa bahwa indeks tersebut tidak melampaui $k$.</li><li>Menangani kasus kecil yang tidak mengikuti pola reduksi umum.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pada tahap sasaran $P(k+1)$, rentang hipotesis ialah $[n_0,k]$ untuk indeks bulat. Setiap indeks $r$ yang digunakan harus memenuhi $n_0\le r\le k$; pemeriksaan ini berlaku pada semua cabang argumen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap cabang, tuliskan relasi reduksi dan batas indeks secara terpisah. Jika $r=(k+1)-c$ dengan $c\ge1$, batas atas $r\le k$ langsung terpenuhi; batas bawah tetap harus dibuktikan dari syarat kasus. Jika satu batas gagal, tangani nilai terkait sebagai kasus dasar tambahan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pada pembuktian perangko bernilai 4 dan 7, untuk $n\ge22$ gunakan $n=4+(n-4)$. Indeks terdahulu memenuhi $18\le n-4\le k$ saat sasaran $n=k+1$: batas bawah berasal dari $n\ge22$, sedangkan batas atasnya ialah $n-4=k-3\le k$.</li><li><strong>Latihan 1:</strong> Jika reduksi menghasilkan $r=n-7$ dan sasaran $n=k+1$, tentukan syarat pada $n$ agar $r\le k$.</li><li><strong>Latihan 2:</strong> Periksa apakah indeks $r=(k+1)/2$ masuk rentang hipotesis ketika $k\ge3$ dan $n_0=2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pemeriksaan ini berfokus pada kelayakan indeks, bukan pada pemilihan strategi reduksi yang paling efisien.</p>
-  <h4>Keterkaitan</h4><p>Prinsip urutan baik pada Lehman, Leighton, dan Meyer (2015), Bab 2, mendukung penalaran bahwa kasus lebih kecil dapat digunakan secara teratur.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memeriksa hanya satu cabang, mengabaikan batas bawah, atau menganggap bahwa setiap indeks yang lebih kecil otomatis berada di atas $n_0$.</p>
+  <h4>Tujuan</h4>
+  <p>Merancang percabangan kasus (k+1 ≤ n1 lawan k+1 &gt; n1) di dalam langkah induksi tanpa meninggalkan lubang pembuktian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekuivalensi menaruh kasus kecil di Langkah Basis vs di awal Langkah Induktif.</li>
+    <li>Penyatuan batas bawah pada masalah rekurensi yang tak beraturan.</li>
+    <li>Kejelasan keterbacaan antara basis terpisah dan cabang di dalam langkah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kasus transisi (boundary cases) adalah himpunan nilai m = k+1 tepat di atas n0 yang tidak memenuhi syarat mundur rumus utama sehingga harus ditangani manual.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis m = k+1 ≥ n0+1. 2. Bagi menjadi Kasus 1: m ∈ {n0+1,…,n1} (buktikan langsung). 3. Kasus 2: m ≥ n1+1 (buktikan memakai HIK). 4. Pastikan kedua kasus saling melengkapi seluruh domain m ≥ n0+1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada bukti b_n ≥ (3/2)^{n-1} untuk b_1=1, b_2=2, b_n = b_{n-1}+b_{n-2}, bila memakai satu basis b_1, maka di langkah induktif kita pisahkan Kasus 1 (m=2: 2 ≥ 3/2) dan Kasus 2 (m≥3: pakai b_{m-1} dan b_{m-2}). Latihan: Mengapa lebih rapi menaruh m=2 langsung di Langkah Basis? Kunci: Agar pembaca segera melihat seluruh kondisi awal yang diperlukan sebelum membaca argumen aljabar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembagian kasus menyeluruh sebagai metode umum sudah dibahas di Buku 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pilihan desain antara basis rentang (2.B) dan verifikasi rentang (3.C). Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menangani kasus m = 2 secara lisan tetapi lupa menuliskan kasus m = 3 ketika argumen membutuhkan dua pendahulu.</p>
   </details>
+
   <details>
-  <summary><h3>E. Templat penulisan bukti induksi kuat yang rapi dan terukur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum urutan penulisan bukti agar asumsi, kasus dasar, reduksi, dan kesimpulan mudah diaudit. Templat yang konsisten membantu menunjukkan secara terbuka ketergantungan setiap langkah.</p>
+  <summary><h3>E. Penutupan bukti formal dan verifikasi alur deduksi</h3></summary>
+  <p><strong>Catatan:</strong> Menuntaskan standar penulisan paragraf penutup dan daftar periksa audit mandiri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun bukti induksi kuat yang lengkap, teratur, dan menyatakan penggunaan hipotesis secara eksplisit.</p>
-  <h4>Poin bahasan</h4><ul><li>Menulis klaim dan kasus dasar.</li><li>Menyatakan hipotesis kuat dengan rentang indeks.</li><li>Menutup bukti dengan kesimpulan yang sesuai dengan kuantor awal.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Templat bukti induksi kuat terdiri atas pernyataan klaim $P(n)$ untuk $n\ge n_0$, pembuktian kasus awal, dan langkah induktif yang mengasumsikan semua $P(m)$ pada rentang $n_0\le m\le k$ untuk membuktikan $P(k+1)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun bukti dalam urutan berikut: nyatakan klaim; buktikan kasus dasar yang diperlukan; ambil $k\ge n_0$; andaikan $P(m)$ berlaku untuk setiap $n_0\le m\le k$; buktikan $P(k+1)$ dengan mencatat asumsi yang dipakai; lalu simpulkan klaim untuk semua $n\ge n_0$. Untuk beberapa kasus dasar, cantumkan semuanya sebelum langkah induktif.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Klaim setiap bilangan bulat $n\ge2$ dapat ditulis sebagai jumlah beberapa bilangan berpangkat dua yang berbeda. Untuk $n=13$, diperoleh $13=8+4+1$, dengan $8=2^3$, $4=2^2$, dan $1=2^0$.</li><li><strong>Latihan 1:</strong> Tulis pembuka bukti induksi kuat untuk klaim representasi tersebut dengan indeks awal $2$.</li><li><strong>Latihan 2:</strong> Buat templat langkah induktif yang menyebutkan secara eksplisit indeks setiap kasus terdahulu yang digunakan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini memberikan kerangka penulisan, bukan pembahasan algoritme untuk mencari representasi atau pemrograman rekursif tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6, khususnya §6.1 dan §6.3, membahas definisi rekursif dan fungsi rekursif pada bilangan bulat nonnegatif. Levin (2021) membahas induksi serta penyelesaian relasi rekurensi; pembahasan tersebut terkait, tetapi bukan pengganti templat bukti ini.</p>
-  <h4>Kesalahan umum</h4><p>Hindari menghilangkan kasus dasar, memakai hipotesis tanpa menyebut indeksnya, atau menutup bukti tanpa kembali pada klaim untuk seluruh $n\ge n_0$.</p>
+  <h4>Tujuan</h4>
+  <p>Menyusun kalimat penutup yang mengacu pada Prinsip Induksi Kuat serta memeriksa lima item audit logis sebelum bukti dianggap tuntas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebutan eksplisit dasar pengimpulan ('Berdasarkan Prinsip Induksi Kuat…').</li>
+    <li>Pengembalian simbol ke variabel asli dan domain lengkap ∀n ≥ n0.</li>
+    <li>Pengujian balik setiap referensi silang antara basis, hipotesis, dan kasus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist kelengkapan bukti induksi kuat: (1) definisi P(n) dan n0, (2) seluruh basis benar, (3) HIK menyatakan n0 ≤ j ≤ k, (4) semua pemanggilan HIK lolos cek rentang, (5) simpulan menutup ∀n ≥ n0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis kesimpulan langkah: 'Dengan demikian P(k+1) benar.' 2. Tutup dengan: 'Oleh karena langkah dasar dan langkah induktif telah terpenuhi, berdasarkan Prinsip Induksi Kuat berlaku P(n) untuk setiap bilangan bulat n ≥ n0.'</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada akhir bukti representasi biner, kalimat penutup wajib kembali menyebut 'untuk setiap bilangan bulat n ≥ 1', bukan 'untuk k+1'. Latihan: Audit satu bukti pendek yang menguji n=1, n=2, memakai P(k−1), lalu menyimpulkan 'terbukti untuk semua n'. Kunci: Periksa apakah domain n ∈ ℤ_{≥ 1} dinyatakan dan apakah k ≥ 2 pada langkah induktif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas gaya bahasa bukti umum atau tata letak artikel (cakupan Buku 14).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan kerangka penulisan Bab 3 untuk langsung diterapkan di Bab 4, 5, dan 6. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti tepat setelah memperoleh P(k+1) tanpa menutup dengan simpulan universal yang merujuk pada prinsip induksi.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 4: Induksi kuat pada faktorisasi dan bilangan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menggunakan induksi kuat untuk membuktikan hasil tentang faktorisasi prima, keterbagian, dan representasi bilangan. Pembahasan berfokus pada struktur bukti dan pemeriksaan langkah reduksi, bukan pada teori bilangan yang lebih lanjut.</p>
+<summary><h2>Bab 4: Induksi Kuat pada Faktorisasi dan Teori Bilangan Dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan induksi kuat pada hasil fundamental teori bilangan: eksistensi dan ketunggalan faktorisasi prima, batas pembagi terkecil, serta representasi basis bilangan bulat positif.</p>
+
   <details>
-  <summary><h3>A. Eksistensi faktorisasi prima untuk setiap $n \ge 2$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa setiap bilangan bulat yang sekurang-kurangnya 2 dapat ditulis sebagai hasil kali bilangan prima. Fokusnya adalah eksistensi, bukan keunikan susunan faktor.</p>
+  <summary><h3>A. Eksistensi pembagi prima untuk setiap bilangan bulat n ≥ 2</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan lema pembuka sebelum membangun faktorisasi penuh suatu bilangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami penggunaan induksi kuat untuk membangun faktorisasi prima bagi setiap bilangan bulat $n \ge 2$.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar $n=2$.</li><li>Pemisahan kasus bilangan prima dan bilangan komposit.</li><li>Penerapan hipotesis induksi pada faktor yang lebih kecil.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan prima adalah bilangan bulat lebih besar dari 1 yang hanya memiliki pembagi positif 1 dan dirinya sendiri. Bilangan komposit adalah bilangan bulat lebih besar dari 1 yang bukan prima.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Andaikan pernyataan berlaku untuk semua bilangan bulat dari 2 sampai $n-1$. Jika $n$ prima, faktorisasi sudah diperoleh. Jika $n$ komposit, terdapat $a,b$ dengan $n=ab$ dan $2 \le a,b<n$; faktorkan $a$ dan $b$ menggunakan hipotesis induksi, lalu gabungkan hasilnya. Pola ini sejalan dengan pembahasan induksi kuat pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $18=2\cdot9=2\cdot3\cdot3$, sehingga 18 merupakan hasil kali bilangan prima.</li><li><strong>Latihan 1:</strong> Buktikan bahwa 35 memiliki faktorisasi prima dengan menerapkan pemisahan kasus tersebut.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa faktor komposit dapat terus diuraikan hingga seluruh faktor menjadi prima.</li></ul>
-  <h4>Batas Cakupan</h4><p>Keunikan faktorisasi tidak dibuktikan di sini. Pembahasan juga tidak mencakup algoritme faktorisasi untuk bilangan besar.</p>
-  <h4>Keterkaitan</h4><p>Hasil ini memakai prinsip induksi kuat; hubungan induksi dengan prinsip urutan baik dibahas Lehman, Leighton, dan Meyer (2015), Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menerapkan hipotesis induksi kepada $n$ sendiri. Hipotesis hanya tersedia untuk bilangan yang lebih kecil daripada $n$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa setiap bilangan bulat n ≥ 2 habis dibagi oleh sekurang-kurangnya satu bilangan prima melalui pembagian kasus prima-komposit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis n = 2 (2 prima dan 2 | 2).</li>
+    <li>Pemisahan n = k+1 ke kasus prima (dirinya sendiri pembagi prima) dan komposit.</li>
+    <li>Penerapan sifat transitivitas keterbagian p | a dan a | (k+1) ⇒ p | (k+1).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan bulat p &gt; 1 disebut prima bila pembagi positifnya tepat {1, p}. Notasi a | b berarti ∃c ∈ ℤ sehingga b = ac.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=2: 2 prima dan 2|2. 2. HIK: untuk semua 2 ≤ j ≤ k ada prima p sehingga p|j. 3. Jika k+1 prima, pilih p=k+1. 4. Jika k+1 komposit, k+1=ab dengan 2 ≤ a,b ≤ k; menurut HIK ∃ prima p dengan p|a; karena a|(k+1), maka p|(k+1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk n = 91, 91 = 7 × 13; karena 7 ∈ [2, 90] dan 7 prima, 7 | 91. Latihan: Mengapa bilangan n = 1 dikeluarkan dari pernyataan ini? Kunci: 1 bukan bilangan prima dan tidak memiliki pembagi prima.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menentukan jumlah faktor prima maupun ketunggalannya; hanya menjamin eksistensi minimal satu pembagi prima.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi batu loncatan langsung untuk Subbab 4.B dan batas pembagi di Subbab 4.D. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §4.3 &amp; §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis bahwa setiap bilangan komposit k+1 harus memiliki pembagi ganjil, melupakan bilangan genap seperti 4 = 2×2.</p>
   </details>
+
   <details>
-  <summary><h3>B. Bukti bahwa setiap bilangan bulat $\ge 2$ habis dibagi minimal satu prima</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan keberadaan pembagi prima, yang merupakan konsekuensi langsung dari faktorisasi prima. Perhatian utama ialah membedakan faktor prima dari faktor yang sekadar lebih kecil.</p>
+  <summary><h3>B. Teorema eksistensi faktorisasi prima (bagian awal Teorema Dasar Aritmetika)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bukti lengkap eksistensi pemecahan setiap n ≥ 2 menjadi produk prima.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun bukti induksi kuat bahwa setiap bilangan bulat $n \ge 2$ memiliki pembagi yang prima.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus ketika $n$ sendiri prima.</li><li>Kasus ketika $n$ komposit.</li><li>Pewarisan pembagi prima dari faktor yang lebih kecil.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan prima $p$ membagi $n$ apabila terdapat bilangan bulat $k$ sehingga $n=pk$. Notasi $p\mid n$ menyatakan bahwa $p$ membagi $n$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan induksi kuat pada $n \ge 2$. Jika $n$ prima, maka $n\mid n$. Jika $n$ komposit, tulis $n=ab$ dengan $2 \le a<n$. Berdasarkan hipotesis induksi, ada prima $p$ yang membagi $a$; karena $a\mid n$, diperoleh $p\mid n$. Argumen ini merupakan penerapan ringkas induksi pada bilangan bulat, sejalan dengan Hammack (2018), Bab 10, dan pembahasan induksi kuat Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $26=2\cdot13$, sehingga 2 adalah bilangan prima yang membagi 26.</li><li><strong>Latihan 1:</strong> Tentukan pembagi prima dari 39 dan verifikasi keterbagiannya.</li><li><strong>Latihan 2:</strong> Lengkapi bukti induksi untuk $n=2$ dan jelaskan mengapa $n$ komposit memiliki faktor $a$ dengan $2 \le a<n$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Bukti ini tidak menentukan banyaknya pembagi prima atau pangkat kemunculannya. Pembuktian keunikan faktorisasi juga berada di luar cakupan. Rujukan: Lehman, Leighton, &amp; Meyer (2015), <em>Mathematics for Computer Science</em>, §5.2; Hammack (2018), <em>Book of Proof</em>, Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Hasil ini dapat diturunkan dari eksistensi faktorisasi prima, tetapi bukti langsung memperlihatkan bagaimana induksi kuat bekerja pada faktor proper.</p>
-  <h4>Kesalahan umum</h4><p>Untuk kasus komposit, jangan menyatakan bahwa $n$ sendiri prima. Ambil faktor yang lebih kecil, lalu gunakan hipotesis induksi pada faktor itu.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa setiap bilangan bulat n ≥ 2 dapat ditulis sebagai satu bilangan prima atau hasil kali beberapa bilangan prima.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi faktorisasi prima sebagai produk berhingga p_1 · p_2 · … · p_r (r ≥ 1).</li>
+    <li>Pemecahan kasus k+1 komposit menjadi k+1 = a·b dengan 2 ≤ a ≤ k dan 2 ≤ b ≤ k.</li>
+    <li>Penggabungan dua hasil kali prima menjadi satu hasil kali prima berhingga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk prima berurutan p_1 ≤ p_2 ≤ … ≤ p_r disebut representasi kanonik bila dikelompokkan sebagai p_1^{e_1} · … · p_s^{e_s} dengan e_i ∈ ℤ^+.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=2: 2 adalah prima tunggal (r=1). 2. HIK: setiap 2 ≤ j ≤ k adalah prima atau produk prima. 3. Untuk k+1: jika prima selesai; jika komposit, tulis k+1=a·b dengan 2 ≤ a,b ≤ k. 4. Substitusikan faktorisasi a dan b lalu gabungkan faktornya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 72 = 8 × 9; lewat HIK, 8 = 2·2·2 dan 9 = 3·3, sehingga 72 = 2³·3². Latihan: Susun alur induksi kuat untuk membuktikan 210 dapat ditulis sebagai hasil kali prima dari pemecahan awal 210 = 14 × 15. Kunci: 14 = 2·7 dan 15 = 3·5 (keduanya di [2, 209]), digabung menjadi 2·3·5·7.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membuktikan eksistensi (keberadaan); pembuktian ketunggalan hingga urutan faktor disajikan pada Subbab 4.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Subbab 4.A dan melengkapi pembuktian awal pada Buku 16. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyebut bahwa apabila k+1 = a·b, maka baik a maupun b keduanya wajib dikecilkan oleh batas k (tidak cukup hanya a ≤ k).</p>
   </details>
+
   <details>
-  <summary><h3>C. Membedakan eksistensi dan ketunggalan faktorisasi prima</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan dua klaim yang sering tercampur: adanya faktorisasi prima dan keunikan faktorisasi tersebut. Bukti induksi pada subbab ini menetapkan eksistensi saja.</p>
+  <summary><h3>C. Pembuktian ketunggalan faktorisasi prima melalui lema Euclid dan induksi kuat</h3></summary>
+  <p><strong>Catatan:</strong> Menuntaskan paruh kedua Teorema Dasar Aritmetika secara ketat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali cakupan kesimpulan induksi kuat dan memahami informasi tambahan yang diperlukan untuk menyatakan keunikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Makna eksistensi sebagai adanya suatu representasi.</li><li>Makna ketunggalan sebagai kesetaraan semua representasi.</li><li>Peran teorema bahwa prima yang membagi hasil kali membagi salah satu faktor.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Eksistensi menyatakan bahwa terdapat faktorisasi prima untuk $n$. Ketunggalan menyatakan bahwa faktorisasi itu unik hingga urutan faktor. Secara formal, urutan hasil kali tidak dianggap membedakan faktorisasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Induksi kuat pada $n$ membangun satu faktorisasi dengan memecah bilangan komposit menjadi faktor lebih kecil. Untuk membuktikan ketunggalan, diperlukan argumen tambahan: jika prima $p$ membagi hasil kali prima di sisi lain, sifat pembagi prima memastikan $p$ sama dengan salah satu faktor di sisi itu. Faktor yang sama dapat dicoret, lalu argumen diteruskan. Rujukan tentang induksi pada faktorisasi terdapat pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3; prinsip pembuktian induksinya juga dibahas Hammack (2018), Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $30=2\cdot3\cdot5$ menunjukkan satu faktorisasi prima. Menulisnya sebagai $5\cdot2\cdot3$ hanya mengubah urutan, bukan faktorisasi hingga urutan.</li><li><strong>Latihan 1:</strong> Nyatakan klaim eksistensi untuk 42 dengan menuliskan satu faktorisasi primanya.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa menemukan satu faktorisasi untuk suatu bilangan belum membuktikan keunikannya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan bukti lengkap teorema dasar aritmetika. Fokusnya adalah mengenali batas kesimpulan dari bukti eksistensi.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat membangun objek berdasarkan objek yang lebih kecil; pembuktian keunikan memerlukan sifat keterbagian tambahan, bukan induksi eksistensi semata.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan keunikan hanya karena prosedur pemfaktoran yang dicoba menghasilkan jawaban yang sama. Perlu bukti bahwa semua kemungkinan faktorisasi cocok.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan ketunggalan (hingga urutan) faktorisasi prima suatu bilangan bulat n ≥ 2 dengan memadukan Lema Euclid dan induksi kuat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan Lema Euclid: jika p prima dan p | ab, maka p | a atau p | b.</li>
+    <li>Perluasan Lema Euclid ke produk r faktor prima p | (q_1 q_2 … q_s).</li>
+    <li>Pembatalan faktor prima bersama p_1 = q_j lalu penurunan ke bilangan lebih kecil m/p_1 &lt; m.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketunggalan hingga urutan (unique up to ordering) berarti bila n = p_1…p_r = q_1…q_s dengan p_i, q_j prima, maka r = s dan q_j merupakan permutasi dari p_i.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=2: bila 2 = q_1…q_s dengan q_j ≥ 2, maka s=1 dan q_1=2. 2. HIK: ketunggalan berlaku untuk setiap 2 ≤ t ≤ k. 3. Ambil m=k+1 = p_1…p_r = q_1…q_s. Jika r=1 maka m prima sehingga s=1 dan q_1=p_1. 4. Jika r ≥ 2, p_1 | (q_1…q_s); oleh Lema Euclid p_1 | q_j untuk suatu j; karena keduanya prima, p_1 = q_j. 5. Bagi kedua ruas dengan p_1 menghasilkan m/p_1 ∈ [2, k], terapkan HIK.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika 60 = 2·2·3·5 = q_1…q_s, karena 2 | 60 maka salah satu q_j harus 2; membagi dengan 2 menyisakan 30 = 2·3·5 ∈ [2, 59] yang faktorisasinya tunggal menurut HIK. Latihan: Tunjukkan bahwa ketunggalan faktorisasi gagal pada himpunan bilangan genap E = {2, 4, 6, …} dengan mengambil 36. Kunci: Di E, bilangan 'prima-E' adalah kelipatan 2 yang tak bisa dipecah dua bilangan genap (2, 6, 10, 18, …), sehingga 36 = 6×6 = 2×18.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perluasan faktorisasi tunggal ke gelanggang bilangan bulat Gauss ℤ[i] (cakupan cabang Aljabar).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menuntaskan Teorema Dasar Aritmetika setelah Subbab 4.B. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §4.3 &amp; §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis bahwa membagi m dengan p_1 pasti memberi m/p_1 ≥ 2 tanpa memisahkan kasus r = 1 (saat m/p_1 = 1).</p>
   </details>
+
   <details>
-  <summary><h3>D. Dekomposisi biner: setiap $n \ge 1$ sebagai jumlah pangkat 2 berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa setiap bilangan bulat positif dapat dinyatakan sebagai jumlah pangkat 2 yang berbeda. Bukti menggunakan induksi kuat dan pembagian dengan 2.</p>
+  <summary><h3>D. Ketaksamaan pembagi terkecil d ≤ akar(n) pada bilangan komposit</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan hasil faktorisasi dengan algoritma uji keprimaan dasar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membangun representasi biner dengan argumen induksi yang menjamin tidak ada pangkat 2 yang digunakan lebih dari sekali.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar untuk $n=1$.</li><li>Pemisahan bilangan genap dan ganjil.</li><li>Pengangkatan pangkat 2 pada representasi hasil bagi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pangkat 2 adalah bilangan berbentuk $2^j$ dengan bilangan bulat $j\ge0$. Jumlah pangkat 2 berbeda berarti setiap nilai $2^j$ muncul paling banyak satu kali.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $n=1$, gunakan $1=2^0$. Andaikan klaim berlaku bagi semua bilangan positif yang lebih kecil daripada $n$. Jika $n=2m$, uraikan $m$ menggunakan hipotesis induksi lalu kalikan setiap suku dengan 2; pangkat yang dihasilkan tetap berbeda. Jika $n=2m+1$, uraikan $m$ lalu kalikan suku-sukunya dengan 2 dan tambahkan $2^0$. Semua suku hasil pengalian genap, sehingga berbeda dari 1. Pendekatan definisi rekursif dan fungsi pada bilangan nonnegatif berkaitan dengan Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $13=8+4+1=2^3+2^2+2^0$, dengan ketiga pangkat berbeda.</li><li><strong>Latihan 1:</strong> Uraikan 22 sebagai jumlah pangkat 2 berbeda.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa langkah untuk bilangan ganjil tidak mengulang suku $2^0$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Keunikan representasi biner tidak dibuktikan secara terpisah. Subbab ini juga tidak membahas operasi aritmetika biner atau implementasi komputer.</p>
-  <h4>Keterkaitan</h4><p>Pembuktian ini memperlihatkan induksi kuat pada bilangan dan gagasan definisi rekursif yang dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Dalam kasus ganjil, pastikan hasil kali 2 terhadap setiap suku menghasilkan pangkat positif, sehingga penambahan 1 tetap memberikan pangkat yang berbeda.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan batas atas √n bagi pembagi prima terkecil dari setiap bilangan komposit n serta menggunakannya untuk menyaring prima.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti langsung/kontradiksi bahwa jika n = ab, mustahil keduanya &gt; √n.</li>
+    <li>Penggabungan dengan Subbab 4.A: terdapat pembagi prima p ≤ √n.</li>
+    <li>Pengurangan jumlah uji pembagian dari n−2 menjadi ⌊√n⌋−1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi lantai ⌊√n⌋ menyatakan bilangan bulat terbesar yang kurang dari atau sama dengan √n.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis n komposit sebagai n = a·b dengan 1 &lt; a ≤ b &lt; n. 2. Maka a² ≤ a·b = n, sehingga a ≤ √n. 3. Ambil pembagi prima p dari a (dijamin Subbab 4.A); berlaku p ≤ a ≤ √n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk menguji apakah 137 prima, cukup cek pembagi prima p ≤ ⌊√137⌋ = 11, yaitu {2, 3, 5, 7, 11}. Tak satu pun membagi habis 137, jadi 137 prima. Latihan: Cari pembagi prima terkecil dari 221 dengan batas √221. Kunci: ⌊√221⌋ = 14; cek {2, 3, 5, 7, 11, 13}; ditemukan 13 | 221 (221 = 13 × 17).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji pembagian hanya efisien untuk bilangan kecil; algoritma keprimaan kriptografi (Miller-Rabin) dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan eksistensi pembagi prima (4.A) ke estimasi komputasi dasar. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §4.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti menguji di p &lt; √n pada bilangan kuadrat sempurna seperti 49 = 7² dan keliru menyatakan 49 prima.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan pembuktian keterbagian dengan indeks lompatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih induksi pada indeks yang bertambah lebih dari satu atau mengikuti pola tertentu. Contohnya menggunakan keterbagian selisih pangkat, dengan basis yang dipilih sesuai struktur indeks.</p>
+  <summary><h3>E. Pembuktian representasi basis-b (desimal, biner, dan heksadesimal)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas bukti biner Bab 2 menjadi teorema representasi basis umum b ≥ 2.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun bukti keterbagian ketika langkah induksi menghubungkan indeks $k$ dengan indeks $k+1$, sementara sifat yang diinginkan berlaku pada indeks tertentu.</p>
-  <h4>Poin bahasan</h4><ul><li>Memilih pernyataan induksi yang sesuai.</li><li>Menggunakan pemfaktoran untuk mempertahankan pembagi.</li><li>Menangani indeks genap melalui parameter baru.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Notasi $a\mid b$ berarti $b$ merupakan kelipatan bulat dari $a$. Indeks lompatan merujuk pada pembuktian yang bergerak melalui suburutan indeks, misalnya indeks genap.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan $3\mid(4^k-1)$ bagi $k\ge1$, gunakan $4\equiv1\pmod 3$. Secara induktif, $4^{k+1}-1=4(4^k-1)+3$; jika $3$ membagi $4^k-1$, maka $3$ membagi ruas kanan. Untuk pola indeks genap, tetapkan $k=2j$ dan buktikan pernyataan terhadap $j$, bukan dengan menganggap semua indeks berurutan tercakup. Levin (2021), bagian *Induction* dan *Solving Recurrence Relations*, membahas penggunaan induksi dan relasi untuk menata argumen bertahap.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $k=3$, $4^3-1=64-1=63=3\cdot21$.</li><li><strong>Latihan 1:</strong> Buktikan dengan induksi bahwa $5\mid(6^k-1)$ untuk setiap $k\ge1$.</li><li><strong>Latihan 2:</strong> Buktikan bahwa $8\mid(9^{2j}-1)$ untuk setiap $j\ge1$ dengan memilih parameter indeks secara tepat.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada pola keterbagian sederhana. Kongruensi lanjutan dan teorema struktur bilangan tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Relasi antara suku berturutan menghubungkan induksi dengan definisi rekursif; lihat Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan membuktikan kasus genap saja lalu mengklaim hasil berlaku untuk semua indeks. Nyatakan dengan tepat himpunan indeks yang sedang dibuktikan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat dan Algoritma Pembagian bahwa setiap n ∈ ℤ^+ memiliki representasi basis-b yang tunggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan Algoritma Pembagian: m = b·q + r dengan 0 ≤ r &lt; b.</li>
+    <li>Verifikasi 0 ≤ q &lt; m sehingga HIK sah dipakai pada q.</li>
+    <li>Penjaminan ketunggalan digit paling kanan r melalui kongruensi modulo b.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk basis tetap b ∈ ℤ_{≥ 2}, ekspansi basis-b dari n adalah ∑_{i=0}^{t} d_i b^i dengan d_i ∈ {0, 1, …, b−1} dan d_t ≠ 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis 1 ≤ n &lt; b: ekspansi tunggal satu digit d_0 = n. 2. HIK: setiap 1 ≤ j ≤ k memiliki ekspansi basis-b tunggal. 3. Ambil m = k+1 ≥ b; bagi m dengan b: m = bq + r (0 ≤ r &lt; b). Karena m ≥ b ≥ 2, maka 1 ≤ q ≤ k. 4. Kalikan ekspansi q dengan b dan tambahkan digit satuan r.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk m = 157 dalam basis b = 16: 157 = 16×9 + 13 (digit D), dan 9 ∈ [1, 156] langsung menjadi satu digit 9, sehingga (157)_{10} = (9D)_{16}. Latihan: Tunjukkan langkah pembagian untuk mengonversi 53 ke basis 3 dan buktikan ketunggalan digit satuan. Kunci: 53 = 3×17+2; 17 = 3×5+2; 5 = 3×1+2; 1 &lt; 3 ⇒ (1222)_3. Digit satuan tunggal sebab r = 53 mod 3 = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk basis bulat b ≥ 2 dan bilangan bulat positif; pecahan berulang basis-b berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggeneralisasi Subbab 2.E sekaligus menutup Bab 4 dengan teorema eksistensi dan ketunggalan. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §4.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membolehkan digit terdepan bernilai nol dalam pernyataan ketunggalan sehingga 05 dan 5 tampak sebagai dua ekspansi berbeda.</p>
   </details>
+
   <details>
-  <summary><h3>F. Audit langkah reduksi pembagi sejati agar selalu di bawah $n$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa syarat kunci dalam induksi kuat pada faktorisasi: setiap bilangan yang menjadi masukan hipotesis induksi harus benar-benar lebih kecil daripada $n$. Audit ini mencegah penggunaan hipotesis secara melingkar.</p>
+  <summary><h3>F. Bukti Algoritma Pembagian a = bq + r memakai WOP</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan eksistensi dan ketunggalan hasil bagi q serta sisa r menggunakan Prinsip Terurut Baik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan reduksi dari bilangan komposit menuju faktor yang lebih kecil sah secara logis.</p>
-  <h4>Poin bahasan</h4><ul><li>Arti pembagi sejati untuk bilangan yang sedang difaktorkan.</li><li>Hubungan faktor dengan hasil kali.</li><li>Pemeriksaan batas bawah dan batas atas faktor.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat $n>1$, pembagi sejati positif adalah pembagi positif selain 1 dan $n$. Jika $n=ab$ dan $a,b>1$, kedua faktor disebut faktor nontrivial.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika $n=ab$ dengan $a,b>1$, maka $b\ge2$, sehingga $a= n/b\le n/2<n$. Demikian pula, $a\ge2$ memberi $b=n/a\le n/2<n$. Karena itu, kedua faktor berada di antara 2 dan $n-1$, tepat dalam rentang hipotesis induksi kuat. Prinsip pemilihan bilangan terkecil yang gagal, terkait prinsip urutan baik, dapat dibandingkan dengan Lehman, Leighton, dan Meyer (2015), Bab 2.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=42$, pilih $a=6$ dan $b=7$. Keduanya lebih besar dari 1 dan lebih kecil dari 42, serta $6\cdot7=42$.</li><li><strong>Latihan 1:</strong> Audit faktor $a=5$ dan $b=11$ untuk $n=55$ dengan memeriksa semua pertidaksamaan yang diperlukan.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa pemisahan $n=1\cdot n$ tidak memberi reduksi yang sah.</li></ul>
-  <h4>Batas Cakupan</h4><p>Audit ini berlaku untuk reduksi melalui faktor bilangan bulat positif. Reduksi pada struktur matematika lain dapat memerlukan ukuran atau urutan yang berbeda. Rujukan: Lehman, Leighton, &amp; Meyer (2015), <em>Mathematics for Computer Science</em>, §5.2–5.3; Levin (2021), <em>Discrete Mathematics: An Open Introduction</em>, Bagian <em>Induction</em>.</p>
-  <h4>Keterkaitan</h4><p>Langkah ini menopang bukti eksistensi faktorisasi pada subbab A dan setiap induksi kuat yang menguraikan objek menjadi bagian lebih kecil.</p>
-  <h4>Kesalahan umum</h4><p>Jangan hanya menyebut faktor sebagai “lebih kecil” tanpa memeriksa syarat faktor lain lebih besar dari 1. Kasus faktor 1 tidak menghasilkan reduksi kedua yang diperlukan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan WOP bahwa untuk setiap a ∈ ℤ dan b ∈ ℤ^+, terdapat pasangan tunggal (q, r) ∈ ℤ × ℤ sehingga a = bq + r dan 0 ≤ r &lt; b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan himpunan sisa tak negatif S = {a − bt : t ∈ ℤ, a − bt ≥ 0}.</li>
+    <li>Pembuktian S ≠ ∅ dengan memilih t = −|a| dan b ≥ 1.</li>
+    <li>Bukti ketunggalan melalui selisih b(q_1 − q_2) = r_2 − r_1 dengan |r_2 − r_1| &lt; b.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan bulat q disebut hasil bagi (quotient) dan r disebut sisa (remainder) dari pembagian a oleh pembagi positif b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tunjukkan S ≠ ∅: jika a ≥ 0 ambil t = 0; jika a &lt; 0 ambil t = a sehingga a − ba = a(1−b) ≥ 0. 2. Oleh WOP, S punya minimum r = a − bq ≥ 0. 3. Jika r ≥ b, maka r − b = a − b(q+1) ∈ S dengan r − b &lt; r, kontradiksi; jadi 0 ≤ r &lt; b.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a = −17 dan b = 5: himpunan S memuat …, 8, 3, di mana minimumnya r = 3 dan q = −4 (sebab −17 = 5(−4) + 3). Latihan: Tentukan pasangan (q, r) untuk a = −29 dan b = 6 sesuai aturan 0 ≤ r &lt; 6. Kunci: −29 = 6(−5) + 1 ⇒ q = −5, r = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau pembagi positif b &gt; 0; konvensi pembagi negatif b &lt; 0 memakai 0 ≤ r &lt; |b|.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan landasan formal bagi operasi div dan mod yang dipakai pada representasi basis-b (4.E) dan Euclid (10.C). Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §4.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih r = −2 sebagai sisa dari −17 dibagi 5, melanggar syarat 0 ≤ r &lt; b.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 5: Induksi kuat pada barisan Fibonacci</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menggunakan induksi kuat untuk membuktikan sifat pertumbuhan dan keterbagian barisan Fibonacci. Pembahasan dibatasi pada definisi rekursif, beberapa sifat dasar, dan ketelitian dalam memilih kasus dasar, bukan pada penyelesaian umum relasi rekurensi.</p>
+<summary><h2>Bab 5: Induksi Kuat pada Barisan Fibonacci dan Rekurensi Linear</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan induksi kuat untuk menurunkan batas pertumbuhan, identitas aljabar, serta rumus tertutup pada barisan Fibonacci dan rekurensi linear homogen orde dua.</p>
+
   <details>
-  <summary><h3>A. Definisi rekursif dua suku awal F0=0, F1=1 dan sifat monoton</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan definisi Fibonacci dan menurunkan sifat monoton dari relasinya. Fokusnya adalah sifat barisan, bukan teknik mencari rumus eksplisit.</p>
+  <summary><h3>A. Definisi barisan Fibonacci dengan dua suku awal dan syarat batas</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan konvensi indeks baku agar semua identitas di bab ini konsisten.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bagaimana dua nilai awal dan satu aturan rekursif menentukan seluruh suku barisan Fibonacci, serta membuktikan bahwa barisan tersebut tidak menurun.</p>
-  <h4>Poin bahasan</h4><ul><li>Nilai awal $F_0=0$ dan $F_1=1$.</li><li>Aturan $F_{n+2}=F_{n+1}+F_n$ untuk $n\geq 0$.</li><li>Sifat $F_{n+1}\geq F_n$ untuk $n\geq 0$.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Barisan Fibonacci adalah barisan $(F_n)_{n\geq 0}$ yang ditentukan oleh $F_0=0$, $F_1=1$, dan $F_{n+2}=F_{n+1}+F_n$. Indeksnya merupakan bilangan bulat taknegatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan sifat monoton, gunakan $F_{n+1}-F_n=F_{n-1}\geq 0$ ketika $n\geq 1$, karena setiap suku taknegatif. Untuk $n=0$, periksa langsung $F_1\geq F_0$. Bahkan, $F_{n+1}>F_n$ jika $n\geq 2$, sebab $F_{n-1}>0$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $F_2=1$, $F_3=2$, dan $F_4=3$, sehingga $F_2&lt;F_3&lt;F_4$.</li><li><strong>Latihan 1:</strong> Hitung $F_5$ dan $F_6$ dari relasi rekursif.</li><li><strong>Latihan 2:</strong> Buktikan bahwa $F_{n+1}>F_n$ untuk setiap $n\geq 2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas rumus tertutup Fibonacci atau sifat asimtotik barisan.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dan pembuktian induktif dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3; lihat pula Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap pertambahan selalu ketat sejak indeks pertama: $F_1=F_2=1$. Pastikan pula relasi rekursif hanya diterapkan pada indeks yang memenuhi syaratnya.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan definisi rekursif barisan Fibonacci beserta konvensi indeks F_0 = 0, F_1 = 1 dan menghitung delapan suku pertama tanpa selisih indeks.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan konvensi (F_0=0, F_1=1) melawan (f_1=1, f_2=1).</li>
+    <li>Persamaan transisi F_n = F_{n-1} + F_{n-2} berlaku mulai n ≥ 2.</li>
+    <li>Verifikasi konsistensi nilai awal terhadap pergeseran indeks.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan Fibonacci didefinisikan oleh F_0 = 0, F_1 = 1, dan F_n = F_{n-1} + F_{n-2} untuk setiap bilangan bulat n ≥ 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan dua nilai dasar F_0 dan F_1. 2. Hitung F_2 = F_1 + F_0, lalu iterasi berurutan. 3. Setiap klaim berbasis indeks wajib mencantumkan konvensi awal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nilai F_0 s.d. F_8 berturut-turut: 0, 1, 1, 2, 3, 5, 8, 13, 21. Latihan: Jika buku lain menetapkan f_1=1, f_2=1, berapa nilai f_7 dibandingkan F_7? Kunci: Sama-sama 13 karena f_n = F_n untuk seluruh n ≥ 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menetapkan indeks nonnegatif n ≥ 0; perluasan negafibonacci F_{-n} = (-1)^{n+1} F_n dibahas seperlunya sebagai catatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan definisi presisi yang menjadi objek bukti Subbab 5.B hingga 5.E. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan rumus Binet berbasis F_0 = 0 dengan konvensi F_1 = 1, F_2 = 2 yang membuat semua nilai bergeser satu langkah.</p>
   </details>
+
   <details>
-  <summary><h3>B. Batas atas pertumbuhan eksponensial F_n &lt; 2^n untuk n &gt;= 1</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan batas atas sederhana bagi suku Fibonacci menggunakan induksi kuat. Batas tersebut menunjukkan bahwa pertumbuhan barisan tidak melampaui pangkat dua.</p>
+  <summary><h3>B. Ketaksamaan pertumbuhan eksponensial F_n &lt; 2^n dan batas bawah phi^(n-2)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rasio emas φ = (1+√5)/2 untuk menjepit pertumbuhan Fibonacci dari bawah dan atas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa $F_n&lt;2^n$ untuk setiap bilangan bulat $n\geq 1$ dengan memanfaatkan dua suku sebelumnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Pernyataan yang dibuktikan berlaku untuk semua indeks positif.</li><li>Kasus dasar harus mencakup indeks 1 dan 2.</li><li>Langkah induksi memakai hipotesis pada indeks sebelumnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>$F_n$ menyatakan suku ke-$n$ Fibonacci. Induksi kuat mengizinkan penggunaan seluruh pernyataan terdahulu yang indeksnya memenuhi syarat, termasuk untuk $F_{n-1}$ dan $F_{n-2}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kasus dasar: $F_1=1&lt;2$ dan $F_2=1&lt;4$. Untuk $n\geq 3$, andaikan $F_j&lt;2^j$ bagi setiap $1\leq j&lt;n$. Maka $F_n=F_{n-1}+F_{n-2}&lt;2^{n-1}+2^{n-2}=3\cdot 2^{n-2}&lt;2^n$. Jadi pernyataan berlaku untuk semua $n\geq 1$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $F_6=8$, sedangkan $2^6=64$, sehingga $F_6&lt;2^6$.</li><li><strong>Latihan 1:</strong> Verifikasi ketaksamaan untuk $n=3$ dan $n=4$.</li><li><strong>Latihan 2:</strong> Tuliskan alasan bahwa $3\cdot 2^{n-2}&lt;2^n$ untuk $n\geq 3$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Batas ini bukan perkiraan paling tajam dan tidak menentukan nilai limit rasio suku berurutan.</p>
-  <h4>Keterkaitan</h4><p>Teknik induksi kuat dan struktur hipotesisnya sejalan dengan Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10. Pembahasan induksi juga terdapat pada Levin (2021), bagian *Induction*.</p>
-  <h4>Kesalahan umum</h4><p>Memeriksa hanya satu kasus dasar tidak cukup karena langkah rekursif memakai dua indeks terdahulu. Jangan pula mengganti ketaksamaan ketat dengan kesimpulan yang tidak didukung langkah induksi.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat batas atas F_n &lt; 2^n (n ≥ 0) serta batas bawah F_n ≥ φ^{n-2} (n ≥ 3).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan sifat kuadrat rasio emas: φ² = φ + 1.</li>
+    <li>Langkah basis ganda n = 3 dan n = 4 untuk batas bawah.</li>
+    <li>Penerapan HIK pada dua indeks sekaligus (k dan k−1).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio emas φ = (1+√5)/2 ≈ 1,6180339887 adalah akar positif persamaan x² − x − 1 = 0 sehingga berlaku identitas φ² = φ + 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis bawah: n=3: F_3 = 2 ≥ φ^1 ≈ 1,618; n=4: F_4 = 3 ≥ φ^2 = φ+1 ≈ 2,618. 2. HIK: asumsikan F_j ≥ φ^{j-2} untuk 3 ≤ j ≤ k (k ≥ 4). 3. Langkah induksi: F_{k+1} = F_k + F_{k-1} ≥ φ^{k-2} + φ^{k-3} = φ^{k-3}(φ + 1) = φ^{k-3}·φ² = φ^{k-1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk n = 6, F_6 = 8 sedangkan φ^4 = (φ+1)^2 = 3φ+2 ≈ 6,854, dan 8 ≥ 6,854; sementara 2^6 = 64 &gt; 8. Latihan: Buktikan F_n ≥ φ^{n-2} juga berlaku pada n = 1 dan n = 2. Kunci: n=1: F_1=1 ≥ φ^{-1} ≈ 0,618; n=2: F_2=1 ≥ φ^0 = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas bawah dipakai kembali pada Teorema Lamé di Bab 17; analisis notasi asimtotik Big-O penuh merupakan cakupan Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung definisi 5.A dan melandasi analisis jumlah langkah Euclid di Bab 17. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji satu basis n = 3 sehingga tidak sadar bahwa saat m = 4 argumen memerlukan F_2.</p>
   </details>
+
   <details>
-  <summary><h3>C. Batas bawah rasio emas F_n &gt;= phi^(n-2) untuk n &gt;= 2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan batas bawah Fibonacci yang melibatkan rasio emas. Pembuktian hanya memakai identitas aljabar untuk $\phi$ dan relasi rekursif, bukan rumus eksplisit barisan.</p>
+  <summary><h3>C. Penurunan dan bukti rumus Binet memakai akar persamaan karakteristik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan rumus eksplisit tertutup bagi suku ke-n barisan Fibonacci.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bahwa $F_n\geq \phi^{n-2}$ untuk seluruh $n\geq 2$, dengan $\phi=(1+\sqrt{5})/2$.</p>
-  <h4>Poin bahasan</h4><ul><li>Identitas $\phi^2=\phi+1$.</li><li>Dua kasus dasar untuk memulai induksi kuat.</li><li>Penggabungan batas bawah bagi dua suku sebelumnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan $\phi=(1+\sqrt{5})/2$ adalah rasio emas dan memenuhi $\phi&gt;1$ serta $\phi^2=\phi+1$. Eksponen $n-2$ bernilai taknegatif pada domain yang dinyatakan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $n=2$, $F_2=1=\phi^0$. Untuk $n=3$, $F_3=2\geq\phi$, sebab $\phi&lt;2$. Ambil $n\geq 4$ dan andaikan batas berlaku bagi indeks terdahulu yang relevan. Maka $F_n=F_{n-1}+F_{n-2}\geq\phi^{n-3}+\phi^{n-4}=\phi^{n-4}(\phi+1)=\phi^{n-2}$. Ini membuktikan klaim dengan induksi kuat.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=5$, $F_5=5$ dan $\phi^3=2\phi+1=2+\sqrt{5}\approx 4{,}236$, sehingga $F_5\geq\phi^3$.</li><li><strong>Latihan 1:</strong> Buktikan $\phi&lt;2$ dari definisi $\phi$.</li><li><strong>Latihan 2:</strong> Terapkan langkah induksi untuk memperoleh batas bagi $F_6$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan rumus Binet ataupun membahas galat pendekatan suku Fibonacci.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat dibahas oleh Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10. Levin (2021), bagian *Solving Recurrence Relations*, memberi konteks lebih lanjut tentang relasi rekurensi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memulai induksi pada $n=1$, sebab eksponen yang dinyatakan dan batas tersebut tidak mencakup kasus itu. Periksa pula bahwa dua kasus dasar benar sebelum menggunakan hipotesis induksi.</p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi kebenaran rumus Binet F_n = (φ^n − ψ^n)/√5 untuk seluruh n ≥ 0 menggunakan induksi kuat dua langkah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua akar persamaan karakteristik r² − r − 1 = 0: φ = (1+√5)/2 dan ψ = (1−√5)/2.</li>
+    <li>Penggunaan identitas φ² = φ + 1 dan ψ² = ψ + 1 secara paralel.</li>
+    <li>Pembuktian basis n = 0 dan n = 1 yang tepat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konjugat rasio emas ψ = (1−√5)/2 ≈ −0,6180339887 memenuhi φ + ψ = 1, φ − ψ = √5, dan φ·ψ = −1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=0: (φ^0−ψ^0)/√5 = 0 = F_0. 2. Basis n=1: (φ−ψ)/√5 = √5/√5 = 1 = F_1. 3. HIK: untuk 0 ≤ j ≤ k (k ≥ 1), F_j = (φ^j−ψ^j)/√5. 4. F_{k+1} = F_k + F_{k-1} = [(φ^k+φ^{k-1}) − (ψ^k+ψ^{k-1})]/√5 = [φ^{k-1}(φ+1) − ψ^{k-1}(ψ+1)]/√5 = (φ^{k+1}−ψ^{k+1})/√5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk n = 5, φ^5 = 5φ+3 dan ψ^5 = 5ψ+3, sehingga F_5 = 5(φ−ψ)/√5 = 5. Latihan: Tunjukkan bahwa karena |ψ/√5| &lt; 1/2, F_n merupakan bilangan bulat terdekat ke φ^n/√5 untuk semua n ≥ 0. Kunci: |F_n − φ^n/√5| = |ψ|^n/√5 ≤ 1/√5 ≈ 0,447 &lt; 0,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsi pembangkit (generating functions) sebagai metode alternatif penurunan Binet.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung sifat aljabar φ (5.B) ke generalisasi rekurensi linear (5.E). Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperkirakan F_n menggunakan pembulatan numerik kalkulator tanpa menyadari galat titik-kambang pada n besar.</p>
   </details>
+
   <details>
-  <summary><h3>D. Identitas keterbagian Fibonacci: F_{3k} genap dan kasus sisa bagi 3</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengklasifikasikan paritas suku Fibonacci berdasarkan indeks modulo 3. Fokus pembuktian adalah pola sisa, bukan keterbagian oleh bilangan lain.</p>
+  <summary><h3>D. Pembuktian identitas Cassini melalui rekurensi dua langkah</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana manipulasi determinan atau substitusi rekursif membuktikan identitas non-linear barisan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa $F_{3k}$ genap, sedangkan $F_{3k+1}$ dan $F_{3k+2}$ ganjil untuk setiap $k\geq 0$.</p>
-  <h4>Poin bahasan</h4><ul><li>Perhitungan paritas dilakukan modulo 2.</li><li>Pasangan nilai awal menghasilkan pola tiga suku.</li><li>Relasi rekursif mempertahankan klasifikasi menurut indeks modulo 3.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan genap memiliki sisa 0 modulo 2 dan bilangan ganjil memiliki sisa 1. Notasi $3k+r$ mengelompokkan indeks menurut sisa $r$ saat dibagi 3, dengan $r\in\{0,1,2\}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Basisnya adalah $(F_0,F_1,F_2)=(0,1,1)$, dengan pola genap, ganjil, ganjil. Jika suatu blok tiga suku mempunyai pola tersebut, relasi $F_{n+3}=2F_{n+1}+F_n$ menunjukkan bahwa $F_{n+3}$ mempunyai paritas yang sama dengan $F_n$. Karena itu pola berulang setiap tiga indeks, sehingga klasifikasi berlaku untuk semua $k\geq 0$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $k=3$, $F_9=34$ genap, sementara $F_{10}=55$ dan $F_{11}=89$ ganjil.</li><li><strong>Latihan 1:</strong> Tunjukkan dari relasi rekursif bahwa $F_{n+3}=2F_{n+1}+F_n$.</li><li><strong>Latihan 2:</strong> Tentukan paritas $F_{24}$ dan $F_{26}$ tanpa menghitung nilainya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Hasil ini hanya mengklasifikasikan paritas berdasarkan indeks modulo 3, bukan faktor prima umum dari suku Fibonacci.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dan fungsi rekursif pada bilangan bulat taknegatif dibahas oleh Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3. Metode induksi yang mendasarinya juga tercakup dalam Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan pola tak terbatas hanya dari beberapa suku awal tanpa alasan induktif atau relasi yang menjamin pengulangan. Bedakan pula paritas suku dari paritas indeksnya.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan identitas Cassini F_{n-1}F_{n+1} − F_n² = (−1)^n untuk semua n ≥ 1 dengan memanfaatkan relasi Fibonacci.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Verifikasi basis n = 1: F_0 F_2 − F_1² = 0·1 − 1² = −1 = (−1)^1.</li>
+    <li>Langkah substitusi F_{k+2} = F_{k+1} + F_k dan F_{k+1} = F_k + F_{k-1}.</li>
+    <li>Tafsir geometris pada teka-teki 'persegi 64 = 65' dari potongan persegi 8×8.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas Cassini menyatakan determinan matriks [[F_{n+1}, F_n], [F_n, F_{n-1}]] bernilai (−1)^n untuk seluruh n ∈ ℤ^+.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=1: 0·1 − 1 = −1. 2. HIK: untuk n=k (k≥1), F_{k-1}F_{k+1} − F_k² = (−1)^k. 3. Langkah k+1: F_k F_{k+2} − F_{k+1}² = F_k(F_{k+1}+F_k) − F_{k+1}(F_k+F_{k-1}) = F_k² − F_{k-1}F_{k+1} = −(F_{k-1}F_{k+1} − F_k²) = (−1)^{k+1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada n = 6, F_5 = 5, F_6 = 8, F_7 = 13: 5·13 − 8² = 65 − 64 = +1 = (−1)^6, menjelaskan mengapa celah tipis seluas 1 muncul saat persegi 8×8 disusun menjadi 5×13. Latihan: Buktikan bahwa untuk setiap n ≥ 1, FPB(F_n, F_{n+1}) = 1 menggunakan identitas Cassini. Kunci: Bila d membagi F_n dan F_{n+1}, maka d membagi F_{n-1}F_{n+1}−F_n²=(−1)^n=±1 sehingga d=1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas identitas d'Ocagne maupun Catalan yang lebih umum untuk Fibonacci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan ragam identitas non-linear setelah batas (5.B) dan rumus tertutup (5.C). Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tanda ruas kanan adalah (−1)^{n-1} karena menggeser indeks menjadi F_n F_{n+2} − F_{n+1}² tanpa memperbarui pangkatnya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Audit jumlah kasus dasar pada pembuktian sifat Fibonacci</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengaudit kecukupan kasus dasar dengan menautkannya pada banyaknya indeks terdahulu yang dipakai dalam langkah induksi. Pembahasan berpusat pada ketelitian pembuktian, bukan pada sifat baru barisan.</p>
+  <summary><h3>E. Rekurensi linear homogen orde dua umum dan verifikasi solusi tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas kerangka bukti Binet ke sebarang persamaan karakteristik dengan akar riil berbeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan kapan pembuktian sifat Fibonacci memerlukan satu atau lebih kasus dasar, serta mengenali kegagalan akibat basis yang tidak mencakup semua prasyarat.</p>
-  <h4>Poin bahasan</h4><ul><li>Periksa indeks yang muncul pada langkah induksi.</li><li>Mulai basis pada batas bawah domain pernyataan.</li><li>Pastikan setiap hipotesis yang dipakai telah tersedia.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Kasus dasar adalah verifikasi langsung atas beberapa indeks awal. Pada relasi orde dua, nilai $F_n$ ditentukan oleh $F_{n-1}$ dan $F_{n-2}$, sehingga langkah induksi biasanya memerlukan dua pernyataan terdahulu yang sesuai.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit suatu bukti dengan menuliskan indeks yang dipakai pada langkah induksi, menentukan indeks terkecil tempat langkah itu sah, lalu memeriksa semua indeks sebelum titik tersebut. Untuk klaim $F_n&lt;2^n$ pada $n\geq 1$, langkah memakai $n-1$ dan $n-2$; verifikasi $n=1$ dan $n=2$ menyediakan awal yang diperlukan untuk menerapkan langkah bagi $n\geq 3$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dalam pembuktian $F_n&lt;2^n$, basis $n=1,2$ benar karena $1&lt;2$ dan $1&lt;4$; langkah pertama, $n=3$, memakai $F_2=1$ dan $F_1=1$, sehingga $F_3=2&lt;8$.</li><li><strong>Latihan 1:</strong> Jelaskan mengapa basis $n=1$ saja belum mendukung langkah yang memakai $n-2$.</li><li><strong>Latihan 2:</strong> Audit banyaknya kasus dasar untuk suatu klaim yang langkahnya memakai tiga indeks sebelumnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Audit ini membahas induksi pada sifat Fibonacci, bukan induksi struktural atas formula proposisi atau pemrograman rekursif tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Prinsip penentuan basis dan langkah induksi dijelaskan dalam Lehman, Leighton, dan Meyer (2015), Bab 2 dan §5.2–5.3, serta Hammack (2018), Bab 10. Levin (2021), bagian *Induction*, juga membahas struktur pembuktian induktif.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menentukan jumlah basis hanya dari kebiasaan. Jumlahnya harus mengikuti prasyarat langkah induksi dan domain klaim; nilai awal definisi rekursif juga tidak otomatis menjadi seluruh kasus dasar yang dibutuhkan.</p>
+  <h4>Tujuan</h4>
+  <p>Menemukan solusi umum a_n = α r_1^n + β r_2^n untuk rekurensi a_n = c_1 a_{n-1} + c_2 a_{n-2} lalu memverifikasinya dengan induksi kuat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan persamaan karakteristik r² − c_1 r − c_2 = 0.</li>
+    <li>Penentuan konstanta α, β dari sistem linear dua persamaan pada a_0 dan a_1.</li>
+    <li>Verifikasi ketunggalan solusi terhadap kondisi awal lewat induksi kuat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rekurensi linear homogen berkoefisien konstan orde dua berbentuk a_n = c_1 a_{n-1} + c_2 a_{n-2} (c_2 ≠ 0) dengan dua nilai awal a_0, a_1 ∈ ℝ.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selesaikan r² − c_1 r − c_2 = 0 untuk mendapat r_1 ≠ r_2. 2. Pecahkan α + β = a_0 dan α r_1 + β r_2 = a_1. 3. Buktikan dengan induksi kuat dua basis (n=0, n=1): a_{k+1} = c_1(α r_1^k + β r_2^k) + c_2(α r_1^{k-1} + β r_2^{k-1}) = α r_1^{k-1}(c_1 r_1 + c_2) + β r_2^{k-1}(c_1 r_2 + c_2) = α r_1^{k+1} + β r_2^{k+1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a_n = 5a_{n-1} − 6a_{n-2} dengan a_0 = 2, a_1 = 5: r²−5r+6=0 ⇒ r_1=2, r_2=3. Didapat α=1, β=1 sehingga a_n = 2^n + 3^n. Uji n=2: 5(5)−6(2)=13 = 4+9. Latihan: Tentukan rumus tertutup bagi b_n = 3b_{n-1} + 4b_{n-2} dengan b_0=0, b_1=5. Kunci: Akar r_1=4, r_2=−1; α+β=0 dan 4α−β=5 ⇒ α=1, β=−1; jadi b_n = 4^n − (−1)^n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus akar kembar (r_1 = r_2) dan akar kompleks tidak dibahas mendalam di sini; hanya dicatat sebagai bentuk (α + βn)r^n.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dengan menyatukan pola Binet (5.C) menjadi metode umum; berlanjut ke barisan rekursif Bab 8. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §8.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba langsung menebak α r_1^n + β r_2^n pada kasus akar kembar r_1 = r_2 sehingga sistem linear untuk a_0, a_1 gagal punya solusi tunggal.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 6: Induksi kuat pada permainan dan invarian diskret</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menggunakan induksi kuat dan invarian untuk membuktikan sifat permainan diskret, termasuk jumlah hasil pemecahan dan strategi menang-kalah. Cakupan dibatasi pada permainan berhingga dengan aturan yang dinyatakan jelas, tanpa membahas analisis strategi tingkat lanjut.</p>
+<summary><h2>Bab 6: Induksi Kuat pada Permainan Kombinatorik dan Invarian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas induksi kuat untuk membuktikan keberadaan dan ketunggalan strategi menang pada permainan dua pemain yang bergantung pada banyak keadaan lebih kecil.</p>
+
   <details>
-  <summary><h3>A. Permainan pemecahan tumpukan batu: jumlah hasil kali selalu C(n,2)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa jumlah hasil kali pada seluruh pemecahan tumpukan tidak bergantung pada urutan langkah. Bukti mengaitkan setiap hasil kali dengan pasangan batu yang dipisahkan.</p>
+  <summary><h3>A. Analisis posisi menang dan kalah pada permainan pengurangan batu satu tumpukan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara ketat pola posisi kalah kelipatan (M+1) untuk permainan ambil 1 sampai M batu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa pemecahan tumpukan berisi $n$ batu menjadi tumpukan satuan selalu menghasilkan jumlah hasil kali yang sama.</p>
-  <h4>Poin bahasan</h4><ul><li>Setiap langkah membagi satu tumpukan menjadi dua tumpukan tak kosong.</li><li>Hasil kali ukuran kedua tumpukan dihitung pada langkah tersebut.</li><li>Jumlah hasil kali terkait dengan banyaknya pasangan batu.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $S(n)$ adalah jumlah seluruh hasil kali ukuran dua tumpukan yang muncul saat tumpukan awal berisi $n$ batu dipecah hingga tersisa tumpukan satuan. Untuk $n=1$, tidak ada langkah pemecahan, sehingga $S(1)=0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika langkah pertama membagi $n$ menjadi $a$ dan $b$, dengan $a+b=n$, maka $S(n)=ab+S(a)+S(b)$. Secara kombinatorial, $ab$ menghitung pasangan yang anggotanya berada pada dua bagian berbeda. Setiap pasangan batu terhitung tepat sekali, yakni ketika pertama kali terpisah. Karena ada $\binom{n}{2}$ pasangan, diperoleh $S(n)=\binom{n}{2}$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=7$, pecah berturut-turut $7\to2+5$, $2\to1+1$, $5\to1+4$, $4\to2+2$, lalu kedua tumpukan berukuran $2$ masing-masing menjadi $1+1$. Jumlah hasil kali ialah $10+1+4+4+1+1=21=\binom{7}{2}$.</li><li><strong>Latihan 1:</strong> Buktikan rumus dengan induksi kuat atas $n$.</li><li><strong>Latihan 2:</strong> Hitung jumlah untuk tumpukan berisi $9$ batu tanpa menentukan urutan pemecahan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan menganggap setiap pemecahan membagi tumpukan menjadi dua bagian tak kosong dan proses berakhir pada satuan. Tidak dibahas pemecahan yang mengubah atau menghilangkan batu.</p>
-  <h4>Keterkaitan</h4><p>Argumen memakai pengelompokan pasangan dan induksi kuat, sejalan dengan Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menghitung hanya hasil kali pada satu cabang pemecahan. Semua langkah pada kedua cabang harus dijumlahkan, dan setiap pasangan batu harus dihitung tepat sekali.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa dalam permainan ambil 1..M batu (pengambil terakhir menang), pemain pertama menang jika dan hanya jika (M+1) ∤ n.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Formalisasi P(n): 'Jika (M+1) | n maka pemain giliran kalah; bila tidak, pemain giliran menang.'</li>
+    <li>Basis n = 0 (tidak ada langkah tersisa, pemain giliran kalah).</li>
+    <li>Langkah induktif k+1 yang merujuk himpunan posisi lebih kecil {k+1−1, …, k+1−M}.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Permainan tak memihak (impartial game) memberikan pilihan langkah sah yang identik bagi kedua pemain pada posisi yang sama, tanpa unsur peluang, dengan informasi sempurna.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=0: (M+1)|0 dan posisi kalah. 2. HIK: P(j) benar untuk 0 ≤ j ≤ k. 3. Ambil n=k+1: jika (M+1)|(k+1), setiap d ∈ {1,…,M} memberi sisa n−d yang tak habis dibagi (M+1), jadi oleh HIK lawan selalu menerima posisi menang (artinya kita kalah). 4. Jika n = q(M+1)+r (1 ≤ r ≤ M), ambil r batu agar lawan menerima q(M+1) ∈ [0, k] yang berstatus kalah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk ambil 1..4 batu (M=4, pembagi 5) dari tumpukan n = 23: ambil 3 batu agar tersisa 20 (kelipatan 5). Setiap balasan lawan d batu dapat dibalas 5−d batu. Latihan: Jika n = 35 dan aturan berubah menjadi 'pengambil terakhir KALAH' (misère) dengan ambil 1..3 batu, tentukan strategi menang pemain pertama. Kunci: Posisi kalah bergeser menjadi n ≡ 1 (mod 4). Karena 35 ≡ 3 (mod 4), ambil 2 batu menjadi 33.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk satu tumpukan dengan batas pengambilan konstan M; varian lebih dari satu tumpukan dibahas pada Subbab 6.B dan 6.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menuntaskan secara formal motivasi permainan Subbab 1.D. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memverifikasi kasus 0 &lt; n ≤ M pada langkah induktif di mana r = n sehingga lawan langsung mendapat tumpukan 0 batu.</p>
   </details>
+
   <details>
-  <summary><h3>B. Permainan pengambilan koin 1-2-3: strategi menang posisi kelipatan 4</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengklasifikasikan posisi dalam permainan mengambil satu, dua, atau tiga koin. Strategi didasarkan pada pengembalian jumlah koin ke kelipatan empat.</p>
+  <summary><h3>B. Strategi peniru simetris pada permainan dua tumpukan identik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan strategi peniruan (copycat/mirror strategy) dengan induksi kuat terhadap jumlah total batu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan strategi menang ketika pemain yang mengambil koin terakhir dinyatakan menang.</p>
-  <h4>Poin bahasan</h4><ul><li>Aturan langkah membatasi pengambilan pada satu sampai tiga koin.</li><li>Posisi dengan nol koin adalah posisi kalah bagi pemain yang akan melangkah.</li><li>Kelipatan empat dapat dipertahankan sebagai posisi yang diteruskan lawan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Nyatakan $W(n)$ sebagai posisi menang bagi pemain yang akan melangkah saat tersisa $n$ koin, dan $L(n)$ sebagai posisi kalah. Pemain boleh mengambil $1$, $2$, atau $3$ koin, tetapi tidak lebih dari jumlah yang tersisa.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Posisi $0$ kalah. Untuk $n&gt;0$, posisi menang jika terdapat langkah legal menuju posisi kalah; selain itu, posisinya kalah. Dari kelipatan positif $4$, setiap langkah menyisakan satu, dua, atau tiga koin, semuanya posisi menang. Dari jumlah bukan kelipatan empat, pemain dapat mengambil sisa pembagian $n$ oleh $4$, yaitu satu, dua, atau tiga koin, sehingga menyisakan kelipatan empat. Ini memberi strategi induktif untuk jumlah berapa pun.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dengan $17$ koin, pemain pertama mengambil $1$ dan menyisakan $16$. Setelah lawan mengambil $r$ koin, dengan $r\in\{1,2,3\}$, pemain mengambil $4-r$. Setiap pasangan giliran mengambil tepat $4$ koin; setelah empat pasangan, seluruh $17$ koin telah diambil dan pemain pertama mengambil koin terakhir.</li><li><strong>Latihan 1:</strong> Tentukan langkah pertama yang tepat untuk $23$ koin.</li><li><strong>Latihan 2:</strong> Buktikan bahwa posisi $20$ kalah bagi pemain yang akan melangkah.</li></ul>
-  <h4>Batas Cakupan</h4><p>Kesimpulan bergantung pada aturan bahwa pengambilan terakhir menang dan setiap jumlah satu sampai tiga selalu tersedia jika tidak melampaui sisa koin. Aturan variasi tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Penggolongan posisi memakai definisi rekursif dan induksi kuat, sebagaimana pembahasan induksi dalam Hammack (2018), Bab 10, serta Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyebut kelipatan empat sebagai posisi menang bagi pemain yang akan melangkah. Justru pemain tersebut akan menyerahkan posisi bukan kelipatan empat kepada lawan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa pada permainan dua tumpukan (a, b) di mana pemain mengambil ≥ 1 batu dari satu tumpukan, posisi kalah terjadi tepat saat a = b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Induksi kuat dijalankan pada variabel ukuran total s = a + b.</li>
+    <li>Kasus a = b: setiap pengurangan d dari satu tumpukan selalu dapat dibalas d dari tumpukan lawan.</li>
+    <li>Kasus a ≠ b: langkah tunggal menyamakan ukuran ke min(a, b).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi simetris memetakan setiap langkah valid lawan ke langkah cermin yang mengembalikan invarian a = b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis s=0: (0,0) kalah. 2. HIK: untuk semua pasangan dengan jumlah total &lt; s, posisi menang ⇔ a ≠ b. 3. Ambil (a, b) dengan a+b=s: jika a ≠ b (mis. a &gt; b), ambil a−b dari tumpukan pertama sehingga tersisa (b, b) dengan total 2b &lt; s (kalah bagi lawan). Jika a = b, langkah apa pun merusak kesamaan menjadi (a−d, a) dengan jumlah lebih kecil sehingga lawan menang lewat HIK.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari posisi (9, 4), pemain pertama mengambil 5 batu dari tumpukan pertama untuk menyerahkan (4, 4). Jika lawan mengambil 2 batu dari tumpukan mana pun → (2, 4), kita balas 2 → (2, 2). Latihan: Mengapa argumen ini gagal bila pemain diizinkan mengambil batu dari kedua tumpukan sekaligus dalam jumlah sama? Kunci: Dari (4, 4), lawan dapat langsung mengambil 4 dari kedua tumpukan menuju (0, 0) dan menang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan melarang pengambilan serentak dari kedua tumpukan; varian pengambilan serentak dibahas di Subbab 6.E (Wythoff).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung satu tumpukan (6.A) ke dua tumpukan dengan strategi invarian. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba melakukan induksi pada max(a, b) tanpa menjaga kemungkinan langkah mengecilkan tumpukan lebih kecil terlebih dahulu.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pemotongan cokelat m x n menjadi kotak satuan: selalu mn - 1 potong</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan jumlah potongan yang diperlukan untuk memisahkan setiap kotak satuan dari satu batang cokelat persegi panjang. Setiap potongan harus membelah satu bagian menjadi dua.</p>
+  <summary><h3>C. Permainan pemecahan cokelat berbentuk persegi panjang m × n</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan permainan yang jumlah langkahnya invarian terhadap pilihan strategi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung banyak potongan tanpa bergantung pada urutan pemotongan atau arah potongan.</p>
-  <h4>Poin bahasan</h4><ul><li>Batang awal terdiri atas $mn$ kotak satuan yang saling tersambung.</li><li>Setiap potongan penuh membagi tepat satu bagian yang sedang dipegang.</li><li>Jumlah bagian bertambah satu pada setiap potongan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Batang cokelat berukuran $m\times n$ memiliki $mn$ kotak satuan. Potongan yang dihitung adalah garis lurus penuh pada satu bagian, sehingga bagian itu terbelah menjadi dua; potongan tidak dilakukan pada beberapa bagian yang ditumpuk.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulanya ada satu bagian. Setelah $k$ potongan, terdapat $k+1$ bagian, sebab setiap langkah menambah jumlah bagian tepat satu. Ketika seluruh kotak satuan terpisah, jumlah bagian adalah $mn$. Maka $k+1=mn$, sehingga $k=mn-1$. Bukti ini juga dapat dilihat secara induktif: jika sebuah susunan memiliki $q$ kotak, pemotongan yang memisahkan satu bagian menjadi dua menambah satu pada banyak bagian; proses harus berakhir dengan $q$ bagian.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk batang $4\times6$, ada $24$ kotak satuan. Diperlukan $24-1=23$ potongan, baik potongan dilakukan lebih dahulu sepanjang satu arah maupun arah lainnya.</li><li><strong>Latihan 1:</strong> Hitung jumlah potongan bagi batang $3\times8$ dan jelaskan alasan urutan tidak berpengaruh.</li><li><strong>Latihan 2:</strong> Nyatakan asumsi yang gagal jika satu potongan dapat membelah beberapa bagian yang ditumpuk sekaligus.</li></ul>
-  <h4>Batas Cakupan</h4><p>Model menganggap pemotongan sempurna dan satu bagian dipotong pada satu waktu. Efek ketebalan, kerusakan, dan penumpukan bagian tidak termasuk.</p>
-  <h4>Keterkaitan</h4><p>Perhitungan ini merupakan invarian jumlah bagian yang berubah secara teratur. Metode induksi dan penalaran diskret terkait dengan Lehman, Leighton, dan Meyer (2015), Bab 2 tentang prinsip keterurutan baik.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyamakan jumlah potongan dengan jumlah kotak. Potongan pertama menghasilkan dua bagian, sehingga jumlah potongan selalu satu kurang daripada jumlah bagian akhir.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa mematahkan batang cokelat m × n menjadi petak satuan selalu membutuhkan tepat mn − 1 patahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap patahan sepanjang garis kisi memecah satu potongan berukuran k menjadi dua potongan k_1 dan k_2 dengan k_1 + k_2 = k.</li>
+    <li>Penggunaan induksi kuat atas luas k = m·n.</li>
+    <li>Penentuan pemenang hanya dari paritas bilangan mn − 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ukuran potongan cokelat k ∈ ℤ^+ adalah jumlah petak satuan di dalamnya; satu patahan memetakan satu potongan k menjadi dua potongan positif (k_1, k_2) dengan 1 ≤ k_1, k_2 ≤ k−1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis k=1: tidak ada patahan yang mungkin, jumlah patahan = 0 = 1−1. 2. HIK: mematahkan potongan berluas j ∈ [1, k] selalu memerlukan tepat j−1 patahan. 3. Untuk potongan k+1: patahan pertama menghasilkan potongan berukuran a dan b dengan a+b = k+1 (1 ≤ a, b ≤ k). Total patahan = 1 + (a−1) + (b−1) = a + b − 1 = (k+1) − 1 = k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada batang cokelat 4 × 5 (mn = 20), setiap pemain selalu menyelesaikan tepat 19 patahan. Karena 19 ganjil, pemain pertama selalu menang terlepas dari lokasi patahan. Latihan: Untuk cokelat 6 × 7, siapa yang pasti menang bila setiap pemain bergantian mematahkan tepat satu potongan? Kunci: mn − 1 = 42 − 1 = 41 (ganjil), sehingga pemain pertama pasti menang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengizinkan pematahan satu potong per giliran sepanjang garis lurus antar-petak (tidak boleh menumpuk beberapa potong sekaligus).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyajikan kasus induksi kuat terhadap jumlah k = a + b yang tidak bergantung pada bentuk geometris. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung induksi hanya untuk pemotongan vertikal lalu lupa bahwa potongan dapat dipatahkan secara horizontal maupun acak.</p>
   </details>
+
   <details>
-  <summary><h3>D. Penentuan posisi menang-kalah (P-position vs N-position) secara induktif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memberikan prosedur untuk menggolongkan posisi permainan berhingga sebagai posisi kalah atau menang. Contoh memakai permainan mengambil satu atau empat benda dari satu tumpukan.</p>
+  <summary><h3>D. Teorema Sprague-Grundy dasar untuk penyatuan permainan tak memihak sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan fungsi Grundy (nimber) dan operasi XOR sebagai generalisasi rekursif permainan tumpukan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan definisi rekursif posisi kalah dan menang, lalu menggunakan induksi kuat untuk memeriksa klasifikasi.</p>
-  <h4>Poin bahasan</h4><ul><li>Posisi kalah tidak memiliki langkah menuju posisi kalah.</li><li>Posisi menang memiliki setidaknya satu langkah menuju posisi kalah.</li><li>Aturan langkah menentukan pola klasifikasi, bukan ukuran tumpukan saja.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p><em>P-position</em> adalah posisi kalah bagi pemain yang akan melangkah dengan permainan sempurna; <em>N-position</em> adalah posisi menang. Pada permainan ini, dari tumpukan berisi $n$ benda, pemain boleh mengambil satu atau empat benda, selama jumlah itu tersedia. Posisi kosong adalah <em>P-position</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Secara induktif, $n$ adalah <em>P-position</em> jika semua posisi yang dapat dicapai adalah <em>N-position</em>; jika sedikitnya satu posisi yang dapat dicapai adalah <em>P-position</em>, maka $n$ adalah <em>N-position</em>. Karena setiap langkah mengurangi $n$, klasifikasi dapat dihitung dari nilai lebih kecil. Untuk aturan ini, posisi $0,6,12,\ldots$ adalah <em>P-position</em>: dari $6j$ langkah legal menuju nilai lebih rendah tidak mencapai kelipatan enam. Setiap nilai lain dapat mencapai kelipatan enam dengan pengambilan satu atau empat benda.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dari $13$ benda, mengambil satu menyisakan $12$. Nilai $12$ adalah kelipatan enam dan <em>P-position</em>; maka $13$ adalah <em>N-position</em>.</li><li><strong>Latihan 1:</strong> Klasifikasikan posisi $10$ dengan memeriksa semua langkah legal.</li><li><strong>Latihan 2:</strong> Buktikan bahwa setiap kelipatan enam merupakan <em>P-position</em>.</li></ul>
-  <h4>Batas Cakupan</h4><p>Hasil berlaku untuk permainan satu tumpukan, dua pilihan pengambilan, dan pemain yang mengambil benda terakhir menang. Permainan gabungan beberapa tumpukan tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dan pembuktian dengan induksi kuat berkaitan dengan Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menggolongkan posisi hanya dari satu langkah yang tersedia. Untuk membuktikan posisi kalah, semua langkah legal harus berakhir pada posisi menang.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung nilai Grundy g(n) = mex{g(n') : n → n'} untuk permainan pengurangan kecil dan memverifikasi posisi kalah saat jumlah XOR bernilai nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi fungsi mex (minimum excluded nonnegative integer).</li>
+    <li>Komputasi nilai Grundy secara induksi kuat dari posisi terminal.</li>
+    <li>Penyatuan dua permainan independen G_1 + G_2 memakai XOR biner (⊕).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk himpunan berhingga H ⊆ ℕ, mex(H) adalah bilangan bulat nonnegatif terkecil yang tidak termasuk dalam H. Nilai Grundy suatu posisi terminal adalah 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan g(terminal) = 0. 2. Hitung secara induktif g(u) = mex{g(v) : langkah u → v sah}. 3. Posisi gabungan (u_1, u_2) kalah jika dan hanya jika g(u_1) ⊕ g(u_2) = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada permainan ambil 1 atau 3 batu: g(0)=0, g(1)=mex{0}=1, g(2)=mex{1}=0, g(3)=mex{0,0}=1, g(4)=mex{1,1}=0. Posisi kalah tepat saat n genap. Latihan: Jika dua tumpukan dimainkan bersamaan dengan aturan ambil 1..3 batu (g(n) = n mod 4), apakah posisi (5, 7) menang atau kalah? Kunci: g(5)=1, g(7)=3; 1 ⊕ 3 = 2 ≠ 0, jadi menang. Ambil 2 batu dari tumpukan 7 → (5, 5) memberi 1 ⊕ 1 = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengulas contoh kecil permainan normal play tanpa siklus; bukti penuh Teorema Sprague-Grundy umum dibahas pada teori permainan kombinatorik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Subbab 6.A dan 6.B dalam satu kerangka numerik berbasis XOR. Sumber: Berlekamp, E. R., Conway, J. H., &amp; Guy, R. K. (2001), Winning Ways for Your Mathematical Plays, Vol. 1, A K Peters, Bab 3–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nilai Grundy dengan penjumlahan biasa alih-alih operasi XOR biner (misal menyangka 1 + 1 ≠ 0).</p>
   </details>
+
   <details>
-  <summary><h3>E. Memeriksa bahwa setiap langkah permainan benar-benar memperkecil ukuran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menekankan pemeriksaan ukuran yang menurun sebagai dasar pembuktian bahwa permainan berakhir. Ukuran harus berupa bilangan bulat tak negatif yang turun pada setiap langkah legal.</p>
+  <summary><h3>E. Penentuan langkah optimal pada permainan Wythoff awal dan pembuktian klaim</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan aturan dua tumpukan dengan pengambilan serentak untuk menghasilkan pasangan dingin (cold positions).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan bahwa induksi kuat dan klasifikasi rekursif tidak diterapkan pada permainan yang dapat berlangsung tanpa akhir.</p>
-  <h4>Poin bahasan</h4><ul><li>Tentukan ukuran posisi sebelum menyusun pembuktian.</li><li>Buktikan penurunan ketat pada setiap langkah legal.</li><li>Gunakan batas bawah nol untuk menolak rangkaian langkah tak berhingga.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ukuran posisi adalah fungsi $\mu$ yang memetakan setiap posisi ke bilangan bulat tak negatif. Syarat terminasi yang digunakan di sini ialah $\mu(y)&lt;\mu(x)$ untuk setiap langkah legal dari posisi $x$ ke posisi $y$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa tiga hal: ukuran terdefinisi untuk semua posisi yang relevan, tidak negatif, dan berkurang ketat pada setiap langkah. Jika ketiga syarat berlaku, permainan tidak dapat memiliki rangkaian langkah tak berhingga, sebab bilangan bulat tak negatif tidak dapat terus menurun. Dengan demikian, pembuktian induksi kuat atas $\mu$ memiliki kasus dasar dan hanya bergantung pada nilai yang lebih kecil.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dalam permainan mengambil dua atau lima benda dari tumpukan berisi $14$, gunakan $\mu(n)=n$. Urutan pengambilan $5,2,5,2$ memberi ukuran $14\to9\to7\to2\to0$; setiap langkah legal mengurangi ukuran, dan permainan berakhir setelah empat langkah.</li><li><strong>Latihan 1:</strong> Untuk permainan mengambil satu atau tiga benda, tunjukkan bahwa ukuran tumpukan memenuhi syarat penurunan.</li><li><strong>Latihan 2:</strong> Berikan contoh ukuran yang tidak memadai jika suatu langkah dapat mempertahankan nilai ukuran.</li></ul>
-  <h4>Batas Cakupan</h4><p>Ukuran yang dibahas bernilai bilangan bulat tak negatif. Untuk permainan dengan langkah yang tidak menurunkan ukuran semacam ini, diperlukan argumen terminasi lain yang tidak dikembangkan di sini.</p>
-  <h4>Keterkaitan</h4><p>Pemeriksaan ini mendasari induksi kuat dan prinsip keterurutan baik dalam Lehman, Leighton, dan Meyer (2015), Bab 2 dan §5.2–5.3. Definisi rekursif juga dibahas pada Bab 6, §6.1 dan §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan terminasi hanya karena beberapa urutan contoh berakhir. Bukti harus mencakup setiap langkah legal dan menunjukkan penurunan ketat yang berlaku umum.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan enam pasangan posisi kalah pertama pada permainan Wythoff dan menguji klaim perpindahan ke pasangan kalah lebih kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan Wythoff: ambil ≥ 1 dari satu tumpukan ATAU ambil sama banyak dari kedua tumpukan.</li>
+    <li>Daftar pasangan kalah awal: (0,0), (1,2), (3,5), (4,7), (6,10), (8,13).</li>
+    <li>Pola selisih b_k − a_k = k dan penggunaan induksi kuat pada ukuran pasangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan dingin Wythoff (a_k, b_k) untuk k ∈ ℕ didefinisikan oleh a_k = ⌊k·φ⌋ dan b_k = a_k + k = ⌊k·φ²⌋ dengan φ = (1+√5)/2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek tiga jenis langkah keluar dari (a, b): kurangi a, kurangi b, atau kurangi keduanya sebesar d. 2. Buktikan secara rekursif bahwa tak ada dua pasangan dingin yang terhubung satu langkah. 3. Setiap posisi lain pasti memiliki tepat satu langkah ke pasangan dingin lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk k = 3, a_3 = ⌊3×1,618⌋ = 4 dan b_3 = 4 + 3 = 7, memberi pasangan dingin (4, 7). Dari (5, 7) pemain cukup mengambil 1 dari tumpukan pertama → (4, 7). Latihan: Tentukan langkah kemenangan dari posisi (9, 10). Kunci: Ambil 3 batu dari tumpukan pertama untuk menyerahkan pasangan dingin (6, 10) (k = 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian Teorema Beatty untuk mempartisi ℤ^+ menjadi {a_k} dan {b_k} diringkas tanpa pembuktian bilangan irasional penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan rasio emas φ dari Bab 5 dengan strategi permainan dua tumpukan Bab 6. Sumber: Wythoff, W. A. (1907), 'A modification of the game of Nim', Nieuw Archief voor Wiskunde, 7, 199–202.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap (1, 2) sama dengan posisi (2, 1) sebagai dua pasangan berbeda padahal urutan tumpukan tidak memengaruhi status menang-kalah.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 7: Definisi rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara mendefinisikan himpunan dan fungsi melalui klausa basis serta aturan rekursif, termasuk syarat agar hasilnya tepat dan tidak ambigu. Pembahasan dibatasi pada pengertian dan contoh dasar; pembuktian induksi dasar dibahas dalam Buku 18, struktur formula proposisi dalam Buku 07, dan pemrograman rekursif tingkat lanjut berada di luar cakupan.</p>
+<summary><h2>Bab 7: Fondasi Definisi Rekursif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah struktur tiga klausul baku dalam definisi rekursif (basis, rekursif, ekstremal) agar setiap objek yang dibangun sah, tunggal, dan terbebas dari definisi melingkar.</p>
+
   <details>
-  <summary><h3>A. Dua komponen wajib: klausa basis dan klausa konstruktor</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan dua komponen utama definisi rekursif: objek awal dan aturan untuk membentuk objek baru. Contoh difokuskan pada himpunan bilangan yang dibangun bertahap.</p>
+  <summary><h3>A. Struktur wajib: klausul basis, klausul rekursif, dan klausul ekstremal</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan tiga komponen pembentuk definisi induktif/rekursif yang sah untuk bilangan, himpunan, maupun struktur diskrit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali peran klausa basis dan klausa konstruktor dalam suatu definisi rekursif.</p>
-  <h4>Poin bahasan</h4><ul><li>Klausa basis menetapkan objek awal.</li><li>Klausa konstruktor menghasilkan objek baru dari objek yang telah tersedia.</li><li>Aturan harus menyebut objek dan operasi secara jelas.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $S$ adalah himpunan yang memuat $0$ dan memenuhi aturan bahwa jika $n\in S$, maka $n+3\in S$. Angka $0$ merupakan basis, sedangkan aturan penambahan $3$ merupakan konstruktor. Definisi ini mengikuti pola definisi rekursif yang dibahas Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari basis, lalu terapkan konstruktor berulang kali: $0$, $0+3$, $(0+3)+3$, dan seterusnya. Setiap penerapan harus menggunakan anggota yang sudah diperoleh.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dari basis $0$, dua penerapan konstruktor menghasilkan $0+3=3$, lalu $3+3=6$. Jadi, $6\in S$.</li><li><strong>Latihan 1:</strong> Tuliskan tiga anggota pertama yang diperoleh dari basis sebelum $0$ ditambah $3$.</li><li><strong>Latihan 2:</strong> Jika konstruktornya mengubah $n$ menjadi $n+4$, tentukan anggota kedua setelah basis $1$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini belum membahas pembuktian induksi ataupun definisi fungsi rekursif yang kompleks.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1, membahas definisi rekursif dan induksi struktural; Hammack (2018), Bab 10, membahas induksi matematis yang terkait dengan penalaran atas konstruksi bertahap.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut aturan pembentukan tanpa memberikan basis, atau menganggap bahwa satu penerapan konstruktor menghasilkan seluruh anggota himpunan.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi ketiga klausul wajib dalam suatu definisi rekursif dan menjelaskan akibat logis apabila klausul ekstremal dihilangkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Klausul basis menetapkan objek atau nilai awal secara langsung tanpa merujuk dirinya sendiri.</li>
+    <li>Klausul rekursif membangun elemen baru dari elemen yang sudah masuk himpunan atau berindeks lebih kecil.</li>
+    <li>Klausul ekstremal menutup himpunan agar tidak ada elemen asing di luar hasil dua klausul pertama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi rekursif (induktif) atas himpunan S terdiri dari: (1) S_0 ⊆ S tak kosong, (2) aturan konstruksi f(x_1,…,x_r) ∈ S bila x_i ∈ S, dan (3) klausul penutup: 'tidak ada elemen lain di S kecuali yang diperoleh lewat langkah berhingga dari (1) dan (2).'</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pisahkan kalimat definisi menjadi tiga blok berlabel Basis, Rekursif, dan Ekstremal. 2. Pastikan klausul basis memuat minimal satu elemen dasar. 3. Uji apakah setiap elemen baru benar-benar dapat ditelusuri mundur ke basis dalam langkah berhingga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bilangan ganjil positif G didefinisikan oleh Basis: 1 ∈ G; Rekursif: jika x ∈ G maka x+2 ∈ G; Ekstremal: tidak ada anggota lain. Tanpa klausul ekstremal, himpunan ℤ^+ juga memenuhi dua klausul pertama! Latihan: Tunjukkan himpunan berlebih yang lolos jika klausul ekstremal dibuang dari definisi kelipatan 3 (basis 3, aturan x ↦ x+3). Kunci: Seluruh bilangan asli ≥ 3 atau {3, 4, 5, …} juga tertutup terhadap +3 dan memuat 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klausul ekstremal sering dihilangkan secara implisit di buku teks tingkat lanjut, namun wajib ditulis eksplisit pada pengantar pembuktian ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menandai transisi dari pembuktian induksi kuat (Bab 1–6) menuju pembangunan objek (Bab 7–11). Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua klausul pertama saja sudah cukup menentukan himpunan terkecil secara otomatis.</p>
   </details>
+
   <details>
-  <summary><h3>B. Klausa eksklusi (minimalitas) agar tidak ada elemen asing</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa basis dan konstruktor saja perlu dilengkapi klausa yang membatasi keanggotaan. Tujuannya ialah memastikan bahwa himpunan hanya berisi objek yang benar-benar dapat dibangun.</p>
+  <summary><h3>B. Pemeriksaan keterdefinisian baik (well-definedness) tanpa ambiguitas</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan satu nilai masukan selalu menghasilkan tepat satu keluaran tunggal dalam definisi rekursif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami fungsi klausa eksklusi dalam menjadikan definisi rekursif sebagai definisi himpunan terkecil yang memenuhi aturan.</p>
-  <h4>Poin bahasan</h4><ul><li>Penutupan terhadap konstruktor tidak selalu menentukan satu himpunan unik.</li><li>Himpunan yang memenuhi aturan dapat memuat anggota tambahan.</li><li>Klausa minimalitas mengecualikan anggota yang tidak dapat dibangun dari basis.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk basis $0$ dan konstruktor $n\mapsto n+2$, aturan penutupan menyatakan bahwa $0\in S$ dan $n\in S$ mengakibatkan $n+2\in S$. Klausa eksklusi menyatakan bahwa tidak ada anggota $S$ selain yang diperoleh melalui sejumlah penerapan aturan tersebut. Dengan demikian, $S$ adalah himpunan terkecil yang memuat basis dan tertutup terhadap konstruktor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bangun himpunan dari basis secara berulang, kemudian tafsirkan klausa minimalitas sebagai larangan memasukkan anggota yang tidak dihasilkan proses itu. Bentuk yang diperoleh adalah $S=\{2k\mid k\in\mathbb{Z},\,k\geq 0\}$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dengan basis $0$, dua penerapan aturan menghasilkan $0+2=2$ dan $2+2=4$. Jadi, $4\in S$, sedangkan $3\notin S$ karena tidak dapat diperoleh dari basis dengan penambahan $2$.</li><li><strong>Latihan 1:</strong> Tentukan apakah $8$ termasuk dalam himpunan tersebut dan jelaskan jumlah penerapannya.</li><li><strong>Latihan 2:</strong> Untuk basis $1$ dan konstruktor $n\mapsto n+5$, sebutkan tiga anggota yang dibangun.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan teori formal tentang irisan semua himpunan tertutup, tetapi menggunakan gagasan himpunan terkecil secara operasional.</p>
-  <h4>Keterkaitan</h4><p>Gagasan pembentukan bertahap dan aturan keanggotaan ini sejalan dengan pembahasan definisi rekursif dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1. Prinsip keterurutan baik dalam Bab 2 mendukung penalaran tentang tahap pembangunan.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan minimalitas dapat membuat himpunan yang lebih besar, misalnya seluruh bilangan bulat, dianggap sebagai jawaban meskipun memuat unsur yang tidak pernah dibangun dari basis.</p>
+  <h4>Tujuan</h4>
+  <p>Mendeteksi konflik nilai ketika sebuah objek memiliki lebih dari satu jalur penurunan rekursif serta menguji konsistensi keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat ketunggalan: setiap elemen domain hanya terkena tepat satu cabang aturan, atau dua jalur menghasilkan nilai sama.</li>
+    <li>Pemeriksaan tumpang tindih antara kondisi basis dan kondisi rekursif.</li>
+    <li>Deteksi konflik cabang pada rekursi atas bilangan genap/ganjil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi rekursif f : D → K terdefinisi baik (well-defined) bila untuk setiap x ∈ D, evaluasi f(x) selalu berhenti dan memberikan nilai tunggal di K yang tidak bergantung pada urutan evaluasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa apakah domain basis dan domain aturan rekursif saling lepas (disjoint). 2. Bila ada dua aturan rekursif, periksa irisan domain keduanya. 3. Jika irisan tak kosong, buktikan nilai keluaran dari kedua aturan identik pada setiap titik irisan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan f(1)=1, f(2n)=2f(n), dan f(3n)=f(n)+5 (untuk n ≥ 1) gagal terdefinisi baik pada n=6: jalur 2·3 memberi f(6)=2f(3)=2(1+5)=12, sedangkan jalur 3·2 memberi f(6)=f(2)+5=2(1)+5=7 ≠ 12. Selain itu, jika ada basis f(0)=1, indeks n=0 wajib dikecualikan dari aturan rekursif agar tidak bertabrakan dengan basis. Latihan: Periksa apakah g(1)=1, g(n)=g(n−1)+2 untuk n genap dan g(n)=g(n−2)+4 untuk n ≥ 3 terdefinisi baik pada n = 4. Kunci: Untuk n = 4 (genap dan ≥ 3), g(4)=g(3)+2 dan g(4)=g(2)+4; harus diuji: g(2)=3, g(3)=g(1)+4=5, keduanya memberi 7 (sebenarnya perlu dicek untuk seluruh n genap ≥ 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian umum ketunggalan menggunakan Teorema Rekursi diulas lebih dalam pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung struktur klausul (7.A) dengan pencegahan cacat logis (7.C). Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kondisi n = 0 masuk ke aturan rekursif f(2n) sehingga basis f(0) bertabrakan dengan nilai rekursifnya sendiri.</p>
   </details>
+
   <details>
-  <summary><h3>C. Menguji definisi yang terdefinisi baik (well-definedness)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan keberadaan aturan dari kepastian hasilnya. Pemeriksaan berpusat pada apakah setiap objek yang dibangun memiliki makna yang konsisten dan tidak bergantung pada pilihan representasi.</p>
+  <summary><h3>C. Perbedaan definisi rekursif dengan definisi sirkular yang cacat</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan rujukan diri yang produktif (mengecil menuju basis) dari rujukan melingkar yang hampa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa apakah definisi rekursif menghasilkan objek yang sah dan nilai yang tidak ambigu.</p>
-  <h4>Poin bahasan</h4><ul><li>Basis harus sah sebagai objek awal.</li><li>Setiap konstruktor harus menerima masukan yang sesuai dan menghasilkan objek dalam domain yang dituju.</li><li>Jika objek dapat dibangun melalui beberapa cara, hasil definisi fungsi harus sama.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisi disebut terdefinisi baik apabila aturan rekursif memberikan makna yang konsisten bagi objek dalam domainnya. Untuk fungsi, pemeriksaan penting ialah memastikan bahwa semua jalur pembentukan objek menghasilkan nilai fungsi yang sama. Dalam definisi fungsi atas bilangan nonnegatif, bentuk rekursif perlu menetapkan nilai awal dan aturan transisi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa domain basis, kecocokan keluaran konstruktor, kemajuan menuju kasus yang lebih kecil, dan konsistensi bila terdapat beberapa representasi. Untuk rekursi pada bilangan, pastikan argumen aturan berkurang hingga mencapai kasus basis. Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3, membahas fungsi rekursif pada bilangan bulat nonnegatif.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisikan $f(0)=2$ dan $f(n+1)=f(n)+3$. Maka $f(1)=2+3=5$ dan $f(2)=5+3=8$. Setiap nilai ditentukan tunggal oleh nilai sebelumnya.</li><li><strong>Latihan 1:</strong> Hitung $f(3)$ untuk definisi tersebut.</li><li><strong>Latihan 2:</strong> Jelaskan masalah pada aturan yang menetapkan $g(0)=1$ dan $g(n)=g(n)+2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan ini merupakan pemeriksaan dasar, bukan teori lengkap tentang fungsi rekursif atau bukti formal keunikan.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), bagian *Induction*, menghubungkan konstruksi bertahap dengan pembuktian; bagian *Solving Recurrence Relations* membahas hubungan rekursi dan pencarian bentuk nilai.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap bahwa adanya rumus rekursif otomatis menjamin nilai tunggal, padahal basis, domain, atau arah ketergantungan dapat tidak ditentukan dengan benar.</p>
+  <h4>Tujuan</h4>
+  <p>Membedakan secara tegas definisi rekursif yang valid dari definisi sirkular berdasarkan keberadaan penurunan ketat menuju kasus basis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi rekursif selalu mengarah ke argumen yang secara ketat lebih kecil menurut urutan terurut baik.</li>
+    <li>Definisi sirkular memanggil kembali argumen berukuran sama atau lebih besar tanpa titik berhenti.</li>
+    <li>Tiga gejala definisi cacat: basis hilang, langkah tidak mengecil, atau siklus saling merujuk tanpa basis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Graf ketergantungan definisi f berarah dari x ke y bila evaluasi f(x) memanggil f(y). Definisi valid bila graf tersebut asiklik dan tak memuat jalur turun tak hingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar panah dari f(x) ke setiap panggilan f(y) di ruas kanan. 2. Cari apakah ada siklus (seperti f(x) → f(x) atau f(x) → f(y) → f(x)). 3. Periksa keberadaan ukuran μ(x) ∈ ℕ dengan μ(y) &lt; μ(x) untuk setiap panah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: h(n) = h(n+1) − 1 dengan h(0) = 0 adalah sirkular/tak berhingga karena panah mengarah ke indeks makin besar (h(1) → h(2) → h(3) → …). Latihan: Tentukan apakah f(n) = f(n/2) untuk n genap dan f(n) = f(3n+1) untuk n ganjil (n ≥ 1) dengan f(1)=1 terjamin valid oleh penurunan ukuran sederhana. Kunci: Belum terjamin karena langkah 3n+1 memperbesar argumen (masalah Collatz masih terbuka secara global).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema titik tetap Knaster-Tarski untuk rekursi domain komputasional lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemeriksaan keterdefinisian (7.B) sebelum praktik faktorial (7.D). Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut setiap kalimat yang memuat kata 'dirinya sendiri' sebagai definisi melingkar yang keliru.</p>
   </details>
+
   <details>
-  <summary><h3>D. Membaca urutan evaluasi definisi rekursif dari atas ke bawah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara membaca aturan rekursif sebagai rantai evaluasi yang berakhir pada basis. Urutan tersebut membantu mencegah penggunaan nilai yang belum didefinisikan.</p>
+  <summary><h3>D. Dekonstruksi faktorial n! sebagai prototipe rekursi bilangan bulat</h3></summary>
+  <p><strong>Catatan:</strong> Membedah fungsi faktorial dari definisi perkalian berulang menjadi definisi rekursif baku.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan nilai rekursif secara berurutan sampai mencapai kasus awal.</p>
-  <h4>Poin bahasan</h4><ul><li>Nilai pada indeks lebih besar bergantung pada nilai sebelumnya.</li><li>Evaluasi bergerak menuju basis, lalu hasil disusun kembali.</li><li>Notasi aturan harus dibaca sesuai indeks yang ditetapkan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $a_0=c$ dan $a_{n+1}=a_n+d$ untuk setiap $n\geq 0$. Untuk mencari $a_k$, telusuri aturan menuju indeks yang lebih kecil sampai mencapai $a_0$, kemudian hitung nilai secara berurutan. Ini merupakan evaluasi definisi, bukan dengan sendirinya pembuktian umum tentang semua indeks.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Catat nilai awal, terapkan aturan tepat satu kali untuk memperoleh setiap suku berikutnya, dan periksa indeks di setiap langkah. Bentuk tertutup yang mungkin ditemukan kemudian perlu dibuktikan secara terpisah jika digunakan untuk semua indeks.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $a_0=4$ dan $a_{n+1}=2a_n+1$, diperoleh $a_1=2(4)+1=9$, lalu $a_2=2(9)+1=19$.</li><li><strong>Latihan 1:</strong> Lanjutkan perhitungan untuk menentukan $a_3$.</li><li><strong>Latihan 2:</strong> Jika $b_0=3$ dan $b_{n+1}=b_n-2$, hitung $b_1$ dan $b_2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada evaluasi beberapa nilai; analisis efisiensi algoritma rekursif tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Rekursi pada bilangan nonnegatif dibahas oleh Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3. Levin (2021), bagian *Solving Recurrence Relations*, memperluas kajian dari evaluasi menuju penyelesaian relasi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan melompati basis atau mengganti nilai indeks secara keliru. Misalnya, aturan bagi $a_{n+1}$ tidak boleh langsung diterapkan sebagai aturan bagi $a_n$ tanpa penyesuaian indeks.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan penetapan basis 0! = 1 agar relasi rekursif n! = n · (n−1)! tetap konsisten pada n = 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi rekursif: 0! = 1 dan n! = n · (n−1)! untuk n ≥ 1.</li>
+    <li>Penelusuran evaluasi turun (unfolding) dan perkalian balik (folding) untuk n = 5.</li>
+    <li>Alasan kombinatorik dan aljabar mengapa 0! harus bernilai 1, bukan 0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktorial adalah fungsi fac : ℕ → ℤ^+ dengan fac(0) = 1 dan fac(n) = n · fac(n−1) untuk seluruh n ∈ ℤ^+.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusikan definisi berulang kali sampai mencapai fac(0). 2. Ganti fac(0) dengan 1. 3. Kalikan kembali seluruh koefisien dari dalam ke luar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fac(4) = 4·fac(3) = 4·3·fac(2) = 4·3·2·fac(1) = 4·3·2·1·fac(0) = 24. Bila 0! didefinisikan 0, maka 1! = 1·0! = 0, sehingga semua n! ikut runtuh menjadi 0. Latihan: Hitung nilai rasio fac(7)/fac(4) hanya dengan tiga langkah unfolding tanpa menghitung 7!. Kunci: fac(7)/fac(4) = 7·6·5·fac(4)/fac(4) = 210.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk domain bilangan cacah ℕ; perluasan fungsi Gamma Γ(z) ke bilangan real/kompleks berada di cabang Kalkulus/Analisis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi contoh konkret pertama sebelum barisan (Bab 8) dan fungsi bertingkat (Bab 10). Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis aturan n! = n·(n−1)! tanpa menyertakan syarat batas n ≥ 1 sehingga pembaca keliru mencoba 0! = 0·(−1)!.</p>
   </details>
+
   <details>
-  <summary><h3>E. Perbandingan definisi rekursif dan definisi eksplisit tertutup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan penyajian objek melalui aturan bertahap dengan penyajian langsung menggunakan indeks. Kedua bentuk dapat mendeskripsikan urutan yang sama, tetapi memiliki kegunaan yang berbeda.</p>
+  <summary><h3>E. Aturan penulisan fungsi rekursif dengan prasyarat domain ketat</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun standar notasi matematika bagi fungsi rekursif satu atau dua peubah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan definisi rekursif dari definisi eksplisit dan mengenali cara memeriksa kesetaraannya.</p>
-  <h4>Poin bahasan</h4><ul><li>Definisi rekursif menggunakan satu atau lebih nilai sebelumnya.</li><li>Definisi eksplisit memberikan nilai langsung berdasarkan indeks.</li><li>Kesetaraan kedua bentuk memerlukan alasan, bukan kemiripan beberapa suku awal saja.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisi rekursif suatu urutan menetapkan suku awal dan aturan untuk mendapatkan suku berikutnya. Definisi eksplisit, atau bentuk tertutup, menyatakan suku ke-$n$ secara langsung sebagai fungsi $n$. Sebagian urutan mempunyai kedua bentuk, tetapi tidak semua relasi mudah diubah menjadi bentuk tertutup sederhana.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan bentuk, hitung beberapa suku dari aturan rekursif dan substitusikan indeks yang sama ke rumus eksplisit. Setelah pola teridentifikasi, verifikasi kesetaraan untuk semua indeks dengan argumen matematis yang sesuai. Hammack (2018), Bab 10, menyajikan induksi matematis yang dapat digunakan untuk pembuktian semacam itu.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $u_0=2$ dan $u_{n+1}=u_n+4$, diperoleh $u_1=6$ dan $u_2=10$. Rumus eksplisitnya $u_n=2+4n$ memberikan $u_2=2+4(2)=10$.</li><li><strong>Latihan 1:</strong> Gunakan kedua bentuk untuk menghitung $u_4$.</li><li><strong>Latihan 2:</strong> Tentukan apakah $v_n=3n+1$ cocok dengan basis $v_0=1$ dan aturan $v_{n+1}=v_n+3$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas metode umum untuk menyelesaikan semua jenis relasi rekurensi.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), bagian *Solving Recurrence Relations*, membahas pencarian bentuk eksplisit. Pembuktian kesetaraan dapat dihubungkan dengan induksi, sebagaimana dibahas Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Beberapa suku awal yang cocok belum membuktikan bahwa dua definisi selalu setara. Pemeriksaan umum tetap diperlukan.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan definisi fungsi rekursif dengan notasi kurung kurawal bercabang (piecewise) yang mencantumkan domain dan kodomain eksplisit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan tanda tangan fungsi f : A → B sebelum cabang rumus.</li>
+    <li>Penjaminan partisi domain yang lengkap dan saling lepas antar-cabang.</li>
+    <li>Contoh fungsi berpangkat a^n untuk a ∈ ℝ, n ∈ ℕ dengan konvensi 0^0 pada kombinatorika.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spesifikasi fungsi rekursif lengkap memuat tanda tangan domain-kodomain, klausul basis pada subdomain awal, dan klausul rekursif pada komplemennya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis f : D → K. 2. Definisikan cabang basis pada D_0 ⊂ D. 3. Definisikan cabang rekursif pada D \ D_0 dengan prasyarat domain tertulis jelas di sebelah kanan tiap baris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk a ∈ ℝ \ {0}, p : ℕ → ℝ didefinisikan p(0) = 1 dan p(n) = a · p(n−1) untuk n ≥ 1. Latihan: Tulis ulang definisi rekursif jumlah kuadrat S(n) = 1² + 2² + … + n² lengkap dengan tanda tangan fungsi. Kunci: S : ℕ → ℕ dengan S(0) = 0 dan S(n) = S(n−1) + n² untuk n ≥ 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implementasi bahasa pemrograman rekursif atau batas kedalaman stack memori (cakupan Ilmu Komputer).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan menjadi pedoman notasi untuk Bab 8, 9, dan 10. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai input negatif ke dalam fungsi faktorial atau pangkat rekursif yang hanya berdomain ℕ.</p>
   </details>
-  <details>
-  <summary><h3>F. Kesalahan sirkularitas dan basis yang hilang pada definisi rekursif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi dua cacat yang membuat definisi tidak dapat dijalankan secara semestinya: aturan yang merujuk pada dirinya sendiri tanpa kemajuan dan aturan tanpa kasus basis. Contoh digunakan untuk menunjukkan akibatnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali definisi yang sirkular atau tidak memiliki dasar penghentian.</p>
-  <h4>Poin bahasan</h4><ul><li>Rujukan rekursif harus mengarah ke objek yang lebih sederhana atau nilai sebelumnya.</li><li>Basis menyediakan titik awal yang tidak memerlukan evaluasi ulang.</li><li>Ketidakjelasan basis dapat menyebabkan tidak ada nilai atau banyak tafsir.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisi sirkular terjadi apabila penetapan suatu objek hanya mengulang kebutuhan untuk mengetahui objek yang sama, tanpa aturan yang mengurangi masalah. Definisi rekursif pada bilangan biasanya harus menetapkan nilai untuk indeks awal, misalnya $n=0$, serta aturan yang menghubungkan indeks berikutnya dengan indeks sebelumnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji setiap aturan dengan menanyakan apakah evaluasi dapat bergerak menuju kasus yang telah ditetapkan. Jika semua cabang tetap merujuk ke nilai yang belum diketahui, definisi tidak memberikan prosedur evaluasi. Prinsip keterurutan baik yang dibahas Lehman, Leighton, dan Meyer (2015), Bab 2, mendukung gagasan bahwa penurunan indeks nonnegatif tidak dapat berlangsung tanpa batas.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Aturan $c_n=c_{n+1}+2$ untuk semua $n\geq 0$ tidak menetapkan suku awal. Jika secara terpisah diberikan $c_2=10$, maka aturan menghasilkan $c_1=12$ dan $c_0=14$; tanpa nilai awal, nilai-nilai itu tidak tunggal.</li><li><strong>Latihan 1:</strong> Jelaskan mengapa aturan $x_n=x_n+1$ tidak dapat menentukan nilai $x_n$.</li><li><strong>Latihan 2:</strong> Tambahkan basis yang sesuai untuk aturan $y_{n+1}=y_n+6$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh ini tidak membahas penyelesaian umum sistem relasi atau analisis konvergensi.</p>
-  <h4>Keterkaitan</h4><p>Hammack (2018), Bab 10, membahas penalaran induktif yang bergantung pada kasus awal. Lehman, Leighton, dan Meyer (2015), Bab 2, menjelaskan prinsip keterurutan baik sebagai dasar penalaran pada bilangan bulat nonnegatif.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap bahwa adanya simbol rekursif sudah menjamin definisi lengkap. Tanpa basis atau langkah yang benar-benar mendekati basis, evaluasi dapat berputar atau tetap tidak ditentukan.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Barisan yang didefinisikan rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara membaca, menetapkan, dan menggunakan relasi rekurensi untuk menentukan suku barisan. Pembahasan dibatasi pada rekurensi orde satu dan dua, verifikasi rumus tertutup, serta dua contoh klasik; teknik penyelesaian rekurensi tingkat lanjut tidak dibahas.</p>
+<summary><h2>Bab 8: Barisan Bilangan yang Didefinisikan Rekursif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan barisan numerik rekursif dari orde satu hingga orde tiga serta melatih perhitungan maju bawah-ke-atas yang minim kesalahan.</p>
+
   <details>
-  <summary><h3>A. Menentukan syarat awal pada relasi rekurensi orde 1 dan orde 2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa relasi rekurensi harus disertai syarat awal. Fokusnya adalah menentukan indeks awal yang diperlukan untuk menghitung suku-suku berikutnya.</p>
+  <summary><h3>A. Konstruksi suku awal dan verifikasi kompatibilitas aturan transisi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan banyaknya syarat awal cocok dengan orde rekurensi yang diberikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat mengenali orde suatu relasi rekurensi dan menetapkan banyaknya syarat awal yang cukup untuk menentukan barisan secara tunggal.</p>
-  <h4>Poin bahasan</h4><ul><li>Orde ditentukan oleh jarak indeks terbesar yang muncul dalam relasi.</li><li>Rekurensi orde satu umumnya memerlukan satu nilai awal.</li><li>Rekurensi orde dua umumnya memerlukan dua nilai awal berindeks berurutan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Relasi rekurensi menentukan suku barisan dari satu atau lebih suku sebelumnya. Untuk $n\geq 1$, relasi $a_n=f(a_{n-1})$ berorde satu; untuk $n\geq 2$, relasi $b_n=g(b_{n-1},b_{n-2})$ berorde dua. Syarat awal menetapkan nilai suku pada indeks dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu indeks pertama tempat aturan berlaku, lalu berikan nilai awal yang diperlukan. Substitusikan nilai secara berurutan; jangan menghitung suku sebelum semua suku yang dirujuk tersedia. Periksa pula apakah indeks dimulai dari nol atau satu.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Jika $a_0=4$ dan $a_n=3a_{n-1}-2$ untuk $n\geq1$, maka $a_1=10$ dan $a_2=28$.</li><li><strong>Latihan 1:</strong> Untuk $b_0=1$, $b_1=3$, dan $b_n=2b_{n-1}+b_{n-2}$, hitung $b_2$ dan $b_3$.</li><li><strong>Latihan 2:</strong> Tentukan syarat awal yang diperlukan bagi rekurensi orde dua yang berlaku mulai $n=2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian induksi dasar secara lengkap, yang menjadi materi Buku 18, maupun rekurensi berdimensi lebih tinggi.</p>
-  <h4>Keterkaitan</h4><p>Penekanan pada definisi rekursif selaras dengan Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3, serta Levin (2021), bagian <em>Induction</em>. Hammack (2018), Bab 10, memberi landasan induksi yang lebih luas.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan lazim ialah menganggap aturan saja menentukan barisan, mengabaikan nilai awal, atau memakai indeks yang tidak sesuai dengan titik mulai rekurensi.</p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah daftar suku awal dan indeks mulai pada suatu relasi rekurensi cukup dan bebas konflik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi orde rekurensi r sebagai jarak maksimum indeks pendahulu.</li>
+    <li>Kesesuaian r suku awal berturut-turut dengan aturan yang berlaku mulai n ≥ n0 + r.</li>
+    <li>Deteksi kelebihan (over-specification) atau kekurangan (under-specification) suku awal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Relasi rekurensi a_n = G(n, a_{n-1}, …, a_{n-r}) berorde r membutuhkan tepat r nilai awal (a_{n0}, …, a_{n0+r-1}) agar barisan unik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari indeks terkecil n−r di ruas kanan. 2. Hitung jumlah syarat awal yang diberikan. 3. Jika lebih sedikit dari r, nyatakan kurang; jika lebih banyak, uji apakah nilai ekstra cocok dengan aturan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Relasi a_n = 2a_{n-1} − a_{n-3} berorde 3 karena jarak terbesarnya 3 (n ke n−3). Ia menuntut tepat 3 suku awal seperti a_0, a_1, a_2. Latihan: Jika diberi b_0=1, b_1=2, b_2=5 dan b_n = 2b_{n-1} + b_{n-2} untuk n ≥ 2, apakah konsisten? Kunci: Uji n=2: 2(2)+1 = 5 cocok dengan b_2=5; konsisten (b_2 berlebih namun cocok).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau rekurensi berorde tetap r yang terhingga; rekurensi riwayat penuh (seperti Catalan) dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan aturan keterdefinisian (7.B) ke konteks barisan numerik. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira orde rekurensi adalah banyaknya suku di ruas kanan sehingga menyangka a_n = a_{n-3} berorde 1.</p>
   </details>
+
   <details>
-  <summary><h3>B. Barisan aritmetika dan geometri sebagai bentuk rekursif orde 1</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan barisan aritmetika dan geometri melalui perubahan tetap dari satu suku ke suku berikutnya. Perhatian diberikan pada hubungan antara parameter rekursif dan nilai suku.</p>
+  <summary><h3>B. Barisan aritmetika, geometri, dan rekurensi nonhomogen orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan barisan sekolah dasar ke dalam bentuk rekursif orde satu plus suku pemaksa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menuliskan barisan aritmetika dan geometri sebagai rekurensi orde satu serta menghitung suku tertentu secara berurutan.</p>
-  <h4>Poin bahasan</h4><ul><li>Barisan aritmetika memiliki beda tetap.</li><li>Barisan geometri memiliki rasio tetap.</li><li>Suku awal dan parameter perubahan bersama-sama menentukan barisan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Barisan aritmetika memenuhi $a_n=a_{n-1}+d$, dengan beda tetap $d$. Barisan geometri memenuhi $g_n=rg_{n-1}$, dengan rasio tetap $r$. Jika indeks dimulai dari nol, nilai $a_0$ atau $g_0$ menjadi syarat awal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk menghitung suku ke-$n$, ulangi penambahan $d$ atau perkalian dengan $r$ sebanyak $n$ langkah dari suku awal. Bentuk tertutup yang bersesuaian ialah $a_n=a_0+nd$ dan $g_n=g_0r^n$; keduanya dapat diperiksa dengan substitusi pada rekurensi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Jika $a_0=7$ dan $a_n=a_{n-1}+4$, maka $a_5=7+5(4)=27$. Jika $g_0=3$ dan $g_n=2g_{n-1}$, maka $g_4=3\cdot2^4=48$.</li><li><strong>Latihan 1:</strong> Diberikan $u_0=-2$ dan $u_n=u_{n-1}+5$. Hitung $u_3$.</li><li><strong>Latihan 2:</strong> Diberikan $v_0=6$ dan $v_n=\frac12v_{n-1}$. Hitung $v_3$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas deret tak hingga, konvergensi, atau penerapan rekurensi dalam algoritma pemrograman.</p>
-  <h4>Keterkaitan</h4><p>Representasi rekursif fungsi bilangan bulat nonnegatif dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3. Untuk konteks induksi dan barisan, rujuk Hammack (2018), Bab 10, serta Levin (2021), bagian <em>Induction</em>.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyamakan beda dengan rasio. Periksa pula pangkat pada bentuk geometri: dari indeks nol ke indeks $n$ terdapat $n$ kali perkalian, bukan $n-1$.</p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan dan mengevaluasi bentuk rekursif barisan aritmetika, geometri, serta bentuk gabungan affine a_n = r·a_{n-1} + d.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aritmetika: a_n = a_{n-1} + d dengan suku awal a_0.</li>
+    <li>Geometri: g_n = r·g_{n-1} dengan suku awal g_0.</li>
+    <li>Bentuk affine nonhomogen u_n = r·u_{n-1} + d dan rumus tertutupnya untuk r ≠ 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rekurensi affine orde satu adalah u_n = r·u_{n-1} + d dengan konstanta r, d ∈ ℝ dan n ≥ 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk r ≠ 1, cari titik tetap c = d/(1−r). 2. Bentuk selisih v_n = u_n − c yang memenuhi v_n = r·v_{n-1}. 3. Simpulkan u_n = r^n(u_0 − c) + c, atau ekivalen u_n = r^n u_0 + d(r^n − 1)/(r − 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: u_0 = 3, u_n = 2u_{n-1} + 5 ⇒ titik tetap c = 5/(1−2) = −5. Maka u_n = 2^n(3−(−5)) + (−5) = 8·2^n − 5. Uji n=2: u_1=11, u_2=27 = 8·4 − 5. Latihan: Tentukan rumus tertutup bagi w_0 = 10, w_n = 0,5·w_{n-1} + 4. Kunci: c = 4/0,5 = 8; jadi w_n = (0,5)^n(10−8) + 8 = 2^{1-n} + 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk koefisien konstan r dan d; jika d bergantung pada n, metode diuraikan di cabang Matematika Diskrit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung rekurensi linear homogen (5.E) dengan bentuk nonhomogen orde satu. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus titik tetap d/(1−r) pada kasus r = 1 yang menyebabkan pembagian oleh nol.</p>
   </details>
+
   <details>
-  <summary><h3>C. Relasi rekurensi orde 2: menghitung lima suku awal dan pola beda</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih penghitungan suku awal pada rekurensi orde dua dan pengamatan beda antarsuku. Pola yang ditemukan digunakan untuk membuat dugaan, bukan dianggap sebagai bukti umum.</p>
+  <summary><h3>C. Pembentukan barisan Lucas, Pell, dan Tribonacci beserta suku kelima</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan tiga keluarga barisan rekursif klasik di luar Fibonacci untuk melatih perhitungan presisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menghitung lima suku awal dari dua syarat awal dan mendeskripsikan pola numerik sederhana yang muncul.</p>
-  <h4>Poin bahasan</h4><ul><li>Setiap suku baru dapat bergantung pada dua suku sebelumnya.</li><li>Penghitungan dilakukan berurutan mulai dari indeks tempat aturan berlaku.</li><li>Beda berurutan dapat membantu mengenali pola, tetapi tidak membuktikan rumus.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Rekurensi orde dua berbentuk umum $x_n=F(x_{n-1},x_{n-2})$ dan memerlukan dua nilai awal. Beda berurutan didefinisikan sebagai $\Delta x_n=x_n-x_{n-1}$ untuk indeks yang sesuai.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tuliskan kedua nilai awal, lalu terapkan aturan untuk menghasilkan suku ketiga, keempat, dan kelima. Setelah itu hitung beda antar-suku berturutan. Pastikan setiap suku baru menggunakan tepat nilai-nilai yang dirujuk oleh relasi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $x_0=1$, $x_1=2$, dan $x_n=x_{n-1}+2x_{n-2}$, diperoleh $x_2=4$, $x_3=8$, dan $x_4=16$. Lima suku awal ialah $1,2,4,8,16$; bedanya berturut-turut $1,2,4,8$.</li><li><strong>Latihan 1:</strong> Jika $y_0=2$, $y_1=1$, dan $y_n=3y_{n-1}-y_{n-2}$, hitung $y_2,y_3,y_4$.</li><li><strong>Latihan 2:</strong> Untuk barisan latihan pertama, hitung tiga beda berurutan dan nyatakan apakah semuanya sama.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pola beda hanya dipakai untuk eksplorasi awal; klasifikasi lengkap rekurensi linear dan penyelesaian persamaan karakteristik berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Penalaran dari pola menuju pembuktian berkaitan dengan prinsip induksi kuat dalam Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10. Levin (2021) membahas induksi dan penyelesaian rekurensi dalam bagian yang berjudul <em>Induction</em> dan <em>Solving Recurrence Relations</em>.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghilangkan salah satu syarat awal, salah menyubstitusikan indeks, atau menyimpulkan bahwa pola beberapa beda pasti berlanjut tanpa pembuktian.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung enam suku pertama barisan Lucas, Pell, dan Tribonacci dari aturan rekursifnya serta membedakan ciri koefisien tiap barisan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lucas: L_0=2, L_1=1, L_n = L_{n-1} + L_{n-2}.</li>
+    <li>Pell: P_0=0, P_1=1, P_n = 2P_{n-1} + P_{n-2}.</li>
+    <li>Tribonacci: T_0=0, T_1=0, T_2=1, T_n = T_{n-1} + T_{n-2} + T_{n-3}.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga barisan merupakan rekurensi linear homogen berkoefisien bulat dengan orde masing-masing 2, 2, dan 3.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun tabel nilai berkolom indeks n. 2. Gunakan nilai pada baris sebelumnya sesuai koefisien tiap aturan. 3. Cocokkan suku ke-5 (L_5, P_5, T_5) dengan identitas pemeriksaan silang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lucas: 2, 1, 3, 4, 7, 11 (L_5=11). Pell: 0, 1, 2, 5, 12, 29 (P_5=29). Tribonacci: 0, 0, 1, 1, 2, 4 (T_5=4). Latihan: Verifikasi identitas L_n = F_{n-1} + F_{n+1} pada n = 5. Kunci: F_4 + F_6 = 3 + 8 = 11 = L_5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus tertutup berbasis akar kubik untuk Tribonacci (melibatkan rumus Cardano di cabang Aljabar).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas contoh Fibonacci Bab 5 ke keluarga rekurensi serupa. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis T_5 = 7 karena keliru memakai indeks awal T_0=0, T_1=1, T_2=1 tanpa memperhatikan pergeseran.</p>
   </details>
+
   <details>
-  <summary><h3>D. Verifikasi rumus tertutup terhadap relasi rekurensi dengan induksi kuat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menguji rumus tertutup dengan syarat awal dan relasi rekurensi. Induksi kuat dipakai untuk menunjukkan bahwa rumus berlaku bagi semua indeks dalam domain yang ditetapkan.</p>
+  <summary><h3>D. Barisan Menara Hanoi M_n = 2M_{n-1} + 1 dan perhitungan nilai</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan jumlah perpindahan cakram minimum pada teka-teki Menara Hanoi sebagai barisan rekursif klasik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menyusun verifikasi induksi kuat untuk rumus tertutup barisan yang memenuhi rekurensi orde dua.</p>
-  <h4>Poin bahasan</h4><ul><li>Periksa rumus pada setiap syarat awal.</li><li>Nyatakan hipotesis induksi untuk suku-suku yang diperlukan.</li><li>Gunakan relasi untuk membuktikan rumus pada indeks berikutnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Rumus tertutup menyatakan suku langsung sebagai fungsi indeks, tanpa menghitung semua suku sebelumnya. Dalam induksi kuat, hipotesis induksi mengasumsikan pernyataan berlaku untuk seluruh indeks sebelumnya yang diperlukan dalam langkah pembuktian.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi nilai awal, lalu andaikan rumus benar untuk indeks hingga $n-1$. Substitusikan rumus yang sesuai ke dalam rekurensi untuk memperoleh bentuk tertutup pada $n$. Untuk rekurensi orde dua, gunakan hipotesis pada $n-1$ dan $n-2$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $d_0=2$, $d_1=5$, dan $d_n=5d_{n-1}-6d_{n-2}$ untuk $n\geq2$. Rumus $d_n=2^n+3^n$ memenuhi nilai awal, sebab menghasilkan $2$ dan $5$. Jika berlaku untuk $n-1$ dan $n-2$, maka $d_n=5(2^{n-1}+3^{n-1})-6(2^{n-2}+3^{n-2})=2^n+3^n$. Jadi $d_4=16+81=97$.</li><li><strong>Latihan 1:</strong> Verifikasi dengan induksi kuat bahwa $e_n=3^n$ memenuhi $e_0=1$ dan $e_n=3e_{n-1}$.</li><li><strong>Latihan 2:</strong> Periksa apakah $f_n=2^n$ memenuhi $f_0=1$, $f_1=2$, dan $f_n=3f_{n-1}-2f_{n-2}$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini memverifikasi rumus yang sudah diajukan; metode menemukan rumus tertutup secara umum tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat dirujuk secara spesifik dalam Lehman, Leighton, dan Meyer (2015), Bab 2 tentang <em>Well Ordering Principle</em> dan §5.2–5.3 tentang <em>Strong Induction</em>. Bandingkan dengan Hammack (2018), Bab 10, dan Levin (2021), bagian <em>Induction</em>.</p>
-  <h4>Kesalahan umum</h4><p>Jangan hanya menunjukkan bahwa rumus cocok untuk beberapa suku awal. Verifikasi harus mencakup nilai dasar dan langkah induksi yang benar-benar memakai relasi yang diberikan.</p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan relasi M_n = 2M_{n-1} + 1, menghitung nilainya untuk n = 1..6, dan membuktikan rumus tertutup M_n = 2^n − 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Strategi optimal tiga fase: pindah n−1 cakram ke pasak bantu, pindah cakram terbesar, pindah n−1 cakram ke tujuan.</li>
+    <li>Syarat minimalitas bahwa cakram terbesar tak bisa bergerak sebelum n−1 cakram menumpuk rapi di pasak bantu.</li>
+    <li>Bukti induksi rumus M_n = 2^n − 1 dengan basis M_1 = 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>M_n adalah jumlah perpindahan cakram minimum untuk memindahkan n cakram berbeda ukuran dari satu pasak ke pasak lain dengan aturan cakram besar tak boleh di atas yang lebih kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=1: M_1 = 1 = 2^1 − 1. 2. Relasi: M_n = 2M_{n-1} + 1 untuk n ≥ 2. 3. Langkah induksi: M_{k+1} = 2(2^k − 1) + 1 = 2^{k+1} − 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk n = 5 cakram, M_5 = 2^5 − 1 = 31 langkah. Untuk teka-teki legenda 64 cakram, M_64 = 18.446.744.073.709.551.615 langkah (≈ 584,9 miliar tahun bila 1 langkah/detik). Latihan: Berapa tambahan langkah yang muncul saat menambah cakram dari 6 menjadi 7? Kunci: M_7 − M_6 = 127 − 63 = 64 = 2^6 langkah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk 3 pasak klasik; masalah Frame-Stewart untuk 4 pasak atau lebih tidak dibahas di buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung rekurensi affine (8.B) dengan contoh pemodelan klasik yang disitasi kembali di Bab 17. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis rumus tertutup M_n = 2^{n-1} karena keliru menebak dari M_1=1 dan M_2=2.</p>
   </details>
+
   <details>
-  <summary><h3>E. Studi barisan Lucas dan Menara Hanoi (T_n = 2T_{n-1} + 1)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan barisan Lucas sebagai rekurensi orde dua dan model jumlah langkah Menara Hanoi sebagai rekurensi orde satu. Kedua contoh menunjukkan bagaimana syarat awal menentukan makna serta nilai barisan.</p>
+  <summary><h3>E. Perhitungan mundur vs maju (evaluasi bawah-ke-atas) pada rekurensi bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi penghitungan manual dari basis ke target dibandingkan ekspansi dari atas ke bawah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menghitung suku awal barisan Lucas dan mengembangkan relasi Menara Hanoi untuk sejumlah cakram kecil.</p>
-  <h4>Poin bahasan</h4><ul><li>Barisan Lucas memakai dua syarat awal dan menjumlahkan dua suku sebelumnya.</li><li>Relasi Hanoi menggandakan langkah submasalah dan menambahkan satu perpindahan cakram terbesar.</li><li>Indeks serta kondisi dasar harus sesuai dengan definisi masalah.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Barisan Lucas didefinisikan oleh $L_0=2$, $L_1=1$, dan $L_n=L_{n-1}+L_{n-2}$ untuk $n\geq2$. Untuk Menara Hanoi, $T_n$ menyatakan jumlah perpindahan minimum bagi $n$ cakram, dengan $T_0=0$ dan $T_n=2T_{n-1}+1$ untuk $n\geq1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung barisan Lucas dengan menjumlahkan dua suku terakhir. Untuk Hanoi, hitung $T_n$ dari kondisi dasar dengan menerapkan relasi sekali pada setiap kenaikan indeks; pada model ini, setiap perpindahan merupakan satu langkah.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Barisan Lucas dimulai $2,1,3,4,7,11$, sehingga $L_5=7+4=11$. Untuk Hanoi, $T_1=1$, $T_2=3$, $T_3=7$, dan $T_4=15$.</li><li><strong>Latihan 1:</strong> Hitung $L_6$ dan $L_7$.</li><li><strong>Latihan 2:</strong> Gunakan relasi untuk menghitung $T_5$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan tidak mencakup struktur formula proposisi, yang termasuk Buku 07, ataupun rancangan pemrograman rekursif tingkat lanjut dalam cabang Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dan fungsi pada bilangan bulat nonnegatif berkaitan dengan Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3. Untuk penyelesaian rekurensi, rujuk Levin (2021), bagian <em>Solving Recurrence Relations</em>.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menukar syarat awal Lucas dengan Fibonacci. Pada Hanoi, jangan melupakan suku tambahan $1$ yang mewakili perpindahan cakram terbesar.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan evaluasi bawah-ke-atas (tabulasi) menghindari duplikasi perhitungan sub-masalah dibandingkan unfolding pohon rekursi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jumlah panggilan saat mengevaluasi F_6 mundur tanpa simpanan (25 pemanggilan).</li>
+    <li>Evaluasi maju memakai tabel 1-baris hanya membutuhkan 5 penjumlahan.</li>
+    <li>Pengenalan gagasan memoization secara konseptual tanpa bahasa pemrograman.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi maju (bottom-up) menghitung a_n secara berurutan dari indeks basis naik ke n; evaluasi mundur (top-down) menguraikan a_n ke sub-masalah kecil secara berulang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis tabel nilai a_{n0}, a_{n0+1}, …, a_n. 2. Hitung tiap sel tepat satu kali dari sel sebelumnya. 3. Hitung banyaknya operasi penjumlahan dibandingkan pohon pemanggilan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk menghitung F_5 secara mundur: F_5 memanggil F_4 dan F_3; F_3 terhitung 2 kali, F_2 terhitung 3 kali, F_1 terhitung 5 kali (total 15 panggilan). Secara maju cukup isi [0, 1, 1, 2, 3, 5]. Latihan: Berapa kali F_1 dievaluasi saat menghitung F_6 dengan pohon mundur polos? Kunci: Tepat F_6 = 8 kali (karena jumlah daun 1 berbanding lurus dengan F_n).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrograman dinamis penuh maupun analisis memori komputer (cakupan Ilmu Komputer).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dan menyiapkan intuisi kompleksitas pemanggilan rekursif untuk Bab 10. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung F_10 secara manual lewat pohon ekspansi penuh sehingga rawan salah hitung akibat duplikasi cabang.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 9: Himpunan yang didefinisikan rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara membangun himpunan melalui aturan dasar dan aturan pembentukan, lalu menalar keanggotaan anggotanya. Cakupan dibatasi pada definisi rekursif elementer dan pohon derivasi, bukan induksi dasar secara menyeluruh, struktur formula proposisi, ataupun pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 9: Himpunan yang Didefinisikan Rekursif dan Bahasa Formal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggeser rekursi dari barisan angka ke pembangunan himpunan titik, string biner, tanda kurung seimbang, serta formula proposisional ringkas tanpa mengulang logika proposisi Buku 07.</p>
+
   <details>
-  <summary><h3>A. Konstruksi himpunan bilangan asli N dengan 0 dan fungsi suksesor</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan bilangan asli yang dimulai dari nol melalui unsur dasar dan fungsi suksesor. Perhatian diberikan pada aturan pembentukan, bukan pada seluruh sifat aritmetika bilangan asli.</p>
+  <summary><h3>A. Penetapan himpunan benih (basis anggota) dan operator penutup</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan bahasa umum penutupan rekursif pada semesta sembarang U.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bagaimana suatu himpunan bilangan dapat dibangun secara bertahap menggunakan aturan rekursif.</p>
-  <h4>Poin bahasan</h4><ul><li>Unsur dasar $0$.</li><li>Fungsi suksesor $S$.</li><li>Ketertutupan dan aturan pembentukan terkecil.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisikan $N$ sebagai himpunan terkecil yang memenuhi $0\in N$ dan, untuk setiap $n\in N$, berlaku $S(n)\in N$. Fungsi suksesor ditetapkan oleh $S(n)=n+1$. Kata “terkecil” berarti bahwa $N$ tidak memuat unsur selain yang dihasilkan dengan menerapkan aturan tersebut berhingga kali.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari $0$, kemudian terapkan $S$ berulang kali: $0,S(0),S(S(0)),\ldots$. Dengan identifikasi numerik, tahap-tahap itu berturut-turut adalah $0,1,2,\ldots$. Definisi rekursif menyatakan cara membangun unsur, sedangkan prinsip *well-ordering* dan induksi dapat digunakan untuk membuktikan sifat semua unsur.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Karena $S(0)=1$, $S(1)=2$, dan $S(2)=3$, maka tiga penerapan suksesor pada $0$ menghasilkan $3$.</li><li><strong>Latihan 1:</strong> Nyatakan $5$ menggunakan $S$ dan $0$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa aturan pembentukan tidak memasukkan bilangan negatif.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membuktikan seluruh aksioma bilangan asli ataupun membahas konstruksi bilangan bulat, rasional, dan real.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), *Mathematics for Computer Science*, Bab 2 membahas *Well Ordering Principle*; Bab 6 §6.1 membahas definisi rekursif dan induksi struktural. Induksi dasar dibahas lebih luas dalam Buku 18.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut beberapa unsur awal saja tidak cukup untuk mendefinisikan $N$: aturan harus menyatakan bahwa setiap hasil suksesor tetap berada dalam himpunan dan bahwa tidak ada unsur lain yang ditambahkan.</p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan himpunan rekursif S ⊆ U sebagai himpunan terkecil yang memuat benih S_0 dan tertutup terhadap sekumpulan operator f_i.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi sifat ketertutupan (closure) terhadap operasi unary atau binary.</li>
+    <li>Penafsiran S = ⋃_{k=0}^{∞} S_k sebagai generasi berlevel.</li>
+    <li>Kaitan langsung tingkat pembentukan k dengan ukuran pohon penurunan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Generasi ke-k didefinisikan: S_0 = himpunan basis; S_{k+1} = S_k ∪ {hasil penerapan satu operator f_i pada anggota S_k}. Maka S = ⋃_{k=0}^∞ S_k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis semesta U dan benih S_0. 2. Daftarkan setiap operator beserta aritasnya (1 argumen, 2 argumen, dll.). 3. Bangun daftar bertahap S_0, S_1, S_2 untuk memantau pola keanggotaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika S_0 = {2, 3} dan operator f(x, y) = x + y, maka S_1 = {2, 3, 4, 5, 6}, S_2 = {2, 3, …, 12}, dan pada akhirnya S = ℤ_{≥ 2} karena setiap bilangan bulat ≥ 2 dapat dibentuk sebagai penjumlahan angka 2 dan 3. Latihan: Tentukan S_0, S_1, S_2 untuk benih {1} dan operator tunggal f(x) = 2x + 1. Kunci: S_0={1}, S_1={1, 3}, S_2={1, 3, 7} (pola 2^k − 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penutupan transitif relasi umum pada teori graf/himpunan lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung tiga klausul Bab 7 ke teori himpunan konstruktif Bab 9. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan kembali S_k ketika menulis S_{k+1} sehingga anggota generasi awal hilang di tingkat berikutnya.</p>
   </details>
+
   <details>
-  <summary><h3>B. Himpunan string biner A* dan alfabet melalui konkatenasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan string hingga dari sebuah alfabet menggunakan konkatenasi. Contoh utama memakai alfabet biner, tanpa membahas bahasa formal atau mesin pemroses string secara mendalam.</p>
+  <summary><h3>B. Himpunan kelipatan bilangan bulat dan titik kisi pada bidang Cartesius</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana kombinasi linear terbatas pada ℤ² menghasilkan subkisi rekursif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana himpunan semua string hingga dibentuk dari string kosong dan simbol alfabet.</p>
-  <h4>Poin bahasan</h4><ul><li>Alfabet sebagai himpunan simbol.</li><li>String kosong dan panjang string.</li><li>Konkatenasi sebagai operasi penggabungan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk alfabet $A$, himpunan $A^*$ didefinisikan sebagai himpunan terkecil yang memuat string kosong $\varepsilon$ dan memenuhi: jika $w\in A^*$ serta $a\in A$, maka $wa\in A^*$. Konkatenasi menyambungkan simbol atau string secara berurutan. Panjang string $w$ ditulis $|w|$, dengan $|\varepsilon|=0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ambil alfabet biner $A=\{0,1\}$. Mulai dari $\varepsilon$, lalu tambahkan satu simbol alfabet pada ujung string yang telah terbentuk. Setelah $k$ penambahan, diperoleh string dengan panjang $k$. Aturan ini memastikan semua unsur berhingga di $A^*$ dapat dibangun.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $A=\{0,1\}$, konkatenasi $\varepsilon$, $1$, $0$, dan $1$ menghasilkan string $101$, dengan panjang $|101|=3$.</li><li><strong>Latihan 1:</strong> Bentuk string $001$ dari $\varepsilon$ melalui konkatenasi simbol.</li><li><strong>Latihan 2:</strong> Tuliskan dua unsur berbeda di $A^*$ yang panjangnya $2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengkaji ekspresi reguler, automata, atau sifat bahasa formal selain pembentukan string.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.1, membahas definisi rekursif dan induksi struktural. Gagasan ini menjadi dasar untuk mendefinisikan objek sintaktis lain secara rekursif.</p>
-  <h4>Kesalahan umum</h4><p>String kosong $\varepsilon$ bukan simbol alfabet, meskipun merupakan unsur $A^*$. Konkatenasi juga berurutan: umumnya $uv$ berbeda dari $vu$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan suatu pasangan titik kisi (x, y) ∈ ℤ² termasuk atau tidak termasuk dalam himpunan yang dibentuk oleh vektor langkah tetap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis titik awal (0, 0) dengan dua langkah pembentuk (a, b) dan (c, d).</li>
+    <li>Ciri invarian modular (misal x + y habis dibagi 3) sebagai saringan nonkeanggotaan.</li>
+    <li>Pembuktian kesamaan himpunan rekursif dengan deskripsi eksplisit pembangun himpunan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kisi (lattice point) adalah elemen pasangan terurut (x, y) ∈ ℤ × ℤ. Sifat I(x, y) disebut invarian bila benar di basis dan tetap benar setelah tiap operator diterapkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji I pada titik benih. 2. Buktikan jika I(x, y) benar, maka I(x+a, y+b) dan I(x+c, y+d) juga benar. 3. Untuk menyangkal keanggotaan titik (p, q), cukup tunjukkan ¬I(p, q).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Misal S dimulai dari (0, 0) dengan aturan (x, y) ↦ (x+2, y+1) dan (x, y) ↦ (x+1, y+2). Perhatikan invarian 3 | (x + y). Maka titik (4, 3) ∉ S sebab 4+3 = 7 tak habis dibagi 3. Latihan: Tunjukkan bahwa titik (5, 4) ∈ S pada aturan yang sama dengan menyusun urutan langkahnya. Kunci: (0,0) → (2,1) → (4,2) → (5,4) (dua kali (+2,+1) dan sekali (+1,+2)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan fokus pada kisi berdimensi dua dengan operator translasi tetap; teori basis Gröbner dan kisi kriptografi di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyajikan contoh geometris dari operator penutup (9.A). Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira invarian saja sudah membuktikan seluruh titik memenuhi I pasti masuk S (invarian hanya syarat perlu, bukan selalu cukup).</p>
   </details>
+
   <details>
-  <summary><h3>C. String tanda kurung seimbang (RecMatch) dari basis string kosong</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan string tanda kurung seimbang melalui basis string kosong dan aturan pembentukan. Definisi tersebut memungkinkan pembuktian sifat struktur tanpa mengandalkan pemeriksaan kasus informal.</p>
+  <summary><h3>C. Konstruksi himpunan string biner dan string tanda kurung seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konkatenasi string dan bahasa formal dasar seperti himpunan Dyck.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan aturan rekursif untuk mengenali dan membangun string tanda kurung seimbang.</p>
-  <h4>Poin bahasan</h4><ul><li>Basis berupa string kosong.</li><li>Penambahan pasangan kurung luar.</li><li>Konkatenasi dua string yang sudah seimbang.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisikan $\mathrm{RecMatch}$ sebagai himpunan terkecil yang memenuhi aturan berikut: $\varepsilon\in\mathrm{RecMatch}$; jika $w\in\mathrm{RecMatch}$, maka $(w)\in\mathrm{RecMatch}$; dan jika $u,v\in\mathrm{RecMatch}$, maka $uv\in\mathrm{RecMatch}$. Simbol kurung yang dipakai adalah `(` dan `)`.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bangun anggota mulai dari $\varepsilon$, dengan membungkus anggota yang telah terbentuk menggunakan satu pasangan kurung atau menggabungkan dua anggota. Setiap langkah mempertahankan keseimbangan. Untuk menguji kandidat, periksa apakah ada urutan penerapan aturan yang menghasilkan seluruh string tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dari $\varepsilon$, aturan pembungkusan menghasilkan `()`. Membungkus `()` menghasilkan `(())`; menggabungkan `()` dengan `()` juga menghasilkan `()()`. Masing-masing memiliki dua pasang kurung.</li><li><strong>Latihan 1:</strong> Turunkan `(()())` menggunakan aturan rekursif.</li><li><strong>Latihan 2:</strong> Tentukan apakah `())(` termasuk $\mathrm{RecMatch}$ dan jelaskan alasannya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Himpunan ini hanya menggunakan satu jenis pasangan kurung. Variasi banyak jenis kurung dan algoritma pengenalan tidak menjadi pembahasan.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.1, membahas definisi rekursif serta penalaran struktural. Contoh ini menerapkan prinsip tersebut pada string yang dibangun dari aturan sintaktis.</p>
-  <h4>Kesalahan umum</h4><p>Memiliki jumlah kurung buka dan tutup yang sama belum cukup untuk menjamin keseimbangan; urutan simbol juga harus memungkinkan setiap awalan memiliki jumlah kurung buka sekurang-kurangnya sebanyak kurung tutup.</p>
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan Σ* dan himpunan string tanda kurung seimbang secara rekursif serta membedakan konstruksi yang ambigu dan tak ambigu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi Σ* dari basis string kosong λ dan aturan append w ↦ w·a.</li>
+    <li>Aturan pembentukan string kurung seimbang: basis λ; aturan (w) dan w_1 w_2.</li>
+    <li>Contoh perbandingan panjang string dan jumlah pasangan kurung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alfabet Σ adalah himpunan simbol berhingga (misal {0,1} atau {(,)}). Konkatenasi menyambung dua string u dan v menjadi uv dengan panjang |uv| = |u| + |v| dan |λ| = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Himpunan kurung seimbang B: Basis λ ∈ B. 2. Rekursif: jika x, y ∈ B maka (x) ∈ B dan xy ∈ B. 3. Konstruksi non-ambigu alternatif: jika x, y ∈ B maka (x)y ∈ B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: String (())() masuk B melalui λ → () → (()) dan λ → (), lalu disambung menjadi (())(). Latihan: Tunjukkan bahwa string )(() tidak dapat dibentuk oleh aturan B mana pun (identifikasi posisi kegagalan). Kunci: Karakter pertama adalah ')', sedangkan seluruh konstruksi B yang tak kosong dimulai dengan '('.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori tata bahasa bebas konteks (CFG) lengkap dan otomata pushdown dibahas pada cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan objek formal yang sifatnya akan dibuktikan dengan induksi struktural di Bab 11. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan string kosong λ pada basis sehingga aturan pembentuk tidak bisa menghasilkan kurung sederhana '()'.</p>
   </details>
+
   <details>
-  <summary><h3>D. Ekspresi aritmetika (Aexp) dan himpunan pohon biner berakar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperlihatkan pembentukan ekspresi aritmetika dan pohon biner berakar melalui aturan rekursif. Fokusnya adalah struktur objek, bukan evaluasi simbolik atau algoritma pemrosesan pohon.</p>
+  <summary><h3>D. Himpunan formula proposisional terbentuk baik (WFF) secara ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau sintaksis formula proposisional semata sebagai contoh klasik definisi rekursif tanpa mengulang semantik tabel kebenaran Buku 07.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi basis dan operasi pembentuk dalam definisi rekursif ekspresi serta pohon.</p>
-  <h4>Poin bahasan</h4><ul><li>Bilangan sebagai ekspresi dasar.</li><li>Operator biner sebagai pembentuk ekspresi.</li><li>Daun dan simpul internal pohon biner.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat sebagai konstanta, definisikan $\mathrm{Aexp}$ sebagai himpunan terkecil yang memuat setiap konstanta $n$ dan memenuhi: jika $e_1,e_2\in\mathrm{Aexp}$, maka $(e_1+e_2)$ dan $(e_1\times e_2)$ termasuk $\mathrm{Aexp}$. Pohon biner berakar dapat didefinisikan dengan daun berlabel sebagai basis dan simpul internal berlabel yang menggabungkan tepat dua pohon.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bangun ekspresi dari konstanta, lalu terapkan operator pada dua ekspresi yang telah terbentuk. Untuk pohon, mulai dari daun; setiap simpul baru memiliki anak kiri dan anak kanan yang masing-masing berupa pohon. Struktur ekspresi dapat direpresentasikan sebagai pohon dengan operator pada simpul internal.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Ekspresi $(3+4)\times2$ bernilai $7\times2=14$. Pohon ekspresinya memiliki akar $\times$, anak kiri berakar $+$ dengan daun $3$ dan $4$, serta anak kanan berupa daun $2$.</li><li><strong>Latihan 1:</strong> Tuliskan aturan pembentukan bagi ekspresi $5\times(2+1)$.</li><li><strong>Latihan 2:</strong> Gambarkan pohon biner dengan akar berlabel $+$ dan daun $6$ serta $8$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas sintaks formula proposisi, yang termasuk cakupan Buku 07, ataupun teknik pemrograman pohon tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.1, membahas definisi rekursif dan induksi struktural; §6.3 membahas fungsi rekursif pada bilangan bulat taknegatif.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tanda kurung dapat membuat struktur ekspresi ambigu. Pada pohon biner, setiap simpul internal harus memiliki tepat dua anak, bukan sekadar paling banyak dua.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cara aturan pembentuk formula WFF mencegah rangkaian simbol liar seperti ∧p→q menjadi proposisi sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis: variabel proposisional p, q, r, … dan konstanta T, F.</li>
+    <li>Operator unary (¬A) dan binary (A∧B), (A∨B), (A→B), (A↔B) ber-kurung penuh.</li>
+    <li>Pencegahan ambiguitas pembacaan prioritas operator melalui tanda kurung eksplisit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>WFF (well-formed formula) adalah string atas alfabet variabel, konektor logika, dan tanda kurung yang diturunkan dalam langkah berhingga dari klausul basis dan operator logika.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis: setiap atom p ∈ WFF. 2. Rekursif: jika A, B ∈ WFF maka (¬A), (A∧B), (A∨B), (A→B), (A↔B) ∈ WFF. 3. Ekstremal: tidak ada string lain yang termasuk WFF.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ((¬p)→(q∧r)) adalah WFF yang sah. Sebaliknya, (p∧¬q) tanpa kurung pada ¬q melanggar aturan kurung penuh ketat. Latihan: Gambarkan urutan penurunan tiga tingkat bagi ((p∨q)∧(¬r)). Kunci: Atom p, q, r → (p∨q) dan (¬r) → ((p∨q)∧(¬r)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau contoh struktur sintaksis rekursif; tabel kebenaran, ekuivalensi, dan semantik proposisi sepenuhnya menjadi milik Buku 07.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung string formal (9.C) ke pohon penurunan (9.E) dengan batas tegas terhadap Buku 07. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membolehkan penghapusan tanda kurung sembarangan di definisi formal sehingga string p∧q∨r memiliki dua pohon urai berbeda.</p>
   </details>
+
   <details>
-  <summary><h3>E. Membuktikan keanggotaan dan non-keanggotaan elemen dengan pohon derivasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan pohon derivasi untuk menunjukkan bagaimana suatu objek dihasilkan oleh aturan rekursif. Pembuktian non-keanggotaan dilakukan dengan menguji syarat yang wajib dipenuhi semua hasil konstruksi.</p>
+  <summary><h3>E. Pembuktian keanggotaan dan nonkeanggotaan menggunakan pohon penurunan</h3></summary>
+  <p><strong>Catatan:</strong> Memperagakan teknik pembuktian ganda: konstruksi pohon untuk anggota dan invarian untuk bukan anggota.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan bukti keanggotaan melalui derivasi dari bukti non-keanggotaan melalui sifat invarian.</p>
-  <h4>Poin bahasan</h4><ul><li>Pohon derivasi dan aturan pada simpul.</li><li>Keanggotaan melalui konstruksi berhingga.</li><li>Non-keanggotaan melalui pelanggaran sifat perlu.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pohon derivasi mencatat penerapan aturan pembentukan: daun mewakili basis, sedangkan simpul internal mewakili aturan yang diterapkan pada objek anak. Jika setiap langkah pembentukan mengikuti definisi, akar pohon menyatakan objek yang terbukti menjadi anggota. Sebaliknya, sifat invarian adalah sifat yang dipertahankan semua aturan pembentukan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk keanggotaan, telusuri konstruksi dari basis hingga objek sasaran dan catat setiap aturan. Untuk non-keanggotaan, pilih sifat yang berlaku bagi basis, lalu buktikan bahwa semua aturan mempertahankannya. Jika objek sasaran melanggar sifat tersebut, objek itu bukan anggota.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dalam $\mathrm{RecMatch}$, $\varepsilon$ menghasilkan `()`, kemudian dua salinan `()` dikonkatenasikan menjadi `()()`. String `())` bukan anggota: string seimbang harus memiliki jumlah kurung buka sama dengan jumlah kurung tutup, sedangkan `())` memiliki satu kurung buka dan dua kurung tutup.</li><li><strong>Latihan 1:</strong> Buat pohon derivasi untuk `(())`.</li><li><strong>Latihan 2:</strong> Gunakan jumlah simbol untuk menguji apakah `010` dapat berada di $\{0,1\}^*$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Metode ini dibatasi pada derivasi berhingga dan invarian sederhana; tidak mencakup prosedur otomatis untuk semua tata bahasa.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.1, membahas induksi struktural; Hammack (2018), *Book of Proof*, edisi ketiga, Bab 10 membahas induksi matematis. Levin (2021), *Discrete Mathematics: An Open Introduction*, edisi ketiga, membahas induksi dan penyelesaian relasi rekurensi.</p>
-  <h4>Kesalahan umum</h4><p>Pohon yang tampak meyakinkan bukan bukti jika salah satu simpul tidak sesuai dengan aturan definisi. Untuk non-keanggotaan, satu contoh gagal konstruksi belum cukup tanpa alasan bahwa semua kemungkinan konstruksi melestarikan sifat yang dilanggar.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan suatu objek w ∈ S melalui pohon derivasi berhingga dan membuktikan w ∉ S dengan menemukan invarian yang dilanggar w.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pohon penurunan (parse tree): daun adalah anggota basis, simpul dalam adalah hasil operator.</li>
+    <li>Penggunaan invarian struktur (jumlah karakter, paritas, atau awalan) untuk menyangkal keanggotaan.</li>
+    <li>Pembedaan tegas bukti konstruktif (∈) dari bukti penyangkalan (∉).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon penurunan suatu objek w ∈ S adalah pohon berakar berhingga yang akarnya w, daun-daunnya di S_0, dan setiap simpul induk dihasilkan dari anak-anaknya oleh satu aturan rekursif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk w ∈ S: bangun urutan S_0 → … → w tanpa melompati aturan. 2. Untuk w ∉ S: rumuskan sifat I yang berlaku pada seluruh S_0 dan lestari di bawah tiap operator, lalu tunjukkan I(w) salah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Misalkan S dibentuk oleh λ ∈ S dan aturan w ↦ awb atau w ↦ ba. Setiap string di S pasti memiliki selisih |#a − #b| yang selalu 0 (karena basis 0, +1−1=0, +1−1=0). Maka 'aab' ∉ S karena #a−#b = 1 ≠ 0. Latihan: Buktikan apakah 'abba' ∈ S dari aturan di atas. Kunci: Tidak; satu-satunya string berpanjang 2 adalah 'ba' (dari λ ↦ ba), dan aturan w ↦ awb mengubahnya menjadi 'abab'. Setiap string berpanjang ≥ 4 di S hanya dapat dibentuk melalui pembungkusan a(w)b sehingga wajib diakhiri huruf 'b', padahal 'abba' diakhiri 'a'. Jadi 'abba' ∉ S.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma parsing CYK atau Earley untuk pohon derivasi otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan langsung menjadi bahan pembuktian induksi struktural di Bab 11. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangkal w ∈ S hanya dengan mengatakan 'sudah dicoba beberapa kali tetapi gagal terbentuk'.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 10: Fungsi rekursif pada bilangan dan struktur</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan definisi fungsi melalui kasus dasar dan pemanggilan pada argumen yang lebih kecil, baik untuk bilangan maupun struktur hingga. Pembahasan dibatasi pada evaluasi, jejak panggilan, koefisien binomial, dan syarat terminasi; pembuktian induksi dasar, formula proposisi, serta pemrograman rekursif tingkat lanjut berada di luar cakupan.</p>
+<summary><h2>Bab 10: Fungsi Rekursif dan Evaluasi Bertingkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas fungsi rekursif tingkat lanjut secara matematis: fungsi Euclid, fungsi Ackermann yang melampaui rekursi primitif, serta bilangan Catalan.</p>
+
   <details>
-  <summary><h3>A. Definisi bertingkat fungsi faktorial dan eksponensial bulat nonnegatif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara mendefinisikan faktorial dan perpangkatan dengan kasus dasar serta aturan rekursif. Argumen kedua eksponensial dianggap bilangan bulat nonnegatif.</p>
+  <summary><h3>A. Notasi fungsi bertingkat pada domain bilangan cacah</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan pemanggilan bersarang (nested recursion) dengan evaluasi substitusional murni.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bagaimana nilai fungsi pada argumen yang lebih besar ditentukan dari nilai sebelumnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar pada nol.</li><li>Aturan faktorial bertingkat.</li><li>Aturan eksponensial untuk pangkat nonnegatif.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $n\in\mathbb{N}_0$, faktorial ditentukan oleh $0!=1$ dan $(n+1)!=(n+1)n!$. Untuk bilangan bulat $a$, tetapkan $a^0=1$ dan $a^{n+1}=a\cdot a^n$; definisi ini juga berlaku ketika $a=0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari kasus dasar, lalu terapkan aturan berulang kali sampai argumen mencapai nol. Setiap langkah mengalikan nilai sebelumnya dengan faktor yang ditentukan oleh argumen.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $4!=4\cdot3\cdot2\cdot1=24$, sedangkan $2^5=2\cdot2^4=32$.</li><li><strong>Latihan 1:</strong> Hitung $5!$ dengan aturan rekursif.</li><li><strong>Latihan 2:</strong> Hitung $3^4$ menggunakan definisi bertingkat.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas faktorial untuk argumen bukan bilangan bulat nonnegatif ataupun analisis efisiensi algoritma.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif fungsi bilangan dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3, *Recursive Functions on Nonnegative Integers*.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menetapkan $0!=0$ atau menganggap $a^0=0$. Kedua kasus dasar di sini bernilai satu.</p>
+  <h4>Tujuan</h4>
+  <p>Melacak nilai fungsi rekursif bertingkat dan bercabang dua menggunakan substitusi langkah demi langkah tanpa menebak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan rekursi linear (satu panggilan diri) dan rekursi bercabang/bersarang.</li>
+    <li>Fungsi McCarthy 91 sebagai ilustrasi rekursi bersarang f(f(n+11)).</li>
+    <li>Disiplin evaluasi dari ekspresi terdalam keluar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rekursi bersarang (nested recursion) terjadi ketika argumen dari pemanggilan fungsi rekursif memuat pemanggilan terhadap fungsi yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek syarat cabang untuk argumen terdalam. 2. Substitusikan tepat satu langkah per baris. 3. Jangan menggabungkan dua pemanggilan bersarang secara terburu-buru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Fungsi McCarthy 91: M(n) = n−10 jika n &gt; 100, dan M(n) = M(M(n+11)) jika n ≤ 100. Untuk n = 99: M(99) = M(M(110)) = M(100) = M(M(111)) = M(101) = 91. Latihan: Evaluasi M(97) memakai fakta M(100) = 91 dan M(99) = 91. Kunci: M(97) = M(M(108)) = M(98) = M(M(109)) = M(99) = 91.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya fokus pada evaluasi matematis; optimasi compiler tail-call berada di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung fondasi Bab 7 dan barisan Bab 8 ke fungsi kompleks Bab 10. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengevaluasi cabang luar lebih dulu pada ekspresi f(f(x)) sebelum nilai argumen dalamnya selesai menjadi bilangan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Fungsi jumlah parsial S(n) dan panjang string |s| pada A*</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan rekursi pada bilangan dengan rekursi pada string hingga. Kasus dasar dan pengurangan ukuran string dinyatakan secara eksplisit.</p>
+  <summary><h3>B. Fungsi faktorial, pangkat bulat nonnegatif, dan jumlah parsial</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum fungsi rekursif primitif paling dasar yang membangun perpangkatan cepat dan agregasi deret.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung jumlah parsial dan memahami definisi rekursif panjang string.</p>
-  <h4>Poin bahasan</h4><ul><li>Penjumlahan bilangan dari nol sampai $n$.</li><li>String kosong sebagai kasus dasar.</li><li>Penghapusan satu simbol dari string tak kosong.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $n\in\mathbb{N}_0$, definisikan $S(0)=0$ dan $S(n+1)=S(n)+(n+1)$. Jika $A$ adalah alfabet, $A^*$ menyatakan himpunan semua string hingga atas $A$, termasuk string kosong $\varepsilon$. Panjang string ditulis $|s|$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setiap langkah pembentukan $S$ menambahkan bilangan berikutnya. Untuk string, tetapkan $|\varepsilon|=0$ dan $|sa|=|s|+1$ untuk $s\in A^*$ serta simbol $a\in A$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $S(4)=S(3)+4=6+4=10$. Untuk $s=\text{“batu”}$, panjangnya $|s|=4$ simbol.</li><li><strong>Latihan 1:</strong> Hitung $S(6)$ dengan aturan rekursif.</li><li><strong>Latihan 2:</strong> Tentukan panjang string $\text{“awan”}$ atas alfabet huruf.</li></ul>
-  <h4>Batas Cakupan</h4><p>String yang dibahas selalu hingga; tidak dibahas string tak hingga atau operasi bahasa formal yang lebih luas.</p>
-  <h4>Keterkaitan</h4><p>Rekursi pada bilangan dan definisi rekursif struktur dijelaskan dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menghitung string kosong sebagai satu simbol. Dalam definisi panjang, panjangnya nol.</p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan efisiensi rekursi linier pangkat a^n dengan rekursi pembagian dua (exponentiation by squaring).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi linier: a^0 = 1, a^n = a · a^{n-1} (n perkalian).</li>
+    <li>Definisi biner: a^{2k} = (a^k)² dan a^{2k+1} = a · (a^k)².</li>
+    <li>Jumlah parsial rekursif S(n) = S(n−1) + f(n) untuk verifikasi rumus tertutup.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Eksponensiasi biner mendefinisikan p(a, 0) = 1, p(a, n) = [p(a, n/2)]² untuk n genap ≥ 2, dan p(a, n) = a · [p(a, (n−1)/2)]² untuk n ganjil ≥ 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis ulang pangkat n dalam bentuk biner. 2. Panggil eksponensiasi biner dari n menuju 0. 3. Hitung banyaknya operasi perkalian yang dijalankan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menghitung 3^{13} lewat pangkat biner: p(3,13) = 3·p(3,6)², p(3,6) = p(3,3)², p(3,3) = 3·p(3,1)², p(3,1) = 3·1². Hanya 5 perkalian dibanding 12 perkalian linier. Latihan: Berapa banyak pemanggilan rekursif yang terjadi untuk menghitung p(2, 16) dengan definisi biner? Kunci: 16 → 8 → 4 → 2 → 1 → 0 (5 langkah penurunan, 5 perkalian).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aritmetika modular kriptografi RSA secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti dekonstruksi faktorial (7.D) ke skema pembagian indeks logaritmik. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memanggil p(a, n/2) * p(a, n/2) secara terpisah dua kali tanpa mengkuadratkan hasilnya sehingga membuang keunggulan logaritmiknya.</p>
   </details>
+
   <details>
-  <summary><h3>C. Fungsi evaluasi eval(e, n) untuk ekspresi aritmetika sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merumuskan evaluasi ekspresi sebagai fungsi rekursif atas pohon sintaks hingga. Bentuk ekspresi dibatasi pada konstanta, variabel, penjumlahan, dan perkalian.</p>
+  <summary><h3>C. Fungsi Euclid untuk FPB(a, b) dan penelusuran panggilan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Memformulasikan algoritma Euclid klasik sebagai fungsi rekursif dua variabel yang bergantung pada operasi modulo.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan struktur ekspresi dengan aturan evaluasi yang ditentukan berdasarkan bentuknya.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus konstanta dan variabel.</li><li>Evaluasi simpul operasi dari anak-anaknya.</li><li>Evaluasi relatif terhadap nilai variabel.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ekspresi $e$ dibangun dari konstanta bilangan bulat $c$, variabel $x$, serta bentuk $e_1+e_2$ dan $e_1e_2$. Untuk nilai variabel $n$, definisikan $\operatorname{eval}(c,n)=c$, $\operatorname{eval}(x,n)=n$, $\operatorname{eval}(e_1+e_2,n)=\operatorname{eval}(e_1,n)+\operatorname{eval}(e_2,n)$, dan $\operatorname{eval}(e_1e_2,n)=\operatorname{eval}(e_1,n)\operatorname{eval}(e_2,n)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenali bentuk terluar ekspresi, evaluasi anak-anaknya terlebih dahulu, lalu terapkan operasi pada hasilnya. Prosedur berhenti pada konstanta atau variabel.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $e=(x+3)\cdot 2$ dan $n=4$, diperoleh $\operatorname{eval}(e,4)=(4+3)\cdot2=14$.</li><li><strong>Latihan 1:</strong> Hitung $\operatorname{eval}(x\cdot(x+1),3)$.</li><li><strong>Latihan 2:</strong> Hitung $\operatorname{eval}((x+2)+5,1)$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Tidak dibahas pengurangan, pembagian, variabel majemuk, atau formula proposisi.</p>
-  <h4>Keterkaitan</h4><p>Definisi dan induksi struktural dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1, *Recursive Definitions and Structural Induction*.</p>
-  <h4>Kesalahan umum</h4><p>Jangan mengganti variabel dengan nilai sebelum memperhatikan struktur operasi dan tanda kurung ekspresi.</p>
+  <h4>Tujuan</h4>
+  <p>Melacak urutan panggilan rekursif fungsi Euclid gcd(a, b) dan membuktikan ketunggalan hasilnya berdasarkan lema pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi: gcd(a, 0) = a untuk a &gt; 0; gcd(a, b) = gcd(b, a mod b) untuk b &gt; 0.</li>
+    <li>Penggunaan identitas pembagi bersama: FPB(a, b) = FPB(b, r) jika a = bq + r.</li>
+    <li>Penelusuran panggilan bertingkat untuk pasangan bilangan bulat positif.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk a, b ∈ ℕ dengan a ≥ b dan tak keduanya 0, a mod b adalah sisa r tunggal dari pembagian a oleh b sehingga 0 ≤ r &lt; b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah b = 0; bila ya, kembalikan a. 2. Bila b &gt; 0, hitung r = a mod b. 3. Panggil ulang gcd(b, r). Perhatikan b strictly decreases ke r &lt; b.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gcd(252, 105) = gcd(105, 42) = gcd(42, 21) = gcd(21, 0) = 21 (3 langkah pembagian). Latihan: Lacak nilai gcd(144, 89) dan catat banyaknya langkah modulo yang diperlukan. Kunci: (144,89) → (89,55) → (55,34) → (34,21) → (21,13) → (13,8) → (8,5) → (5,3) → (3,2) → (2,1) → (1,0); 10 langkah, FPB = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau bilangan bulat nonnegatif; algoritma Euclid diperluas (Bézout) digunakan sekilas sebagai catatan dan analisis batas langkahnya dibahas di Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi studi kasus bukti kebenaran parsial dan terminasi pada Subbab 12.C serta Teorema Lamé di Bab 17. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §4.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan pasangan (0, 0) ke dalam aturan tanpa memeriksa pembagian oleh nol.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menghitung jejak panggilan rekursif (recursion trace) secara manual</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih pencatatan urutan pemanggilan dan pengembalian nilai. Contoh menggunakan fungsi jumlah parsial agar setiap langkah dapat diperiksa langsung.</p>
+  <summary><h3>D. Fungsi Ackermann sebagai contoh rekursi non-primitif yang tumbuh cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan batas daya komputasi rekursi primitif melalui fungsi total rekursif dua variabel Peter-Ackermann.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun jejak rekursi yang memperlihatkan pemanggilan, kasus dasar, dan perhitungan saat nilai dikembalikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Ekspansi dari pemanggilan awal.</li><li>Pencapaian kasus dasar.</li><li>Evaluasi balik dari pemanggilan terdalam.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jejak rekursif adalah urutan pemanggilan fungsi beserta nilai yang dikembalikan. Gunakan definisi $S(0)=0$ dan $S(n)=S(n-1)+n$ untuk $n&gt;0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tuliskan setiap pemanggilan baru sampai argumennya mencapai nol. Setelah itu, substitusikan nilai kembali satu per satu ke pemanggilan sebelumnya.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Jejak untuk $S(3)$ ialah $S(3)\to S(2)+3\to S(1)+2+3\to S(0)+1+2+3$. Karena $S(0)=0$, nilai kembaliannya $0+1+2+3=6$.</li><li><strong>Latihan 1:</strong> Buat jejak pemanggilan untuk $S(2)$ dan hitung hasilnya.</li><li><strong>Latihan 2:</strong> Catat urutan argumen saat menghitung $4!$ dari definisi rekursif.</li></ul>
-  <h4>Batas Cakupan</h4><p>Jejak manual ini tidak membahas tumpukan program, penggunaan memori, atau optimasi implementasi.</p>
-  <h4>Keterkaitan</h4><p>Contoh fungsi rekursif bilangan dapat dibandingkan dengan Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menjumlahkan nilai sebelum mencapai kasus dasar; nilai pemanggilan terdalam harus ditentukan lebih dahulu.</p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi nilai fungsi Ackermann A(m, n) untuk indeks kecil (m ≤ 3) dan mengidentifikasi pola hierarki operasinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi Péter-Ackermann: A(0, n) = n+1; A(m, 0) = A(m−1, 1); A(m, n) = A(m−1, A(m, n−1)).</li>
+    <li>Pola tertutup kecil: A(1, n) = n+2, A(2, n) = 2n+3, A(3, n) = 2^{n+3} − 3.</li>
+    <li>Penjelasan mengapa A(4, 2) sudah melampaui kapasitas notasi pangkat biasa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi Ackermann A : ℕ × ℕ → ℕ terdefinisi total dengan penurunan leksikografis pada pasangan terurut (m, n).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika m = 0, hasilkan n+1. 2. Jika m &gt; 0 dan n = 0, turunkan m ke m−1 dengan n=1. 3. Jika m &gt; 0 dan n &gt; 0, evaluasi dalam dulu A(m, n−1), lalu masukkan ke A(m−1, ·).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: A(1, 2) = A(0, A(1, 1)) = A(0, A(0, A(1, 0))) = A(0, A(0, A(0, 1))) = 4. Untuk m=3, n=2: A(3, 2) = 2^{5} − 3 = 29. Latihan: Hitung nilai A(2, 4) menggunakan rumus pola dan verifikasi untuk A(2, 1). Kunci: A(2, 1) = 2(1)+3 = 5; A(2, 4) = 2(4)+3 = 11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membuktikan secara formal bahwa A bukan fungsi rekursif primitif (cakupan teori komputabilitas lanjut).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung rekursi bersarang (10.A) ke gagasan urutan leksikografis pada induksi kuat. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung A(4, 2) secara manual atau menyamakan A(m, n) dengan eksponen sederhana m^n.</p>
   </details>
+
   <details>
-  <summary><h3>E. Fungsi rekursif berganda: koefisien binomial lewat identitas Pascal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan definisi yang menggunakan dua pemanggilan rekursif untuk menghitung koefisien binomial. Kasus tepi memastikan aturan berlaku pada segitiga Pascal.</p>
+  <summary><h3>E. Fungsi Catalan untuk penghitungan pemasangan kurung dan jalur kisi</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan rekurensi riwayat penuh (convolution recurrence) pada kombinatorika klasik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami rekursi berganda dan menghitung koefisien binomial melalui identitas Pascal.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus tepi ketika $k=0$ atau $k=n$.</li><li>Penjumlahan dua nilai sebelumnya.</li><li>Perhitungan bertahap dalam segitiga Pascal.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $0\leq k\leq n$, tetapkan $\binom{n}{0}=\binom{n}{n}=1$. Jika $0&lt;k&lt;n$, definisikan $\binom{n}{k}=\binom{n-1}{k-1}+\binom{n-1}{k}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan kasus tepi untuk mengakhiri pemanggilan. Untuk pasangan di bagian dalam, hitung kedua koefisien pada baris sebelumnya lalu jumlahkan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $\binom{5}{2}=\binom{4}{1}+\binom{4}{2}=4+6=10$.</li><li><strong>Latihan 1:</strong> Hitung $\binom{6}{2}$ menggunakan identitas Pascal.</li><li><strong>Latihan 2:</strong> Hitung $\binom{5}{3}$ dengan aturan rekursif dan kasus tepi.</li></ul>
-  <h4>Batas Cakupan</h4><p>Tidak dibahas pembuktian kombinatorial identitas Pascal atau metode komputasi yang menghindari penghitungan berulang.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), *Discrete Mathematics: An Open Introduction*, edisi ketiga, bagian *Induction*, membahas pola segitiga Pascal dalam konteks induksi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menerapkan aturan untuk bagian dalam pada kasus tepi; kasus tepi bernilai satu menurut definisi.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung bilangan Catalan C_0 hingga C_6 melalui relasi konvolusi dan mencocokkannya dengan rumus tertutup binomial.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi rekursif: C_0 = 1 dan C_{n+1} = ∑_{i=0}^{n} C_i C_{n-i}.</li>
+    <li>Makna kombinatorik: jumlah string kurung seimbang sepanjang 2n dan pohon biner penuh berdaun n+1.</li>
+    <li>Kecocokan dengan rumus tertutup C_n = (1/(n+1))·C(2n, n).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan Catalan C_n (n ∈ ℕ) menghitung struktur dekomposisi biner yang memenuhi konvolusi Cauchy atas seluruh indeks lebih kecil 0 ≤ i ≤ n−1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan C_0 = 1. 2. Untuk setiap n ≥ 0, jumlahkan produk C_i · C_{n-i} dari i = 0 hingga n. 3. Uji nilai terhadap [1/(n+1)]·(2n)!/(n!·n!).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: C_1 = C_0C_0 = 1; C_2 = C_0C_1 + C_1C_0 = 2; C_3 = 1·2 + 1·1 + 2·1 = 5; C_4 = 1·5 + 1·2 + 2·1 + 5·1 = 14. Latihan: Hitung C_5 lewat konvolusi dan cocokkan dengan rumus binomial. Kunci: C_5 = 1·14 + 1·5 + 2·2 + 5·1 + 14·1 = 42; binomial: (1/6)·C(10,5) = 252/6 = 42.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus tertutup Catalan melalui metode refleksi lintasan atau fungsi pembangkit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung string kurung (9.C) ke pohon biner penuh yang akan dibuktikan di Bab 11 dan triangulasi Bab 14. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan suku i = 0 dan i = n (yaitu C_0·C_n) saat mengevaluasi jumlah konvolusi.</p>
   </details>
-  <details>
-  <summary><h3>F. Syarat terminasi: setiap pemanggilan harus menurunkan ukuran argumen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan ukuran yang menurun sebagai cara menunjukkan bahwa pemanggilan rekursif mencapai kasus dasar. Cakupannya ialah fungsi pada bilangan nonnegatif dan struktur hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali hubungan antara penurunan ukuran argumen dan terminasi rekursi.</p>
-  <h4>Poin bahasan</h4><ul><li>Ukuran sebagai bilangan bulat nonnegatif.</li><li>Penurunan ketat pada setiap pemanggilan.</li><li>Kasus dasar yang mengakhiri proses.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ukuran argumen adalah nilai nonnegatif yang terkait dengan masukan, misalnya $n$ untuk bilangan atau panjang $|s|$ untuk string. Syarat cukup yang digunakan di sini ialah setiap pemanggilan rekursif menurunkan ukuran tersebut setidaknya satu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika ukuran awal $m$ dan setiap langkah menghasilkan ukuran yang lebih kecil, rangkaian ukuran tidak dapat terus menurun dalam bilangan bulat nonnegatif. Karena itu, proses mencapai ukuran nol atau kasus dasar lain yang telah ditentukan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk panjang string awal $|s|=3$, pemanggilan yang menghapus satu simbol menghasilkan ukuran $3\to2\to1\to0$; setelah tiga penghapusan, tersisa string kosong.</li><li><strong>Latihan 1:</strong> Periksa apakah aturan $f(n)=f(n-2)+1$ untuk $n\geq2$ selalu mencapai kasus dasar $n&lt;2$ pada semua $n\in\mathbb{N}_0$.</li><li><strong>Latihan 2:</strong> Sebutkan ukuran yang menurun ketika definisi panjang string memanggil dirinya pada awalan string.</li></ul>
-  <h4>Batas Cakupan</h4><p>Penurunan ukuran memberi argumen terminasi untuk pola yang dibahas, bukan analisis waktu atau pembuktian terminasi program umum.</p>
-  <h4>Keterkaitan</h4><p>Prinsip keterurutan baik dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 2, *Well Ordering Principle*. Hammack (2018), *Book of Proof*, edisi ketiga, Bab 10, *Mathematical Induction*, memberi konteks induksi pada bilangan.</p>
-  <h4>Kesalahan umum</h4><p>Ukuran yang hanya tidak bertambah belum tentu cukup untuk terminasi; pastikan ukurannya turun ketat dan tidak negatif.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 11: Membuktikan sifat definisi rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara membuktikan sifat objek yang dibangun melalui konstruktor rekursif, termasuk panjang string dan keseimbangan tanda kurung. Pembahasan dibatasi pada prinsip pembuktian dan contoh matematis; induksi dasar dibahas dalam Buku 18, sedangkan struktur formula proposisi dan pemrograman rekursif tingkat lanjut berada di luar cakupan.</p>
+<summary><h2>Bab 11: Induksi Struktural pada Objek Rekursif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membuktikan properti struktural langsung di atas definisi rekursif (string, pohon biner, ekspresi aritmetika) tanpa memaksakan konversi indeks numerik.</p>
+
   <details>
-  <summary><h3>A. Prinsip induksi struktural pada tipe data rekursif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merumuskan induksi struktural sebagai metode pembuktian bagi objek yang didefinisikan melalui konstruktor. Perhatian diberikan pada kewajiban memeriksa setiap konstruktor.</p>
+  <summary><h3>A. Kerangka induksi struktural: basis, langkah konstruksi, dan simpulan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan prinsip induksi yang mencerminkan aturan pembentuk himpunan rekursif S.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami mengapa pembuktian sifat objek rekursif mengikuti bentuk definisinya, bukan semata-mata urutan bilangan.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar untuk setiap konstruktor tanpa argumen rekursif.</li><li>Kasus induktif untuk setiap konstruktor yang memakai objek lebih kecil.</li><li>Penerapan hipotesis induksi pada seluruh argumen rekursif.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Tipe data rekursif ditentukan oleh konstruktor-konstruktor yang membentuk elemennya. Induksi struktural membuktikan predikat $P(x)$ dengan menunjukkan bahwa predikat berlaku pada setiap kasus dasar, lalu bahwa setiap konstruktor mempertahankan $P$ apabila $P$ berlaku pada argumen rekursifnya. Prinsip ini dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap konstruktor $C(x_1,\ldots,x_k)$, buktikan implikasi $P(x_1)\land\cdots\land P(x_k)\Rightarrow P(C(x_1,\ldots,x_k))$. Jika $k=0$, buktikan langsung $P(C())$. Ulangi pemeriksaan untuk semua konstruktor.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pada pohon biner daun tunggal, jumlah daun adalah $1$. Jika simpul gabung memiliki dua anak dengan masing-masing $3$ dan $2$ daun, jumlah daunnya $3+2=5$.</li><li><strong>Latihan 1:</strong> Rumuskan kasus dasar dan kasus induktif untuk pohon berdaun.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa satu hipotesis induksi tidak cukup bagi konstruktor bercabang dua.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teori pohon atau induksi atas formula proposisi. Induksi dasar atas bilangan dibahas dalam Buku 18.</p>
-  <h4>Keterkaitan</h4><p>Kerangka ini menjadi dasar pembuktian aditivitas panjang string dan sifat elemen RecMatch. Rujukan terkait ialah Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memeriksa hanya satu konstruktor, atau memakai hipotesis induksi tanpa memastikan bahwa objek yang dirujuk memang argumen rekursif yang lebih kecil.</p>
+  <h4>Tujuan</h4>
+  <p>Menyusun kerangka bukti induksi struktural yang berpadanan satu-ke-satu dengan setiap klausul basis dan operator pembentuk suatu himpunan S.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis: buktikan P(s) untuk setiap anggota benih s ∈ S_0.</li>
+    <li>Langkah induksi: untuk tiap operator f ber-aritas r, asumsikan P(x_1),…,P(x_r) lalu buktikan P(f(x_1,…,x_r)).</li>
+    <li>Simpulan: P(x) berlaku untuk setiap x ∈ S berkat klausul ekstremal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Induksi struktural adalah metode pembuktian ∀x ∈ S, P(x) dengan membuktikan P bertahan di seluruh elemen dasar S_0 dan terpelihara oleh setiap aturan konstruksi S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftarkan seluruh klausul pembentuk S. 2. Tulis satu sub-bukti basis per elemen/tipe benih. 3. Tulis satu sub-bukti langkah induktif per operator f_i. 4. Tutup dengan merujuk Prinsip Induksi Struktural.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika S didefinisikan dari benih {a} dan dua aturan w ↦ aw serta w ↦ wb, bukti struktural wajib punya 1 kasus basis (a) dan 2 kasus induktif (aw dan wb). Latihan: Mengapa klausul ekstremal wajib ada agar induksi struktural sah? Kunci: Karena tanpa klausul ekstremal, mungkin ada elemen asing di luar hasil konstruksi yang tidak tercakup basis maupun operator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koinduksi pada struktur data tak berhingga (streams/bisimulation).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung himpunan rekursif (Bab 9) menuju bukti-bukti spesifik pada Subbab 11.B–11.E. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu operator pembentuk pada langkah induktif sehingga sifat tersebut belum terjamin bagi objek yang memakai operator itu.</p>
   </details>
+
   <details>
-  <summary><h3>B. Membuktikan sifat aditivitas panjang string |s concat t| = |s| + |t|</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa panjang konkatenasi dua string sama dengan jumlah panjang masing-masing string. Bukti dilakukan dengan induksi struktural pada string pertama.</p>
+  <summary><h3>B. Pembuktian sifat string seimbang: jumlah kurung buka sama dengan kurung tutup</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan induksi struktural pertama pada himpunan string tanda kurung seimbang B dari Bab 9.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan definisi rekursif panjang string untuk membuktikan sifat aditif konkatenasi.</p>
-  <h4>Poin bahasan</h4><ul><li>String kosong sebagai kasus dasar.</li><li>Penambahan satu simbol sebagai langkah induktif.</li><li>Peran string kedua yang dipertahankan tetap.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan string dibentuk dari string kosong $\epsilon$ dan operasi penambahan simbol di kanan. Panjang didefinisikan oleh $|\epsilon|=0$ dan $|sa|=|s|+1$ untuk simbol $a$. Konkatenasi ditulis $s\mathbin{\mathrm{concat}}t$; definisinya memenuhi $\epsilon\mathbin{\mathrm{concat}}t=t$ dan $(sa)\mathbin{\mathrm{concat}}t=(s\mathbin{\mathrm{concat}}t)a$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan sembarang $t$ dan induksikan pada $s$. Untuk $s=\epsilon$, diperoleh $|\epsilon\mathbin{\mathrm{concat}}t|=|t|=0+|t|$. Andaikan sifat berlaku untuk $s$. Maka $|(sa)\mathbin{\mathrm{concat}}t|=|(s\mathbin{\mathrm{concat}}t)a|=|s\mathbin{\mathrm{concat}}t|+1=|s|+|t|+1=|sa|+|t|$. Jadi sifat berlaku untuk semua $s$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Jika $s=\text{“kucing”}$ dan $t=\text{“biru”}$, panjangnya $6$ dan $4$, sehingga panjang konkatenasi “kucingbiru” ialah $10=6+4$.</li><li><strong>Latihan 1:</strong> Buktikan sifat tersebut dengan induksi pada $t$.</li><li><strong>Latihan 2:</strong> Hitung panjang konkatenasi string sepanjang $7$ dan $9$ simbol.</li></ul>
-  <h4>Batas Cakupan</h4><p>Bukti ini mengasumsikan definisi string dan konkatenasi di atas. Pembahasan struktur formula proposisi tidak termasuk cakupan; lihat Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Contoh ini menerapkan induksi struktural sebagaimana dibahas Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1, serta definisi fungsi rekursif pada bilangan nonnegatif di §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap konkatenasi menambah satu simbol saja. Langkah induktif menambahkan satu simbol pada string pertama, sementara string kedua tetap utuh.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi struktural bahwa untuk setiap string w ∈ B, berlaku L(w) = R(w) di mana L adalah cacah '(' dan R adalah cacah ')'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis λ: L(λ) = 0 = R(λ).</li>
+    <li>Langkah operator bungkus w ↦ (w): L((w)) = L(w)+1 = R(w)+1 = R((w)).</li>
+    <li>Langkah konkatenasi w_1 w_2: sifat aditif L(w_1 w_2) = L(w_1)+L(w_2).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi hitung L, R : Σ* → ℕ menghitung banyaknya kemunculan karakter '(' dan ')' dalam sebuah string.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek basis L(λ)=R(λ)=0. 2. Asumsikan L(x)=R(x) dan L(y)=R(y). 3. Buktikan L((x)) = R((x)) dan L(xy) = L(x)+L(y) = R(x)+R(y) = R(xy).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada w = (()()), baik '(' maupun ')' muncul tepat 3 kali. Namun perhatikan ')(' juga memenuhi L=R=1 tetapi tidak berada di B. Latihan: Tunjukkan sifat bahwa setiap string tak kosong di B berpanjang genap dengan induksi struktural. Kunci: Basis |λ|=0 genap; |(x)|=|x|+2 genap; |xy|=|x|+|y| genap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kesamaan L(w)=R(w) hanya syarat perlu bagi w ∈ B; syarat cukup membutuhkan pemeriksaan awalan di Subbab 11.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan definisi himpunan B (9.C) menuju sifat awalan (11.C). Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa setiap string dengan jumlah '(' dan ')' sama pasti merupakan anggota B.</p>
   </details>
+
   <details>
-  <summary><h3>C. Membuktikan ketidaksamaan faktorial n! &gt;= 2^(n-1) untuk n &gt;= 1</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan batas bawah faktorial melalui induksi pada bilangan bulat positif. Bentuk induksinya mengikuti pembahasan induksi kuat dan relasi rekurensi, bukan induksi struktural atas string.</p>
+  <summary><h3>C. Pembuktian ketidaknegatifan selisih awalan pada string kurung</h3></summary>
+  <p><strong>Catatan:</strong> Menuntaskan karakterisasi penuh string tanda kurung seimbang melalui sifat prefix balance.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa pertumbuhan faktorial memenuhi ketidaksamaan yang dinyatakan untuk setiap $n\geq1$.</p>
-  <h4>Poin bahasan</h4><ul><li>Memeriksa nilai awal.</li><li>Menggunakan rumus faktorial rekursif.</li><li>Menjaga arah ketidaksamaan saat mengalikan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat $n\geq1$, faktorial didefinisikan oleh $1!=1$ dan $(n+1)!=(n+1)n!$. Pangkat $2^{n-1}$ menjadi batas pembanding. Bentuk pembuktian induksi dan pentingnya memeriksa kasus awal dijelaskan dalam Hammack (2018), Bab 10, serta Levin (2021), bagian *Induction*.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kasus awal: $1!=1=2^0$. Andaikan $n!\geq2^{n-1}$ untuk suatu $n\geq1$. Karena $n+1\geq2$, diperoleh $(n+1)!\,=(n+1)n!\geq2\cdot2^{n-1}=2^n$. Ini tepat merupakan klaim untuk $n+1$, sehingga induksi membuktikan pernyataan bagi semua $n\geq1$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=5$, $5!=120$ dan $2^{5-1}=16$, sehingga $120\geq16$.</li><li><strong>Latihan 1:</strong> Periksa ketidaksamaan untuk $n=3$ dengan menghitung kedua ruas.</li><li><strong>Latihan 2:</strong> Tulis langkah induktif dengan indeks $n+1$ secara lengkap.</li></ul>
-  <h4>Batas Cakupan</h4><p>Bukti ini tidak mencari batas paling tajam dan tidak membahas aproksimasi asimtotik faktorial.</p>
-  <h4>Keterkaitan</h4><p>Struktur langkahnya memperlihatkan penggunaan rumus rekursif, selaras dengan Levin (2021), bagian *Solving Recurrence Relations*. Prinsip induksi kuat juga dibahas Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan mengubah $n+1\geq2$ menjadi ketaksamaan yang arahnya salah. Pengalian mempertahankan arah karena semua faktor yang digunakan bernilai positif.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi struktural bahwa untuk setiap awalan (prefix) p dari w ∈ B, selalu berlaku L(p) ≥ R(p).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi awalan p dari string w (∃q ∈ Σ* sehingga w = pq).</li>
+    <li>Analisis seluruh kemungkinan bentuk awalan p dari string (x) dan dari string xy.</li>
+    <li>Penggabungan L(w)=R(w) dan syarat awalan L(p)≥R(p) sebagai karakterisasi penuh B.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi keseimbangan b(s) = L(s) − R(s). String w memenuhi syarat awalan tak negatif bila ∀p prefix(w), b(p) ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis λ: satu-satunya awalan adalah λ, b(λ) = 0 ≥ 0. 2. Operator (x): awalan berupa λ (b=0), '(' diikuti awalan x (b=1+b(p_x)≥1), atau (x) penuh (b=0). 3. Operator xy: awalan berupa awalan x (b≥0), atau x penuh diikuti awalan y (b=b(x)+b(p_y)=0+b(p_y)≥0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada '())(', awalan '())' memberi L=1, R=2 sehingga b = −1 &lt; 0; gagal memenuhi syarat awalan sehingga bukan anggota B. Latihan: Periksa nilai b pada seluruh awalan dari '(())()' untuk memastikan tak pernah turun di bawah nol. Kunci: Barisan b: 0, 1, 2, 1, 0, 1, 0 (semuanya ≥ 0 dan berakhir di 0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arah kebalikan (jika b(w)=0 dan ∀p, b(p)≥0 maka w ∈ B) cukup dinyatakan atau disarankan memakai induksi kuat atas panjang |w|.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan Subbab 11.B untuk karakterisasi lengkap bahasa Dyck. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memanfaatkan fakta b(x) = 0 (dari Subbab 11.B) saat mengevaluasi awalan berbentuk x·p_y.</p>
   </details>
+
   <details>
-  <summary><h3>D. Membuktikan keseimbangan tanda kurung pada setiap elemen RecMatch</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa setiap objek dalam kelas rekursif RecMatch memiliki jumlah tanda kurung buka dan tutup yang sama. Bukti memeriksa konstruktor kelas tersebut satu demi satu.</p>
+  <summary><h3>D. Pembuktian sifat pohon biner penuh: daun L sama dengan simpul dalam I + 1</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan induksi struktural pada tipe data graf asiklik berakar klasik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bahwa aturan pembentukan RecMatch selalu menghasilkan urutan tanda kurung yang seimbang dalam jumlah.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar berupa string kosong.</li><li>Konstruktor pembungkus menambahkan satu tanda dari tiap jenis.</li><li>Konstruktor konkatenasi menjumlahkan banyaknya tanda.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Anggap RecMatch dibangun dari $\epsilon$, operasi pembungkus $w\mapsto(\,w\,)$, dan konkatenasi $u\mathbin{\mathrm{concat}}v$. Definisikan $O(w)$ sebagai banyaknya tanda kurung buka dan $C(w)$ sebagai banyaknya tanda kurung tutup. Klaimnya ialah $O(w)=C(w)$ untuk setiap $w\in\mathrm{RecMatch}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada $\epsilon$, kedua hitungan bernilai nol. Jika $O(w)=C(w)$, maka $O((w))=O(w)+1$ dan $C((w))=C(w)+1$, sehingga tetap sama. Jika sifat berlaku pada $u$ dan $v$, maka $O(u\mathbin{\mathrm{concat}}v)=O(u)+O(v)=C(u)+C(v)=C(u\mathbin{\mathrm{concat}}v)$. Dengan induksi struktural, klaim terbukti.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $w=\text{“(()())”}$, hitungan tanda buka ialah $3$ dan tanda tutup ialah $3$.</li><li><strong>Latihan 1:</strong> Buktikan bahwa pembungkus mempertahankan kesamaan jumlah tanda.</li><li><strong>Latihan 2:</strong> Hitung $O$ dan $C$ bagi konkatenasi “()” dan “(())”.</li></ul>
-  <h4>Batas Cakupan</h4><p>Kesamaan jumlah tidak membuktikan bahwa setiap prefiks memiliki jumlah buka sekurang-kurangnya jumlah tutup. Sifat prefiks itu memerlukan argumen tersendiri.</p>
-  <h4>Keterkaitan</h4><p>Bukti mengikuti induksi struktural pada definisi rekursif, sebagaimana dibahas Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa kesamaan jumlah saja menjamin urutan tanda kurung valid. Misalnya, “)(” memiliki satu tanda buka dan satu tanda tutup, tetapi bukan pasangan seimbang menurut urutan prefiks.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dua identitas dasar pohon biner penuh (extended binary tree): L(T) = I(T) + 1 dan total simpul n(T) = 2I(T) + 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi rekursif pohon biner penuh: basis satu simpul akar; aturan T = (T_1 • T_2).</li>
+    <li>Penghitungan daun L(T) dan simpul dalam I(T) secara rekursif.</li>
+    <li>Penggabungan dua subpohon T_1 dan T_2 pada langkah induksi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon biner penuh T: (1) satu simpul tunggal adalah pohon biner penuh (L=1, I=0); (2) bila T_1, T_2 pohon biner penuh, maka menyambungkan keduanya sebagai anak kiri dan kanan dari akar baru r membentuk pohon biner penuh T.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis T=•: L(T)=1, I(T)=0 ⇒ 1 = 0+1. 2. HIK struktural: L(T_1)=I(T_1)+1 dan L(T_2)=I(T_2)+1. 3. Langkah gabung: I(T) = I(T_1)+I(T_2)+1 dan L(T) = L(T_1)+L(T_2) = (I(T_1)+1)+(I(T_2)+1) = (I(T_1)+I(T_2)+1)+1 = I(T)+1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pohon dengan 1 akar, 2 anak kiri-kanan, dan anak kiri bercabang 2 memiliki I = 2 simpul dalam dan L = 3 daun (3 = 2+1; total n = 5). Latihan: Jika suatu pohon biner penuh memiliki tepat 17 daun, berapa jumlah simpul dalam dan total simpulnya? Kunci: I = L − 1 = 16; total simpul n = 17 + 16 = 33.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk pohon biner penuh (tiap simpul punya tepat 0 atau 2 anak); tidak berlaku bagi pohon biner umum yang memiliki simpul beranak 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan prasyarat untuk latihan kedalaman pohon pada Bab 15. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3 &amp; §11.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengira akar baru pada penggabungan T_1 dan T_2 ikut dihitung sebagai daun.</p>
   </details>
+
   <details>
-  <summary><h3>E. Menghindari klaim tak berbukti pada kasus konstruktor majemuk</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menekankan bahwa setiap kasus konstruktor majemuk harus diturunkan dari hipotesis induksi yang sesuai. Contoh berfokus pada penjumlahan ukuran, bukan pada pengembangan algoritme rekursif.</p>
+  <summary><h3>E. Induksi struktural pada ekspresi aritmetika bertanda kurung</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan induksi struktural untuk membuktikan sifat sintaksis ekspresi aljabar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah lompatan logis ketika satu konstruktor membentuk objek baru dari beberapa argumen rekursif.</p>
-  <h4>Poin bahasan</h4><ul><li>Menuliskan hipotesis bagi setiap argumen rekursif.</li><li>Menghubungkan definisi konstruktor dengan definisi sifat.</li><li>Menghindari anggapan bahwa hasil gabungan mengikuti sifat tanpa bukti.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan objek dibentuk oleh konstruktor majemuk $J(u,v)$, yang memiliki dua argumen rekursif. Untuk membuktikan sifat $P(J(u,v))$, hipotesis induksi yang tersedia adalah $P(u)$ dan $P(v)$, dengan asumsi masing-masing argumen telah dibangun lebih dahulu. Tidak cukup hanya menyatakan bahwa sifat “jelas tetap berlaku”.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uraikan definisi secara eksplisit. Jika ukuran memenuhi $m(J(u,v))=m(u)+m(v)$ dan hipotesis memberi $m(u)=a$ serta $m(v)=b$, simpulkan $m(J(u,v))=a+b$. Bila sifat melibatkan predikat lain, tunjukkan langkah yang memakai kedua hipotesis, bukan salah satunya saja. Prinsip ini sejalan dengan pemeriksaan setiap kasus induktif pada Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Jika $m(u)=4$ dan $m(v)=7$, maka ukuran hasil gabungan menurut definisi tersebut ialah $m(J(u,v))=4+7=11$.</li><li><strong>Latihan 1:</strong> Tuliskan hipotesis induksi untuk konstruktor dengan tiga argumen rekursif.</li><li><strong>Latihan 2:</strong> Identifikasi langkah yang hilang jika bukti hanya mengutip $P(u)$ untuk menyimpulkan $P(J(u,v))$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas desain program rekursif atau analisis kompleksitasnya; topik tersebut termasuk cabang Ilmu Komputer tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Ketelitian pada kasus konstruktor melengkapi prinsip induksi struktural dan mencegah pembuktian yang hanya memeriksa kasus dasar. Untuk induksi bilangan, lihat Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyebut sifat hasil gabungan “jelas” tanpa mengaitkan definisi konstruktor dengan hipotesis untuk setiap komponennya. Klaim tanpa rantai alasan bukan langkah pembuktian.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi struktural bahwa dalam setiap ekspresi aritmetika biner ber-kurung penuh, jumlah operator sama dengan jumlah operand dikurangi satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi himpunan ekspresi E: basis konstanta/variabel; aturan (e_1 ⊕ e_2) untuk ⊕ ∈ {+, −, ×, ÷}.</li>
+    <li>Fungsi hitung op(e) (jumlah operator) dan num(e) (jumlah operand).</li>
+    <li>Analogi langsung dengan identitas daun dan simpul dalam pohon biner penuh.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Operand adalah elemen basis (angka atau variabel); operator adalah simbol biner ⊕ yang menggabungkan tepat dua sub-ekspresi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis e ∈ Basis: op(e)=0, num(e)=1 ⇒ op(e) = num(e)−1. 2. Langkah (e_1 ⊕ e_2): op(e) = op(e_1)+op(e_2)+1 = (num(e_1)−1)+(num(e_2)−1)+1 = num(e_1)+num(e_2)−1 = num(e)−1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada (((3+5)×2)−4), terdapat 4 operand {3,5,2,4} dan 3 operator {+,×,−}; tepat 3 = 4−1. Latihan: Mengapa operator unary seperti negasi (−x) melanggar identitas op = num − 1? Kunci: Karena operator unary menambah 1 operator tanpa menambah operand baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas evaluasi nilai numerik atau penanganan pembagian nol pada saat runtime ekspresi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 dengan menghubungkan ekspresi aritmetika ke pohon biner penuh (11.D). Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung tanda minus sebagai bilangan negatif sekaligus operator biner sehingga perhitungan op dan num tidak sinkron.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Ketunggalan pohon urai (unique readability) pada ekspresi berkurung penuh</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan alasan tanda kurung penuh menjamin setiap ekspresi aritmetika hanya dapat diuraikan dengan tepat satu cara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bukti bahwa setiap operator utama dalam ekspresi aritmetika berkurung penuh berada tepat pada kedalaman kurung bernilai 1.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi kedalaman kurung d(s) = L(s) − R(s) sepanjang karakter string dari kiri ke kanan.</li>
+    <li>Sifat: setiap sub-ekspresi e_1 dan e_2 memenuhi d ≥ 0 dan berakhir di d = 0.</li>
+    <li>Posisi operator biner utama sebagai satu-satunya titik di luar kurung dalam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keterbacaan tunggal (unique readability) berarti tidak ada string ekspresi sah yang memiliki dua pohon penurunan berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tunjukkan tiap awalan sejati tak kosong dari ekspresi majemuk (e_1 ⊕ e_2) memiliki kedalaman kurung ≥ 1. 2. Di dalam (e_1 ⊕ e_2), operator utama ⊕ muncul tepat setelah karakter terakhir e_1 di mana selisih kurung turun kembali ke tepat 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ((2+3)×(4−1)), kedalaman kurung saat membaca '(' pembuka adalah 1, masuk '(2+3)' naik ke 2 lalu kembali ke 1 tepat sebelum '×'; sehingga '×' tunggal sebagai operator utama. Latihan: Tunjukkan mengapa '2+3×4' tanpa kurung gagal memiliki keterbacaan tunggal secara struktural. Kunci: Tanpa konvensi prioritas eksternal, string dapat diurai sebagai ((2+3)×4) = 20 atau (2+(3×4)) = 14.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma shunting-yard Dijkstra untuk mengonversi infix ke notasi postfix.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung sifat ekspresi aritmetika (11.E) dengan syarat anti-ambiguitas sintaksis (9.D). Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pencabutan kurung terluar saja merusak ketunggalan; yang merusak adalah penghapusan kurung dalam di sekitar sub-ekspresi.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 12: Hubungan induksi kuat dan definisi rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana bentuk definisi rekursif membantu menentukan hipotesis induksi yang diperlukan untuk membuktikan sifat suatu objek. Pembahasan dibatasi pada hubungan konseptual dan contoh diskret, bukan pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 12: Relasi Timbal Balik antara Induksi Kuat dan Rekursi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan dua paruh buku: memperlihatkan bagaimana definisi rekursif merancang struktur pembuktian induksi kuat, dan sebaliknya bagaimana induksi kuat menjamin terminasi serta ketunggalan rekursi.</p>
+
   <details>
-  <summary><h3>A. Definisi rekursif sebagai cetak biru hipotesis induksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan aturan pembentukan objek dengan kebutuhan langkah induksi. Perhatian utamanya ialah menentukan unsur terdahulu yang harus dicakup oleh hipotesis.</p>
+  <summary><h3>A. Bagaimana klausul rekursif menentukan banyaknya kasus basis induksi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cermin struktural antara cabang-cabang definisi fungsi dan kasus-kasus pembuktian sifatnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan cara membaca definisi rekursif untuk merancang pembuktian induktif yang sesuai.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar menetapkan nilai awal.</li><li>Aturan rekursif menunjukkan nilai atau objek yang menjadi prasyarat.</li><li>Hipotesis induksi harus mencakup prasyarat yang benar-benar digunakan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisi rekursif menetapkan objek awal dan aturan untuk membentuk objek berikutnya. Contohnya, tetapkan $a_0=2$ dan $a_n=a_{n-1}+3$ untuk $n\geq1$. Untuk membuktikan rumus eksplisit, hipotesis induksi menyatakan sifat pada indeks sebelumnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Duga rumus umum dari beberapa nilai, buktikan pada kasus dasar, lalu andaikan rumus berlaku untuk $n-1$. Substitusikan hipotesis itu ke aturan rekursif dan sederhanakan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dari definisi tersebut, $a_1=5$, $a_2=8$, dan $a_4=14$. Nilai-nilai ini mendukung dugaan $a_n=3n+2$. Jika $a_{n-1}=3(n-1)+2$, maka $a_n=a_{n-1}+3=3n+2$; kasus dasar $a_0=2$ sesuai.</li><li><strong>Latihan 1:</strong> Untuk $c_0=4$ dan $c_n=c_{n-1}+5$, duga rumus eksplisit $c_n$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa aturan yang menggunakan dua nilai terdahulu memerlukan hipotesis yang berbeda.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas optimasi algoritma atau implementasi rekursif. Definisi rekursif dan induksi struktural dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3.</p>
-  <h4>Keterkaitan</h4><p>Gagasan ini melengkapi induksi dasar dalam Hammack (2018), Bab 10, serta bagian *Induction* pada Levin (2021).</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang lazim ialah memakai hipotesis hanya untuk indeks saat ini, padahal aturan rekursif membutuhkan lebih dari satu objek terdahulu.</p>
+  <h4>Tujuan</h4>
+  <p>Memetakan setiap klausul basis dalam suatu definisi rekursif secara otomatis menjadi daftar kasus basis wajib dalam bukti induksi sifat fungsi tersebut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu-ke-satu cabang basis definisi ↔ kasus basis bukti.</li>
+    <li>Penggunaan rentang basis pada fungsi seperti f(0), f(1), f(2).</li>
+    <li>Pemisahan indeks langkah induktif tepat di atas elemen basis terbesar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip korespondensi rekursi-induksi menyatakan bahwa bentuk pembuktian sifat S(f(x)) mengikuti pola cabang definisi f(x).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar semua cabang basis f. 2. Jadikan setiap cabang basis sebagai satu uji langsung S(f(b)). 3. Jadikan setiap cabang rekursif f(x) = G(f(y_1),…,f(y_r)) sebagai langkah induktif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Karena definisi F_n punya dua basis (F_0=0, F_1=1) dan satu aturan rekursif (n≥2), maka bukti identitas linear F_n otomatis butuh dua basis dan satu langkah induktif mulai n=2. Latihan: Jika suatu fungsi didefinisikan untuk n=0, n=1, n=2 secara eksplisit dan f(n)=f(n−3)+f(n−1) untuk n≥3, rancang kerangka bukti induksinya. Kunci: Tiga kasus basis (n=0, 1, 2) dan langkah induktif n≥3 dengan HIK 0 ≤ j ≤ n−1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prinsip Curry-Howard dalam teori tipe formal (cakupan logika komputer lanjut).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung Bab 7–11 kembali ke teknik penulisan bukti Bab 3. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat hanya satu basis dalam bukti padahal fungsi rekursif yang dibuktikan memiliki dua cabang basis terpisah.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pemetaan ukuran (height/length) untuk mengubah induksi struktural ke induksi kuat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa ukuran objek dapat mengubah pembuktian atas struktur menjadi pembuktian berdasarkan bilangan bulat. Ukuran harus turun pada setiap bagian yang lebih kecil.</p>
+  <summary><h3>B. Penurunan hipotesis induksi langsung dari parameter pemanggilan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca menentukan indeks j* apa yang harus dipakai di dalam HIK tanpa menebak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami peran ukuran, seperti panjang atau tinggi, dalam menghubungkan induksi struktural dengan induksi kuat.</p>
-  <h4>Poin bahasan</h4><ul><li>Objek dibangun dari komponen yang lebih sederhana.</li><li>Ukuran memberi urutan kemajuan yang terhingga.</li><li>Induksi kuat mencakup semua ukuran komponen yang lebih kecil.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Induksi struktural membuktikan sifat untuk objek yang dibangun melalui aturan pembentukan. Jika ukuran objek $T$ ditulis $|T|$, setiap komponen yang lebih sederhana harus memiliki ukuran lebih kecil daripada $|T|$ agar argumen dapat dipindahkan ke induksi kuat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan objek menurut ukuran bilangan bulat. Buktikan sifat untuk ukuran dasar, lalu untuk ukuran $m$ gunakan sifat bagi semua ukuran yang lebih kecil yang dibutuhkan oleh aturan pembentukan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dalam pohon biner penuh, setiap simpul internal memiliki dua anak. Jika pohon memiliki $L$ daun dan $I$ simpul internal, pembentukan dengan menggabungkan dua pohon memberi $L=L_1+L_2$ dan $I=I_1+I_2+1$. Dengan asumsi $I_1=L_1-1$ dan $I_2=L_2-1$, diperoleh $I=L-1$. Untuk pohon dengan $L=3$, jumlah simpul internalnya $I=2$.</li><li><strong>Latihan 1:</strong> Tentukan ukuran yang sesuai untuk membuktikan sifat pada pohon yang dibangun secara rekursif.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa tinggi pohon tidak selalu cukup untuk membedakan jumlah simpulnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan hanya menggunakan ukuran untuk penalaran matematis, bukan analisis kompleksitas program. Rujukan utama ialah Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat dan prinsip keterurutan baik dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 2 dan §5.2–5.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap ukuran yang dipilih otomatis sesuai. Ukuran harus turun secara ketat pada komponen yang dipakai dalam langkah pembuktian.</p>
+  <h4>Tujuan</h4>
+  <p>Membaca daftar panggilan rekursif pada suatu definisi untuk menyusun penerapan HIK yang sah dan lengkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekstraksi himpunan parameter {y_1, …, y_r} dari ruas kanan aturan rekursif.</li>
+    <li>Pembuktian syarat ketat y_i &lt; x dan y_i ∈ domain untuk tiap panggilan.</li>
+    <li>Penyatuan kembali hasil HIK S(f(y_i)) melalui fungsi penggabung G.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi pengukur penurunan (variant/measure) μ : D → ℕ menjamin setiap parameter rekursif y_i memenuhi μ(y_i) &lt; μ(x).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis ulang definisi f(x) = G(f(y_1),…,f(y_r)). 2. Terapkan HIK pada setiap y_i setelah membuktikan n0 ≤ y_i &lt; x. 3. Buktikan bahwa sifat S terjaga oleh operasi G.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk fungsi merge-count C(1)=0 dan C(n) = C(⌊n/2⌋) + C(⌈n/2⌉) + n (n≥2), parameter rekursifnya adalah ⌊n/2⌋ dan ⌈n/2⌉; keduanya berada di [1, n−1] untuk n≥2. Latihan: Tunjukkan alasan bahwa saat membuktikan C(n) ≤ n·⌈log_2 n⌉ untuk n ≥ 1, kita cukup memanggil HIK pada kedua nilai lantai dan atap tersebut. Kunci: Untuk n ≥ 2 berlaku 1 ≤ ⌊n/2⌋ ≤ ⌈n/2⌉ &lt; n, sehingga keduanya tercakup HIK.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas Teorema Master untuk penyelesaian asimtotik rekurensi divide-and-conquer penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti Subbab 12.A ke argumen pembagian tak tetap. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa kasus ⌈n/2⌉ &lt; n saat n = 1 (di mana ⌈1/2⌉ = 1 tidak mengecil, untungnya n=1 sudah jadi basis).</p>
   </details>
+
   <details>
-  <summary><h3>C. Barisan dengan ketergantungan multi-langkah dan indeks pembuktian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas barisan yang nilai berikutnya bergantung pada beberapa suku terdahulu. Indeks awal dan jumlah hipotesis harus diselaraskan dengan aturan rekursifnya.</p>
+  <summary><h3>C. Pembuktian kebenaran parsial dan terminasi fungsi Euclid</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan bukti 'jika berhenti maka benar' dari bukti 'pasti berhenti dalam langkah berhingga'.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang pembuktian induktif untuk relasi rekursif yang memakai lebih dari satu suku sebelumnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Relasi rekursif menentukan banyaknya nilai terdahulu yang dibutuhkan.</li><li>Kasus dasar dapat mencakup beberapa indeks.</li><li>Induksi kuat memudahkan penggunaan seluruh nilai pada rentang yang relevan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Relasi $u_n=f(u_{n-1},u_{n-2})$ memiliki ketergantungan dua langkah. Pembuktian dapat memakai induksi kuat pada $n$, dengan hipotesis bahwa sifat berlaku untuk semua indeks dari awal hingga $n-1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan semua nilai awal yang diperlukan, rumuskan sifat yang diduga, kemudian buktikan kasus dasar. Pada langkah induksi, pastikan hipotesis mencakup setiap indeks yang dirujuk oleh relasi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisikan $F_0=0$, $F_1=1$, dan $F_n=F_{n-1}+F_{n-2}$ untuk $n\geq2$. Perhitungannya memberi $F_2=1$, $F_3=2$, $F_4=3$, $F_5=5$, dan $F_6=8$. Untuk membuktikan sifat rumus, langkah pada indeks $n$ harus dapat memakai sifat untuk $n-1$ dan $n-2$.</li><li><strong>Latihan 1:</strong> Hitung $F_7$ dan tunjukkan dua nilai terdahulu yang digunakan.</li><li><strong>Latihan 2:</strong> Untuk relasi yang memakai tiga suku terdahulu, tentukan banyak kasus dasar yang diperlukan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teknik penyelesaian umum untuk relasi rekurensi. Levin (2021), edisi ketiga, membahas induksi dan penyelesaian relasi rekurensi pada bagian yang bersesuaian.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat sebagai metode pembuktian juga dibahas dalam Lehman, Leighton, dan Meyer (2015), §5.2–5.3.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memulai langkah induksi sebelum semua nilai awal yang diperlukan telah ditetapkan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan terminasi sekaligus kebenaran total fungsi Euclid gcd(a, b) melalui induksi kuat pada argumen kedua b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi kebenaran parsial (hasil sesuai spesifikasi bila berhenti) vs kebenaran total (ditambah terminasi).</li>
+    <li>Invarian pembagi bersama FPB(a, b) = FPB(b, a mod b).</li>
+    <li>Induksi kuat atas b ∈ ℕ: sisa r = a mod b selalu memenuhi 0 ≤ r &lt; b.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kebenaran total suatu prosedur rekursif terdiri atas: (1) terminasi pada setiap masukan sah, dan (2) keluaran sama dengan spesifikasi matematis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis b = 0: gcd(a, 0) langsung berhenti dan mengembalikan a = FPB(a, 0) (untuk a &gt; 0). 2. HIK: untuk semua 0 ≤ j &lt; b, gcd(x, j) berhenti dan mengembalikan FPB(x, j). 3. Untuk b &gt; 0: hitung r = a mod b. Karena 0 ≤ r &lt; b, oleh HIK gcd(b, r) berhenti dan mengembalikan FPB(b, r) = FPB(a, b).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada gcd(35, 14), r = 35 mod 14 = 7 &lt; 14, sehingga panggilan bergeser ke (14, 7); lalu r = 0 &lt; 7 menghasilkan (7, 0) → 7. Latihan: Mengapa invarian pembagi bersama FPB(a, b) = FPB(b, r) tetap benar untuk r = a − bq? Kunci: Jika d | a dan d | b maka d | (a−bq)=r; sebaliknya jika d | b dan d | r maka d | (bq+r)=a. Jadi himpunan pembagi bersama keduanya identik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Verifikasi formal perangkat lunak menggunakan logika Hoare penuh dibahas pada cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuktikan secara tuntas fungsi Euclid yang diperkenalkan di Subbab 10.C. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuktikan invarian FPB(a, b) = FPB(b, r) lalu mengklaim kebenaran total tanpa membuktikan r &lt; b untuk menjamin terminasi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kapan induksi biasa, induksi kuat, atau induksi struktural paling alami</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan tiga bentuk induksi berdasarkan bentuk objek dan ketergantungan dalam argumen. Ketiganya memiliki landasan logis yang berkaitan, tetapi masing-masing dapat membuat pembuktian lebih jelas.</p>
+  <summary><h3>D. Teorema rekursi sederhana: ketunggalan fungsi yang didefinisikan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin secara matematis bahwa tidak mungkin ada dua fungsi berbeda yang memenuhi spesifikasi rekursif identik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih bentuk induksi yang paling langsung sesuai dengan pernyataan yang akan dibuktikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Induksi biasa cocok saat satu kasus sebelumnya cukup.</li><li>Induksi kuat cocok saat beberapa kasus terdahulu mungkin diperlukan.</li><li>Induksi struktural cocok saat objek memiliki aturan pembentukan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Induksi biasa memakai asumsi pada $n$ untuk membuktikan $n+1$. Induksi kuat mengasumsikan sifat bagi semua indeks sampai $n$. Induksi struktural mengikuti kasus dasar dan aturan pembentukan objek.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa terlebih dahulu apa yang harus digunakan pada langkah pembuktian. Pilih bentuk induksi yang menampung kebutuhan tersebut tanpa menambah kerumitan yang tidak diperlukan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pernyataan $3\mid(n^3-n)$ alami dibuktikan dengan induksi biasa karena perubahan satu langkah dapat dihitung langsung. Untuk $n=5$, nilainya $5^3-5=125-5=120=3\cdot40$, sehingga habis dibagi $3$.</li><li><strong>Latihan 1:</strong> Tentukan bentuk induksi yang sesuai untuk membuktikan sifat yang bergantung pada dua indeks sebelumnya.</li><li><strong>Latihan 2:</strong> Pilih bentuk induksi untuk sifat objek yang didefinisikan melalui aturan pembentukan pohon.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan seluruh kesetaraan formal antara skema induksi. Untuk induksi kuat, lihat Lehman, Leighton, dan Meyer (2015), §5.2–5.3; untuk induksi matematika, lihat Hammack (2018), Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Induksi struktural terkait dengan definisi rekursif pada Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap induksi kuat selalu lebih baik. Bentuk yang paling alami ialah bentuk yang mengikuti kebutuhan bukti secara langsung.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa jika f, g : ℕ → Y memenuhi basis yang sama dan aturan rekursif yang sama, maka f = g.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan teorema ketunggalan fungsi untuk relasi yang hanya merujuk pendahulu lebih kecil.</li>
+    <li>Penggunaan induksi kuat atas n dengan predikat P(n): f(n) = g(n).</li>
+    <li>Pembedaan antara definisi eksistensi fungsi dan bukti ketunggalannya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua fungsi f, g : D → Y dikatakan sama (f = g) jika dan hanya jika ∀n ∈ D berlaku f(n) = g(n).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n = 0: f(0) = c_0 = g(0). 2. HIK: untuk semua 0 ≤ j ≤ k, f(j) = g(j). 3. Langkah k+1: karena f(k+1) dan g(k+1) dihitung dari aturan sama G terhadap nilai-nilai j ≤ k yang semuanya sama menurut HIK, maka f(k+1) = g(k+1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dua cara mendefinisikan Fibonacci—satu dengan rumus rekursif dan satu dengan rumus Binet—harus menghasilkan barisan identik karena keduanya cocok pada n=0, n=1 dan memenuhi a_n = a_{n-1}+a_{n-2}. Latihan: Gunakan argumen ketunggalan untuk membuktikan dua barisan x_n dan y_n dengan x_0=y_0=1, x_1=y_1=2, dan aturan sama a_n=3a_{n-1}−a_{n-2} pasti sama di n=100. Kunci: Induksi kuat dua basis (0 dan 1) membuktikan ∀n ≥ 0, x_n = y_n, khususnya n = 100.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian eksistensi formal dalam teori himpunan ZFC (melalui graf himpunan terhingga) berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung pemeriksaan well-definedness (7.B) ke landasan teoritis yang ketat. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua fungsi yang punya rumus berbeda tidak mungkin sama secara ekstensional pada domain ℕ.</p>
   </details>
+
   <details>
-  <summary><h3>E. Sintesis alur: definisi -&gt; dugaan -&gt; verifikasi induktif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum alur kerja dari membaca definisi rekursif hingga memverifikasi rumus yang diduga. Penekanan diberikan pada pemeriksaan kasus dasar dan kesesuaian langkah induksi.</p>
+  <summary><h3>E. Pemetaan ukuran objek struktural ke induksi kuat pada bilangan asli</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana setiap bukti induksi struktural secara prinsip dapat diterjemahkan menjadi induksi kuat pada ukuran objek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan definisi rekursif sebagai titik awal untuk merumuskan dan membuktikan dugaan.</p>
-  <h4>Poin bahasan</h4><ul><li>Hitung beberapa nilai awal dengan cermat.</li><li>Rumuskan dugaan yang sesuai dengan pola nilai.</li><li>Verifikasi dugaan memakai bentuk induksi yang memenuhi aturan rekursif.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $b_0=1$ dan $b_n=2b_{n-1}+1$ untuk $n\geq1$. Nilai-nilai awal dapat dipakai untuk menyusun dugaan, tetapi pembuktian umum tetap memerlukan induksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari definisi, hitung kasus awal, duga bentuk eksplisit, lalu buktikan kasus dasar dan langkah induksi. Substitusi ke relasi rekursif menjadi penghubung utama dalam verifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dari definisi diperoleh $b_1=3$, $b_2=7$, $b_3=15$, dan $b_4=31$. Dugaan $b_n=2^{n+1}-1$ sesuai untuk $n=0$. Jika berlaku pada $n-1$, maka $b_n=2(2^n-1)+1=2^{n+1}-1$; khususnya $b_4=31$.</li><li><strong>Latihan 1:</strong> Hitung $b_5$ menggunakan relasi rekursif, lalu periksa hasilnya dengan rumus dugaan.</li><li><strong>Latihan 2:</strong> Jelaskan fungsi kasus dasar dalam membuktikan dugaan tersebut.</li></ul>
-  <h4>Batas Cakupan</h4><p>Alur ini berfokus pada pembuktian sifat barisan, bukan penerapan rekursi dalam perangkat lunak. Rujukan terkait meliputi Lehman, Leighton, dan Meyer (2015), §6.3.</p>
-  <h4>Keterkaitan</h4><p>Urutan dugaan dan verifikasi selaras dengan pembahasan induksi dalam Hammack (2018), Bab 10, serta Levin (2021), bagian *Induction*.</p>
-  <h4>Kesalahan umum</h4><p>Beberapa nilai awal yang cocok belum membuktikan rumus untuk semua indeks. Verifikasi harus mencakup kasus dasar dan langkah induksi yang sah.</p>
+  <h4>Tujuan</h4>
+  <p>Memilih fungsi ukuran μ : S → ℕ (panjang string, tinggi pohon, atau jumlah simpul) yang turun ketat pada setiap aturan konstruksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilihan ukuran: |w| untuk string, jumlah simpul n(T) untuk pohon, jumlah operator op(e) untuk ekspresi.</li>
+    <li>Penurunan ketat μ(sub-objek) &lt; μ(objek induk) sebagai syarat wajib.</li>
+    <li>Perbandingan keringkasan bukti induksi struktural langsung vs induksi kuat atas μ.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Homomorfisme ukuran μ : S → ℕ memetakan objek rekursif ke bilangan cacah sehingga untuk setiap aturan x = f(x_1,…,x_r) berlaku μ(x_i) &lt; μ(x) untuk semua i.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan fungsi ukuran μ yang bernilai di ℕ. 2. Definisikan predikat Q(n): ∀x ∈ S dengan μ(x) = n berlaku P(x). 3. Jalankan induksi kuat atas n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk pohon biner penuh, setiap penggabungan T = (T_1 • T_2) memberi n(T) = n(T_1)+n(T_2)+1, sehingga n(T_1) &lt; n(T) dan n(T_2) &lt; n(T) selalu terpenuhi. Latihan: Tunjukkan bahwa tinggi pohon h(T) tidak cukup untuk mengukur langkah pada string konkatenasi xy (jika pakai |x|+|y|, mengapa panjang lebih tepat?). Kunci: Bila x = λ maka |xy| = |y| tidak mengecil; harus dipastikan hanya sub-komponen sejati yang dipakai atau memakai aturan non-ambigu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau objek diskrit berhingga; tidak mencakup ordinal transfinit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 11 (induksi struktural) dan Bab 2–6 (induksi kuat numerik) dalam satu perspektif. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai ukuran yang tidak turun ketat (hanya ≤) ketika mengonversi rekursi menjadi induksi kuat atas bilangan asli.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan umum induksi kuat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kekeliruan dalam merumuskan basis, hipotesis, domain, dan transisi pada induksi kuat. Pembahasan dibatasi pada audit bukti diskret, bukan pengantar induksi dasar atau pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 13: Diagnosis Kesalahan Umum dalam Induksi Kuat dan Rekursi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengumpulkan lima pola cacat logis tersering pada bukti induksi kuat dan definisi rekursif beserta cara memperbaikinya secara formal.</p>
+
   <details>
-  <summary><h3>A. Langkah dasar kurang: lubang induksi pada k+1 = 2 atau 3</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa basis induksi harus mencakup semua nilai awal yang diperlukan oleh transisi. Contoh berfokus pada celah ketika langkah hanya dimulai dari nilai yang terlalu besar.</p>
+  <summary><h3>A. Celah basis tersembunyi ketika langkah induktif memakai k - 2 atau lebih jauh</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana lubang satu nilai awal membuat seluruh rantai induksi runtuh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali nilai awal yang tidak dijangkau oleh langkah induksi kuat dan memperbaiki basisnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Hipotesis kuat mencakup nilai dari basis sampai indeks sebelum indeks sasaran.</li><li>Langkah yang dimulai pada $k=2$ pertama kali menyimpulkan pernyataan untuk $n=3$.</li><li>Basis harus mengisi seluruh celah sebelum transisi berlaku.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk membuktikan $P(n)$ bagi $n\geq n_0$, bentuk induksi kuat mengandaikan $P(j)$ untuk setiap $n_0\leq j\leq k$, lalu menyimpulkan $P(k+1)$. Jika langkah hanya berlaku untuk $k\geq 2$, langkah itu tidak membuktikan kasus $P(2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu indeks pertama yang dapat dihasilkan oleh langkah. Buktikan secara langsung semua kasus dari $n_0$ sampai satu kurang dari indeks tersebut, lalu jalankan transisi dan pastikan setiap rujukan memenuhi hipotesis.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $P(n): n\leq 2n$, basis $P(1)$ benar karena $1\leq2$. Aturan yang hanya membolehkan penyimpulan dari $k\geq2$ baru menghasilkan $P(3)$, sehingga $P(2)$ tetap belum terbukti. Tambahkan basis $P(2)$, yakni $2\leq4$.</li><li><strong>Latihan 1:</strong> Jika transisi berlaku untuk $k\geq3$, tentukan semua basis minimum saat mulai dari $n_0=1$.</li><li><strong>Latihan 2:</strong> Periksa apakah basis $P(1)$ cukup jika transisi hanya berlaku untuk $k\geq2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini mengaudit kelengkapan basis, bukan membahas semua variasi induksi dasar yang menjadi materi Buku 18.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), *Mathematics for Computer Science*, §5.2–5.3, membahas induksi kuat dan pemilihan basis; Hammack (2018), *Book of Proof*, edisi ketiga, Bab 10, membahas induksi matematis.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kata “kuat” dapat menggantikan basis yang hilang. Hipotesis kuat hanya menyediakan pernyataan yang telah diasumsikan benar, bukan mengisi kasus yang belum dibuktikan.</p>
+  <h4>Tujuan</h4>
+  <p>Mendeteksi indeks keluar domain (out-of-bounds) pada langkah induktif yang merujuk j = k − r dan memperbaiki banyaknya kasus basis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perhitungan jarak mundur maksimum pada langkah k+1.</li>
+    <li>Ilustrasi 'semua bilangan ≥ 1 kelipatan 3' palsu akibat basis tunggal.</li>
+    <li>Koreksi jumlah basis dan batas bawah nilai k.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Celah basis (base-case gap) adalah satu atau lebih nilai m ∈ ℤ_{≥ n0} yang tidak diuji di Langkah Basis maupun tidak dapat diturunkan dari nilai ≥ n0 di Langkah Induktif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusikan k = nilai terkecil di Langkah Induktif. 2. Evaluasi seluruh indeks yang dipanggil oleh HIK. 3. Jika ada indeks &lt; n0, tambahkan kasus m = k+1 tersebut ke Langkah Basis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim palsu a_n = 0 untuk semua n ≥ 0 bila a_0=0, a_1=1, a_n = a_{n-2} (n≥2). Langkah induktif 'a_{k+1} = a_{k-1} = 0' tampak benar, tetapi karena a_1 tak diuji, seluruh suku ganjil bernilai 1! Latihan: Jika suatu bukti memakai P(m−5) untuk membuktikan P(m) dengan n0 = 4, nilai mana saja yang wajib masuk Langkah Basis? Kunci: {4, 5, 6, 7, 8} agar untuk m ≥ 9 diperoleh m−5 ≥ 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau kesalahan indeks batas bawah; kesalahan aljabar biasa di dalam manipulasi rumus dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan kembali aturan lebar basis dari Subbab 2.B dengan contoh bukti gagal. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kalimat 'serupa dengan kasus sebelumnya' menutupi fakta bahwa indeks mundur telah melewati n0.</p>
   </details>
+
   <details>
-  <summary><h3>B. Asumsi induksi terlalu lemah atau tercampur dengan klaim yang hendak dibuktikan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan hipotesis yang cukup kuat dari klaim yang berputar-putar. Contoh menunjukkan bahwa pembesaran klaim dapat membuat transisi sederhana, asalkan klaim tambahan benar-benar dibuktikan.</p>
+  <summary><h3>B. Kesalahan melompati syarat 1 &lt; d &lt; n pada bukti faktorisasi</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar cacat penalaran saat menulis pemecahan bilangan m = a·b tanpa mengecualikan faktor trivial 1 dan m.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun hipotesis induksi yang menyediakan informasi memadai tanpa mengasumsikan kesimpulan pada indeks yang sedang dibuktikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Hipotesis harus ditulis pada indeks yang lebih kecil daripada sasaran.</li><li>Klaim tambahan boleh dipakai jika ikut dibuktikan.</li><li>Asumsi yang memuat kesimpulan sasaran membuat argumen melingkar.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dalam langkah induksi kuat untuk sasaran $P(k+1)$, asumsi yang sah berbentuk $P(j)$ bagi indeks terdahulu yang tercakup, bukan $P(k+1)$ itu sendiri. Penguatan klaim mengganti $P(n)$ dengan pernyataan lebih kuat $Q(n)$ yang mengimplikasikan $P(n)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis secara eksplisit rentang indeks yang diasumsikan. Jika transisi membutuhkan fakta tambahan, rumuskan $Q(n)$, buktikan seluruh basis $Q$, lalu turunkan $Q(k+1)$ dari asumsi $Q(j)$ yang sah.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n\geq1$, klaim $n\leq2^n$ dapat dibuktikan dengan penguatan $Q(n): n\leq2^n$. Basis $n=1$ memberi $1\leq2$. Jika $k\leq2^k$, maka $k+1\leq2k\leq2^{k+1}$ untuk $k\geq1$; ketaksamaan pertama benar karena $k\geq1$.</li><li><strong>Latihan 1:</strong> Nyatakan asumsi yang sah untuk membuktikan $P(k+1)$ dengan induksi kuat.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa mengasumsikan $P(k+1)$ tidak membuktikan $P(k+1)$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Penguatan klaim dibahas sebatas teknik pembuktian induktif; tidak mencakup strategi pembuktian umum di luar induksi.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), §5.2–5.3, menguraikan hipotesis induksi kuat. Hammack (2018), Bab 10, memberi kerangka induksi matematis yang relevan untuk memeriksa ketergantungan asumsi.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut suatu pernyataan sebagai “hipotesis induksi” tanpa memeriksa indeksnya. Asumsi yang mencakup sasaran atau lebih besar daripada sasaran tidak dapat dipakai sebagai bukti langkah tersebut.</p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan mengapa mengabaikan syarat faktor sejati 1 &lt; a, b &lt; m membuat bukti eksistensi faktorisasi prima menjadi sirkular.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan trivial m = 1 · m melanggar batas atas a, b &lt; m dan batas bawah a, b &gt; 1.</li>
+    <li>Perbedaan bilangan prima (tidak punya faktor sejati) dan komposit (wajib punya faktor sejati).</li>
+    <li>Pemisahan kasus eksplisit sebelum memanggil HIK.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor sejati (proper nontrivial divisor) dari m &gt; 1 adalah bilangan bulat d dengan d | m dan 1 &lt; d &lt; m.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sebelum menulis m = a·b, pastikan asumsi 'm komposit' sudah dinyatakan. 2. Segera tulis ketaksamaan 2 ≤ a ≤ m−1 dan 2 ≤ b ≤ m−1. 3. Baru panggil HIK pada a dan b.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika seorang pembaca langsung menulis 'ambil m = a·b, oleh HIK a dan b produk prima', maka untuk m = 7 satu-satunya pemecahan adalah 1×7: baik 1 (di luar domain) maupun 7 (belum terbukti!) gagal memenuhi HIK. Latihan: Mengapa bilangan 2 sendiri harus ditangani terpisah pada basis eksistensi prima? Kunci: Karena tidak ada bilangan bulat di antara 1 dan 2, sehingga 2 tidak punya faktor sejati dan langsung prima.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian ulang Teorema Dasar Aritmetika penuh sudah dituntaskan di Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung peringatan batas domain (3.C) ke aplikasi teori bilangan (4.B). Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'karena m habis dibagi a maka a &lt; m' tanpa mengecek bahwa a ≠ 1 dan a ≠ m.</p>
   </details>
+
   <details>
-  <summary><h3>C. Kasus semua kuda berwarna sama: celah pemisahan himpunan saat transisi n=1 ke n=2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengaudit argumen klasik tentang kesamaan warna dalam kelompok kuda. Fokusnya adalah irisan dua himpunan yang tidak kosong untuk kelompok berukuran setidaknya dua, tetapi kosong pada transisi pertama.</p>
+  <summary><h3>C. Paradoks semua kuda berwarna sama akibat transisi k=1 ke k=2 gagal</h3></summary>
+  <p><strong>Catatan:</strong> Membedah paradoks klasik Pólya untuk menunjukkan keharusan irisan tak kosong dalam argumen pergeseran himpunan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan tepatnya kegagalan langkah induksi yang tampak meyakinkan pada argumen semua kuda berwarna sama.</p>
-  <h4>Poin bahasan</h4><ul><li>Pisahkan kelompok berukuran $n+1$ menjadi dua kelompok berukuran $n$.</li><li>Kesamaan warna dapat diteruskan hanya jika kedua kelompok beririsan.</li><li>Pada $n=1$, irisan yang diperlukan tidak berisi kuda.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk kelompok $H$ berukuran $n+1$, pilih dua kuda berbeda $a$ dan $b$. Kelompok $H\setminus\{a\}$ dan $H\setminus\{b\}$ masing-masing berukuran $n$, sedangkan irisan keduanya berukuran $n-1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Induksi memerlukan basis yang benar dan transisi yang berlaku pada setiap ukuran yang dituju. Jika transisi bergantung pada irisan tak kosong, syaratnya ialah $n-1\geq1$, atau $n\geq2$; karena itu, transisi tersebut tidak menjangkau kelompok berukuran dua dari basis satu.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Ambil $H=\{a,b\}$, sehingga $n=1$. Dua kelompok yang dibentuk ialah $\{b\}$ dan $\{a\}$; irisan keduanya $\varnothing$ berukuran $0$. Maka kesamaan warna di dalam masing-masing kelompok tunggal tidak membandingkan warna $a$ dengan warna $b$.</li><li><strong>Latihan 1:</strong> Hitung ukuran irisan dua kelompok hasil penghapusan untuk $|H|=5$.</li><li><strong>Latihan 2:</strong> Tunjukkan mengapa irisan tak kosong ketika $|H|=3$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Analisis ini membahas satu cacat logis pada argumen tersebut, bukan teori pewarnaan atau prinsip ekstremal.</p>
-  <h4>Keterkaitan</h4><p>Hammack (2018), *Book of Proof*, edisi ketiga, Bab 10, membahas penalaran induktif. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, memberi kerangka untuk memeriksa transisi induksi kuat.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua kelompok berukuran $n$ selalu beririsan. Ukuran irisan pada konstruksi ini bergantung pada $n$ dan menjadi nol tepat pada langkah bermasalah.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi titik putus eksak pada bukti palsu 'semua kuda berwarna sama' (transisi dari n=1 ke n=2) dan membandingkannya dengan kondisi celah basis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis n = 1: satu kuda pasti berwarna sama dengan dirinya sendiri.</li>
+    <li>Argumen langkah induktif: buang kuda pertama (sisa k), buang kuda terakhir (sisa k), pakai kuda perantara di irisan.</li>
+    <li>Kegagalan irisan pada transisi k = 1 → k+1 = 2 karena kedua himpunan berukuran 1 saling lepas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika H = {h_1, …, h_{k+1}}, dua subhimpunan A = {h_1,…,h_k} dan B = {h_2,…,h_{k+1}} mempunyai irisan A ∩ B = {h_2,…,h_k} beranggotakan k − 1 elemen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi kardinalitas irisan |A ∩ B| = (k+1) − 2 = k − 1. 2. Agar argumen transitivitas warna sah, wajib |A ∩ B| ≥ 1, yakni k ≥ 2. 3. Periksa kebenaran pada basis n = 2 (dua kuda sembarang tak harus sama warna).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk k = 1, H = {h_1, h_2}, A = {h_1}, dan B = {h_2}; irisannya A ∩ B = ∅! Jadi tidak ada kuda penghubung untuk menyamakan warna h_1 dengan h_2. Latihan: Jika ada fakta tambahan bahwa dua kuda sembarang selalu sama warna (basis n = 2 benar), apakah seluruh bukti langsung sah untuk semua n ≥ 1? Kunci: Ya, karena langkah k ≥ 2 menjamin |A ∩ B| ≥ 1 sehingga transitivitas berjalan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Paradoks serupa pada graf/turnamen (seperti 'semua titik berderajat sama') tidak dibahas berulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyajikan contoh klasik paling terkenal tentang kegagalan tersembunyi langkah transisi pertama. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka langkah induktif palsu hanya karena memakai dua subhimpunan; sesungguhnya letak cacatnya tepat pada ketiadaan irisan saat k = 1.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pembuktian rekursif yang memakai nilai di luar domain definisi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa apakah setiap pemanggilan rekursif merujuk pada nilai yang memang didefinisikan. Perhatian diberikan pada indeks negatif dan indeks di luar domain fungsi.</p>
+  <summary><h3>D. Rekursi tak berakhir karena argumen gagal mengecil menuju basis</h3></summary>
+  <p><strong>Catatan:</strong> Mendiagnosis definisi fungsi rekursif yang tampak benar secara aljabar tetapi gagal mencapai kasus basis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan pembuktian definisi rekursif tidak memakai objek yang tidak termasuk domainnya.</p>
-  <h4>Poin bahasan</h4><ul><li>Domain fungsi harus dinyatakan sebelum relasi rekursif digunakan.</li><li>Setiap argumen rekursif harus berada dalam domain dan bergerak menuju basis.</li><li>Kasus batas perlu diperiksa secara langsung.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $f:\mathbb{N}_0\to\mathbb{N}_0$ didefinisikan oleh $f(0)=1$ dan $f(n)=f(n-1)+n$ untuk $n\geq1$. Nilai $f(t)$ hanya dapat dipakai jika $t\in\mathbb{N}_0$ dan definisinya telah menjangkau $t$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa domain fungsi, syarat indeks pada setiap aturan, dan penurunan indeks menuju basis. Untuk membuktikan rumus eksplisit, gunakan basis $n=0$, lalu substitusikan relasi rekursif hanya pada $n\geq1$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisi di atas memberi $f(1)=f(0)+1=2$, $f(2)=f(1)+2=4$, dan $f(3)=f(2)+3=7$. Jadi rumus $f(n)=1+n(n+1)/2$ memberi $f(3)=1+6=7$. Menggunakan $f(-1)$ untuk menghitung $f(0)$ tidak sah karena $-1\notin\mathbb{N}_0$.</li><li><strong>Latihan 1:</strong> Hitung $f(4)$ dengan relasi rekursif.</li><li><strong>Latihan 2:</strong> Tentukan apakah aturan $g(n)=g(n-2)+1$ untuk $n\geq1$ sudah mendefinisikan $g(1)$ dari basis $g(0)$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Fokusnya validitas domain pada definisi rekursif elementer, bukan perancangan algoritma rekursif tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 tentang definisi rekursif dan induksi struktural serta §6.3 tentang fungsi rekursif pada bilangan bulat nonnegatif, membahas dasar yang relevan. Levin (2021), *Discrete Mathematics: An Open Introduction*, edisi ketiga, bagian *Induction* dan *Solving Recurrence Relations*, terkait dengan pembuktian dan relasi rekursif.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan aturan rekursif pada indeks yang tidak memenuhi syaratnya, atau menganggap basis menjangkau indeks di luar domain. Kedua kekeliruan itu membuat suatu nilai tidak terdefinisi.</p>
+  <h4>Tujuan</h4>
+  <p>Menemukan input spesifik yang memicu loop tak hingga atau lompatan melewati basis pada suatu definisi rekursif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola 1: melompati basis (contoh f(0)=1, f(n)=f(n−2) dipanggil pada n=3 → f(1) → f(−1)).</li>
+    <li>Pola 2: argumen tetap (contoh g(n) = g(⌊n/2⌋ + 1) dipanggil pada n=2 → g(2)).</li>
+    <li>Pola 3: kesalahan tanda pada pembagian atau pengurangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rekursi divergen (non-terminating) terjadi bila terdapat minimal satu x ∈ D yang menghasilkan barisan panggilan tak berhingga x → x_1 → x_2 → … tanpa pernah mencapai basis D_0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji input batas tepat di atas basis (n0+1, n0+2). 2. Cek titik tetap g(x) = x pada fungsi penurun argumen. 3. Pastikan semua nilai transisi tetap berada di dalam domain D.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Fungsi h(n) = h(n−2) + 1 dengan basis h(0)=0 bila dipanggil pada n=5 meluncur ke 3 → 1 → −1 → −3 → …, melompati basis 0! Latihan: Cari titik tetap yang membuat rekursi f(n) = f(⌈n/2⌉) (basis f(0)=0) tak pernah berhenti. Kunci: Untuk n = 1, ⌈1/2⌉ = 1, sehingga f(1) terus memanggil f(1) selamanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas Teorema Halting Turing secara formal (cakupan Ilmu Komputer Teoritis).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung syarat penurunan ukuran μ(y) lebih kecil secara ketat dari μ(x) pada Subbab 7.C dan 12.B. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji fungsi rekursif pada nilai genap atau kelipatan tertentu sehingga melewatkan loop pada input ganjil.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan audit bukti cacat pada klaim palsu 2^n = 2 untuk semua n</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih pemeriksaan klaim universal yang jelas salah melalui nilai konkret dan struktur induksi. Klaim digunakan sebagai latihan audit, bukan sebagai teorema yang harus dibuktikan.</p>
+  <summary><h3>E. Audit perbaikan naskah bukti cacat beserta koreksi formalnya</h3></summary>
+  <p><strong>Catatan:</strong> Melatih keterampilan menyunting draf bukti nyata yang mengandung beberapa cacat kecil sekaligus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan pemeriksaan kasus dan analisis langkah induksi untuk menemukan cacat dalam bukti klaim palsu.</p>
-  <h4>Poin bahasan</h4><ul><li>Klaim “untuk semua $n$” gugur oleh satu contoh penyangkal.</li><li>Basis yang benar tidak menjamin transisi yang benar.</li><li>Operasi pada kedua ruas harus mempertahankan kesetaraan secara sah.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $P(n)$ menyatakan $2^n=2$ untuk $n\geq1$. Pernyataan universal tersebut berarti setiap bilangan bulat dalam domain memenuhi persamaan. Untuk membantahnya, cukup tunjukkan satu indeks dengan ruas kiri dan kanan berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji nilai awal, hitung satu nilai berikutnya, lalu periksa langkah induksi dengan menuliskan asumsi dan kesimpulan secara terpisah. Jangan menerima manipulasi aljabar tanpa memastikan operasi yang dilakukan pada kedua ruas mempertahankan kesetaraan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=2$, diperoleh $2^2=4$, sedangkan ruas kanan tetap $2$. Karena $4\neq2$, klaim itu salah. Bahkan $n=1$ memberi basis benar, tetapi tidak menyelamatkan klaim universal.</li><li><strong>Latihan 1:</strong> Periksa nilai kedua ruas pada $n=3$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa verifikasi satu basis tidak membuktikan seluruh nilai $n$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Latihan ini membahas audit logika dan aritmetika dasar, bukan teknik menyelesaikan persamaan eksponensial.</p>
-  <h4>Keterkaitan</h4><p>Hammack (2018), *Book of Proof*, edisi ketiga, Bab 10, menyediakan konteks induksi matematis untuk memeriksa basis dan langkah. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, membahas struktur induksi kuat.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bentuk aljabar yang tampak konsisten sebagai bukti. Pada klaim universal, satu perhitungan yang bertentangan sudah cukup untuk menolaknya.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi dan memperbaiki minimal tiga cacat berbeda (rentang HIK, basis kurang, dan lompatan pembenaran) dalam satu paragraf bukti induksi kuat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Protokol audit empat lapis: domain &amp; P(n), jumlah basis, legalitas setiap pemanggilan HIK, dan kalimat penutup.</li>
+    <li>Penggunaan tanda koreksi marginal untuk memisahkan klaim sah dari celah.</li>
+    <li>Penulisan ulang versi bersih yang lulus seluruh uji deduktif.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit bukti adalah pemeriksaan langkah demi langkah setiap inferensi logis untuk memastikan tidak ada premis tak tertulis atau pelanggaran batas domain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai setiap kemunculan kata 'oleh hipotesis induksi'. 2. Cek apakah indeks argumennya benar-benar di [n0, k]. 3. Uji langkah induksi pada nilai k terkecil yang diizinkan. 4. Tulis ulang bagian yang bocor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Draf cacat mengklaim '∀n ≥ 1, n = 2^a·b dengan b ganjil'. Draf lupa memeriksa b ≥ 1 dan tidak memisahkan kasus m genap vs ganjil saat memanggil HIK pada m/2. Perbaikan: pastikan untuk m genap ≥ 2, 1 ≤ m/2 ≤ m−1 sehingga HIK sah dipakai; untuk m ganjil pilih a=0, b=m. Latihan: Temukan cacat pada bukti 'semua n ≥ 12 dapat ditulis 4x + 5y': basis n=12,13,14, lalu m = (m−4)+4. Kunci: Basis kurang satu nilai! Untuk m = 15, m−4 = 11 &lt; 12; tambahkan basis n = 15 = 3·5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada bukti induksi kuat dan rekursi; penyuntingan gaya kalimat umum merujuk Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan langsung dipakai sebagai standar koreksi mandiri di Bab 14–15. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperbaiki satu kesalahan permukaan (misal salah hitung) tanpa memeriksa ulang apakah basis sudah mencukupi untuk langkah yang diubah.</p>
   </details>
-  <details>
-  <summary><h3>F. Daftar periksa pra-publikasi untuk setiap bukti induksi kuat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyatukan pemeriksaan praktis sebelum bukti induksi kuat diterbitkan. Daftar periksa mencakup domain, basis, hipotesis, transisi, dan ketepatan contoh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyediakan prosedur audit ringkas untuk menilai apakah setiap bagian bukti lengkap dan dapat diverifikasi.</p>
-  <h4>Poin bahasan</h4><ul><li>Tetapkan domain dan kasus awal secara eksplisit.</li><li>Pastikan asumsi mencakup semua indeks yang dipakai dalam transisi.</li><li>Periksa hitungan, notasi, dan batas klaim sebelum publikasi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bukti induksi kuat untuk $P(n)$ pada $n\geq n_0$ memerlukan basis yang cukup, lalu untuk setiap $k\geq n_0$ menggunakan semua pernyataan $P(j)$ dengan $n_0\leq j\leq k$ untuk membuktikan $P(k+1)$. Setiap rujukan di dalam langkah harus termasuk rentang tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit berurutan: nyatakan domain; buktikan basis; tulis hipotesis dengan rentang indeks; identifikasi setiap indeks yang dipakai; tunjukkan transisi; simpulkan kuantor yang tepat. Hitung ulang contoh numerik dan pastikan tidak ada nilai di luar domain.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n\geq1$, klaim $1+2+\cdots+n=n(n+1)/2$ memiliki basis $n=1$: kedua ruas bernilai $1$. Pada transisi, jumlah hingga $k+1$ ialah $k(k+1)/2+(k+1)=(k+1)(k+2)/2$, sesuai rumus untuk $k+1$.</li><li><strong>Latihan 1:</strong> Audit apakah basis $n=1$ memadai jika transisi baru berlaku untuk $k\geq2$.</li><li><strong>Latihan 2:</strong> Periksa setiap indeks yang dipakai dalam langkah induksi suatu bukti pilihan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Daftar ini untuk induksi kuat dan contoh elementer; induksi dasar diperdalam dalam Buku 18, sedangkan struktur formula proposisi termasuk Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 2 tentang *Well Ordering Principle*, §5.2–5.3, serta Bab 6 §6.1 dan §6.3, menyediakan rujukan untuk prinsip keterurutan, induksi kuat, dan definisi rekursif. Levin (2021), edisi ketiga, bagian *Induction* dan *Solving Recurrence Relations*, juga relevan.</p>
-  <h4>Kesalahan umum</h4><p>Menerbitkan bukti setelah hanya memeriksa ide utama. Ketidakjelasan domain, basis yang kurang, atau indeks yang tidak sah tetap merupakan cacat walaupun kesimpulan yang dimaksud benar.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan induksi kuat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penggunaan induksi kuat ketika suatu langkah bergantung pada beberapa kasus sebelumnya atau pada struktur yang lebih kecil. Pembahasan dibatasi pada latihan pembuktian dan pemilihan ukuran induksi, bukan induksi dasar secara menyeluruh, struktur formula proposisi, ataupun pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 14: Workshop Pembuktian Induksi Kuat Terpadu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merupakan bengkel kerja pemecahan masalah nyata menggunakan induksi kuat di lintas topik: teori bilangan, barisan, geometri diskrit, dan kombinatorika.</p>
+
   <details>
-  <summary><h3>A. Latihan bilangan dan keterbagian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan induksi kuat untuk menelaah pemisahan faktor dua dan faktor ganjil. Fokusnya adalah keberadaan dan keunikan bentuk tersebut, bukan teori faktorisasi prima.</p>
+  <summary><h3>A. Latihan faktorisasi dan representasi bilangan dalam jumlah pangkat dua</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan dekomposisi bilangan dengan manipulasi eksponen pangkat dua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bahwa setiap bilangan bulat positif dapat ditulis secara unik sebagai $n=2^a b$, dengan $a\geq 0$ dan $b$ ganjil.</p>
-  <h4>Poin bahasan</h4><ul><li>Membagi berulang kali dengan dua selama hasilnya genap.</li><li>Menggunakan bilangan yang lebih kecil sebagai kasus sebelumnya.</li><li>Membedakan keberadaan dari keunikan representasi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan ganjil adalah bilangan bulat yang tidak habis dibagi dua. Untuk $n\geq 1$, $a$ menyatakan banyaknya pembagian berturut-turut dengan dua sebelum diperoleh bilangan ganjil $b$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Basis $n=1$ berlaku dengan $a=0$ dan $b=1$. Jika $n$ ganjil, ambil $a=0,b=n$. Jika $n$ genap, tulis $n=2m$ dengan $m<n$, lalu terapkan hipotesis induksi kuat pada $m$. Keunikan mengikuti dari faktor dua terbesar yang membagi $n$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $360=2\cdot180=2^2\cdot90=2^3\cdot45$, sehingga $a=3$ dan $b=45$.</li><li><strong>Latihan 1:</strong> Tentukan $a$ dan $b$ untuk $n=840$.</li><li><strong>Latihan 2:</strong> Buktikan bahwa jika $n=2^a b=2^c d$ dan $b,d$ ganjil, maka $a=c$ dan $b=d$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas algoritma faktorisasi atau faktorisasi prima.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 2 tentang prinsip urutan baik serta §5.2–5.3, memberi landasan induksi kuat. Hammack (2018), Bab 10, membahas induksi matematis.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyatakan keunikan hanya berdasarkan proses pembagian; jelaskan mengapa pangkat terbesar dua yang membagi $n$ menentukan $a$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan klaim dekomposisi bilangan bulat seperti representasi Zeckendorf (jumlah Fibonacci tak berurutan) dan faktorisasi 2^a·b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Strategi tamak (greedy): kurangkan bilangan Fibonacci terbesar F_t ≤ n.</li>
+    <li>Verifikasi bahwa sisa n − F_t selalu memenuhi n − F_t &lt; F_{t-1} sehingga tak ada dua Fibonacci berurutan.</li>
+    <li>Penerapan HIK pada sisa r = n − F_t ∈ [1, n−1].</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Zeckendorf menyatakan setiap bilangan bulat positif n dapat ditulis secara tunggal sebagai jumlah satu atau lebih bilangan Fibonacci berbeda yang tidak berurutan (F_i dengan indeks berjarak ≥ 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n = 1 = F_2. 2. HIK: berlaku untuk semua 1 ≤ j ≤ k. 3. Ambil m = k+1; pilih F_t terbesar ≤ m. 4. Jika m = F_t selesai; bila r = m − F_t &gt; 0, tunjukkan r &lt; F_{t-1} (sebab F_t + F_{t-1} = F_{t+1} &gt; m), lalu pakai HIK pada r.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk m = 20, F_t = 13 (F_7); sisa 20−13 = 7 &lt; 8 (F_6); dari 7 ambil 5 (F_5); sisa 2 = F_3. Maka 20 = 13 + 5 + 2 = F_7 + F_5 + F_3. Latihan: Tentukan representasi Zeckendorf dari n = 50. Kunci: 50 = 34 + 13 + 3 = F_9 + F_7 + F_4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membuktikan bagian eksistensi; ketunggalan representasi Zeckendorf diberikan sebagai tantangan pengayaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis representasi biner (2.E) dan barisan Fibonacci (Bab 5). Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan F_1 = 1 dan F_2 = 1 secara ganda dalam penulisan representasi sehingga melanggar aturan indeks tidak berurutan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan barisan rekursif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan batas atas bagi barisan yang setiap sukunya bergantung pada tiga suku sebelumnya. Induksi kuat diperlukan karena hipotesis mencakup beberapa indeks terdahulu.</p>
+  <summary><h3>B. Latihan ketaksamaan barisan Fibonacci dan Lucas</h3></summary>
+  <p><strong>Catatan:</strong> Melatih manipulasi aljabar dua suku pendahulu untuk membuktikan batas ketat barisan orde dua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa barisan rekursif tertentu tidak tumbuh lebih cepat daripada batas eksponensial yang dipilih.</p>
-  <h4>Poin bahasan</h4><ul><li>Menetapkan kasus awal yang cukup.</li><li>Menerapkan hipotesis pada tiga indeks sebelumnya.</li><li>Membandingkan jumlah batas dengan batas yang dituju.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $a_0=1$, $a_1=1$, $a_2=2$, dan $a_n=a_{n-1}+a_{n-2}+a_{n-3}$ untuk $n\geq3$. Suku-suku barisan ini tidak negatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buktikan $a_n\leq2^n$. Ketiga kasus awal memenuhi klaim. Untuk $n\geq3$, andaikan klaim benar bagi semua indeks dari $0$ sampai $n-1$. Maka $a_n\leq2^{n-1}+2^{n-2}+2^{n-3}=\frac{7}{8}2^n\leq2^n$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $a_3=2+1+1=4$, $a_4=4+2+1=7$, dan $a_5=7+4+2=13$, sehingga $a_5\leq2^5=32$.</li><li><strong>Latihan 1:</strong> Hitung $a_6$ dan verifikasi batas $a_6\leq2^6$.</li><li><strong>Latihan 2:</strong> Buktikan bahwa $a_n\leq2^n$ tetap berlaku jika $a_2$ diganti dengan $1$, sementara dua nilai awal lainnya tetap.</li></ul>
-  <h4>Batas Cakupan</h4><p>Yang dibuktikan hanya batas atas, bukan rumus tertutup atau laju pertumbuhan asimtotik.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.3, membahas fungsi rekursif pada bilangan bulat taknegatif. Levin (2021), edisi ketiga, bagian *Solving Recurrence Relations*, terkait dengan analisis barisan rekursif.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memakai hipotesis hanya untuk $a_{n-1}$; langkah rekursif juga memerlukan batas bagi $a_{n-2}$ dan $a_{n-3}$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan ketaksamaan gabungan seperti F_n ≤ (7/4)^{n-1} dan L_n &lt; 2^n serta menguji ketepatan batas konstanta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan basis ganda (n=1, n=2) atau basis mulai n=0.</li>
+    <li>Verifikasi ketaksamaan kuadrat r² ≥ r + 1 pada basis pertumbuhan r.</li>
+    <li>Penyelesaian latihan ketaksamaan silang antara F_n dan L_n.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konstanta basis r &gt; 1 mencukupi langkah induksi Fibonacci apabila r² ≥ r + 1, yaitu r ≥ φ = (1+√5)/2 ≈ 1,618.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek syarat r² ≥ r + 1 terlebih dahulu (misal untuk r = 7/4: 49/16 = 3,0625 ≥ 11/4 = 44/16). 2. Uji dua basis awal (n=1: F_1=1 ≤ 1; n=2: F_2=1 ≤ 7/4). 3. F_{k+1} = F_k + F_{k-1} ≤ r^{k-1} + r^{k-2} = r^{k-2}(r+1) ≤ r^{k-2}·r² = r^k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan L_n ≤ (7/4)^n (L_0=2, L_1=1): pada n=0, 2 ≤ 1 gagal! Maka geser ke r = 2: L_0=2 ≤ 2^0=1 tetap gagal; uji L_n &lt; 2^n mulai n=1 (L_1=1 &lt; 2, L_2=3 &lt; 4). Latihan: Buktikan dengan induksi kuat bahwa F_{n+1} ≤ (5/3)^n untuk semua n ≥ 0. Kunci: (5/3)² = 25/9 = 2,777 ≥ 8/3 = 24/9; basis n=0: F_1=1 ≤ 1; n=1: F_2=1 ≤ 5/3; langkah induktif identik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penentuan konstanta terbaik memakai teori spektral matriks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam ketaksamaan Bab 5 dengan pemilihan konstanta fleksibel. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membuktikan F_n ≤ (3/2)^{n-1} padahal (3/2)² = 2,25 &lt; 1 + 1,5 = 2,5 sehingga langkah induksi gagal.</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan geometri diskret: triangulasi poligon konveks bersisi n</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan pemecahan poligon menjadi dua poligon yang lebih kecil untuk membuktikan jumlah segitiga dalam triangulasi. Argumen berlaku bagi poligon konveks dengan triangulasi melalui diagonal yang tidak berpotongan di bagian dalam.</p>
+  <summary><h3>C. Latihan pemecahan poligon cembung menjadi segitiga (triangulasi)</h3></summary>
+  <p><strong>Catatan:</strong> Memperagakan aplikasi klasik induksi kuat pada geometri kombinatorik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa setiap triangulasi poligon konveks bersisi $n\geq3$ terdiri atas $n-2$ segitiga.</p>
-  <h4>Poin bahasan</h4><ul><li>Memilih sebuah diagonal yang membagi poligon.</li><li>Menghitung sisi pada kedua poligon hasil pembagian.</li><li>Menggabungkan hitungan segitiga dengan hipotesis induksi kuat.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Triangulasi adalah pembagian poligon menjadi segitiga oleh diagonal-diagonal interior yang tidak saling berpotongan. Misalkan $T(n)$ menyatakan banyaknya segitiga dalam triangulasi poligon konveks bersisi $n$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $n=3$, berlaku $T(3)=1=3-2$. Jika suatu diagonal membagi poligon menjadi poligon bersisi $r$ dan $s$, maka $r,s\geq3$, $r,s<n$, dan $r+s=n+2$. Dengan induksi kuat, $T(n)=(r-2)+(s-2)=n-2$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Heptagon dapat dibagi oleh sebuah diagonal menjadi segiempat dan pentagon. Jumlah segitiganya $(4-2)+(5-2)=2+3=5=7-2$.</li><li><strong>Latihan 1:</strong> Gunakan pemisahan menjadi segitiga dan segienam untuk menghitung jumlah segitiga pada oktagon.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa kedua poligon hasil pemisahan memiliki jumlah sisi kurang dari $n$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membuktikan keberadaan triangulasi atau membahas poligon tak konveks.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat bekerja karena ukuran submasalah, yaitu jumlah sisi, berkurang. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, membahas penggunaan hipotesis untuk seluruh kasus yang lebih kecil.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap kedua poligon hasil pembagian memiliki jumlah sisi yang jumlahnya $n$; diagonal menjadi sisi pada keduanya, sehingga $r+s=n+2$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa setiap poligon cembung ber-sisi n (n ≥ 3) dapat dipecah menjadi tepat n − 2 segitiga dengan n − 3 diagonal tak berpotongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis n = 3 (segitiga tunggal: 1 segitiga, 0 diagonal).</li>
+    <li>Pemilihan satu diagonal yang membelah n-gon menjadi dua sub-poligon k_1-gon dan k_2-gon.</li>
+    <li>Hubungan jumlah sisi k_1 + k_2 = n + 2 (karena diagonal dihitung di kedua sisi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Triangulasi poligon cembung n-sisi adalah himpunan diagonal internal yang saling tak berpotongan di interior dan membagi poligon seluruhnya menjadi segitiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=3: 3−2 = 1 segitiga, 3−3 = 0 diagonal. 2. HIK: berlaku untuk semua 3 ≤ j ≤ k. 3. Untuk (k+1)-gon: gambar satu diagonal yang membelahnya menjadi poligon berukuran a dan b dengan 3 ≤ a, b ≤ k dan a+b = k+3. 4. Total segitiga = (a−2)+(b−2) = a+b−4 = (k+1)−2; total diagonal = 1+(a−3)+(b−3) = a+b−5 = (k+1)−3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada heksagon (n=6), satu diagonal dari titik 1 ke titik 4 membelahnya menjadi dua segiempat (a=4, b=4; 4+4=8=6+2). Tiap segiempat memberi 2 segitiga dan 1 diagonal; total = 4 segitiga dan 3 diagonal. Latihan: Gunakan hasil triangulasi untuk membuktikan jumlah sudut dalam poligon cembung n-sisi adalah (n−2)·180°. Kunci: Karena tiap segitiga berjumlah sudut 180° dan tak saling tumpang tindih, totalnya (n−2)·180°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya dibuktikan untuk poligon cembung (setiap diagonal seluruhnya di interior); pembuktian poligon sederhana tak cembung (Two Ears Theorem) di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung pola pemecahan dua bagian dari cokelat (6.C) ke geometri. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis jumlah sisi sub-poligon sebagai a + b = n (lupa menambahkan 2 karena sisi diagonal dipakai bersama).</p>
   </details>
+
   <details>
-  <summary><h3>D. Pembahasan sistematis strategi pemilihan ukuran induksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan ukuran induksi yang mungkin dipakai untuk membuktikan pernyataan rekursif. Ukuran yang baik harus selalu berkurang pada setiap pemanggilan atau submasalah yang digunakan dalam langkah pembuktian.</p>
+  <summary><h3>D. Latihan kombinasi permainan dan batas operasi pemotongan kertas</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan analisis posisi menang-kalah dengan penghitungan invarian jumlah langkah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih parameter induksi yang membuat semua kasus yang dirujuk dalam langkah induksi lebih kecil daripada kasus yang sedang dibuktikan.</p>
-  <h4>Poin bahasan</h4><ul><li>Menentukan besaran yang berubah pada langkah rekursif.</li><li>Memeriksa setiap argumen yang muncul dalam definisi.</li><li>Memastikan ukuran merupakan bilangan bulat taknegatif dan berkurang ketat.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ukuran induksi adalah parameter bilangan bulat yang mengurutkan kasus. Untuk fungsi rekursif pada bilangan bulat positif, pilihan alami sering kali adalah masukan $n$, asalkan semua masukan rekursif lebih kecil dari $n$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daftarkan seluruh ketergantungan rekursif, usulkan ukuran, lalu verifikasi bahwa ukuran setiap ketergantungan kurang dari ukuran kasus saat ini. Jika klaim melibatkan beberapa masukan, ukuran dapat berupa jumlah masukan atau parameter lain yang terbukti berkurang.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisikan $f(1)=0$ dan $f(n)=f(\lfloor n/2\rfloor)+1$ untuk $n\geq2$. Dengan ukuran $n$, diperoleh $f(8)=f(4)+1=f(2)+2=f(1)+3=3$, sebab setiap argumen rekursif lebih kecil.</li><li><strong>Latihan 1:</strong> Untuk $n=10$, tuliskan rantai argumen rekursif sampai mencapai $1$.</li><li><strong>Latihan 2:</strong> Tentukan apakah ukuran $n$ memadai jika definisi melibatkan $f(n-1)$ dan $f(n-2)$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh hanya memperkenalkan pemilihan ukuran untuk pembuktian; analisis efisiensi program berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6 §6.1 dan §6.3, membahas definisi rekursif serta fungsi rekursif. Levin (2021), edisi ketiga, bagian *Induction*, terkait dengan penataan kasus pembuktian.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memilih ukuran berdasarkan kemudahan notasi saja; ukuran harus benar-benar berkurang pada setiap kasus yang dipakai.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat bahwa jumlah seluruh hasil kali x_i · y_i pada setiap pemisahan tumpukan n batu menjadi n tumpukan satuan selalu sama dengan n(n−1)/2.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan tumpukan k menjadi dua tumpukan a dan b (a+b=k) mencatat skor a·b.</li>
+    <li>Penggunaan identitas aljabar (a+b)(a+b−1)/2 = a·b + a(a−1)/2 + b(b−1)/2.</li>
+    <li>Perbandingan langsung dengan jumlah rusuk graf lengkap K_n.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah jumlah produk pemisahan (splitting-product invariant): pada setiap langkah satu tumpukan berukuran x+y dipecah menjadi x dan y sambil menjumlahkan skor x·y.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis n=1: 0 langkah, skor = 0 = 1(0)/2. 2. HIK: untuk 1 ≤ j ≤ k, skor total selalu j(j−1)/2. 3. Untuk n = k+1: pecah menjadi a, b ∈ [1, k] dengan a+b=k+1. Total skor = ab + a(a−1)/2 + b(b−1)/2 = [2ab + a² − a + b² − b]/2 = [(a+b)² − (a+b)]/2 = (k+1)k/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memecah tumpukan 5 menjadi (2,3) skor 6; lalu 2→(1,1) skor 1; 3→(1,2) skor 2; 2→(1,1) skor 1. Total = 6+1+2+1 = 10 = 5·4/2. Latihan: Jika tumpukan awal berukuran 8 batu, berapa total skor hasil kali terlepas dari urutan pemecahannya? Kunci: 8·7/2 = 28.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan hanya mengizinkan satu pemecahan menjadi dua tumpukan tak kosong per langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung invarian pematahan cokelat (6.C) ke bentuk kuadratik. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menyangka bahwa memecah tumpukan selalu di tengah-tengah akan memaksimalkan total skor.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan mandiri: menulis ulang bukti cacat menjadi sah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih pemeriksaan basis, cakupan hipotesis, dan langkah induksi pada klaim tentang representasi bilangan. Perbaikan harus menutup celah logis, bukan sekadar menambahkan pernyataan bahwa langkahnya serupa.</p>
+  <summary><h3>E. Rubrik pemeriksaan mandiri kelengkapan basis, rentang hipotesis, dan penutup</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan alat evaluasi diri terstruktur bagi mahasiswa setelah mengerjakan workshop induksi kuat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun bukti induksi kuat yang membuktikan bahwa setiap bilangan bulat $n\geq12$ dapat ditulis sebagai $4x+5y$ untuk bilangan bulat taknegatif $x,y$.</p>
-  <h4>Poin bahasan</h4><ul><li>Menyediakan beberapa kasus awal berurutan.</li><li>Mengurangi indeks sebesar empat pada langkah induksi.</li><li>Menunjukkan bahwa koefisien hasil representasi tetap taknegatif.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pernyataan $P(n)$ berarti terdapat $x,y\geq0$ sehingga $n=4x+5y$. Bukti cacat yang perlu diperbaiki adalah: “Andaikan $P(n)$ benar; maka $P(n+1)$ benar dengan menambahkan satu,” tanpa menjelaskan bilangan apa yang ditambahkan atau apakah hasilnya kelipatan empat atau lima.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa kasus $12,13,14,15$, lalu andaikan $P(k)$ benar untuk semua $12\leq k\leq n$. Untuk $n\geq15$, bilangan $n+1-4=n-3$ memenuhi $12\leq n-3\leq n$, sehingga hipotesis memberi representasi bagi $n-3$. Tambahkan satu kelompok $4$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $23=15+8=3\cdot5+2\cdot4$, sehingga $x=2$ dan $y=3$.</li><li><strong>Latihan 1:</strong> Tulis representasi $26$ dalam bentuk $4x+5y$ dengan $x,y\geq0$.</li><li><strong>Latihan 2:</strong> Identifikasi celah pada bukti cacat dan tulis ulang bukti lengkap, termasuk keempat kasus awal.</li></ul>
-  <h4>Batas Cakupan</h4><p>Latihan ini tidak membahas representasi dengan himpunan penyebut lain atau bilangan bulat negatif.</p>
-  <h4>Keterkaitan</h4><p>Hammack (2018), edisi ketiga, Bab 10, membahas induksi matematis. Lehman, Leighton, dan Meyer (2015), §5.2–5.3, menjelaskan penggunaan induksi kuat; Levin (2021), edisi ketiga, bagian *Induction*, memberi konteks pembuktian induktif.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memulai langkah induksi sebelum seluruh kasus awal yang diperlukan tersedia. Pastikan pula indeks yang dirujuk, $n-3$, berada dalam rentang hipotesis.</p>
+  <h4>Tujuan</h4>
+  <p>Menilai satu bukti induksi kuat buatan sendiri menggunakan lima kriteria biner (Lolos/Perlu Revisi) beserta skor diagnostik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria 1: Predikat P(n) dan batas bawah n0 dideklarasikan jelas.</li>
+    <li>Kriteria 2: Jumlah dan isi kasus basis mencukupi langkah mundur terjauh.</li>
+    <li>Kriteria 3–5: Rentang HIK n0 ≤ j ≤ k, justifikasi tiap pemanggilan HIK, dan simpulan universal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rubrik penilaian mandiri merupakan matriks indikator terukur untuk memverifikasi validitas argumen matematis tanpa bergantung pada perasaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Beri skor 1 untuk tiap kriteria yang terpenuhi penuh dan 0 bila ada celah. 2. Bukti dianggap sah hanya jika memperoleh skor 5/5 (tidak ada kompensasi antar-kriteria).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah bukti triangulasi yang memperoleh 4/5 karena lupa mengecek syarat 3 ≤ a, b ≤ k wajib diperbaiki sebelum dinyatakan selesai. Latihan: Tinjau ulang bukti Teorema Zeckendorf Anda di Subbab 14.A dan verifikasi apakah syarat r ≥ 1 sudah dipisahkan dari r = 0. Kunci: Jika r = 0 (yaitu m tepat bilangan Fibonacci), HIK tak boleh dipanggil pada r karena 0 &lt; n0 = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rubrik menilai ketepatan logis dan kelengkapan struktur; tidak menggantikan verifikasi keaslian ide atau keanggunan penulisan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Workshop Bab 14 dan sejajar dengan evaluasi workshop Bab 15. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap skor 4/5 sudah cukup 'hampir benar', padahal satu celah logika di basis atau rentang HIK membatalkan seluruh bukti.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan definisi rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penerapan dan pemeriksaan definisi rekursif pada bilangan, string, pohon, dan spesifikasi sederhana. Pembahasan berfokus pada latihan terarah, bukan pengembangan teori induksi dasar atau pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 15: Workshop Definisi Rekursif dan Induksi Struktural</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengasah keterampilan merancang definisi rekursif dari nol serta membuktikan properti pentingnya pada bilangan Peano, string palindrom, dan pohon biner.</p>
+
   <details>
-  <summary><h3>A. Latihan fungsi aritmetika rekursif (GCD Euclid versi pengurangan dan modulo)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan dua definisi rekursif untuk mencari faktor persekutuan terbesar. Perhatian diberikan pada keadaan dasar dan perubahan argumen pada setiap langkah.</p>
+  <summary><h3>A. Penyusunan definisi rekursif untuk fungsi penjumlahan dan perkalian Peano</h3></summary>
+  <p><strong>Catatan:</strong> Membangun ulang aritmetika dasar dari fungsi suksesor S(n) = n + 1 secara formal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menelusuri algoritme Euclid versi pengurangan dan modulo serta menjelaskan mengapa keduanya mempertahankan faktor persekutuan terbesar.</p>
-  <h4>Poin bahasan</h4><ul><li>Keadaan dasar ketika kedua bilangan sama.</li><li>Pengurangan bilangan yang lebih kecil dari bilangan yang lebih besar.</li><li>Pembagian dengan sisa pada definisi modulo.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat positif, tetapkan $G(a,a)=a$. Jika $a&gt;b$, definisikan $G(a,b)=G(a-b,b)$; jika $b&gt;a$, definisikan $G(a,b)=G(a,b-a)$. Versi modulo menetapkan $M(a,0)=a$ dan, untuk $b&gt;0$, $M(a,b)=M(b,a\bmod b)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Versi pengurangan mengurangi argumen yang lebih besar sampai keduanya sama. Versi modulo mengganti pasangan dengan pembagi dan sisa. Kesamaan himpunan faktor persekutuan sebelum dan sesudah tiap langkah memastikan nilai akhirnya tetap merupakan GCD.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $G(48,18)=G(30,18)=G(12,18)=G(12,6)=G(6,6)=6$. Dengan modulo, $M(48,18)=M(18,12)=M(12,6)=M(6,0)=6$.</li><li><strong>Latihan 1:</strong> Hitung $G(35,15)$ dengan pengurangan berulang dan catat semua pasangan.</li><li><strong>Latihan 2:</strong> Hitung $M(91,28)$ dengan menunjukkan hasil bagi dan sisa pada setiap langkah.</li></ul>
-  <h4>Batas Cakupan</h4><p>Latihan ini membahas bilangan bulat positif dan bukan analisis kompleksitas menyeluruh atau implementasi perangkat lunak.</p>
-  <h4>Keterkaitan</h4><p>Definisi rekursif dan fungsi rekursif pada bilangan taknegatif dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3. Prinsip induksi terkait dirangkum dalam Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menukar urutan argumen tanpa menyatakan alasannya, berhenti sebelum sisa menjadi nol, atau menganggap hasil bagi sebagai sisa.</p>
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan penjumlahan dan perkalian pada ℕ secara rekursif lalu membuktikan sifat asosiatif/komutatif sederhana dengan induksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penjumlahan Peano: a + 0 = a dan a + S(b) = S(a + b).</li>
+    <li>Perkalian Peano: a · 0 = 0 dan a · S(b) = (a · b) + a.</li>
+    <li>Pembuktian 0 + b = b dengan induksi atas b.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi suksesor S : ℕ → ℕ memetakan n ↦ n+1; dalam aksioma Peano, seluruh operasi aritmetika dibangun berjenjang dari S dan konstanta 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan a sembarang. 2. Definisikan basis b = 0. 3. Definisikan langkah b = S(k) memakai hasil di k. 4. Untuk membuktikan 0+b=b: basis 0+0=0; langkah 0+S(k) = S(0+k) = S(k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Evaluasi 2 + 2 = 2 + S(1) = S(2 + 1) = S(2 + S(0)) = S(S(2 + 0)) = S(S(2)) = 4. Latihan: Evaluasi 3 · 2 memakai definisi perkalian Peano langkah demi langkah. Kunci: 3·S(1) = (3·1)+3 = ((3·0)+3)+3 = (0+3)+3 = 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas konstruksi bilangan bulat negatif ℤ atau bilangan rasional ℚ dari ℕ.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti formalisme fungsi bertingkat Bab 7 dan Bab 10 ke akar aksioma aritmetika. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sifat komutatif a + b = b + a saat baru membuktikan identitas dasar 0 + b = b.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan himpunan string (palindrom biner dan kelipatan 3 di biner)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan aturan rekursif untuk mengenali dua jenis string biner. Latihan membedakan konstruksi string palindrom dari penghitungan nilai posisi digit.</p>
+  <summary><h3>B. Konstruksi himpunan string palindrom dan bukti sifat simetrinya</h3></summary>
+  <p><strong>Catatan:</strong> Merancang himpunan string yang sama bila dibaca dari kiri maupun kanan menggunakan tiga jenis basis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menyusun dan menguji aturan rekursif untuk string, serta menelusuri perubahan nilai biner ketika digit ditambahkan.</p>
-  <h4>Poin bahasan</h4><ul><li>Aturan dasar dan aturan pembentukan palindrom.</li><li>Konvensi representasi biner tanpa nol di depan.</li><li>Perubahan nilai saat digit ditambahkan di sebelah kanan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Palindrom biner dapat dibentuk dari $\epsilon$, $0$, dan $1$ dengan aturan: jika $w$ palindrom, maka $0w0$ dan $1w1$ palindrom. Untuk string digit $w$ dengan nilai $v(w)$, berlaku $v(\epsilon)=0$ dan $v(wb)=2v(w)+b$, dengan $b\in\{0,1\}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji palindrom, periksa apakah string dapat dikupas dari pasangan digit luar yang sama hingga mencapai string dasar. Untuk kelipatan tiga, hitung nilai secara bertahap memakai aturan $2v+b$, lalu periksa apakah sisanya saat dibagi tiga adalah nol.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> String $10101$ adalah palindrom karena digit luarnya sama dan bagian tengah $010$ juga palindrom. Nilainya dihitung sebagai $1,2,5,10,21$ melalui pembaruan berurutan; jadi $10101_2=21$, yang habis dibagi $3$.</li><li><strong>Latihan 1:</strong> Tentukan apakah $11011$ palindrom dengan menunjukkan pengupasan pasangan digit.</li><li><strong>Latihan 2:</strong> Uji apakah $10010_2$ merupakan kelipatan $3$ dengan aturan nilai rekursif.</li></ul>
-  <h4>Batas Cakupan</h4><p>String dibatasi pada alfabet biner. Pembahasan tidak mencakup struktur formula proposisi, yang termasuk lingkup Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1, membahas definisi rekursif dan induksi struktural. Levin (2021), edisi ketiga, bagian *Induction*, memberi konteks untuk pembuktian sifat objek yang dibangun bertahap.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap string yang berakhir dengan digit tertentu sebagai kelipatan tiga. Perhatikan pula bahwa aturan palindrom harus mempertahankan digit luar yang sama.</p>
+  <h4>Tujuan</h4>
+  <p>Menyusun definisi rekursif lengkap bagi himpunan palindrom PAL atas alfabet Σ dan membuktikan setiap anggota PAL memenuhi w = rev(w).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis: string kosong λ dan seluruh string satu karakter a ∈ Σ.</li>
+    <li>Aturan rekursif: jika w ∈ PAL dan a ∈ Σ, maka awa ∈ PAL.</li>
+    <li>Klausul ekstremal untuk membuang string asimetris.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Palindrom atas alfabet Σ adalah string yang identik dengan kebalikannya. Fungsi rev didefinisikan oleh rev(λ)=λ dan rev(wa) = a·rev(w).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis: λ ∈ PAL (rev(λ)=λ) dan ∀a∈Σ, a ∈ PAL (rev(a)=a). 2. Langkah: asumsikan rev(w) = w. Maka rev(awa) = a·rev(aw) = a·rev(w)·a = awa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Σ = {0, 1}, string '10101' terbentuk dari 1 → 010 → 10101. Latihan: Mengapa himpunan basis tidak cukup hanya berisi λ saja bila kita ingin membangun '101'? Kunci: Karena aturan w ↦ awa selalu menambah 2 karakter sehingga hanya bisa menghasilkan palindrom berpanjang genap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arah kebalikan (semua string w dengan w = rev(w) berada di PAL) dibuktikan memakai induksi kuat atas panjang |w|.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan prasyarat untuk sifat fungsi rev pada Subbab 15.D. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aturan w ↦ awb untuk dua karakter a, b ∈ Σ tanpa mewajibkan a = b.</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan pohon dan ekspresi (menghitung jumlah daun dan operator)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih penghitungan pada pohon biner dan ekspresi aritmetika yang dibentuk secara rekursif. Setiap aturan menghitung objek berdasarkan komponen langsungnya.</p>
+  <summary><h3>C. Definisi rekursif kedalaman dan jumlah simpul pohon biner</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tinggi pohon h(T) dengan batas maksimum jumlah simpul n(T).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat mendefinisikan jumlah daun pohon dan jumlah operator ekspresi, lalu menghitungnya secara sistematis dari struktur objek.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus dasar untuk daun dan operand.</li><li>Penggabungan nilai dua anak pada simpul internal.</li><li>Perbedaan jumlah simpul, daun, dan operator.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pohon biner penuh, definisikan $L(T)=1$ jika $T$ hanya terdiri atas satu daun, dan $L(T)=L(T_1)+L(T_2)$ jika akarnya memiliki anak $T_1,T_2$. Untuk ekspresi biner, definisikan $O(x)=0$ bagi operand $x$, dan $O((E_1\circ E_2))=1+O(E_1)+O(E_2)$ bagi operator biner $\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari subobjek terkecil. Pada setiap simpul internal, jumlahkan hasil untuk kedua anak; pada ekspresi, tambahkan satu untuk operator yang menggabungkan kedua subekspresi. Perhitungan berakhir ketika seluruh cabang mencapai kasus dasar.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $((2+5)\times(8-3))$, masing-masing operand memiliki nilai operator nol. Maka $O(2+5)=1$, $O(8-3)=1$, dan jumlah keseluruhan $O=1+1+1=3$.</li><li><strong>Latihan 1:</strong> Hitung jumlah daun pohon yang akarnya memiliki satu daun kiri dan anak kanan bercabang menjadi dua daun.</li><li><strong>Latihan 2:</strong> Hitung jumlah operator pada $((a-b)+(c\times d))$ menggunakan definisi rekursif.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pohon yang dibahas ialah pohon biner berhingga, dan ekspresi hanya memakai operator biner. Tidak dibahas evaluasi ekspresi atau optimasi pohon.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1, membahas definisi rekursif serta induksi struktural yang sesuai untuk pohon dan ekspresi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menghitung operand sebagai operator. Pada pohon, pastikan setiap daun dihitung satu kali dan setiap simpul internal ditangani melalui kedua anaknya.</p>
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan fungsi tinggi h(T) dan cacah simpul n(T) secara rekursif lalu membuktikan ketaksamaan n(T) ≤ 2^{h(T)+1} − 1 melalui induksi struktural.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis pohon tunggal •: h(•) = 0 dan n(•) = 1.</li>
+    <li>Langkah T = (T_1 • T_2): h(T) = 1 + max(h(T_1), h(T_2)) dan n(T) = 1 + n(T_1) + n(T_2).</li>
+    <li>Pembuktian batas atas eksponensial menggunakan monotonisitas 2^x.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tinggi (kedalaman) h(T) adalah panjang lintasan terpanjang (dalam jumlah rusuk) dari akar ke daun. Untuk satu simpul tunggal, h(•) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis: n(•) = 1 ≤ 2^{0+1} − 1 = 1. 2. HIK struktural: n(T_i) ≤ 2^{h(T_i)+1} − 1 untuk i = 1, 2. 3. Misalkan h = max(h(T_1), h(T_2)); maka h(T) = h+1 dan n(T) = 1 + n(T_1) + n(T_2) ≤ 1 + (2^{h+1}−1) + (2^{h+1}−1) = 2^{h+2} − 1 = 2^{h(T)+1} − 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pohon biner penuh seimbang ber-tinggi h = 3 dapat memuat paling banyak 2^4 − 1 = 15 simpul (1 + 2 + 4 + 8 = 15). Latihan: Tentukan batas bawah jumlah daun dan simpul jika tinggi pohon biner penuh adalah h = 4 (pohon condong). Kunci: Pohon condong minimal memiliki 1 akar + 4 pasang cabang = 9 simpul total (5 daun, 4 simpul dalam).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pastikan konvensi tinggi tidak tertukar dengan konvensi buku lain yang memberi nilai h(•) = 1 (yang mengubah rumus menjadi 2^{h} − 1).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung identitas daun-simpul dalam (11.D) ke batas ukuran pohon. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur definisi tinggi berbasis rusuk h(•)=0 dengan rumus batas simpul 2^h − 1 yang dirancang untuk tinggi berbasis simpul.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pembahasan verifikasi keunikan dan terminasi tiap definisi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas cara memastikan aturan rekursif menghasilkan tepat satu nilai dan berhenti untuk setiap masukan yang diizinkan. Argumen yang digunakan bergantung pada ukuran atau struktur objek.</p>
+  <summary><h3>D. Evaluasi dan pembuktian sifat urutan terbalik string (rev)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan identitas anti-homomorfisme rev(uv) = rev(v)·rev(u) dan involusi rev(rev(w)) = w.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat mengidentifikasi kasus dasar, aturan rekursif, ukuran yang menurun, dan alasan bahwa nilai hasil tidak ambigu.</p>
-  <h4>Poin bahasan</h4><ul><li>Ukuran masukan sebagai ukuran kemajuan menuju kasus dasar.</li><li>Keberadaan nilai melalui terminasi.</li><li>Keunikan nilai melalui struktur aturan dan induksi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Definisi rekursif menentukan fungsi secara baik jika setiap masukan dalam domain memperoleh tepat satu nilai. Terminasi dapat ditunjukkan dengan ukuran bernilai bulat taknegatif yang turun ketat pada setiap pemanggilan dan tidak dapat turun tanpa batas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk argumen numerik, periksa bahwa setiap langkah menuju nilai lebih kecil hingga kasus dasar. Untuk objek struktural, tunjukkan bahwa rekursi hanya diterapkan pada subobjek yang lebih sederhana. Kemudian buktikan keunikan dengan induksi pada ukuran tersebut: nilai dasar tunggal, lalu aturan menentukan nilai berikutnya dari nilai submasalah yang telah unik.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Definisikan $F(0)=2$ dan $F(n)=F(n-1)+3$ untuk $n&gt;0$. Ukuran $n$ turun satu setiap langkah; $F(3)=F(2)+3=F(1)+6=F(0)+9=11$. Nilainya unik karena tiap langkah hanya menunjuk satu argumen sebelumnya.</li><li><strong>Latihan 1:</strong> Periksa terminasi aturan $H(n)=H(n-2)+1$ untuk $n\geq2$, dengan kasus dasar $H(0)$ dan $H(1)$.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa aturan yang memberi dua nilai berbeda untuk masukan dasar tidak menentukan fungsi unik.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan ini tidak menguraikan pembuktian formal untuk semua jenis struktur data atau analisis efisiensi algoritme.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), Bab 2, membahas *Well Ordering Principle*, sedangkan §5.2–5.3 membahas induksi kuat. Hammack (2018), Bab 10, dan Levin (2021), bagian *Induction*, memberi landasan pembuktian induktif.</p>
-  <h4>Kesalahan umum</h4><p>Menunjukkan bahwa ukuran berkurang saja belum cukup jika tidak ada batas bawah atau aturan dasar yang dapat dicapai. Keberadaan nilai dan keunikannya juga merupakan dua klaim yang perlu dibedakan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan kedua sifat aljabar dasar pembalikan string secara ketat memakai induksi struktural atas pembentukan string Σ*.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi rekursif Σ* dengan append kanan: λ ∈ Σ*, dan jika w ∈ Σ*, a ∈ Σ maka wa ∈ Σ*.</li>
+    <li>Bukti rev(uv) = rev(v)·rev(u) dengan induksi atas struktur v (bukan u).</li>
+    <li>Bukti rev(rev(w)) = w memanfaatkan identitas pertama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi pembalik rev : Σ* → Σ* didefinisikan oleh rev(λ) = λ dan rev(wa) = a · rev(w) untuk w ∈ Σ*, a ∈ Σ.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sifat 1 (induksi pada v): Basis v=λ: rev(uλ)=rev(u)=λ·rev(u)=rev(λ)rev(u). Langkah v=wa: rev(u(wa)) = rev((uw)a) = a·rev(uw) = a·rev(w)·rev(u) = rev(wa)·rev(u). 2. Sifat 2: Basis λ benar. Langkah rev(rev(wa)) = rev(a·rev(w)) = rev(rev(w))·rev(a) = wa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk u = 'ab' dan v = 'cd', rev('abcd') = 'dcba' = 'dc'·'ba' = rev('cd')·rev('ab'). Latihan: Tunjukkan bahwa |rev(w)| = |w| untuk semua w ∈ Σ* dengan induksi struktural. Kunci: Basis |rev(λ)|=|λ|=0; langkah |rev(wa)| = |a·rev(w)| = 1 + |rev(w)| = 1 + |w| = |wa|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implementasi pembalikan string in-place pada bahasa pemrograman tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi konstruksi palindrom (15.B) dengan pembuktian formal fungsi rev. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan identitas rev(uv) = rev(u)·rev(v) tanpa membalik urutan dua faktor stringnya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan merancang spesifikasi rekursif dari deskripsi verbal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengubah deskripsi verbal menjadi spesifikasi rekursif yang lengkap dan dapat diuji. Fokusnya ialah memilih domain, kasus dasar, dan aturan yang mencerminkan maksud deskripsi.</p>
+  <summary><h3>E. Verifikasi klausa ekstremal untuk mencegah elemen penyusup</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah suatu definisi himpunan rekursif yang dibuat oleh pembaca bebas dari elemen asing tak diinginkan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa dapat menyusun definisi rekursif dari instruksi verbal, menetapkan domain masukan, dan menguji definisi dengan contoh serta kasus batas.</p>
-  <h4>Poin bahasan</h4><ul><li>Menentukan objek dan nilai yang hendak dihitung.</li><li>Menerjemahkan operasi verbal menjadi aturan rekursif.</li><li>Menguji konsistensi kasus dasar dan langkah rekursif.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan deskripsi menyatakan bahwa biaya membuat menara dari $n$ balok adalah biaya satu balok ditambah biaya menara berukuran $n-1$. Definisikan $C(n)$ sebagai biaya total untuk $n$ balok, dengan domain bilangan bulat taknegatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika biaya satu balok adalah dua satuan dan menara kosong tidak memerlukan biaya, spesifikasinya ialah $C(0)=0$ dan $C(n)=C(n-1)+2$ untuk $n&gt;0$. Untuk merancang spesifikasi lain, terjemahkan frasa tentang objek terkecil menjadi kasus dasar, lalu nyatakan bagaimana satu objek baru membentuk objek lebih besar.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk empat balok, $C(4)=C(3)+2=C(2)+4=C(1)+6=C(0)+8=8$ satuan biaya.</li><li><strong>Latihan 1:</strong> Rancang definisi rekursif untuk jumlah ubin pada baris yang setiap tahapnya menambahkan tiga ubin, dengan baris kosong bernilai nol.</li><li><strong>Latihan 2:</strong> Terjemahkan deskripsi “jumlah cap pada surat bertambah satu setiap kali satu surat ditambahkan” menjadi definisi rekursif, termasuk domainnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Spesifikasi dibatasi pada contoh elementer dengan satu langkah rekursif. Pemrograman rekursif tingkat lanjut termasuk cabang Ilmu Komputer, bukan cakupan latihan ini.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), edisi ketiga, bagian *Solving Recurrence Relations*, terkait dengan hubungan rekursif. Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3, membahas fungsi rekursif pada bilangan taknegatif.</p>
-  <h4>Kesalahan umum</h4><p>Deskripsi verbal yang tidak menyebut nilai awal dapat menghasilkan spesifikasi yang belum lengkap. Pastikan pula bahwa aturan rekursif tidak merujuk pada ukuran yang sama atau lebih besar tanpa alasan terminasi.</p>
+  <h4>Tujuan</h4>
+  <p>Menguji ketepatan batas himpunan rekursif S terhadap himpunan target T dengan membuktikan dua arah inklusi S ⊆ T dan T ⊆ S.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah S ⊆ T menggunakan induksi struktural (setiap basis dan operator menjaga sifat anggota T).</li>
+    <li>Arah T ⊆ S menggunakan induksi kuat atau konstruksi eksplisit dari anggota T.</li>
+    <li>Peran klausul ekstremal sebagai pembenar eksklusif arah S ⊆ T.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua himpunan S dan T sama (S = T) jika dan hanya jika berlaku dua inklusi S ⊆ T (tidak ada elemen berlebih) dan T ⊆ S (tidak ada elemen kurang).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tunjukkan S_0 ⊆ T. 2. Tunjukkan setiap operator f_i membawa anggota T kembali ke T (bukti S ⊆ T). 3. Untuk sembarang t ∈ T, susun langkah konstruksi atau induksi kuat yang memasukkannya ke S (bukti T ⊆ S).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Misal T = {3k + 1 : k ∈ ℕ} dan S didefinisikan dari benih {1} dengan operator x ↦ x + 3. S ⊆ T karena 1 = 3(0)+1 dan (3k+1)+3 = 3(k+1)+1. T ⊆ S dibuktikan lewat induksi atas k. Latihan: Jika operator ditambah x ↦ 2x − 1, apakah S ⊆ T tetap berlaku? Kunci: Cek 2(3k+1)−1 = 6k+1 = 3(2k)+1 ∈ T! Ya, himpunan S tetap sama dengan T.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan fokus pada kesamaan himpunan terhitung (countable); kardinalitas tak terhitung dibahas di rumpun Teori Himpunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Workshop Bab 15 dengan menegaskan kembali makna klausul ekstremal Bab 7. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan T ⊆ S lalu langsung mengklaim S = T tanpa memeriksa kemungkinan elemen liar di dalam S.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Membandingkan induksi biasa, kuat, dan urutan baik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan struktur logis induksi biasa, induksi kuat, dan prinsip urutan baik sebagai cara membuktikan pernyataan tentang bilangan bulat. Pembahasan berfokus pada pemilihan dan keterbacaan metode, bukan pengembangan materi induksi dasar, struktur formula proposisi, atau pemrograman rekursif tingkat lanjut.</p>
+<summary><h2>Bab 16: Perbandingan Strategis Induksi Biasa, Induksi Kuat, dan WOP</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan secara menyeluruh ketiga pilar pembuktian pada ℕ: kekuatan asumsi, keringkasan bukti, ekuivalensi penuh dalam siklus logis, serta pengenalan induksi mundur.</p>
+
   <details>
-  <summary><h3>A. Perbandingan struktur logis $P(k)\Rightarrow P(k+1)$ vs. $(\forall m\leq k,\ P(m))\Rightarrow P(k+1)$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan asumsi yang tersedia pada langkah induksi biasa dan kuat. Keduanya tetap memerlukan kasus dasar yang sesuai.</p>
+  <summary><h3>A. Perbandingan kekuatan asumsi dan ruang lingkup pemakaian ketiga metode</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan matriks perbandingan praktis tanpa membuat klaim keliru tentang 'metode mana yang lebih benar'.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali bentuk implikasi yang harus dibuktikan pada setiap langkah induksi.</p>
-  <h4>Poin bahasan</h4><ul><li>Induksi biasa menggunakan satu hipotesis, yaitu $P(k)$.</li><li>Induksi kuat menggunakan seluruh hipotesis sebelumnya, yaitu $P(0),\ldots,P(k)$.</li><li>Kedua metode menyimpulkan pernyataan untuk bilangan berikutnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $P(n)$ adalah pernyataan untuk $n\geq 0$. Bentuk biasa membuktikan $P(0)$ dan $P(k)\Rightarrow P(k+1)$; bentuk kuat membuktikan $P(0)$ dan $(\forall m\leq k,\ P(m))\Rightarrow P(k+1)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada kedua metode, pastikan kasus dasar mencakup seluruh nilai awal yang diperlukan. Kemudian buktikan implikasi langkah untuk setiap $k$ dalam domain.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $P(n): 2^n\geq n+1$, kasus dasar memberi $1\geq1$. Jika $2^k\geq k+1$, maka $2^{k+1}\geq2k+2\geq k+2$ untuk $k\geq0$, sehingga induksi biasa berlaku.</li><li><strong>Latihan 1:</strong> Tuliskan hipotesis induksi kuat untuk membuktikan pernyataan tentang setiap bilangan bulat positif.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa satu kasus dasar cukup dalam contoh di atas.</li></ul>
-  <h4>Batas Cakupan</h4><p>Subbab ini membandingkan bentuk logis, bukan membuktikan kesetaraan teoretis kedua metode secara umum.</p>
-  <h4>Keterkaitan</h4><p>Perumusan ini mengikuti pembahasan induksi kuat dalam Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta induksi dalam Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memakai $P(k)$ saja ketika argumen memerlukan kasus lebih kecil yang berbeda dari $k$.</p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan format premis, bentuk kontradiksi/deduksi, dan domain alami antara induksi lemah, induksi kuat, dan WOP.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Induksi lemah: paling cocok untuk relasi rantai k ↦ k+1 (deret, keterbagian sederhana, ketaksamaan satu-langkah).</li>
+    <li>Induksi kuat: paling alami untuk lompatan &gt; 1, faktorisasi, pohon, dan permainan.</li>
+    <li>WOP: paling ringkas untuk bukti keberadaan elemen terkecil (algoritma pembagian, irasionalitas).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daya ekspresif logis (logical strength) ketiga prinsip adalah identik; perbedaannya murni terletak pada kejelasan ergonomis saat menyusun argumen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah langkah m hanya butuh m−1 → pilih induksi lemah. 2. Cek apakah langkah m butuh beberapa nilai &lt; m → pilih induksi kuat. 3. Cek apakah objek paling alami dibuktikan lewat 'penyangkalan minimum' → pilih WOP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Membuktikan eksistensi hasil bagi dan sisa pada Algoritma Pembagian (a = bq + r, 0 ≤ r &lt; b) sangat ringkas lewat WOP pada himpunan S = {a − bq ≥ 0 : q ∈ ℤ}. Latihan: Pilih metode paling tepat untuk membuktikan Σ_{i=1}^n i³ = [n(n+1)/2]². Kunci: Induksi lemah, sebab langkah k+1 hanya menambahkan (k+1)³ pada hasil k.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membandingkan induksi transfinit pada ordinal maupun induksi koinduktif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis pengalaman dari Bab 1–6 dan Bab 14 menjadi kerangka keputusan. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis bahwa induksi kuat dapat membuktikan teorema yang mustahil dibuktikan oleh induksi biasa.</p>
   </details>
+
   <details>
-  <summary><h3>B. Satu pernyataan dibuktikan dua cara: induksi biasa vs induksi kuat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan satu identitas dengan dua bentuk induksi. Perbandingan menunjukkan bahwa bukti kuat dapat memuat informasi lebih banyak daripada yang diperlukan.</p>
+  <summary><h3>B. Bukti ganda: ketaksamaan atau jumlah deret dengan induksi biasa vs kuat</h3></summary>
+  <p><strong>Catatan:</strong> Memperagakan satu teorema sama yang dibuktikan dengan dua cara untuk membandingkan kelancaran alurnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mempraktikkan dua pembuktian yang sah untuk pernyataan yang sama.</p>
-  <h4>Poin bahasan</h4><ul><li>Menetapkan kasus dasar.</li><li>Menggunakan hipotesis induksi biasa secara langsung.</li><li>Menggunakan hipotesis kuat dengan memilih satu kasus tertentu.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Ambil $P(n): 1+3+\cdots +(2n-1)=n^2$ untuk $n\geq1$. Jumlah tersebut memuat $n$ bilangan ganjil pertama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk induksi biasa, tambahkan suku berikutnya, $2(k+1)-1=2k+1$. Untuk induksi kuat, asumsikan $P(m)$ benar bagi semua $1\leq m\leq k$, lalu gunakan kasus $m=k$ untuk mendapatkan langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pada $n=4$, jumlahnya $1+3+5+7=16=4^2$. Secara biasa, dari jumlah $k^2$ diperoleh $k^2+2k+1=(k+1)^2$. Secara kuat, hipotesis mencakup $P(k)$, sehingga perhitungan identik membuktikan $P(k+1)$.</li><li><strong>Latihan 1:</strong> Tulis kasus dasar dan langkah induksi biasa secara lengkap.</li><li><strong>Latihan 2:</strong> Nyatakan secara eksplisit hipotesis kuat yang dipakai dalam pembuktian identitas tersebut.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh ini tidak membahas rumus jumlah umum selain identitas yang dinyatakan.</p>
-  <h4>Keterkaitan</h4><p>Contoh induksi aritmetis sejalan dengan Hammack (2018), Bab 10, dan materi induksi dalam Levin (2021), bagian *Induction*.</p>
-  <h4>Kesalahan umum</h4><p>Dalam bukti kuat, jangan menganggap semua hipotesis sebelumnya wajib digunakan; satu hipotesis yang relevan sudah cukup.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonversi satu bukti induksi kuat menjadi bukti induksi biasa dengan memperkuat predikat Q(n) ≡ ∀j ∈ [n0, n], P(j).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teknik penguatan predikat (strengthening the induction hypothesis).</li>
+    <li>Bukti ganda untuk deret jumlah kuadrat dan ketaksamaan 2^n &gt; n² (n ≥ 5).</li>
+    <li>Biaya notasi tambahan ketika memaksa masalah faktorisasi ke dalam induksi biasa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi SPI ke WPI membungkus konjungsi seluruh pendahulu ke dalam satu predikat baru Q(n) = (P(n0) ∧ P(n0+1) ∧ … ∧ P(n)).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis Q(k): P(n0) ∧ … ∧ P(k). 2. Buktikan Q(k) → Q(k+1): karena Q(k) sudah memberi seluruh P(n0)..P(k), cukup buktikan P(k+1) lalu gabungkan kembali menjadi Q(k+1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan eksistensi faktorisasi prima dengan induksi biasa, definisikan Q(n): 'setiap bilangan bulat di [2, n] adalah prima atau produk prima'. Maka Q(k) langsung menyediakan faktorisasi bagi semua faktor sejati a, b ∈ [2, k] dari k+1. Latihan: Tunjukkan cara mengubah bukti Fibonacci dua-basis (F_n &lt; 2^n) menjadi bukti induksi biasa tunggal. Kunci: Definisikan Q(n): 'F_n &lt; 2^n dan F_{n+1} &lt; 2^{n+1}'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memberi satu konversi kanonik Q(n); teknik penguatan predikat umum pada teorema geometri berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan kunci bukti arah WPI ⇒ SPI yang dirangkai penuh pada Subbab 16.C. Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira penguatan predikat Q(n) selalu membuat bukti lebih pendek; untuk masalah seperti F_n, induksi kuat tetap jauh lebih bersih.</p>
   </details>
+
   <details>
-  <summary><h3>C. Perbandingan dengan bukti lewat elemen penyangkal terkecil (WOP)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperlihatkan cara prinsip urutan baik mengubah dugaan kegagalan menjadi kontradiksi. Contohnya menggunakan faktorisasi bilangan bulat positif.</p>
+  <summary><h3>C. Bukti ekuivalensi penuh ketiga prinsip dalam siklus implikasi logis</h3></summary>
+  <p><strong>Catatan:</strong> Menuntaskan bukti segitiga emas fondasi bilangan asli: WPI ⇒ SPI ⇒ WOP ⇒ WPI.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami hubungan antara induksi dan argumen yang memilih elemen penyangkal terkecil.</p>
-  <h4>Poin bahasan</h4><ul><li>Himpunan bilangan bulat positif tak kosong memiliki anggota terkecil.</li><li>Elemen terkecil yang gagal dapat dibandingkan dengan bilangan yang lebih kecil.</li><li>Kontradiksi meniadakan kemungkinan adanya kegagalan.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Prinsip urutan baik (*Well-Ordering Principle*, WOP) menyatakan bahwa setiap himpunan tak kosong bilangan bulat positif mempunyai elemen terkecil. Sebuah elemen penyangkal adalah nilai yang membuat pernyataan target salah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Andaikan ada bilangan bulat $n\geq2$ yang tidak memiliki pembagi prima. Pilih penyangkal terkecil. Jika $n$ bukan prima, maka $n=ab$ dengan $1<a<n$ dan $1<b<n$; faktor yang lebih kecil harus memiliki pembagi prima, yang juga membagi $n$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=21$, pembagi prima ditemukan melalui $21=3\cdot7$. Secara umum, argumen penyangkal terkecil di atas membuktikan setiap bilangan bulat $n\geq2$ memiliki pembagi prima: bilangan prima adalah pembagi dirinya sendiri, sedangkan bilangan komposit memiliki faktor lebih kecil.</li><li><strong>Latihan 1:</strong> Jelaskan mengapa faktor $a$ pada faktorisasi komposit memenuhi $1<a<n$.</li><li><strong>Latihan 2:</strong> Tunjukkan bahwa setiap bilangan prima merupakan pembagi prima dirinya sendiri.</li></ul>
-  <h4>Batas Cakupan</h4><p>Argumen ini membuktikan keberadaan pembagi prima, bukan keunikan faktorisasi prima.</p>
-  <h4>Keterkaitan</h4><p>WOP dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 2; kaitannya dengan induksi dapat dibandingkan dengan Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyebut faktor $1$ sebagai faktor prima; gunakan faktor yang lebih besar dari satu.</p>
+  <h4>Tujuan</h4>
+  <p>Menyusun rantai bukti lengkap tiga implikasi melingkar untuk menegakkan ekuivalensi logis ketiga prinsip sekaligus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panah 1 (WPI ⇒ SPI): menggunakan predikat bungkus Q(n) = ∀j ≤ n, P(j).</li>
+    <li>Panah 2 (SPI ⇒ WOP): mengasumsikan S ⊆ ℕ tanpa minimum, lalu membuktikan ∀n, n ∉ S.</li>
+    <li>Panah 3 (WOP ⇒ WPI): mengambil elemen terkecil m dari himpunan penyangkal S = {n : ¬P(n)}.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Siklus implikasi (cycle of implications) A ⇒ B ⇒ C ⇒ A membuktikan keenam arah A ⇔ B, B ⇔ C, dan A ⇔ C hanya dengan tiga bukti terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. WPI ⇒ SPI: sudah disiapkan di 16.B. 2. SPI ⇒ WOP: sudah dibuktikan di 2.D. 3. WOP ⇒ WPI: misalkan P(0) benar dan ∀k (P(k)→P(k+1)). Andaikan S={n:¬P(n)}≠∅ dan m=min(S). Karena P(0) benar, m ≥ 1 sehingga m−1 ∈ ℕ dan m−1 ∉ S (P(m−1) benar), maka P(m) benar, kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika kita hanya menerima satu dari tiga prinsip sebagai aksioma pada ℕ, dua lainnya otomatis menjadi teorema yang terbukti. Latihan: Mengapa tiga implikasi searah saja sudah membuktikan SPI ⇒ WPI tanpa perlu bukti keempat? Kunci: Karena SPI ⇒ WOP dan WOP ⇒ WPI secara transitif langsung menghasilkan SPI ⇒ WPI.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian berada di atas sistem bilangan asli ℕ dengan urutan biasa; ekuivalensi ini terpisah dari Aksioma Pilihan pada himpunan umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Subbab 2.D dan 16.B ke dalam satu teorema besar. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan WOP di dalam bukti WPI ⇒ SPI sehingga memutus kemandirian siklus implikasi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Efisiensi notasi dan keterbacaan bukti bagi pembaca tingkat dasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menimbang banyaknya hipotesis yang ditulis terhadap kemudahan mengikuti argumen. Pemilihan notasi sebaiknya membantu pembaca melihat kebutuhan logis bukti.</p>
+  <summary><h3>D. Kriteria pemilihan metode terpendek dan paling transparan bagi pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum heuristik pemilihan metode agar pembaca menulis bukti seefisien mungkin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menulis bukti induksi yang ringkas tanpa menyembunyikan langkah penting.</p>
-  <h4>Poin bahasan</h4><ul><li>Induksi biasa sering lebih singkat jika satu kasus sebelumnya mencukupi.</li><li>Induksi kuat sesuai ketika langkah bergantung pada beberapa nilai terdahulu.</li><li>Nyatakan domain dan hipotesis secara eksplisit.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Notasi $P(k)$ menamai proposisi pada indeks $k$. Pada induksi kuat, frasa “anggap $P(m)$ benar untuk semua $m\leq k$” menyatakan asumsi kumulatif, bukan kesimpulan yang sudah dibuktikan untuk langkah berikutnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulailah dengan mendefinisikan $P(n)$ dan rentang $n$. Tulis kasus dasar, lalu satu kalimat hipotesis yang tepat. Akhiri dengan menyebut alasan bahwa langkah berlaku bagi setiap indeks yang diizinkan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk membuktikan $1+2+\cdots+n=n(n+1)/2$, pada $n=5$ jumlahnya $15$, sama dengan $5\cdot6/2=15$. Langkah biasa dari $k(k+1)/2$ memberi $(k(k+1)/2)+(k+1)=(k+1)(k+2)/2$.</li><li><strong>Latihan 1:</strong> Tulis ulang langkah contoh dengan menyatakan hipotesis induksi secara jelas.</li><li><strong>Latihan 2:</strong> Identifikasi bagian notasi yang dapat dihilangkan tanpa mengurangi ketepatan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Fokusnya adalah keterbacaan bukti elementer, bukan teori gaya penulisan akademik secara menyeluruh.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), bagian *Induction*, dan Hammack (2018), Bab 10, menyediakan konteks untuk penulisan bukti induksi.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menulis “jelas dengan induksi” tanpa menunjukkan kasus dasar dan perubahan dari $k$ ke $k+1$.</p>
+  <h4>Tujuan</h4>
+  <p>Memilih metode pembuktian terbaik untuk lima masalah berbeda dan membenarkan pilihan berdasarkan struktur lompatan indeks.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Heuristik 1: ketergantungan indeks tunggal k−1 → Induksi Biasa.</li>
+    <li>Heuristik 2: ketergantungan rantai r langkah atau pembagi → Induksi Kuat.</li>
+    <li>Heuristik 3: pernyataan negatif ('tidak ada x sehingga…') atau penurunan tak terbatas → WOP (Infinite Descent).</li>
+    <li>Heuristik 4: objek terdefinisi oleh operator pohon/string → Induksi Struktural.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keterbacaan bukti diukur dari minimnya notasi bantu, kejelasan setiap lompatan batas, dan tidak adanya duplikasi kasus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi struktur objek (integer vs string/pohon). 2. Petakan ketergantungan langkah. 3. Pilih metode yang paling langsung mencerminkan definisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembuktian irasionalitas √2 memakai Fermat's infinite descent (WOP pada penyebut positif b terkecil) menghindari langkah induksi eksplisit yang kaku. Latihan: Tentukan metode paling alami untuk membuktikan 'jumlah sudut dalam pohon ekspresi' vs 'setiap graf pohon ber-n simpul punya n−1 rusuk'. Kunci: Pohon ekspresi → Induksi Struktural; pohon n-simpul (lepas satu daun) → Induksi Biasa (atau kuat bila hapus satu rusuk membelah menjadi dua subpohon).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Heuristik bersifat panduan penulisan; bukti yang sah dengan metode lain tetap diterima secara matematis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung perbandingan Bab 16 dengan pemilihan teknik di Bab 17–18. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode tersulit hanya karena merasa induksi kuat selalu 'lebih hebat' daripada induksi biasa.</p>
   </details>
+
   <details>
-  <summary><h3>E. Studi konversi: mengapa induksi kuat sebenarnya tidak lebih kuat secara teoretis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengubah pembuktian induksi kuat menjadi induksi biasa melalui proposisi kumulatif. Konversi tersebut menjelaskan kesetaraan daya pembuktian pada bilangan bulat berurutan.</p>
+  <summary><h3>E. Kapan induksi mundur (Cauchy) lebih efektif daripada induksi maju</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan varian induksi maju-mundur Cauchy (Forward-Backward Induction) sebagai pelengkap strategi induksi kuat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bahwa bentuk kuat dapat disimulasikan menggunakan induksi biasa.</p>
-  <h4>Poin bahasan</h4><ul><li>Gabungkan semua pernyataan terdahulu dalam satu proposisi.</li><li>Buktikan proposisi kumulatif secara biasa.</li><li>Pulihkan pernyataan target dari gabungan tersebut.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk keluarga pernyataan $P(n)$, definisikan $Q(k): \forall m\leq k,\ P(m)$. Proposisi $Q(k)$ merangkum semua kasus hingga indeks $k$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buktikan $Q(0)$ sebagai kasus dasar. Jika $Q(k)$ berlaku, hipotesis langkah induksi kuat untuk $P(k+1)$ memberikan $P(k+1)$; bersama $Q(k)$, hasil ini memberi $Q(k+1)$. Maka induksi biasa membuktikan semua $Q(k)$, sehingga setiap $P(k)$ berlaku.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan untuk $n\geq2$, $P(n)$ menyatakan $n\geq2$. Maka $Q(2)$ memuat $P(0)$ hingga $P(2)$, sehingga domain harus ditetapkan tepat. Untuk domain $n\geq2$, gunakan $Q(k):\forall m,\ 2\leq m\leq k,\ P(m)$. Jika $P(k+1)$ mengikuti hipotesis kuat, maka $Q(k+1)$ berlaku; misalnya $P(3)$ benar karena $3\geq2$.</li><li><strong>Latihan 1:</strong> Tulis kasus dasar yang sesuai untuk definisi $Q(k)$ pada domain $n\geq2$.</li><li><strong>Latihan 2:</strong> Jelaskan bagaimana $Q(k+1)$ mencakup kasus baru.</li></ul>
-  <h4>Batas Cakupan</h4><p>Konversi ini membahas induksi atas bilangan bulat berurutan, bukan induksi struktural pada semua objek matematika.</p>
-  <h4>Keterkaitan</h4><p>Hubungan induksi biasa dan kuat dibahas dalam Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan mendefinisikan $Q(k)$ dengan rentang yang memasukkan nilai di luar domain pernyataan $P$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami mekanisme induksi maju-mundur (buktikan pada pangkat dua 2^k, lalu turun dari n ke n−1) lewat sketsa bukti ketaksamaan AM-GM.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tahap maju: buktikan P(2), lalu P(n) ⇒ P(2n) untuk mencakup seluruh n = 2^k.</li>
+    <li>Tahap mundur: buktikan P(n) ⇒ P(n−1) untuk mengisi semua celah di antara dua pangkat dua.</li>
+    <li>Alasan kombinasi kedua tahap mencakup seluruh n ∈ ℤ_{≥ 2}.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Induksi Cauchy (maju-mundur) membuktikan ∀n ≥ 1 P(n) dengan tiga syarat: (1) P(2) benar, (2) ∀k ≥ 1, P(2^k) ⇒ P(2^{k+1}), dan (3) ∀n ≥ 2, P(n) ⇒ P(n−1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil sembarang target m ≥ 1. 2. Pilih pangkat dua 2^t ≥ m. 3. Buktikan P(2^t) dengan langkah maju, lalu turunkan m langkah satu per satu memakai langkah mundur hingga mencapai P(m).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ketaksamaan AM-GM (x_1+…+x_n)/n ≥ (x_1…x_n)^{1/n}, langkah mundur mengisi x_n = rata-rata (x_1+…+x_{n-1})/(n−1) ke dalam ketaksamaan n variabel lalu menyederhanakannya menjadi n−1 variabel. Latihan: Jika P(2) benar, P(k) ⇒ P(3k), dan P(n) ⇒ P(n−1) untuk semua n ≥ 2, apakah P(n) terbukti untuk semua n ≥ 1? Kunci: Ya! Karena 2·3^t tumbuh tanpa batas melampaui setiap target m ≥ 1, lalu langkah mundur turun menjangkau m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengulas struktur induksi Cauchy secara konseptual dan sketsa AM-GM; ketaksamaan kalkulus multivariabel di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 sebagai wawasan varian lanjutan sebelum pemodelan Bab 17. Sumber: Steele, J. M. (2004), The Cauchy-Schwarz Master Class, Cambridge University Press, Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa langkah mundur membutuhkan barisan tujuan maju (2^t) yang tak terbatas ke atas.</p>
   </details>
-  <details>
-  <summary><h3>F. Panduan keputusan memilih metode pembuktian pada soal baru</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menawarkan pertanyaan praktis untuk memilih metode berdasarkan bentuk ketergantungan dalam langkah bukti. Contoh faktorisasi memperlihatkan alasan memilih hipotesis yang mencakup semua kasus lebih kecil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih metode pembuktian yang paling langsung tanpa mengorbankan ketepatan.</p>
-  <h4>Poin bahasan</h4><ul><li>Gunakan induksi biasa jika kasus $k$ cukup untuk membuktikan kasus berikutnya.</li><li>Gunakan induksi kuat jika argumen memerlukan nilai terdahulu yang bervariasi.</li><li>Pertimbangkan WOP jika kontradiksi dari penyangkal terkecil lebih alami.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Metode pembuktian adalah kerangka logis untuk menunjukkan bahwa semua indeks dalam domain memenuhi suatu proposisi. Pilihan metode tidak mengubah kebenaran klaim.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tanyakan: apakah langkah dari $k$ ke $k+1$ memakai hanya $P(k)$? Jika ya, induksi biasa sering memadai. Apakah ukuran masalah berkurang ke beberapa nilai yang tidak harus sama dengan $k$? Pertimbangkan induksi kuat. Apakah kegagalan memiliki anggota terkecil yang menghasilkan kontradiksi? Pertimbangkan WOP.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk $n=36$, faktorisasi $36=2\cdot18=2\cdot2\cdot9=2^2\cdot3^2$ menunjukkan bahwa pemecahan bilangan komposit dapat memakai faktor lebih kecil yang berbeda dari $n-1$. Karena itu, induksi kuat merupakan pilihan alami untuk membuktikan setiap bilangan bulat $n\geq2$ dapat ditulis sebagai hasil kali bilangan prima.</li><li><strong>Latihan 1:</strong> Pilih metode untuk membuktikan jumlah dua bilangan genap selalu genap, lalu jelaskan pilihan Anda.</li><li><strong>Latihan 2:</strong> Tentukan apakah argumen tentang faktor suatu bilangan memerlukan satu hipotesis atau banyak hipotesis sebelumnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Panduan ini bersifat heuristik; beberapa soal dapat dibuktikan dengan lebih dari satu metode.</p>
-  <h4>Keterkaitan</h4><p>Contoh faktorisasi berkaitan dengan induksi kuat pada Lehman, Leighton, dan Meyer (2015), §5.2–5.3; prosedur rekursif pada bilangan dibahas dalam §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memilih induksi kuat hanya karena tampak lebih umum; pilih berdasarkan hipotesis yang benar-benar diperlukan.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Soal cerita rekursif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penerjemahan cerita sederhana menjadi relasi rekurensi, penetapan nilai awal, dan pemeriksaan hasil untuk kasus kecil. Pembahasan dibatasi pada model diskret dasar, bukan pembuktian induksi formal atau perancangan algoritma rekursif tingkat lanjut.</p>
+<summary><h2>Bab 17: Pemodelan Masalah Rekursif dan Pengukuran Kompleksitas Awal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah dunia nyata dan kombinatorika (pengubinan papan, pertumbuhan, batas langkah Euclid) menjadi relasi rekurensi yang dapat diuji dengan induksi kuat.</p>
+
   <details>
-  <summary><h3>A. Pemodelan ubin domino 2 x n menjadi relasi Fibonacci</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memodelkan banyak cara menutup papan berukuran $2 \times n$ dengan domino identik berukuran $2 \times 1$. Fokusnya ialah mengelompokkan susunan berdasarkan penempatan domino pertama.</p>
+  <summary><h3>A. Pemodelan pertumbuhan koloni dan bunga majemuk ke dalam rekurensi</h3></summary>
+  <p><strong>Catatan:</strong> Menjembatani soal cerita kuantitatif ke persamaan rekurensi orde satu dan dua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan relasi rekurensi dari struktur susunan ubin dan memahami hubungan model ini dengan barisan Fibonacci.</p>
-  <h4>Poin bahasan</h4><ul><li>Orientasi domino dan ukuran papan.</li><li>Pemisahan berdasarkan ubin pada ujung papan.</li><li>Nilai awal untuk papan kosong dan papan satu kolom.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $D_n$ menyatakan banyak cara menutup papan $2 \times n$ tanpa celah atau tumpang tindih. Domino dapat dipasang tegak menutup satu kolom atau mendatar berpasangan menutup dua kolom.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika kolom pertama ditutup satu domino tegak, tersisa papan $2 \times (n-1)$. Jika dua domino mendatar menutup dua kolom pertama, tersisa papan $2 \times (n-2)$. Maka $D_n=D_{n-1}+D_{n-2}$ untuk $n\geq 2$, dengan $D_0=1$ dan $D_1=1$. Nilai $D_0=1$ menghitung satu cara untuk papan kosong, yaitu tidak memasang ubin apa pun.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk papan $2 \times 5$, diperoleh $D_2=2$, $D_3=3$, $D_4=5$, lalu $D_5=5+3=8$ cara.</li><li><strong>Latihan 1:</strong> Hitung $D_6$ dengan relasi yang sama.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa dua domino mendatar harus dipasang berpasangan.</li></ul>
-  <h4>Batas Cakupan</h4><p>Model menganggap papan persegi panjang utuh dan domino tidak dapat dipotong. Tidak dibahas papan dengan lubang, ubin berbeda, ataupun rumus tertutup barisan Fibonacci.</p>
-  <h4>Keterkaitan</h4><p>Pemodelan ini menerapkan gagasan definisi rekursif pada bilangan bulat taknegatif dalam Lehman, Leighton, dan Meyer (2015), Bab 6, khususnya §6.1 dan §6.3. Hubungan barisan dan relasi rekurensi juga terkait dengan bagian *Solving Recurrence Relations* pada Levin (2021).</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menghitung dua domino mendatar sebagai pilihan yang berdiri sendiri, padahal keduanya diperlukan untuk menutup lebar papan. Kesalahan lain ialah menetapkan $D_0=0$, sehingga perhitungan awal tidak konsisten dengan interpretasi papan kosong.</p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan relasi rekurensi lengkap beserta syarat awalnya dari deskripsi verbal masalah populasi dan tabungan berkala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model kelinci Fibonacci klasik: dewasa menghasilkan pasang baru setiap bulan setelah usia 2 bulan.</li>
+    <li>Model tabungan dengan bunga majemuk r dan setoran tetap d tiap akhir periode.</li>
+    <li>Identifikasi perbedaan kondisi awal pada t = 0 (awal) vs t = 1 (akhir periode pertama).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Variabel keadaan (state variable) A_t menyatakan kuantitas pada titik waktu diskrit ke-t; persamaan transisi menghubungkan A_t dengan A_{t-1}, A_{t-2}, ….</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan arti tepat A_t dan satuan waktu t. 2. Tulis semua aliran masuk/keluar antara waktu t−1 dan t menjadi persamaan. 3. Periksa konsistensi nilai awal t=0 terhadap bunyi soal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tabungan awal Rp10.000.000 berbunga 5%/tahun dengan setoran tambahan Rp2.000.000 tiap akhir tahun dimodelkan oleh A_0 = 10.000.000 dan A_t = 1,05·A_{t-1} + 2.000.000. Di tahun ke-2: A_1 = 12.500.000, A_2 = 15.125.000. Latihan: Suatu koloni bakteri membelah dua tiap jam, tetapi 100 bakteri mati di akhir tiap jam sebelum pembelahan berikutnya. Tulis rekurensi untuk P_0 = 500 dan hitung P_2. Kunci: P_t = 2P_{t-1} − 100; P_1 = 900; P_2 = 1.700.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model diskrit murni mengasumsikan laju konstan; pemodelan kontinu diferensial dibahas di cabang Persamaan Diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan bentuk rekurensi affine (8.B) ke konteks pemodelan nyata. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §8.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara urutan 'setor lalu bunga' dan 'bunga lalu setor' yang mengubah suku konstanta menjadi 1,05·d.</p>
   </details>
+
   <details>
-  <summary><h3>B. Masalah jabat tangan, tangga langkah 1-2, dan pertumbuhan populasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan tiga cerita yang menghasilkan model rekurensi berbeda. Perbandingan menekankan bahwa bentuk relasi harus diturunkan dari aturan cerita, bukan dipilih hanya karena tampak mirip dengan contoh yang dikenal.</p>
+  <summary><h3>B. Masalah pengubinan papan 2 × n dengan domino 2 × 1</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan dekomposisi kasus ujung kanan untuk membangun rekurensi Fibonacci secara visual.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali pola pertambahan kumulatif, pilihan langkah, dan pertumbuhan dengan faktor tetap.</p>
-  <h4>Poin bahasan</h4><ul><li>Jabat tangan dihitung dengan menambahkan satu peserta.</li><li>Tangga dengan langkah satu atau dua anak tangga.</li><li>Populasi dengan kelipatan tetap setiap periode.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk jabat tangan, $H_n$ ialah jumlah pasangan di antara $n$ orang jika setiap pasangan berjabat tangan sekali. Untuk tangga, $T_n$ ialah banyak urutan langkah berukuran satu atau dua yang mencapai anak tangga ke-$n$. Untuk populasi, $P_t$ ialah jumlah individu pada periode $t$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Penambahan orang ke-$n$ menghasilkan $n-1$ jabat tangan baru, sehingga $H_n=H_{n-1}+n-1$. Untuk tangga, langkah terakhir berukuran satu atau dua, sehingga $T_n=T_{n-1}+T_{n-2}$. Jika setiap individu menghasilkan dua individu baru per periode dan seluruhnya bertahan, ukuran populasi menjadi tiga kali lipat: $P_{t+1}=3P_t$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Enam orang menghasilkan $H_6=H_5+5=10+5=15$ jabat tangan.</li><li><strong>Latihan 1:</strong> Hitung banyak urutan untuk menaiki tujuh anak tangga dengan langkah satu atau dua.</li><li><strong>Latihan 2:</strong> Jika populasi awal empat individu mengikuti aturan penggandaan individu dan kelangsungan hidup tersebut selama dua periode, hitung $P_2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Model jabat tangan menganggap setiap pasangan bertemu. Model tangga tidak membatasi urutan atau arah selain langkah yang dinyatakan. Model populasi mengabaikan kematian, keterbatasan sumber daya, dan variasi jumlah keturunan.</p>
-  <h4>Keterkaitan</h4><p>Ketiga model menggambarkan penerapan definisi rekursif fungsi pada bilangan taknegatif, sebagaimana dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 6, §6.3. Pembentukan relasi juga selaras dengan pembahasan induksi dalam Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyamakan jumlah pasangan dengan jumlah orang, atau menganggap urutan langkah sebagai himpunan tanpa urutan. Pada model populasi, faktor pertumbuhan harus mencerminkan apakah individu lama tetap hidup dan apakah jumlah keturunan dihitung per individu.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa banyaknya cara mengubin papan 2 × n dengan domino 2 × 1 memenuhi T_n = T_{n-1} + T_{n-2} (yaitu T_n = F_{n+1}).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Basis: papan 2 × 1 (1 cara vertikal), papan 2 × 2 (2 cara: dua vertikal atau dua horizontal).</li>
+    <li>Analisis saling lepas di kolom paling kanan: 1 domino vertikal (sisa 2×(n−1)) atau 2 domino horizontal (sisa 2×(n−2)).</li>
+    <li>Varian dengan ubin 1×1, 2×1, atau ubin L kecil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengubinan (tiling) adalah penutupan sempurna papan tanpa celah kosong dan tanpa domino yang tumpang tindih atau keluar batas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. T_1 = 1, T_2 = 2. 2. Bagi himpunan seluruh pengubinan 2×n menjadi dua himpunan saling lepas berdasarkan orientasi domino di sudut kanan atas. 3. Simpulkan T_n = T_{n-1} + T_{n-2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk papan 2 × 5, T_5 = T_4 + T_3 = 5 + 3 = 8 cara (sama dengan F_6 = 8). Latihan: Jika selain domino 2×1 tersedia pula ubin persegi 2×2, tulis rekurensi U_n baru dan hitung U_4. Kunci: Di kolom kanan ada 3 opsi (1 vertikal, 2 horizontal, atau 1 persegi 2×2) ⇒ U_n = U_{n-1} + 2U_{n-2}; U_1=1, U_2=3, U_3=5, U_4=11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan fokus pada pengubinan satu baris ganda 2 × n; papan m × n umum melibatkan formula Kasteleyn di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan interpretasi kombinatorik langsung bagi barisan Fibonacci Bab 5. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung dua domino horizontal sebagai dua kasus berbeda sehingga salah mendapat T_n = T_{n-1} + 2T_{n-2}.</p>
   </details>
+
   <details>
-  <summary><h3>C. Menyusun nilai awal dari konteks cerita (termasuk n=0 atau n=1)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa nilai awal berasal dari makna indeks dalam cerita, bukan dari kebiasaan menebak beberapa angka pertama. Kasus $n=0$ perlu ditafsirkan secara eksplisit agar relasi dapat digunakan tanpa pertentangan.</p>
+  <summary><h3>C. Pengubinan papan 3 × n dan analisis keterkaitan dua barisan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan sistem rekurensi saling terikat (coupled recurrences) untuk masalah yang tak dapat dipecah langsung oleh satu barisan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan nilai awal yang konsisten dengan satuan, keadaan mula-mula, dan aturan perubahan pada soal.</p>
-  <h4>Poin bahasan</h4><ul><li>Menentukan apa yang dihitung pada indeks nol.</li><li>Membedakan keadaan mula-mula dari satu langkah perubahan.</li><li>Memastikan jumlah nilai awal cukup untuk relasi rekurensi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Indeks $n$ menyatakan jumlah tahap, periode, atau ukuran masukan sesuai konteks. Nilai awal adalah nilai fungsi pada indeks terkecil yang digunakan, misalnya $R_0$ atau $R_1$; maknanya harus ditulis sebelum perhitungan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk relasi orde dua, seperti $R_n=R_{n-1}+R_{n-2}$, umumnya diperlukan dua nilai awal. Tetapkan titik mula cerita, terjemahkan ke indeks, lalu hitung keadaan awal secara langsung. Jika satu periode mengubah jumlah dengan faktor $q$, model $R_{n+1}=qR_n$ dimulai dari nilai yang diketahui pada periode nol atau satu, sesuai definisi soal.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Sebuah tangki kosong pada awal pengamatan, lalu menerima 7 liter air setiap menit. Jika $V_n$ adalah volume tambahan setelah $n$ menit, maka $V_0=0$ dan $V_n=V_{n-1}+7$; akibatnya $V_3=21$ liter.</li><li><strong>Latihan 1:</strong> Sebuah tanaman memiliki 5 daun pada awal pengamatan dan bertambah 2 daun setiap pekan. Nyatakan nilai awal serta relasinya.</li><li><strong>Latihan 2:</strong> Jelaskan nilai yang harus ditetapkan untuk menghitung relasi orde dua yang dimulai pada $n=2$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh menganggap laju penambahan tetap dan tidak membahas perubahan laju atau batas fisik tangki. Penetapan nilai awal tidak dengan sendirinya membuktikan bahwa model cocok untuk semua keadaan nyata.</p>
-  <h4>Keterkaitan</h4><p>Perhatian pada definisi fungsi rekursif berkaitan dengan Lehman, Leighton, dan Meyer (2015), Bab 6, §6.1 dan §6.3. Prinsip penalaran dari kasus awal juga dibahas dalam Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan yang kerap muncul ialah menyamakan “awal pengamatan” dengan satu periode yang telah berlalu, atau memberi nilai nol pada kasus kosong tanpa memeriksa arti besaran. Untuk relasi orde dua, satu nilai awal saja biasanya tidak cukup.</p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan sistem dua persamaan rekursif (A_n untuk papan 3×n penuh dan B_n untuk papan 3×n kurang satu petak sudut) serta menghitung nilai hingga n = 6.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan A_n = 0 untuk setiap n ganjil (karena luas 3n ganjil sementara luas domino 2).</li>
+    <li>Definisi B_n: papan 3×n dengan satu petak sudut dihilangkan.</li>
+    <li>Penurunan sistem: A_n = A_{n-2} + 2B_{n-1} dan B_n = A_{n-1} + B_{n-2}.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rekurensi saling terikat menghubungkan dua barisan atau lebih secara silang sehingga satu langkah membutuhkan informasi dari barisan pendamping.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan A_0 = 1, A_1 = 0, B_0 = 0, B_1 = 1. 2. Gunakan relasi A_n = A_{n-2} + 2B_{n-1} (n≥2) dan B_n = A_{n-1} + B_{n-2} (n≥2). 3. Eliminasi B untuk memperoleh relasi tunggal A_n = 4A_{n-2} − A_{n-4} (n≥4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: A_0=1, A_2=3, A_4 = 4(3)−1 = 11, A_6 = 4(11)−3 = 41 cara mengubin papan 3×6. Latihan: Verifikasi nilai A_4 = 11 secara langsung dari sistem dua barisan menggunakan B_1=1 dan B_3. Kunci: A_2 = A_0+2B_1 = 1+2 = 3; B_3 = A_2+B_1 = 3+1 = 4; A_4 = A_2+2B_3 = 3+8 = 11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas diagonalisasi matriks transfer untuk papan berukuran k × n dengan k ≥ 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas dekomposisi satu-variabel (17.B) ke sistem dua-variabel. Sumber: Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994), Concrete Mathematics, ed. 2, Addison-Wesley, §7.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis A_n = 3A_{n-2} dengan mengasumsikan potongan papan selalu terbelah rapi tiap 2 kolom (melewatkan potongan ber-ekor yang masuk lewat B_{n-1}).</p>
   </details>
+
   <details>
-  <summary><h3>D. Validasi hasil rekursif dengan enumerasi langsung untuk n kecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan pemeriksaan langsung pada ukuran kecil untuk menguji konsistensi model. Enumerasi membantu menemukan kesalahan relasi atau nilai awal, tetapi bukan pengganti pembuktian untuk seluruh ukuran.</p>
+  <summary><h3>D. Teorema Lamé: batas atas jumlah langkah algoritma Euclid lewat Fibonacci</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan salah satu teorema batas kompleksitas tertua dalam matematika terapan menggunakan induksi kuat dan batas bawah Fibonacci.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memeriksa apakah keluaran rekurensi sesuai dengan semua kemungkinan yang dapat didaftar pada kasus kecil.</p>
-  <h4>Poin bahasan</h4><ul><li>Menetapkan objek yang dienumerasi.</li><li>Menghindari hitung ganda dan kemungkinan yang terlewat.</li><li>Membandingkan hasil enumerasi dengan nilai rekurensi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Enumerasi langsung berarti menyusun daftar lengkap kemungkinan yang memenuhi aturan untuk suatu ukuran tertentu. Notasi $S_n$ dapat digunakan untuk banyak susunan yang sah pada ukuran $n$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan aturan dan ukuran kecil, tulis setiap susunan yang sah tepat satu kali, hitung jumlahnya, lalu bandingkan dengan nilai yang diperoleh dari relasi. Untuk tangga langkah satu atau dua, susunan dapat ditulis sebagai urutan angka 1 dan 2 yang jumlahnya sama dengan tinggi tangga.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Untuk empat anak tangga, susunan sah ialah $1+1+1+1$, $1+1+2$, $1+2+1$, $2+1+1$, dan $2+2$. Jumlahnya 5, sesuai $T_4=T_3+T_2=3+2=5$.</li><li><strong>Latihan 1:</strong> Daftarkan semua urutan langkah untuk tiga anak tangga dan bandingkan dengan rekurensi.</li><li><strong>Latihan 2:</strong> Periksa banyak cara membentuk jumlah 4 dari bilangan 1 dan 2 jika urutan dianggap penting.</li></ul>
-  <h4>Batas Cakupan</h4><p>Enumerasi manual hanya praktis untuk ukuran kecil. Kesesuaian pada beberapa kasus tidak membuktikan kebenaran umum, dan ruang kemungkinan yang besar dapat membuat daftar rentan terhadap kelalaian.</p>
-  <h4>Keterkaitan</h4><p>Pemeriksaan ini mendukung pemahaman struktur rekurensi yang dibahas dalam Levin (2021), bagian *Induction* dan *Solving Recurrence Relations*. Pembuktian formal dengan induksi matematis dibahas terpisah oleh Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menganggap daftar lengkap hanya karena beberapa susunan pertama telah ditemukan. Periksa pula apakah urutan memang membedakan hasil: pada tangga, urutan langkah berbeda menghasilkan susunan berbeda.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa jumlah pembagian dalam algoritma Euclid untuk dua bilangan positif a ≥ b dibatasi paling banyak 5 kali banyaknya digit desimal b.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus terburuk terjadi pada pasangan dua bilangan Fibonacci berurutan (F_{n+2}, F_{n+1}).</li>
+    <li>Lema kunci (induksi): jika Euclid(a, b) butuh tepat n langkah pembagian (n ≥ 1), maka a ≥ F_{n+2} dan b ≥ F_{n+1}.</li>
+    <li>Penggunaan batas bawah F_n ≥ φ^{n-2} dan log_10(φ) ≈ 0,20898 &gt; 1/5.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Lamé (1844): untuk 1 ≤ b ≤ a, jika b mempunyai d digit desimal (yakni b &lt; 10^d), maka banyaknya pembagian modulo pada gcd(a, b) ≤ 5d.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Misal gcd(a, b) butuh n langkah (r_0=a, r_1=b, …, r_n≠0, r_{n+1}=0). 2. Induksi mundur: r_n ≥ 1 = F_2, r_{n-1} ≥ 2 = F_3, dan r_i = q_{i+1}r_{i+1}+r_{i+2} ≥ r_{i+1}+r_{i+2} ≥ F_{n-i+1}+F_{n-i} = F_{n-i+2}. 3. Di ujung: b = r_1 ≥ F_{n+1} ≥ φ^{n-1}. 4. Karena b &lt; 10^d, ambil log_10: (n−1)·log_10(φ) &lt; d ⇒ n−1 &lt; d / 0,20898 &lt; 5d ⇒ n ≤ 5d.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk pasangan Fibonacci (89, 55), b = 55 punya d = 2 digit; batas atas Teorema Lamé adalah 5×2 = 10 langkah, dan eksekusi aktual butuh tepat 9 langkah pembagian modulo (9 ≤ 10): (89,55) → (55,34) → (34,21) → (21,13) → (13,8) → (8,5) → (5,3) → (3,2) → (2,1) → (1,0). Latihan: Tentukan batas atas langkah algoritma Euclid untuk pasangan (1000000, 999999) memakai Teorema Lamé. Kunci: b memiliki d = 6 digit; batas atas = 5 × 6 = 30 langkah (aktualnya tepat 2 langkah pembagian modulo: 1000000 mod 999999 = 1, lalu 999999 mod 1 = 0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengulas batas kasus terburuk; analisis rata-rata konstanta Porter/Lochs berada di cabang Teori Bilangan Analitik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan batas Fibonacci (5.B) dan fungsi Euclid (10.C &amp; 12.C) dalam satu puncak teorema. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §4.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis batas bawah b ≥ F_n sehingga meleset satu indeks dari bukti logaritmik.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mengenali asumsi tersembunyi pada batas kapasitas soal cerita</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi asumsi kapasitas yang dapat membatasi penerapan relasi sederhana. Model rekurensi perlu disesuaikan ketika sumber daya, jumlah peserta, atau aturan interaksi membatasi kemungkinan yang sah.</p>
+  <summary><h3>E. Validasi model rekursif terhadap nilai terhitung dan kasus batas</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab pemodelan dengan protokol verifikasi numerik terhadap model hasil penerjemahan verbal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan relasi matematis yang benar di bawah asumsi tertentu dari model yang sesuai dengan keadaan nyata.</p>
-  <h4>Poin bahasan</h4><ul><li>Kapasitas maksimum dan ketersediaan sumber daya.</li><li>Batas jumlah interaksi atau pilihan yang diizinkan.</li><li>Perubahan aturan ketika batas tercapai.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Batas kapasitas ialah nilai maksimum yang dapat ditampung atau digunakan oleh sistem. Misalkan $C$ menyatakan kapasitas dan $X_n$ menyatakan jumlah objek atau interaksi pada tahap ke-$n$; aturan perubahan dapat berbeda saat $X_n$ mencapai $C$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menuliskan aturan tanpa batas, kemudian identifikasi batas yang dinyatakan atau tersirat dalam cerita. Jika jumlah tidak boleh melebihi $C$, model sederhana dapat memerlukan pembatasan, misalnya $X_{n+1}=\min(C,X_n+r)$ untuk penambahan tetap $r$. Pastikan batas tersebut memang sesuai dengan konteks dan satuan.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Sebuah wadah berkapasitas 20 liter berisi 17 liter, lalu menerima 4 liter. Dengan batas kapasitas, volume akhirnya $\min(20,17+4)=20$ liter, bukan 21 liter.</li><li><strong>Latihan 1:</strong> Kursi bus berkapasitas 32 orang. Nyatakan jumlah penumpang setelah tiga kedatangan masing-masing 9 orang jika bus mula-mula kosong.</li><li><strong>Latihan 2:</strong> Sebutkan asumsi yang diperlukan agar model populasi dengan faktor tetap tetap masuk akal selama beberapa periode.</li></ul>
-  <h4>Batas Cakupan</h4><p>Model kapasitas sederhana tidak membahas antrean, kehilangan, waktu tunggu, atau pembagian sumber daya. Untuk situasi yang melibatkan keadaan saling bergantung, satu variabel rekurensi mungkin tidak memadai.</p>
-  <h4>Keterkaitan</h4><p>Kepekaan terhadap definisi dan asumsi membantu membangun relasi rekursif yang bermakna, selaras dengan pembahasan definisi rekursif dalam Lehman, Leighton, dan Meyer (2015), Bab 6. Pembahasan ini tetap berada pada pemodelan matematika diskret dasar.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah meneruskan rumus tanpa batas setelah kapasitas tercapai, atau menganggap batas yang tidak disebutkan sebagai fakta. Nyatakan asumsi secara terbuka dan periksa apakah aturan perubahan tetap berlaku pada setiap tahap.</p>
+  <h4>Tujuan</h4>
+  <p>Menguji kecocokan suatu model rekurensi terhadap tiga titik uji manual independen (kasus nol/satu, kasus tengah, dan kasus degenerasi).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencacahan manual eksplisit (brute force) untuk n kecil guna memverifikasi rumus.</li>
+    <li>Uji konsistensi satuan dan dimensi di ruas kiri maupun kanan.</li>
+    <li>Pengecekan batas ekstrem (contoh parameter d = 0 atau r = 1).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji kewajaran model (sanity check) adalah pemeriksaan apakah model rekursif mengembalikan nilai benar pada kasus khusus yang jawabannya diketahui tanpa rekursi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung manual dua atau tiga kasus terkecil dari deskripsi asli soal. 2. Bandingkan dengan keluaran relasi rekurensi. 3. Bila ada selisih, periksa kembali apakah terdapat kasus beririsan atau terlewat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada model pengubinan 2×n, bila dihitung manual n=3 menghasilkan 3 susunan (VVV, VHH, HHV), cocok dengan T_3 = T_2 + T_1 = 2 + 1 = 3. Latihan: Seorang mahasiswa memodelkan banyak cara naik tangga n anak tangga (langkah 1 atau 2) sebagai a_n = a_{n-1} + a_{n-2} dengan a_1=1, a_2=1. Uji dengan kasus manual n=2 dan perbaiki basisnya. Kunci: Untuk n=2 ada 2 cara (1+1 atau 2), sehingga basis yang benar a_2 = 2 (atau mulai dari a_0=1, a_1=1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Verifikasi titik kecil hanya mendeteksi kesalahan awal dan belum menggantikan pembuktian induksi formal untuk semua n.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung seluruh model Bab 17 sebelum masuk ke kajian kasus penutup Bab 18. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §6.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempercayai persamaan rekurensi tanpa mencocokkan minimal dua nilai kecil terhadap enumerasi manual.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus pembagian uang koin dan prangko</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji representasi nilai uang sebagai jumlah koin, dengan perhatian pada pembuktian bahwa semua nilai di atas ambang tertentu dapat dibentuk. Cakupannya meliputi contoh koin berdenominasi tertentu dan pengantar hasil umum untuk dua denominasi yang relatif prima.</p>
+<summary><h2>Bab 18: Kajian Kasus Menyeluruh — Masalah Tukar Uang Koin dan Frobenius</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh teknik buku dalam satu kajian klasik: representasi nominal uang dengan koin terbatas, contoh tandingan, Teorema Chicken McNugget, serta perbandingan metode induksi kuat lawan WOP.</p>
+
   <details>
-  <summary><h3>A. Masalah prangko Frobenius: setiap nilai $n \ge 8$ sen dari koin 3 dan 5</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa setiap nilai bulat sekurang-kurangnya 8 sen dapat dinyatakan sebagai jumlah koin 3 sen dan 5 sen. Nilai yang lebih kecil diperiksa untuk memahami mengapa batas 8 diperlukan.</p>
+  <summary><h3>A. Perumusan masalah denominasi koin 3 sen dan 5 sen (batas bawah n ≥ 8)</h3></summary>
+  <p><strong>Catatan:</strong> Mencari nilai nominal yang mustahil dan mungkin dibentuk sebelum menulis satu baris bukti pun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bahwa untuk setiap bilangan bulat $n \ge 8$, terdapat bilangan bulat tak negatif $a,b$ sehingga $n=3a+5b$.</p>
-  <h4>Poin bahasan</h4><ul><li>Arti representasi sebagai jumlah koin.</li><li>Pemeriksaan nilai awal.</li><li>Perluasan representasi dengan menambah koin.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan $a$ dan $b$ menyatakan banyaknya koin 3 sen dan 5 sen. Keduanya harus bilangan bulat tak negatif; persamaan $n=3a+5b$ menyatakan bahwa nilai $n$ dapat dibentuk.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Nilai awal $8=3+5$, $9=3+3+3$, dan $10=5+5$ dapat dibentuk. Untuk nilai berikutnya, andaikan $n \ge 8$ telah terbentuk. Karena $n+3$ dapat diperoleh dengan menambahkan satu koin 3 sen, induksi dengan langkah 3 mencakup semua nilai yang kongruen dengan 8, 9, atau 10 modulo 3. Ketiga kelas itu mencakup semua bilangan bulat.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $23=3(1)+5(4)=23$, sehingga 23 sen terbentuk dari satu koin 3 sen dan empat koin 5 sen.</li><li><strong>Latihan 1:</strong> Nyatakan 14 sen menggunakan koin 3 dan 5 sen.</li><li><strong>Latihan 2:</strong> Buktikan bahwa 7 sen tidak dapat dibentuk dari koin tersebut.</li></ul>
-  <h4>Batas Cakupan</h4><p>Pembahasan menganggap jumlah koin tidak terbatas dan nilai setiap koin tetap; biaya transaksi atau ketersediaan fisik koin tidak dikaji.</p>
-  <h4>Keterkaitan</h4><p>Argumen ini memperkenalkan induksi melalui beberapa nilai awal. Kerangka induksi dan prinsip keterurutan dibahas dalam Lehman, Leighton, dan Meyer (2015), Bab 2 dan §5.2–5.3; lihat pula Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menguji beberapa nilai awal saja belum membuktikan pernyataan untuk semua nilai. Langkah induksi harus menjelaskan bagaimana representasi sebelumnya menghasilkan representasi berikutnya.</p>
+  <h4>Tujuan</h4>
+  <p>Memetakan seluruh nominal n ∈ [1, 15] ke status terwakili atau tak terwakili oleh kombinasi 3x + 5y (x, y ∈ ℕ) guna menemukan batas ambang n0 = 8.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar nominal gagal: 1, 2, 4, 7.</li>
+    <li>Munculnya tiga nilai sukses berturut-turut: 8 = 3+5, 9 = 3+3+3, 10 = 5+5.</li>
+    <li>Alasan tiga nilai berurutan cukup untuk mengunci seluruh bilangan bulat selanjutnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah koin Frobenius untuk denominasi positif (a, b) menanyakan himpunan nominal {ax + by : x, y ∈ ℕ} serta bilangan terbesar yang TIDAK dapat dibentuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun tabel nilai n dari 1 sampai 15. 2. Cari x, y ∈ ℕ sehingga 3x + 5y = n. 3. Hentikan pencarian segera setelah menemukan 3 nominal sukses berturut-turut (karena langkah +3 dapat melompat dari ketiga blok tersebut).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tabel [1:✗, 2:✗, 3:✓, 4:✗, 5:✓, 6:✓, 7:✗, 8:✓, 9:✓, 10:✓]. Begitu 8, 9, 10 terpenuhi, 11=8+3, 12=9+3, 13=10+3 otomatis terbentuk. Latihan: Tunjukkan secara langsung bahwa n = 7 tidak dapat dibentuk dari koin 3 sen dan 5 sen. Kunci: Nilai y hanya mungkin 0 atau 1 (sebab 5·2=10&gt;7). Jika y=0, 3x=7 tak punya solusi bulat; jika y=1, 3x=2 tak punya solusi bulat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya meninjau kombinasi tak negatif (tanpa kembalian atau pengurangan koin).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung motivasi lebar basis (2.B) menuju bukti lengkap di Subbab 18.B. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, ed. 8, McGraw-Hill, §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan n0 = 5 hanya karena n=5 dan n=6 bisa dibentuk, melupakan bahwa n = 7 masih gagal.</p>
   </details>
+
   <details>
-  <summary><h3>B. Variasi koin 4 dan 7 sen: menemukan batas ambang terkecil (18 sen)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan bahwa 18 sen adalah nilai terkecil sehingga setiap nilai bulat yang lebih besar atau sama dengannya dapat dibentuk dari koin 4 dan 7 sen. Pembuktian memisahkan kelengkapan semua nilai mulai dari ambang tersebut dari ketidakmungkinan nilai sebelumnya.</p>
+  <summary><h3>B. Pembuktian induksi kuat dengan basis tiga kasus berturut-turut (8, 9, 10)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan dua bentuk bukti lengkap bagi koin 3 dan 5: memakai langkah +3 serta memakai penukaran 5 ↔ 3+3.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa semua nilai bulat $n \ge 18$ dapat ditulis sebagai $4a+7b$, dengan $a,b$ bilangan bulat tak negatif, dan bahwa ambang 18 tidak dapat diperkecil.</p>
-  <h4>Poin bahasan</h4><ul><li>Menentukan beberapa nilai awal berurutan.</li><li>Meneruskan representasi dengan koin 4 sen.</li><li>Memeriksa kegagalan tepat sebelum ambang.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Representasi yang sah berbentuk $n=4a+7b$, dengan $a,b \ge 0$ dan keduanya bilangan bulat. Ambang adalah nilai terkecil $N$ yang membuat setiap bilangan bulat mulai dari $N$ dapat direpresentasikan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Empat nilai berurutan memenuhi $18=7+4+4+3$ bukan representasi yang sah, sehingga perlu dicermati dengan benar: representasi awal yang sah ialah $18=7+7+4$, $19=7+4+4+4$, $20=4+4+4+4+4$, dan $21=7+7+7$. Dari setiap representasi bagi $n$, penambahan satu koin 4 sen membentuk $n+4$. Maka empat kelas residu modulo 4 terus tercakup. Nilai 17 tidak terbentuk: untuk $b=0,1,2$, sisa 17, 10, dan 3 bukan kelipatan 4; jika $b\ge3$, nilai koin 7 saja melebihi 17.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $26=7(2)+4(3)=14+12=26$ sen.</li><li><strong>Latihan 1:</strong> Tunjukkan representasi 22 sen menggunakan koin 4 dan 7 sen.</li><li><strong>Latihan 2:</strong> Periksa apakah 16 sen dapat dibentuk dan jelaskan alasannya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Hasil ini berlaku untuk koin 4 dan 7 sen saja, tanpa batas jumlah koin. Hasil tersebut tidak menyatakan bahwa setiap pasangan denominasi memiliki ambang yang sama.</p>
-  <h4>Keterkaitan</h4><p>Penggunaan beberapa basis berurutan adalah bentuk induksi kuat. Prinsip dan penerapannya berkaitan dengan Lehman, Leighton, dan Meyer (2015), §5.2–5.3, serta Hammack (2018), Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa nilai 17 mustahil hanya karena gagal ditemukan melalui pencarian terbatas. Periksa semua kemungkinan banyak koin 7 sen dan sisa yang harus dibentuk oleh koin 4 sen.</p>
+  <h4>Tujuan</h4>
+  <p>Menulis bukti induksi kuat utuh yang sah tanpa celah untuk ∀n ≥ 8, ∃x, y ∈ ℕ sehingga n = 3x + 5y.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti Cara 1 (tiga basis): basis 8, 9, 10; untuk m ≥ 11, m−3 ∈ [8, m−1] ditambah satu koin 3 sen.</li>
+    <li>Bukti Cara 2 (induksi lemah satu basis): dari n = 8 (3+5), bila ada koin 5 tukar jadi dua koin 3 (+1); bila tidak ada koin 5, tukar tiga koin 3 menjadi dua koin 5 (+1).</li>
+    <li>Perbandingan keringkasan dan verifikasi syarat rentang pada Cara 1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Predikat P(n) menyatakan ∃x, y ∈ ℕ sehingga n = 3x + 5y. Rentang HIK pada Cara 1 adalah 8 ≤ j ≤ k dengan k ≥ 10.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Basis: n=8 (3·1+5·1), n=9 (3·3+5·0), n=10 (3·0+5·2). 2. HIK: untuk semua 8 ≤ j ≤ k (k ≥ 10), P(j) benar. 3. Langkah k+1: karena k ≥ 10, maka 8 ≤ (k+1)−3 = k−2 ≤ k. Menurut HIK, ∃x, y ∈ ℕ dengan k−2 = 3x+5y. Tambahkan 3: k+1 = 3(x+1)+5y dengan x+1, y ∈ ℕ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Membentuk 26 sen dari alur induktif Cara 1: 26 → 23 → 20 → 17 → 14 → 11 → 8 (3+5), sehingga 26 = 3(1+6) + 5(1) = 21 + 5. Latihan: Tunjukkan bahwa untuk Cara 2, saat n = 3x + 5·0 ≥ 8, pasti tersedia minimal tiga koin 3 sen untuk ditukar dua koin 5 sen. Kunci: Jika 3x ≥ 8 dan x ∈ ℕ, maka x ≥ ⌈8/3⌉ = 3, sehingga 3x ≥ 9 dan dapat diganti 3(x−3) + 5·2 = 3x + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian berlaku untuk pasangan tetap (3, 5); perumuman ke pasangan koprima (a, b) sembarang diselesaikan pada Subbab 18.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan secara formal masalah Subbab 18.A dan membandingkan induksi kuat vs biasa (16.B). Sumber: Velleman, D. J. (2019), How to Prove It: A Structured Approach, ed. 3, Cambridge University Press, §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji dua basis (8 dan 9) saat memakai langkah mundur m−3 sehingga kasus m=10 jatuh ke 7.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pembuktian induksi kuat dengan basis berurutan sepanjang koin terkecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa induksi kuat dengan beberapa basis berurutan berguna untuk membuktikan keterbentukan nilai uang. Contoh menggunakan koin 6 dan 11 sen agar ukuran langkah dan jumlah basis terlihat jelas.</p>
+  <summary><h3>C. Perluasan ke koin 4 sen dan 5 sen beserta pencarian contoh tandingan n = 11</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketajaman intuisi batas ambang ketika denominasi naik satu langkah menjadi (4, 5).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan induksi kuat untuk membuktikan bahwa semua nilai mulai dari suatu ambang dapat dibentuk apabila sejumlah nilai awal berurutan telah tersedia.</p>
-  <h4>Poin bahasan</h4><ul><li>Hipotesis untuk semua nilai terdahulu yang memenuhi syarat.</li><li>Panjang rentang basis yang terkait dengan denominasi terkecil.</li><li>Penambahan satu koin untuk memperoleh nilai berikutnya.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Untuk koin 6 dan 11 sen, tulis $n=6a+11b$, dengan $a,b$ bilangan bulat tak negatif. Induksi kuat mengandaikan pernyataan benar bagi semua bilangan bulat dari awal hingga $n$, bukan hanya bagi nilai tepat sebelum $n+1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Nilai 30 sampai 35 dapat dibentuk: $30=5(6)$, $31=11+4(6)$, $32=11+21$ bukan bentuk yang sah, sehingga rentang ini tidak dapat dipakai sebagai basis tanpa pemeriksaan. Rentang basis yang benar ialah 30 sampai 35? Periksa 32: tidak ada kelipatan 11 yang menyisakan kelipatan 6; jadi klaim basis tersebut gagal. Sebagai alternatif yang sahih, gunakan koin 3 dan 7 sen. Karena bilangan Frobenius pasangan ini adalah $3(7)-3-7=11$ (nilai terbesar yang gagal dibentuk), maka seluruh nilai $n\ge12$ dapat dibentuk. Rentang basis berurutan sepanjang denominasi terkecil (3 nilai) adalah 12, 13, dan 14 sen: $12=3(4)$, $13=7+3(2)$, dan $14=7(2)$. Untuk setiap $n\ge15$, langkah induksi kuat mereduksi sasaran menjadi $n-3\ge12$ lalu menambahkan satu koin 3 sen.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $32=7(2)+3(6)=14+18=32$ sen.</li><li><strong>Latihan 1:</strong> Verifikasi representasi untuk 12, 13, dan 14 sen dari koin 3 dan 7 sen, serta buktikan secara eksplisit mengapa 11 sen mustahil dibentuk.</li><li><strong>Latihan 2:</strong> Tulis langkah induksi kuat yang menghasilkan representasi 20 sen dari nilai sebelumnya.</li></ul>
-  <h4>Batas Cakupan</h4><p>Contoh ini menunjukkan skema pembuktian, bukan rumus ambang umum untuk semua pasangan koin. Penentuan ambang harus didukung pemeriksaan basis yang sah.</p>
-  <h4>Keterkaitan</h4><p>Induksi kuat dan prinsip keterurutan dibahas oleh Lehman, Leighton, dan Meyer (2015), Bab 2 serta §5.2–5.3. Definisi rekursif dan induksi struktural merupakan topik terkait dalam Bab 6, tetapi tidak menjadi sasaran bab ini.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan penting ialah menerima rentang basis tanpa memeriksa setiap nilainya. Contoh koin 6 dan 11 sen di atas memperlihatkan bahwa 32 tidak dapat dibentuk, sehingga rentang 30 sampai 35 bukan basis yang sah.</p>
+  <h4>Tujuan</h4>
+  <p>Menemukan contoh tandingan terbesar n = 11 bagi pasangan koin (4, 5) dan membuktikan seluruh n ≥ 12 terwakili dengan empat basis berturut-turut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti langsung 4x + 5y = 11 tak punya solusi di ℕ.</li>
+    <li>Empat basis berturut-turut: 12=3·4, 13=2·4+5, 14=4+2·5, 15=3·5.</li>
+    <li>Kasus khusus ketika FPB(a, b) &gt; 1 (misal koin 4 dan 6): tidak ada ambang batas akhir karena semua bilangan ganjil gagal!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan bilangan bulat positif (a, b) disebut relatif prima (koprima) apabila FPB(a, b) = 1. Bila FPB(a, b) = d &gt; 1, seluruh kelipatan tak-habis-dibagi d gagal terwakili.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji FPB(a, b) sebelum mencari ambang n0. 2. Untuk (4, 5), FPB = 1 sehingga ambang pasti ada. 3. Buktikan 11 mustahil lewat uji y ∈ {0, 1, 2}. 4. Jalankan induksi kuat dari basis [12, 15] dengan langkah +4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada koin (4, 5), nilai 11 tak terwakili (y=0→4x=11, y=1→4x=6, y=2→4x=1). Mulai n=12 semuanya berhasil: 16=12+4, 17=13+4, dst. Latihan: Tentukan bilangan terbesar yang tidak dapat dibentuk oleh koin 6 sen dan 9 sen, bila ada. Kunci: Tidak ada bilangan terbesar karena FPB(6, 9) = 3 &gt; 1; seluruh bilangan tak habis dibagi 3 (seperti 3k+1 dan 3k+2 sebanyak tak berhingga) mustahil dibentuk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji dua denominasi; kasus tiga denominasi (seperti 6, 9, 20 paket McNugget) dibahas sebagai catatan sejarah di 18.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung pasangan (3, 5) ke uji syarat koprima yang wajib bagi Teorema Frobenius. Sumber: Epp, S. S. (2020), Discrete Mathematics with Applications, ed. 5, Cengage Learning, §5.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mencari ambang n0 pada pasangan koin tak koprima seperti (4, 6) tanpa memeriksa FPB terlebih dahulu.</p>
   </details>
+
   <details>
-  <summary><h3>D. Perbandingan metode kasus reduksi vs induksi biasa pada koin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan pembuktian melalui reduksi ke kelas-kelas kasus dengan induksi biasa satu langkah. Kedua metode dapat membuktikan keterbentukan nilai, tetapi asumsi dan langkahnya harus sesuai dengan denominasi yang tersedia.</p>
+  <summary><h3>D. Teorema Chicken McNugget (Frobenius dua bilangan koprima): g(a,b) = ab - a - b</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan dan membuktikan teorema umum Sylvester (1884) untuk dua denominasi koprima sembarang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih bentuk pembuktian yang tepat untuk menunjukkan bahwa nilai uang dalam rentang tertentu dapat dibentuk dari koin.</p>
-  <h4>Poin bahasan</h4><ul><li>Kasus berdasarkan sisa pembagian.</li><li>Induksi biasa dengan langkah tetap.</li><li>Kecocokan basis dengan operasi penambahan koin.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Jika denominasi terkecil adalah $d$, penambahan satu koin terkecil mengubah nilai $n$ menjadi $n+d$. Induksi biasa satu langkah biasanya menghubungkan $n$ dengan $n+1$; reduksi kasus dapat mengelompokkan nilai menurut sisa modulo $d$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk koin 3 dan 5 sen, basis 8, 9, dan 10 mencakup tiga sisa modulo 3. Masing-masing nilai dapat diteruskan dengan menambahkan 3 sen. Ini menyerupai tiga rantai induksi biasa, satu untuk setiap kelas residu. Namun, langkah tunggal dari $n$ ke $n+1$ tidak sah dengan sekadar menambahkan koin 3 sen. Pilihan lain ialah induksi kuat: untuk $n\ge11$, nilai $n-3\ge8$ telah tercakup, sehingga satu koin 3 sen menghasilkan $n$.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $29=3(3)+5(4)=9+20=29$ sen, menunjukkan kombinasi yang mengikuti bentuk representasi koin 3 dan 5 sen.</li><li><strong>Latihan 1:</strong> Kelompokkan 20 sampai 25 menurut sisa modulo 3.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa menambahkan satu koin 3 sen bukan langkah dari $n$ ke $n+1$.</li></ul>
-  <h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada pembuktian keterbentukan nilai; efisiensi algoritme untuk mencari kombinasi koin tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Lehman, Leighton, dan Meyer (2015), §5.2–5.3, membahas induksi kuat. Levin (2021), bagian *Induction*, juga menjadi rujukan untuk membedakan bentuk argumen induktif.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menyamakan langkah induksi dengan perubahan nilai yang tidak dapat dihasilkan oleh koin. Tentukan terlebih dahulu apakah langkahnya menambah satu unit, satu denominasi, atau memakai nilai terdahulu melalui induksi kuat.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan rumus bilangan Frobenius g(a, b) = ab − a − b untuk setiap pasangan koprima a, b ≥ 2 serta memverifikasi bahwa semua n &gt; ab − a − b dapat dibentuk.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan g(a, b) = ab − a − b (cocok dengan (3,5): 15−3−5=7 dan (4,5): 20−4−5=11).</li>
+    <li>Bukti bagian 1: ab − a − b tak dapat dibentuk memakai kontradiksi ax + by = ab − a − b ⇒ a(x+1) + b(y+1) = ab.</li>
+    <li>Bukti bagian 2: untuk n ≥ (a−1)(b−1), kelas residu modulo a menjamin ∃y ∈ {0,…,a−1} sehingga n − by ≥ 0 dan habis dibagi a.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan Frobenius g(a, b) adalah bilangan bulat terbesar yang tidak dapat dinyatakan sebagai ax + by dengan x, y ∈ ℕ. Ambang suksesnya adalah c(a, b) = g(a, b) + 1 = (a−1)(b−1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bukti g gagal: Andaikan ax+by = ab−a−b dengan x,y≥0. Tulis a(x+1)+b(y+1)=ab. Maka a | b(y+1); karena FPB(a,b)=1, a | (y+1). Karena y+1 ≥ 1, wajib y+1 ≥ a ⇒ b(y+1) ≥ ab ⇒ a(x+1) ≤ 0, kontradiksi dengan x ≥ 0. 2. Bukti n &gt; g berhasil: Pilih y ∈ {0,…,a−1} sehingga by ≡ n (mod a) (unik karena FPB(a,b)=1). Maka n − by = ax dengan x bulat; cek ax = n − by ≥ (ab−a−b+1) − b(a−1) = 1 − a &gt; −a, sehingga x &gt; −1 ⇒ x ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk koin (5, 7) (koprima): g(5,7) = 35−5−7 = 23; semua nominal ≥ 24 pasti dapat dibentuk (24=2·5+2·7, 25=5·5, 26=5+3·7, 27=4·5+7, 28=4·7). Latihan: Hitung bilangan Frobenius untuk pasangan koprima (6, 11) dan tunjukkan representasi 6 nominal mulai ambang suksesnya. Kunci: g(6,11) = 66−6−11 = 49; ambang sukses = 50. 50=1·6+4·11, 51=3·6+3·11, 52=5·6+2·11, 53=7·6+1·11, 54=9·6, 55=5·11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rumus tertutup Frobenius untuk tiga denominasi atau lebih (masalah NP-hard umum); kasus klasik paket Chicken McNugget (6, 9, 20) memberi g = 43 sebagai catatan sejarah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis kongruensi modulo, lema Euclid, dan induksi kuat dalam satu puncak teori buku ini. Sumber: Ramírez Alfonsín, J. L. (2005), The Diophantine Frobenius Problem, Oxford University Press, Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis rumus g(a, b) = (a−1)(b−1) padahal (a−1)(b−1) = ab − a − b + 1 adalah bilangan terkecil yang BISA dibentuk, bukan yang terbesar gagal.</p>
   </details>
+
   <details>
-  <summary><h3>E. Generalisasi dan batas kajian: pengantar Teorema Chicken McNugget</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan hubungan antara pasangan denominasi relatif prima dan nilai terbesar yang tidak dapat dibentuk. Hasil tersebut memberi konteks umum, tetapi pembuktian lengkap dan perluasannya berada di luar kajian kasus utama.</p>
+  <summary><h3>E. Perbandingan metode loncatan koin terhadap pembuktian WOP dan keterbatasan praktis</h3></summary>
+  <p><strong>Catatan:</strong> Menutup seluruh buku dengan membandingkan bukti induksi kuat vs WOP vs aritmetika modular pada masalah koin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali pernyataan Teorema Chicken McNugget untuk dua bilangan bulat positif yang relatif prima serta memahami batas penggunaannya.</p>
-  <h4>Poin bahasan</h4><ul><li>Syarat relatif prima.</li><li>Rumus nilai terbesar yang tidak terwakili.</li><li>Perbedaan antara hasil dua denominasi dan kasus lebih banyak denominasi.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Dua bilangan positif $a$ dan $b$ relatif prima jika $\gcd(a,b)=1$. Nilai yang dapat dibentuk ialah $ax+by$, dengan $x,y$ bilangan bulat tak negatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Teorema menyatakan bahwa nilai terbesar yang tidak dapat ditulis sebagai $ax+by$ adalah $ab-a-b$, jika $a$ dan $b$ relatif prima. Untuk 4 dan 9, nilai tersebut ialah $4(9)-4-9=23$. Nilai 23 tidak terwakili: jika $y=0,1,2$, sisa setelah mengurangi $9y$ berturut-turut 23, 14, dan 5, tidak satu pun kelipatan 4; untuk $y\ge3$, nilai $9y$ melebihi 23. Setelah batas ini, teorema menjamin semua nilai lebih besar dapat dibentuk.</p>
-  <h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> $35=4(2)+9(3)=8+27=35$; pasangan 4 dan 9 memenuhi syarat relatif prima.</li><li><strong>Latihan 1:</strong> Hitung nilai terbesar yang tidak terwakili untuk pasangan 5 dan 8.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa rumus tersebut tidak langsung berlaku bagi pasangan 6 dan 9.</li></ul>
-  <h4>Batas Cakupan</h4><p>Rumus hanya dinyatakan untuk dua denominasi yang relatif prima. Kasus lebih dari dua denominasi dan bukti umum teorema tidak dikembangkan di sini.</p>
-  <h4>Keterkaitan</h4><p>Levin (2021), bagian *Solving Recurrence Relations*, memberi konteks bagi kajian diskret terkait, sedangkan bagian *Induction* mendukung pembuktian bertahap. Definisi rekursif fungsi bilangan bulat dibahas terpisah oleh Lehman, Leighton, dan Meyer (2015), §6.1 dan §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Jangan menerapkan rumus tanpa memeriksa bahwa kedua denominasi relatif prima. Pasangan yang memiliki pembagi bersama tidak dapat membentuk nilai yang bukan kelipatan pembagi tersebut.</p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan kelebihan dan batas praktis tiga pendekatan pembuktian masalah koin (loncatan induksi kuat, penyangkalan minimum WOP, dan residu modulo).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Induksi kuat + basis a kasus: paling konstruktif untuk menghasilkan kombinasi koin nyata.</li>
+    <li>WOP: ambil nominal m ≥ (a−1)(b−1) terkecil yang gagal; menunjukkan m−a gagal memberi kontradiksi ringkas.</li>
+    <li>Aritmetika modular: paling cepat menghasilkan rumus tertutup g(a, b) tanpa menghitung daftar basis panjang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi algoritmik vs keringkasan pembuktian: bukti eksistensi memberi jaminan ada, sedangkan prosedur loncatan induksi memberikan langkah nyata membangun solusi (x, y).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk a kecil (≤ 5): pakai induksi kuat langsung dengan basis berturut-turut. 2. Untuk pembuktian umum (a, b) koprima: pakai kelas residu modulo a. 3. Perhatikan bahwa rumus Frobenius hanya menyatakan keberadaan, belum meminimalkan jumlah koin (greedy problem).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada denominasi (1, 3, 4), target 6 sen dipecahkan oleh algoritma tamak (greedy) sebagai 4+1+1 (3 koin), padahal solusi optimal adalah 3+3 (2 koin). Ini menegaskan batas praktis: bukti representasi tidak menjamin optimalitas jumlah koin! Latihan: Tulis sketsa 4 baris pembuktian ulang 'n ≥ 8 dapat dibentuk dari 3 dan 5' menggunakan WOP. Kunci: Misalkan S={n≥8 : n gagal} ≠ ∅ dan m=min(S). Cek manual m ∉ {8,9,10} sehingga m ≥ 11. Maka m−3 ≥ 8 dan m−3 ∉ S, sehingga m−3 = 3x+5y ⇒ m = 3(x+1)+5y ∉ S, kontradiksi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Algoritma optimasi jumlah koin minimum (dynamic programming coin-change) dibahas pada cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan 18 bab buku 'Induksi Kuat dan Definisi Rekursif' dengan menyatukan seluruh metode dari Bab 1 hingga Bab 18. Sumber: Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015), Mathematics for Computer Science, MIT OpenCourseWare, §2.2 &amp; §5.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa karena suatu himpunan denominasi koprima pasti membentuk semua nominal besar, algoritma mengambil koin terbesar terlebih dahulu selalu memberi jumlah koin paling sedikit.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Kajian tiga denominasi: masalah paket Chicken McNugget (6, 9, 20)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas intuisi koin dua denominasi ke masalah sejarah nyata tiga denominasi (6, 9, 20) dengan batas ambang n ≥ 44.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dengan induksi kuat dan enam basis berturut-turut bahwa setiap bilangan bulat n ≥ 44 dapat dinyatakan sebagai 6x + 9y + 20z (x, y, z ∈ ℕ), sementara n = 43 tidak dapat dibentuk.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan syarat FPB(6, 9, 20) = 1 tetap cukup walau FPB(6, 9) = 3.</li>
+    <li>Enam basis berturut-turut: 44=4·6+20, 45=5·9, 46=6+2·20, 47=3·9+20, 48=8·6, 49=9+2·20.</li>
+    <li>Bukti cepat bahwa 43 gagal: uji nilai z ∈ {0, 1, 2} terhadap kelipatan 3.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan Frobenius tiga variabel g(6, 9, 20) = 43 adalah nominal terbesar yang tidak memiliki solusi bulat nonnegatif pada persamaan 6x + 9y + 20z = n.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bukti 43 gagal: 6x+9y selalu habis dibagi 3, sehingga 43 − 20z harus habis dibagi 3. Cek z=0→43 (sisa 1), z=1→23 (sisa 2), z=2→3 (sisa 0, tetapi 6x+9y=3 mustahil sebab min&gt;0 adalah 6). Untuk z≥3, 20z≥60&gt;43. 2. Basis: 44=4(6)+20, 45=5(9), 46=6+2(20), 47=3(9)+20, 48=8(6), 49=9+2(20). 3. Langkah induktif m≥50: gunakan m−6 ∈ [44, m−1] ditambah satu paket 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Membentuk 61 potong: 61 = 49 + 2(6) = 2(6) + 9 + 2(20) = 12 + 9 + 40. Latihan: Buktikan apakah n = 42 dapat dibentuk dari paket (6, 9, 20) dan bandingkan dengan n = 43. Kunci: 42 = 7·6 = 4·6+2·9 dapat dibentuk; sedangkan 43 mustahil sehingga 43 adalah bilangan Frobeniusnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma umum komputasi g(a, b, c) untuk tiga bilangan sembarang karena tidak ada rumus polinomial sederhana yang berlaku universal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian kajian kasus koin Bab 18 dan menghubungkan kembali ke aritmetika modular Subbab 18.D. Sumber: Ramírez Alfonsín, J. L. (2005), The Diophantine Frobenius Problem, Oxford University Press, Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis kombinasi basis 44 dengan mengira 6 dan 9 sendiri bisa membentuk bilangan bukan kelipatan 3 tanpa memakai paket 20.</p>
+  </details>
+
 </details>
 
-<h2>Daftar Pustaka Utama</h2>
-
-<ol>
-  <li>Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015). <em>Mathematics for Computer Science</em> (MIT 6.042J, Spring 2015), Bab 2 (<em>The Well Ordering Principle</em>), Bagian 5.2–5.3 (<em>Strong Induction</em>), dan Bab 6 (<em>Recursive Data Types</em>: §6.1 <em>Recursive Definitions and Structural Induction</em>, §6.3 <em>Recursive Functions on Nonnegative Integers</em>). Massachusetts Institute of Technology OpenCourseWare. <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf</a></li>
-  <li>Hammack, R. (2018). <em>Book of Proof</em> (edisi ke-3), Bab 10 (<em>Mathematical Induction</em>, termasuk induksi kuat dan bukti dengan contoh penyangkal terkecil). Virginia Commonwealth University. <a href="https://richardhammack.github.io/BookOfProof/Main.pdf">https://richardhammack.github.io/BookOfProof/Main.pdf</a></li>
-  <li>Levin, O. (2021). <em>Discrete Mathematics: An Open Introduction</em> (edisi ke-3), Bagian <em>Induction</em> (<a href="https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html">https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html</a>) dan Bagian <em>Solving Recurrence Relations</em> (<a href="https://math.oscarlevin.com/discrete-book/sec_recurrence.html">https://math.oscarlevin.com/discrete-book/sec_recurrence.html</a>). University of Northern Colorado.</li>
-</ol>
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Berlekamp, E. R., Conway, J. H., &amp; Guy, R. K. (2001). <em>Winning Ways for Your Mathematical Plays</em>, Vol. 1. A K Peters.</li>
+  <li>Brilliant Math &amp; Science Wiki. <em>The Well-ordering Principle</em>. https://brilliant.org/wiki/the-well-ordering-principle/</li>
+  <li>Epp, S. S. (2020). <em>Discrete Mathematics with Applications</em>, ed. 5. Cengage Learning. ISBN 978-93-5573-102-9.</li>
+  <li>Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994). <em>Concrete Mathematics</em>, ed. 2. Addison-Wesley.</li>
+  <li>Lehman, E., Leighton, F. T., &amp; Meyer, A. R. (2015). <em>Mathematics for Computer Science</em>. MIT OpenCourseWare (CC BY-NC-SA 3.0). https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf</li>
+  <li>Ramírez Alfonsín, J. L. (2005). <em>The Diophantine Frobenius Problem</em>. Oxford University Press.</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em>, ed. 8. McGraw-Hill Education.</li>
+  <li>Steele, J. M. (2004). <em>The Cauchy-Schwarz Master Class</em>. Cambridge University Press.</li>
+  <li>Velleman, D. J. (2019). <em>How to Prove It: A Structured Approach</em>, ed. 3. Cambridge University Press. ISBN 978-1-108-42418-9.</li>
+  <li>Wythoff, W. A. (1907). A modification of the game of Nim. <em>Nieuw Archief voor Wiskunde</em>, 7, 199–202.</li>
+</ul>
