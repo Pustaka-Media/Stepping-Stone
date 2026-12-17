@@ -1850,7 +1850,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Klaim “akar kuadrat 2 rasional” tidak terbukti oleh argumen: “Andaikan akar kuadrat 2 irasional; berarti akar kuadrat 2 irasional, jadi kontradiksi.” <strong>Periksa kelemahan bukti berikut:</strong> simpulan hanya mengulang asumsi, bukan menghasilkan pertentangan. Klaim tersebut salah: akar kuadrat 2 irasional.</li>
-<li><strong>Latihan 1:</strong> Apakah “andaikan 5 genap; 5 ganjil, jadi kontradiksi” membuktikan 5 ganjil? <strong>Kunci:</strong> Tidak. Asumsi 5 genap dan fakta 5 ganjil memang bertentangan, sehingga pola itu justru membuktikan 5 tidak genap, bukan klaim 5 ganjil melalui negasi yang tepat.</li>
+<li><strong>Latihan 1:</strong> Apakah “andaikan 5 genap; 5 ganjil, jadi kontradiksi” membuktikan 5 ganjil? <strong>Kunci:</strong> Tidak. Asumsi 5 genap dan fakta 5 ganjil memang bertentangan, sehingga pola itu justru membuktikan 5 tidak genap, penalaran sirkular karena mengandaikan 5 genap lalu langsung memakai kesimpulan 5 ganjil sebagai premis pertentangan tanpa bukti (misalnya $5=2(2)+1$).</li>
 <li><strong>Latihan 2:</strong> Apakah asumsi n&gt;0 dan simpulan n²&gt;0 saling bertentangan? <strong>Kunci:</strong> Tidak. Keduanya sejalan; langkah itu tidak menghasilkan kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -3083,7 +3083,7 @@
 <p>Andaikan pernyataan yang hendak dibuktikan salah, lalu tulis bilangan terkait dalam bentuk genap atau ganjil. Turunkan akibat aljabarnya sampai bertentangan dengan asumsi awal atau paritas yang telah ditetapkan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=2. Andaikan ada. Jika n genap, n=2k sehingga 2k²=1, mustahil karena ruas kiri genap. Jika n ganjil, n=2k+1 sehingga 2k(k+1)=1; karena k dan k+1 berurutan, salah satunya genap, jadi ruas kiri habis dibagi 4, bertentangan dengan nilainya 1. Jadi tidak ada n demikian.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²=2. Andaikan ada. Jika n genap, n=2k sehingga 2k²=1, mustahil karena ruas kiri genap. Jika n ganjil, n=2k+1 sehingga 4k(k+1)=1; karena k dan k+1 berurutan, salah satunya genap, jadi ruas kiri habis dibagi 4, bertentangan dengan nilainya 1. Jadi tidak ada n demikian.</li>
 <li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat n dengan n²=6. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k dan 2k²=3, mustahil karena ruas kiri genap. Jika n ganjil, kuadratnya ganjil, sedangkan 6 genap. Kedua kemungkinan bertentangan, jadi tidak ada solusi bulat.</li>
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n²=10. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k memberi 2k²=5, mustahil karena ruas kiri genap. Jika n ganjil, n² ganjil, bertentangan dengan 10 yang genap. Jadi tidak ada solusi bulat.</li>
 </ul>
