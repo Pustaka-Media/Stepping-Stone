@@ -240,7 +240,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Buktikan jika $n^2$ ganjil, maka $n$ ganjil. Gunakan kontraposisi: jika $n$ tidak ganjil, maka $n^2$ tidak ganjil. Untuk $n\in\mathbb Z$, tidak ganjil berarti genap, sehingga $n=2k$ untuk suatu $k\in\mathbb Z$. Maka $n^2=4k^2=2(2k^2)$ genap. Jadi kontraposisi benar, dan implikasi yang diminta terbukti.</li>
-    <li><strong>Latihan 1:</strong> Buktikan jika $n^2$ ganjil, maka $n$ ganjil, dengan mengenali bentuk yang lebih mudah dibuktikan. <strong>Kunci:</strong> Ambil kontraposisi. Jika $n$ genap, tulis $n=2k$ untuk $k\in\mathbb Z$. Maka $n^2=2(2k^2)$ genap. Jadi kontraposisinya benar dan pernyataan asal berlaku.</li>
+    <li><strong>Latihan 1:</strong> Buktikan melalui kontraposisi bahwa jika $3n+1$ genap, maka $n$ ganjil. <strong>Kunci:</strong> Andaikan $n$ genap, sehingga $n=2k$ dengan $k\in\mathbb{Z}$. Maka $3n+1=3(2k)+1=2(3k)+1$, yang merupakan bilangan ganjil. Kontraposisi terbukti, sehingga klaim asal berlaku.</li>
     <li><strong>Latihan 2:</strong> Apakah “jika $n$ genap, maka $n^2$ genap” boleh dibalik menjadi “jika $n^2$ genap, maka $n$ genap” tanpa bukti? <strong>Kunci:</strong> Tidak. Pernyataan kedua adalah kebalikan, bukan pernyataan yang sama. Ia memerlukan bukti tersendiri; salah satu jalannya ialah membuktikan kontraposisinya: jika $n$ ganjil, maka $n^2$ ganjil. Untuk $n=2k+1$, $n^2=4k^2+4k+1=2(2k^2+2k)+1$, sehingga ganjil.</li>
   </ul>
 
@@ -253,7 +253,7 @@
   <h4>Kesalahan umum</h4>
   <p>Kesalahan utama ialah menganggap $P\Rightarrow Q$ otomatis membuktikan $Q\Rightarrow P$. Perbaiki dengan menuliskan hipotesis dan target secara eksplisit, atau gunakan kontraposisi yang benar-benar setara.</p>
 
-  <p><strong>Catatan:</strong> Sumber: Hammack, R. (2018), Book of Proof, Bab 4.</p>
+  <p><strong>Catatan:</strong> Pastikan penulis selalu menegaskan arah implikasi dan negasi yang benar saat menutup bukti kontraposisi.</p>
 
   </details>
 
@@ -536,11 +536,11 @@
   <p>Ambil $a,b\in\mathbb Z$. Untuk membuktikan hasil operasi genap, susun hasil sebagai $2m$ dengan $m\in\mathbb Z$; untuk membuktikan hasil ganjil, susun sebagai $2m+1$. Jika $a=2r$ dan $b=2s+1$, maka jumlah maupun selisihnya memiliki satu suku ganjil yang tersisa setelah faktor $2$ dikeluarkan. Parameter hasil, misalnya $r-s-1$, tetap bulat karena tertutup terhadap penjumlahan dan pengurangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ganti setiap operand dengan bentuk definisinya. 2. Lakukan operasi dan kelompokkan suku yang memuat faktor $2$. 3. Tunjukkan parameter yang tersisa bulat. Secara umum, $2r+2s=2(r+s)$ dan $(2r+1)+(2s+1)=2(r+s+1)$. Untuk pengurangan, $(2r+1)-(2s+1)=2(r-s)$, sedangkan $(2r)-(2s+1)=2(r-s-1)$.</p>
+  <p>1. Ganti setiap operand dengan bentuk definisinya. 2. Lakukan operasi dan kelompokkan suku yang memuat faktor $2$. 3. Tunjukkan parameter yang tersisa bulat. Secara umum, $2r+2s=2(r+s)$ dan $(2r+1)+(2s+1)=2(r+s+1)$. Untuk pengurangan, $(2r+1)-(2s+1)=2(r-s)$, sedangkan $(2r)-(2s+1)=2(r-s-1)+1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li><strong>Contoh:</strong> Buktikan selisih bilangan ganjil $31$ dan $12$ ganjil. Tulis $31=2(15)+1$ dan $12=2(6)$. Maka $31-12=2(15-6-1)+1=2(8)+1$, sehingga selisihnya ganjil.</li>
+    <li><strong>Contoh:</strong> Buktikan selisih bilangan ganjil $31$ dan $12$ ganjil. Tulis $31=2(15)+1$ dan $12=2(6)$. Maka $31-12=2(15-6)+1=2(9)+1=19$, sehingga selisihnya ganjil.</li>
     <li><strong>Latihan 1:</strong> Buktikan jumlah bilangan genap dan ganjil genap? <strong>Kunci:</strong> Pernyataan salah. Jika $a=2r$ dan $b=2s+1$, maka $a+b=2(r+s)+1$, yang ganjil.</li>
     <li><strong>Latihan 2:</strong> Tentukan paritas $u-v$ jika $u,v$ genap. <strong>Kunci:</strong> Tulis $u=2r$, $v=2s$. Maka $u-v=2(r-s)$, genap.</li>
   </ul>
@@ -1006,8 +1006,8 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Buktikan $2(a+3)+a-1=4a+5-(a-2)$. Ruas kiri menyederhana menjadi $3a+5$. Ruas kanan menjadi $4a+5-a+2=3a+7$, sehingga pernyataan ini tidak benar. Contoh ini menunjukkan bahwa bentuk bersama yang berbeda tidak membuktikan kesamaan; untuk bentuk yang benar, ubah ruas kanan menjadi $4a+3-(a-2)=3a+5$. Maka kedua ruas sama dengan $3a+5$.</li>
-    <li><strong>Latihan 1:</strong> Buktikan $5(p-1)+2p=3p+2(p-1)-3$. <strong>Kunci:</strong> Ruas kiri $=5p-5+2p=7p-5$. Ruas kanan $=3p+2p-2-3=5p-5$. Karena hasilnya berbeda, pernyataan tersebut salah, misalnya saat $p=0$.</li>
-    <li><strong>Latihan 2:</strong> Buktikan $2(q+4)+3q=4q+2(q+2)$. <strong>Kunci:</strong> Ruas kiri $=2q+8+3q=5q+8$. Ruas kanan $=4q+2q+4=6q+4$. Kesamaan tidak berlaku umum, misalnya $q=0$ memberi $8\ne4$.</li>
+    <li><strong>Latihan 1:</strong> Periksa apakah persamaan berikut merupakan identitas: $5(p-1)+2p=3p+2(p-1)-3$. <strong>Kunci:</strong> Ruas kiri $=5p-5+2p=7p-5$. Ruas kanan $=3p+2p-2-3=5p-5$. Karena hasilnya berbeda, pernyataan tersebut salah, misalnya saat $p=0$.</li>
+    <li><strong>Latihan 2:</strong> Periksa apakah persamaan berikut merupakan identitas: $2(q+4)+3q=4q+2(q+2)$. <strong>Kunci:</strong> Ruas kiri $=2q+8+3q=5q+8$. Ruas kanan $=4q+2q+4=6q+4$. Kesamaan tidak berlaku umum, misalnya $q=0$ memberi $8\ne4$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -1683,8 +1683,8 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Jika $p\mid q$ dan $r\mid s$, buktikan $pr\mid qs$. Dari hipotesis diperoleh $q=pi$ dan $s=rj$ untuk $i,j\in\mathbb Z$. Karena $p\ne0$ dan $r\ne0$, maka $pr\ne0$. Selanjutnya $qs=(pi)(rj)=pr(ij)$, dan $ij\in\mathbb Z$. Jadi $pr\mid qs$.</li>
-    <li><strong>Latihan 1:</strong> Jika $x\mid y$ dan $z\mid w$, tunjukkan $xz\mid yw$. <strong>Kunci:</strong> Ada $i,j\in\mathbb Z$ sehingga $y=xi$ dan $w=zj$. Karena $x,z\ne0$, $xz\ne0$. Maka $yw=xz(ij)$ dengan $ij\in\mathbb Z$, sehingga $xz\mid yw$.</li>
-    <li><strong>Latihan 2:</strong> Jika $a\mid b$ dan $c\mid d$, tunjukkan $ac\mid(bd)$. <strong>Kunci:</strong> Tulis $b=ai$, $d=cj$ untuk $i,j\in\mathbb Z$. Karena $a,c\ne0$, $ac\ne0$, dan $bd=(ai)(cj)=ac(ij)$. Maka $ac\mid bd$.</li>
+    <li><strong>Latihan 1:</strong> Jika $a\mid b$ dan $a\mid c$ dengan $a\ne 0$, buktikan bahwa $a\mid(2b+3c)$. <strong>Kunci:</strong> Tulis $b=ak_1$ dan $c=ak_2$ dengan $k_1,k_2\in\mathbb{Z}$ berbeda. Maka $2b+3c=a(2k_1+3k_2)$. Karena $2k_1+3k_2\in\mathbb{Z}$, diperoleh $a\mid(2b+3c)$.</li>
+    <li><strong>Latihan 2:</strong> Jika $m$ genap dan $n$ ganjil, buktikan bahwa $mn$ genap dengan dua indeks terpisah. <strong>Kunci:</strong> Tulis $m=2r$ dan $n=2s+1$ untuk $r,s\in\mathbb{Z}$. Maka $mn=2r(2s+1)=2(r(2s+1))$. Karena $r(2s+1)\in\mathbb{Z}$, $mn$ genap.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2066,7 +2066,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Pernyataan “Jika hasil kali dua bilangan bulat $a$ dan $b$ ganjil, maka $a$ dan $b$ ganjil” memiliki kontraposisi: “Jika $a$ tidak ganjil atau $b$ tidak ganjil, maka hasil kali $ab$ tidak ganjil.” Untuk bilangan bulat, “tidak ganjil” berarti genap. Jadi bentuknya: jika $a$ genap atau $b$ genap, maka $ab$ genap.</li>
-    <li><strong>Latihan 1:</strong> Tuliskan kontraposisi “Jika $x>7$, maka $x^2>49$.” <strong>Kunci:</strong> Jika $x^2\le49$, maka $x\le7$. Ini memakai fakta bahwa $x^2\le49$ tidak selalu berarti $x\le7$? Koreksi: kontraposisi tepatnya adalah “Jika $x^2\le49$, maka $x\le7$” hanya jika hipotesis asal dibatasi $x\ge0$. Tanpa batasan itu implikasi asal tetap benar, tetapi kontraposisinya tetap benar: dari $x^2\le49$ memang tidak selalu $x\le7$ (misalnya $x=-8$ tidak memenuhi antecedent; $x=-2$ memenuhi dan hasilnya benar). Untuk $x=-7$, benar. Jadi kunci: Jika $x^2\le49$, maka $x\le7$.</li>
+    <li><strong>Latihan 1:</strong> Tulis bentuk kontraposisi dari pernyataan: jika $x>7$, maka $x^2>49$. <strong>Kunci:</strong> Jika $x^2\le 49$, maka $x\le 7$. (Penjelasan: $x^2\le 49$ setara dengan $-7\le x\le 7$, sehingga $x\le 7$ selalu berlaku.)</li>
     <li><strong>Latihan 2:</strong> Tuliskan kontraposisi “Jika suatu bilangan bulat habis dibagi 10, maka digit satuannya 0.” <strong>Kunci:</strong> Jika digit satuannya bukan 0, maka bilangan bulat itu tidak habis dibagi 10.</li>
   </ul>
 
@@ -2533,7 +2533,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Buktikan bahwa jika $n^2$ genap, maka $n$ genap. Andaikan $n$ ganjil. Tulis $n=2k+1$. Perhitungan di atas menunjukkan $n^2=2(2k^2+2k)+1$, sehingga ganjil. Dengan kontraposisi, klaim asal benar.</li>
-    <li><strong>Latihan 1:</strong> Buktikan bahwa jika $m^2$ genap, maka $m$ genap. <strong>Kunci:</strong> Kontraposisinya: jika $m$ ganjil, tulis $m=2r+1$. Maka $m^2=2(2r^2+2r)+1$ ganjil. Jadi implikasi asal benar.</li>
+    <li><strong>Latihan 1:</strong> Buktikan melalui kontraposisi bahwa jika $n^2+1$ ganjil, maka $n$ genap. <strong>Kunci:</strong> Andaikan $n$ ganjil, sehingga $n=2k+1$ untuk suatu $k\in\mathbb{Z}$. Maka $n^2+1=(2k+1)^2+1=4k^2+4k+2=2(2k^2+2k+1)$, yang genap. Kontraposisi terbukti, sehingga klaim asal benar.</li>
     <li><strong>Latihan 2:</strong> Tunjukkan bahwa jika $4\mid n^2$, maka $n$ genap. <strong>Kunci:</strong> Kontraposisinya: jika $n$ ganjil, $n=2k+1$, maka $n^2=4k(k+1)+1$. Jadi $n^2$ bersisa $1$ saat dibagi $4$, sehingga $4\nmid n^2$. Karena $4\ne0$, notasi keterbagian sah. Kontraposisi membuktikan klaim.</li>
   </ul>
 
@@ -2574,7 +2574,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li><strong>Contoh:</strong> Untuk membuktikan bahwa jika $x^2$ ganjil maka $x$ ganjil, andaikan $x$ genap. Ada $t\in\mathbb Z$ dengan $x=2t$, sehingga $x^2=2(2t^2)$ genap. Ini membuktikan kontraposisi, jadi klaim asal berlaku.</li>
-    <li><strong>Latihan 1:</strong> Buktikan bahwa jika $r^2$ ganjil maka $r$ ganjil. <strong>Kunci:</strong> Andaikan $r$ genap, sehingga $r=2s$ untuk $s\in\mathbb Z$. Maka $r^2=2(2s^2)$ genap, bukan ganjil. Kontraposisi terbukti.</li>
+    <li><strong>Latihan 1:</strong> Buktikan melalui kontraposisi bahwa jika $n^3$ ganjil, maka $n$ ganjil. <strong>Kunci:</strong> Andaikan $n$ genap, sehingga $n=2k$ untuk suatu $k\in\mathbb{Z}$. Maka $n^3=(2k)^3=8k^3=2(4k^3)$, yang genap. Kontraposisi terbukti, sehingga klaim asal benar.</li>
     <li><strong>Latihan 2:</strong> Buktikan bahwa jika $y^2$ ganjil maka $y$ tidak habis dibagi $2$. <strong>Kunci:</strong> Kontraposisinya: jika $2\mid y$, maka $y=2u$ untuk suatu $u\in\mathbb Z$, sehingga $y^2=2(2u^2)$ dan $2\mid y^2$. Jadi $y^2$ tidak ganjil. Di sini $2\ne0$, maka notasi $2\mid y$ sah.</li>
   </ul>
 
@@ -3599,7 +3599,7 @@
   <ul>
     <li><strong>Contoh:</strong> Tinjau bukti: “Andaikan $q$ bilangan rasional. Tulis $q=a/b$ dengan $a,b\in\mathbb Z$ dan $b\ne0$. Maka $3q=3a/b$ rasional, sebab $3a\in\mathbb Z$ dan penyebutnya tetap bukan nol.” Daftar periksa menemukan pembukaan langsung yang jelas, representasi yang sah, dan alasan penutup yang tepat. Tidak perlu menambahkan definisi umum rasional di tengah bukti.</li>
     <li><strong>Latihan 1:</strong> Periksa bukti “Andaikan $s$ genap. $s=2j$. Jadi $s+4$ genap.” Sebutkan satu perbaikan. <strong>Kunci:</strong> Nyatakan $j\in\mathbb Z$, lalu tunjukkan $s+4=2j+4=2(j+2)$ dan $j+2\in\mathbb Z$. Dengan demikian bentuk definisi bilangan genap terlihat.</li>
-    <li><strong>Latihan 2:</strong> Nilai apakah pembukaan “Kita buktikan kontraposisinya: andaikan $x\ge0$; akan ditunjukkan $x^2\ge0$” sesuai dengan klaim asal “jika $x^2&lt;0$, maka $x&lt;0$.” <strong>Kunci:</strong> Tidak sesuai. Jika $P$ ialah $x^2&lt;0$ dan $Q$ ialah $x&lt;0$, kontraposisinya ialah “jika $x\ge0$, maka $x^2\ge0$.” Pembukaan tepat, tetapi sasaran yang ditulis harus menjadi kesimpulan kontraposisi klaim, bukan sekadar sasaran yang disebut tanpa menautkannya. Bukti dilengkapi dengan $x\ge0$ mengakibatkan $x^2\ge0$.</li>
+    <li><strong>Latihan 2:</strong> Nilai kesesuaian pembukaan kontraposisi "andaikan $x\ge 0$; akan ditunjukkan $x^2\ge 0$" untuk klaim "jika $x^2<0$, maka $x<0$". <strong>Kunci:</strong> Sesuai dari segi arah kontraposisi, karena negasi $x<0$ adalah $x\ge 0$ dan negasi $x^2<0$ adalah $x^2\ge 0$. Namun bukti belum lengkap karena belum menyertakan alasan bahwa $x\ge 0$ mengakibatkan $x^2\ge 0$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
