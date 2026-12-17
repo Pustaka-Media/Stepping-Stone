@@ -30,7 +30,7 @@
 <h4>Tujuan</h4><p>Menyusun keputusan teknis berbasis keluaran tegangan bidang tanpa melampaui ruang lingkup evaluasi yang ditetapkan.</p>
 <h4>Poin bahasan</h4><ul><li>Laporkan nilai dan orientasi, bukan hanya satu angka maksimum.</li><li>Nyatakan lokasi elemen yang dianalisis serta beban yang bekerja.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir pada bab ini adalah penetapan keluaran analisis yang layak diteruskan ke proses desain lain, disertai alasan pemilihan nilai representatif. Keputusan tersebut bukan klaim bahwa komponen aman terhadap semua mode kerusakan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tegangan geser maksimum dalam bidang sama dengan R, yakni √[((σx − σy)/2)² + τxy²]. Untuk σx = 30 MPa, σy = −30 MPa, dan τxy = 30 MPa, diperoleh R = √(20² + 30²) = 36,1 MPa; pusatnya C = 10 MPa, sehingga σ1 = 46,1 MPa dan σ2 = −26,1 MPa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tegangan geser maksimum dalam bidang sama dengan R, yakni √[((σx − σy)/2)² + τxy²]. Untuk σx = 30 MPa, σy = −10 MPa, dan τxy = 30 MPa, diperoleh R = √(20² + 30²) = 36,1 MPa; pusatnya C = 10 MPa, sehingga σ1 = 46,1 MPa dan σ2 = −26,1 MPa.</p>
 <h4>Contoh &amp; latihan</h4><p>Catatan desain dapat menyebutkan σ1 tarik 46,1 MPa, σ2 tekan 26,1 MPa, serta geser maksimum bidang 36,1 MPa, masing-masing pada orientasi terkait. Latihan: untuk σx = σy = 12 MPa dan τxy = 5 MPa, tentukan R (kunci: 5 MPa).</p>
 <h4>Batas Cakupan</h4><p>Nilai tersebut tidak menilai faktor keamanan, kelelahan, konsentrasi tegangan, maupun kemungkinan tegangan di luar bidang. Keputusan kelayakan memerlukan kriteria dan data yang dibahas pada disiplin lain.</p>
 <h4>Keterkaitan</h4><p>Pelaporan yang dapat ditinjau ulang memerlukan notasi dan satuan yang seragam, dibahas pada bagian selanjutnya.</p>
@@ -100,7 +100,7 @@
 <h4>Poin bahasan</h4><ul><li>Samakan satuan dan tetapkan tanda setiap komponen.</li><li>Susun tensor simetris sebelum menghitung determinan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Prosedur hitung adalah rangkaian operasi aljabar untuk memperoleh tegangan utama dari komponen pada suatu titik. Pemeriksaan silang mengurangi kesalahan tanda, pembulatan, maupun penyalinan data. Untuk keadaan bidang, akar ketiga tetap diperiksa sebagai tegangan normal luar bidang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bentuk [σ], hitung I1, I2, I3, lalu selesaikan λ³−I1λ²+I2λ−I3=0. Setelah mengurutkan akar, periksa σ1+σ2+σ3=I1. Untuk bidang, gunakan σ1,2=C±R dan sertakan σ3=0 sebelum mengurutkan ulang.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil diagonal tensor 60, 25, −30 MPa dan semua geser nol. Akar langsung terbaca 60, 25, −30 MPa; jumlahnya 75 MPa, sama dengan I1. Latihan: urutkan akar 12, −30, 47 MPa (kunci: 47, 12, −30 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil diagonal tensor 60, 25, −10 MPa dan semua geser nol. Akar langsung terbaca 60, 25, −10 MPa; jumlahnya 75 MPa, sama dengan I1. Latihan: urutkan akar 12, −30, 47 MPa (kunci: 47, 12, −30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Jika komponen berasal dari pengukuran, ketidakpastian alat dan pembulatan perlu dicatat; akar yang berdekatan dapat berubah urutan akibat galat kecil.</p>
 <h4>Keterkaitan</h4><p>Urutan hasil menjadi masukan untuk menilai geser maksimum tiga dimensi secara kinematis.</p>
 <p><strong>Sumber:</strong> Beer dan Johnston, Mechanics of Materials; Gere dan Goodno, Mechanics of Materials.</p>
@@ -111,7 +111,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan sumbu, satuan, tanda, serta orientasi sudut pada grafik.</li><li>Tiga lingkaran Mohr tiga dimensi dibangun dari pasangan nilai utama.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lingkaran Mohr memetakan tegangan normal dan geser pada bidang dengan orientasi berbeda. Dalam keadaan tiga dimensi, lingkaran pasangan (σ1,σ2), (σ2,σ3), dan (σ1,σ3) memiliki pusat di titik tengah pasangan serta jari-jari setengah selisihnya. Lingkaran terbesar memberi geser maksimum absolut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk pasangan i,j: pusat Cij=(σi+σj)/2 dan jari-jari Rij=|σi−σj|/2. Maka τmaks,3D=(σ1−σ3)/2. Pada lingkaran bidang, R=√[((σx−σy)/2)²+τxy²] dan τmaks,dalam bidang=R.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika σ1=90, σ2=30, σ3=−30 MPa, lingkaran terbesar berpusat 30 MPa dengan radius 60 MPa. Latihan: hitung τmaks,3D untuk σ1=70 dan σ3=−30 MPa (kunci: 40 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika σ1=90, σ2=30, σ3=−30 MPa, lingkaran terbesar berpusat 30 MPa dengan radius 60 MPa. Latihan: hitung τmaks,3D untuk σ1=70 dan σ3=−10 MPa (kunci: 40 MPa).</p>
 <h4>Batas Cakupan</h4><p>Grafik cetak hanya memberi ketelitian visual; gunakan persamaan untuk nilai desain atau pelaporan presisi.</p>
 <h4>Keterkaitan</h4><p>Grafik membantu memeriksa hasil aljabar dan menunjukkan orientasi bidang kritis geser.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Gere dan Goodno, Mechanics of Materials.</p>
@@ -214,7 +214,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih pembaca mengambil data tegangan yang relevan dari lembar data pabrikan sebelum menyusun lingkaran Mohr.</p>
 <h4>Poin bahasan</h4><ul><li>Pilih komponen yang dinyatakan pada bidang dan sumbu koordinat yang sama.</li><li>Bedakan nilai tegangan normal dari tegangan geser serta catat konvensi tanda sumber.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Komponen tegangan bidang ialah pasangan tegangan normal σx, σy dan tegangan geser τxy pada dua bidang saling tegak lurus; ketiganya harus berasal dari lokasi serta kondisi beban yang konsisten.</p>
+<h4>Definisi &amp; notasi</h4><p>Komponen tegangan bidang ialah pasangan tegangan normal sx, sy dan tegangan geser txy pada dua bidang saling tegak lurus; ketiganya harus berasal dari lokasi serta kondisi beban yang konsisten.</p>
 <h4>Rumus &amp; prosedur</h4><p>Titik pusat C=(σx+σy)/2, sedangkan jari-jari R=√{[(σx−σy)/2]²+txy²}. Keduanya berdimensi tegangan.</p>
 <h4>Contoh &amp; latihan</h4><p>Katalog poros menunjukkan σx=80 MPa, σy=20 MPa, dan τxy=30 MPa. Maka C=50 MPa dan R=√(30²+30²)=42,4 MPa. Latihan: jika σy menjadi 10 MPa dengan komponen lain tetap, tentukan C (kunci: 45 MPa).</p>
 <h4>Batas Cakupan</h4><p>Jangan mencampur tegangan izin, tegangan nominal, dan hasil pengukuran tanpa memastikan definisi serta keadaan pembebanannya sepadan.</p>
@@ -226,8 +226,8 @@
 <h4>Tujuan</h4><p>Membiasakan pemeriksaan numerik independen agar hasil konstruksi lingkaran tidak hanya bergantung pada gambar.</p>
 <h4>Poin bahasan</h4><ul><li>Periksa kembali jumlah dan selisih tegangan normal.</li><li>Bandingkan akar persamaan karakteristik dengan titik potong lingkaran pada sumbu normal.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah verifikasi hasil melalui hubungan matematis lain yang memakai masukan sama, tetapi tidak mengulang langkah hitung pertama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tegangan utama memenuhi λ²−(σx+σy)λ+(σx σy−txy²)=0; akar-akar λ adalah s1 dan s2.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk σx=60 MPa, σy=20 MPa, τxy=15 MPa, persamaan memberi diskriminan 40²+4(15²)=2500 MPa². Akarnya (80±50)/2, sehingga s1=65 MPa dan s2=15 MPa. Latihan: berapa jumlah kedua akar bila σx=40 MPa dan σy=10 MPa (kunci: 50 MPa)?</p>
+<h4>Rumus &amp; prosedur</h4><p>Tegangan utama memenuhi λ²−(σx+σy)λ+(σx σy−txy²)=0; akar-akar λ adalah σ1 dan σ2.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk σx=60 MPa, σy=20 MPa, τxy=15 MPa, persamaan memberi diskriminan 40²+4(15²)=2500 MPa². Akarnya (80±50)/2, sehingga σ1=65 MPa dan σ2=15 MPa. Latihan: berapa jumlah kedua akar bila σx=40 MPa dan σy=10 MPa (kunci: 50 MPa)?</p>
 <h4>Batas Cakupan</h4><p>Verifikasi ini memeriksa konsistensi aljabar, bukan ketepatan data masukan atau kesesuaian model terhadap geometri nyata.</p>
 <h4>Keterkaitan</h4><p>Akar persamaan harus sama dengan perpotongan lingkaran pada sumbu tegangan normal.</p>
 <p><strong>Sumber:</strong> Beer, Johnston, DeWolf, dan Mazurek, Mechanics of Materials; pemeriksaan polinomial karakteristik matriks tegangan bidang.</p>
@@ -235,7 +235,7 @@
 <details><summary><h3>C. Konstruksi Lingkaran Mohr: Titik Pusat dan Jari-Jari Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mencegah kekeliruan pencatatan dan interpretasi yang dapat menggeser titik pusat atau mengubah ukuran lingkaran.</p>
-<h4>Poin bahasan</h4><ul><li>Tegangan geser tidak boleh dijumlahkan ke nilai normal untuk memperoleh pusat.</li><li>Kesalahan tanda τxy tidak mengubah radius, tetapi mengubah posisi titik representasi pada diagram.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Tegangan geser tidak boleh dijumlahkan ke nilai normal untuk memperoleh pusat.</li><li>Kesalahan tanda txy tidak mengubah radius, tetapi mengubah posisi titik representasi pada diagram.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan terjadi ketika konvensi tanda, bidang acuan, atau satuan komponen tidak selaras dengan konstruksi yang digunakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk rotasi bidang sebesar θ, koordinat normal berubah menurut σx′=C+[(σx−σy)/2]cos(2θ)+τxy sin(2θ).</p>
 <h4>Contoh &amp; latihan</h4><p>Dengan σx=50 MPa, σy=10 MPa, τxy=20 MPa dan θ=30°, diperoleh C=30 MPa serta σx′=30+20(0,5)+20(0,866)=57,3 MPa. Latihan: berapa sudut pada diagram Mohr untuk θ=15° (kunci: 30°)?</p>
@@ -248,8 +248,8 @@
 <h4>Tujuan</h4><p>Menggunakan hasil lingkaran sebagai dasar keputusan teknis tentang orientasi tegangan, tanpa memasuki teori kegagalan.</p>
 <h4>Poin bahasan</h4><ul><li>Laporkan rentang tegangan normal hasil analisis, bukan hanya satu komponen awal.</li><li>Bedakan geser maksimum dalam bidang dari kemungkinan geser maksimum tiga dimensi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir dalam subbab ini ialah penetapan besaran tegangan yang perlu dilaporkan untuk evaluasi lanjutan, bukan penilaian aman atau gagal.</p>
-<h4>Rumus &amp; prosedur</h4><p>Dari lingkaran bidang, s1,2=C±R dan tegangan geser maksimum dalam bidang bernilai R.</p>
-<h4>Contoh &amp; latihan</h4><p>Sambungan pelat memiliki σx=70 MPa, σy=30 MPa, τxy=20 MPa. C=50 MPa dan R=√(20²+20²)=28,3 MPa; s1=78,3 MPa, s2=21,7 MPa, serta geser maksimum bidang 28,3 MPa. Latihan: bila R=12 MPa, tentukan selisih s1−s2 (kunci: 24 MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Dari lingkaran bidang, σ1,2=C±R dan tegangan geser maksimum dalam bidang bernilai R.</p>
+<h4>Contoh &amp; latihan</h4><p>Sambungan pelat memiliki σx=70 MPa, σy=30 MPa, τxy=20 MPa. C=50 MPa dan R=√(20²+20²)=28,3 MPa; σ1=78,3 MPa, σ2=21,7 MPa, serta geser maksimum bidang 28,3 MPa. Latihan: bila R=12 MPa, tentukan selisih σ1−σ2 (kunci: 24 MPa).</p>
 <h4>Batas Cakupan</h4><p>Nilai ini tidak menetapkan kelayakan material; evaluasi tersebut memerlukan kriteria desain yang berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Pelaporan terpisah menghindari penyamaan geser maksimum bidang dengan maksimum tiga dimensi.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; definisi tegangan utama dan geser maksimum dalam keadaan bidang.</p>
@@ -258,7 +258,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyeragamkan penulisan agar pembaca dapat menelusuri setiap komponen pada diagram maupun laporan hitungan.</p>
 <h4>Poin bahasan</h4><ul><li>Gunakan huruf kecil untuk komponen tegangan dan indeks yang menunjukkan bidang atau arah.</li><li>Cantumkan satuan pada data masukan serta hasil antara yang dilaporkan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>σx dan σy menyatakan tegangan normal; τxy menyatakan tegangan geser terkait bidang x dengan arah y; C dan R masing-masing menyatakan koordinat pusat serta radius lingkaran.</p>
+<h4>Definisi &amp; notasi</h4><p>sx dan sy menyatakan tegangan normal; txy menyatakan tegangan geser terkait bidang x dengan arah y; C dan R masing-masing menyatakan koordinat pusat serta radius lingkaran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Semua komponen tegangan dalam MPa atau Pa; rasio tanpa dimensi seperti cos(2θ) tidak mengubah satuan hasil tegangan.</p>
 <h4>Contoh &amp; latihan</h4><p>Catatan uji bertulis σx=6 MPa, σy=−2 MPa, τxy=3 MPa menghasilkan C=2 MPa dan R=√(4²+3²)=5 MPa. Latihan: tuliskan satuan SI untuk 2 MPa (kunci: 2×10⁶ Pa).</p>
 <h4>Batas Cakupan</h4><p>Konvensi tanda geser dapat berbeda antarreferensi; laporan wajib menyatakan konvensi yang dipakai, bukan mengandalkan simbol semata.</p>
@@ -351,7 +351,7 @@
 <h4>Poin bahasan</h4><ul><li>Tarik lokal dapat memicu deformasi permanen pada material ulet atau perambatan retak pada material yang peka terhadap retak.</li><li>Geser tinggi dapat berkaitan dengan distorsi dan kerusakan pada sambungan atau bagian tipis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Mode gagal adalah bentuk hilangnya fungsi komponen, misalnya deformasi berlebih, retak, kebocoran, atau pemisahan sambungan; identifikasi ini bukan teori untuk memprediksi kapasitas runtuh.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dalam tegangan bidang, τmaks dalam bidang=R. Untuk keadaan tiga dimensi, evaluasi pasangan tegangan utama dan selisih antar-nilai sesuai kriteria proyek yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk σx=70 MPa, σy=−30 MPa, dan τxy=40 MPa, C=30 MPa, R=√(40²+40²)=56,6 MPa, sehingga σ1=86,6 MPa dan σ2=−26,6 MPa. Nilai tersebut menandai bidang yang patut diperiksa terhadap retak atau deformasi menurut spesifikasi material. Latihan: σx=30, σy=10, τxy=0 MPa; hitung σ1 (kunci: 30 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk σx=70 MPa, σy=−10 MPa, dan τxy=40 MPa, C=30 MPa, R=√(40²+40²)=56,6 MPa, sehingga σ1=86,6 MPa dan σ2=−26,6 MPa. Nilai tersebut menandai bidang yang patut diperiksa terhadap retak atau deformasi menurut spesifikasi material. Latihan: σx=30, σy=10, τxy=0 MPa; hitung σ1 (kunci: 30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Hasil lingkaran Mohr sendiri tidak menetapkan umur lelah, ketangguhan retak, atau kapasitas sambungan; data dan metode khusus diperlukan untuk penilaian tersebut.</p>
 <h4>Keterkaitan</h4><p>Temuan ini mengarahkan inspeksi dan mitigasi, sementara keputusan aman tetap harus mengikuti batas penerimaan yang dinyatakan pada subbab F.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials.</p>
@@ -376,7 +376,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan satuan, tanda, serta orientasi sumbu pada tabel sesuai dengan soal.</li><li>Pada lingkaran Mohr, koordinat horizontal menyatakan tegangan normal dan koordinat vertikal menyatakan tegangan geser.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lingkaran Mohr adalah representasi grafis keadaan tegangan, dengan pusat C pada sumbu normal dan radius R.</p>
 <h4>Rumus &amp; prosedur</h4><p>C=(σx+σy)/2; R=√[((σx−σy)/2)²+τxy²]; τmaks,3D=(σmaks−σmin)/2 setelah mengurutkan σ1, σ2, σ3.</p>
-<h4>Contoh &amp; latihan</h4><p>Tabel sebuah titik ukur memberi σx=40 MPa, σy=−20 MPa, dan τxy=30 MPa. C=10 MPa, R=√(30²+30²)=42,4 MPa. Lingkaran membentang dari −32,4 hingga 52,4 MPa; dengan σ3=0, τmaks,3D=(52,4−(−32,4))/2=42,4 MPa. Latihan: C=15 MPa dan R=25 MPa, σ3=0; kunci: σ1=40 MPa, σ2=−30 MPa, τmaks,3D=25 MPa.</p>
+<h4>Contoh &amp; latihan</h4><p>Tabel sebuah titik ukur memberi σx=40 MPa, σy=−20 MPa, dan τxy=30 MPa. C=10 MPa, R=√(30²+30²)=42,4 MPa. Lingkaran membentang dari −32,4 hingga 52,4 MPa; dengan σ3=0, τmaks,3D=(52,4−(−32,4))/2=42,4 MPa. Latihan: C=15 MPa dan R=25 MPa, σ3=0; kunci: σ1=40 MPa, σ2=−10 MPa, τmaks,3D=25 MPa.</p>
 <h4>Batas Cakupan</h4><p>Grafik dapat membulatkan nilai dan memakai konvensi tanda berbeda. Jangan membaca ordinat geser sebagai nilai tegangan normal atau mengabaikan tegangan utama ketiga.</p>
 <h4>Keterkaitan</h4><p>Pembacaan yang benar mencegah perbandingan keliru dengan tegangan izin yang dicantumkan dalam dokumen desain.</p>
 <p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; Engineering LibreTexts, pembahasan transformasi tegangan dan lingkaran Mohr.</p>
@@ -514,7 +514,7 @@
 <h4>Poin bahasan</h4><ul><li>Bedakan regangan normal dari regangan geser teknik.</li><li>Nyatakan satuan regangan sebagai tak berdimensi atau mikroregangan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>εx dan εy menyatakan regangan normal pada sumbu x dan y, sedangkan γxy adalah regangan geser teknik. Besaran εx, εy, dan γxy tidak bersatuan; 1 με sama dengan 10⁻⁶ regangan. Pada tensor regangan, komponen geser tensor εxy bernilai setengah γxy.</p>
 <h4>Rumus &amp; prosedur</h4><p>εθ=εx cos²θ+εy sin²θ+γxy sinθ cosθ. Karena faktor geser pada persamaan ini ialah γxy, menggantinya dengan εxy tanpa perubahan faktor akan memberi hasil salah.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk εx=200 με, εy=−40 με, γxy=80 με pada θ=45°, εθ=80+160+40=120 με. Latihan: εx=100 με, εy=20 με, γxy=40 με, θ=45° (kunci: 80+40+20=80 με).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk εx=200 με, εy=−40 με, γxy=80 με pada θ=45°, εθ=100-20+40=120 με. Latihan: εx=100 με, εy=20 με, γxy=40 με, θ=45° (kunci: 50+10+20=80 με).</p>
 <h4>Batas Cakupan</h4><p>Konvensi tanda harus konsisten: regangan tarik lazimnya positif dan tekan negatif. Catat apakah keluaran alat menampilkan γxy atau komponen tensor εxy.</p>
 <h4>Keterkaitan</h4><p>Notasi yang konsisten memungkinkan penggunaan persamaan transformasi pada lembar hitung berikutnya.</p>
 <p><strong>Sumber:</strong> Beer, Johnston, DeWolf, dan Mazurek, Mechanics of Materials; Hibbeler, Mechanics of Materials.</p>
@@ -569,12 +569,12 @@
 <details><summary><h3>A. Bejana Tekan Dinding Tipis: Tegangan Keliling (Hoop) Silinder: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menetapkan persamaan tegangan keliling silinder dan mengenali kondisi yang membuat pendekatan membran layak digunakan.</p>
-<h4>Poin bahasan</h4><ul><li>Untuk silinder tipis bertekanan internal, tegangan keliling rata-rata dihitung dengan σh = p r/t.</li><li>Besaran p ialah tekanan ukur internal, r jari-jari bagian dalam, dan t ketebalan dinding.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Untuk silinder tipis bertekanan internal, tegangan keliling rata-rata dihitung dengan sh = p r/t.</li><li>Besaran p ialah tekanan ukur internal, r jari-jari bagian dalam, dan t ketebalan dinding.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tegangan hoop adalah tegangan normal tangensial yang cenderung membelah selubung silinder sepanjang garis sejajar sumbu.</p>
 <h4>Rumus &amp; prosedur</h4><p>σh = p r/t; untuk kondisi ujung tertutup, tegangan longitudinal membran σl = p r/(2t).</p>
 <h4>Contoh &amp; latihan</h4><p>Dengan p = 1,2 MPa, r = 0,30 m, dan t = 0,006 m, σh = 1,2 × 0,30/0,006 = 60 MPa. Karena σl = 30 MPa, keadaan jauh dari ujung memuat dua tegangan normal berbeda. Latihan: p = 0,8 MPa, r = 0,25 m, t = 0,005 m; tentukan σh (kunci: 40 MPa).</p>
 <h4>Batas Cakupan</h4><p>Pendekatan tidak menangkap konsentrasi tegangan pada nozel, las, perubahan ketebalan, atau daerah penutup. Tekanan luar juga memerlukan pemeriksaan kestabilan tersendiri.</p>
-<h4>Keterkaitan</h4><p>Nilai σh dan σl dapat diperlakukan sebagai tegangan bidang untuk memperoleh tegangan utama melalui transformasi tegangan.</p>
+<h4>Keterkaitan</h4><p>Nilai sh dan sl dapat diperlakukan sebagai tegangan bidang untuk memperoleh tegangan utama melalui transformasi tegangan.</p>
 <p><strong>Sumber:</strong> Rujukan persamaan: Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; Engineering LibreTexts, Thin-Walled Pressure Vessels.</p>
 </details>
 <details><summary><h3>B. Bejana Tekan Dinding Tipis: Tegangan Keliling (Hoop) Silinder: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -790,7 +790,7 @@
 <h4>Poin bahasan</h4><ul><li>Sudut θ diukur dari bidang acuan menuju bidang yang ditinjau; arah positif mesti dinyatakan.</li><li>Persamaan transformasi memakai 2θ, sehingga arah putaran pada lingkaran Mohr tidak boleh disamakan begitu saja dengan putaran fisik elemen.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Transformasi tegangan adalah penghitungan komponen normal dan geser pada orientasi bidang baru dari komponen pada sumbu acuan.</p>
 <h4>Rumus &amp; prosedur</h4><p>σθ=C+[(σx−σy)/2]cos2θ+τxy sin2θ; τθ=−[(σx−σy)/2]sin2θ+τxy cos2θ. Sudut utama memenuhi tan2θp=2τxy/(σx−σy), dengan kuadran diperiksa dari komponen asal.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil σx=60 MPa, σy=0, τxy=40 MPa. C=30 MPa dan R=√(30²+40²)=50 MPa, sehingga σ1=80 MPa dan σ2=−20 MPa. Untuk θ=45°, persamaan memberi σθ=70 MPa dan τθ=−30 MPa; tanda negatif menunjukkan arah geser menurut konvensi yang dipilih, bukan kesalahan aritmetika. Latihan: hitung σθ pada θ=0° untuk data ini (kunci: 60 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil σx=60 MPa, σy=0, τxy=40 MPa. C=30 MPa dan R=√(30²+40²)=50 MPa, sehingga σ1=80 MPa dan σ2=−20 MPa. Untuk θ=45°, persamaan memberi σθ=70 MPa dan τθ=−10 MPa; tanda negatif menunjukkan arah geser menurut konvensi yang dipilih, bukan kesalahan aritmetika. Latihan: hitung σθ pada θ=0° untuk data ini (kunci: 60 MPa).</p>
 <h4>Batas Cakupan</h4><p>Rumus mengandaikan keadaan tegangan pada titik yang sama dan konvensi sumbu ortogonal. Jangan mencampurkan tanda dari diagram yang memakai arah positif geser berbeda tanpa mengonversinya.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini menjadi landasan urutan hitung praktis, termasuk pemeriksaan arah sudut dalam Subbab C.</p>
 <p><strong>Sumber:</strong> Beer dan Johnston, Mechanics of Materials; Hibbeler, Mechanics of Materials.</p>
@@ -1135,7 +1135,7 @@
 <h4>Poin bahasan</h4><ul><li>Hitung pusat dari dua tegangan normal sebelum mencari radius.</li><li>Pastikan radius tidak negatif dan sekurang-kurangnya sebesar nilai mutlak τxy.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah evaluasi hasil menggunakan identitas matematis atau kasus khusus yang berbeda dari urutan hitung pertama.</p>
 <h4>Rumus &amp; prosedur</h4><p>Identitas pemeriksaan: σ1+σ2=2C=σx+σy. Untuk τxy=0, radius menjadi |(σx−σy)/2|.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil σx=90 MPa, σy=10 MPa, τxy=20 MPa. C=50 MPa; R=√(40²+20²)=44,7 MPa. Maka σ1=94,7 MPa dan σ2=5,3 MPa. Jumlahnya 100 MPa, sama dengan σx+σy; radius juga melampaui |τxy|. Jika hasil hitung memberi jumlah 110 MPa, periksa kembali substitusi dan pembulatan. Latihan: untuk σx=60 MPa, σy=20 MPa, τxy=0, tentukan R (kunci: R = 20 MPa). (kunci: 20 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil σx=90 MPa, σy=10 MPa, τxy=20 MPa. C=50 MPa; R=√(40²+20²)=44,7 MPa. Maka σ1=94,7 MPa dan σ2=5,3 MPa. Jumlahnya 100 MPa, sama dengan σx+σy; radius juga melampaui |τxy|. Jika hasil hitung memberi jumlah 110 MPa, periksa kembali substitusi dan pembulatan. Latihan: untuk σx=60 MPa, σy=20 MPa, τxy=0, tentukan R. (kunci: 20 MPa).</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan identitas memastikan konsistensi aljabar, bukan kebenaran model fisik, pengukuran, atau nilai masukan yang digunakan.</p>
 <h4>Keterkaitan</h4><p>Lanjutkan dengan membandingkan hasil transformasi pada sudut tertentu terhadap lingkaran, terutama saat memvalidasi lembar kerja hitung manual.</p>
 <p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials, transformasi tegangan; Hibbeler, Mechanics of Materials, lingkaran Mohr.</p>
@@ -1179,7 +1179,7 @@
 <h4>Poin bahasan</h4><ul><li>Pilih elemen kecil dan tetapkan arah positif sebelum menyusun komponen.</li><li>Gunakan kondisi tegangan bidang hanya bila komponen luar bidang dapat diabaikan atau dinyatakan terpisah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Persamaan kerja ialah hubungan matematis yang digunakan untuk menghitung koordinat pusat berdasarkan komponen normal pada dua sumbu tegak lurus.</p>
 <h4>Rumus &amp; prosedur</h4><p>C=(σx+σy)/2. Untuk tegangan bidang, R=√{[(σx−σy)/2]²+τxy²}; σ1,2=C±R dan τmax,in-plane=R.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika σx=50 MPa, σy=−30 MPa, dan τxy=24 MPa, maka C=20 MPa dan R=√(30²+24²)=38,4 MPa. Tegangan utama sekitar 58,4 MPa dan −18,4 MPa. Asumsi tegangan bidang harus dinyatakan, bukan disimpulkan dari adanya lingkaran. Latihan: hitung C untuk σx=44 MPa dan σy=−4 MPa. (kunci: 20 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika σx=50 MPa, σy=−10 MPa, dan τxy=24 MPa, maka C=20 MPa dan R=√(30²+24²)=38,4 MPa. Tegangan utama sekitar 58,4 MPa dan −18,4 MPa. Asumsi tegangan bidang harus dinyatakan, bukan disimpulkan dari adanya lingkaran. Latihan: hitung C untuk σx=44 MPa dan σy=−4 MPa. (kunci: 20 MPa).</p>
 <h4>Batas Cakupan</h4><p>Model bidang tidak menentukan σz secara otomatis. Pada bejana bola tipis, dua tegangan membran sama, yakni σ=p r/(2t), tetapi keadaan tiga dimensi tetap memerlukan pertimbangan komponen radial.</p>
 <h4>Keterkaitan</h4><p>Pakai persamaan ini setelah memastikan geometri, beban, sumbu, dan asumsi model sesuai dengan benda yang dianalisis.</p>
 <p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; Gere dan Goodno, Mechanics of Materials.</p>
@@ -1193,7 +1193,7 @@
 <h4>Poin bahasan</h4><ul><li>Lingkaran tiga dimensi dibentuk dari tiga tegangan utama, bukan dari tiga komponen tegangan sembarang.</li><li>Kesalahan umum ialah menganggap tegangan geser maksimum dalam bidang selalu sama dengan nilai absolut maksimum.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lingkaran Mohr tiga dimensi terdiri atas pasangan lingkaran dengan diameter masing-masing (σ1, σ2), (σ2, σ3), dan (σ1, σ3). Geser absolut maksimum adalah jari-jari lingkaran terbesar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dengan σ1 ≥ σ2 ≥ σ3, τmaks,abs = (σ1 − σ3)/2. Untuk lingkaran bidang, C = (σx + σy)/2 dan R = √[((σx − σy)/2)² + τxy²]; nilai R hanya menyatakan geser maksimum dalam bidang.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada keadaan tegangan utama 90, 20, dan −30 MPa, τmaks,abs = [90 − (−30)]/2 = 60 MPa. Lingkaran antara 90 dan 20 MPa berjari-jari 35 MPa, sehingga bukan lingkaran penentu. Latihan: untuk σ utama 50, 10, −30 MPa, tentukan geser absolut maksimum (kunci: 30 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada keadaan tegangan utama 90, 20, dan −30 MPa, τmaks,abs = [90 − (−30)]/2 = 60 MPa. Lingkaran antara 90 dan 20 MPa berjari-jari 35 MPa, sehingga bukan lingkaran penentu. Latihan: untuk σ utama 50, 10, −10 MPa, tentukan geser absolut maksimum (kunci: 30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Angka contoh mengandaikan tegangan seragam pada titik tinjau; ketidakpastian alat dan konsentrasi tegangan setempat memerlukan pemeriksaan terpisah.</p>
 <h4>Keterkaitan</h4><p>Pembedaan ini menjadi dasar pemilihan lingkaran yang tepat sebelum nilai tegangan dipakai dalam evaluasi komponen.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials.</p>
@@ -1294,7 +1294,7 @@
 <h4>Tujuan</h4><p>Mengenali kondisi fisik yang dapat merusak integritas bejana tanpa mengembangkan teori kegagalan atau kriteria material.</p>
 <h4>Poin bahasan</h4><ul><li>Kebocoran dapat bermula pada sambungan, penetrasi, atau cacat fabrikasi.</li><li>Tekanan berlebih meningkatkan tegangan membran dan dapat melampaui batas operasi yang ditentukan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Mode gagal ialah bentuk kehilangan fungsi, misalnya kebocoran atau deformasi permanen, yang perlu dicegah melalui desain, fabrikasi, operasi, dan inspeksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk bola ideal, σ = pr/(2t) menunjukkan bahwa kenaikan p atau r, maupun penurunan t, menaikkan tegangan nominal. Hubungan ini bukan persamaan prediksi umur atau kriteria patah. Pada tegangan bidang, tegangan utama diperoleh dari s1,2 = C ± R dengan C = (σx+σy)/2 dan R = √[((σx−σy)/2)²+τxy²).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk bola ideal, σ = pr/(2t) menunjukkan bahwa kenaikan p atau r, maupun penurunan t, menaikkan tegangan nominal. Hubungan ini bukan persamaan prediksi umur atau kriteria patah. Pada tegangan bidang, tegangan utama diperoleh dari σ1,2 = C ± R dengan C = (σx+σy)/2 dan R = √[((σx−σy)/2)²+τxy²).</p>
 <h4>Contoh &amp; latihan</h4><p>Jika ketebalan efektif turun dari 8 mm menjadi 6 mm sementara p dan r tetap, tegangan naik dengan rasio 8/6. Dari 48 MPa menjadi 64 MPa. Latihan: tebal turun dari 10 mm menjadi 8 mm, mula-mula 40 MPa (kunci: 50 MPa).</p>
 <h4>Batas Cakupan</h4><p>Daftar ini tidak menetapkan metode inspeksi, probabilitas kerusakan, atau penilaian retak; gunakan prosedur keselamatan yang disahkan.</p>
 <h4>Keterkaitan</h4><p>Perubahan tegangan nominal memberi petunjuk lokasi dan kondisi yang layak ditinjau lebih lanjut.</p>
@@ -1385,8 +1385,8 @@
 <h4>Tujuan</h4><p>Menyeragamkan penulisan variabel agar diagram, hitungan, dan dokumen produksi dapat dibaca tanpa ambiguitas.</p>
 <h4>Poin bahasan</h4><ul><li>Gunakan σ untuk tegangan normal dan τ untuk tegangan geser; indeks menunjukkan arah bidang atau sumbu terkait.</li><li>Tegangan utama ditulis σ1, σ2, σ3 dan diurutkan dari terbesar ke terkecil secara aljabar.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Notasi adalah sistem lambang dan indeks yang menghubungkan besaran mekanika dengan komponen tensor serta sumbu koordinat yang dipilih.</p>
-<h4>Rumus &amp; prosedur</h4><p>C=(σx+σy)/2 dan R=√[((σx−σy)/2)²+τxy²] untuk tegangan bidang; σ1,2=C±R. Gunakan MPa untuk tegangan, N untuk gaya, mm untuk panjang, dan MPa setara N/mm².</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk σx=40 MPa, σy=10 MPa, τxy=15 MPa, C=25 MPa dan R=√(15²+15²)=21,21 MPa. Maka σ1=46,21 MPa serta σ2=3,79 MPa. Latihan: tentukan C jika σx=30 MPa dan σy=−30 MPa (kunci: 10 MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>C=(σx+σy)/2 dan R=√[((σx−σy)/2)²+τxy²) untuk tegangan bidang; σ1,2=C±R. Gunakan MPa untuk tegangan, N untuk gaya, mm untuk panjang, dan MPa setara N/mm².</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk σx=40 MPa, σy=10 MPa, τxy=15 MPa, C=25 MPa dan R=√(15²+15²)=21,21 MPa. Maka σ1=46,21 MPa serta σ2=3,79 MPa. Latihan: tentukan C jika σx=30 MPa dan σy=−10 MPa (kunci: 10 MPa).</p>
 <h4>Batas Cakupan</h4><p>Konvensi tanda harus dicatat karena perangkat lunak, standar, atau gambar pabrikan dapat memakai orientasi sumbu berbeda.</p>
 <h4>Keterkaitan</h4><p>Notasi seragam menutup rantai dokumentasi dari pemeriksaan batas pada Subbab A hingga keputusan teknis Subbab F.</p>
 <p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; Hibbeler, Mechanics of Materials, notasi dan transformasi tegangan.</p>
