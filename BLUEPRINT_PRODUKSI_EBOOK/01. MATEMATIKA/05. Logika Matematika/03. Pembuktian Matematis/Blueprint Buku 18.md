@@ -2,4405 +2,2430 @@
 
 <h2>Daftar Bab Buku 18</h2>
 
-<p><strong>Batas Cakupan:</strong> induksi matematis — langkah dasar, langkah induksi, dan prinsip variabel sembarang; induksi kuat serta definisi rekursif menjadi milik Buku 19, pembagian-keterbagian hanya sebagai ilustrasi ringkas dengan teorinya menjadi milik cabang Teori Bilangan.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas induksi matematis biasa (lemah) secara utuh: prinsip langkah dasar dan langkah induksi, peran hipotesis induksi dan variabel sembarang $k$, penulisan bukti lengkap pada jumlah bilangan, keterbagian, pertidaksamaan, geometri, dan barisan, audit kesalahan umum, induksi dengan titik awal selain $1$, pemeriksaan bukti teman, serta kajian kasus tabungan bertahap. Induksi kuat dan definisi rekursif menjadi milik <em>Buku 19</em>; teori keterbagian mendalam menjadi milik cabang <em>Teori Bilangan</em>.</p>
+
+<p><strong>Konvensi Notasi:</strong> Pernyataan yang bergantung pada bilangan bulat $n$ ditulis $P(n)$; titik awal induksi ditulis $b$ atau $n_0$; variabel sembarang pada langkah induksi ditulis $k$. Nilai kebenaran dinyatakan dalam <strong>B</strong> (Benar) dan <strong>S</strong> (Salah).</p>
+
+<p><strong>Daftar Sumber Utama:</strong></p>
+<ul>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.), Ch. 5.1. McGraw-Hill. (<a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">PDF</a>)</li>
+  <li>Hammack, R. (2018). <em>Book of Proof</em> (3rd ed.), Ch. 10: Mathematical Induction. Virginia Commonwealth University. (<a href="https://richardhammack.github.io/BookOfProof/Main.pdf">PDF</a>)</li>
+  <li>University of Hawaiʻi, ICS 141. <em>Section 5.1: Mathematical Induction</em>. (<a href="http://courses.ics.hawaii.edu/ReviewICS141/morea/recursion/Induction-QA.pdf">PDF</a>)</li>
+  <li>Perepelitsa, I., University of Houston. <em>MATH 3336 Notes: Mathematical Induction (5.1)</em>. (<a href="https://www.math.uh.edu/~irina/MATH3336/3336Notes/3336S51_notes.pdf">PDF</a>)</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan induksi matematis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui dari satu ke berikutnya; Domino sebagai gambaran; Kapan dipakai; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan induksi matematis sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab pembuka ini memperkenalkan intuisi induksi matematis untuk membuktikan klaim $\forall n \in \mathbb{Z}^+\, P(n)$ menggunakan dua mekanisme sederhana: titik awal dan rantai implikasi dari $k$ ke $k+1$.</p>
   <details>
-  <summary><h3>A. Dari satu ke berikutnya</h3></summary>
-
+  <summary><h3>A. Dari satu ke berikutnya: tantangan bukti tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa memeriksa banyak contoh angka tidak pernah cukup untuk membuktikan pernyataan atas seluruh bilangan asli.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dari satu ke berikutnya secara tepat dalam rangkaian gagasan induksi matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dari satu ke berikutnya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan induksi empiris dari induksi matematis deduktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dari satu ke berikutnya dalam gagasan induksi matematis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keterbatasan uji coba kasus demi kasus untuk domain tak hingga $\mathbb{Z}^+$.</li>
+    <li>Contoh klasik $n^2 + n + 41$ prima untuk $n = 0, \dots, 39$ tetapi gagal pada $n = 40$ ($41^2$).</li>
+    <li>Kebutuhan akan mekanisme berantai dari satu bilangan ke bilangan berikutnya.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dari satu ke berikutnya, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — dari satu ke berikutnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan induksi matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Induksi matematis adalah metode pembuktian deduktif untuk pernyataan berbentuk $\forall n \ge b\, P(n)$ dengan $n, b \in \mathbb{Z}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dari satu ke berikutnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dari satu ke berikutnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tuliskan dulu bentuk proposisi $P(n)$ dan domain bilangan bulatnya secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan induksi matematis yang memuat dari satu ke berikutnya: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada dari satu ke berikutnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dari satu ke berikutnya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dari satu ke berikutnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada $P(n): n^2 + n + 41$ prima, $n=0 \to 41$ (B), $n=1 \to 43$ (B), namun $n=40 \to 40^2+40+41 = 41^2 = 1681$ (bukan prima!). Latihan: Mengapa memeriksa 100 nilai pertama $n$ tetap tidak sah membuktikan $\forall n \in \mathbb{Z}^+\, P(n)$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan induksi matematis. Ruang subbab berikutnya ("Domino sebagai gambaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aturan inferensi kuantor formal yang berada di Buku 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dari satu ke berikutnya meletakkan bekal bagi seluruh rangkaian gagasan induksi matematis. Ke depan, hasilnya diteruskan ke "Domino sebagai gambaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Buku 14–16 dengan metode induksi. (Sumber: Hammack 2018, Ch. 10; Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dari satu ke berikutnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyebut induksi matematis sebagai induksi ilmiah dari beberapa percobaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Domino sebagai gambaran</h3></summary>
-
+  <summary><h3>B. Domino dan tangga tak hingga sebagai gambaran</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan dua syarat induksi: domino pertama jatuh ($P(1)$) dan setiap domino menjatuhkan berikutnya ($P(k) \to P(k+1)$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan domino sebagai gambaran secara tepat dalam rangkaian gagasan induksi matematis. Pada akhir subbab, pembaca sanggup membedakan domino sebagai gambaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan induksi matematis.</p>
-
+  <p>Pembaca mampu memetakan langkah dasar dan langkah induksi ke dalam analogi domino maupun tangga tak hingga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok domino sebagai gambaran dalam gagasan induksi matematis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Syarat 1: menginjak anak tangga ke-1 ($P(1)$).</li>
+    <li>Syarat 2: dari tangga ke-$k$ dapat naik ke tangga ke-$(k+1)$ ($P(k) \to P(k+1)$).</li>
+    <li>Kegagalan jika salah satu syarat hilang.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti domino sebagai gambaran sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — domino sebagai gambaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan induksi matematis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Prinsip Induksi Matematis: $(P(1) \land \forall k \ge 1\,(P(k) \to P(k+1))) \to \forall n \ge 1\, P(n)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur domino sebagai gambaran diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi domino sebagai gambaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa terpisah: (1) apakah barisan dimulai? ($P(1)$), (2) apakah rantai tidak pernah putus? ($P(k) \to P(k+1)$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus domino sebagai gambaran dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada domino sebagai gambaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data domino sebagai gambaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang domino sebagai gambaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada 1.000 domino rapat, bila domino ke-1 tidak didorong tak ada yang jatuh; bila jarak domino ke-5 dan ke-6 terlalu lebar, domino ke-6 dan seterusnya tetap berdiri. Latihan: Jika domino ke-10 didorong dan rantai rapat untuk semua $k \ge 10$, domino mana saja yang pasti jatuh?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan induksi matematis. Ruang subbab sebelumnya ("Dari satu ke berikutnya") dan subbab berikutnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Intuisi visual; bukti formal memakai sifat terurut baik tidak diulas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dari satu ke berikutnya" sebagai bekal masuk; tanpa bekal itu, domino sebagai gambaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil domino sebagai gambaran sebagai bahan mentahnya.</p>
-
+  <p>Pengantar bagi Bab 2 dan Bab 3. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada domino sebagai gambaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan induksi matematis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira rantai domino rapat berarti domino pertama otomatis jatuh sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kapan dipakai</h3></summary>
-
+  <summary><h3>C. Kapan induksi matematis tepat dipakai</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali ciri pernyataan yang cocok dibuktikan dengan induksi vs. bukti langsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan dipakai secara tepat dalam rangkaian gagasan induksi matematis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih apakah suatu soal bilangan bulat cocok memakai induksi biasa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kapan dipakai dalam gagasan induksi matematis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cocok: rumus jumlah deret hingga, keterbagian berpangkat $n$, ketaksamaan $2^n > n$, dan barisan berpola.</li>
+    <li>Kurang tepat: pernyataan atas $\mathbb{R}$ atau identitas aljabar sederhana.</li>
+    <li>Induksi memverifikasi dugaan, bukan menemukan rumus baru.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan dipakai, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — kapan dipakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan induksi matematis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Induksi biasa hanya berlaku pada domain diskret terhitung dengan elemen awal dan operasi penerus ($n \mapsto n + 1$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cek dua tanda: (1) variabel $n$ bulat dengan batas bawah $b$, (2) bentuk $P(k+1)$ mudah dikaitkan dengan $P(k)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan induksi matematis yang memuat kapan dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada kapan dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $1 + 3 + \dots + (2n-1) = n^2$ cocok karena ruas kiri hanya bertambah $(2k+1)$ saat $n$ naik dari $k$ ke $k+1$. Sebaliknya $x^2 \ge 0$ ($\forall x \in \mathbb{R}$) tidak cocok karena $\mathbb{R}$ tidak punya bilangan tepat setelah $0$. Latihan: Klasifikasikan mana yang cocok memakai induksi: (a) $5 \mid (n^5 - n)$ ($n \in \mathbb{Z}^+$), (b) $\sin^2 x + \cos^2 x = 1$ ($x \in \mathbb{R}$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan induksi matematis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Domino sebagai gambaran") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas induksi transfinit pada bilangan ordinal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Domino sebagai gambaran" sebagai bekal masuk; tanpa bekal itu, kapan dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan induksi matematis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan induksi matematis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan induksi matematis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan induksi matematis diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan induksi matematis. Ruang subbab sebelumnya ("Kapan dipakai") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan dipakai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan gagasan induksi matematis dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian gagasan induksi matematis. Pada akhir subbab, pembaca sanggup membedakan latihan menulis langkah dasar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan induksi matematis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menulis langkah dasar dalam gagasan induksi matematis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menulis langkah dasar, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — latihan menulis langkah dasar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan induksi matematis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menulis langkah dasar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menulis langkah dasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan induksi matematis yang memuat latihan menulis langkah dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada latihan menulis langkah dasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menulis langkah dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menulis langkah dasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan induksi matematis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempersiapkan Bab 5–9. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menulis langkah dasar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (proposisi tertutup lawan kalimat terbuka berpredikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoba menerapkan induksi matematis pada variabel kontinu $x \in \mathbb{R}$.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>D. Menyimpulkan $\forall n\, P(n)$ dan keterbatasan induksi</h3></summary>
+  <p><strong>Catatan:</strong> Menulis kalimat penutup bukti induksi secara sah dan memahami batas penjelasannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian gagasan induksi matematis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa langkah induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merumuskan kesimpulan formal serta menjelaskan batas pengetahuan dari induksi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam gagasan induksi matematis</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kalimat kesimpulan standar menyebut prinsip induksi dan domain $n$.</li>
+    <li>Induksi meyakinkan kebenaran rumus, tidak selalu menjelaskan asal-usul rumus.</li>
+    <li>Peran dugaan (<em>conjecture</em>) sebelum memulai induksi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah induksi, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan induksi matematis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kesimpulan akhir baku: 'Dengan prinsip induksi matematis, $P(n)$ benar untuk seluruh bilangan bulat $n \ge b$.'</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan batas domain di kesimpulan sama persis dengan titik awal $b$ di langkah dasar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan induksi matematis yang memuat memeriksa langkah induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memeriksa langkah induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika langkah dasar di $n = 4$ dan induksi untuk semua $k \ge 4$, kesimpulan wajib menyebut 'untuk semua $n \ge 4$', bukan '$n \ge 1$'. Latihan: Tuliskan kalimat penutup yang tepat bila suatu klaim terbukti untuk $P(0)$ dan $\forall k \ge 0\,(P(k) \to P(k+1))$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan induksi matematis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Induksi kuat sebagai perluasan ditaruh di Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan induksi matematis untuk dipakai pada bab berikutnya, "Langkah dasar". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan format lengkap Bab 4. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontraposisi setara implikasi, konvers terbalik arah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan '$P(k+1)$ benar untuk semua $n$' alih-alih $P(n)$ beserta domainnya.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan struktur tiga bagian bukti induksi</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kerangka baku: Pernyataan $P(n)$, Langkah Dasar, Langkah Induksi, dan Kesimpulan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keempat komponen utama di dalam contoh bukti induksi tertulis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi fungsi proposisional $P(n)$.</li>
+    <li>Langkah Dasar: verifikasi $P(b)$.</li>
+    <li>Langkah Induksi: asumsikan $P(k)$ untuk sembarang $k \ge b$, buktikan $P(k+1)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukti induksi lengkap memiliki empat komponen: (1) definisi $P(n)$ & domain, (2) langkah dasar, (3) langkah induksi, (4) kesimpulan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri label eksplisit (<strong>Langkah Dasar</strong>, <strong>Langkah Induksi</strong>, <strong>Hipotesis Induksi</strong>).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim $2^n > n$ ($n \ge 1$): Dasar $n=1 \to 2 > 1$ (B); Induksi: HI $2^k > k$, maka $2^{k+1} = 2\cdot 2^k > 2k = k+k \ge k+1$ (B); Kesimpulan: benar untuk semua $n \ge 1$. Latihan: Tandai keempat bagian tersebut pada bukti $1 + 2 + \dots + n = \frac{n(n+1)}{2}$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pendalaman gaya paragraf diuraikan di Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta navigasi Bab 2–4. (Sumber: UH ICS 141, Section 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghitung aljabar tanpa mendefinisikan $P(n)$ dan domain $n$-nya.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Langkah dasar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui memeriksa kasus pertama; Contoh n sama dengan satu; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan langkah dasar sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini fokus memverifikasi kebenaran $P(b)$ pada nilai awal $b$, menghitung ruas kiri dan kanan secara terpisah, serta mengenali kapan lebih dari satu kasus dasar diperlukan.</p>
   <details>
-  <summary><h3>A. Memeriksa kasus pertama</h3></summary>
-
+  <summary><h3>A. Memilih nilai awal $b$ sesuai pernyataan soal</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan apakah langkah dasar dimulai dari $n = 0, 1, 2$, atau nilai lain berdasarkan domain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kasus pertama secara tepat dalam rangkaian langkah dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kasus pertama tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih titik awal $b$ yang tepat dari berbagai redaksi soal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kasus pertama dalam langkah dasar</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>'Bilangan asli positif' $\to b = 1$.</li>
+    <li>'Bilangan bulat tak negatif' $\to b = 0$.</li>
+    <li>'Bilangan bulat $n \ge 4$' $\to b = 4$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kasus pertama sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kasus pertama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai awal $b$ adalah bilangan bulat terkecil di dalam domain klaim $\forall n \ge b\, P(n)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kasus pertama diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kasus pertama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Garis bawahi frasa domain lalu terjemahkan ke bilangan bulat terkecil $b$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kasus pertama dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada memeriksa kasus pertama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kasus pertama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kasus pertama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Untuk setiap bulat $n > 3$, berlaku $2^n < n!$' memiliki domain $\{4, 5, \dots\}$ sehingga $b = 4$; cek $2^4 = 16 < 24 = 4!$ (B). Latihan: Tentukan nilai awal $b$ untuk (a) 'bilangan bulat tak negatif', (b) 'bilangan bulat $n \ge 2$'!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini langkah dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh n sama dengan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Induksi dengan $b \neq 1$ dikaji lebih luas di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memeriksa kasus pertama meletakkan bekal bagi seluruh rangkaian langkah dasar. Ke depan, hasilnya diteruskan ke "Contoh n sama dengan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kasus pertama sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh n sama dengan satu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh n sama dengan satu secara tepat dalam rangkaian langkah dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh n sama dengan satu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh n sama dengan satu dalam langkah dasar</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh n sama dengan satu dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh n sama dengan satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh n sama dengan satu bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh n sama dengan satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah dasar diambil kasus yang memuat contoh n sama dengan satu, lalu contoh n sama dengan satu dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh n sama dengan satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh n sama dengan satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah dasar. Ruang subbab sebelumnya ("Memeriksa kasus pertama") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kasus pertama" sebagai bekal masuk; tanpa bekal itu, contoh n sama dengan satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah dasar dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian langkah dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam langkah dasar</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada langkah dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah dasar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam langkah dasar. Ruang subbab sebelumnya ("Contoh n sama dengan satu") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh n sama dengan satu" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah dasar dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian langkah dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam langkah dasar</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah dasar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian langkah dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah induksi dalam langkah dasar</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah induksi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah induksi diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah induksi dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memeriksa langkah induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam langkah dasar. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal langkah dasar untuk dipakai pada bab berikutnya, "Langkah induksi". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah induksi sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 1.B. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam langkah dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proposisi tertutup lawan kalimat terbuka berpredikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Otomatis menguji $n = 1$ padahal soal meminta $n \ge 0$ atau $n \ge 5$.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Menguji ruas kiri dan ruas kanan secara terpisah</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari menyamakan kedua ruas sejak awal saat memeriksa $P(b)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis verifikasi langkah dasar bebas penalaran melingkar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung ruas kiri (RK) pada $n = b$.</li>
+    <li>Hitung ruas kanan (RKn) pada $n = b$ terpisah.</li>
+    <li>Bandingkan kedua nilai numerik.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi $L(b) = R(b)$ sah bila $L(b)$ dan $R(b)$ dievaluasi terpisah hingga menghasilkan nilai yang identik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis dua baris terpisah: 'Ruas kiri = ... = $c$' dan 'Ruas kanan = ... = $c$'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $P(1)$ untuk $\sum_{i=1}^n i^3 = \left(\frac{n(n+1)}{2}\right)^2$: RK $= 1^3 = 1$; RKn $= \left(\frac{1\cdot 2}{2}\right)^2 = 1$. Sama, $P(1)$ benar. Latihan: Verifikasi $P(0)$ untuk $3^0 + \dots + 3^n = \frac{3^{n+1}-1}{2}$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas langkah dasar tunggal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Standar kerapian Bab 4 dan Bab 16. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tanda '=' di antara kedua ruas yang belum tentu sama.</p>
+  </details>
+  <details>
+  <summary><h3>C. Langkah dasar pada pernyataan keterbagian dan pertidaksamaan</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi '$m$ membagi $f(b)$' dan '$L(b) < R(b)$' secara eksplisit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis bukti dasar eksplisit termasuk kasus $0 = m \cdot 0$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keterbagian: tulis $f(b) = m \cdot q$ ($q \in \mathbb{Z}$).</li>
+    <li>Pertidaksamaan: hitung kedua nilai numerik dan cek tandanya.</li>
+    <li>Tampilkan bilangan bulat $q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pernyataan '$m \mid f(b)$' benar jika ada $q \in \mathbb{Z}$ sehingga $f(b) = m \cdot q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan faktor pengali bulat untuk keterbagian, dan kedua nilai numerik untuk pertidaksamaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $P(0)$ untuk '$6 \mid (n^3 - n)$': $0^3 - 0 = 0 = 6 \cdot 0$ (B). $P(4)$ untuk '$n^2 \le 2^n$': $16 \le 16$ (B). Latihan: Verifikasi $P(1)$ untuk '$3 \mid (4^n - 1)$'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat umum keterbagian tidak diulang di luar ilustrasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan Bab 6 dan Bab 7. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $0$ tidak habis dibagi $6$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Langkah dasar pada pernyataan geometri dan himpunan hingga</h3></summary>
+  <p><strong>Catatan:</strong> Makna $P(0), P(1), P(3)$ pada poligon atau himpunan bagian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi kasus terkecil yang bermakna secara geometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Poligon minimal $n = 3$ sisi (segitiga).</li>
+    <li>Himpunan kosong $n = 0$ elemen ($2^0 = 1$ himpunan bagian).</li>
+    <li>Papan $2^n \times 2^n$ dimulai dari $n = 1$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai awal $b$ ditentukan oleh ukuran konfigurasi terkecil yang valid secara definisi objek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebutkan objek konkret pada nilai $b$ lalu hitung propertinya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Diagonal segi-$n$ ($n \ge 3$): saat $n=3$ (segitiga) banyak diagonal $= 0$, rumus $\frac{3(3-3)}{2} = 0$ (B). Latihan: Verifikasi $P(0)$ untuk jumlah himpunan bagian $2^n$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan lengkap kombinatorika ada di cabang Kombinatorika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan Bab 8. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan $n = 1$ pada rumus poligon.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ketika langkah dasar lebih dari satu diperlukan (pratinjau)</h3></summary>
+  <p><strong>Catatan:</strong> Alasan klaim dengan lompatan dua butuh dua kasus dasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi kapan satu kasus dasar saja tidak menjangkau seluruh $n \ge b$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rantai $P(k) \to P(k+2)$ dari $P(1)$ hanya menjangkau bilangan ganjil.</li>
+    <li>Butuh $P(1)$ dan $P(2)$ untuk semua $\mathbb{Z}^+$.</li>
+    <li>Pratinjau batas menuju Buku 19.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu kasus dasar $P(b)$ cukup hanya jika langkah induksi berbentuk $P(k) \to P(k+1)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek selisih indeks hipotesis dan target: selisih $1$ cukup 1 dasar; selisih $2$ butuh 2 dasar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Soal perangko $3$ dan $5$ sen ($n \ge 8$) memakai langkah $n-3$ sehingga butuh dasar $n = 8, 9, 10$. Latihan: Bilangan mana saja yang dicakup jika hanya membuktikan $P(0)$ dan $P(k) \to P(k+2)$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Induksi kuat dibahas lengkap di Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Batas tegas Buku 18 vs. Buku 19. (Sumber: Rosen 2019, Ch. 5.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan $P(1)$ pada rantai $P(k) \to P(k+2)$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Langkah induksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui andaikan benar untuk n; Buktikan untuk n tambah satu; Contoh penjumlahan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan langkah induksi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengulas pembuktian implikasi universal $\forall k \ge b\,(P(k) \to P(k+1))$ dengan mengasumsikan hipotesis induksi $P(k)$ untuk sembarang $k \ge b$ lalu menurunkan $P(k+1)$.</p>
   <details>
-  <summary><h3>A. Andaikan benar untuk n</h3></summary>
-
+  <summary><h3>A. Bentuk implikasi $P(k) \to P(k+1)$ dan peran hipotesis induksi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan asumsi sementara $P(k)$ untuk satu $k$ sembarang dari kesimpulan global.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan andaikan benar untuk n secara tepat dalam rangkaian langkah induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil andaikan benar untuk n dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan hipotesis induksi dari kesimpulan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok andaikan benar untuk n dalam langkah induksi</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kalimat baku: 'Ambil sembarang bulat $k \ge b$. Asumsikan $P(k)$ benar (HI).'</li>
+    <li>Mengapa ini bukan penalaran melingkar.</li>
+    <li>Kaitan dengan bukti langsung implikasi Buku 14.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: andaikan benar untuk n dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (andaikan benar untuk n) diurai lebih dulu, sebab kekeliruan pada langkah induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>HI adalah asumsi sementara bahwa $P(k)$ benar untuk satu $k \ge b$ sembarang guna menurunkan $P(k+1)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada andaikan benar untuk n bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal andaikan benar untuk n dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan huruf $k$ pada langkah induksi agar terpisah dari pernyataan umum $P(n)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah induksi diambil kasus yang memuat andaikan benar untuk n, lalu andaikan benar untuk n dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data andaikan benar untuk n dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga andaikan benar untuk n harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk $2 + 4 + \dots + 2n = n(n+1)$: HI adalah $2 + \dots + 2k = k(k+1)$; target adalah $2 + \dots + 2k + 2(k+1) = (k+1)(k+2)$. Latihan: Tuliskan HI dan target $P(k+1)$ untuk $\sum_{i=1}^n i^2 = \frac{n(n+1)(2n+1)}{6}$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah induksi. Ruang subbab berikutnya ("Buktikan untuk n tambah satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aturan inferensi formal UG di Buku 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, andaikan benar untuk n meletakkan bekal bagi seluruh rangkaian langkah induksi. Ke depan, hasilnya diteruskan ke "Buktikan untuk n tambah satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah induksi dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan Bab 1.E dan Buku 14. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada andaikan benar untuk n, kekeliruan khas pembaca adalah tertukar antara andaikan benar untuk n dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis 'Asumsikan $P(k)$ benar untuk semua $k$'.</p>
   </details>
-
   <details>
-  <summary><h3>B. Buktikan untuk n tambah satu</h3></summary>
-
+  <summary><h3>B. Mengapa variabel $k$ harus sembarang (bukan satu angka khusus)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji $1 \to 2$ dan $2 \to 3$ belum membuktikan $\forall k \ge 1\,(P(k) \to P(k+1))$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan buktikan untuk n tambah satu secara tepat dalam rangkaian langkah induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil buktikan untuk n tambah satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan alasan langkah induksi wajib simbolik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok buktikan untuk n tambah satu dalam langkah induksi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Implikasi wajib menyambung setiap anak tangga.</li>
+    <li>Contoh salah '$n < 10$' gagal di $k = 9 \to 10$.</li>
+    <li>Jaga $k$ tetap simbolik.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: buktikan untuk n tambah satu dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — buktikan untuk n tambah satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena berkuantor universal, pembuktiannya wajib memakai variabel sembarang $k \ge b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada buktikan untuk n tambah satu bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal buktikan untuk n tambah satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah $k$ pernah diganti angka tertentu di tengah bukti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah induksi diambil kasus yang memuat buktikan untuk n tambah satu, lalu buktikan untuk n tambah satu dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data buktikan untuk n tambah satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga buktikan untuk n tambah satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada '$n < 10$', cek $k=1 \to 2$ tampak benar tetapi putus di $k=9 \to 10$. Latihan: Jelaskan mengapa membuktikan $P(k) \to P(k+1)$ hanya untuk $k$ genap tidak cukup!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam langkah induksi. Ruang subbab sebelumnya ("Andaikan benar untuk n") dan subbab berikutnya ("Contoh penjumlahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Audit kesalahan spesifik ada di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Andaikan benar untuk n" sebagai bekal masuk; tanpa bekal itu, buktikan untuk n tambah satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh penjumlahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah induksi dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh penjumlahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penjumlahan secara tepat dalam rangkaian langkah induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh penjumlahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh penjumlahan dalam langkah induksi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh penjumlahan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — contoh penjumlahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh penjumlahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh penjumlahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah induksi yang memuat contoh penjumlahan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada contoh penjumlahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh penjumlahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh penjumlahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Buktikan untuk n tambah satu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Buktikan untuk n tambah satu" sebagai bekal masuk; tanpa bekal itu, contoh penjumlahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Buku 16 dengan langkah induksi. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh penjumlahan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengganti $k$ dengan $k = 3$ di tengah langkah induksi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Menuliskan target $P(k+1)$ sebelum memanipulasi aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Teknik menulis dulu tujuan akhir $P(k+1)$ di coretan agar aljabar terarah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian langkah induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan bentuk eksak $P(k+1)$ melalui substitusi $n \leftarrow (k+1)$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam langkah induksi</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pakai tanda kurung saat mengganti $n$ dengan $(k+1)$.</li>
+    <li>Tampilkan suku ke-$k$ sebelum suku ke-$(k+1)$.</li>
+    <li>Cari 'selisih tambahan' antara RK $P(k+1)$ dan RK $P(k)$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Target $P(k+1)$ diperoleh dengan mengganti seluruh kemunculan $n$ dalam $P(n)$ secara serentak oleh $(k+1)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pakai tanda kurung: $2n - 1 \mapsto 2(k+1) - 1 = 2k + 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $P(n): 3 + 7 + \dots + (4n-1) = n(2n+1)$ memberi target $3 + \dots + (4k-1) + (4k+3) = (k+1)(2k+3)$. Latihan: Tuliskan target $P(k+1)$ untuk $2^n \ge n^2$ ($n \ge 4$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah induksi. Ruang subbab sebelumnya ("Contoh penjumlahan") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada substitusi indeks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penjumlahan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian langkah induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat simpulan dalam langkah induksi</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — mencatat simpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat simpulan diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat simpulan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada mencatat simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam langkah induksi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal langkah induksi untuk dipakai pada bab berikutnya, "Menuliskan bukti induksi lengkap". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat simpulan sebagai bahan mentahnya.</p>
-
+  <p>Mempermudah Bab 5–7. (Sumber: UH ICS 141, Section 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat simpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam langkah induksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menulis suku ke-$k$ sehingga bingung di mana HI disisipkan.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Tiga jurus utama menyambungkan $P(k)$ ke $P(k+1)$</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi deret, pemecahan aljabar keterbagian, dan rantai ketaksamaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih teknik penghubung sesuai jenis $P(n)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deret: pecah $\sum_{i=1}^{k+1} = \sum_{i=1}^k + a_{k+1}$.</li>
+    <li>Keterbagian: isolasi $f(k)$ di dalam $f(k+1)$.</li>
+    <li>Pertidaksamaan: sisipkan HI lalu pakai $k \ge b$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kunci langkah induksi ialah menyatakan $P(k+1)$ sebagai fungsi dari $P(k)$ ditambah suku sisa terkendali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tanyakan di mana bentuk $P(k)$ bersembunyi di dalam $P(k+1)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $(k+1)^3 - (k+1) = (k^3 - k) + 3k(k+1)$: suku pertama oleh HI, suku kedua jelas kelipatan 3. Latihan: Tunjukkan di mana $4^k - 1$ bersembunyi di dalam $4^{k+1} - 1$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian diuraikan penuh di Bab 5–7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta strategi Bab 5–7. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambungkan $P(k+1)$ tanpa pernah memakai HI.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jebakan aljabar: memulai dari kesimpulan yang hendak dibuktikan</h3></summary>
+  <p><strong>Catatan:</strong> Bahaya bekerja dua arah menuju $0 = 0$; disiplin rantai satu arah RK $= \dots =$ RKn.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis rantai satu arah yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah tak bolak-balik merusak bukti dua arah.</li>
+    <li>Rantai satu arah selalu aman.</li>
+    <li>Pisahkan kertas coretan dari bukti final.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai persamaan sah bergerak satu arah dari $L(k+1)$ menuju $R(k+1)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Di bukti final, tulis ulang menjadi satu rantai '=' dari RK ke RKn.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: RK $= \frac{k(k+1)}{2} + (k+1) = (k+1)\left(\frac{k}{2}+1\right) = \frac{(k+1)(k+2)}{2} =$ RKn. Latihan: Perbaiki coretan yang menyamakan RK dan RKn sejak baris pertama menjadi satu arah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus tata tulis langkah induksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dilanjutkan di Bab 4. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'Target $\implies 0 = 0$, terbukti!'.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Menuliskan bukti induksi lengkap</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui dua langkah wajib; Menutup dengan simpulan; Contoh bukti jadi; Memeriksa kerapian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menuliskan bukti induksi lengkap sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih menyusun bukti induksi lengkap dari deklarasi $P(n)$, langkah dasar, hipotesis induksi, rantai aljabar, alasan tiap langkah, hingga kesimpulan.</p>
   <details>
-  <summary><h3>A. Dua langkah wajib</h3></summary>
-
+  <summary><h3>A. Template baku bukti induksi lengkap (gaya paragraf & blok)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan kerangka standar siap pakai dalam Bahasa Indonesia baku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua langkah wajib secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua langkah wajib dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih format paragraf atau format blok berlabel.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua langkah wajib dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pernyataan klaim & definisi $P(n)$.</li>
+    <li><strong>Langkah Dasar</strong> ($n = b$) dan <strong>Langkah Induksi</strong> (sembarang $k \ge b$).</li>
+    <li><strong>Kesimpulan</strong> merujuk prinsip induksi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua langkah wajib dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — dua langkah wajib — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menuliskan bukti induksi lengkap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap transisi logis diberi alasan singkat ('menurut HI', 'karena $k \ge 1$').</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua langkah wajib bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua langkah wajib dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Salin struktur 4 bagian, isi dengan kalimat utuh, lalu baca ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menuliskan bukti induksi lengkap diambil kasus yang memuat dua langkah wajib, lalu dua langkah wajib dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua langkah wajib dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua langkah wajib harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $1 + 3 + \dots + (2n-1) = n^2$ ($n \ge 1$). Dasar $n=1$: RK $=1$, RKn $=1^2=1$ (B). Induksi: RK $P(k+1) = k^2 + (2k+1)$ (HI) $= (k+1)^2 =$ RKn. Kesimpulan: benar untuk semua $n \ge 1$. Latihan: Tulis bukti lengkap untuk $2 + 4 + \dots + 2n = n(n+1)$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan bukti induksi lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menutup dengan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tata letak LaTeX.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua langkah wajib meletakkan bekal bagi seluruh rangkaian menuliskan bukti induksi lengkap. Ke depan, hasilnya diteruskan ke "Menutup dengan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menuliskan bukti induksi lengkap dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyatukan Bab 1–3. (Sumber: Hammack 2018, Ch. 10; Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dua langkah wajib, kekeliruan khas pembaca adalah tertukar antara dua langkah wajib dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati keterangan 'berdasarkan hipotesis induksi' tepat di titik substitusi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menutup dengan simpulan</h3></summary>
-
+  <summary><h3>B. Mengelola tanda notasi sigma ($\sum$) di dalam bukti induksi</h3></summary>
+  <p><strong>Catatan:</strong> Memecah batas atas $\sum_{i=1}^{k+1} a_i$ menjadi $\left(\sum_{i=1}^k a_i\right) + a_{k+1}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menutup dengan simpulan secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menutup dengan simpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menulis bukti induksi deret memakai notasi sigma tanpa salah indeks.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menutup dengan simpulan dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Arti batas bawah $i = b$ dan batas atas $i = n$.</li>
+    <li>Memisahkan suku $i = k+1$ keluar sigma.</li>
+    <li>Menjaga indeks dummy $i, j$ berbeda dari $k, n$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menutup dengan simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menutup dengan simpulan) diurai lebih dulu, sebab kekeliruan pada menuliskan bukti induksi lengkap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk setiap $k \ge b$: $\sum_{i=b}^{k+1} a_i = \left(\sum_{i=b}^k a_i\right) + a_{k+1}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menutup dengan simpulan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menutup dengan simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pastikan indeks di dalam sigma tidak sama dengan batas atas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menutup dengan simpulan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menutup dengan simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menutup dengan simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menutup dengan simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $\sum_{i=1}^n (3i-2) = \frac{n(3n-1)}{2}$ ($n \ge 1$). Dasar $n=1$: $1 = 1$ (B). Induksi: $\frac{k(3k-1)}{2} + (3k+1) = \frac{3k^2+5k+2}{2} = \frac{(k+1)(3k+2)}{2}$ (B). Latihan: Buktikan $\sum_{i=1}^n 2^i = 2^{n+1} - 2$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan bukti induksi lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua langkah wajib") dan subbab berikutnya ("Contoh bukti jadi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya jumlah hingga; deret tak hingga di cabang Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua langkah wajib" sebagai bekal masuk; tanpa bekal itu, menutup dengan simpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh bukti jadi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menutup dengan simpulan sebagai bahan mentahnya.</p>
-
+  <p>Mempermudah Bab 5 dan Bab 14. (Sumber: Rosen 2019, Ch. 5.1; Ch. 2.4).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menutup dengan simpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menuliskan bukti induksi lengkap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis $\sum_{k=1}^k$ sehingga indeks dan batas bertabrakan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh bukti jadi</h3></summary>
-
+  <summary><h3>C. Menulis alasan pada setiap baris perhitungan</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan keterangan '(HI)', '(aljabar)', '(karena $k \ge 4$)' di setiap transformasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bukti jadi secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Pada akhir subbab, pembaca sanggup membedakan contoh bukti jadi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menuliskan bukti induksi lengkap.</p>
-
+  <p>Pembaca mampu menghasilkan bukti yang transparan dan mudah diaudit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh bukti jadi dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tiap pemakaian HI berlabel eksplisit.</li>
+    <li>Tiap ketaksamaan memakai batas $k \ge b$ mencantumkan syaratnya.</li>
+    <li>Faktorisasi ditulis cukup rinci.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh bukti jadi, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh bukti jadi) diurai lebih dulu, sebab kekeliruan pada menuliskan bukti induksi lengkap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keterbacaan bukti ditentukan oleh kejelasan justifikasi di setiap transisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh bukti jadi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh bukti jadi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sisipkan frasa singkat di samping tanda '=' atau '$\le$'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menuliskan bukti induksi lengkap yang memuat contoh bukti jadi: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada contoh bukti jadi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh bukti jadi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh bukti jadi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $2^{k+1} = 2\cdot 2^k > 2k$ (HI) $= k + k \ge k+1$ (karena $k \ge 1$). Latihan: Tambahkan justifikasi di setiap tanda pada bukti $3^n > 2n + 1$ ($n \ge 1$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menuliskan bukti induksi lengkap. Ruang subbab sebelumnya ("Menutup dengan simpulan") dan subbab berikutnya ("Memeriksa kerapian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gaya penulisan tingkat dasar–menengah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menutup dengan simpulan" sebagai bekal masuk; tanpa bekal itu, contoh bukti jadi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kerapian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa kerapian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kerapian secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kerapian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kerapian dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kerapian sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa kerapian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menuliskan bukti induksi lengkap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kerapian diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kerapian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kerapian dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada memeriksa kerapian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kerapian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kerapian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menuliskan bukti induksi lengkap. Ruang subbab sebelumnya ("Contoh bukti jadi") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bukti jadi" sebagai bekal masuk; tanpa bekal itu, memeriksa kerapian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kerapian sebagai bahan mentahnya.</p>
-
+  <p>Standar mutu Bab 16. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kerapian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menuliskan bukti induksi lengkap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis deretan baris simbol tanpa menyebut di mana HI dipakai.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
+  <summary><h3>D. Faktorisasi aljabar strategis saat membandingkan target $P(k+1)$</h3></summary>
+  <p><strong>Catatan:</strong> Mengeluarkan faktor persekutuan $(k+1)$ lebih awal ketimbang ekspansi polinomial besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Pada akhir subbab, pembaca sanggup membedakan latihan menulis langkah dasar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menuliskan bukti induksi lengkap.</p>
-
+  <p>Pembaca mampu menyederhanakan langkah induksi kuadrat dan kubik secara cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menulis langkah dasar dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tarik keluar $(k+1)$ sebelum menyamakan penyebut.</li>
+    <li>Faktorkan polinomial kuadrat sisa.</li>
+    <li>Bandingkan langsung dengan target.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menulis langkah dasar dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — latihan menulis langkah dasar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menuliskan bukti induksi lengkap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada $\frac{k(k+1)A(k)}{d} + (k+1)B(k)$, tarik keluar $(k+1)$ terlebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menulis langkah dasar bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menulis langkah dasar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jangan ekspansi $(k+1)$ bila target akhir memuat $(k+1)$ di luar kurung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menuliskan bukti induksi lengkap diambil kasus yang memuat latihan menulis langkah dasar, lalu latihan menulis langkah dasar dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menulis langkah dasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menulis langkah dasar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $\frac{k(k+1)(2k+1)}{6} + (k+1)^2 = \frac{k+1}{6}(2k^2+7k+6) = \frac{(k+1)(k+2)(2k+3)}{6}$. Latihan: Terapkan pada $\frac{k^2(k+1)^2}{4} + (k+1)^3$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan bukti induksi lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kerapian") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Polinomial berderajat rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kerapian" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menuliskan bukti induksi lengkap dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghemat waktu pada Bab 5 dan Bab 14. (Sumber: UH ICS 141, Section 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menulis langkah dasar, kekeliruan khas pembaca adalah tertukar antara latihan menulis langkah dasar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengekspansi ke pangkat tiga sehingga rawan salah tanda.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>E. Uji kewajaran akhir setelah menulis bukti</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa 5 poin akhir sebelum menyerahkan draf bukti induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian menuliskan bukti induksi lengkap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengaudit sendiri kelengkapan draf buktinya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam menuliskan bukti induksi lengkap</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Cek $P(n)$ dan domain $n \ge b$.</li>
+    <li>Cek $P(b)$ pada nilai awal tepat.</li>
+    <li>Cek HI sembarang $k$, target $P(k+1)$, dan kesimpulan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah induksi, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menuliskan bukti induksi lengkap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daftar periksa 5 poin mencegah kesalahan prosedural dasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tandai centang pada kelima poin setelah menulis bukti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menuliskan bukti induksi lengkap yang memuat memeriksa langkah induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memeriksa langkah induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika bukti $n! > 2^n$ ($n \ge 4$) malah dimulai di $n=1$ ($1 > 2$, S), Cek 2 langsung menangkapnya. Latihan: Nilai satu bukti di catatan Anda dengan 5 poin ini!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan bukti induksi lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Digunakan ulang secara lebih mendalam di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menuliskan bukti induksi lengkap untuk dipakai pada bab berikutnya, "Induksi pada jumlah bilangan". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup blok fondasi Bab 1–4. (Sumber: Rosen 2019, Ch. 5.1; Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap bukti selesai tanpa mengecek kesimpulan.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Satu contoh lengkap beranotasi: jumlah pangkat tiga</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan satu bukti model utuh lengkap dengan catatan di tiap langkah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meniru standar kejernihan dari satu contoh model.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan: $\sum_{i=1}^n i^3 = \left(\frac{n(n+1)}{2}\right)^2$ ($n \ge 1$).</li>
+    <li>Dasar $n=1$: $1^3 = 1$ dan $(1\cdot 2/2)^2 = 1$.</li>
+    <li>Induksi memakai pemfaktoran awal $\frac{(k+1)^2}{4}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukti model menggabungkan sigma, evaluasi RK/RKn terpisah, HI, faktorisasi, dan penutup.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Salin ulang tanpa melihat catatan untuk melatih memori struktur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\sum_{i=1}^{k+1} i^3 = \frac{k^2(k+1)^2}{4} + (k+1)^3$ (HI) $= \frac{(k+1)^2}{4}[k^2 + 4(k+1)] = \left(\frac{(k+1)(k+2)}{2}\right)^2$ (B). Latihan: Tulis versi naratif serapi itu untuk $1 + 2 + \dots + 2^n = 2^{n+1}-1$ ($n \ge 0$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Satu bukti model terpadu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan menuju Bab 5. (Sumber: Rosen 2019, Ch. 5.1; Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengkuadratkan penyebut $2$ menjadi $4$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Induksi pada jumlah bilangan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh jumlah n bilangan asli; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi pada jumlah bilangan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membuktikan rumus jumlah deret hingga: aritmetika, kuadrat, ganjil, geometri, pecahan teleskopik, dan faktorial.</p>
   <details>
-  <summary><h3>A. Contoh jumlah n bilangan asli</h3></summary>
-
+  <summary><h3>A. Deret aritmetika dan rumus Gauss ($1 + 2 + \dots + n$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $\sum_{i=1}^n i = \frac{n(n+1)}{2}$ dan variasi deret aritmetika umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jumlah n bilangan asli secara tepat dalam rangkaian induksi pada jumlah bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh jumlah n bilangan asli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membuktikan seluruh variasi rumus jumlah aritmetika hingga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jumlah n bilangan asli dalam induksi pada jumlah bilangan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dasar: $1 + \dots + n = \frac{n(n+1)}{2}$.</li>
+    <li>Variasi: $2 + 4 + \dots + 2n = n(n+1)$.</li>
+    <li>Umum: $\sum_{i=1}^n (a+(i-1)d) = \frac{n}{2}[2a+(n-1)d]$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jumlah n bilangan asli, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh jumlah n bilangan asli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada jumlah bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suku ke-$(k+1)$ pada deret aritmetika bersuku awal $a$ dan beda $d$ adalah $a + kd$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jumlah n bilangan asli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jumlah n bilangan asli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pakai HI, tambahkan suku ke-$(k+1)$, samakan penyebut $2$, lalu keluarkan $(k+1)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada jumlah bilangan yang memuat contoh jumlah n bilangan asli: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada contoh jumlah n bilangan asli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jumlah n bilangan asli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jumlah n bilangan asli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $\sum_{i=1}^n (2i+1) = n(n+2)$ ($n \ge 1$). Dasar $n=1$: $3=3$ (B). Induksi: $k(k+2)+(2k+3) = k^2+4k+3 = (k+1)(k+3)$ (B). Latihan: Buktikan $\sum_{i=1}^n (4i-3) = n(2n-1)$ ($n \ge 1$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada jumlah bilangan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penurunan Gauss dengan membalik deret.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh jumlah n bilangan asli meletakkan bekal bagi seluruh rangkaian induksi pada jumlah bilangan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi pada jumlah bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam induksi pada jumlah bilangan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada jumlah bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada jumlah bilangan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada jumlah bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh jumlah n bilangan asli") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jumlah n bilangan asli" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi pada jumlah bilangan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada jumlah bilangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam induksi pada jumlah bilangan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada jumlah bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada jumlah bilangan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada jumlah bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian induksi pada jumlah bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan rapi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam induksi pada jumlah bilangan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menuliskan rapi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada jumlah bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada jumlah bilangan diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada jumlah bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada jumlah bilangan dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian induksi pada jumlah bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah induksi dalam induksi pada jumlah bilangan</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah induksi, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada jumlah bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada jumlah bilangan yang memuat memeriksa langkah induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada memeriksa langkah induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada jumlah bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi pada jumlah bilangan untuk dipakai pada bab berikutnya, "Induksi pada keterbagian". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi pertama Bab 4. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kevalidan berbeda dari kebenaran (sound vs valid)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis suku ke-$(k+1)$ masih dalam variabel $n$.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Jumlah bilangan ganjil dan kuadrat sempurna</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $1 + 3 + \dots + (2n-1) = n^2$ dan jumlah kuadrat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan langkah induksi polinomial kuadrat/kubik terfaktor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$\sum_{i=1}^n (2i-1) = n^2$.</li>
+    <li>$\sum_{i=1}^n i^2 = \frac{n(n+1)(2n+1)}{6}$.</li>
+    <li>$\sum_{i=0}^n (2i+1)^2 = \frac{(n+1)(2n+1)(2n+3)}{3}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah $n$ bilangan ganjil positif pertama selalu bernilai $n^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan $(k+1)$ atau $(2k+3)$ terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jumlah kuadrat ganjil ($n \ge 0$): dasar $n=0$: $1=1$. Induksi: $\frac{(k+1)(2k+1)(2k+3)}{3}+(2k+3)^2 = \frac{(k+2)(2k+3)(2k+5)}{3}$ (B). Latihan: Verifikasi $\sum i^2$ untuk $n=1,2,3$ lalu buktikan langkah induksinya!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas bilangan Bernoulli.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Bab 4.D–F. (Sumber: UH ICS 141, Section 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis suku terakhir $(2i+1)^2$ di $k+1$ sebagai $(2k+2)^2$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Deret geometri hingga ($\sum_{i=0}^n ar^i$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $\sum_{i=0}^n ar^i = \frac{a(r^{n+1}-1)}{r-1}$ ($r \neq 1, n \ge 0$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan sifat eksponen $r \cdot r^{k+1} = r^{k+2}$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat $r \neq 1$ wajib dinyatakan.</li>
+    <li>Dasar $n=0$: $ar^0 = a$.</li>
+    <li>Induksi: samakan penyebut $(r-1)$ lalu gabungkan suku $r^{k+1}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $r \neq 1, n \ge 0$: $\sum_{i=0}^n ar^i = \frac{a(r^{n+1}-1)}{r-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Samakan penyebut $(r-1)$ dan sederhanakan $(r-1)r^{k+1} + r^{k+1} = r^{k+2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $1 + 5 + \dots + 5^n = \frac{5^{n+1}-1}{4}$ ($n \ge 0$). Dasar $n=0$: $1=1$ (B). Induksi: $\frac{5^{k+1}-1}{4} + 5^{k+1} = \frac{5^{k+2}-1}{4}$ (B). Latihan: Buktikan $\sum_{i=0}^n 3\cdot 2^i = 3(2^{n+1}-1)$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Deret geometri tak hingga di cabang Kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai di Bab 18. (Sumber: Rosen 2019, Ch. 5.1; UH ICS 141).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $4 \cdot 5^{k+1} + 5^{k+1} = 5^{2k+2}$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Jumlah pecahan teleskopik ($\sum \frac{1}{i(i+1)}$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $\sum_{i=1}^n \frac{1}{i(i+1)} = \frac{n}{n+1}$ dan bentuk serumpun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memfaktorkan pembilang pecahan rasional di langkah induksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$\frac{1}{1\cdot 2} + \dots + \frac{1}{n(n+1)} = \frac{n}{n+1}$.</li>
+    <li>Pembilang $k(k+2)+1 = (k+1)^2$.</li>
+    <li>Variasi $\sum_{i=1}^n \frac{1}{(2i-1)(2i+1)} = \frac{n}{2n+1}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penjumlahan pecahan dengan penyebut berurutan menghasilkan faktor yang mencoret penyebut tengah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai KPK penyebut, gabungkan pembilang, faktorkan, lalu coret.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\frac{k}{k+1} + \frac{1}{(k+1)(k+2)} = \frac{(k+1)^2}{(k+1)(k+2)} = \frac{k+1}{k+2}$ (B). Latihan: Buktikan $\sum_{i=1}^n \frac{1}{(2i-1)(2i+1)} = \frac{n}{2n+1}$ ($n \ge 1$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas uji konvergensi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkaya Bab 14. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengalikan penyebut bersama terlalu besar.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jumlah campuran polinomial–faktorial dan eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Menangani deret seperti $\sum_{i=1}^n i \cdot i! = (n+1)! - 1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai sifat $(k+1)\cdot k! = (k+1)!$ dalam induksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identitas $(k+1)! = (k+1)\cdot k!$.</li>
+    <li>Faktorkan $(k+1)!$ keluar.</li>
+    <li>Pola serupa pada $\sum i \cdot 2^i$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menarik faktor $(k+1)!$ keluar mengubah $(k+1)! + (k+1)(k+1)!$ menjadi $(k+2)!$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan konstanta tetap lalu faktorkan $(k+1)!$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\sum_{i=1}^n i\cdot i! = (n+1)! - 1$ ($n \ge 1$). Dasar $n=1$: $1=1$. Induksi: $[(k+1)! - 1] + (k+1)(k+1)! = (k+2)! - 1$ (B). Latihan: Buktikan $\sum_{i=1}^n i\cdot 2^i = (n-1)2^{n+1} + 2$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengayaan jumlah bilangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 5. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $(k+1)! + (k+1)! = (2k+2)!$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Induksi pada keterbagian</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh habis dibagi tiga; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi pada keterbagian sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan keterbagian sebagai ilustrasi ringkas induksi matematis — polinomial, eksponensial, dan gabungan dua pangkat.</p>
   <details>
-  <summary><h3>A. Contoh habis dibagi tiga</h3></summary>
-
+  <summary><h3>A. Menulis definisi keterbagian di dalam hipotesis induksi</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah '$m$ membagi $f(k)$' menjadi $f(k) = m q$ ($q \in \mathbb{Z}$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh habis dibagi tiga secara tepat dalam rangkaian induksi pada keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh habis dibagi tiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerjemahkan keterbagian menjadi substitusi aljabar bersih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh habis dibagi tiga dalam induksi pada keterbagian</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>$m \mid a \iff \exists q \in \mathbb{Z}\,(a = mq)$.</li>
+    <li>HI: $f(k) = mq$.</li>
+    <li>Target: $f(k+1) = mq'$ dengan $q' \in \mathbb{Z}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh habis dibagi tiga sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh habis dibagi tiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan bulat bukan nol $m$ membagi $f(n)$ jika ada $q \in \mathbb{Z}$ sehingga $f(n) = mq$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh habis dibagi tiga diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh habis dibagi tiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis HI, jabarkan $f(k+1)$, substitusikan HI, lalu faktorkan $m$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh habis dibagi tiga dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada contoh habis dibagi tiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh habis dibagi tiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh habis dibagi tiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $3 \mid (4^n - 1)$ ($n \ge 0$). Dasar $n=0$: $0 = 3\cdot 0$. HI: $4^k = 3q+1$. Induksi: $4(3q+1)-1 = 3(4q+1)$ (B). Latihan: Buktikan $4 \mid (5^n - 1)$ ($n \ge 0$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada keterbagian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori keterbagian penuh berada di cabang Teori Bilangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh habis dibagi tiga meletakkan bekal bagi seluruh rangkaian induksi pada keterbagian. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh habis dibagi tiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi pada keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam induksi pada keterbagian</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada induksi pada keterbagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada keterbagian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh habis dibagi tiga") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh habis dibagi tiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 2.C dan Bab 3.D. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi pada keterbagian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menegaskan $q' \in \mathbb{Z}$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Keterbagian bentuk polinomial ($n^3 - n$ dan serumpun)</h3></summary>
+  <p><strong>Catatan:</strong> Ekspansi binomial $(k+1)^3$ dan sifat $k(k+1)$ genap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi pada keterbagian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membuktikan keterbagian polinomial berderajat 2 atau 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam induksi pada keterbagian</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>$(k+1)^3 - (k+1) = (k^3-k) + 3k(k+1)$.</li>
+    <li>$k(k+1)$ selalu genap.</li>
+    <li>Gabungkan faktor $2$ dan $3$ menjadi $6$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil kali dua bilangan bulat berurutan $k(k+1)$ selalu habis dibagi $2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ekspansikan $f(k+1)$, pisahkan $f(k)$, lalu faktorkan pembagi $m$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada keterbagian yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $6 \mid (n^3 - n)$ ($n \ge 0$). Dasar $n=0$: $0 = 6\cdot 0$. Induksi: $6q + 3k(k+1) = 6q + 6t = 6(q+t)$ (B). Latihan: Buktikan $3 \mid (n^3 + 2n)$ ($n \ge 1$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam induksi pada keterbagian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema kecil Fermat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat Bab 15. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Gagal melihat faktor genap di dalam $k^2 + k = k(k+1)$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
+  <summary><h3>C. Keterbagian bentuk selisih dua pangkat ($a^n - b^n$)</h3></summary>
+  <p><strong>Catatan:</strong> Trik tambah-kurang suku silang agar bentuk $a^k - b^k$ muncul.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian induksi pada keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan rapi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan trik tambah-kurang pada $(a-b) \mid (a^n - b^n)$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan rapi dalam induksi pada keterbagian</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>$a^{k+1} - b^{k+1} = a(a^k - b^k) + (a-b)b^k$.</li>
+    <li>Kedua suku kelipatan $(a-b)$.</li>
+    <li>Aplikasi pada $5 \mid (7^n - 2^n)$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menuliskan rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada keterbagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Identitas: $a^{k+1} - b^{k+1} = a(a^k - b^k) + (a - b)b^k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Isolasi $a(a^k - b^k) + a b^k$ lalu gabungkan dengan $-b^{k+1}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada keterbagian diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $5 \mid (7^n - 2^n)$ ($n \ge 0$). Induksi: $7(7^k - 2^k) + 5\cdot 2^k = 5(7q + 2^k)$ (B). Latihan: Buktikan $6 \mid (7^n - 1)$ dan $3 \mid (5^n - 2^n)$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada keterbagian. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas faktorisasi siklotomik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada keterbagian dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas Bab 6.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $7^{k+1} - 2^{k+1} = (7-2)(7^k - 2^k)$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
+  <summary><h3>D. Keterbagian jumlah dua pangkat berpola ($7^{n+2} + 8^{2n+1}$)</h3></summary>
+  <p><strong>Catatan:</strong> Penyamaan koefisien terkecil pada kombinasi dua pangkat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian induksi pada keterbagian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat simpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memecah koefisien besar menjadi kecil + pembagi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat simpulan dalam induksi pada keterbagian</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>$7^{k+3} + 8^{2k+3} = 7\cdot 7^{k+2} + 64\cdot 8^{2k+1}$.</li>
+    <li>Pecah $64 = 7 + 57$.</li>
+    <li>Tarik keluar $57$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat simpulan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — mencatat simpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $c A^k + d B^k$ ($c < d$), pecah $d = c + (d - c)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung pengali tiap pangkat lalu kurangkan pengali kecil dari besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada keterbagian yang memuat mencatat simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada mencatat simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $57 \mid (7^{n+2} + 8^{2n+1})$ ($n \ge 0$). Dasar $n=0$: $49+8=57$. Induksi: $7(57q) + 57\cdot 8^{2k+1} = 57(7q+8^{2k+1})$ (B). Latihan: Buktikan $7 \mid (3^{2n+1} + 2^{n+2})$ ($n \ge 0$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada keterbagian. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ilustrasi aljabar tingkat menengah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi pada keterbagian untuk dipakai pada bab berikutnya, "Induksi pada pertidaksamaan". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Variasi latihan Bab 15. (Sumber: Perepelitsa, MATH 3336 Notes, p. 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $8^{2(k+1)+1} = 8 \cdot 8^{2k+1}$ alih-alih $64 \cdot 8^{2k+1}$.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kapan keterbagian gagal: menguji pola sebelum membuktikan</h3></summary>
+  <p><strong>Catatan:</strong> Kebiasaan mengecek $n = 0, 1, 2$ sebelum menyusun induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak klaim keterbagian palsu secara cepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji 3 nilai awal.</li>
+    <li>Perhatikan syarat $n \ge b$.</li>
+    <li>Contoh palsu: $6 \mid (2^n + 4)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pastikan $m \mid f(n)$ benar minimal di dua nilai awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $f(b)$ dan $f(b+1)$ terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: '$5 \mid (n^2 + 1)$' ($n \ge 1$) gagal di $n=1$ ($2$), langsung terbantah! Latihan: Uji '$4 \mid (3^n + 1)$' untuk $n = 1, 2, 3$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas klasifikasi keterbagian umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 6 dengan Bab 10. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghitung $k+1$ padahal klaim gagal di $n=1$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Induksi pada pertidaksamaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh dua pangkat n; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi pada pertidaksamaan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengulas teknik membuktikan ketaksamaan dengan induksi: sifat transitif, menjaga arah tanda, serta memanfaatkan batas $k \ge b$.</p>
   <details>
-  <summary><h3>A. Contoh dua pangkat n</h3></summary>
-
+  <summary><h3>A. Prinsip transitif pada rantai pertidaksamaan</h3></summary>
+  <p><strong>Catatan:</strong> Memakai HI di tengah rantai tanpa harus menyamai target persis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua pangkat n secara tepat dalam rangkaian induksi pada pertidaksamaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua pangkat n — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun rantai satu arah $L(k+1) \ge \dots \ge R(k+1)$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua pangkat n dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gunakan tanda searah sepanjang rantai.</li>
+    <li>Jangan mencampur '>' dengan '<'.</li>
+    <li>Pakai HI pada posisi tengah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua pangkat n, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh dua pangkat n — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Aturan transitif: jika $A \ge B$ dan $B > C$, maka $A > C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua pangkat n.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua pangkat n, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulai dari sisi pertumbuhan lebih cepat, sisipkan HI, lalu kendalikan selisih sisa dengan $k \ge b$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada pertidaksamaan yang memuat contoh dua pangkat n: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada contoh dua pangkat n baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua pangkat n diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua pangkat n, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $2^n > n$ ($n \ge 1$). Dasar $n=1$: $2 > 1$. Induksi: $2^{k+1} = 2\cdot 2^k > 2k = k+k \ge k+1$ ($k \ge 1$). Latihan: Buktikan $3^n > 2^n + 1$ ($n \ge 1$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam induksi pada pertidaksamaan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai kalkulus turunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua pangkat n meletakkan bekal bagi seluruh rangkaian induksi pada pertidaksamaan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi pada pertidaksamaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada pertidaksamaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada induksi pada pertidaksamaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada pertidaksamaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua pangkat n") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua pangkat n" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi pada pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada pertidaksamaan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada pertidaksamaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian induksi pada pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan rapi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menuliskan rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada pertidaksamaan diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada pertidaksamaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada pertidaksamaan dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian induksi pada pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menulis langkah dasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menulis langkah dasar dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menulis langkah dasar dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — latihan menulis langkah dasar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menulis langkah dasar bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menulis langkah dasar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada pertidaksamaan diambil kasus yang memuat latihan menulis langkah dasar, lalu latihan menulis langkah dasar dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menulis langkah dasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menulis langkah dasar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada pertidaksamaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan rapi") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada pertidaksamaan dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan Bab 3.D dan Bab 4.C. (Sumber: Rosen 2019, Ch. 5.1; Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menulis langkah dasar, kekeliruan khas pembaca adalah tertukar antara latihan menulis langkah dasar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan $A > C$ dari $A > B$ dan $C > B$.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>B. Pertumbuhan linear vs. eksponensial ($2n + 1 < 2^n$)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan tambah $+2$ dengan kali $\times 2$ mulai $n = 3$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian induksi pada pertidaksamaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada pertidaksamaan.</p>
-
+  <p>Pembaca mampu menangani pertidaksamaan bertitik awal lebih besar dari $1$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam induksi pada pertidaksamaan</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagal di $n=1, 2$; benar mulai $n=3$ ($7 < 8$).</li>
+    <li>Langkah induksi: $(2k+1)+2 < 2^k + 2 < 2^k + 2^k = 2^{k+1}$.</li>
+    <li>Syarat $k \ge 3$ menjamin $2 < 2^k$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah induksi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Periksa apakah $f(k+1)-f(k) \le g(k+1)-g(k)$ benar untuk seluruh $k \ge b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah induksi diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tambahkan selisih linear ke HI lalu bandingkan dengan $2^k$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah induksi dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada memeriksa langkah induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $2n+1 < 2^n$ ($n \ge 3$). Dasar $n=3$: $7 < 8$. Induksi: $2(k+1)+1 < 2^k+2 < 2^k+2^k = 2^{k+1}$ ($k \ge 3$). Latihan: Buktikan $2n + 3 < 2^n$ ($n \ge 4$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada pertidaksamaan. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Titik awal bukan $1$ diperluas di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi pada pertidaksamaan untuk dipakai pada bab berikutnya, "Induksi pada geometri". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah induksi sebagai bahan mentahnya.</p>
-
+  <p>Contoh klasik Rosen Ch. 5.1. (Sumber: Rosen 2019, Ch. 5.1, Example 5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi pada pertidaksamaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis $2^k + 2 < 2^{k+1}$ tanpa menyebut syarat $k \ge 3$.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Pertumbuhan kuadrat vs. eksponensial ($n^2 < 2^n$ untuk $n \ge 5$)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan lemma bantu $2k+1 < 2^k$ ke dalam induksi $k^2 < 2^k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai lemma bantu di dalam langkah induksi bertingkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek $n=4$ ($16=16$) dan $n=5$ ($25<32$).</li>
+    <li>Pecah $(k+1)^2 = k^2 + (2k+1)$.</li>
+    <li>Terapkan HI dan lemma sekaligus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekspansi $(k+1)^2 = k^2 + (2k+1)$ memisahkan suku utama dan suku sisa yang keduanya $< 2^k$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila HI tunggal belum cukup, kalahkan suku sisa memakai ketaksamaan bantu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $n^2 < 2^n$ ($n \ge 5$). Dasar $n=5$: $25 < 32$. Induksi: $(k+1)^2 = k^2 + (2k+1) < 2^k + 2^k = 2^{k+1}$ ($k \ge 5$). Latihan: Buktikan $(k+1)^2 \le 2k^2$ untuk $k \ge 3$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas notasi Big-O formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai hasil Bab 7.B. (Sumber: Rosen 2019, Ch. 5.1, Example 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim $2k+1 < k^2$ untuk $k = 1$ atau $k = 2$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pertidaksamaan dengan faktorial ($2^n < n!$ untuk $n \ge 4$)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan pengali tetap $2$ dengan pengali membesar $(k+1)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan pertidaksamaan faktorial memakai $2 < k+1$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek titik awal: gagal di $n=1, 2, 3$; benar di $n=4$ ($16 < 24$).</li>
+    <li>$2^{k+1} = 2\cdot 2^k < 2\cdot k! < (k+1)k! = (k+1)!$.</li>
+    <li>Syarat $k! > 0$ wajib terjaga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pastikan faktor pengali ($k!$) bernilai positif agar arah tanda '<' tidak berbalik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tarik keluar $(k+1)$ dari $(k+1)!$ lalu bandingkan dengan $2$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $2^n < n!$ ($n \ge 4$). Dasar $n=4$: $16 < 24$. Induksi: $2^{k+1} < 2k! < (k+1)k! = (k+1)!$ ($k \ge 4$). Latihan: Cari $b$ terkecil agar $3^n < n!$ lalu buktikan!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan Stirling berada di Kombinatorika/Kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5.E ke ketaksamaan. (Sumber: Perepelitsa, MATH 3336 Notes, p. 4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecek tanda positif faktor pengali.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pertidaksamaan Bernoulli: $(1 + x)^n \ge 1 + nx$ ($x > -1$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan ketaksamaan klasik untuk semua $x \ge -1$ dan $n \ge 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai syarat tanda $(1+x) \ge 0$ dan $kx^2 \ge 0$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dasar $n=0$: $1 \ge 1$.</li>
+    <li>Kalikan HI dengan $(1+x) \ge 0$.</li>
+    <li>Buang suku tak negatif $kx^2 \ge 0$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap real $x \ge -1$ dan bulat $n \ge 0$, berlaku $(1+x)^n \ge 1 + nx$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat alasan '$1 + x \ge 0$' sebelum mengalikan kedua sisi HI.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $(1+x)^{k+1} \ge (1+x)(1+kx) = 1 + (k+1)x + kx^2 \ge 1 + (k+1)x$ (karena $kx^2 \ge 0$). Latihan: Taksir $(1{,}05)^{10}$ tanpa kalkulator memakai Bernoulli!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Parameter $x \in \mathbb{R}$ tetap selama induksi pada $n$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai di Bab 18. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan HI dengan $(1+x)$ tanpa memeriksa $(1+x) \ge 0$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Induksi pada geometri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh jumlah sudut segi n; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi pada geometri sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menerapkan induksi pada objek geometris diskret: sudut poligon, diagonal, pembagian bidang oleh garis, dan ubin L.</p>
   <details>
-  <summary><h3>A. Contoh jumlah sudut segi n</h3></summary>
-
+  <summary><h3>A. Jumlah sudut dalam poligon cembung ($180^\circ(n-2)$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan rumus sudut segi-$n$ cembung ($n \ge 3$) dengan memotong satu segitiga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jumlah sudut segi n secara tepat dalam rangkaian induksi pada geometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh jumlah sudut segi n dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan sifat segi-$(k+1)$ dari segi-$k$ ditambah segitiga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jumlah sudut segi n dalam induksi pada geometri</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Dasar $n=3$: segitiga $180^\circ$.</li>
+    <li>Potong segi-$(k+1)$ dengan diagonal $V_1 V_k$.</li>
+    <li>Total sudut = $180^\circ(k-2) + 180^\circ = 180^\circ(k-1)$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh jumlah sudut segi n dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh jumlah sudut segi n) diurai lebih dulu, sebab kekeliruan pada induksi pada geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Diagonal antara dua titik tak bertetangga membagi poligon cembung menjadi dua poligon lebih kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh jumlah sudut segi n bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh jumlah sudut segi n dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gambar sketsa segi-$(k+1)$, isolasi satu segitiga, lalu pakai HI pada poligon sisanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada geometri diambil kasus yang memuat contoh jumlah sudut segi n, lalu contoh jumlah sudut segi n dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh jumlah sudut segi n dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh jumlah sudut segi n harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Segi-4 dipotong menjadi 2 segitiga: $360^\circ = 180^\circ(4-2)$. Segi-$(k+1)$: $180^\circ(k-2)+180^\circ = 180^\circ((k+1)-2)$ (B). Latihan: Hitung jumlah sudut segi-12 cembung!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada geometri. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada poligon cembung.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh jumlah sudut segi n meletakkan bekal bagi seluruh rangkaian induksi pada geometri. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada geometri dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi pada geometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam induksi pada geometri</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada induksi pada geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada geometri yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada geometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh jumlah sudut segi n") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jumlah sudut segi n" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi pada geometri. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada geometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam induksi pada geometri</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada geometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada geometri diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada geometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada geometri dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian induksi pada geometri. Pada akhir subbab, pembaca sanggup membedakan menuliskan rapi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada geometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam induksi pada geometri</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan rapi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menuliskan rapi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi pada geometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan rapi diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan rapi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan rapi dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menuliskan rapi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan rapi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan rapi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam induksi pada geometri. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan rapi sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 2.D. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan rapi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi pada geometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menempelkan segitiga pada segi-$k$ alih-alih memotong segi-$(k+1)$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>B. Banyak diagonal segi-$n$ cembung ($\frac{n(n-3)}{2}$)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tepat diagonal baru saat satu titik sudut ditambahkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian induksi pada geometri. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada geometri.</p>
-
+  <p>Pembaca mampu menghitung penambahan diagonal tanpa menghitung ganda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam induksi pada geometri</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dasar $n=3$: $0$ diagonal.</li>
+    <li>Diagonal baru dari $V_{k+1}$: $(k-2)$ buah + $1$ sisi lama berubah jadi diagonal.</li>
+    <li>$\frac{k(k-3)}{2} + (k-1) = \frac{(k+1)(k-2)}{2}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah induksi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada geometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Diagonal adalah ruas garis penghubung dua titik sudut yang tidak bersebelahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah induksi diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa sisi lama yang berubah status menjadi diagonal!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah induksi dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memeriksa langkah induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dari segi-4 (2 diagonal) ke segi-5: $2 + 2 + 1 = 5 = \frac{5(2)}{2}$. Latihan: Buktikan identitas aljabar $\frac{k(k-3)}{2} + (k-1) = \frac{(k+1)((k+1)-3)}{2}$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada geometri. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perpotongan diagonal di dalam poligon.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi pada geometri untuk dipakai pada bab berikutnya, "Induksi pada barisan". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah induksi sebagai bahan mentahnya.</p>
-
+  <p>Pasangan Bab 8.A. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi pada geometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menghitung 1 sisi lama yang berubah jadi diagonal.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Membagi bidang dengan $n$ garis dalam posisi umum</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung banyak daerah maksimum: $1 + \frac{n(n+1)}{2}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa garis ke-$(k+1)$ menambah $(k+1)$ daerah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Posisi umum: tak ada dua garis sejajar dan tak ada tiga garis bertemu di satu titik.</li>
+    <li>Dasar $n=1$: $2$ daerah.</li>
+    <li>Garis baru memotong $k$ garis lama di $k$ titik sehingga membelah $k+1$ daerah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis dalam posisi umum memaksimalkan titik potong antar-garis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Titik potong baru ($k$) $\implies$ segmen pembagi ($k+1$) $\implies$ tambahan daerah ($k+1$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $n=2 \to 4$ daerah; $n=3 \to 7$ daerah. Induksi: $\left(1 + \frac{k(k+1)}{2}\right) + (k+1) = 1 + \frac{(k+1)(k+2)}{2}$ (B). Latihan: Hitung daerah maksimum untuk $10$ garis!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembagian ruang 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri ke Bab 5.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis baru sejajar garis lama.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menutupi papan $2^n \times 2^n$ berlubang satu dengan ubin L</h3></summary>
+  <p><strong>Catatan:</strong> Bukti tromino L dengan membagi papan menjadi 4 kuadran $2^k \times 2^k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merekonstruksi argumen reduksi top-down papan $2^{k+1} \times 2^{k+1}$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dasar $n=1$: papan $2 \times 2$ berlubang 1 tertutup 1 ubin L.</li>
+    <li>Bagi papan menjadi 4 kuadran $2^k \times 2^k$.</li>
+    <li>Taruh 1 ubin L di pusat untuk melubangi 3 kuadran utuh; selesai oleh HI.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ubin L menutupi tepat 3 kotak berbentuk siku-siku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari papan besar, bagi 4, dan pastikan setiap kuadran memenuhi syarat HI.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Papan $4 \times 4$ berlubang 1 membutuhkan $1 + 4 = 5$ ubin L ($5 \times 3 = 15 = 16 - 1$). Latihan: Berapa ubin L untuk papan $8 \times 8$ berlubang satu?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya papan $2^n \times 2^n$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh reduksi geometri penting. (Sumber: Rosen 2019, Ch. 5.1, Example 14).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membatasi lubang hanya di sudut alih-alih sembarang kotak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Prinsip 'membangun turun' dari $k+1$ ke $k$ pada bukti geometri</h3></summary>
+  <p><strong>Catatan:</strong> Alasan wajib memulai dari sembarang objek ukuran $(k+1)$ lalu memotongnya menjadi ukuran $k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghindari cacat menempelkan potongan ke objek ukuran $k$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menumbuhkan objek dari $k$ berisiko tidak mencakup seluruh konfigurasi.</li>
+    <li>Memotong objek $(k+1)$ menjamin keumuman.</li>
+    <li>Contoh himpunan bagian $2^n$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah konstruksi aman: ambil sembarang objek $(k+1)$, reduksi ke $k$, pakai HI, gabungkan kembali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Awali langkah induksi dengan 'Ambil sembarang objek ukuran $(k+1)$...'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Himpunan $S$ berukuran $k+1$, keluarkan $a$: $S \setminus \{a\}$ punya $2^k$ himpunan bagian (HI), masing-masing bisa tanpa/dengan $a$ sehingga total $2^{k+1}$. Latihan: Mengapa menempelkan segitiga gagal menjamin keumuman pada poligon?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Induksi struktural formal berada di Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 8. (Sumber: Perepelitsa, MATH 3336 Notes, p. 7; Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim sudah mencakup seluruh konfigurasi $(k+1)$ dari satu pola tempelan.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Induksi pada barisan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh suku ke n; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi pada barisan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membuktikan rumus suku ke-$n$ tertutup dari barisan yang didefinisikan satu langkah ($a_{n+1} = f(a_n)$).</p>
   <details>
-  <summary><h3>A. Contoh suku ke n</h3></summary>
-
+  <summary><h3>A. Barisan aritmetika dan geometri yang didefinisikan satu langkah</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $a_n = a_1 + (n-1)d$ dan $a_n = a_1 r^{n-1}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh suku ke n secara tepat dalam rangkaian induksi pada barisan. Pada akhir subbab, pembaca sanggup membedakan contoh suku ke n dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada barisan.</p>
-
+  <p>Pembaca mampu menurunkan rumus eksplisit dari rekurensi orde 1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh suku ke n dalam induksi pada barisan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Aritmetika: $a_{n+1} = a_n + d$.</li>
+    <li>Geometri: $a_{n+1} = r a_n$.</li>
+    <li>Cek indeks awal $a_0$ vs. $a_1$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh suku ke n sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh suku ke n) diurai lebih dulu, sebab kekeliruan pada induksi pada barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rekurensi orde 1 berbentuk $a_b = c$ dan $a_{n+1} = f(a_n)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh suku ke n diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh suku ke n pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji $a_b$, asumsikan rumus untuk $a_k$, lalu masukkan ke $a_{k+1} = f(a_k)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh suku ke n dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada contoh suku ke n, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh suku ke n yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh suku ke n dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $a_0 = 5, a_{n+1} = a_n + 3 \implies a_n = 5 + 3n$. Induksi: $(5+3k)+3 = 5+3(k+1)$ (B). Latihan: Buktikan $b_n = 2\cdot 4^{n-1}$ untuk $b_1 = 2, b_{n+1} = 4b_n$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada barisan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rekurensi orde 2 berada di Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh suku ke n meletakkan bekal bagi seluruh rangkaian induksi pada barisan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh suku ke n sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi pada barisan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada barisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam induksi pada barisan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada induksi pada barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam induksi pada barisan. Ruang subbab sebelumnya ("Contoh suku ke n") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh suku ke n" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Jembatan awal ke Buku 19. (Sumber: Rosen 2019, Ch. 5.1; Ch. 5.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi pada barisan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Tertukar indeks mulai $0$ ($a_0 r^n$) dan mulai $1$ ($a_1 r^{n-1}$).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Barisan linear tak homogen ($a_{n+1} = r a_n + c$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan rumus tertutup barisan linear dengan konstanta geser $c$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi pada barisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memverifikasi rumus seperti Menara Hanoi $H_n = 2^n - 1$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam induksi pada barisan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>$H_1 = 1, H_{n+1} = 2H_n + 1 \implies H_n = 2^n - 1$.</li>
+    <li>Substitusi HI dan kalikan $r$ masuk.</li>
+    <li>Pola sama pada tabungan bulanan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada induksi pada barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Barisan $a_{n+1} = r a_n + c$ cukup memakai induksi biasa karena hanya bergantung pada $a_k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan HI ke $a_k$, kalikan $r$, gabungkan konstanta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi pada barisan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $a_0 = 2, a_{n+1} = 3a_n - 2 \implies a_n = 3^n + 1$. Induksi: $3(3^k+1)-2 = 3^{k+1}+1$ (B). Latihan: Buktikan $H_n = 2^n - 1$ untuk $H_1 = 1, H_{n+1} = 2H_n + 1$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada barisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode menemukan rumus tertutup berada di Kombinatorika/Aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai di Bab 18. (Sumber: Rosen 2019, Ch. 5.1; Ch. 8.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan konstanta di dalam kurung HI dengan $r$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
+  <summary><h3>C. Membuktikan batas nilai (keterbatasan) pada barisan rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $a_n < M$ atau $a_n \ge m$ tanpa rumus tertutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian induksi pada barisan. Pada akhir subbab, pembaca sanggup membedakan menuliskan rapi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi pada barisan.</p>
-
+  <p>Pembaca mampu membuktikan keterbatasan barisan dari relasi rekurensinya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan rapi dalam induksi pada barisan</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>$a_1 = 1, a_{n+1} = \frac{1}{2}(a_n + 4) \implies a_n < 4$.</li>
+    <li>Pakai sifat fungsi naik.</li>
+    <li>Dasar teorema kekonvergenan di Kalkulus.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menuliskan rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi pada barisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $f$ naik lemah, $a_b < M$, dan $f(M) \le M$, maka $a_n < M$ untuk semua $n \ge b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Masukkan batas HI ke dalam $a_{k+1} = f(a_k)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi pada barisan diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $a_1 = 2, a_{n+1} = \sqrt{a_n+6} \implies a_n < 3$. Induksi: $\sqrt{a_k+6} < \sqrt{3+6} = 3$ (B). Latihan: Buktikan $a_n < 3$ untuk $a_1 = 1, a_{n+1} = \frac{1}{3}a_n + 2$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini induksi pada barisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema kekonvergenan ada di cabang Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi pada barisan dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 7 dan Bab 9. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira wajib mencari rumus tertutup dulu untuk membuktikan batas atas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
+  <summary><h3>D. Membuktikan kemonotonan barisan ($a_n < a_{n+1}$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan barisan selalu naik atau selalu turun dengan induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian induksi pada barisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat simpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menulis $P(n): a_n < a_{n+1}$ dan menurunkannya dari $k$ ke $k+1$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat simpulan dalam induksi pada barisan</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>$P(n): a_n < a_{n+1}$.</li>
+    <li>Dasar: hitung $a_1$ dan $a_2$ lalu bandingkan.</li>
+    <li>Induksi: terapkan $f$ naik ke kedua sisi HI.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (mencatat simpulan) diurai lebih dulu, sebab kekeliruan pada induksi pada barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Barisan naik tegas memenuhi $\forall n \ge b\,(a_n < a_{n+1})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat simpulan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa $a_1 < a_2$, lalu tunjukkan $a_k < a_{k+1} \implies f(a_k) < f(a_{k+1})$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat simpulan dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada mencatat simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $a_1 = 1, a_{n+1} = \frac{1}{2}(a_n+4)$: $a_1=1 < 2{,}5=a_2$; induksi $a_{k+2} = \frac{1}{2}(a_{k+1}+4) > \frac{1}{2}(a_k+4) = a_{k+1}$ (B). Latihan: Buktikan $a_1=5, a_{n+1}=\frac{a_n+1}{2}$ selalu turun!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi pada barisan. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai uji turunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi pada barisan untuk dipakai pada bab berikutnya, "Kesalahan melewatkan langkah dasar". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat simpulan sebagai bahan mentahnya.</p>
-
+  <p>Pasangan Bab 9.C. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghitung $a_2$ di langkah dasar.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menebak rumus barisan dari 4 suku awal lalu membuktikannya</h3></summary>
+  <p><strong>Catatan:</strong> Alur penemuan-lalu-verifikasi: hitung $a_1..a_4$, tebak, dan buktikan induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu berpindah dari pola empiris ke bukti deduktif penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung 4 suku pertama.</li>
+    <li>Rumuskan dugaan $a_n$.</li>
+    <li>Verifikasi dengan induksi lengkap.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tebakan pola baru menjadi kandidat $P(n)$ hingga dibuktikan oleh induksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel $(n, a_n)$, temukan pola, lalu buktikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $a_1 = 1, a_{n+1} = a_n + 2n + 1$: $1, 4, 9, 16 \to$ dugaan $a_n = n^2$. Induksi: $k^2 + 2k + 1 = (k+1)^2$ (B). Latihan: Hitung 4 suku awal $b_1 = 2, b_{n+1} = b_n + 2n$, tebak $b_n$, dan buktikan!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas interpolasi Lagrange.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup blok aplikasi Bab 5–9. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti setelah menebak pola tanpa pembuktian induksi.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Kesalahan melewatkan langkah dasar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui contoh klaim salah; Memeriksa hasil; Menyimpulkan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan melewatkan langkah dasar sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengaudit kesalahan paling menipu dalam induksi: langkah induksi sah tetapi langkah dasar dilewatkan, salah hitung, atau di titik lebih besar dari domain.</p>
   <details>
-  <summary><h3>A. Contoh klaim salah</h3></summary>
-
+  <summary><h3>A. Contoh klasik: membuktikan '$n = n + 1$' tanpa langkah dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan langkah induksi $k = k+1 \implies k+1 = k+2$ sah tetapi tidak menjatuhkan satu domino pun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh klaim salah secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh klaim salah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa klaim palsu dapat memiliki langkah induksi yang benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh klaim salah dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>HI: $k = k+1 \implies k+1 = k+2$ (benar secara hampa).</li>
+    <li>Dasar $n=1$: $1 = 2$ (S).</li>
+    <li>Contoh lain: $10 \mid 2^n$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh klaim salah dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (contoh klaim salah) diurai lebih dulu, sebab kekeliruan pada kesalahan melewatkan langkah dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Implikasi $P(k) \to P(k+1)$ bernilai B secara hampa kapan pun $P(k)$ bernilai S.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh klaim salah bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh klaim salah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa baris langkah dasar sebelum terkesan oleh langkah induksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan melewatkan langkah dasar diambil kasus yang memuat contoh klaim salah, lalu contoh klaim salah dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh klaim salah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh klaim salah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada '$10 \mid 2^n$', induksi $2^k = 10q \implies 2^{k+1} = 10(2q)$ valid, tetapi dasar $n=1 \to 2$ tidak habis dibagi $10$ (S). Latihan: Tunjukkan bahwa '$3 \mid 2^n$' juga punya induksi valid tetapi gagal di dasar!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan melewatkan langkah dasar. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan anteseden salah telah dibahas di Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh klaim salah meletakkan bekal bagi seluruh rangkaian kesalahan melewatkan langkah dasar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan melewatkan langkah dasar dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggabungkan Buku 04 dan induksi. (Sumber: Hammack 2018, Ch. 10; Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh klaim salah, kekeliruan khas pembaca adalah tertukar antara contoh klaim salah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Percaya klaim benar hanya karena langkah induksinya mulus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Rumus jumlah deret yang 'meleset konstanta $+1$'</h3></summary>
+  <p><strong>Catatan:</strong> Mengaudit klaim palsu $1 + \dots + n = \frac{n(n+1)}{2} + 1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menunjukkan langkah induksi tidak bisa mendeteksi konstanta pergeseran $C$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>HI dengan $+C$ tetap lolos langkah induksi.</li>
+    <li>Langkah dasar mengunci $C = 0$.</li>
+    <li>Contoh uji $n(n+1)+5$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan melewatkan langkah dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $S(n) = F(n)$ lolos langkah induksi, maka $S(n) = F(n) + C$ juga otomatis lolos langkah induksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan langkah dasar sebagai jangkar nilai konstanta $C$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan melewatkan langkah dasar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $2 + \dots + 2n = n(n+1) + 5$: induksi valid, tetapi saat $n=1$, RK $= 2 \neq 7 =$ RKn (S). Latihan: Buat satu rumus jumlah palsu yang lolos induksi tetapi gagal di $n=1$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan melewatkan langkah dasar. Ruang subbab sebelumnya ("Contoh klaim salah") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peran langkah dasar sebagai jangkar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh klaim salah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan melewatkan langkah dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan melewatkan langkah dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan melewatkan langkah dasar diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan melewatkan langkah dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan melewatkan langkah dasar dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan melewatkan langkah dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan melewatkan langkah dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan melewatkan langkah dasar diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan melewatkan langkah dasar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan melewatkan langkah dasar dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menulis langkah dasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menulis langkah dasar dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menulis langkah dasar dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan menulis langkah dasar) diurai lebih dulu, sebab kekeliruan pada kesalahan melewatkan langkah dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menulis langkah dasar bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menulis langkah dasar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan melewatkan langkah dasar diambil kasus yang memuat latihan menulis langkah dasar, lalu latihan menulis langkah dasar dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menulis langkah dasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menulis langkah dasar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan melewatkan langkah dasar. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan melewatkan langkah dasar dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat Bab 2 dan Bab 5. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menulis langkah dasar, kekeliruan khas pembaca adalah tertukar antara latihan menulis langkah dasar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap langkah dasar hanyalah formalitas.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>C. Langkah dasar yang salah dihitung (aritmetika tergesa-gesa)</h3></summary>
+  <p><strong>Catatan:</strong> Audit salah hitung kecil seperti $2^0 = 0$ atau $0! = 0$ pada $P(b)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian kesalahan melewatkan langkah dasar. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan melewatkan langkah dasar.</p>
-
+  <p>Pembaca mampu menangkap salah hitung pada kasus dasar $n = 0$ atau $n = 1$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam kesalahan melewatkan langkah dasar</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>$a^0 = 1$ ($a \neq 0$), bukan $0$.</li>
+    <li>$0! = 1$, bukan $0$.</li>
+    <li>Hati-hati tanda minus.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa langkah induksi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan melewatkan langkah dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu kesalahan hitung tunggal di langkah dasar meruntuhkan keabsahan seluruh bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa langkah induksi bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa langkah induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung ulang $P(b)$ secara eksplisit tanpa melompati pangkat atau faktorial nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan melewatkan langkah dasar diambil kasus yang memuat memeriksa langkah induksi, lalu memeriksa langkah induksi dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa langkah induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa langkah induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Klaim '$2^n \ge 2n+1$' ($n \ge 0$): dasar $n=0$ benar ($1 \ge 1$), tetapi $n=1$ salah ($2 \not\ge 3$); rantai putus di $0 \to 1$. Latihan: Evaluasi ulang $P(0)$ dan $P(1)$ untuk $3^n \ge 3n+1$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan melewatkan langkah dasar. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sifat eksponen dasar saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan melewatkan langkah dasar untuk dipakai pada bab berikutnya, "Kesalahan langkah induksi tak sah". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan melewatkan langkah dasar dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 2 ke Bab 16. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa langkah induksi, kekeliruan khas pembaca adalah tertukar antara memeriksa langkah induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis $0! = 0$ atau $2^0 = 0$.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Langkah dasar benar, tetapi di titik yang lebih besar daripada domain</h3></summary>
+  <p><strong>Catatan:</strong> Bahaya membuktikan $P(4)$ padahal soal meminta semua $n \ge 1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelaraskan domain kesimpulan dengan titik awal $b$ teruji.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$P(4)$ dan $k \ge 4$ tidak menjamin $P(1), P(2), P(3)$.</li>
+    <li>Cek $n^2 < 2^n$ (gagal di $2, 3, 4$).</li>
+    <li>Selaraskan batas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain terluas yang dijamin dimulai tepat pada $b$ terkecil yang terverifikasi benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan angka $b$ di Langkah Dasar sama dengan angka di Kesimpulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Induksi $n^2 < 2^n$ dari $n=5$ tidak boleh menyimpulkan 'untuk semua $n \ge 1$' karena $n=4$ ($16 < 16$) salah! Latihan: Tentukan nilai $b$ terkecil agar $2n + 5 < 2^n$ berlaku!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dilanjutkan penuh di Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1.D dan Bab 2.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melihat $n=4$ berhasil lalu menulis kesimpulan untuk semua $n \ge 1$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Klaim 'induksi tanpa dasar' pada domain tak terbatas ke bawah ($\mathbb{Z}$)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa $\forall k \in \mathbb{Z}\,(P(k) \to P(k+1))$ tidak cukup tanpa batas bawah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan ketiadaan elemen terkecil pada $\mathbb{Z}$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$P(0)$ hanya menjangkau $0, 1, 2, \dots$.</li>
+    <li>Butuh langkah mundur $P(k) \to P(k-1)$ untuk negatif.</li>
+    <li>Contoh $P(n): n > 0$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Induksi biasa bertumpu pada sifat terurut baik himpunan berbatas bawah $b$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk seluruh $\mathbb{Z}$, bagi menjadi arah maju ($k \ge 0$) dan arah mundur ($k \le 0$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $P(n): 2^n > 0$ ($n \in \mathbb{Z}$): induksi maju dari $n=0$ hanya membuktikan $n \ge 0$; sisi negatif butuh $2^{k-1} = \frac{1}{2}2^k > 0$. Latihan: Jika $P(0)$ benar dan $P(k) \to P(k+1)$ sah, apakah $P(-1)$ pasti benar?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas induksi ordinal tak hingga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan syarat domain Bab 1.C. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan induksi maju saja untuk klaim atas seluruh $\mathbb{Z}$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit cepat: daftar periksa langkah dasar sebelum menyerahkan bukti</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan 4 pertanyaan audit untuk mencegah jebakan Bab 10.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi cacat langkah dasar dalam waktu singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek kesesuaian $b$ dengan domain.</li>
+    <li>Cek hitungan RK/RKn termasuk $0! = 1, a^0 = 1$.</li>
+    <li>Cek kesamaan batas kesimpulan dan penanganan negatif bila di $\mathbb{Z}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Empat cek ini menjamin jangkar rantai induksi kokoh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan berurutan 1 sampai 4 pada setiap bukti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim '$n^2-n+11$ prima ($n \ge 0$)' benar di $0..10$, tetapi gagal di $n=11$ ($121=11^2$). Latihan: Audit klaim '$n(n+1)$ ganjil' yang melompati $n=1$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dipakai kembali di Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 10. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis langkah dasar hanya dengan kata 'jelas benar'.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan langkah induksi tak sah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui memakai klaim untuk dirinya sendiri; Contoh sesat; Cara memperbaiki; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan langkah induksi tak sah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengaudit cacat tersembunyi di langkah induksi: paradoks kuda, penalaran melingkar, batas bantu terlalu kecil, pembagian nol, dan lompatan indeks.</p>
   <details>
-  <summary><h3>A. Memakai klaim untuk dirinya sendiri</h3></summary>
-
+  <summary><h3>A. Paradoks klasik: 'semua kuda berwarna sama'</h3></summary>
+  <p><strong>Catatan:</strong> Membedah putusnya rantai di transisi $k = 1 \to 2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai klaim untuk dirinya sendiri secara tepat dalam rangkaian kesalahan langkah induksi tak sah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memakai klaim untuk dirinya sendiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menunjukkan ketiadaan elemen irisan saat $k = 1$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai klaim untuk dirinya sendiri dalam kesalahan langkah induksi tak sah</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Dasar $n=1$ benar.</li>
+    <li>Irisan $\{K_1, \dots, K_k\}$ dan $\{K_2, \dots, K_{k+1}\}$ kosong saat $k=1$.</li>
+    <li>Satu celah di $k=1$ memutus seluruh rantai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai klaim untuk dirinya sendiri, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memakai klaim untuk dirinya sendiri) diurai lebih dulu, sebab kekeliruan pada kesalahan langkah induksi tak sah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Langkah induksi wajib berlaku untuk semua $k \ge b$ termasuk nilai terkecil $k = b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai klaim untuk dirinya sendiri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai klaim untuk dirinya sendiri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji setiap argumen verbal pada transisi terkecil $k = b \to b+1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan langkah induksi tak sah yang memuat memakai klaim untuk dirinya sendiri: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada memakai klaim untuk dirinya sendiri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai klaim untuk dirinya sendiri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai klaim untuk dirinya sendiri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat $k = 1$, dua subkelompok $\{K_1\}$ dan $\{K_2\}$ beririsan di $\emptyset$, sehingga $K_1$ dan $K_2$ tidak terhubung! Latihan: Mengapa membuktikan kasus dasar $n = 2$ tidak menyelamatkan klaim ini?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan langkah induksi tak sah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sesat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori konektivitas graf.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai klaim untuk dirinya sendiri meletakkan bekal bagi seluruh rangkaian kesalahan langkah induksi tak sah. Ke depan, hasilnya diteruskan ke "Contoh sesat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Contoh terkenal Rosen Ch. 5.1. (Sumber: Rosen 2019, Ch. 5.1, Example 10; Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memakai klaim untuk dirinya sendiri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membayangkan $k = 5$ lalu mengira irisan tak kosong berlaku untuk $k = 1$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sesat</h3></summary>
-
+  <summary><h3>B. Penalaran melingkar: mengasumsikan $P(k+1)$ atau $P(n)$ untuk semua $n$</h3></summary>
+  <p><strong>Catatan:</strong> Audit kalimat 'Asumsikan $P(n)$ benar untuk semua $n$'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sesat secara tepat dalam rangkaian kesalahan langkah induksi tak sah. Pada akhir subbab, pembaca sanggup membedakan contoh sesat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan langkah induksi tak sah.</p>
-
+  <p>Pembaca mampu membedakan asumsi titik tunggal sembarang dari asumsi global.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh sesat dalam kesalahan langkah induksi tak sah</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hindari 'untuk semua $k$' di dalam HI.</li>
+    <li>Hindari memakai $P(k+1)$ di dalam pembuktiannya.</li>
+    <li>Bangun maju dari $P(k)$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sesat sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — contoh sesat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan langkah induksi tak sah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Asumsi induksi sah bersifat satu nilai sembarang $k \ge b$, bukan seluruh domain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sesat diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sesat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ganti kata 'semua $k$' di HI menjadi 'suatu bulat sembarang $k \ge b$'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sesat dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada contoh sesat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sesat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sesat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Asumsikan $P(n)$ benar untuk semua $n$, maka $P(k+1)$ benar' adalah penalaran melingkar murni. Latihan: Perbaiki kalimat tersebut menjadi kalimat HI baku yang sah!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan langkah induksi tak sah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai klaim untuk dirinya sendiri") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menghubungkan Bab 3.A dengan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai klaim untuk dirinya sendiri" sebagai bekal masuk; tanpa bekal itu, contoh sesat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sesat sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat Bab 3.A–B. (Sumber: Rosen 2019, Ch. 5.1; Perepelitsa, MATH 3336 Notes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sesat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan langkah induksi tak sah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis 'menurut HI, rumus berlaku untuk semua $n$'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Menggunakan klaim lain yang hanya benar untuk $k$ besar</h3></summary>
+  <p><strong>Catatan:</strong> Deteksi ketaksamaan bantu yang gagal di $k$ kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan langkah induksi tak sah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memverifikasi syarat batas seluruh ketaksamaan bantu di $k \ge b$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan langkah induksi tak sah</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>$k^2 \ge 2k+1$ gagal di $k=1, 2$; benar mulai $k=3$.</li>
+    <li>$k+1 \le 2k$ benar mulai $k=1$.</li>
+    <li>Uji tiap tanda '>' di $k=b$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan langkah induksi tak sah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Langkah induksi gagal jika memakai lemma bantu yang melanggar bahkan pada satu $k_0 \ge b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Masukkan $k = b$ ke setiap ketaksamaan bantu yang tidak trivial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan langkah induksi tak sah diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Klaim '$2^n > n^2$' ($n \ge 1$) gagal memakai $2k+1 < k^2$ di $k=2$ ($5 \not< 4$). Latihan: Uji apakah $2k + 2 \le 2^k$ sah untuk semua $k \ge 3$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan langkah induksi tak sah. Ruang subbab sebelumnya ("Contoh sesat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus audit syarat batas $k \ge b$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sesat" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan langkah induksi tak sah dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kesalahan langkah induksi tak sah. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan langkah induksi tak sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kesalahan langkah induksi tak sah</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kesalahan langkah induksi tak sah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan langkah induksi tak sah diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan langkah induksi tak sah. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan langkah induksi tak sah dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian kesalahan langkah induksi tak sah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa langkah induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah induksi dalam kesalahan langkah induksi tak sah</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah induksi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan langkah induksi tak sah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah induksi diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah induksi dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memeriksa langkah induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan langkah induksi tak sah. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan langkah induksi tak sah untuk dipakai pada bab berikutnya, "Variabel dan indeks pada induksi". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah induksi sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 7.B–C. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan langkah induksi tak sah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai ketaksamaan bantu tanpa menguji titik $k = b$.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Cacat pembagian nol dan manipulasi tanda di langkah induksi</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi pembagian oleh $(k-b)$ atau perkalian faktor negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan asumsi tersembunyi $g(k) \neq 0$ atau $g(k) > 0$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membagi oleh $(k-b)$ gagal tepat di $k=b$.</li>
+    <li>Mengali ketaksamaan dengan faktor negatif membalik tanda.</li>
+    <li>Cek tanda di seluruh $k \ge b$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagian oleh $g(k)$ wajib $g(k) \neq 0$; perkalian ketaksamaan wajib menjaga tanda $g(k)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan $k = b$ pada setiap faktor pembagi atau pengali ketaksamaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bukti palsu '$a^n = 1$' memakai $a^{k+1} = \frac{a^k \cdot a^k}{a^{k-1}}$ gagal saat $k=0$ karena memanggil $a^{-1}$ yang belum terbukti $=1$. Latihan: Tunjukkan cacat pembagian $(k-1)$ pada bukti $n \ge 1$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada cacat induksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan Bab 7.E. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret faktor $(k-b)$ yang bernilai nol di $k = b$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Membuktikan $P(k) \to P(k+1)$ dengan indeks melompat tanpa dasar ganda</h3></summary>
+  <p><strong>Catatan:</strong> Bahaya memanggil $P(k-1)$ di induksi biasa berdasar tunggal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi kapan masalah membutuhkan induksi kuat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Induksi biasa hanya menyediakan $P(k)$.</li>
+    <li>Memanggil $P(k-1)$ saat $k=b$ mengakses $P(b-1)$ tak terbukti.</li>
+    <li>Beralih ke Buku 19.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam induksi lemah, satu-satunya hipotesis induksi yang tersedia untuk $P(k+1)$ adalah $P(k)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lingkari tiap indeks HI: jika muncul $k-1$ atau $k/2$, butuh dasar tambahan atau induksi kuat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rumus Fibonacci $F_{k+1} = F_k + F_{k-1}$ gagal bila hanya memakai satu langkah dasar $n=1$. Latihan: Apakah bukti '$n \ge 2$ adalah jumlah angka 2 atau 3' cukup dengan induksi biasa 1 dasar?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Induksi kuat dibahas penuh di Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Batas tegas Buku 18 vs. Buku 19. (Sumber: Rosen 2019, Ch. 5.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Diam-diam memakai HI untuk seluruh indeks $< k$ di induksi biasa.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Variabel dan indeks pada induksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui memilih huruf; Menuliskan rentang; Contoh penulisan; Memeriksa konsistensi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan variabel dan indeks pada induksi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merapikan pengelolaan huruf variabel ($n, k, i, j, q, x$), mencegah tabrakan huruf, dan teknik pergeseran indeks.</p>
   <details>
-  <summary><h3>A. Memilih huruf</h3></summary>
-
+  <summary><h3>A. Membedakan variabel induksi ($n$) dari parameter tetap ($a, r, x$)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan huruf mana yang naik dari $k$ ke $k+1$ dan mana yang tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih huruf secara tepat dalam rangkaian variabel dan indeks pada induksi. Pada akhir subbab, pembaca sanggup membedakan memilih huruf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variabel dan indeks pada induksi.</p>
-
+  <p>Pembaca mampu menulis pernyataan 'induksi terhadap $n$' secara eksplisit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih huruf dalam variabel dan indeks pada induksi</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bernoulli: induksi pada $n$, parameter $x$ tetap.</li>
+    <li>Deret geometri: induksi pada $n$, $a$ dan $r$ tetap.</li>
+    <li>Selalu tulis variabel induksi di awal.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih huruf dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memilih huruf — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam variabel dan indeks pada induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Variabel induksi adalah satu huruf bulat yang bergerak $b, b+1, \dots$; huruf lainnya diperlakukan tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih huruf bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih huruf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Awali dengan 'Bukti dengan induksi matematis terhadap $n$'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dan indeks pada induksi diambil kasus yang memuat memilih huruf, lalu memilih huruf dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih huruf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih huruf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada $(a-b) \mid (a^n - b^n)$, hanya $n$ yang diganti $k+1$ menjadi $a^{k+1}-b^{k+1}$. Latihan: Identifikasi variabel induksi dan parameter tetap pada $\sum_{i=1}^n c\cdot i = c\frac{n(n+1)}{2}$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini variabel dan indeks pada induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menuliskan rentang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Induksi ganda di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih huruf meletakkan bekal bagi seluruh rangkaian variabel dan indeks pada induksi. Ke depan, hasilnya diteruskan ke "Menuliskan rentang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dan indeks pada induksi dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menuliskan rentang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rentang secara tepat dalam rangkaian variabel dan indeks pada induksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan rentang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rentang dalam variabel dan indeks pada induksi</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rentang dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menuliskan rentang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variabel dan indeks pada induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rentang bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rentang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dan indeks pada induksi diambil kasus yang memuat menuliskan rentang, lalu menuliskan rentang dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rentang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rentang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam variabel dan indeks pada induksi. Ruang subbab sebelumnya ("Memilih huruf") dan subbab berikutnya ("Contoh penulisan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih huruf" sebagai bekal masuk; tanpa bekal itu, menuliskan rentang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh penulisan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dan indeks pada induksi dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh penulisan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penulisan secara tepat dalam rangkaian variabel dan indeks pada induksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh penulisan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh penulisan dalam variabel dan indeks pada induksi</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh penulisan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (contoh penulisan) diurai lebih dulu, sebab kekeliruan pada variabel dan indeks pada induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh penulisan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh penulisan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang variabel dan indeks pada induksi yang memuat contoh penulisan: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada contoh penulisan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh penulisan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh penulisan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini variabel dan indeks pada induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan rentang") dan subbab berikutnya ("Memeriksa konsistensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rentang" sebagai bekal masuk; tanpa bekal itu, contoh penulisan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa konsistensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Merapikan Bab 5.C, 6.C, dan 7.E. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh penulisan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Ikut mengubah parameter tetap $x$ menjadi $x+1$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa konsistensi</h3></summary>
-
+  <summary><h3>B. Mencegah tabrakan nama variabel ($i, j, k, n, m$)</h3></summary>
+  <p><strong>Catatan:</strong> Disiplin satu-huruf-satu-peran di dalam satu bukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa konsistensi secara tepat dalam rangkaian variabel dan indeks pada induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa konsistensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengganti nama variabel yang bertabrakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa konsistensi dalam variabel dan indeks pada induksi</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>$n$ untuk $P(n)$; $k$ untuk langkah induksi.</li>
+    <li>$i, j$ untuk indeks sigma.</li>
+    <li>$q, t$ untuk pengali keterbagian.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa konsistensi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa konsistensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variabel dan indeks pada induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu huruf tidak boleh memikul dua makna berbeda di dalam bukti yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa konsistensi diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa konsistensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan $q$ atau $t$ untuk faktor keterbagian, bukan $k$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa konsistensi dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada memeriksa konsistensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa konsistensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa konsistensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Ubah '$4^k - 1 = 3k$' menjadi '$4^k - 1 = 3q$ ($q \in \mathbb{Z}$)'. Latihan: Perbaiki bentrok variabel pada '$\sum_{k=1}^k (2k-1) = k^2$'!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam variabel dan indeks pada induksi. Ruang subbab sebelumnya ("Contoh penulisan") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus kebersihan notasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penulisan" sebagai bekal masuk; tanpa bekal itu, memeriksa konsistensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa konsistensi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian variabel dan indeks pada induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat simpulan dalam variabel dan indeks pada induksi</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat simpulan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — mencatat simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam variabel dan indeks pada induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat simpulan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat simpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dan indeks pada induksi diambil kasus yang memuat mencatat simpulan, lalu mencatat simpulan dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat simpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat simpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam variabel dan indeks pada induksi. Ruang subbab sebelumnya ("Memeriksa konsistensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa konsistensi" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal variabel dan indeks pada induksi untuk dipakai pada bab berikutnya, "Induksi mulai dari bilangan selain satu". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dan indeks pada induksi dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan <em>alpha-renaming</em> Buku 10. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat simpulan, kekeliruan khas pembaca adalah tertukar antara mencatat simpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai $k$ sekaligus sebagai indeks pangkat dan faktor pengali.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Pergeseran indeks: mengubah titik awal $b$ menjadi $0$ atau $1$</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi $m = n - b$ agar klaim $n \ge b$ berubah menjadi $m \ge 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggeser batas bawah klaim secara aljabar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$m = n - b \implies n = m + b$.</li>
+    <li>$Q(m) \equiv P(m+b)$ untuk $m \ge 0$.</li>
+    <li>Kembalikan kesimpulan ke $n \ge b$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pergeseran $m = n - b$ memetakan $\{b, b+1, \dots\}$ satu-ke-satu ke $\{0, 1, \dots\}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ganti semua $n$ dengan $m+b$, buktikan untuk $m \ge 0$, lalu kembalikan ke $n$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $2^n > n^2$ ($n \ge 5$) menjadi $2^{m+5} > (m+5)^2$ ($m \ge 0$); dasar $m=0 \to 32 > 25$ (B). Latihan: Ubah $3 + 5 + \dots + (2n+1) = (n+1)^2 - 1$ ($n \ge 1$) ke indeks mulai $m = 0$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pergeseran linear sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan Bab 13. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser batas bawah sigma tanpa menggeser rumus di dalam sigma.</p>
+  </details>
+  <details>
+  <summary><h3>D. Membaca indeks berbunyi $P(k) \to P(k+1)$ vs. $P(k-1) \to P(k)$</h3></summary>
+  <p><strong>Catatan:</strong> Kesetaraan kedua format selama batas bawah $k$ disesuaikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi bukti antara format $(k \to k+1)$ dan $(k-1 \to k)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format 1: $\forall k \ge b\,(P(k) \to P(k+1))$.</li>
+    <li>Format 2: $\forall k \ge b+1\,(P(k-1) \to P(k))$.</li>
+    <li>Pilih yang paling ringkas secara aljabar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas $k \ge b+1$ menjamin $k-1$ mendarat tepat di nilai dasar $b$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Di Format 2, wajib tulis '$k \ge b+1$'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Format 2 untuk Gauss: asumsikan $1+\dots+(k-1)=\frac{(k-1)k}{2}$ ($k \ge 2$), tambah $k$ diperoleh $\frac{k(k+1)}{2}$. Latihan: Ubah bukti $2^n > n$ ($n \ge 1$) dari Format 1 ke Format 2!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas induksi lompat dua.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 3–4. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Format 2 dengan syarat $k \ge b$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Indeks pada jumlah yang tidak dimulai dari $1$ ($\sum_{i=m}^n$)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani sigma berbatas bawah $m = 0, 2, 3$ tanpa salah hitung banyak suku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis dasar dan pemisahan suku akhir untuk sigma berbatas bebas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dasar $n = m$ memuat 1 suku ($a_m$).</li>
+    <li>Banyak suku dari $m$ ke $n$ adalah $n - m + 1$.</li>
+    <li>Pecah $\sum_{i=m}^{k+1} = \sum_{i=m}^k + a_{k+1}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat $n = m$, sigma hanya memuat satu suku tunggal $a_m$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi $n = m$ di kedua sisi rumus lebih dulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\sum_{i=2}^n \frac{1}{i(i-1)} = \frac{n-1}{n}$ ($n \ge 2$): dasar $n=2 \to \frac{1}{2} = \frac{1}{2}$ (B). Induksi: $\frac{k-1}{k} + \frac{1}{k(k+1)} = \frac{k}{k+1}$ (B). Latihan: Berapa banyak suku pada $\sum_{i=3}^{10} i^2$ dan apa langkah dasarnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Indeks bulat berurutan saja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke Bab 13–14. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung banyak suku $\sum_{i=3}^{10}$ sebagai $10 - 3 = 7$ alih-alih $8$.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Induksi mulai dari bilangan selain satu</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui langkah dasar di kasus lain; Contoh mulai dari tiga; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan induksi mulai dari bilangan selain satu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengulas induksi dengan nilai awal $b = 0$, $b = 2, 3, 4, 5$, titik awal negatif, serta induksi maju-mundur atas seluruh $\mathbb{Z}$.</p>
   <details>
-  <summary><h3>A. Langkah dasar di kasus lain</h3></summary>
-
+  <summary><h3>A. Induksi mulai dari $n = 0$ (bilangan cacah / bulat tak negatif)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani rumus deret geometri, pangkat, dan keterbagian yang mencakup $n = 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah dasar di kasus lain secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai langkah dasar di kasus lain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengevaluasi $P(0)$ dan menulis kesimpulan untuk $n \ge 0$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok langkah dasar di kasus lain dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>$2^0 + \dots + 2^n = 2^{n+1} - 1$ ($n \ge 0$).</li>
+    <li>Aturan $a^0 = 1$ ($a \neq 0$) dan $0! = 1$.</li>
+    <li>Asumsi HI memakai $k \ge 0$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti langkah dasar di kasus lain sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — langkah dasar di kasus lain — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi mulai dari bilangan selain satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Himpunan $\{0, 1, 2, \dots\}$ memiliki elemen terkecil $b = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur langkah dasar di kasus lain diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi langkah dasar di kasus lain pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji $n=0$ dengan cermat dan tulis syarat $k \ge 0$ di langkah induksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus langkah dasar di kasus lain dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada langkah dasar di kasus lain, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data langkah dasar di kasus lain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang langkah dasar di kasus lain dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $n! \ge 1$ ($n \ge 0$). Dasar $n=0$: $0! = 1 \ge 1$. Induksi: $(k+1)! = (k+1)k! \ge k+1 \ge 1$ ($k \ge 0$). Latihan: Buktikan $1 + 3 + \dots + 3^n = \frac{3^{n+1}-1}{2}$ ($n \ge 0$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi mulai dari bilangan selain satu. Ruang subbab berikutnya ("Contoh mulai dari tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konvensi $\mathbb{N}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, langkah dasar di kasus lain meletakkan bekal bagi seluruh rangkaian induksi mulai dari bilangan selain satu. Ke depan, hasilnya diteruskan ke "Contoh mulai dari tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil langkah dasar di kasus lain sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 2.A dan Bab 5.C. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada langkah dasar di kasus lain rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam induksi mulai dari bilangan selain satu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai langkah dasar di $n=1$ padahal soal meminta $n \ge 0$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh mulai dari tiga</h3></summary>
-
+  <summary><h3>B. Mencari titik awal $b$ terkecil melalui tabel uji coba</h3></summary>
+  <p><strong>Catatan:</strong> Membuat tabel uji ($n = 0..6$) untuk menemukan kandidat $b$ sebelum membuktikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh mulai dari tiga secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh mulai dari tiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan sendiri titik awal $b$ yang valid.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh mulai dari tiga dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Susun tabel $(n, \text{RK}, \text{RKn}, \text{B/S})$.</li>
+    <li>Amati titik transisi S $\to$ B.</li>
+    <li>Pastikan langkah induksi juga sah untuk $k \ge b$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh mulai dari tiga dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — contoh mulai dari tiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam induksi mulai dari bilangan selain satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai awal $b$ sah bila $P(b)$ benar dan rantai induksi berlaku untuk semua $k \ge b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh mulai dari tiga bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh mulai dari tiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji $n = 0..5$ lalu verifikasi apakah langkah induksi lolos mulai $b$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi induksi mulai dari bilangan selain satu diambil kasus yang memuat contoh mulai dari tiga, lalu contoh mulai dari tiga dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh mulai dari tiga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh mulai dari tiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $3n + 1 < 2^n$: gagal di $n=1,2,3$; benar di $n=4$ ($13 < 16$). Induksi ($k \ge 4$): $(3k+1)+3 < 2^k + 3 < 2^k + 2^k = 2^{k+1}$ (B). Latihan: Cari $b$ terkecil agar $n^2 < 3^n$ lalu buktikan!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi mulai dari bilangan selain satu. Ruang subbab sebelumnya ("Langkah dasar di kasus lain") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbandingan fungsi dasar saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah dasar di kasus lain" sebagai bekal masuk; tanpa bekal itu, contoh mulai dari tiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan induksi mulai dari bilangan selain satu dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas Bab 7.B–D. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh mulai dari tiga, kekeliruan khas pembaca adalah tertukar antara contoh mulai dari tiga dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Berhenti pada satu nilai kebetulan benar tanpa mengecek rantai induksi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Induksi mulai dari $b = 3$ atau $b = 4$ (geometri & kombinatorika)</h3></summary>
+  <p><strong>Catatan:</strong> Kasus objek matematika yang baru terdefinisi mulai ukuran $3$ atau $4$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelaraskan batas bawah dengan definisi alami objek.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Poligon cembung: $n \ge 3$.</li>
+    <li>Faktorial mengalahkan $2^n$: $n \ge 4$.</li>
+    <li>Kesimpulan mengikuti batas alami.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada induksi mulai dari bilangan selain satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Domain alami objek sering menetapkan $b > 1$ tanpa perlu memaksakan $n = 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sebutkan batas bawah alami di kalimat kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $n^2 > 2n + 1$ ($n \ge 3$). Dasar $n=3$: $9 > 7$. Induksi: $(k+1)^2 > (2k+1)+(2k+1) > 2(k+1)+1$ ($k \ge 3$). Latihan: Buktikan $3n < 2^n$ ($n \ge 4$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini induksi mulai dari bilangan selain satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh mulai dari tiga") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas induksi pada graf umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh mulai dari tiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada induksi mulai dari bilangan selain satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi mulai dari bilangan selain satu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini induksi mulai dari bilangan selain satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 7 dan Bab 8. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengklaim bukti $n \ge 4$ juga berlaku untuk $n = 3$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
+  <summary><h3>D. Induksi mulai dari bilangan bulat negatif ($b = -2$ atau $b = -5$)</h3></summary>
+  <p><strong>Catatan:</strong> Induksi maju dapat dimulai dari sembarang $b < 0$ tanpa batas atas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menulis langkah dasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjalankan induksi maju yang dimulai dari bilangan bulat negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menulis langkah dasar dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Domain $\{-2, -1, 0, 1, \dots\}$ punya elemen terkecil $-2$.</li>
+    <li>Hati-hati tanda negatif saat mengalikan ketaksamaan.</li>
+    <li>Alternatif: geser indeks $m = n - b$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menulis langkah dasar, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan menulis langkah dasar) diurai lebih dulu, sebab kekeliruan pada induksi mulai dari bilangan selain satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Induksi berlaku pada $\{n \in \mathbb{Z} \mid n \ge b\}$ termasuk $b < 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menulis langkah dasar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menulis langkah dasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jangan asumsikan $k > 0$ ketika $k$ masih berada di rentang negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi mulai dari bilangan selain satu yang memuat latihan menulis langkah dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada latihan menulis langkah dasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menulis langkah dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menulis langkah dasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $2n + 5 > n$ ($n \ge -4$). Dasar $n=-4$: $-3 > -4$ (B). Induksi: $(2k+5)+2 > k+2 > k+1$ (B). Latihan: Cari bilangan negatif $b$ terkecil agar $n + 6 \ge 2$ lalu buktikan!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam induksi mulai dari bilangan selain satu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya induksi maju.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Bab 10.E dan Bab 12.C. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menulis langkah dasar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kevalidan berbeda dari kebenaran (sound vs valid)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengasumsikan $k > 0$ secara refleks saat $k$ masih bernilai negatif.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>E. Induksi berpasangan maju dan mundur untuk seluruh $\mathbb{Z}$</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $\forall n \in \mathbb{Z}\, P(n)$ dari dasar $P(0)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian induksi mulai dari bilangan selain satu. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam induksi mulai dari bilangan selain satu.</p>
-
+  <p>Pembaca mampu membagi bukti atas $\mathbb{Z}$ menjadi rantai maju dan mundur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam induksi mulai dari bilangan selain satu</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dasar: buktikan $P(0)$.</li>
+    <li>Maju: $\forall k \ge 0\,(P(k) \to P(k+1))$.</li>
+    <li>Mundur: $\forall k \le 0\,(P(k) \to P(k-1))$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah induksi, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di induksi mulai dari bilangan selain satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Gabungan rantai maju ($n \ge 0$) dan mundur ($n \le 0$) dari $P(0)$ mencakup seluruh $\mathbb{Z}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa tiga bagian: dasar $0$, maju ($k \ge 0$), mundur ($k \le 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang induksi mulai dari bilangan selain satu yang memuat memeriksa langkah induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa langkah induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $3 \mid (n^3-n)$ ($\forall n \in \mathbb{Z}$). Dasar $n=0$: $0$. Maju: $(k^3-k)+3(k^2+k)$. Mundur: $(k^3-k)-3(k^2-k)$ (B). Latihan: Buktikan $n^2 + n$ selalu genap untuk semua $n \in \mathbb{Z}$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam induksi mulai dari bilangan selain satu. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengayaan batas domain $\mathbb{Z}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal induksi mulai dari bilangan selain satu untuk dipakai pada bab berikutnya, "Latihan induksi jumlah". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjawab Bab 10.E. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kuantor universal terhadap implikasi, eksistensial terhadap konjungsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis langkah maju saja untuk klaim atas seluruh $\mathbb{Z}$.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan induksi jumlah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui soal deret aritmetika; Soal deret kuadrat; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan induksi jumlah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab pelatihan terstruktur untuk rumus jumlah deret hingga melalui empat tingkat kesulitan.</p>
   <details>
-  <summary><h3>A. Soal deret aritmetika</h3></summary>
-
+  <summary><h3>A. Latihan tingkat dasar: deret linear dan kelipatan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kecepatan menulis bukti lengkap pada deret aritmetika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal deret aritmetika secara tepat dalam rangkaian latihan induksi jumlah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal deret aritmetika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menuntaskan 3 soal deret linear dalam format 4 bagian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal deret aritmetika dalam latihan induksi jumlah</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Soal 1: $5 + 10 + \dots + 5n = \frac{5n(n+1)}{2}$.</li>
+    <li>Soal 2: $\sum_{i=1}^n (6i-1) = n(3n+2)$.</li>
+    <li>Soal 3: $\sum_{i=0}^n (2i+3) = (n+1)(n+3)$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal deret aritmetika dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (soal deret aritmetika) diurai lebih dulu, sebab kekeliruan pada latihan induksi jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih satu suku linear ditambahkan langsung ke polinomial kuadrat HI.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal deret aritmetika bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal deret aritmetika dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis $P(n)$, hitung RK/RKn dasar, nyatakan HI, jabarkan $P(k+1)$, tutup kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan induksi jumlah diambil kasus yang memuat soal deret aritmetika, lalu soal deret aritmetika dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal deret aritmetika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal deret aritmetika harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh jawaban Soal 2: $k(3k+2) + (6k+5) = 3k^2+8k+5 = (k+1)(3k+5)$ (B). Latihan: Selesaikan Soal 1 dan Soal 3 lengkap!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan induksi jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal deret kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai rumus cepat tanpa pembuktian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal deret aritmetika meletakkan bekal bagi seluruh rangkaian latihan induksi jumlah. Ke depan, hasilnya diteruskan ke "Soal deret kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan induksi jumlah dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan bagi Bab 5.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal deret aritmetika, kekeliruan khas pembaca adalah tertukar antara soal deret aritmetika dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan $n$ alih-alih $(k+1)$ pada suku terakhir.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal deret kuadrat</h3></summary>
-
+  <summary><h3>B. Latihan tingkat menengah: deret kuadrat dan hasil kali dua bilangan berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pemfaktoran awal $(k+1)$ pada deret derajat dua dan tiga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal deret kuadrat secara tepat dalam rangkaian latihan induksi jumlah. Pada akhir subbab, pembaca sanggup membedakan soal deret kuadrat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan induksi jumlah.</p>
-
+  <p>Pembaca mampu menyederhanakan ekspresi kubik tanpa ekspansi penuh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal deret kuadrat dalam latihan induksi jumlah</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Soal 1: $\sum_{i=1}^n i(i+1) = \frac{n(n+1)(n+2)}{3}$.</li>
+    <li>Soal 2: $\sum_{i=1}^n (2i)^2 = \frac{2n(n+1)(2n+1)}{3}$.</li>
+    <li>Soal 3: $\sum_{i=1}^n i(i+2) = \frac{n(n+1)(2n+7)}{6}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal deret kuadrat, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — soal deret kuadrat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan induksi jumlah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menarik keluar faktor persekutuan $(k+1)$ mempersingkat aljabar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal deret kuadrat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal deret kuadrat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tarik keluar $(k+1)$ beserta penyebut sebelum menyederhanakan kurung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan induksi jumlah yang memuat soal deret kuadrat: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada soal deret kuadrat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal deret kuadrat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal deret kuadrat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh Soal 1: $\frac{k(k+1)(k+2)}{3} + (k+1)(k+2) = \frac{(k+1)(k+2)(k+3)}{3}$ (B). Latihan: Kerjakan Soal 2 dan Soal 3!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan induksi jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal deret aritmetika") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Polinomial derajat hingga 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal deret aritmetika" sebagai bekal masuk; tanpa bekal itu, soal deret kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan induksi jumlah. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan induksi jumlah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan induksi jumlah</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan induksi jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan induksi jumlah yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan induksi jumlah. Ruang subbab sebelumnya ("Soal deret kuadrat") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal deret kuadrat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Latihan bagi Bab 4.D dan Bab 5.B. (Sumber: UH ICS 141, Section 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengekspansi $(k+1)(k+2)$ terlalu awal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>C. Latihan deret geometri dan pecahan teleskopik</h3></summary>
+  <p><strong>Catatan:</strong> Menguji eksponen basis negatif dan penyamaan penyebut rasional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan induksi jumlah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan deret geometri berkoefisien maupun deret pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan induksi jumlah</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Soal 1: $\sum_{i=0}^n 2(-3)^i = \frac{1-(-3)^{n+1}}{2}$.</li>
+    <li>Soal 2: $\sum_{i=1}^n \frac{1}{i(i+1)(i+2)} = \frac{n(n+3)}{4(n+1)(n+2)}$.</li>
+    <li>Soal 3: $\sum_{i=0}^n \frac{1}{2^i} = 2 - \frac{1}{2^n}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan induksi jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pertahankan tanda kurung pada basis negatif $(-r)^k$ agar tanda tetap benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cek tanda minus pada tiap pangkat ganjil/genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh Soal 3: $(2 - \frac{1}{2^k}) + \frac{1}{2^{k+1}} = 2 - \frac{1}{2^{k+1}}$ (B). Latihan: Kerjakan Soal 1 dan Soal 2!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan induksi jumlah. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya jumlah hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Latihan bagi Bab 5.C–D. (Sumber: Rosen 2019, Ch. 5.1; UH ICS 141).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan induksi jumlah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis $(-3)^k \cdot (-3) = -3^{k+1}$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>D. Latihan jumlah dengan indeks awal bukan $1$</h3></summary>
+  <p><strong>Catatan:</strong> Ketelitian menyamakan suku awal saat batas bawah $i = 0, 2, 3$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian latihan induksi jumlah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membuktikan deret berbatas bawah bebas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam latihan induksi jumlah</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Soal 1: $\sum_{i=0}^n (2^i + i) = 2^{n+1}-1+\frac{n(n+1)}{2}$.</li>
+    <li>Soal 2: $\sum_{i=2}^n \frac{1}{i^2-1} = \frac{3}{4} - \frac{2n+1}{2n(n+1)}$.</li>
+    <li>Soal 3: $\sum_{i=3}^n (2i-1) = n^2 - 4$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah induksi sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan induksi jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Langkah dasar wajib dievaluasi tepat di batas bawah sigma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah induksi diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji nilai $n = m$ terlebih dahulu pada RK dan RKn.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah induksi dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada memeriksa langkah induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh Soal 3: dasar $n=3$: RK $=5$, RKn $=9-4=5$ (B); induksi $(k^2-4)+(2k+1) = (k+1)^2-4$ (B). Latihan: Buktikan Soal 1 dan verifikasi Soal 2 di $n=2, 3$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan induksi jumlah. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai substitusi ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan induksi jumlah untuk dipakai pada bab berikutnya, "Latihan induksi keterbagian". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah induksi sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 12.E dan Bab 13. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan induksi jumlah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai langkah dasar Soal 3 di $n = 1$.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Latihan tantangan: menebak rumus jumlah lalu membuktikannya</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan pola dari 4 nilai pertama lalu memverifikasinya dengan induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan dugaan rumus tertutup dan membuktikannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tantangan 1: $\sum_{i=1}^n \frac{1}{2^i}$.</li>
+    <li>Tantangan 2: $\sum_{i=1}^n (-1)^{i-1}(2i-1)$.</li>
+    <li>Tantangan 3: $\sum_{i=1}^n \frac{i(i+1)}{2}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dugaan pola baru sah setelah dibuktikan lewat induksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $S(1)..S(4)$, tebak pola, lalu jalankan bukti induksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh Tantangan 1: $\frac{1}{2}, \frac{3}{4}, \frac{7}{8}, \frac{15}{16} \implies 1 - \frac{1}{2^n}$. Induksi: $(1-\frac{1}{2^k})+\frac{1}{2^{k+1}} = 1-\frac{1}{2^{k+1}}$ (B). Latihan: Kerjakan Tantangan 3!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya soal jumlah diskret.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 14. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti setelah menebak pola tanpa pembuktian.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan induksi keterbagian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui soal kelipatan dua; Soal kelipatan lima; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan induksi keterbagian sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab latihan ini memperkuat aljabar induksi pada keterbagian (polinomial, eksponensial, dua basis pangkat, dan klaim palsu) sebagai ilustrasi ringkas.</p>
   <details>
-  <summary><h3>A. Soal kelipatan dua</h3></summary>
-
+  <summary><h3>A. Latihan keterbagian polinomial derajat 2 dan 3</h3></summary>
+  <p><strong>Catatan:</strong> Pengelompokan $(k+1)^3$ dan sifat $k(k+1)$ genap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kelipatan dua secara tepat dalam rangkaian latihan induksi keterbagian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kelipatan dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan bukti keterbagian polinomial dengan pengali bulat $q' \in \mathbb{Z}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kelipatan dua dalam latihan induksi keterbagian</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Soal 1: $2 \mid (n^2+n)$ ($n \ge 0$).</li>
+    <li>Soal 2: $3 \mid (n^3-n)$ ($n \ge 0$).</li>
+    <li>Soal 3: $6 \mid (n^3+5n)$ ($n \ge 1$).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kelipatan dua, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (soal kelipatan dua) diurai lebih dulu, sebab kekeliruan pada latihan induksi keterbagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Isolasi $f(k)$ dari $f(k+1)$ lalu buktikan sisanya kelipatan $m$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kelipatan dua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kelipatan dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis HI $f(k) = mq$ ($q \in \mathbb{Z}$), faktorkan $m$ di hasil akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan induksi keterbagian yang memuat soal kelipatan dua: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada soal kelipatan dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kelipatan dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kelipatan dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh Soal 3: $(k^3+5k) + 3k(k+1) + 6 = 6q + 6t + 6 = 6(q+t+1)$ (B). Latihan: Selesaikan Soal 1 dan Soal 2 lengkap!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan induksi keterbagian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal kelipatan lima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori penuh di cabang Teori Bilangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kelipatan dua meletakkan bekal bagi seluruh rangkaian latihan induksi keterbagian. Ke depan, hasilnya diteruskan ke "Soal kelipatan lima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal kelipatan lima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kelipatan lima secara tepat dalam rangkaian latihan induksi keterbagian. Pada akhir subbab, pembaca sanggup membedakan soal kelipatan lima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan induksi keterbagian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kelipatan lima dalam latihan induksi keterbagian</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kelipatan lima dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — soal kelipatan lima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan induksi keterbagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kelipatan lima bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal kelipatan lima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan induksi keterbagian diambil kasus yang memuat soal kelipatan lima, lalu soal kelipatan lima dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kelipatan lima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kelipatan lima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan induksi keterbagian. Ruang subbab sebelumnya ("Soal kelipatan dua") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kelipatan dua" sebagai bekal masuk; tanpa bekal itu, soal kelipatan lima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan induksi keterbagian dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan induksi keterbagian. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan induksi keterbagian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan induksi keterbagian</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan induksi keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan induksi keterbagian. Ruang subbab sebelumnya ("Soal kelipatan lima") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kelipatan lima" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Latihan bagi Bab 6.B. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan induksi keterbagian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengecek genapnya $k(k+1)$ sebelum menarik faktor $6$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>B. Latihan keterbagian eksponensial satu suku utama</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi $a^{rk} = mq + 1$ ke dalam $a^{r(k+1)}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan induksi keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengerjakan keterbagian $m \mid (a^n - 1)$ dan $m \mid (a^{rn} - 1)$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan induksi keterbagian</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Soal 1: $5 \mid (6^n-1)$ ($n \ge 0$).</li>
+    <li>Soal 2: $8 \mid (9^n-1)$ ($n \ge 0$).</li>
+    <li>Soal 3: $3 \mid (2^{2n}-1)$ ($n \ge 1$).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan induksi keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bentuk $a^{r(k+1)} = a^r \cdot a^{rk}$, bukan $a \cdot a^{rk}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Substitusikan $a^{rk} = mq + 1$ lalu sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan induksi keterbagian diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh Soal 3: $4(3q+1)-1 = 12q+3 = 3(4q+1)$ (B). Latihan: Buktikan $7 \mid (2^{3n}-1)$ ($n \ge 0$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan induksi keterbagian. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas uji keterbagian desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan induksi keterbagian dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan bagi Bab 6.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $2^{2(k+1)} = 2 \cdot 2^{2k}$ alih-alih $4 \cdot 2^{2k}$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
+  <summary><h3>C. Latihan keterbagian dua basis pangkat berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Trik pemecahan koefisien besar menjadi koefisien kecil + kelipatan pembagi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian latihan induksi keterbagian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat simpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan keterbagian bentuk $a^n - b^n$ dan $c a^n + d b^n$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat simpulan dalam latihan induksi keterbagian</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Soal 1: $6 \mid (8^n - 2^n)$ ($n \ge 1$).</li>
+    <li>Soal 2: $11 \mid (3^{2n} + 2^{6n-5})$ ($n \ge 1$).</li>
+    <li>Soal 3: $7 \mid (3^{2n+1} + 2^{n+2})$ ($n \ge 0$).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — mencatat simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan induksi keterbagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pecah pengali besar $p = q + (p - q)$ untuk memunculkan HI.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat simpulan diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung pengali tiap pangkat lalu periksa apakah selisihnya kelipatan $m$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat simpulan dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada mencatat simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh Soal 3: $9\cdot 3^{2k+1} + 2\cdot 2^{k+2} = 2(7q) + 7\cdot 3^{2k+1} = 7(2q+3^{2k+1})$ (B). Latihan: Buktikan Soal 1 ($6 \mid (8^n - 2^n)$)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan induksi keterbagian. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengayaan aljabar induksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan induksi keterbagian untuk dipakai pada bab berikutnya, "Memeriksa bukti induksi teman". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat simpulan sebagai bahan mentahnya.</p>
-
+  <p>Latihan bagi Bab 6.C–D. (Sumber: Perepelitsa, MATH 3336 Notes, p. 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah memilih faktor pemecah sehingga HI tidak muncul utuh.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan jebakan: membedakan klaim benar dari klaim palsu</h3></summary>
+  <p><strong>Catatan:</strong> Kebiasaan menguji $b, b+1, b+2$ sebelum membuktikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilah klaim yang harus dibuktikan vs. dibantah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji '$4 \mid (n^2-1)$' ($n \ge 1$): gagal di $n=2$.</li>
+    <li>Uji '$2 \mid (n^2+n)$' ($n \ge 0$): benar.</li>
+    <li>Uji '$3 \mid (2^n+1)$' ($n \ge 1$): gagal di $n=2$ ($5$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada soal 'Buktikan atau bantah', uji 3 nilai awal terlebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila satu gagal, laporkan sebagai contoh penyangkal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: '$3 \mid (2^n+1)$' benar di $n=1$ ($3$) tetapi salah di $n=2$ ($5$), jadi klaim palsu! Latihan: Uji '$5 \mid (n^5-n)$' untuk $n=1,2,3$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aritmetika modulo.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 6.E dan Bab 10.A. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti menguji di $n=1$ lalu mengira seluruh klaim benar.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan refleksi: memilih cara paling singkat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan jalur substitusi tunggal vs. jalur selisih $f(k+1) - f(k)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih jalur bukti keterbagian paling ringkas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jalur 1: substitusi langsung $a^k = mq+1$.</li>
+    <li>Jalur 2: selisih $f(k+1) - f(k)$.</li>
+    <li>Keduanya sah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $m \mid f(k)$ dan $m \mid (f(k+1)-f(k))$, maka $m \mid f(k+1)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung selisih $f(k+1) - f(k)$ terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk $5 \mid (6^n-1)$, $f(k+1)-f(k) = 5\cdot 6^k$ (langsung terlihat kelipatan 5!). Latihan: Gunakan metode selisih untuk $9 \mid (10^n-1)$ ($n \ge 0$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke Bab 16. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $m \mid (f(k+1)-f(k))$ saja cukup tanpa langkah dasar.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Memeriksa bukti induksi teman</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui menandai dua langkah; Mencari celah; Memberi saran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa bukti induksi teman sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih penelaahan sejawat (<em>peer review</em>) memakai rubrik 6 poin, uji angka $k=2$, audit bahasa, dan umpan balik konkret.</p>
   <details>
-  <summary><h3>A. Menandai dua langkah</h3></summary>
-
+  <summary><h3>A. Rubrik audit 6 poin untuk memeriksa bukti induksi</h3></summary>
+  <p><strong>Catatan:</strong> Lembar periksa standar untuk menilai setiap draf bukti induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai dua langkah secara tepat dalam rangkaian memeriksa bukti induksi teman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai dua langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memberi status Sah, Cacat Kecil, atau Cacat Fatal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai dua langkah dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi $P(n)$ & domain, dasar $P(b)$ tepat.</li>
+    <li>HI untuk sembarang $k \ge b$.</li>
+    <li>Target $P(k+1)$, alasan tiap baris, dan kesimpulan sesuai domain.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai dua langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menandai dua langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa bukti induksi teman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bukti induksi sah penuh hanya bila keenam butir rubrik lulus tanpa cacat fatal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai dua langkah diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai dua langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tandai nomor rubrik yang bermasalah di samping baris terkait.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai dua langkah dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menandai dua langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai dua langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai dua langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Draf menulis 'Asumsikan $1+\dots+n=\frac{n(n+1)}{2}$ benar' $\to$ [Rubrik 3] ganti ke sembarang $k \ge 1$. Latihan: Nilai satu bukti jumlah kuadrat lama Anda memakai rubrik 6 poin!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa bukti induksi teman. Ruang subbab berikutnya ("Mencari celah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk audit bukti dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai dua langkah meletakkan bekal bagi seluruh rangkaian memeriksa bukti induksi teman. Ke depan, hasilnya diteruskan ke "Mencari celah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai dua langkah sebagai bahan mentahnya.</p>
-
+  <p>Mengonsolidasikan Bab 4.E, 10.F, dan 11. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menandai dua langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa bukti induksi teman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Meluluskan bukti hanya karena jawaban akhir cocok.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mencari celah</h3></summary>
-
+  <summary><h3>B. Mendiagnosis 3 draf bukti dengan cacat tersembunyi</h3></summary>
+  <p><strong>Catatan:</strong> Membedah draf dengan salah titik awal, aljabar terbalik, dan tanpa memakai HI.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari celah secara tepat dalam rangkaian memeriksa bukti induksi teman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencari celah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menunjuk baris cacat dan alasannya secara tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari celah dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Draf 1: salah mulai $b = 1$ (seharusnya $b = 3$).</li>
+    <li>Draf 2: menyamakan RK dan RKn hingga $0 = 0$.</li>
+    <li>Draf 3: tidak memakai HI.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencari celah, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (mencari celah) diurai lebih dulu, sebab kekeliruan pada memeriksa bukti induksi teman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cacat fatal menggugurkan validitas bukti; cacat redaksional menurunkan kejelasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencari celah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencari celah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tandai lokasi $\to$ jelaskan alasan $\to$ beri 1 kalimat perbaikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa bukti induksi teman yang memuat mencari celah: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada mencari celah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencari celah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencari celah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh Draf 2: '$k(k+1)+2(k+1)=(k+1)(k+2) \implies 0=0$'. Perbaikan: tulis satu arah RK $= k(k+1)+2(k+1) = (k+1)(k+2) =$ RKn. Latihan: Periksa draf '$n^2+n$ ganjil' yang melompati langkah dasar!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa bukti induksi teman. Ruang subbab sebelumnya ("Menandai dua langkah") dan subbab berikutnya ("Memberi saran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus cacat induksi biasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai dua langkah" sebagai bekal masuk; tanpa bekal itu, mencari celah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memberi saran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memberi saran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memberi saran secara tepat dalam rangkaian memeriksa bukti induksi teman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memberi saran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memberi saran dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memberi saran, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (memberi saran) diurai lebih dulu, sebab kekeliruan pada memeriksa bukti induksi teman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memberi saran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memberi saran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa bukti induksi teman yang memuat memberi saran: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memberi saran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memberi saran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memberi saran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa bukti induksi teman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencari celah") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari celah" sebagai bekal masuk; tanpa bekal itu, memberi saran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memeriksa bukti induksi teman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa bukti induksi teman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa bukti induksi teman. Ruang subbab sebelumnya ("Memberi saran") dan subbab berikutnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memberi saran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menulis langkah dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menulis langkah dasar secara tepat dalam rangkaian memeriksa bukti induksi teman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menulis langkah dasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menulis langkah dasar dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menulis langkah dasar sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan menulis langkah dasar) diurai lebih dulu, sebab kekeliruan pada memeriksa bukti induksi teman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menulis langkah dasar diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menulis langkah dasar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menulis langkah dasar dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada latihan menulis langkah dasar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menulis langkah dasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menulis langkah dasar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa bukti induksi teman. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menulis langkah dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menulis langkah dasar sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan Bab 3.E, 10, dan 11. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menulis langkah dasar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa bukti induksi teman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis komentar kabur 'kurang tepat' tanpa lokasi baris.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa langkah induksi</h3></summary>
-
+  <summary><h3>C. Memeriksa bukti dengan aljabar panjang (tanda dan penyebut)</h3></summary>
+  <p><strong>Catatan:</strong> Trik uji angka cepat $k = 2$ pada baris sebelum dan sesudah tanda '='.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian memeriksa bukti induksi teman. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memeriksa bukti induksi teman.</p>
-
+  <p>Pembaca mampu menangkap salah tanda, pangkat, dan penyebut pecahan dengan cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah induksi dalam memeriksa bukti induksi teman</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Masukkan $k = 2$ ke dua sisi tanda '='.</li>
+    <li>Jika nilai berbeda, pasti ada salah hitung.</li>
+    <li>Hindari $k = 0$ atau $k = 1$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah induksi, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa langkah induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa bukti induksi teman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Uji substitusi $k = 2$ pasti menangkap kesalahan aljabar yang tidak identik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan $k = 2$ ke baris atas dan baris bawah lalu bandingkan angkanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa bukti induksi teman yang memuat memeriksa langkah induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada memeriksa langkah induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Uji '$\frac{k(k+1)}{2} + (k+1) = \frac{k^2+k+k+1}{2}$' di $k=2$: RK $= 6$, RKn $= 4{,}5$ (berbeda $\to$ lupa kali $2$!). Latihan: Gunakan $k=2$ untuk mengecek '$2\cdot 2^k = 4^k$'!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa bukti induksi teman. Ruang subbab sebelumnya ("Latihan menulis langkah dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya verifikasi baris aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menulis langkah dasar" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa bukti induksi teman untuk dipakai pada bab berikutnya, "Soal cerita pola berulang". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membantu Bab 5, 14, dan 15. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai $k = 0$ sebagai angka uji aljabar.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Memeriksa kejelasan bahasa dan transisi logika</h3></summary>
+  <p><strong>Catatan:</strong> Menyunting deretan rumus bisu menjadi kalimat penghubung yang jelas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tanda '=' (persamaan) dari '$\implies$' (implikasi).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tambahkan kata 'karena', 'sehingga', 'menurut HI'.</li>
+    <li>Perkenalkan simbol sebelum dipakai.</li>
+    <li>Gunakan '=' hanya antara dua nilai sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanda '=' hanya menghubungkan dua nilai/ekspresi sama, bukan dua kalimat proposisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca bukti secara bersuara untuk mendeteksi lompatan kalimat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ubah '$P(1)=1=1=\text{benar}$' menjadi 'Untuk $n=1$, RK $=1$ dan RKn $=1$, jadi $P(1)$ benar.' Latihan: Sunting baris simbol '$3 \mid 4^k-1 = 3q \implies 4^{k+1}-1 = 3(4q+1)$' menjadi dua kalimat jelas!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Editorial matematika dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 4.C. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis '$P(k) = \text{benar}$' alih-alih '$P(k)$ benar'.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menulis umpan balik perbaikan yang konstruktif dan terukur</h3></summary>
+  <p><strong>Catatan:</strong> Format 3 bagian: Kekuatan, Cacat Utama (beserta lokasi), dan Saran Perbaikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan komentar koreksi yang konkret dan netral.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apresiasi bagian yang sudah sah.</li>
+    <li>Tunjuk baris dan nomor rubrik.</li>
+    <li>Berikan 1 contoh kalimat perbaikan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Umpan balik efektif bersifat spesifik, berbasis alasan matematis, dan mudah ditindaklanjuti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai kalimat netral: 'Pada baris X, ubah ... menjadi ... karena ...'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Langkah dasar sudah rapi. Pada baris 5 tambahkan alasan *(karena $k \ge 3$)* di samping tanda $<$.' Latihan: Tulis umpan balik 3 bagian untuk bukti yang lupa kesimpulan akhir!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan Bab 17–18. (Sumber: Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memberi nilai angka atau komentar 'perbaiki lagi'.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Soal cerita pola berulang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui membaca pola; Menebak rumus; Membuktikan dengan induksi; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pola berulang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menerapkan induksi pada masalah kontekstual berpola: jabat tangan, tumpukan benda, lipatan kertas, Menara Hanoi, dan perancangan soal cerita.</p>
   <details>
-  <summary><h3>A. Membaca pola</h3></summary>
-
+  <summary><h3>A. Jabat tangan antar-tamu dalam pertemuan ($\frac{n(n-1)}{2}$)</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan tamu baru ($k \to k+1$) yang berjabat tangan dengan $k$ tamu lama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca pola secara tepat dalam rangkaian soal cerita pola berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca pola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merumuskan $P(n)$ dan membuktikan $\frac{n(n-1)}{2}$ dengan induksi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca pola dalam soal cerita pola berulang</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dasar $n=1$: $0$ jabat tangan ($n=2$: $1$).</li>
+    <li>Tamu ke-$(k+1)$ menambah $k$ jabat tangan.</li>
+    <li>$\frac{k(k-1)}{2} + k = \frac{k(k+1)}{2}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca pola dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (membaca pola) diurai lebih dulu, sebab kekeliruan pada soal cerita pola berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Banyaknya interaksi berpasangan unik pada $n$ objek adalah $\frac{n(n-1)}{2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca pola bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca pola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung tepat berapa interaksi baru dari objek ke-$(k+1)$, lalu tambahkan ke HI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pola berulang diambil kasus yang memuat membaca pola, lalu membaca pola dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca pola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca pola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk 15 peserta: $\frac{15 \cdot 14}{2} = 105$ jabat tangan. Latihan: Tulis bukti induksi lengkap mulai dari $n = 1$ hingga $k + 1$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pola berulang. Ruang subbab berikutnya ("Menebak rumus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa prasyarat rumus kombinasi $\binom{n}{2}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca pola meletakkan bekal bagi seluruh rangkaian soal cerita pola berulang. Ke depan, hasilnya diteruskan ke "Menebak rumus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita pola berulang dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menebak rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menebak rumus secara tepat dalam rangkaian soal cerita pola berulang. Pada akhir subbab, pembaca sanggup membedakan menebak rumus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pola berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menebak rumus dalam soal cerita pola berulang</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menebak rumus, dibaca persis dalam pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — menebak rumus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pola berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menebak rumus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menebak rumus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pola berulang yang memuat menebak rumus: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada menebak rumus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menebak rumus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menebak rumus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pola berulang. Ruang subbab sebelumnya ("Membaca pola") dan subbab berikutnya ("Membuktikan dengan induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca pola" sebagai bekal masuk; tanpa bekal itu, menebak rumus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membuktikan dengan induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi Bab 5.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menebak rumus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung tamu baru berjabat tangan dengan $(k+1)$ orang termasuk dirinya sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Membuktikan dengan induksi</h3></summary>
-
+  <summary><h3>B. Pola tumpukan benda (piramida, bola, dan anak tangga)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan total benda pada susunan $n$ lapis memakai induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membuktikan dengan induksi secara tepat dalam rangkaian soal cerita pola berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membuktikan dengan induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerjemahkan lapisan ke-$(k+1)$ menjadi suku tambahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membuktikan dengan induksi dalam soal cerita pola berulang</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tumpukan segitiga 2D: $\frac{n(n+1)}{2}$.</li>
+    <li>Tumpukan persegi 3D: $\frac{n(n+1)(2n+1)}{6}$.</li>
+    <li>Tumpukan tetrahedron: lapis ke-$i$ berisi $\frac{i(i+1)}{2}$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membuktikan dengan induksi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — membuktikan dengan induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pola berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total benda memenuhi $T(k+1) = T(k) + L(k+1)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membuktikan dengan induksi bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membuktikan dengan induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung lapisan dasar dan lapisan ke-$(k+1)$ lalu gabungkan dengan HI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pola berulang diambil kasus yang memuat membuktikan dengan induksi, lalu membuktikan dengan induksi dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membuktikan dengan induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membuktikan dengan induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 10 baris segitiga = $55$ kaleng; 5 lapis piramida persegi = $55$ kubus. Latihan: Buktikan total kursi bioskop (baris 1 = 20, tambah 2 tiap baris) untuk $n$ baris adalah $n(n+19)$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pola berulang. Ruang subbab sebelumnya ("Menebak rumus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tumpukan diskret teratur saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menebak rumus" sebagai bekal masuk; tanpa bekal itu, membuktikan dengan induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita pola berulang dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 5.A–B. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membuktikan dengan induksi, kekeliruan khas pembaca adalah tertukar antara membuktikan dengan induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar antara total $T(n)$ dan isi satu lapisan $L(n)$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Lipatan kertas dan pembelahan potongan tali</h3></summary>
+  <p><strong>Catatan:</strong> Proses pelipatgandaan $2^n$ (dan $2^n + 1$) dengan awal $n = 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita pola berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan pertumbuhan $a_n = a_0 \cdot 2^n$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita pola berulang</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Lipatan kertas: $L_0 = 1, L_n = 2^n$.</li>
+    <li>Pembelahan ideal: $B_n = B_0 \cdot 2^n$.</li>
+    <li>Cek indeks awal $n = 0$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pola berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penggandaan konstan memenuhi $a_{k+1} = 2a_k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Definisikan $n=0$ (sebelum proses), lalu buktikan $k \to k+1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kertas $0{,}1\text{ mm}$ dilipat $10$ kali: $0{,}1 \cdot 2^{10} = 102{,}4\text{ mm}$. Latihan: Buktikan seutas tali yang dilipat dua $n$ kali lalu digunting di tengah menghasilkan $2^n + 1$ potong!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pola berulang. Ruang subbab sebelumnya ("Membuktikan dengan induksi") dan subbab berikutnya ("Memeriksa langkah induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model matematis ideal tanpa batas fisik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membuktikan dengan induksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah induksi secara tepat dalam rangkaian soal cerita pola berulang. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pola berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah induksi dalam soal cerita pola berulang</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa langkah induksi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa langkah induksi) diurai lebih dulu, sebab kekeliruan pada soal cerita pola berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa langkah induksi bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa langkah induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pola berulang diambil kasus yang memuat memeriksa langkah induksi, lalu memeriksa langkah induksi dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa langkah induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa langkah induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pola berulang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita pola berulang untuk dipakai pada bab berikutnya, "Kajian kasus tabungan bertahap". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita pola berulang dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 9.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa langkah induksi, kekeliruan khas pembaca adalah tertukar antara memeriksa langkah induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memulai dari $n = 1$ dengan $L_1 = 1$ sehingga meleset 1 langkah.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Soal cerita pembagian biaya atau langkah pemindahan (Menara Hanoi)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $H_n = 2^n - 1$ dari $H_{k+1} = 2H_k + 1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan relasi langkah minimum Menara Hanoi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dasar $n=1$: $1 = 2^1 - 1$ langkah.</li>
+    <li>Induksi: $H_k + 1 + H_k = 2H_k + 1$.</li>
+    <li>Substitusi HI: $2(2^k-1)+1 = 2^{k+1}-1$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$H_n$ adalah banyak langkah pemindahan minimum yang sah untuk $n$ cakram.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah proses $(k+1)$ cakram menjadi 2 kali proses $k$ cakram + 1 cakram terbesar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $n=3 \to 7$ langkah; $n=5 \to 31$ langkah. Latihan: Jika 1 langkah memakan 1 detik, berapa detik untuk $n=10$ cakram?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti keoptimalan di luar subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi Bab 9.B. (Sumber: Rosen 2019, Ch. 8.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa langkah $+1$ untuk cakram terbesar.</p>
+  </details>
+  <details>
+  <summary><h3>E. Merancang satu soal cerita induksi orisinal beserta solusinya</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah satu pola deret menjadi soal cerita realistis lengkap dengan bukti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis skenario, $P(n)$, dan kunci berstandar rubrik Bab 16.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilih konteks nyata (tabungan, rak, produksi).</li>
+    <li>Tetapkan keadaan awal ($n=0$ atau $n=1$).</li>
+    <li>Sertakan kunci jawaban lengkap.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita baik menyatakan aturan perubahan $k \to k+1$ secara eksplisit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih rumus $\to$ buat cerita $\to$ uji $n=1,2,3$ $\to$ tulis bukti lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tabungan harian Rp10.000 naik Rp5.000/hari memberi $T_n = 2.500n(n+3)$. Dasar $n=1$: $10.000=10.000$; induksi: $2.500k(k+3)+5.000k+10.000 = 2.500(k+1)(k+4)$ (B). Latihan: Rancang 1 soal cerita deret geometri $r = 2$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persiapan Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 17. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Aturan cerita tidak tegas apakah bertambah ($+d$) atau dikali ($\times r$).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus tabungan bertahap</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Matematis: Langkah Dasar dan Langkah Induksi" (Bidang Matematika, cabang Logika Matematika, kelompok 03. Pembuktian Matematis). Isi bab bergerak melalui membaca aturan setoran tetap; Menebak saldo ke n; Membuktikan dengan induksi; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus tabungan bertahap sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini menyatukan seluruh konsep Buku 18 — langkah dasar, langkah induksi, deret aritmetika/geometri, barisan linear, Bernoulli, dan rubrik 6 poin — ke dalam kajian kasus tabungan bertahap.</p>
   <details>
-  <summary><h3>A. Membaca aturan setoran tetap</h3></summary>
-
+  <summary><h3>A. Skema 1: tabungan tetap tanpa bunga (model barisan aritmetika)</h3></summary>
+  <p><strong>Catatan:</strong> Setoran tetap $S$/bulan dengan bukti $A_n = A_0 + nS$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan setoran tetap secara tepat dalam rangkaian kajian kasus tabungan bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca aturan setoran tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan $A_{n+1} = A_n + S$ dan membuktikan rumus tertutupnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca aturan setoran tetap dalam kajian kasus tabungan bertahap</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Awal $n=0$: $A_0$.</li>
+    <li>Rekurensi: $A_{k+1} = A_k + S$.</li>
+    <li>Klaim: $A_n = A_0 + nS$ ($n \ge 0$).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca aturan setoran tetap dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (membaca aturan setoran tetap) diurai lebih dulu, sebab kekeliruan pada kajian kasus tabungan bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model edukasi tanpa biaya admin, inflasi, dan pajak bunga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca aturan setoran tetap bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca aturan setoran tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji dasar $n=0$, nyatakan HI untuk $k \ge 0$, substitusikan ke $A_{k+1} = A_k + S$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tabungan bertahap diambil kasus yang memuat membaca aturan setoran tetap, lalu membaca aturan setoran tetap dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca aturan setoran tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca aturan setoran tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $A_0 = \text{Rp500.000}, S = \text{Rp200.000}$/bulan $\implies A_{12} = \text{Rp2.900.000}$. Latihan: Setelah berapa bulan saldo mencapai minimal Rp5.000.000?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabungan bertahap. Ruang subbab berikutnya ("Menebak saldo ke n") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model matematika dasar; bukan nasihat keuangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan setoran tetap meletakkan bekal bagi seluruh rangkaian kajian kasus tabungan bertahap. Ke depan, hasilnya diteruskan ke "Menebak saldo ke n", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus tabungan bertahap dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menebak saldo ke n</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menebak saldo ke n secara tepat dalam rangkaian kajian kasus tabungan bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menebak saldo ke n — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menebak saldo ke n dalam kajian kasus tabungan bertahap</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menebak saldo ke n dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menebak saldo ke n — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus tabungan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menebak saldo ke n bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menebak saldo ke n dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tabungan bertahap diambil kasus yang memuat menebak saldo ke n, lalu menebak saldo ke n dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menebak saldo ke n dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menebak saldo ke n harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabungan bertahap. Ruang subbab sebelumnya ("Membaca aturan setoran tetap") dan subbab berikutnya ("Membuktikan dengan induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan setoran tetap" sebagai bekal masuk; tanpa bekal itu, menebak saldo ke n kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membuktikan dengan induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus tabungan bertahap dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 9.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menebak saldo ke n, kekeliruan khas pembaca adalah tertukar antara menebak saldo ke n dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar $n=0$ (saldo awal) dengan $n=1$ (akhir bulan pertama).</p>
   </details>
-
   <details>
-  <summary><h3>C. Membuktikan dengan induksi</h3></summary>
-
+  <summary><h3>B. Skema 2: tabungan setoran meningkat tetap (deret aritmetika)</h3></summary>
+  <p><strong>Catatan:</strong> Setoran bulan ke-$i$ sebesar $S + (i-1)d$ dengan total $T_n = \frac{n}{2}[2S+(n-1)d]$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membuktikan dengan induksi secara tepat dalam rangkaian kajian kasus tabungan bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membuktikan dengan induksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan total tabungan meningkat tetap dengan induksi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membuktikan dengan induksi dalam kajian kasus tabungan bertahap</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Dasar $n=1$: $S = S$.</li>
+    <li>Setoran bulan ke-$(k+1)$: $S + kd$.</li>
+    <li>Induksi: $T_k + (S+kd) = \frac{k+1}{2}[2S+kd]$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membuktikan dengan induksi dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — membuktikan dengan induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus tabungan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pertumbuhan total bersifat kuadratik terhadap $n$ (suku $\frac{d}{2}n^2$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membuktikan dengan induksi bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membuktikan dengan induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Samakan penyebut $2$ lalu faktorkan $(k+1)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tabungan bertahap diambil kasus yang memuat membuktikan dengan induksi, lalu membuktikan dengan induksi dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membuktikan dengan induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membuktikan dengan induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $S = 100.000, d = 25.000, n = 12 \implies T_{12} = 6(475.000) = \text{Rp2.850.000}$. Latihan: Buktikan bila $S=50.000, d=50.000$ maka $T_n = 25.000n(n+1)$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus tabungan bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menebak saldo ke n") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa bunga majemuk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menebak saldo ke n" sebagai bekal masuk; tanpa bekal itu, membuktikan dengan induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus tabungan bertahap dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 5.A dan 14.A. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membuktikan dengan induksi, kekeliruan khas pembaca adalah tertukar antara membuktikan dengan induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis setoran bulan ke-$(k+1)$ sebagai $S + (k+1)d$ alih-alih $S + kd$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Skema 3: tabungan sekali setor dengan bunga majemuk ($P_0(1+r)^n$)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan rumus bunga majemuk dan membandingkannya dengan bunga sederhana via Bernoulli.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus tabungan bertahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membuktikan bunga majemuk $\ge$ bunga sederhana untuk $r > 0, n \ge 0$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus tabungan bertahap</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rekurensi: $B_{k+1} = B_k(1+r)$.</li>
+    <li>Bukti induksi: $B_n = P_0(1+r)^n$.</li>
+    <li>Via Bernoulli: $(1+r)^n \ge 1 + nr$.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus tabungan bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bunga majemuk menghitung bunga atas pokok ditambah akumulasi bunga periode lalu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai HI pada $B_k(1+r)$, lalu rujuk Bab 7.E untuk perbandingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tabungan bertahap diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $P_0 = \text{Rp1.000.000}, r = 1\%$/bulan, $n=12$: sederhana $\text{Rp1.120.000}$, majemuk $\approx \text{Rp1.126.825}$ (unggul $> \text{Rp6.825}$). Latihan: Buktikan $(1+r)^n > 1+nr$ untuk $r>0, n \ge 2$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus tabungan bertahap. Ruang subbab sebelumnya ("Membuktikan dengan induksi") dan subbab berikutnya ("Mencatat simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Suku bunga diasumsikan tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membuktikan dengan induksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus tabungan bertahap dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 7.E dan 9.A. (Sumber: Hammack 2018, Ch. 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan bunga dengan $n$ alih-alih memangkatkan $(1+r)^n$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat simpulan</h3></summary>
-
+  <summary><h3>D. Skema 4: setoran tetap bulanan plus bunga majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Model $A_0 = 0, A_{k+1} = A_k(1+r) + S$ dengan bukti $A_n = S\frac{(1+r)^n - 1}{r}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpulan secara tepat dalam rangkaian kajian kasus tabungan bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat simpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membuktikan rumus nilai masa depan tabungan rutin berbunga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat simpulan dalam kajian kasus tabungan bertahap</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dasar $n=0$: $0 = 0$ (cek $n=1$: $S = S$).</li>
+    <li>Induksi: $S\frac{(1+r)^k-1}{r}(1+r) + S = S\frac{(1+r)^{k+1}-1}{r}$.</li>
+    <li>Hitung selisih total bunga.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat simpulan, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — mencatat simpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus tabungan bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rumus berlaku untuk setoran tetap $S$ di akhir setiap bulan dengan bunga tetap $r > 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan HI, samakan penyebut $r$, lalu sederhanakan $-(1+r)+r = -1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus tabungan bertahap yang memuat mencatat simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada mencatat simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $S = \text{Rp200.000}, r = 1\%, n = 12$: total setor Rp2.400.000; saldo $A_{12} \approx \text{Rp2.536.501}$ (bunga $\approx \text{Rp136.501}$). Latihan: Buktikan versi setoran di <em>awal</em> bulan: $S(1+r)\frac{(1+r)^n-1}{r}$!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabungan bertahap. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan model pinjaman atau bunga mengambang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat simpulan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Pembuktian Matematis. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menggabungkan Bab 5.C dan 9.B. (Sumber: Rosen 2019, Ch. 5.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat simpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa faktor $(1+r)$ untuk setoran di awal bulan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Membandingkan laju pertumbuhan skema dan titik salipnya</h3></summary>
+  <p><strong>Catatan:</strong> Mencari dan membuktikan titik salip $b$ saat tabungan majemuk melampaui tabungan linear.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan keunggulan skema eksponensial sesudah titik salip $b$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bandingkan Skema 1 (linear) vs. Skema 3 (eksponensial).</li>
+    <li>Tabel bulan ke-$n$ untuk mencari $b$.</li>
+    <li>Induksi untuk $k \ge b$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pertumbuhan $(1+r)^n$ ($r>0$) selalu melampaui fungsi linear mana pun sesudah melewati $b$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari $b$ lewat tabel lalu buktikan langkah induksi mulai $k \ge b$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: A: $100+20n$ vs. B: $100(1{,}1)^n$ (ribu rupiah): $n=14 \to 380$ vs. $380$; $n=15 \to 400 < 417{,}7$ (B unggul!). Induksi $k \ge 15$: $B_{k+1} = 1{,}1 B_k > 1{,}1 A_k \ge A_k + 40 > A_{k+1}$ (B). Latihan: Jelaskan mengapa $k \ge 15$ menjamin $0{,}1 A_k \ge 40$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan ilustratif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 7.B, 13.B, dan 18.A–C. (Sumber: Rosen 2019, Ch. 5.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira skema majemuk selalu lebih besar sejak bulan ke-1.</p>
+  </details>
+  <details>
+  <summary><h3>F. Daftar periksa penutup Buku 18 dan jembatan ke Buku 19</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum penguasaan induksi biasa (lemah) dan kapan beralih ke induksi kuat di Buku 19.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit kesiapan diri atas 18 bab Buku 18.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek template 4 bagian dan rubrik 6 poin.</li>
+    <li>Cek penguasaan jumlah, keterbagian ilustratif, ketaksamaan, geometri, barisan orde 1.</li>
+    <li>Jembatan ke <em>Buku 19 (Induksi Kuat & Definisi Rekursif)</em>.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Induksi biasa cukup saat $P(k+1)$ hanya membutuhkan $P(k)$; selain itu beralih ke induksi kuat di Buku 19.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan uji diagnostik 3 nomor: (1) $\sum_{i=1}^n 2i = n(n+1)$, (2) $5 \mid (6^n-1)$ ($n \ge 0$), (3) cacat paradoks kuda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh kunci: (1) Dasar $2=2$, induksi $k(k+1)+2(k+1)=(k+1)(k+2)$; (2) Dasar $0=5\cdot 0$, induksi $6(5q+1)-1=5(6q+1)$; (3) Saat $k=1 \to 2$, subkelompok tak beririsan. Latihan: Tulis 1 masalah buatan sendiri yang membutuhkan induksi kuat!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 18; induksi kuat dimulai di <em>Buku 19</em> dan teori keterbagian penuh berada di cabang <em>Teori Bilangan</em>.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup resmi Buku 18. (Sumber: Rosen 2019, Ch. 5.1–5.2; Hammack 2018, Ch. 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lanjut ke Buku 19 sebelum tuntas membedakan HI tunggal dari asumsi global.</p>
+  </details>
 </details>
+
