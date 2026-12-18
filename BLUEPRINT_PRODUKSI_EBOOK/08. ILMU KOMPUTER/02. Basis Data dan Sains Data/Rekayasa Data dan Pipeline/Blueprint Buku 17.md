@@ -1,5384 +1,3135 @@
 <h1>Data Quality: Testing dan Monitoring</h1>
 
+<p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Rekayasa Data dan Pipeline</code> &rsaquo; <code>Blueprint Buku 17.md</code>.</p>
+<p><strong>Batas Cakupan:</strong> Data quality (completeness, accuracy, consistency, timeliness; testing: Great Expectations, dbt tests; monitoring: data freshness, anomaly detection); aplikasi (data pipeline production); aplikasi di industri. TIDAK membahas testing perangkat lunak (dibahas di Buku 24-29, rumpun Pengujian Perangkat Lunak dan QA)</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Insinyur data, analytics engineer, praktisi MLOps, data steward, serta mahasiswa tingkat akhir ilmu komputer yang memahami dasar SQL, Python, dan alur kerja pipeline analitik.</p>
+
 <h2>Daftar Bab Buku 17</h2>
 
-<p><strong>Batas Cakupan:</strong> Data quality (completeness, accuracy, consistency, timeliness; testing: Great Expectations, dbt tests; monitoring: data freshness, anomaly detection); aplikasi (data pipeline production); aplikasi di industri. TIDAK membahas testing perangkat lunak (dibahas di Buku 24-29, rumpun Pengujian Perangkat Lunak dan QA)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</h2></summary>
+<summary><h2>Bab 1: Fondasi dan Dimensi Kualitas Data Modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: data Quality: Testing dan Monitoring sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: data Quality: Testing dan Monitoring diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: data Quality: Testing dan Monitoring dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: data Quality: Testing dan Monitoring dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memetakan mengapa kegagalan data merusak kepercayaan analitik, enam dimensi inti kualitas data, serta posisi buku ini dibanding pengujian perangkat lunak.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Dampak Bisnis dan Biaya Data Buruk pada Organisasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Dampak Bisnis dan Biaya Data Buruk pada Organisasi — Menghitung konsekuensi finansial dan operasional akibat data korup yang mengalir hingga dasbor eksekutif dan model prediksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1A: Menghitung konsekuensi finansial dan operasional akibat data korup yang mengalir hingga dasbor eksekutif dan model prediksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Biaya koreksi ulang, keputusan bisnis keliru, insiden kepatuhan regulasi, erosi kepercayaan pemangku kepentingan, dan waktu insinyur yang habis untuk pemadaman darurat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Quality: Testing dan Monitoring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data defect, downstream blast radius, data downtime, aturan 1-10-100 kualitas data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Model estimasi downtime: Biaya = Durasi(jam) x (Biaya_SDM + Kerugian_Keputusan/jam). Misal 6 jam keterlambatan laporan tagihan dengan dampak Rp45 juta/jam menghasilkan kerugian Rp270 juta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: data Quality: Testing dan Monitoring diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perusahaan ritel meluncurkan promosi diskon ganda karena kolom mata uang tercampur antara IDR dan USD di tabel fakta penjualan. Latihan: taksir kerugian 4 skenario insiden data nyata di tempat kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas dampak kualitas data pada pipeline analitik; tidak membahas pengujian kode aplikasi seperti unit test UI (Buku 24–29).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: data Quality: Testing dan Monitoring dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengawali landasan sebelum mendalami enam dimensi kualitas data pada subbab 1B–1E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap isu kualitas data hanya urusan tim analitik akhir tanpa keterlibatan produser data hulu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Dimensi Completeness (Kelengkapan) dan Akuntansi Nilai Null</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Dimensi Completeness (Kelengkapan) dan Akuntansi Nilai Null — Merancang pengukuran kelengkapan pada tingkat baris, kolom, dan partisi waktu agar celah data terdeteksi lebih awal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1B: Merancang pengukuran kelengkapan pada tingkat baris, kolom, dan partisi waktu agar celah data terdeteksi lebih awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Null eksplisit, sentinel tersembunyi (&#x27;N/A&#x27;, -1, string kosong), kelengkapan baris per jendela harian, serta ambang toleransi kolom opsional vs wajib.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: data Quality: Testing dan Monitoring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Completeness_col = (N_total - N_null_or_blank) / N_total; completeness rate, mandatory field.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung rasio kelengkapan: dari 1.200.000 baris transaksi, terdapat 8.400 nilai NULL dan 1.200 string kosong pada email_pelanggan, sehingga rasio = (1.200.000 - 9.600) / 1.200.000 = 99,20%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Audit tabel pelanggan menemukan 14% kolom kota bernilai &#x27;unknown&#x27; akibat form registrasi lama. Latihan: tulis kueri SQL untuk mendeteksi nilai sentinel pada 5 kolom teks.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada deteksi kelengkapan data di gudang dan lakehouse; imputasi statistik untuk ML dibahas di buku sains data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menghubungkan dimensi kelengkapan ke penulisan ekspektasi `not_null` di Great Expectations (Bab 5) dan dbt (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya memeriksa `IS NULL` tanpa memindai nilai kosong `&#x27;&#x27;`, spasi tunggal, atau kode dummy seperti `0000-00-00`.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Dimensi Accuracy (Akurasi) dan Validasi Kebenaran Faktual</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Dimensi Accuracy (Akurasi) dan Validasi Kebenaran Faktual — Memverifikasi sejauh mana nilai dalam tabel mencerminkan kondisi dunia nyata dan sumber otoritatif.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring.</p>
+  <p>Hasil belajar 1C: Memverifikasi sejauh mana nilai dalam tabel mencerminkan kondisi dunia nyata dan sumber otoritatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Rekonsiliasi silang terhadap sistem sumber (OLTP/ERP), batas domain fisik dan bisnis, toleransi pembulatan moneter, serta audit sampel manual berkala.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Accuracy_rate = N_sesuai_ground_truth / N_sampel; tolerance epsilon, source-to-target reconciliation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rekonsiliasi pendapatan harian: selisih absolut |sum(dwh.amount) - sum(erp.amount)| / sum(erp.amount) &lt;= 0,0001 (0,01%). Jika ERP Rp10.000.000.000 dan DWH Rp9.985.000.000, selisih 0,15% memicu alert.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: data Quality: Testing dan Monitoring yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tabel kurs mencatat nilai tukar USD/IDR sebesar 1.550 karena kehilangan satu angka nol pada parser CSV. Latihan: susun 4 aturan batas kewajaran bisnis untuk tabel pembayaran e-commerce.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada verifikasi data hasil ekstraksi dan transformasi; tidak membahas audit akuntansi keuangan eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berdampingan erat dengan rekonsiliasi saldo pada Bab 8 dan deteksi anomali statistik pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira data yang tidak null dan bertipe benar otomatis akurat tanpa mencocokkannya dengan sumber otoritatif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Dimensi Consistency (Konsistensi) dan Integritas Lintas Sistem</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Dimensi Consistency (Konsistensi) dan Integritas Lintas Sistem — Menjamin satu entitas bisnis memiliki nilai, satuan, format, dan relasi yang seragam di seluruh tabel dan zona analitik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring.</p>
+  <p>Hasil belajar 1D: Menjamin satu entitas bisnis memiliki nilai, satuan, format, dan relasi yang seragam di seluruh tabel dan zona analitik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Standarisasi format ISO-8601 dan kode mata uang, integritas referensial antar tabel fakta dan dimensi, aturan lintas kolom, serta keselarasan definisi KPI.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: data Quality: Testing dan Monitoring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Referential integrity, cross-column rule, semantic consistency, orphan record.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek orphan key: SELECT COUNT(*) FROM fact_orders f LEFT JOIN dim_users u ON f.user_id = u.id WHERE u.id IS NULL. Target konsistensi = 0 baris yatim (100% cocok).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua laporan dashboard menunjukkan jumlah pengguna aktif berbeda 12% karena satu kueri memakai zona waktu UTC dan lainnya WIB. Latihan: temukan 3 potensi inkonsistensi satuan pada pipeline logistik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas konsistensi data analitik; konsistensi transaksi basis data ACID dijelaskan pada buku basis data terkait.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: data Quality: Testing dan Monitoring untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar uji `relationships` di dbt (Bab 7) dan tata kelola kontrak data (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan definisi metrik yang sama dihitung ulang secara terpisah di tiap tim BI tanpa satu lapisan semantik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Dimensi Timeliness, Freshness, Uniqueness, dan Validity</h3></summary>
+
+  <p><strong>Brief:</strong> Dimensi Timeliness, Freshness, Uniqueness, dan Validity — Melengkapi enam dimensi kualitas data dengan ketepatan waktu kedatangan, keunikan kunci bisnis, dan kepatuhan format.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 1E: Melengkapi enam dimensi kualitas data dengan ketepatan waktu kedatangan, keunikan kunci bisnis, dan kepatuhan format.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Latensi end-to-end ingestion, age of latest record, deduplikasi kunci primer dan komposit, regex/enum validity, serta prioritas dimensi per kasus penggunaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data freshness lag = t_now - max(event_time); uniqueness_ratio = count(distinct pk) / count(pk).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika SLA freshness adalah &lt;= 30 menit dan max(updated_at) tertinggal 52 menit dari waktu sekarang, maka lag = 52 menit (pelanggaran SLA sebesar 22 menit).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pipeline pesanan mengalami retry ganda sehingga 4.500 baris order_id terduplikasi dan menggembungkan GMV harian. Latihan: petakan matriks prioritas 6 dimensi untuk 3 domain: fintech, ritel, log IoT.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan operasional dimensi waktu dan validitas; monitoring freshness otomatis dibahas mendalam pada Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup peta konseptual Bab 1 sebelum masuk ke arsitektur data observability pada Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan keunikan pada surrogate key acak namun lupa memeriksa kunci alami transaksi bisnis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</h2></summary>
+<summary><h2>Bab 2: Kerangka Kerja Data Quality Management dan Observability</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection); Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection); Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection); Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedakan pengujian reaktif vs pemantauan proaktif serta merancang lima pilar observability pada platform data produksi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>A. Perbedaan Data Testing dan Data Observability</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Perbedaan Data Testing dan Data Observability — Memahami kapan assert deterministik cukup dan kapan pemantauan berbasis sinyal statistik diperlukan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monitoring: data freshness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 2A: Memahami kapan assert deterministik cukup dan kapan pemantauan berbasis sinyal statistik diperlukan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok hubungan dasar monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Testing untuk kegagalan yang diketahui (known unknowns) vs observability untuk kegagalan tak terduga (unknown unknowns), cakupan siklus hidup, dan integrasi keduanya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti monitoring: data freshness, anomaly detection) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Known unknowns (rule-based assertion), unknown unknowns (telemetry &amp; anomaly monitoring).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur monitoring: data freshness, anomaly detection) diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi monitoring: data freshness, anomaly detection) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rancang rasio cakupan: wajibkan 100% tabel tier-1 memiliki minimal 4 tes deterministik (unique, not_null, accepted_values, freshness) ditambah pemantauan volume otomatis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monitoring: data freshness dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada monitoring: data freshness, anomaly detection), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data monitoring: data freshness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang monitoring: data freshness, anomaly detection) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tabel log perangkat tiba-tiba hanya memuat 30% baris dari rata-rata harian meskipun seluruh tes not_null lulus. Latihan: klasifikasikan 8 insiden data ke ranah testing atau observability.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada observability data; observability infrastruktur seperti CPU/RAM server berada di luar buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, monitoring: data freshness, anomaly detection) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monitoring: data freshness, anomaly detection) sebagai bahan mentahnya.</p>
+  <p>Menghubungkan enam dimensi Bab 1 ke implementasi teknis Bab 5–12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada monitoring: data freshness, anomaly detection) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengandalkan tes manual saja sehingga perubahan distribusi diam-diam tidak pernah tertangkap.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>B. Lima Pilar Data Observability dalam Produksi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monitoring: data freshness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung monitoring: data freshness pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Lima Pilar Data Observability dalam Produksi — Menerapkan pemantauan terstruktur pada freshness, volume, distribution, schema, dan lineage.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 2B: Menerapkan pemantauan terstruktur pada freshness, volume, distribution, schema, dan lineage.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok kegagalan model monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Definisi operasional tiap pilar, telemetri metadata yang dikumpulkan, frekuensi pengambilan sampel, serta biaya kueri pemantauan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Freshness, Volume (row count/byte size), Distribution (null%, distinct%, mean), Schema drift, Lineage graph.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pengecekan metadata volume per jam: SELECT table_name, row_count, bytes FROM information_schema.tables; hemat biaya karena tidak memindai isi seluruh baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perubahan tipe kolom `harga` dari INTEGER menjadi STRING menyebabkan metrik rata-rata berhenti tanpa error eksplisit pada pipeline hulu. Latihan: buat checklist sinyal untuk 5 pilar pada satu tabel fakta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan arsitektural lima pilar; implementasi lineage standar OpenLineage diperinci di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monitoring: data freshness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai monitoring: data freshness dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi kerangka kerja monitoring sepanjang paruh kedua buku (Bab 10–16).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada monitoring: data freshness, anomaly detection) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyalakan pemindai statistik berat di seluruh tabel staging setiap 5 menit hingga membengkakkan biaya komputasi warehouse.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>C. Piramida Pengujian Data di Pipeline Analitik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monitoring: data freshness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang monitoring: data freshness dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Piramida Pengujian Data di Pipeline Analitik — Menyusun urutan lapisan tes dari uji unit transformasi, uji integrasi antar model, hingga uji kualitas data produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monitoring: data freshness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 2C: Menyusun urutan lapisan tes dari uji unit transformasi, uji integrasi antar model, hingga uji kualitas data produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan monitoring: data freshness dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Unit test SQL dengan data mock, tes data generik pada staging dan mart, tes rekonsiliasi end-to-end, serta keseimbangan kecepatan vs keandalan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Unit test (mock input), Data test (production rows), Integration/Reconciliation test.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Alokasi waktu CI: 70% unit test cepat (&lt; 30 detik), 20% tes integrasi pada sampel cabang PR (&lt; 3 menit), 10% rekonsiliasi menyeluruh pasca-deploy.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perubahan logika CASE WHEN pada model pajak diuji menggunakan data tiruan 5 baris sebelum menyentuh tabel 200 juta baris di produksi. Latihan: rancang piramida tes untuk pipeline ETL pesanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Sintesis sementara mengenai monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pengujian transformasi data; tidak membahas pengujian UI atau beban HTTP aplikasi (Buku 24–29).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempersiapkan pembaca untuk praktik unit test dbt v1.8+ di Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada monitoring: data freshness, anomaly detection) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjalankan semua tes langsung pada data produksi berukuran penuh untuk memvalidasi logika SQL sederhana.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>D. Menentukan Titik Pasang Uji: Source, Staging, Mart, dan Reverse ETL</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menentukan Titik Pasang Uji: Source, Staging, Mart, dan Reverse ETL — Memilih gerbang validasi strategis di setiap tahap alur data agar cacat terhenti sedekat mungkin dengan sumbernya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 2D: Memilih gerbang validasi strategis di setiap tahap alur data agar cacat terhenti sedekat mungkin dengan sumbernya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai monitoring: data freshness dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pola circuit breaker di ingestion, isolasi baris gagal (quarantine/DLQ), validasi pasca-join, dan gate sebelum sinkronisasi ke CRM/iklan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Shift-left testing, circuit breaker, quarantine table, dead-letter queue (DLQ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Prosedur gerbang: jika critical_check_fail_rate &gt; 0% di zona staging, hentikan promosi ke zona mart dan alihkan baris melanggar ke tabel `quarantine_orders` untuk investigasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kegagalan validasi email di gerbang Reverse ETL mencegah 15.000 kontak rusak terkirim ke platform kampanye email. Latihan: tandai 4 titik uji wajib pada diagram arsitektur ELT sederhana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas penempatan gate kualitas data pada pipeline analitik dan operasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada monitoring: data freshness, anomaly detection) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berkaitan erat dengan orkestrasi Airflow/CI pada Bab 9 dan pola insiden Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan seluruh tes hanya di tabel mart akhir sehingga masalah hulu sulit dilacak dan mahal diperbaiki.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prioritisasi Tabel Kritis (Tiering) dan Tata Kelola Kepemilikan</h3></summary>
+
+  <p><strong>Brief:</strong> Prioritisasi Tabel Kritis (Tiering) dan Tata Kelola Kepemilikan — Mengelompokkan aset data berdasarkan dampak bisnis agar upaya kualitas terfokus pada tabel bernilai tinggi.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2E: Mengelompokkan aset data berdasarkan dampak bisnis agar upaya kualitas terfokus pada tabel bernilai tinggi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kriteria Tier-0/1/2/3, penetapan data owner dan data steward, matriks RACI penanganan insiden, serta target cakupan uji per tier.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tier-0 (regulasi/finansial), Tier-1 (eksekutif/ML inti), Tier-2 (analitik tim), Tier-3 (eksplorasi ad-hoc).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan cakupan: Tier-0 wajib &gt;= 95% kolom kunci teruji dan SLA freshness &lt;= 15 menit; Tier-3 cukup pemantauan schema drift dasar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah perusahaan SaaS memangkas 60% alert palsu dengan menghentikan notifikasi PagerDuty pada tabel sandbox Tier-3. Latihan: klasifikasikan 10 tabel contoh ke dalam 4 tier.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada prioritas operasional kualitas data, bukan kerangka hukum kepatuhan korporat penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi masukan langsung untuk perancangan SLA/SLO pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan tabel eksperimen sementara sama kritisnya dengan tabel laporan keuangan sehingga tim mengalami kelelahan alert.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</h2></summary>
+<summary><h2>Bab 3: Data Profiling dan Pemetaan Kondisi Awal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme testing: Great Expectations, dbt tests langkah demi langkah; Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests; Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests; Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggunakan teknik profiling statistik dan struktural untuk mengenali anomali tersembunyi sebelum menulis aturan validasi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme testing: Great Expectations, dbt tests langkah demi langkah</h3></summary>
+  <summary><h3>A. Statistik Ringkasan untuk Profiling Kolom Numerik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Statistik Ringkasan untuk Profiling Kolom Numerik — Mengukur sebaran nilai numerik guna menetapkan ambang batas validasi berbasis bukti empiris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3A: Mengukur sebaran nilai numerik guna menetapkan ambang batas validasi berbasis bukti empiris.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Minimum, maksimum, mean, median, kuartil (Q1/Q3), standar deviasi, persentase nol/negatif, dan distribusi ekor panjang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>IQR = Q3 - Q1; batas pencar Tukey = [Q1 - 1,5*IQR, Q3 + 1,5*IQR].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada kolom nominal transaksi dengan Q1=50.000 dan Q3=250.000 (IQR=200.000), batas atas wajar = 250.000 + 300.000 = 550.000 sebagai titik inspeksi awal outlier.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Profiling kolom umur pengguna menemukan nilai maksimum 214 dan minimum -5 dari bug input tanggal lahir. Latihan: susun kueri SQL profil numerik lengkap dalam satu scan tabel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada profiling kualitas data; teori statistika deskriptif mendalam dibahas pada Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, testing: Great Expectations, dbt tests meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Menjadi langkah awal sebelum menyusun Expectation Suite di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menetapkan batas aturan secara tebakan tanpa memotret distribusi historis data terlebih dahulu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>B. Profiling Kolom Kategorikal, Kardinalitas, dan Teks</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai testing: Great Expectations — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok kegagalan model testing: Great Expectations pada subbab ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Mekanisme testing: Great Expectations, dbt tests langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme testing: Great Expectations, dbt tests langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Profiling Kolom Kategorikal, Kardinalitas, dan Teks — Mendeteksi ledakan kategori tak terduga, salah ketik, variasi huruf besar-kecil, dan karakter tak terlihat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3B: Mendeteksi ledakan kategori tak terduga, salah ketik, variasi huruf besar-kecil, dan karakter tak terlihat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Jumlah nilai unik (cardinality), frekuensi top-N, panjang string min/maks, deteksi pola regex, spasi berlebih, serta encoding UTF-8.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cardinality ratio = distinct_count / total_rows; dominasi kategori, pattern histogram.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika kolom `kode_provinsi` yang seharusnya berjumlah 38 nilai unik tiba-tiba memiliki 64 nilai unik, selisih 26 kategori menandakan spasi ganda, huruf kecil, atau kode usang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kolom metode pembayaran menyimpan &#x27;QRIS&#x27;, &#x27;qris&#x27;, dan &#x27;QRIS &#x27; sebagai tiga nilai berbeda sehingga laporan terpecah. Latihan: buat aturan normalisasi untuk 5 contoh string kotor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests") dan subbab berikutnya ("Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pemindaian kualitas kolom teks dan kategorikal; tidak membahas pemrosesan NLP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem dbt mentransformasi dengan SQL di dalam gudang data; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Mendukung pembuatan uji `accepted_values` di Bab 7 dan aturan SodaCL di Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan `distinct_count` eksak pada kolom ratusan juta baris tanpa estimasi `APPROX_COUNT_DISTINCT` saat profiling rutin.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>C. Deteksi Pola Format, Regex, dan Validasi Sintaksis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Pola Format, Regex, dan Validasi Sintaksis — Menyusun pola ekspresi reguler yang presisi dan aman terhadap backtracking untuk memvalidasi email, telepon, dan kode identifikasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3C: Menyusun pola ekspresi reguler yang presisi dan aman terhadap backtracking untuk memvalidasi email, telepon, dan kode identifikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Struktur regex untuk format ISO tanggal, UUID, kode pos, nomor telepon E.164, serta risiko performa catastrophic backtracking.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pola E.164: ^\+[1-9]\d{1,14}$; panjang karakter terbatas, anchored pattern (^...$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji format email dasar di SQL/Python: r&#x27;^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$&#x27;. Hitung rasio baris yang gagal cocok untuk menentukan tingkat keparahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Parser nomor telepon gagal membedakan format lokal `0812...` dan internasional `+62812...`. Latihan: uji 6 sampel string terhadap pola regex dan identifikasi false negative.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas validasi sintaksis tingkat kolom; verifikasi kepemilikan email/OTP berada di lapisan aplikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Dipakai langsung pada `expect_column_values_to_match_regex` di Great Expectations (Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis regex yang terlalu ketat sehingga menolak alamat email valid dengan subdomain atau tanda tambah (+).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>D. Profiling Relasi Lintas Kolom dan Dependensi Fungsional</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Profiling Relasi Lintas Kolom dan Dependensi Fungsional — Menemukan ketidaksesuaian logis antara dua kolom atau lebih dalam satu baris transaksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3D: Menemukan ketidaksesuaian logis antara dua kolom atau lebih dalam satu baris transaksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Urutan kronologis (created_at &lt;= updated_at &lt;= shipped_at), persamaan aritmatika (subtotal + pajak - diskon = total), serta ketergantungan bersyarat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah testing: Great Expectations, dbt tests, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Invarian baris: total == subtotal + tax - discount; temporal ordering invariant.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks testing: Great Expectations, dbt tests.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada testing: Great Expectations, dbt tests, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung jumlah pelanggaran: SELECT COUNT(*) FROM orders WHERE shipped_at &lt; paid_at. Nilai normal harus 0 kecuali ada bukti pencatatan backdating yang sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests yang memuat testing: Great Expectations: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada testing: Great Expectations, dbt tests baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada testing: Great Expectations diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada testing: Great Expectations, dbt tests, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dataset pengembalian dana menunjukkan nilai `refund_amount` lebih besar daripada `gross_amount` pada 1,2% kasus akibat konversi kurs ganda. Latihan: rumuskan 5 aturan lintas kolom untuk tabel reservasi hotel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests") dan subbab berikutnya ("Sintesis sementara mengenai testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada verifikasi logika antar kolom dalam satu tabel analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi profiling kolom tunggal menuju aturan bisnis kompleks di Bab 6 dan 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memvalidasi setiap kolom secara terisolasi sehingga kesalahan hubungan antar kolom lolos tanpa peringatan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>E. Strategi Sampling Cerdas untuk Profiling Dataset Besar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Sampling Cerdas untuk Profiling Dataset Besar — Menjalankan profiling pada tabel bermiliar baris secara cepat dan hemat biaya tanpa kehilangan sinyal anomali penting.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 3E: Menjalankan profiling pada tabel bermiliar baris secara cepat dan hemat biaya tanpa kehilangan sinyal anomali penting.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai testing: Great Expectations dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Sampling acak seragam, stratified sampling per tanggal/region, window scan terbaru (N hari terakhir), dan estimasi hiperloglog.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah testing: Great Expectations, dbt tests, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ukuran sampel margin error e: n = (z^2 * p * (1-p)) / e^2. Untuk z=1,96, p=0,5, e=0,01 diperoleh n ≈ 9.604 baris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks testing: Great Expectations, dbt tests.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada testing: Great Expectations, dbt tests, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk tabel 5 miliar baris, lakukan `TABLESAMPLE BERNOULLI (0.1)` pada partisi 7 hari terakhir guna memangkas biaya scan &gt; 95% saat eksplorasi awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests yang memuat testing: Great Expectations: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada testing: Great Expectations, dbt tests baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada testing: Great Expectations diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada testing: Great Expectations, dbt tests, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Profiling awal pada tabel log klik menggunakan sampel acak melewatkan kode negara langka; beralih ke stratified sampling mengungkap masalah format pada negara kecil. Latihan: pilih strategi sampling untuk 3 skenario beban data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas teknik sampling operasional untuk profiling; teori penarikan sampel survei dibahas pada buku statistika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada testing: Great Expectations, dbt tests untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi (data pipeline production)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi jembatan efisiensi biaya sebelum menjalankan pipeline validasi otomatis di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kelengkapan dan keunikan kunci primer hanya dari sampel kecil karena duplikat global dapat tersembunyi antar partisi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Mekanisme di balik aplikasi (data pipeline production)</h2></summary>
+<summary><h2>Bab 4: Desain Strategi Validasi Batch dan Streaming</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme aplikasi (data pipeline production) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (data pipeline production); Salah tafsir yang lazim mengenai aplikasi (data pipeline production); Pertanyaan terbuka terkait aplikasi (data pipeline production). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi (data pipeline production) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merancang arsitektur pengujian yang selaras dengan ritme pemrosesan data, baik pemuatan batch harian maupun aliran kejadian real-time.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi (data pipeline production) langkah demi langkah</h3></summary>
+  <summary><h3>A. Validasi Data Batch: Full Scan vs Incremental Window</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validasi Data Batch: Full Scan vs Incremental Window — Memilih cakupan pemeriksaan yang seimbang antara akurasi deteksi historis dan biaya komputasi harian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (data pipeline production) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 4A: Memilih cakupan pemeriksaan yang seimbang antara akurasi deteksi historis dan biaya komputasi harian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (data pipeline production) langkah demi langkah dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Full-table validation untuk tabel dimensi kecil, incremental partition validation untuk tabel fakta besar, serta pemindaian ulang periodik untuk koreksi telat (late-arriving data).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Biaya scan inkremental ≈ ukuran_partisi_harian * biaya_per_TB; lookback window W hari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada tabel 10 TB berpartisi harian (15 GB/hari), validasi lookback 3 hari hanya memindai 45 GB (0,45% ukuran tabel) dengan penghematan &gt; 99%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tim data menurunkan tagihan warehouse bulanan sebesar 48% setelah membatasi uji unik harian hanya pada partisi 7 hari terakhir untuk tabel event. Latihan: tentukan mode scan untuk 5 tabel tipikal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada efisiensi validasi batch di gudang data dan lakehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (data pipeline production) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi (data pipeline production). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pertimbangan konfigurasi Batch Request di Great Expectations (Bab 5) dan filter `where` di dbt (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (data pipeline production) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lakehouse menggabungkan danau dan gudang (Delta, Iceberg)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengevaluasi ulang data 5 tahun lalu setiap jam meskipun partisi historis tersebut bersifat immutable.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>B. Validasi Data Streaming dengan Micro-Batch dan Sampling</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (data pipeline production) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (data pipeline production). Ruang subbab sebelumnya ("Mekanisme aplikasi (data pipeline production) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (data pipeline production) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (data pipeline production) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (data pipeline production)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validasi Data Streaming dengan Micro-Batch dan Sampling — Menerapkan pengecekan kualitas pada aliran data Kafka/Flink tanpa menambah latensi tinggi di jalur utama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 4B: Menerapkan pengecekan kualitas pada aliran data Kafka/Flink tanpa menambah latensi tinggi di jalur utama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (data pipeline production) dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Validasi per jendela waktu (10–60 detik), validasi skema di tepi produser, sampling setiap pesan ke-N, dan validasi adaptif saat anomali naik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Throughput overhead = (t_validate / window_size); dead-letter topic untuk pesan gagal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika aliran memproses 20.000 pesan/detik dan validasi penuh memakan 0,5 ms/pesan, gunakan validasi skema ringan 100% + validasi bisnis mendalam pada sampel 5% (1.000 pesan/detik).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Validator streaming mengarahkan payload JSON dengan field wajib hilang ke topic DLQ sehingga konsumen analitik tidak pernah crash. Latihan: rancang alur penanganan pesan cacat tanpa memblokir consumer group.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (data pipeline production)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas validasi kualitas aliran data; arsitektur internal broker Kafka dan Flink dibahas di Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi strategi batch subbab 4A menuju deteksi anomali real-time di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (data pipeline production) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menempatkan kueri lookup eksternal sinkron di setiap pesan stream hingga menyebabkan backpressure dan lag melonjak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>C. Pola Circuit Breaker: Stop, Warn, atau Quarantine</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (data pipeline production) dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (data pipeline production)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (data pipeline production) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (data pipeline production)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pola Circuit Breaker: Stop, Warn, atau Quarantine — Menentukan tindakan otomatis yang tepat ketika suatu aturan kualitas data gagal pada pipeline produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4C: Menentukan tindakan otomatis yang tepat ketika suatu aturan kualitas data gagal pada pipeline produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (data pipeline production) dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Fail-fast (hentikan pipeline), soft-fail/warn (lanjutkan dengan notifikasi), dan quarantine/write-audit-publish (isolasi baris rusak sambil meloloskan baris bersih).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Severity levels: ERROR (halt/block), WARN (alert &amp; pass), QUARANTINE (split output).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Terapkan kebijakan berlapis: jika pelanggaran primary key &gt; 0 → ERROR (halt); jika nilai null kolom opsional naik dari 2% ke 5% → WARN; jika format telepon salah &lt; 1% → QUARANTINE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penerapan pola Write-Audit-Publish (WAP) memastikan dashboard direksi selalu menyajikan snapshot kemarin yang valid sampai data hari ini lulus audit. Latihan: tetapkan kebijakan aksi untuk 6 skenario kegagalan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (data pipeline production)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penanganan kegagalan kualitas data; tidak membahas mekanisme retry jaringan orkestrator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (data pipeline production) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai saat mengonfigurasi severity dbt (Bab 7) dan Actions Great Expectations (Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (data pipeline production), kekeliruan khas pembaca adalah tertukar antara aplikasi (data pipeline production) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghentikan seluruh pipeline bisnis karena satu kolom teks opsional bernilai tidak standar di 0,01% baris.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>D. Mengelola False Positive dan False Negative pada Aturan Uji</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengelola False Positive dan False Negative pada Aturan Uji — Menyeimbangkan sensitivitas aturan agar tidak membombardir tim dengan alarm palsu maupun melewatkan kerusakan nyata.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian mekanisme di balik aplikasi (data pipeline production). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (data pipeline production) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 4D: Menyeimbangkan sensitivitas aturan agar tidak membombardir tim dengan alarm palsu maupun melewatkan kerusakan nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production) dalam mekanisme di balik aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Presisi dan recall sistem deteksi kualitas, kalibrasi ambang batas berbasis musiman (weekend vs weekday), serta mekanisme pengecualian terjadwal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Precision = TP / (TP + FP); Recall = TP / (TP + FN); F1 = 2*(P*R)/(P+R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika selama sebulan muncul 40 peringatan kualitas dan hanya 10 yang merupakan insiden nyata, presisi = 10/40 = 25% (sinyal kelelahan alert tinggi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Aturan ambang statis &#x27;row_count &gt; 100.000&#x27; memicu alarm palsu setiap hari Minggu karena trafik B2B turun alami 70%. Latihan: ubah 3 aturan statis menjadi aturan sadar hari kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kalibrasi aturan validasi data; evaluasi model ML umum dibahas pada buku machine learning.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi (data pipeline production) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi di industri". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (data pipeline production) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan penting ke algoritma deteksi anomali adaptif di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menonaktifkan aturan yang sering berbunyi alih-alih memperbaiki ambang batas atau akar masalah datanya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Dokumentasi Hasil Uji sebagai Bukti Kepatuhan dan Audit</h3></summary>
+
+  <p><strong>Brief:</strong> Dokumentasi Hasil Uji sebagai Bukti Kepatuhan dan Audit — Menyimpan riwayat hasil validasi, jumlah baris gagal, dan versi aturan agar dapat diaudit di kemudian hari.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 4E: Menyimpan riwayat hasil validasi, jumlah baris gagal, dan versi aturan agar dapat diaudit di kemudian hari.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penyimpanan tabel hasil uji (store failures), retensi log audit, pelabelan versi aturan dalam Git, serta dasbor tren kesehatan data.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel riwayat: run_id, table_name, check_name, status, failing_count, executed_at, git_sha.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung MTTR (Mean Time To Resolution) dan tingkat keberhasilan harian: Pass Rate = jumlah_cek_lulus / total_cek * 100% per domain data.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat audit kepatuhan tahunan, tim data mengekspor log Data Docs selama 12 bulan untuk membuktikan keutuhan rekonsiliasi saldo. Latihan: rancang skema tabel metadata penyimpanan hasil uji.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas dokumentasi teknis hasil validasi data; prosedur hukum audit eksternal berada di luar cakupan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan dengan Data Docs Great Expectations (Bab 6) dan pelaporan SLA/SLO (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyimpan output konsol sementara sehingga tim tidak bisa menganalisis tren degradasi kualitas antar bulan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami aplikasi di industri</h2></summary>
+<summary><h2>Bab 5: Great Expectations (GX) — Arsitektur dan Expectations</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme aplikasi di industri langkah demi langkah; Penerapan aplikasi di industri pada kasus nyata; Pertanyaan terbuka terkait aplikasi di industri; Perbandingan dengan pendekatan lain dalam aplikasi di industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi di industri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguasai konsep inti Great Expectations untuk membangun pengujian kualitas data yang deklaratif, modular, dan dapat dijalankan ulang di Python.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi di industri langkah demi langkah</h3></summary>
+  <summary><h3>A. Arsitektur Inti GX: Data Context, Data Source, dan Batch</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur Inti GX: Data Context, Data Source, dan Batch — Menyiapkan fondasi proyek Great Expectations dengan pemisahan bersih antara konfigurasi lingkungan, koneksi sumber, dan irisan data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 5A: Menyiapkan fondasi proyek Great Expectations dengan pemisahan bersih antara konfigurasi lingkungan, koneksi sumber, dan irisan data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri langkah demi langkah dalam perbandingan pendekatan dalam memahami aplikasi di industri</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Data Context (file-backed vs ephemeral), Data Source (Pandas, Spark, SQL fluent API), Data Asset, dan Batch Definition.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hirarki GX: Context -&gt; Data Source -&gt; Data Asset -&gt; Batch Definition -&gt; Batch.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri diringkas oleh pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Inisialisasi cepat di Python: `context = gx.get_context()`, daftarkan `data_source = context.data_sources.add_postgres(...)`, lalu definisikan asset tabel dan batch harian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada aplikasi di industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menghubungkan GX ke dua sumber sekaligus (staging PostgreSQL dan lakehouse Parquet) dalam satu konfigurasi terpusat. Latihan: petakan objek GX untuk pipeline CSV-ke-Warehouse.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Ruang subbab berikutnya ("Penerapan aplikasi di industri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada alur kerja GX modern dan perbedaan konseptual dari seri 0.18 ke 1.0+.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri sebagai bahan mentahnya.</p>
+  <p>Prasyarat langsung sebelum menulis Expectation Suite (5B) dan Checkpoints (Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dbt mentransformasi dengan SQL di dalam gudang data, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menaruh kredensial koneksi database langsung sebagai string mentah di dalam skrip repositori Git.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan aplikasi di industri pada kasus nyata</h3></summary>
+  <summary><h3>B. Menyusun Expectation Suite dengan Built-in Expectations</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyusun Expectation Suite dengan Built-in Expectations — Menerjemahkan persyaratan bisnis ke dalam daftar asersi terverifikasi menggunakan pustaka lebih dari 300 ekspektasi bawaan GX.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi di industri.</p>
+  <p>Hasil belajar 5B: Menerjemahkan persyaratan bisnis ke dalam daftar asersi terverifikasi menggunakan pustaka lebih dari 300 ekspektasi bawaan GX.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri pada kasus nyata dalam perbandingan pendekatan dalam memahami aplikasi di industri</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Ekspektasi tingkat tabel (jumlah baris, urutan kolom), tingkat kolom (not_null, unique, values_in_set, between), dan parameter `mostly` untuk toleransi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Assertion parameter: `mostly=0.99` mengizinkan maksimal 1% baris gagal sebelum status ekspektasi menjadi False.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Contoh aturan: `expect_column_values_to_be_between(column=&#x27;harga&#x27;, min_value=0, max_value=100_000_000, mostly=0.999)` untuk menoleransi pengecualian langka namun tetap mencatat barisnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi di industri yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Membangun suite validasi untuk tabel `transaksi_harian` yang memadukan uji kunci unik, enumerasi status bayar, dan rentang tanggal. Latihan: terjemahkan 6 syarat bisnis ke nama ekspektasi GX.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penggunaan ekspektasi bawaan; pembuatan ekspektasi kustom dibahas pada subbab 5D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dijalankan oleh Validation Definitions dan Checkpoints pada Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghapus parameter `mostly` tanpa menyadari 0,05% data historis memiliki pengecualian sah, atau sebaliknya menyetel `mostly` terlalu rendah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi di industri</h3></summary>
+  <summary><h3>C. Validasi Tingkat Tabel, Agregasi, dan Multi-Kolom</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validasi Tingkat Tabel, Agregasi, dan Multi-Kolom — Menulis ekspektasi yang membandingkan properti agregat tabel dan hubungan antar dua kolom.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5C: Menulis ekspektasi yang membandingkan properti agregat tabel dan hubungan antar dua kolom.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi di industri dalam perbandingan pendekatan dalam memahami aplikasi di industri</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Ekspektasi `row_count_to_be_between`, `column_mean_to_be_between`, `column_pair_values_A_to_be_greater_than_B`, serta keunikan komposit.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Komposit unik: `expect_compound_columns_to_be_unique(column_list=[&#x27;order_id&#x27;, &#x27;line_number&#x27;])`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek urutan waktu: `expect_column_pair_values_a_to_be_greater_than_b(column_A=&#x27;updated_at&#x27;, column_B=&#x27;created_at&#x27;, or_equal=True)`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi di industri yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Deteksi bug kalkulasi diskon di mana `harga_akhir` melebihi `harga_awal` pada batch promosi akhir pekan. Latihan: pilih 4 ekspektasi multi-kolom untuk dataset pengiriman paket.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri. Ruang subbab sebelumnya ("Penerapan aplikasi di industri pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas validasi bawaan lintas kolom di GX; rekonsiliasi lintas dua database berbeda dibahas pada Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem dbt mentransformasi dengan SQL di dalam gudang data dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkaya suite validasi dasar subbab 5B dengan pengaman logika bisnis.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji keunikan hanya pada satu kolom ketika tabel transaksi secara alami menggunakan kunci komposit.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam aplikasi di industri</h3></summary>
+  <summary><h3>D. Membangun Custom Expectations untuk Logika Domain Khusus</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membangun Custom Expectations untuk Logika Domain Khusus — Memperluas GX dengan kelas ekspektasi kustom ketika aturan bisnis atau format lokal tidak tersedia di pustaka bawaan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5D: Memperluas GX dengan kelas ekspektasi kustom ketika aturan bisnis atau format lokal tidak tersedia di pustaka bawaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di industri dalam perbandingan pendekatan dalam memahami aplikasi di industri</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Subclassing metrik kolom (`ColumnMapExpectation`), fungsi validasi vektorisasi, dukungan multi-backend (Pandas/SQLAlchemy/Spark), dan pengujian ekspektasi itu sendiri.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Unsur istilah yang menyusunnya (aplikasi di industri) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Validasi lokal: algoritma checksum (misal Luhn untuk nomor kartu atau format panjang NIK 16 digit).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dbt mentransformasi dengan SQL di dalam gudang data. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung digit uji Luhn pada string angka sebelum membandingkan dengan digit terakhir; tandai seluruh nilai yang tidak lolos checksum sebagai unexpected_values.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi di industri yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Membuat `ExpectColumnValuesToMatchValidChecksum` untuk menyaring nomor rekening atau referensi virtual account sebelum rekonsiliasi bank. Latihan: rancang spesifikasi input/output satu custom expectation.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep desain ekstensi Python di GX; sintaks internal dapat menyesuaikan rilis minor GX yang digunakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berguna bagi organisasi dengan standar domain khusus yang tidak terakomodasi ekspektasi bawaan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis custom expectation dengan loop baris-demi-baris Python pada dataset SQL besar alih-alih mendorong ekspresi ke mesin SQL.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi di industri</h3></summary>
+  <summary><h3>E. Data Assistants dan Automasi Pembuatan Suite Awal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Data Assistants dan Automasi Pembuatan Suite Awal — Mempercepat onboarding tabel baru dengan profiling otomatis yang menghasilkan draf ekspektasi awal untuk ditinjau manusia.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi di industri.</p>
+  <p>Hasil belajar 5E: Mempercepat onboarding tabel baru dengan profiling otomatis yang menghasilkan draf ekspektasi awal untuk ditinjau manusia.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri dalam perbandingan pendekatan dalam memahami aplikasi di industri</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Prinsip auto-profiling, batasan aturan otomatis hasil observasi data historis, serta alur review manusia sebelum masuk ke produksi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bootstrap workflow: Profile batch historis -&gt; Generate draft suite -&gt; Kurasi insinyur -&gt; Commit ke Git.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ambil 30 hari data bersih sebagai baseline profiling; hapus ekspektasi yang terlalu overfitting (seperti `min_value` tepat sama dengan transaksi terendah minggu ini).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem dbt mentransformasi dengan SQL di dalam gudang data sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tim data berhasil mengonboard 40 tabel staging dalam 2 hari menggunakan draf otomatis lalu mengetatkan hanya 8 kolom bisnis paling kritis. Latihan: audit 5 aturan hasil auto-profiling dan tentukan mana yang perlu dilonggarkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di industri. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas percepatan pembuatan draf aturan awal; tidak menggantikan pemahaman domain bisnis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi di industri untuk dipakai pada bab berikutnya, "Mekanisme di balik data quality (completeness, accuracy, consistency, timeliness". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 3 (Profiling) ke operasional Checkpoints pada Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempromosikan seluruh aturan hasil generator otomatis ke produksi tanpa peninjauan sehingga memicu banjir alarm palsu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</h2></summary>
+<summary><h2>Bab 6: Great Expectations — Checkpoints, Actions, dan Data Docs</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar data quality (completeness, accuracy, consistency, timeliness; Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness; Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness; Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik data quality (completeness, accuracy, consistency, timeliness sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengotomatiskan eksekusi validasi, distribusi notifikasi insiden, serta penerbitan dokumentasi kualitas data HTML yang hidup.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>A. Konfigurasi Checkpoint dan Validation Definitions</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konfigurasi Checkpoint dan Validation Definitions — Membungkus pasangan batch data dan Expectation Suite ke dalam Checkpoint yang dapat dipakai ulang pada jadwal produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 6A: Membungkus pasangan batch data dan Expectation Suite ke dalam Checkpoint yang dapat dipakai ulang pada jadwal produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok hubungan dasar data quality (completeness pada subbab ini</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Struktur Checkpoint, parameter runtime (tanggal partisi/env), Validation Result format, serta opsi `result_format` (`BOOLEAN_ONLY`, `BASIC`, `SUMMARY`, `COMPLETE`).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mode ringkas `SUMMARY` membatasi daftar contoh baris gagal (`partial_unexpected_list`) agar tidak membebani memori.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Eksekusi Checkpoint mengembalikan objek dengan flag boolean `checkpoint_result.success` untuk mengontrol langkah pipeline berikutnya (lanjut atau stop).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Satu Checkpoint tunggal dijalankan ulang tiap pagi dengan parameter `batch_date` dinamis dari Airflow DAG. Latihan: pilih `result_format` yang tepat untuk lingkungan dev vs produksi berisi data PII.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konfigurasi operasional GX; orkestrasi jadwal DAG Airflow diperinci di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data quality (completeness, accuracy, consistency, timeliness meletakkan bekal bagi seluruh rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan Expectation Suite dari Bab 5 menuju otomatisasi aksi subbab 6B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data quality (completeness, accuracy, consistency, timeliness ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan `result_format=&#x27;COMPLETE&#x27;` pada kolom PII produksi sehingga seluruh nilai sensitif tersimpan di berkas log validasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>B. Validation Actions: Notifikasi, Webhook, dan Update Docs</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data quality (completeness pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validation Actions: Notifikasi, Webhook, dan Update Docs — Mengonfigurasi rantai tindakan pasca-validasi untuk mengirim peringatan tepat sasaran ke tim pemilik data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data quality (completeness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6B: Mengonfigurasi rantai tindakan pasca-validasi untuk mengirim peringatan tepat sasaran ke tim pemilik data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai data quality (completeness dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>StoreValidationResultAction, UpdateDataDocsAction, Slack/Email notification action, custom Python Action untuk PagerDuty/Jira.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data quality (completeness; accuracy; consistency — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik data quality (completeness, accuracy, consistency, timeliness, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aksi kondisional: `notify_on: failure` mencegah kebisingan saat seluruh validasi sukses.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun payload alert ringkas berisi: nama tabel, batch ID, jumlah aturan gagal, rasio baris gagal, pemilik data, dan tautan langsung ke halaman Data Docs.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketika Checkpoint gagal pada tabel `pembayaran`, Action mengirim pesan Slack berisi 3 metrik kunci dan membuka tiket insiden otomatis. Latihan: rancang template pesan notifikasi yang mudah ditindaklanjuti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas aksi bawaan dan kustom GX; tata kelola eskalasi on-call dibahas di Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
+  <p>Menghubungkan hasil validasi ke alur respons insiden operasional.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada data quality (completeness, accuracy, consistency, timeliness rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengirim pesan gagal generik (&#x27;Validation failed&#x27;) tanpa tautan log atau nama kolom yang bermasalah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>C. Membangun dan Men-host Data Docs sebagai Katalog Kualitas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membangun dan Men-host Data Docs sebagai Katalog Kualitas — Menerbitkan situs dokumentasi statis berisi daftar ekspektasi, riwayat validasi, dan tren lulus/gagal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 6C: Menerbitkan situs dokumentasi statis berisi daftar ekspektasi, riwayat validasi, dan tren lulus/gagal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data quality (completeness dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Struktur HTML Data Docs, penyimpanan di S3/GCS/Azure Blob, kontrol akses tim, dan pembatasan jumlah riwayat yang dirender agar situs tetap cepat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kebijakan retensi tampilan: simpan 90 hari terakhir di halaman Data Docs aktif, arsipkan metadata lebih lama di penyimpanan dingin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung ukuran render: jika 50 Checkpoint berjalan per hari, batasi tampilan UI ke 20 run terbaru per suite untuk menjaga waktu pembaruan HTML di bawah 10 detik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim bisnis meninjau tautan Data Docs setiap Senin untuk memeriksa apakah tabel pemasaran sudah memenuhi kriteria kelengkapan sebelum kampanye. Latihan: tentukan audiens dan izin akses Data Docs.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penerbitan Data Docs GX; tidak membahas pembangunan portal katalog enterprise penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
+  <p>Melengkapi strategi dokumentasi audit dari Bab 4E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan seluruh berkas riwayat validasi selama bertahun-tahun terus dirender ulang setiap kali Checkpoint selesai.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>D. Menyimpan Hasil Validasi pada Backend Cloud (Store)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyimpan Hasil Validasi pada Backend Cloud (Store) — Memisahkan penyimpanan definisi ekspektasi, hasil validasi, dan artefak situs agar aman dan kolaboratif antar insinyur.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 6D: Memisahkan penyimpanan definisi ekspektasi, hasil validasi, dan artefak situs agar aman dan kolaboratif antar insinyur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data quality (completeness dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Expectation Store, Validation Results Store, Checkpoint Store, backend S3/GCS/PostgreSQL, serta manajemen rahasia lewat environment variables.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data quality (completeness; accuracy; consistency — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik data quality (completeness, accuracy, consistency, timeliness, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konfigurasi backend eksternal: pisahkan environment `dev`, `staging`, dan `prod` melalui prefix path berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Struktur prefix S3: `s3://dq-artifacts/prod/expectations/`, `s3://dq-artifacts/prod/validations/`, `s3://dq-artifacts/prod/data_docs/`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Migrasi dari penyimpanan lokal laptop ke backend S3 bersama memungkinkan seluruh runner CI/CD dan orkestrator menulis ke satu sumber kebenaran. Latihan: gambar arsitektur penyimpanan backend GX untuk 3 lingkungan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas konfigurasi store GX; kebijakan IAM cloud dasar diasumsikan sudah dikuasai pembaca.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung eksekusi terdistribusi di CI/CD dan orkestrator (Bab 9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan hasil validasi produksi di folder lokal runner sementara sehingga hilang saat container dimatikan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>E. Migrasi dan Pemeliharaan Versi Great Expectations</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam data quality (completeness dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — data quality (completeness; accuracy; consistency — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik data quality (completeness, accuracy, consistency, timeliness, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Migrasi dan Pemeliharaan Versi Great Expectations — Mengelola perubahan API antarrilis mayor Great Expectations secara aman tanpa menghentikan validasi produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data quality (completeness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6E: Mengelola perubahan API antarrilis mayor Great Expectations secara aman tanpa menghentikan validasi produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data quality (completeness dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Perubahan konseptual dari v0.x (BatchRequest) ke v1.x (Validation Definitions &amp; Fluent API), penguncian versi dependency, dan uji regresi suite.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Strategi migrasi bertahap: pin versi di `requirements.txt`/`pyproject.toml`, jalankan mode shadow paralel, bandingkan hasil v0 vs v1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi paritas: jalankan kedua suite pada 7 batch historis; pastikan 100% status pass/fail per ekspektasi identik sebelum memutus jalur lama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim rekayasa data memigrasikan 25 suite kritis secara bertahap per domain tanpa satu hari pun kekosongan monitoring. Latihan: susun daftar periksa uji pra-upgrade untuk pustaka validasi data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas manajemen versi dan migrasi GX; tidak membahas migrasi framework selain kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik data quality (completeness, accuracy, consistency, timeliness untuk dipakai pada bab berikutnya, "Keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
+  <p>Menutup pembahasan GX sebelum beralih ke pengujian berbasis SQL dengan dbt di Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan upgrade mayor langsung di pipeline produksi tanpa membandingkan paritas hasil ekspektasi pada data historis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 7: Pengujian Kualitas Data dengan dbt (data build tool)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests; Penerapan testing: Great Expectations, dbt tests pada kasus nyata; Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian testing: Great Expectations dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, testing: Great Expectations, dbt tests meletakkan bekal bagi seluruh rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memperlakukan kualitas data sebagai kode SQL yang terintegrasi langsung dengan transformasi, versi Git, dan dokumentasi model.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>A. Empat Generic Tests Bawaan dbt: unique, not_null, accepted_values, relationships</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Empat Generic Tests Bawaan dbt: unique, not_null, accepted_values, relationships — Menerapkan empat uji deklaratif utama langsung pada berkas YAML skema model dbt.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai testing: Great Expectations — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 7A: Menerapkan empat uji deklaratif utama langsung pada berkas YAML skema model dbt.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar testing: Great Expectations pada subbab ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Cara kerja tes dbt (kueri SELECT yang mengembalikan baris gagal; 0 baris = lulus), konfigurasi YAML per kolom, dan pengujian integritas referensial.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kondisi lulus dbt test: count(failing_rows) == 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Contoh YAML: kolom `order_id` diberi `unique` dan `not_null`; kolom `status` diberi `accepted_values: [&#x27;pending&#x27;, &#x27;paid&#x27;, &#x27;shipped&#x27;, &#x27;cancelled&#x27;]`; `customer_id` diberi `relationships` ke `dim_customers`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menambahkan 4 generic tests pada model `fct_orders` langsung menangkap 18 baris dengan `customer_id` yatim pasca perubahan ETL. Latihan: tulis definisi YAML pengujian untuk 3 tabel star schema.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan testing: Great Expectations, dbt tests pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada fitur pengujian dbt; pemodelan SQL dimensional penuh dibahas di Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan testing: Great Expectations, dbt tests pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem dbt mentransformasi dengan SQL di dalam gudang data; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Dasar bagi penulisan singular tests (7B) dan unit tests dbt v1.8+ (7D).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem registri skema Avro menegakkan evolusi skema peristiwa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira tes `unique` di dbt juga otomatis memblokir nilai NULL (padahal NULL harus diuji terpisah dengan `not_null`).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan testing: Great Expectations, dbt tests pada kasus nyata</h3></summary>
+  <summary><h3>B. Singular Tests dan Custom Generic Tests untuk Aturan Bisnis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Singular Tests dan Custom Generic Tests untuk Aturan Bisnis — Mengekspresikan logika bisnis kompleks dalam berkas SQL khusus maupun makro Jinja yang dapat dipakai ulang lintas model.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 7B: Mengekspresikan logika bisnis kompleks dalam berkas SQL khusus maupun makro Jinja yang dapat dipakai ulang lintas model.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan testing: Great Expectations dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok dbt tests pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Singular test di folder `tests/`, makro `{% test nama_tes(model, column_name) %}`, serta komposisi paket komunitas seperti `dbt_utils` dan `dbt_expectations`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Struktur singular test: SELECT * FROM {{ ref(&#x27;fct_orders&#x27;) }} WHERE total_amount != subtotal + tax - discount.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Buat custom generic test `positive_value(model, column_name)`: mengembalikan baris dengan `{{ column_name }} &lt; 0`, lalu terapkan pada 12 kolom moneter di berbagai model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem dbt mentransformasi dengan SQL di dalam gudang data pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu singular test rekonsiliasi pajak menghentikan deployment saat tarif PPN baru tidak sengaja diterapkan dua kali pada invoice korporat. Latihan: ubah satu singular test menjadi custom generic test yang reusable.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests") dan subbab berikutnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada logika SQL uji dbt; tidak membahas sintaks Jinja kompleks untuk generasi DDL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Memperluas cakupan aturan bisnis melampaui 4 tes bawaan subbab 7A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Flink memproses aliran berdasar waktu kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyalin-tempel singular test identik ke 10 berkas berbeda alih-alih menjadikannya satu custom generic test berparameter.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>C. Konfigurasi Severity, Threshold, Where Clause, dan Store Failures</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konfigurasi Severity, Threshold, Where Clause, dan Store Failures — Mengatur sensitivitas kegagalan tes, membatasi beban scan pada partisi terbaru, serta menyimpan baris gagal untuk debugging cepat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan testing: Great Expectations dari dbt tests dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini.</p>
+  <p>Hasil belajar 7C: Mengatur sensitivitas kegagalan tes, membatasi beban scan pada partisi terbaru, serta menyimpan baris gagal untuk debugging cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai testing: Great Expectations dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Parameter `severity: warn | error`, `error_if`, `warn_if`, filter `where`, dan opsi `store_failures: true`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan ambang: `warn_if: &#x27;&gt;5&#x27;`, `error_if: &#x27;&gt;100&#x27;` memisahkan anomali minor dari insiden besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tambahkan `config: { where: &quot;order_date &gt;= current_date - interval &#x27;7 day&#x27;&quot; }` untuk menekan biaya scan tes harian hingga &gt; 90% pada tabel historis besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem dbt mentransformasi dengan SQL di dalam gudang data pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan `store_failures: true`, analis langsung membuka tabel `dbt_test__audit` untuk melihat 12 ID transaksi gagal tanpa menulis ulang kueri investigasi. Latihan: rancang konfigurasi bertingkat untuk 4 tes.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan testing: Great Expectations, dbt tests pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada ekosistem dbt Core dan dbt Cloud dengan adaptasi sintaks tanggal tiap warehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan testing: Great Expectations, dbt tests pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Selaras dengan pola Circuit Breaker (Bab 4C) dan penghematan biaya warehouse.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengaktifkan `store_failures: true` pada tabel berisi jutaan baris gagal tanpa kebijakan retensi/pembersihan tabel audit.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>D. Unit Testing Model SQL di dbt (v1.8+)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Unit Testing Model SQL di dbt (v1.8+) — Memvalidasi logika transformasi SQL terhadap kasus tepi (edge cases) menggunakan data mock tanpa menyentuh tabel produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 7D: Memvalidasi logika transformasi SQL terhadap kasus tepi (edge cases) menggunakan data mock tanpa menyentuh tabel produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait testing: Great Expectations dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Perbedaan data test vs unit test, blok `unit_tests:` pada YAML, input mock baris sintetis, pengujian NULL/nol/negatif/pembulatan, dan regression testing.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Unit test memverifikasi: f(mock_input) == expected_output (deterministik &amp; instan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji model perhitungan diskon dengan 3 kasus mock: (1) harga 0, (2) diskon 100%, (3) nilai promo NULL; pastikan hasil tidak pernah memicu pembagian dengan nol atau angka negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat merefaktor kueri SQL 300 baris dengan CTE baru, unit test memverifikasi paritas output dalam 4 detik di lingkungan CI. Latihan: susun spesifikasi 1 unit test untuk logika deduplikasi `ROW_NUMBER()`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pengujian unit logika transformasi SQL di dbt; tidak menggantikan data test terhadap data nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mewujudkan lapisan dasar piramida pengujian data pada Bab 2C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis unit test hanya untuk kasus bahagia (happy path) dan melewatkan NULL, string kosong, atau duplikat kunci.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>E. Source Freshness dan Slim CI (`state:modified+`)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Source Freshness dan Slim CI (`state:modified+`) — Memantau keterlambatan tabel sumber serta mempercepat pengujian di Pull Request dengan menjalankan hanya model yang berubah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 7E: Memantau keterlambatan tabel sumber serta mempercepat pengujian di Pull Request dengan menjalankan hanya model yang berubah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam testing: Great Expectations dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Konfigurasi `freshness:` (`warn_after`, `error_if`/`error_after`), perintah `dbt source freshness`, serta selektor graf `dbt test --select state:modified+`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lag sumber = `current_timestamp - max(loaded_at_field)`; Slim CI membandingkan `manifest.json` produksi vs cabang PR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tetapkan `warn_after: {count: 6, period: hour}` dan `error_after: {count: 12, period: hour}` pada tabel pesanan CRM; jalankan pemeriksaan tiap jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Slim CI memangkas durasi uji Pull Request dari 28 menit menjadi 3 menit dan menghemat biaya komputasi warehouse secara signifikan. Latihan: rancang perintah selektor dbt untuk pengujian pasca-perubahan satu model staging.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada fitur freshness dan seleksi eksekusi tes dbt; otomasi CI/CD penuh dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi di industri". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan testing: Great Expectations, dbt tests dengan bahasan lain di buku ini dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan pengujian dbt ke pemantauan kesegaran data pada Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan pengisian `loaded_at_field` yang benar (misal memakai tanggal transaksi bisnis alih-alih waktu muat ETL) sehingga tabel sepi dikira macet.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada aplikasi di industri</h2></summary>
+<summary><h2>Bab 8: Soda, SodaCL, dan Rekonsiliasi Lintas Sistem</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian aplikasi di industri dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di industri; Mekanisme aplikasi di industri langkah demi langkah; Salah tafsir yang lazim mengenai aplikasi di industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi di industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi di industri dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi di industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi di industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi di industri diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi di industri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi di industri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi di industri dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menggunakan bahasa deklaratif berbasis YAML (SodaCL) untuk validasi ringan SQL dan rekonsiliasi data saat migrasi atau sinkronisasi.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di industri</h3></summary>
+  <summary><h3>A. Pengenalan Soda dan Sintaks Deklaratif SodaCL</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengenalan Soda dan Sintaks Deklaratif SodaCL — Menulis aturan kualitas data yang mudah dibaca baik oleh insinyur data maupun analis bisnis menggunakan berkas YAML SodaCL.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 8A: Menulis aturan kualitas data yang mudah dibaca baik oleh insinyur data maupun analis bisnis menggunakan berkas YAML SodaCL.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Pokok hubungan dasar aplikasi di industri pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Konfigurasi koneksi `soda.yml`, berkas aturan `checks.yml`, pemeriksaan metrik bawaan (`row_count`, `missing_count`, `duplicate_count`, `invalid_count`), dan output JSON.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format aturan: `- missing_count(&quot;email&quot;) = 0`, `- duplicate_count(&quot;user_id&quot;) = 0`, `- min(&quot;amount&quot;) &gt;= 0`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Contoh aturan KYC: validasi `invalid_count(&quot;email&quot;) = 0` dengan `valid format: email` dan validasi rentang numerik `min(&quot;amount&quot;) &gt;= 0` untuk menolak nominal transaksi negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada aplikasi di industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Membandingkan kecepatan pembuatan aturan sederhana antara YAML SodaCL dan skrip Python untuk kebutuhan validasi ad-hoc tim risiko keuangan. Latihan: tulis 6 aturan SodaCL untuk tabel pengguna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi di industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di industri langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penggunaan Soda Core/SodaCL; perbandingan umum ekosistem disajikan pada Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri sebagai bahan mentahnya.</p>
+  <p>Alternatif ringan selain GX (Bab 5–6) dan dbt tests (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi di industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menumpuk seluruh aturan dari puluhan tabel dalam satu berkas YAML raksasa sehingga sulit dikelola dan ditinjau di Git.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi di industri langkah demi langkah</h3></summary>
+  <summary><h3>B. Validasi Nilai Tidak Valid, Format, dan Distribusi dengan SodaCL</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validasi Nilai Tidak Valid, Format, dan Distribusi dengan SodaCL — Memeriksa kepatuhan enum, ekspresi reguler, persentase kosong, serta ambang peringatan bertingkat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8B: Memeriksa kepatuhan enum, ekspresi reguler, persentase kosong, serta ambang peringatan bertingkat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri langkah demi langkah dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Sintaks `valid values`, `valid regex`, `missing_percent`, ambang `warn`/`fail`, dan filter baris per segmen bisnis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi di industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh persentase: `- missing_percent(&quot;phone&quot;) &lt;= 5%` atau batas ganda `when between 2% and 5% -&gt; warn, when &gt; 5% -&gt; fail`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek enumerasi status transaksi: pastikan `invalid_count(&quot;type&quot;) = 0` terhadap daftar `[&quot;CASH-IN&quot;, &quot;CASH-OUT&quot;, &quot;DEBIT&quot;, &quot;PAYMENT&quot;, &quot;TRANSFER&quot;]`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi di industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim kepatuhan mendeteksi 7 alamat email duplikat pada dataset pelanggan yang berpotensi menandakan penyalahgunaan akun ganda. Latihan: buat aturan warn/fail bertingkat untuk kolom nomor telepon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi di industri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas ekspresi kualitas standar SodaCL pada tabel SQL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri sebagai bahan mentahnya.</p>
+  <p>Melengkapi pola validasi aturan domain pada Bab 3 dan Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi di industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memeriksa format teks tanpa mengecualikan NULL secara sadar sehingga dua aturan saling tumpang tindih menghitung baris yang sama.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi di industri</h3></summary>
+  <summary><h3>C. Uji Rekonsiliasi Data Lintas Database dan Migrasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Rekonsiliasi Data Lintas Database dan Migrasi — Membuktikan kesetaraan isi, jumlah baris, dan agregat metrik antara sistem sumber lama dan target cloud baru.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 8C: Membuktikan kesetaraan isi, jumlah baris, dan agregat metrik antara sistem sumber lama dan target cloud baru.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Perbandingan `row_count_diff`, `metric_diff` (sum/avg/min/max), validasi schema diff, dan strategi pembanding berbasis checksum hash baris.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi di industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan rekonsiliasi: `row_count_diff(source: legacy) &lt; 1` dan `|sum(src.amount) - sum(tgt.amount)| &lt;= 0,01`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat migrasi MySQL ke Snowflake, lakukan pencocokan berlapis: (1) jumlah baris per partisi harian, (2) jumlah nilai agregat kolom numerik, (3) hash MD5/SHA-256 pada sampel kunci primer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi di industri diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rekonsiliasi migrasi ERP menemukan selisih 14 baris karena perbedaan zona waktu saat konversi tipe TIMESTAMP. Latihan: rancang checklist rekonsiliasi 4 tahap untuk proyek migrasi warehouse.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi di industri. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada verifikasi data hasil migrasi/sinkronisasi; alat replikasi CDC dibahas pada buku rekayasa pipeline lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi di industri dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat dimensi Accuracy dan Consistency dari Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya membandingkan total jumlah baris tanpa memeriksa jumlah nilai agregat atau isi kolom sehingga baris korup tidak terlihat.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi di industri</h3></summary>
+  <summary><h3>D. Deteksi Schema Drift dan Perubahan Struktur Tabel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Schema Drift dan Perubahan Struktur Tabel — Mendeteksi penambahan kolom tak terduga, penghapusan kolom kritis, atau perubahan tipe data sebelum merusak pipeline hilir.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 8D: Mendeteksi penambahan kolom tak terduga, penghapusan kolom kritis, atau perubahan tipe data sebelum merusak pipeline hilir.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Kontrak skema YAML, perbandingan snapshot `information_schema`, klasifikasi perubahan breaking vs non-breaking, dan alur persetujuan schema evolution.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi di industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Breaking change: kolom dihapus, diubah tipe secara tak kompatibel, atau nama diubah; Non-breaking: penambahan kolom nullable baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan skema: wajibkan keberadaan kolom `[order_id, user_id, amount, created_at]` dengan tipe eksak dan larang penghapusan kolom tanpa versi skema baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi di industri yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah tim backend mengganti nama kolom `price_usd` menjadi `unit_price` tanpa pemberitahuan; uji skema gagal seketika di staging sebelum merusak 15 dashboard BI. Latihan: klasifikasikan 6 perubahan skema sebagai breaking atau non-breaking.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi di industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pemantauan skema tabel analitik; manajemen schema registry Avro/Protobuf Kafka dibahas pada Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pilar penting Data Observability (Bab 2B) dan Data Contracts (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengizinkan `SELECT *` di model staging sehingga penambahan kolom dari sumber diam-diam merusak urutan kolom target.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi di industri</h3></summary>
+  <summary><h3>E. Integrasi Hasil Scan Soda ke CI/CD dan Pelacakan Insiden</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di industri dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi di industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi di industri diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi di industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi di industri dengan pakem dbt mentransformasi dengan SQL di dalam gudang data; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi di industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Integrasi Hasil Scan Soda ke CI/CD dan Pelacakan Insiden — Menjalankan scan Soda secara otomatis melalui CLI atau Python API dengan keluaran terstruktur untuk otomasi pipeline.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi di industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8E: Menjalankan scan Soda secara otomatis melalui CLI atau Python API dengan keluaran terstruktur untuk otomasi pipeline.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri dalam besaran dan hubungan kunci pada aplikasi di industri</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Exit code CLI (`0` lulus, `&gt;0` gagal/warn), ekspor hasil JSON, pemetaan gagal ke webhook Slack/Jira, dan pengujian cabang Pull Request.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Unsur istilah yang menyusunnya (aplikasi di industri) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi di industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Alur CLI: `soda scan -d prod_dw -c soda.yml checks/orders.yml`; periksa exit code untuk menghentikan tahap berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tambahkan langkah verifikasi di pipeline CI yang mengurai berkas JSON hasil scan, menghitung jumlah check gagal, dan memblokir merge apabila check kritis berstatus `fail`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi di industri yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Setiap perubahan aturan YAML di repositori diuji otomatis di lingkungan staging sebelum aktif memantau tabel produksi. Latihan: rancang langkah YAML CI minimal untuk menjalankan scan kualitas data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi di industri. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada integrasi CLI/API Soda; pola orkestrasi penuh dijelaskan di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi di industri untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada testing: Great Expectations, dbt tests". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup blok pengenalan tiga tool utama (GX, dbt, Soda) menuju integrasi produksi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan scan kualitas tanpa menyimpan artefak log JSON atau memanfaatkan exit code untuk gating proses.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</h2></summary>
+<summary><h2>Bab 9: Integrasi Pengujian dalam Orkestrator dan CI/CD</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests; Penerapan testing: Great Expectations, dbt tests pada kasus nyata; Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada testing: Great Expectations, dbt tests sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian testing: Great Expectations dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, testing: Great Expectations, dbt tests meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menanamkan seluruh rangkaian tes kualitas data ke dalam siklus hidup pengembangan kode (CI/CD) dan orkestrasi produksi harian.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>A. Pengujian Otomatis di Pipeline CI (GitHub Actions / GitLab CI)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengujian Otomatis di Pipeline CI (GitHub Actions / GitLab CI) — Memastikan setiap Pull Request yang mengubah SQL atau aturan kualitas diuji secara konsisten sebelum masuk ke cabang utama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Pada akhir subbab, pembaca sanggup membedakan testing: Great Expectations dari dbt tests dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests.</p>
+  <p>Hasil belajar 9A: Memastikan setiap Pull Request yang mengubah SQL atau aturan kualitas diuji secara konsisten sebelum masuk ke cabang utama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok hubungan dasar testing: Great Expectations pada subbab ini</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Trigger PR, isolasi schema pengujian sementara (ephemeral schema), eksekusi linter SQL + unit test + slim data test, dan pembersihan schema otomatis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada testing: Great Expectations, dbt tests, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penamaan schema sementara: `pr_{{ pr_number }}_{{ commit_short_sha }}` agar antar PR tidak saling menimpa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Urutan tahap CI: (1) validasi sintaks YAML &amp; SQL (&lt; 15 dtk), (2) unit test mock (&lt; 30 dtk), (3) `dbt build --select state:modified+` pada data sampel (&lt; 3 mnt), (4) drop schema PR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah tim mencegah bug join duplikat masuk produksi karena job CI otomatis gagal dengan selisih row count 2x lipat. Latihan: susun alur 5 langkah workflow CI untuk repositori transformasi data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan testing: Great Expectations, dbt tests pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada CI pipeline data; praktik CI/CD aplikasi umum berada di buku rekayasa perangkat lunak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian testing: Great Expectations, dbt tests dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan testing: Great Expectations, dbt tests pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Slim CI dbt (Bab 7E) dan Soda/GX CLI (Bab 6 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Spark memproses batch lewat DAG operasi terdistribusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan satu schema `staging` bersama untuk semua PR sehingga pengujian dua pengembang saling bertabrakan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan testing: Great Expectations, dbt tests pada kasus nyata</h3></summary>
+  <summary><h3>B. Menanamkan Quality Gate di Apache Airflow / Orkestrator DAG</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menanamkan Quality Gate di Apache Airflow / Orkestrator DAG — Menyusun dependensi tugas eksplisit agar pemuatan tabel mart tidak berjalan apabila validasi staging gagal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai testing: Great Expectations — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 9B: Menyusun dependensi tugas eksplisit agar pemuatan tabel mart tidak berjalan apabila validasi staging gagal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan testing: Great Expectations dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Operator Python/Bash/dbt, pola branch berdasarkan hasil tes, sensor freshness sebelum transformasi, dan konfigurasi retry yang aman.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — registri skema Avro menegakkan evolusi skema peristiwa. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Topologi DAG: `ingest_raw &gt;&gt; validate_staging &gt;&gt; transform_mart &gt;&gt; validate_mart &gt;&gt; publish_bi`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan callback `on_failure_callback` yang menyertakan `dag_id`, `task_id`, `execution_date`, dan tautan log sehingga tim on-call langsung menemukan titik gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem dbt mentransformasi dengan SQL di dalam gudang data sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sensor freshness menahan jalannya DAG laporan pagi hingga berkas ekspor mitra selesai masuk, mencegah laporan terbit setengah kosong. Latihan: gambar DAG dengan 1 gerbang kualitas keras dan 1 peringatan lunak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests") dan subbab berikutnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pola kualitas data di dalam orkestrator; arsitektur internal Airflow tidak dirinci ulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengoperasionalkan pola Circuit Breaker (Bab 4C) pada jadwal produksi nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada testing: Great Expectations, dbt tests, kekeliruan khas pembaca adalah tertukar antara testing: Great Expectations dan dbt tests, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasang `retries=5` pada tugas validasi data yang gagal karena cacat logika atau duplikasi sehingga hanya membuang waktu dan biaya kueri.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>C. Pola Write-Audit-Publish (WAP) untuk Rilis Data Aman</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pola Write-Audit-Publish (WAP) untuk Rilis Data Aman — Menulis hasil transformasi ke cabang atau tabel bayangan, mengauditnya secara penuh, lalu mempublikasikannya secara atomik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9C: Menulis hasil transformasi ke cabang atau tabel bayangan, mengauditnya secara penuh, lalu mempublikasikannya secara atomik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai testing: Great Expectations dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Cabang tabel Iceberg/Delta, swap nama tabel atomik, isolasi konsumen dari data setengah matang, dan rollback cepat bila audit gagal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — testing: Great Expectations; dbt tests — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada testing: Great Expectations, dbt tests, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Langkah WAP: (1) Write ke `orders_stage`, (2) Audit suite DQ pada `orders_stage`, (3) Publish atomik via swap/merge ke `orders_prod`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika audit tahap 2 gagal, `orders_prod` tetap utuh menyajikan versi terakhir yang terverifikasi; tidak ada baris korup yang pernah terbaca pengguna BI.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perusahaan fintech menghilangkan insiden laporan transaksi setengah terisi setelah mengadopsi WAP pada tabel penyelesaian harian. Latihan: bandingkan risiko publish langsung vs WAP pada tabel dimensi besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Penerapan testing: Great Expectations, dbt tests pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pola kualitas WAP; mekanisme internal snapshot Delta/Iceberg dibahas di Buku 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan testing: Great Expectations, dbt tests pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sangat relevan untuk tabel Tier-0 dan Tier-1 hasil prioritisasi Bab 2E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada testing: Great Expectations, dbt tests, kekeliruan khas pembaca adalah tertukar antara testing: Great Expectations dan dbt tests, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan operasi `TRUNCATE` lalu `INSERT` langsung pada tabel produksi sebelum aturan validasi selesai diperiksa.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>D. Manajemen Lingkungan: Dev, Staging, dan Production</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Manajemen Lingkungan: Dev, Staging, dan Production — Menjaga paritas konfigurasi aturan kualitas di seluruh lingkungan tanpa membahayakan data produksi atau biaya cloud.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Pada akhir subbab, pembaca sanggup membedakan testing: Great Expectations dari dbt tests dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests.</p>
+  <p>Hasil belajar 9D: Menjaga paritas konfigurasi aturan kualitas di seluruh lingkungan tanpa membahayakan data produksi atau biaya cloud.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait testing: Great Expectations dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Isolasi kredensial, masking data PII di staging, skala sampel proporsional, serta promosi kode aturan kualitas melalui Pull Request.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah testing: Great Expectations, dbt tests, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aturan lingkungan: aturan DQ di `dev` == `staging` == `prod`, hanya dataset dan target notifikasi yang berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks testing: Great Expectations, dbt tests.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada testing: Great Expectations, dbt tests, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan konfigurasi berbasis variabel lingkungan (`DQ_ENV=staging`) agar peringatan pengujian PR masuk ke kanal `#dq-dev-alerts` dan bukan membangunkan tim on-call produksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada testing: Great Expectations, dbt tests yang memuat testing: Great Expectations: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada testing: Great Expectations, dbt tests baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada testing: Great Expectations diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada testing: Great Expectations, dbt tests, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penonaktifan aturan ketat di staging pernah membuat perubahan yang lolos review langsung gagal saat hari pertama di produksi. Latihan: buat matriks perbedaan konfigurasi antar 3 lingkungan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas tata kelola lingkungan pengujian data; infrastruktur Terraform/Kubernetes berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi manajemen backend store GX pada Bab 6D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin data produksi berisi informasi pribadi mentah ke lingkungan pengujian pengembang tanpa proses anonimisasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>E. Optimasi Biaya dan Waktu Eksekusi Suite Uji Harian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Optimasi Biaya dan Waktu Eksekusi Suite Uji Harian — Menjaga eksekusi ratusan aturan kualitas tetap cepat dan terjangkau seiring pertumbuhan volume data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai testing: Great Expectations — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 9E: Menjaga eksekusi ratusan aturan kualitas tetap cepat dan terjangkau seiring pertumbuhan volume data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam testing: Great Expectations dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Penggabungan kueri metrik (single-scan profiling), pengelompokan partisi, caching metadata, dan penjadwalan bertingkat berdasarkan kekritisan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Spark memproses batch lewat DAG operasi terdistribusi. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penghematan scan: menggabungkan 10 aturan kolom dalam 1 kueri agregasi `SELECT COUNT(*), SUM(...), MIN(...), MAX(...)` memangkas I/O hingga 10x dibanding 10 kueri terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ukur waktu eksekusi per tes; pindah tes berat dengan durasi &gt; 5 menit ke jadwal off-peak atau ubah menjadi validasi inkremental harian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Konsolidasi aturan kualitas satu tabel besar menurunkan durasi DAG dari 42 menit menjadi 9 menit sekaligus memangkas kredit gudang data. Latihan: identifikasi 3 potensi pemborosan komputasi dari daftar tes contoh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada efisiensi pengujian di gudang data/lakehouse; tuning indeks OLTP dibahas di buku basis data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada testing: Great Expectations, dbt tests untuk dipakai pada bab berikutnya, "Data quality (completeness, accuracy, consistency, timeliness". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem dbt mentransformasi dengan SQL di dalam gudang data; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan fondasi operasional sebelum memasuki pemantauan produksi Bab 10–12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan ratusan tes independen tanpa memanfaatkan pengelompokan partisi maupun deduplikasi kueri.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Data quality (completeness, accuracy, consistency, timeliness</h2></summary>
+<summary><h2>Bab 10: Pemantauan Data Freshness, Volume, dan Kelangsungan Pipeline</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini; Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah; Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness; Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data quality (completeness, accuracy, consistency, timeliness sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data quality (completeness dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab berikutnya ("Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data quality (completeness, accuracy, consistency, timeliness meletakkan bekal bagi seluruh rangkaian data quality (completeness, accuracy, consistency, timeliness. Ke depan, hasilnya diteruskan ke "Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Merancang mekanisme deteksi dini keterlambatan data, penurunan volume mendadak, dan pipeline macet sebelum pengguna menyadarinya.</p>
 
   <details>
-  <summary><h3>B. Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah</h3></summary>
+  <summary><h3>A. Pengukuran Data Freshness: Event Time vs Ingestion Time</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengukuran Data Freshness: Event Time vs Ingestion Time — Memilih stempel waktu yang tepat agar pemantauan keterlambatan mencerminkan kebaruan data yang sebenarnya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 10A: Memilih stempel waktu yang tepat agar pemantauan keterlambatan mencerminkan kebaruan data yang sebenarnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme data quality (completeness dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Perbedaan event_time, processing_time, dan loaded_at_time; lag end-to-end; dampak zona waktu dan jam perangkat klien (clock skew).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Freshness_lag = t_check - max(loaded_at_time); Business_lag = t_check - max(event_time).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika pipeline memuat data tepat waktu tiap 15 menit (Freshness_lag = 10 menit), namun API mitra mengirim ulang transaksi 2 hari lalu, Business_lag membedakan apakah sumber berhenti mengirim data baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tim analitik sempat mengira pipeline Kafka mati karena `event_time` tertinggal akibat perangkat IoT luring saat akhir pekan. Latihan: pilih kolom timestamp utama untuk 4 tabel berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada metrik freshness di pipeline analitik; protokol sinkronisasi waktu NTP tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas konsep freshness dasar dari Bab 1E dan dbt source freshness Bab 7E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data quality (completeness, accuracy, consistency, timeliness ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan `max(event_time)` pada tabel bisnis bertrafik rendah saat malam hari sehingga selalu memicu alarm palsu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>B. Pemantauan Volume Data dan Laju Pertumbuhan Tabel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data quality (completeness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung data quality (completeness pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah") dan subbab berikutnya ("Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme data quality (completeness, accuracy, consistency, timeliness langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pemantauan Volume Data dan Laju Pertumbuhan Tabel — Mendeteksi drop volume, lonjakan duplikasi, maupun tabel yang berhenti bertumbuh melalui metadata murah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10B: Mendeteksi drop volume, lonjakan duplikasi, maupun tabel yang berhenti bertumbuh melalui metadata murah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan data quality (completeness dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Delta baris harian/per jam, pertumbuhan ukuran byte, rasio perubahan terhadap rata-rata 7/28 hari, dan pemindaian metadata `INFORMATION_SCHEMA`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Delta_volume = (rows_t - rows_{t-1}) / rows_{t-1} * 100%; batas statis awal vs pita dinamis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Misal rata-rata pemuatan harian 1.000.000 baris ± 12%. Penurunan menjadi 450.000 baris (-55%) segera memicu alert P1 karena mengindikasikan job ekstraksi terpotong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah perubahan pagination API menyebabkan pipeline hanya mengambil 100 baris pertama alih-alih seluruh halaman; monitor volume menangkap drop 98% dalam 15 menit. Latihan: tulis kueri SQL selisih baris harian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Batas keabsahan dan kegagalan model data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pemantauan volume tabel batch dan lakehouse.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Salah satu pilar utama Data Observability dari Bab 2B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data quality (completeness, accuracy, consistency, timeliness ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya mengecek apakah `row_count &gt; 0` sehingga kehilangan 80% baris data tetap dianggap sukses.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>C. Pemantauan Pipeline Macet (Silent Failures) dan Deadman Switch</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pemantauan Pipeline Macet (Silent Failures) dan Deadman Switch — Menangkap kegagalan senyap di mana job tidak pernah berjalan, tidak mengirim error, tetapi juga tidak menghasilkan data baru.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10C: Menangkap kegagalan senyap di mana job tidak pernah berjalan, tidak mengirim error, tetapi juga tidak menghasilkan data baru.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok kegagalan model data quality (completeness pada subbab ini</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pola heartbeat/deadman switch, jadwal ekspektasi kedatangan (expected arrival window), dan perbedaan status task sukses vs isi tabel kosong.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Heartbeat check: jika tidak ada rekaman sukses baru dalam `T_interval + grace_period`, picu peringatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk job laporan jam 06.00 WIB dengan durasi normal 20 menit, set deadman switch pada pukul 06.45 WIB agar keterlambatan scheduler langsung terdeteksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Akibat kesalahan cron expression saat pergantian DST, DAG penagihan tidak pernah terpicu selama 2 hari; deadman switch baru menangkapnya pada menit ke-45. Latihan: rancang aturan deadman switch untuk 3 jadwal berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada deteksi kegagalan senyap di lapisan jadwal/data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan data quality (completeness, accuracy, consistency, timeliness pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
+  <p>Melengkapi notifikasi error aktif pada orkestrator (Bab 9B).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan hanya alert `on_failure` task karena tidak pernah berbunyi apabila scheduler sendiri tidak memicu task tersebut.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>D. Strategi Backfill dan Penanganan Late-Arriving Data</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Backfill dan Penanganan Late-Arriving Data — Mengatur ulang metrik monitoring agar operasi backfill atau data terlambat tidak memicu kebingungan maupun menimpa tren normal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 10D: Mengatur ulang metrik monitoring agar operasi backfill atau data terlambat tidak memicu kebingungan maupun menimpa tren normal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data quality (completeness dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pemisahan label backfill vs run reguler, jendela rekalkulasi lookback (misal 3–7 hari), dan validasi idempotensi saat partisi diulang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Idempotensi: f(f(x)) = f(x) — memuat ulang partisi tanggal `D` harus menghasilkan jumlah baris dan agregat identik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Saat melakukan backfill 30 hari lalu, matikan sementara alert freshness untuk rentang historis tetapi tetap jalankan uji `unique`, `not_null`, dan rekonsiliasi saldo.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Aplikasi mobile mengunggah transaksi luring setelah 48 jam; jendela lookback 3 hari di pipeline transformasi menyerapnya tanpa meninggalkan selisih permanen. Latihan: susun prosedur aman sebelum menjalankan backfill.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas interaksi backfill terhadap monitoring kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga akurasi jangka panjang setelah peringatan volume/freshness di Bab 10A–10B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan `INSERT` ulang tanpa menghapus atau melakukan `MERGE` pada partisi target sehingga menggandakan volume historis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>E. Merancang Dasbor Kesehatan Pipeline Berbasis SLI</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Merancang Dasbor Kesehatan Pipeline Berbasis SLI — Menyajikan indikator kesegaran, kelengkapan, dan keberhasilan uji dalam satu layar ringkas bagi tim data dan pemangku kepentingan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian data quality (completeness, accuracy, consistency, timeliness. Pada akhir subbab, pembaca sanggup membedakan data quality (completeness dari accuracy dan memilih pendekatan yang tepat untuk masing-masing di dalam data quality (completeness, accuracy, consistency, timeliness.</p>
+  <p>Hasil belajar 10E: Menyajikan indikator kesegaran, kelengkapan, dan keberhasilan uji dalam satu layar ringkas bagi tim data dan pemangku kepentingan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data quality (completeness dalam data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Tiga tampilan dasbor: ringkasan eksekutif (status hijau/merah per domain), operasional tim data (MTTR, alert aktif), dan tren kualitas mingguan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SLI Freshness = (jumlah_interval_memenuhi_target / total_interval) * 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika selama 30 hari terdapat 720 pemeriksaan per jam dan 714 memenuhi target freshness &lt;= 30 menit, maka SLI Freshness = 714/720 = 99,17%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dasbor mingguan membantu VP Data melihat bahwa 70% insiden berasal dari satu sistem CRM lama sehingga prioritas perbaikan anggaran tepat sasaran. Latihan: rancang 5 panel utama dasbor kualitas data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada visualisasi metrik kualitas data operasional; perancangan UI dashboard bisnis umum berada di buku BI.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data quality (completeness, accuracy, consistency, timeliness untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi di industri dengan bahasan lain di buku ini". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pelaporan formal SLA/SLO pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memenuhi dasbor dengan puluhan grafik mentah tanpa indikator warna status yang jelas sehingga eksekutif kesulitan mengambil keputusan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Keterkaitan aplikasi di industri dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 11: Deteksi Anomali Statistik untuk Kualitas Data</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme aplikasi di industri langkah demi langkah; Penerapan aplikasi di industri pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi di industri; Pertanyaan terbuka terkait aplikasi di industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi di industri dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerapkan metode statistik praktis untuk menangkap penyimpangan volume, rasio null, dan pergeseran distribusi secara otomatis.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi di industri langkah demi langkah</h3></summary>
+  <summary><h3>A. Metode Z-Score dan Modifikasi MAD untuk Metrik Stabil</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Metode Z-Score dan Modifikasi MAD untuk Metrik Stabil — Menggunakan ukuran penyimpangan standar yang tahan terhadap outlier ekstrem guna menandai lonjakan atau penurunan tidak wajar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini.</p>
+  <p>Hasil belajar 11A: Menggunakan ukuran penyimpangan standar yang tahan terhadap outlier ekstrem guna menandai lonjakan atau penurunan tidak wajar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri langkah demi langkah dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Z-score klasik (mean &amp; SD), keterbatasan Z-score saat baseline tercemar outlier, serta Modified Z-score berbasis median dan MAD.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Flink memproses aliran berdasar waktu kejadian. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi di industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Z = (x - mu) / sigma; MAD = median(|x_i - median(x)|); M_i = 0,6745 * (x_i - median) / MAD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: dbt mentransformasi dengan SQL di dalam gudang data. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika rata-rata harian 500.000 baris dengan SD 25.000, lalu hari ini masuk 380.000 baris, maka Z = (380.000 - 500.000)/25.000 = -4,8 (anomali kuat karena |Z| &gt; 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi di industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Setelah satu insiden lonjakan 10x lipat mencemari rata-rata historis, Z-score gagal menangkap drop kecil berikutnya; beralih ke MAD menjaga ketajaman deteksi. Latihan: hitung Z dan Modified Z untuk deret 7 angka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi di industri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi di industri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas penerapan statistik praktis pada deret metrik kualitas data; penurunan matematis distribusi normal dibahas di Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi di industri dengan bahasan lain di buku ini dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meningkatkan ketepatan ambang dinamis melampaui aturan statis Bab 4D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan nilai hari anomali ke dalam jendela perhitungan baseline berikutnya sehingga menggeser batas kewajaran.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan aplikasi di industri pada kasus nyata</h3></summary>
+  <summary><h3>B. Batas Interquartile Range (IQR) dan Moving Average</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Batas Interquartile Range (IQR) dan Moving Average — Membangun pita kewajaran non-parametrik sederhana untuk data yang memiliki distribusi miring (skewed).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini.</p>
+  <p>Hasil belajar 11B: Membangun pita kewajaran non-parametrik sederhana untuk data yang memiliki distribusi miring (skewed).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri pada kasus nyata dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pagar Tukey berbasis Q1/Q3/IQR, Simple Moving Average (SMA), Exponentially Weighted Moving Average (EWMA), dan pemilihan panjang jendela.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi di industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas bawah = Q1 - k*IQR; Batas atas = Q3 + k*IQR (k=1,5 untuk peringatan, k=3,0 untuk anomali ekstrem).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>EWMA dengan faktor peluruhan alpha=0,2: S_t = 0,2*x_t + 0,8*S_{t-1}. Memberi bobot lebih tinggi pada perubahan terbaru namun tetap halus terhadap fluktuasi acak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi di industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada rasio null kolom kode kupon yang biasanya 15%–22%, pagar IQR menandai lonjakan ke 41% tanpa menganggap sebaran harus berbentuk kurva lonceng. Latihan: bandingkan sensitivitas SMA-7 vs SMA-28.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pemantauan metrik kualitas univariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi di industri dengan bahasan lain di buku ini dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berdampingan dengan metode Z-score/MAD (11A) dan musiman (11C).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan panjang jendela terlalu pendek (misal 3 hari) sehingga fluktuasi wajar satu akhir pekan langsung memicu peringatan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di industri</h3></summary>
+  <summary><h3>C. Menangani Musiman Harian, Mingguan, dan Event Khusus</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menangani Musiman Harian, Mingguan, dan Event Khusus — Mencegah gelombang alarm palsu saat trafik bisnis alami naik pada jam sibuk, tanggal gajian, atau hari libur nasional.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 11C: Mencegah gelombang alarm palsu saat trafik bisnis alami naik pada jam sibuk, tanggal gajian, atau hari libur nasional.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Baseline terpisah per hari-dalam-minggu (weekday vs weekend), dekomposisi musiman aditif/multiplikatif, dan daftar kalender blackout/promo.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: registri skema Avro menegakkan evolusi skema peristiwa. Unsur istilah yang menyusunnya (aplikasi di industri) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi di industri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seasonal baseline: bandingkan hari Senin jam 09.00 dengan rata-rata 4 hari Senin jam 09.00 sebelumnya (lag 7 hari).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ritel e-commerce menaikkan pita toleransi volume sebesar 3x pada tanggal 11.11 dan 12.12 agar lonjakan pesanan sah tidak memicu gangguan P1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi di industri dengan bahasan lain di buku ini yang memuat aplikasi di industri: diketahui dan ditanyakan ditulis lebih dulu, pakem dbt mentransformasi dengan SQL di dalam gudang data diterapkan pada aplikasi di industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Memisahkan baseline akhir pekan memangkas false positive mingguan dari 14 alert menjadi 1 alert relevan per bulan. Latihan: rancang strategi baseline untuk aplikasi transportasi online.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi di industri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi di industri pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penanganan pola musiman dalam pemantauan kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyempurnakan masalah false positive dari Bab 4D dan 11A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Spark memproses batch lewat DAG operasi terdistribusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membandingkan trafik hari Minggu pagi secara langsung dengan rata-rata gabungan Senin–Jumat.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di industri</h3></summary>
+  <summary><h3>D. Deteksi Pergeseran Distribusi (Data Drift) dengan PSI dan KS</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Pergeseran Distribusi (Data Drift) dengan PSI dan KS — Menangkap perubahan halus pada sebaran nilai fitur atau kolom bisnis meskipun tidak ada NULL maupun error skema.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini.</p>
+  <p>Hasil belajar 11D: Menangkap perubahan halus pada sebaran nilai fitur atau kolom bisnis meskipun tidak ada NULL maupun error skema.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi di industri dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Population Stability Index (PSI) untuk data binned, uji Kolmogorov-Smirnov (KS) untuk variabel kontinu, dan Jensen-Shannon divergence.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi di industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>PSI = sum((Actual_i - Expected_i) * ln(Actual_i / Expected_i)). Ambang umum: &lt; 0,1 stabil, 0,1–0,25 perubahan sedang, &gt; 0,25 drift signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika proporsi transaksi pada kategori A turun dari 40% (0,40) menjadi 20% (0,20), kontribusi bin A terhadap PSI = (0,20 - 0,40) * ln(0,20/0,40) = (-0,20)*(-0,693) = 0,1386.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada aplikasi di industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model skor kredit mulai menurun akurasinya karena PSI kolom pendapatan bulanan menembus 0,31 pasca perubahan formulir registrasi. Latihan: hitung kontribusi PSI untuk tabel 4 bin sederhana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada deteksi drift distribusi untuk kualitas data dan input ML; retraining model ML dibahas pada buku MLOps.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan penting ke kualitas data untuk Machine Learning pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi bin dengan frekuensi nol tanpa smoothing epsilon kecil sehingga memicu error pembagian atau log(0).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di industri</h3></summary>
+  <summary><h3>E. Evaluasi Kualitas Sistem Deteksi Anomali dan Umpan Balik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Evaluasi Kualitas Sistem Deteksi Anomali dan Umpan Balik — Mengukur apakah detektor anomali benar-benar membantu tim atau justru menimbulkan gangguan berlebih melalui loop umpan balik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 11E: Mengukur apakah detektor anomali benar-benar membantu tim atau justru menimbulkan gangguan berlebih melalui loop umpan balik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pelabelan alert (true incident, benign change, false alarm), kurva presisi-recall, penyesuaian sensitivitas per tier tabel, dan peninjauan berkala.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (aplikasi di industri) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi di industri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Alert Signal-to-Noise Ratio = True_Incidents / Total_Alerts; target operasional &gt;= 60–70%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika dalam 1 bulan detektor volume mengirim 20 alert dan 15 di antaranya memang gangguan nyata, SNR = 75% (layak dipertahankan di kanal P1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada aplikasi di industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menambahkan tombol &#x27;Tandai Normal/Benar&#x27; pada pesan Slack memungkinkan insinyur melatih ulang ambang sensitivitas tiap kuartal. Latihan: buat prosedur evaluasi bulanan untuk aturan anomali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas tata kelola metrik detektor anomali data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri sebagai bahan mentahnya.</p>
+  <p>Menghubungkan pemodelan statistik (11A–11D) ke proses respons insiden Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang detektor otomatis tanpa pernah mencatat apakah alert yang muncul benar-benar berguna atau hanya diabaikan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi di industri</h3></summary>
+  <summary><h3>F. Integrasi Anomaly Detection dengan Pipeline Alerting dan Auto-Suppression</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Integrasi Anomaly Detection dengan Pipeline Alerting dan Auto-Suppression — Merangkai keluaran detektor statistik ke sistem deduplikasi alert agar satu gangguan hulu tidak menghasilkan badai notifikasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri secara tepat dalam rangkaian keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini.</p>
+  <p>Hasil belajar 11F: Merangkai keluaran detektor statistik ke sistem deduplikasi alert agar satu gangguan hulu tidak menghasilkan badai notifikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Grouping alert berbasis akar masalah lineage, jendela cooldown (suppression window), prioritisasi skor keparahan, serta eskalasi bertahap.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Istilah penyusunnya — aplikasi di industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Logika suppression: bila tabel induk `raw_orders` memicu anomali volume, redam alert volume serupa pada 10 tabel turunan selama jendela 60 menit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Skor keparahan gabungan: Severity = bobot_tier * skor_deviasi * jumlah_konsumen_hilir. Hanya alert di atas ambang tertentu yang memanggil pager on-call.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi di industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi di industri, lalu aplikasi di industri dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat ekstraksi ERP terhenti, auto-suppression memangkas 47 pesan Slack duplikat menjadi 1 insiden utama yang menunjuk tepat ke tabel sumber. Latihan: rancang aturan pengelompokan alert untuk satu rantai 5 tabel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi di industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada deduplikasi dan peredaman sinyal anomali kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di industri" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi di industri dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi di industri dengan bahasan lain di buku ini dengan pakem dbt mentransformasi dengan SQL di dalam gudang data; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi transisi mulus menuju pelacakan lineage OpenLineage pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan setiap tabel turunan menembakkan notifikasi terpisah saat akar gangguan berada pada satu tabel hulu yang sama.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</h2></summary>
+<summary><h2>Bab 12: Data Lineage dan Analisis Dampak dengan OpenLineage</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah; Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection); Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection); Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memetakan alur asal-usul data dari sumber hingga dasbor akhir agar akar masalah dan radius dampak insiden dapat ditemukan dalam hitungan menit.</p>
 
   <details>
-  <summary><h3>A. Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah</h3></summary>
+  <summary><h3>A. Konsep Core Model OpenLineage: Dataset, Job, dan Run</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konsep Core Model OpenLineage: Dataset, Job, dan Run — Memahami standar terbuka OpenLineage untuk mencatat metadata eksekusi pipeline lintas alat secara seragam.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 12A: Memahami standar terbuka OpenLineage untuk mencatat metadata eksekusi pipeline lintas alat secara seragam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme monitoring: data freshness dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Entitas inti Dataset, Job, dan Run; penamaan namespace unik; event siklus hidup (`START`, `RUNNING`, `COMPLETE`, `FAIL`, `ABORT`); serta ekstensi facets.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Struktur event: `{eventType, eventTime, run: {runId, facets}, job: {namespace, name}, inputs: [...], outputs: [...]}`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap kali tugas Airflow atau job Spark selesai, sistem memancarkan event JSON OpenLineage yang menghubungkan dataset input ke dataset output secara otomatis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem Flink memproses aliran berdasar waktu kejadian diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Organisasi yang memadukan Airflow, Spark, dan dbt menyatukan seluruh metadata eksekusi dalam satu graf lineage tanpa skrip parser kustom. Latihan: petakan entity Dataset/Job/Run untuk satu job ETL harian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada spesifikasi resmi OpenLineage; implementasi vendor katalog komersial tidak dibandingkan rinci di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, monitoring: data freshness, anomaly detection) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengoperasionalkan pilar kelima Data Observability (Bab 2B).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada monitoring: data freshness, anomaly detection) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan nama dataset tidak konsisten antar alat (misal dengan/tanpa nama database) sehingga graf lineage terputus.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>B. Table-Level Lineage vs Column-Level Lineage</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monitoring: data freshness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung monitoring: data freshness pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Table-Level Lineage vs Column-Level Lineage — Membandingkan tingkat kedalaman pelacakan relasi antar tabel dan antar kolom untuk keperluan debugging dan kepatuhan PII.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monitoring: data freshness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12B: Membandingkan tingkat kedalaman pelacakan relasi antar tabel dan antar kolom untuk keperluan debugging dan kepatuhan PII.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok kegagalan model monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Graf ketergantungan tabel (DAG), pemetaan ekspresi SQL ke kolom asal (column lineage), serta biaya pemeliharaan parsing SQL.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh kolom: `mart_sales.net_revenue &lt;- stg_orders.gross_amount - stg_orders.discount_amount`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan table-level lineage untuk mempercepat analisis dampak gangguan freshness, dan aktifkan column-level lineage pada tabel Tier-0 serta kolom PII/finansial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat kolom `email` di sumber ditandai sebagai PII, column-level lineage langsung menemukan 14 kolom turunan yang ikut memerlukan enkripsi atau masking. Latihan: telusuri asal 1 KPI pendapatan melalui 3 lapis SQL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas konsep pemetaan lineage analitik dan penggunaannya untuk kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monitoring: data freshness dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait monitoring: data freshness dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan monitoring: data freshness dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung penanganan insiden cepat di Bab 13 dan kepatuhan privasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada monitoring: data freshness, anomaly detection), kekeliruan khas pembaca adalah tertukar antara monitoring: data freshness dan anomaly detection), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencoba membangun pelacakan kolom manual di spreadsheet yang langsung usang begitu SQL diperbarui.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>C. Analisis Akar Masalah (Root Cause Analysis) Berbasis Graf</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Analisis Akar Masalah (Root Cause Analysis) Berbasis Graf — Menggunakan penelusuran hulu (upstream traversal) untuk memisahkan penyebab utama dari gejala hilir saat insiden terjadi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 12C: Menggunakan penelusuran hulu (upstream traversal) untuk memisahkan penyebab utama dari gejala hilir saat insiden terjadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam monitoring: data freshness dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Algoritma penelusuran BFS/DFS hulu, korelasi stempel waktu kegagalan dengan commit Git terbaru, dan identifikasi job terakhir yang mengubah data.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prosedur RCA: Mulai dari tabel gagal -&gt; Telusuri input upstream -&gt; Filter node dengan status `FAIL` atau anomali paling awal -&gt; Cek perubahan kode/skema.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika `mart_exec_revenue` menunjukkan drop 40% pada pukul 07.00, telusuri ke `int_orders` (06.40) lalu `stg_payments` (06.15); temukan commit parser yang berubah pukul 05.50.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Insinyur memangkas waktu investigasi insiden dari 3 jam menjadi 12 menit dengan langsung melihat node merah paling hulu pada graf lineage. Latihan: tentukan akar masalah dari skenario 6 tabel berantai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penelusuran akar masalah teknis data; metodologi postmortem blameless dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami monitoring: data freshness, anomaly detection) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar testing: Great Expectations, dbt tests". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berdampingan erat dengan fitur auto-suppression Bab 11F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu memperbaiki kueri di tabel mart hilir padahal kerusakan berasal dari data sumber mentah dua lapis di atas.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Analisis Radius Dampak (Blast Radius) Sebelum Perubahan</h3></summary>
+
+  <p><strong>Brief:</strong> Analisis Radius Dampak (Blast Radius) Sebelum Perubahan — Memeriksa konsumen hilir (downstream traversal) sebelum mengubah kolom, mengganti logika SQL, atau memensiunkan tabel.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 12D: Memeriksa konsumen hilir (downstream traversal) sebelum mengubah kolom, mengganti logika SQL, atau memensiunkan tabel.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Identifikasi dashboard BI, model ML, ekspor Reverse ETL, dan tim pemilik yang bergantung pada tabel tertentu; komunikasi perubahan terjadwal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Blast radius count = jumlah tabel mart + jumlah dashboard + jumlah model ML + jumlah ekspor aktif yang terhubung downstream.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebelum menghapus kolom `legacy_user_tier`, jalankan traversal hilir: jika blast radius = 0 selama 90 hari, aman untuk di-deprecate setelah masa pemberitahuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengecekan blast radius pada Pull Request memperingatkan analis bahwa mengganti satuan kolom `durasi_detik` menjadi menit akan memengaruhi 9 dashboard SLA. Latihan: susun daftar notifikasi perubahan untuk satu skema inti.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas analisis dampak perubahan skema/data menggunakan graf lineage.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi praktik wajib sebelum memodifikasi kontrak data pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah tipe data atau menghapus kolom sumber secara sepihak tanpa memberi tahu pemilik dashboard dan model ML hilir.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Integrasi OpenLineage dengan Airflow, Spark, dbt, dan GX</h3></summary>
+
+  <p><strong>Brief:</strong> Integrasi OpenLineage dengan Airflow, Spark, dbt, dan GX — Menghubungkan emisi metadata dari berbagai mesin eksekusi populer ke satu backend pengumpul seperti Marquez.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 12E: Menghubungkan emisi metadata dari berbagai mesin eksekusi populer ke satu backend pengumpul seperti Marquez.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Listener/plugin bawaan (`openlineage-airflow`, `openlineage-spark`, `openlineage-dbt`), konfigurasi endpoint HTTP `OPENLINEAGE_URL`, dan validasi event terkirim.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arsitektur: `[Airflow, Spark, dbt, GX] --(HTTP JSON events)--&gt; Marquez / Lineage Backend --(UI &amp; API)--&gt; Tim Data`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji integrasi satu pipeline kecil: verifikasi kemunculan dataset input, output, serta status `COMPLETE` dan facet `DataQualityAssertions` dari GX.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menghubungkan facet hasil uji GX langsung ke node tabel pada graf lineage memungkinkan pengguna BI melihat status kesehatan data sebelum membaca grafik. Latihan: rancang daftar integrasi bertahap untuk 4 alat utama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pola integrasi arsitektural ekosistem OpenLineage.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab pemantauan teknis sebelum masuk ke manajemen insiden dan tata kelola (Bab 13–14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan plugin lineage di seluruh cluster produksi sekaligus tanpa menguji beban jaringan dan kapasitas penyimpanan backend.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar testing: Great Expectations, dbt tests</h2></summary>
+<summary><h2>Bab 13: Manajemen Insiden, Runbook, dan Budaya Kualitas Data</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui mekanisme testing: Great Expectations, dbt tests langkah demi langkah; Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests; Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests; Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar testing: Great Expectations, dbt tests sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengubah respons insiden data dari kepanikan ad-hoc menjadi proses yang tenang, terukur, dan menghasilkan perbaikan permanen.</p>
 
   <details>
-  <summary><h3>A. Mekanisme testing: Great Expectations, dbt tests langkah demi langkah</h3></summary>
+  <summary><h3>A. Siklus Hidup Insiden Data: Detect, Triage, Resolve, Review</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Siklus Hidup Insiden Data: Detect, Triage, Resolve, Review — Menstandarkan alur penanganan mulai dari bunyi peringatan pertama hingga penutupan insiden dan tindakan pencegahan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Pada akhir subbab, pembaca sanggup membedakan testing: Great Expectations dari dbt tests dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests.</p>
+  <p>Hasil belajar 13A: Menstandarkan alur penanganan mulai dari bunyi peringatan pertama hingga penutupan insiden dan tindakan pencegahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme testing: Great Expectations dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Empat fase penanganan, klasifikasi keparahan (SEV-1 s.d. SEV-3), komunikasi status transparan ke pengguna bisnis, dan penunjukan Incident Commander.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — Airflow mengorkestrasi pekerjaan yang saling bergantung. Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Target respons SEV-1: Acknowledge &lt;= 15 menit, update status tiap 30 menit, resolusi atau mitigasi &lt;= 4 jam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Buat satu kanal insiden khusus per kejadian SEV-1 agar riwayat temuan, kueri diagnostik, dan keputusan perbaikan terkumpul rapi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem dbt mentransformasi dengan SQL di dalam gudang data sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Komunikasi proaktif (&#x27;Laporan penjualan pagi sedang tertunda akibat isu sumber pembayaran, estimasi pulih 09.30&#x27;) menjaga kepercayaan direksi dibanding diam. Latihan: susun template pesan status insiden.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada manajemen insiden data; protokol keamanan siber khusus dibahas pada buku keamanan informasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, testing: Great Expectations, dbt tests meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar testing: Great Expectations, dbt tests dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti peringatan otomatis dari Bab 6, 9, 10, dan 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada testing: Great Expectations, dbt tests, kekeliruan khas pembaca adalah tertukar antara testing: Great Expectations dan dbt tests, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan beberapa insinyur memperbaiki tabel yang sama secara bersamaan tanpa koordinasi satu komandan insiden.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>B. Menyusun Runbook Investigasi Kualitas Data yang Praktis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung testing: Great Expectations pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah testing: Great Expectations, dbt tests, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks testing: Great Expectations, dbt tests.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada testing: Great Expectations, dbt tests, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar testing: Great Expectations, dbt tests yang memuat testing: Great Expectations: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada testing: Great Expectations, dbt tests baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada testing: Great Expectations diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada testing: Great Expectations, dbt tests, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Mekanisme testing: Great Expectations, dbt tests langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme testing: Great Expectations, dbt tests langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyusun Runbook Investigasi Kualitas Data yang Praktis — Menyediakan panduan langkah demi langkah bagi insinyur on-call untuk mendiagnosis dan memulihkan kegagalan uji umum.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil testing: Great Expectations dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 13B: Menyediakan panduan langkah demi langkah bagi insinyur on-call untuk mendiagnosis dan memulihkan kegagalan uji umum.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang testing: Great Expectations dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Struktur runbook (gejala, kueri diagnostik siap salin, jalur eskalasi pemilik sumber, langkah mitigasi/backfill, dan kriteria selesai).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah testing: Great Expectations, dbt tests, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Unsur istilah yang menyusunnya (testing: Great Expectations; dbt tests) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar testing: Great Expectations, dbt tests umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Komponen wajib runbook: 1) Dampak tabel, 2) 3 kueri cek awal, 3) Kontak pemilik, 4) Prosedur pemulihan, 5) Checklist verifikasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks testing: Great Expectations, dbt tests.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada testing: Great Expectations, dbt tests, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk alert `duplicate_count &gt; 0` pada `fct_orders`, runbook mencantumkan kueri cek duplikat berdasarkan `order_id` dan perintah pemulihan partisi via `MERGE`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar testing: Great Expectations, dbt tests yang memuat testing: Great Expectations: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada testing: Great Expectations, dbt tests baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada testing: Great Expectations diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada testing: Great Expectations, dbt tests, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Runbook lengkap memungkinkan insinyur baru menyelesaikan insiden freshness jam 02.00 tanpa harus membangunkan arsitek senior. Latihan: tulis 1 runbook ringkas untuk kegagalan `accepted_values`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas dokumentasi operasional insiden data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Pada akhir subbab, pembaca sanggup membedakan testing: Great Expectations dari dbt tests dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan testing: Great Expectations dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti testing: Great Expectations, dbt tests sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: Flink memproses aliran berdasar waktu kejadian. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur testing: Great Expectations, dbt tests diringkas oleh pakem kelompok berikut: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi testing: Great Expectations, dbt tests pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus testing: Great Expectations dari awal sampai akhir: rumusan soal, penerapan pakem dbt mentransformasi dengan SQL di dalam gudang data pada testing: Great Expectations, dbt tests, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data testing: Great Expectations yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang testing: Great Expectations, dbt tests dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar testing: Great Expectations, dbt tests dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem registri skema Avro menegakkan evolusi skema peristiwa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil testing: Great Expectations, dbt tests sebagai bahan mentahnya.</p>
+  <p>Mempersingkat MTTR yang dipantau pada dasbor SLI Bab 10E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada testing: Great Expectations, dbt tests rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis runbook berupa teori umum yang tidak mencantumkan kueri diagnostik nyata maupun tautan kontak pemilik sistem.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam testing: Great Expectations, dbt tests</h3></summary>
+  <summary><h3>C. Strategi Triage dan Prioritisasi Saat Banyak Alert Bersamaan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Triage dan Prioritisasi Saat Banyak Alert Bersamaan — Menilai insiden mana yang harus ditangani terlebih dahulu berdasarkan dampak bisnis, jumlah konsumen, dan urgensi waktu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan testing: Great Expectations, dbt tests secara tepat dalam rangkaian pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok testing: Great Expectations tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 13C: Menilai insiden mana yang harus ditangani terlebih dahulu berdasarkan dampak bisnis, jumlah konsumen, dan urgensi waktu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam testing: Great Expectations dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests</li>
-    <li>Pokok dbt tests pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Matriks triage (Tier tabel x tingkat kerusakan x urgensi SLA), penundaan alert non-kritis, serta pemisahan mitigasi cepat vs perbaikan akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: testing: Great Expectations, dbt tests dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — testing: Great Expectations; dbt tests — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Urutan prioritas: SEV-1 (Tier-0 finansial/regulasi) &gt; SEV-2 (Tier-1 eksekutif/ML) &gt; SEV-3 (Tier-2 internal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada testing: Great Expectations, dbt tests bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal testing: Great Expectations, dbt tests dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika laporan keuangan harian dan tabel riset pemasaran gagal bersamaan, alokasikan 100% upaya awal ke pemulihan laporan keuangan sebelum jam rapat direksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar testing: Great Expectations, dbt tests diambil kasus yang memuat testing: Great Expectations, lalu testing: Great Expectations, dbt tests dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data testing: Great Expectations dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga testing: Great Expectations, dbt tests harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tim data berhasil mencegah keterlambatan laporan harian bank karena langsung mengesampingkan 3 alert tabel sandbox saat pagi sibuk. Latihan: urutkan 5 skenario alert simultan berdasarkan prioritas triage.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar testing: Great Expectations, dbt tests. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada keputusan operasional tim data saat tekanan waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan testing: Great Expectations, dbt tests" sebagai bekal masuk; tanpa bekal itu, testing: Great Expectations, dbt tests kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar testing: Great Expectations, dbt tests untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi (data pipeline production)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar testing: Great Expectations, dbt tests dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memanfaatkan label tiering dari Bab 2E dan blast radius Bab 12D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menangani alert berdasarkan urutan waktu masuk (FIFO) alih-alih tingkat dampak bisnisnya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Blameless Postmortem dan Pencegahan Pengulangan Insiden</h3></summary>
+
+  <p><strong>Brief:</strong> Blameless Postmortem dan Pencegahan Pengulangan Insiden — Menganalisis akar masalah secara objektif tanpa menyalahkan individu agar tim menghasilkan pengaman sistemik baru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 13D: Menganalisis akar masalah secara objektif tanpa menyalahkan individu agar tim menghasilkan pengaman sistemik baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Format dokumen postmortem (ringkasan, linimasa UTC/WIB, akar masalah 5-Whys, hal yang berjalan baik, action items dengan pemilik &amp; tenggat).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan emas: setiap insiden SEV-1/SEV-2 harus melahirkan minimal 1 tes otomatis baru atau perbaikan kontrak data untuk mencegah terulang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan teknik 5-Whys hingga menemukan celah proses/sistem, bukan berhenti pada &#x27;insinyur lupa mengecek kolom&#x27;.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Postmortem insiden duplikasi transaksi menghasilkan unit test baru di CI dan pembatasan kunci komposit yang menutup celah tersebut selamanya. Latihan: susun analisis 5-Whys untuk satu insiden fiktif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas budaya perbaikan berkelanjutan kualitas data.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pelajaran operasional kembali ke penguatan suite uji CI (Bab 9A).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan postmortem sebagai rapat mencari kambing hitam sehingga tim enggan melaporkan anomali sejak dini.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengukur Kematangan Kualitas Data di Organisasi</h3></summary>
+
+  <p><strong>Brief:</strong> Mengukur Kematangan Kualitas Data di Organisasi — Menilai kemajuan program kualitas data dari waktu ke waktu menggunakan metrik operasional yang objektif.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 13E: Menilai kemajuan program kualitas data dari waktu ke waktu menggunakan metrik operasional yang objektif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Empat tahap kematangan (Reaktif -&gt; Terdeteksi -&gt; Terkendali -&gt; Otomatis/Proaktif), metrik tren kuartalan (MTTD, MTTR, jumlah insiden, % cakupan uji).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target kuartalan: turunkan MTTD (Mean Time To Detect) dari &gt;24 jam menjadi &lt;30 menit, dan naikkan cakupan uji Tier-1 menuju &gt;90%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan tren insiden yang ditemukan oleh sistem monitoring vs dilaporkan pengguna bisnis: target rasio deteksi internal &gt;= 80%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam 6 bulan, proporsi insiden yang pertama kali dilaporkan eksekutif turun dari 65% menjadi 12% berkat pemantauan otomatis. Latihan: nilai posisi kematangan kualitas data tim Anda pada 4 aspek.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas evaluasi program kualitas data tingkat tim/organisasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi penetapan komitmen formal SLA dan kontrak data pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengukur jumlah tes yang ditulis (vanity metric) tanpa memantau apakah insiden yang dirasakan pengguna benar-benar turun.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar aplikasi (data pipeline production)</h2></summary>
+<summary><h2>Bab 14: Data Contracts, SLA, SLI, dan SLO</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi (data pipeline production); Batas keabsahan dan kegagalan model aplikasi (data pipeline production); Pertanyaan terbuka terkait aplikasi (data pipeline production). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi (data pipeline production) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membangun perjanjian teknis yang mengikat antara produser dan konsumen data untuk mencegah perubahan merusak sebelum terjadi.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Merancang Data Contract yang Dapat Dieksekusi Mesin</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Merancang Data Contract yang Dapat Dieksekusi Mesin — Mendefinisikan skema, tipe data, semantik bisnis, aturan kualitas, dan pemilik dalam format terstruktur YAML/JSON yang divalidasi otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data pipeline production) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (data pipeline production).</p>
+  <p>Hasil belajar 14A: Mendefinisikan skema, tipe data, semantik bisnis, aturan kualitas, dan pemilik dalam format terstruktur YAML/JSON yang divalidasi otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (data pipeline production) dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Komponen kontrak data (identitas, skema, semantik, SLA, kualitas, versi), penyimpanan di repositori produser, serta validasi di CI.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data pipeline production) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan versi semantik (SemVer): `MAJOR` untuk perubahan breaking, `MINOR` untuk kolom baru opsional, `PATCH` untuk perbaikan dokumentasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data pipeline production) diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data pipeline production) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Spesifikasi minimal kontrak: `dataset: billing.invoices`, `version: 2.1.0`, `owner: team-billing`, `fields: [{name: amount_idr, type: integer, nullable: false, min: 0}]`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data pipeline production) dari awal sampai akhir: rumusan soal, penerapan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) pada aplikasi (data pipeline production), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data pipeline production) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data pipeline production) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketika tim backend mengubah tipe `amount_idr` menjadi string di cabang PR mereka, validator kontrak otomatis menggagalkan build sebelum perubahan rilis ke produksi. Latihan: tulis draf kontrak YAML untuk 1 tabel pesanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kontrak data untuk pipeline analitik; kontrak API REST/gRPC umum dibahas pada buku rekayasa backend.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (data pipeline production) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data pipeline production) sebagai bahan mentahnya.</p>
+  <p>Menggeser tanggung jawab kualitas ke kiri (shift-left) melengkapi pengujian Bab 7–8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kontrak data hanya sebagai dokumen Word/Confluence statis yang tidak pernah divalidasi otomatis oleh pipeline.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>B. Membedakan dan Menentukan SLI, SLO, dan SLA Data</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membedakan dan Menentukan SLI, SLO, dan SLA Data — Menetapkan target keandalan data yang realistis, terukur, dan disepakati bersama pengguna bisnis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14B: Menetapkan target keandalan data yang realistis, terukur, dan disepakati bersama pengguna bisnis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (data pipeline production) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>SLI (indikator terukur), SLO (target internal tim), SLA (komitmen eksternal/formal beserta konsekuensi), serta konsep error budget.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh berantai: SLI = % hari tabel siap &lt;= 07.00 WIB; SLO = 99,5% per bulan (~3,6 jam error budget); SLA = 99,0%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung anggaran keterlambatan: untuk target 99,5% selama 30 hari (43.200 menit), total waktu terlambat yang masih diizinkan = 0,005 * 43.200 = 216 menit/bulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kesepakatan SLO 99,5% menghindarkan tim dari janji mustahil &#x27;100% tanpa pernah terlambat&#x27; yang memicu stres dan biaya infrastruktur berlebihan. Latihan: hitung error budget untuk 3 target ketersediaan berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab sebelumnya ("Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada target layanan data analitik; tidak membahas kontrak hukum komersial eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (data pipeline production) dengan pakem Spark memproses batch lewat DAG operasi terdistribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memformalkan metrik dasbor kesehatan pipeline dari Bab 10E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan target SLA tanpa pernah mengukur SLI baseline historis sehingga target langsung dilanggar pada minggu pertama.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>C. Negosiasi dan Kolaborasi Produser vs Konsumen Data</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Negosiasi dan Kolaborasi Produser vs Konsumen Data — Membangun kesepahaman bersama mengenai biaya, jadwal, dan prioritas ketika produser dan konsumen memiliki kebutuhan berbeda.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 14C: Membangun kesepahaman bersama mengenai biaya, jadwal, dan prioritas ketika produser dan konsumen memiliki kebutuhan berbeda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Pokok kegagalan model aplikasi (data pipeline production) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Mekanisme feedback loop lintas tim, masa tenggang deprecate kolom (deprecation window), dan kesepakatan dukungan saat rilis fitur baru.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prosedur perubahan breaking: beri tahu konsumen minimal 30 hari sebelumnya, sediakan kolom lama dan baru berdampingan selama masa transisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Dual-column migration: tambahkan `total_amount_v2` (MINOR) selama 1 bulan sambil memantau penggunaan `total_amount_v1` sebelum menghapus versi lama (MAJOR).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kolaborasi awal antara tim produk dan tim data mencegah terhapusnya kolom `referral_source` yang dipakai kampanye akuisisi kuartalan. Latihan: susun agenda rapat kesepakatan kontrak data 30 menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (data pipeline production)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada tata kelola teknis lintas tim produk dan data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (data pipeline production) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjang kepatuhan blast radius Bab 12D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa tim produser menerapkan kontrak ketat pada puluhan tabel tanpa dukungan perkakas validasi otomatis dari tim platform data.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>D. Integrasi Enforcement Kontrak ke Pipeline CI/CD Produser</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Integrasi Enforcement Kontrak ke Pipeline CI/CD Produser — Menjadikan pengecekan kontrak data sebagai bagian dari gerbang rilis layanan backend sebelum masuk ke produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 14D: Menjadikan pengecekan kontrak data sebagai bagian dari gerbang rilis layanan backend sebelum masuk ke produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (data pipeline production) dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Validasi kompatibilitas skema di CI, pengujian sampel payload CDC/API, serta pelaporan pelanggaran kontrak kepada pemilik layanan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data pipeline production) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gate CI: bandingkan skema PR vs skema kontrak `main`; tolak merge bila terdapat penghapusan kolom atau perubahan tipe tak kompatibel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data pipeline production) diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data pipeline production) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan check otomatis pada repositori microservices yang memeriksa berkas migrasi database (Flyway/Liquibase) terhadap daftar kolom yang terikat kontrak analitik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data pipeline production) dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi (data pipeline production), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data pipeline production) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data pipeline production) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu langkah CI 10 detik pada repositori pembayaran menghentikan 90% kerusakan skema yang biasanya baru ditemukan keesokan paginya di warehouse. Latihan: petakan alur enforcement kontrak pada siklus PR backend.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (data pipeline production)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas penegakan kontrak di titik produksi data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data pipeline production) sebagai bahan mentahnya.</p>
+  <p>Melengkapi CI analitik Bab 9A dengan pengaman di hulu.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaruh validator kontrak hanya setelah data tiba di warehouse sehingga insiden tetap terjadi di sisi konsumen.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>E. Pemantauan Kepatuhan Kontrak dan Peninjauan Berkala</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (data pipeline production) dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data pipeline production) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data pipeline production) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data pipeline production) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data pipeline production) dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada aplikasi (data pipeline production), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data pipeline production) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data pipeline production) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (data pipeline production)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data pipeline production) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pemantauan Kepatuhan Kontrak dan Peninjauan Berkala — Menjaga agar kontrak data tetap relevan seiring perubahan model bisnis dan kebutuhan analitik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14E: Menjaga agar kontrak data tetap relevan seiring perubahan model bisnis dan kebutuhan analitik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production) dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Dasbor kepatuhan SLA per produser, audit triwulanan kontrak yang tidak lagi aktif, serta pembaruan pemilik bila terjadi rotasi tim.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data pipeline production) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Metrik kesehatan kontrak: % kontrak aktif teruji otomatis, jumlah pelanggaran per bulan, dan waktu rata-rata penyelesaian pelanggaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data pipeline production) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data pipeline production) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Setiap kuartal, tinjau seluruh kontrak yang mencatat 0 pembaca hilir selama 90 hari untuk dirampingkan agar beban pemeliharaan tetap kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data pipeline production) dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada aplikasi (data pipeline production), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data pipeline production) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data pipeline production) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Laporan kepatuhan bulanan memperlihatkan penurunan pelanggaran kontrak sebesar 75% dalam dua kuartal setelah penegakan CI aktif. Latihan: buat agenda review kontrak data triwulanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (data pipeline production)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup bab kontrak dan SLA sebelum membandingkan pilihan ekosistem alat pada Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data pipeline production) sebagai bahan mentahnya.</p>
+  <p>Mengaitkan seluruh bab tata kelola dengan kebutuhan keberlanjutan jangka panjang.</p>
 
-  </details>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan pembaruan kolom `owner` ketika seorang insinyur pindah tim sehingga notifikasi kontrak tidak ada yang menerima.</p>
 
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (data pipeline production)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (data pipeline production) dalam pertanyaan terbuka seputar aplikasi (data pipeline production)</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (data pipeline production). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi (data pipeline production) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan monitoring: data freshness, anomaly detection)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (data pipeline production) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan monitoring: data freshness, anomaly detection)</h2></summary>
+<summary><h2>Bab 15: Perbandingan Ekosistem Alat Kualitas Data</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian monitoring: data freshness, anomaly detection) dan kedudukannya dalam bab ini; Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata; Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection); Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan monitoring: data freshness, anomaly detection) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian monitoring: data freshness, anomaly detection) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monitoring: data freshness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian monitoring: data freshness dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti monitoring: data freshness, anomaly detection) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur monitoring: data freshness, anomaly detection) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi monitoring: data freshness, anomaly detection) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monitoring: data freshness dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada monitoring: data freshness, anomaly detection), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data monitoring: data freshness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang monitoring: data freshness, anomaly detection) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection). Ruang subbab berikutnya ("Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, monitoring: data freshness, anomaly detection) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Ke depan, hasilnya diteruskan ke "Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Flink memproses aliran berdasar waktu kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monitoring: data freshness, anomaly detection) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membandingkan secara objektif Great Expectations, dbt tests, Soda, dan platform observability untuk memilih kombinasi yang paling tepat.</p>
 
   <details>
-  <summary><h3>B. Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata</h3></summary>
+  <summary><h3>A. Matriks Perbandingan: GX vs dbt Tests vs Soda</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Matriks Perbandingan: GX vs dbt Tests vs Soda — Menimbang kelebihan, keterbatasan, dan bahasa konfigurasi ketiga kerangka kerja pengujian data populer.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monitoring: data freshness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 15A: Menimbang kelebihan, keterbatasan, dan bahasa konfigurasi ketiga kerangka kerja pengujian data populer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan monitoring: data freshness dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Paradigma kode (Python vs SQL vs YAML), target pengguna, dukungan sumber data (batch/streaming/SQL/Spark), kurva belajar, dan lisensi open-source.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skoring terbobot 4 kriteria: Kesesuaian Stack (30%), Kemudahan Pemeliharaan (25%), Kekayaan Aturan (25%), Biaya Eksekusi (20%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Contoh profil tim: tim analitik SQL murni → dbt tests unggul; tim Python/Spark multi-sumber → GX kuat; tim lintas bisnis/risiko → SodaCL mudah dibaca.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Startup fintech memadukan dbt tests untuk lapisan transformasi SQL dan SodaCL untuk aturan rekonsiliasi tim risiko tanpa menduplikasi upaya. Latihan: nilai 3 alat menggunakan matriks bobot sesuai kebutuhan tim Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian monitoring: data freshness, anomaly detection) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan teknis berdasar dokumentasi resmi; harga lisensi komersial dapat berubah mengikuti kebijakan vendor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian monitoring: data freshness, anomaly detection) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monitoring: data freshness, anomaly detection) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyintesiskan pembahasan mendalam Bab 5–8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada monitoring: data freshness, anomaly detection), kekeliruan khas pembaca adalah tertukar antara monitoring: data freshness dan anomaly detection), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencari satu alat tunggal untuk memaksa seluruh kasus penggunaan padahal kombinasi ramping sering lebih efektif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>B. Open-Source Mandiri vs Platform Data Observability Terkelola</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Open-Source Mandiri vs Platform Data Observability Terkelola — Mengevaluasi pertimbangan biaya bangun sendiri (build) dibanding berlangganan solusi terkelola (buy).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 15B: Mengevaluasi pertimbangan biaya bangun sendiri (build) dibanding berlangganan solusi terkelola (buy).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok kegagalan model monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Biaya infrastruktur &amp; waktu pemeliharaan insinyur vs biaya lisensi langganan, fitur deteksi anomali otomatis, dan integrasi lineage siap pakai.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model TCO tahunan: TCO_OSS = Jam_Maintenance * Tarif_Insinyur + Biaya_Cloud; TCO_SaaS = Biaya_Lisensi + Jam_Integrasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika tim kecil (2 insinyur) menghabiskan 15 jam/minggu hanya merawat skrip detektor anomali dan alerting kustom, biaya SDM dapat melampaui manfaat membangun sendiri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Perusahaan skala menengah memilih dbt tests + Great Expectations di awal, lalu menambah lapisan observability otomatis saat jumlah tabel kritis menembus 500 tabel. Latihan: susun estimasi TCO sederhana 1 tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas kerangka pengambilan keputusan arsitektural secara netral tanpa promosi vendor tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan monitoring: data freshness, anomaly detection) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monitoring: data freshness, anomaly detection) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan strategi efisiensi biaya Bab 9E dengan keputusan investasi platform.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membandingkan harga lisensi SaaS terhadap &#x27;$0&#x27; untuk open-source tanpa menghitung biaya waktu rekayasa dan perawatan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>C. Pola Arsitektur Hibrida untuk Skala Menengah dan Besar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pola Arsitektur Hibrida untuk Skala Menengah dan Besar — Menggabungkan pengujian deterministik deklaratif dengan pemantauan anomali dan lineage tanpa menciptakan duplikasi aturan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 15C: Menggabungkan pengujian deterministik deklaratif dengan pemantauan anomali dan lineage tanpa menciptakan duplikasi aturan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait monitoring: data freshness dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Pembagian tanggung jawab antar lapisan: kontrak di hulu (producer CI), dbt tests di transformasi SQL, GX/Soda pada gerbang lintas sistem, OpenLineage di orkestrator.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prinsip satu sumber kebenaran aturan: setiap pemeriksaan kritis memiliki tepat satu pemilik dan satu tempat eksekusi utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan aturan `unique` dan `not_null` pada tabel mart tidak dijalankan ganda oleh dbt sekaligus GX kecuali untuk kebutuhan audit silang khusus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menyatukan aturan dalam pembagian lapisan memangkas waktu komputasi harian 35% dan menghilangkan konflik definisi antar tim. Latihan: gambar arsitektur hibrida 4 lapis untuk organisasi 100 karyawan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interoperabilitas antar alat kualitas data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monitoring: data freshness, anomaly detection) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan konsep titik pasang uji dari Bab 2D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tiga tim berbeda memasang tiga alat validasi berbeda pada tabel yang sama sehingga saling bertabrakan dan memboroskan kredit cloud.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>D. Strategi Adopsi Bertahap (Roadmap 30-60-90 Hari)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Adopsi Bertahap (Roadmap 30-60-90 Hari) — Merencanakan penerapan program kualitas data secara pragmatis mulai dari tabel paling kritis hingga cakupan menyeluruh.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian contoh penerapan gagasan monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 15D: Merencanakan penerapan program kualitas data secara pragmatis mulai dari tabel paling kritis hingga cakupan menyeluruh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang monitoring: data freshness dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Hari 1–30 (inventarisasi Tier-0/1, pasang freshness &amp; not_null/unique), Hari 31–60 (integrasi CI/CD &amp; alerting/runbook), Hari 61–90 (anomali, lineage, kontrak data).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti monitoring: data freshness, anomaly detection) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Metrik keberhasilan 90 hari: 100% tabel Tier-0 terpantau otomatis, MTTD &lt; 1 jam, minimal 1 kontrak aktif bersama tim produser.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur monitoring: data freshness, anomaly detection) diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi monitoring: data freshness, anomaly detection) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Mulai dari 5 tabel yang paling sering dikeluhkan pengguna bisnis agar tim langsung melihat nilai nyata dalam bulan pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monitoring: data freshness dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada monitoring: data freshness, anomaly detection), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data monitoring: data freshness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang monitoring: data freshness, anomaly detection) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pendekatan bertahap menghindarkan proyek kualitas data dari kelumpuhan analisis karena mencoba membenahi ratusan tabel sekaligus. Latihan: sesuaikan roadmap 30-60-90 untuk ukuran tim Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan implementasi praktis lintas industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan monitoring: data freshness, anomaly detection) untuk dipakai pada bab berikutnya, "Teknik analisis terkait monitoring: data freshness, anomaly detection)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monitoring: data freshness, anomaly detection) sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan penerapan khusus untuk ML dan regulasi pada Bab 16–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membekukan pengembangan fitur analitik baru selama berbulan-bulan demi membangun framework sempurna sebelum satu tes pun berjalan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menghindari Over-Engineering pada Sistem Kualitas Data</h3></summary>
+
+  <p><strong>Brief:</strong> Menghindari Over-Engineering pada Sistem Kualitas Data — Menjaga kesederhanaan, keterbacaan, dan daya tahan aturan uji agar tetap mudah diwariskan kepada anggota tim baru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 15E: Menjaga kesederhanaan, keterbacaan, dan daya tahan aturan uji agar tetap mudah diwariskan kepada anggota tim baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Prinsip YAGNI (You Aren&#x27;t Gonna Need It), menjaga rasio sinyal-ke-kebisingan tinggi, pembersihan rutin tes usang, dan dokumentasi singkat di samping kode.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan kebersihan suite: setiap kuartal audit dan hapus tes yang terus-menerus di-mute atau memeriksa kolom yang sudah tidak digunakan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Satu aturan SQL jernih yang dipahami seluruh tim jauh lebih berharga dibanding kerangka abstraksi berlapis yang hanya dipahami satu pembuatnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menyederhanakan 120 aturan rumit menjadi 45 pemeriksaan berprioritas tinggi meningkatkan kepercayaan tim terhadap setiap peringatan yang muncul. Latihan: identifikasi 3 tanda over-engineering pada contoh kode tes.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada kesederhanaan operasional kualitas data.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab evaluasi ekosistem sebelum masuk ke studi kasus khusus ML dan industri.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan terlalu banyak lapisan orkestrasi kustom sehingga tim lebih sering memperbaiki alat pemantau daripada memperbaiki data.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Teknik analisis terkait monitoring: data freshness, anomaly detection)</h2></summary>
+<summary><h2>Bab 16: Kualitas Data untuk Pipeline Machine Learning</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection); Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah; Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection); Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait monitoring: data freshness, anomaly detection) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjamin keandalan fitur, label, dan distribusi input agar model machine learning tidak mengalami degradasi diam-diam di produksi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>A. Training-Serving Skew dan Validasi Konsistensi Fitur</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Training-Serving Skew dan Validasi Konsistensi Fitur — Mendeteksi perbedaan perhitungan atau distribusi fitur antara lingkungan pelatihan historis dan layanan prediksi real-time.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 16A: Mendeteksi perbedaan perhitungan atau distribusi fitur antara lingkungan pelatihan historis dan layanan prediksi real-time.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok hubungan dasar monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Penyebab skew (logika transformasi ganda, perbedaan zona waktu, data leakage), pengujian paritas fitur batch vs streaming, dan feature store checks.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Paritas fitur: |f_offline(x) - f_online(x)| &lt;= epsilon (misal 1e-6 untuk numerik) pada sampel entitas identik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji regresi 100 pengguna acak dengan membandingkan nilai fitur di tabel pelatihan dan API inferensi; setiap selisih &gt; 0,01% wajib menggagalkan rilis model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem registri skema Avro menegakkan evolusi skema peristiwa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Model rekomendasi e-commerce turun CTR 18% karena nilai fitur `rata_rata_belanja_30h` di produksi dihitung memakai jam UTC sedangkan saat training memakai WIB. Latihan: daftar 4 potensi skew pada model churn.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada aspek kualitas data input ML; arsitektur serving model dibahas pada buku MLOps.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, monitoring: data freshness, anomaly detection) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Ke depan, hasilnya diteruskan ke "Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait monitoring: data freshness, anomaly detection) dengan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memanfaatkan deteksi drift PSI dari Bab 11D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada monitoring: data freshness, anomaly detection), kekeliruan khas pembaca adalah tertukar antara monitoring: data freshness dan anomaly detection), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan pra-pemrosesan fitur dengan skrip Python terpisah di produksi tanpa pengujian paritas terhadap pipeline pelatihan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah</h3></summary>
+  <summary><h3>B. Deteksi Data Leakage pada Dataset Pelatihan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Data Leakage pada Dataset Pelatihan — Mencegah masuknya informasi masa depan atau variabel target ke dalam fitur pelatihan yang membuat akurasi evaluasi menipu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monitoring: data freshness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16B: Mencegah masuknya informasi masa depan atau variabel target ke dalam fitur pelatihan yang membuat akurasi evaluasi menipu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme monitoring: data freshness dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Temporal leakage, target leakage, duplikasi entitas antara train/validation/test split, dan aturan validasi batas waktu (`feature_time &lt;= label_time`).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Invarian anti-leakage: `max(feature_event_timestamp) &lt;= prediction_cutoff_timestamp` untuk seluruh baris pelatihan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Flink memproses aliran berdasar waktu kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jalankan kueri SQL/GX untuk memastikan irisan `user_id` atau `transaction_id` antar split train dan test bernilai tepat 0 pada evaluasi berbasis entitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah model deteksi penipuan meraih AUC 0,99 saat eksperimen namun gagal di produksi karena kolom `alasan_blokir` ikut masuk sebagai fitur. Latihan: tulis 3 aturan uji otomatis untuk mencegah leakage.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pengujian kualitas dataset ML sebelum pelatihan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait monitoring: data freshness, anomaly detection) dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi aturan lintas kolom Bab 3D untuk kasus khusus ML.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada monitoring: data freshness, anomaly detection), kekeliruan khas pembaca adalah tertukar antara monitoring: data freshness dan anomaly detection), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan random split biasa pada data deret waktu (time-series) sehingga informasi masa depan bocor ke set pelatihan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>C. Kualitas Label, Ketidakseimbangan Kelas, dan Missing Features</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait monitoring: data freshness, anomaly detection).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok kegagalan model monitoring: data freshness pada subbab ini</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (monitoring: data freshness; anomaly detection)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait monitoring: data freshness, anomaly detection) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: registri skema Avro menegakkan evolusi skema peristiwa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Airflow mengorkestrasi pekerjaan yang saling bergantung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme monitoring: data freshness, anomaly detection) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait monitoring: data freshness, anomaly detection) dengan pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kualitas Label, Ketidakseimbangan Kelas, dan Missing Features — Memantau keterlambatan label (label delay), rasio kelas target, serta dampaknya terhadap pembaruan model otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monitoring: data freshness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16C: Memantau keterlambatan label (label delay), rasio kelas target, serta dampaknya terhadap pembaruan model otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai monitoring: data freshness dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Perubahan class balance (target drift), noisy labels, batas maksimum nilai NULL fitur sebelum fallback ke prediksi default, dan audit label manusia.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — monitoring: data freshness; anomaly detection) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait monitoring: data freshness, anomaly detection), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio kelas: `pos_rate = count(y=1) / count(y)`. Beri peringatan jika `pos_rate` bergeser &gt; 25% dari baseline historis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika model deteksi spam biasanya memprediksi 4% pesan sebagai spam namun tiba-tiba rasio fitur kosong melonjak 30%, aktifkan fallback aman alih-alih memblokir pengguna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pemantauan label mengungkap 12% label churn palsu akibat kegagalan webhook pencatatan perpanjangan langganan. Latihan: rancang checklist 5 pemeriksaan kualitas label sebelum retraining otomatis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada validasi data label dan input fitur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Airflow mengorkestrasi pekerjaan yang saling bergantung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga kesehatan siklus umpan balik data ML di produksi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada monitoring: data freshness, anomaly detection) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjalankan retraining model terjadwal secara membabi buta pada data yang sedang mengalami insiden kualitas hulu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)</h3></summary>
+  <summary><h3>D. Validasi Payload Inferensi Real-Time dan Fallback Aman</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait monitoring: data freshness, anomaly detection).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait monitoring: data freshness dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah monitoring: data freshness, anomaly detection), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monitoring: data freshness, anomaly detection).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada monitoring: data freshness, anomaly detection), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait monitoring: data freshness, anomaly detection) yang memuat monitoring: data freshness: diketahui dan ditanyakan ditulis lebih dulu, pakem registri skema Avro menegakkan evolusi skema peristiwa diterapkan pada monitoring: data freshness, anomaly detection) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monitoring: data freshness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada monitoring: data freshness, anomaly detection), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan monitoring: data freshness, anomaly detection)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Validasi Payload Inferensi Real-Time dan Fallback Aman — Memeriksa kelengkapan, tipe, dan rentang nilai input sebelum masuk ke fungsi inferensi model tanpa menambah latensi berlebih.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monitoring: data freshness, anomaly detection) secara tepat dalam rangkaian teknik analisis terkait monitoring: data freshness, anomaly detection). Pada akhir subbab, pembaca sanggup membedakan monitoring: data freshness dari anomaly detection) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait monitoring: data freshness, anomaly detection).</p>
+  <p>Hasil belajar 16D: Memeriksa kelengkapan, tipe, dan rentang nilai input sebelum masuk ke fungsi inferensi model tanpa menambah latensi berlebih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan monitoring: data freshness dalam teknik analisis terkait monitoring: data freshness, anomaly detection)</li>
-    <li>Pokok anomaly detection) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Validasi skema ringan di edge API, clipping nilai ekstrem sesuai domain training, metrik tingkat penolakan input, dan pencatatan sampel anomali asinkron.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: monitoring: data freshness, anomaly detection) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — monitoring: data freshness; anomaly detection) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait monitoring: data freshness, anomaly detection). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target overhead validasi inferensi &lt; 2–5 ms per request; catat metrik `missing_feature_rate` dan `out_of_range_rate` ke monitoring.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada monitoring: data freshness, anomaly detection) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal monitoring: data freshness, anomaly detection) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan aturan clipping atau imputasi eksplisit tercatat: bila fitur `usia` bernilai negatif atau &gt; 120, tandai flag anomali dan arahkan ke jalur fallback aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait monitoring: data freshness, anomaly detection) diambil kasus yang memuat monitoring: data freshness, lalu monitoring: data freshness, anomaly detection) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monitoring: data freshness dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga monitoring: data freshness, anomaly detection) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Validasi input di gateway API mencegah exception pembagian nol yang sempat mematikan layanan estimasi waktu pengiriman saat aplikasi klien lama mengirim null. Latihan: susun kebijakan fallback untuk 3 fitur utama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait monitoring: data freshness, anomaly detection) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pengamanan kualitas data saat inferensi real-time.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait monitoring: data freshness, anomaly detection)" sebagai bekal masuk; tanpa bekal itu, monitoring: data freshness, anomaly detection) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait monitoring: data freshness, anomaly detection) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi (data pipeline production)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait monitoring: data freshness, anomaly detection) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi strategi validasi streaming pada Bab 4B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada monitoring: data freshness, anomaly detection), kekeliruan khas pembaca adalah tertukar antara monitoring: data freshness dan anomaly detection), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan nilai NaN atau kategori baru tak dikenal langsung masuk ke model linear/neural hingga menghasilkan prediksi tak masuk akal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Reprodusibilitas Dataset dan Versioning untuk Audit ML</h3></summary>
+
+  <p><strong>Brief:</strong> Reprodusibilitas Dataset dan Versioning untuk Audit ML — Mengaitkan setiap model produksi dengan versi dataset, snapshot fitur, dan hasil laporan validasi kualitas yang tepat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 16E: Mengaitkan setiap model produksi dengan versi dataset, snapshot fitur, dan hasil laporan validasi kualitas yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penguncian snapshot tabel (time travel), metadata hash dataset, pelacakan garis keturunan fitur ke model, dan penyimpanan laporan validasi bersama registry model.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas artefak ML: `(model_version, dataset_snapshot_id, validation_suite_sha, validation_passed: true)`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebelum mempromosikan model baru ke produksi, wajibkan lampiran hasil `checkpoint_result.success == true` pada metadata rilis model.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat regulator meminta penjelasan keputusan kredit enam bulan lalu, tim ML langsung merekonstruksi data input persis seperti saat pelatihan berlangsung. Latihan: rancang metadata audit untuk satu rilis model.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas integrasi kualitas data dalam tata kelola audit ML.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan penyimpanan riwayat validasi Bab 4E dan konsep snapshot lakehouse.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menimpa tabel fitur pelatihan secara destruktif sehingga eksperimen model bulan lalu tidak pernah dapat diulang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Besaran dan hubungan kunci pada aplikasi (data pipeline production)</h2></summary>
+<summary><h2>Bab 17: Studi Kasus Penerapan Kualitas Data di Industri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (data pipeline production); Batas keabsahan dan kegagalan model aplikasi (data pipeline production); Salah tafsir yang lazim mengenai aplikasi (data pipeline production). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi (data pipeline production) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data pipeline production) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (data pipeline production) dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: lakehouse menggabungkan danau dan gudang (Delta, Iceberg). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (data pipeline production) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (data pipeline production) dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menelaah penerapan nyata pengujian dan pemantauan data pada sektor keuangan, e-commerce, kesehatan, dan telekomunikasi.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>A. Sektor Keuangan &amp; Fintech: Rekonsiliasi Ledger dan KYC</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Sektor Keuangan &amp; Fintech: Rekonsiliasi Ledger dan KYC — Memastikan akurasi mutlak pada catatan saldo ganda (double-entry ledger), kepatuhan pelaporan regulator, dan validasi identitas nasabah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (data pipeline production) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 17A: Memastikan akurasi mutlak pada catatan saldo ganda (double-entry ledger), kepatuhan pelaporan regulator, dan validasi identitas nasabah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Pokok hubungan dasar aplikasi (data pipeline production) pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Invarian debit = kredit, deteksi duplikasi transaksi pembayaran, validasi format NIK/NPWP/email KYC, serta bukti audit harian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aturan ledger wajib: `SUM(debit_amount) - SUM(credit_amount) == 0` untuk setiap `journal_id` dan setiap akhir hari kerja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika selisih ledger &gt; Rp0, hentikan penutupan buku otomatis, isolasi `journal_id` bermasalah, dan kirim eskalasi SEV-1 ke tim rekonsiliasi keuangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bank digital menghilangkan selisih rekonsiliasi harian antar gateway pembayaran dengan memasang uji SodaCL dan dbt singular test sebelum laporan regulator terbit. Latihan: susun 6 aturan kualitas utama untuk tabel transfer dana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Ruang subbab sebelumnya ("Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh skenario industri fungsional; regulasi spesifik per negara wajib dirujuk ke ketentuan otoritas keuangan setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (data pipeline production) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan konsep akurasi (Bab 1C), rekonsiliasi (Bab 8C), dan SLA ketat (Bab 14B).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (data pipeline production) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Airflow mengorkestrasi pekerjaan yang saling bergantung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan ambang toleransi pembulatan longgar pada transaksi keuangan bernilai besar tanpa melacak selisih sen/rupiah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>B. E-Commerce &amp; Ritel: Inventori, Harga, dan Analitik Funnel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data pipeline production) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Pokok kegagalan model aplikasi (data pipeline production) pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data pipeline production) dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data pipeline production) bertumpu pada pakem kelompok ini: Airflow mengorkestrasi pekerjaan yang saling bergantung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data pipeline production) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (data pipeline production) diambil kasus yang memuat aplikasi (data pipeline production), lalu aplikasi (data pipeline production) dikerjakan mengikuti pakem Spark memproses batch lewat DAG operasi terdistribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data pipeline production) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data pipeline production) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (data pipeline production)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (data pipeline production) dengan pakem Flink memproses aliran berdasar waktu kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi (data pipeline production)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> E-Commerce &amp; Ritel: Inventori, Harga, dan Analitik Funnel — Melindungi pengalaman belanja pelanggan dan ketepatan laporan GMV dari kesalahan sinkronisasi katalog, stok negatif, dan bot klik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data pipeline production) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production).</p>
+  <p>Hasil belajar 17B: Melindungi pengalaman belanja pelanggan dan ketepatan laporan GMV dari kesalahan sinkronisasi katalog, stok negatif, dan bot klik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (data pipeline production) dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; dimensi hitung terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Validasi stok &gt;= 0, konsistensi harga lintas mata uang, deteksi lonjakan trafik bot pada log klik, serta freshness laporan penjualan flash sale.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — aplikasi (data pipeline production) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konsistensi funnel: `count(purchase) &lt;= count(add_to_cart) &lt;= count(view_item)` pada sesi valid yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pantau rasio konversi tiap 15 menit saat promosi besar; penurunan konversi tajam tanpa penurunan trafik sering menandakan error pencatatan event checkout.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ritel omnichannel mencegah penjualan berlebih (overselling) dengan menambahkan alert freshness 5 menit pada pipeline sinkronisasi stok gudang. Latihan: rancang 5 pemeriksaan kualitas untuk tabel pesanan ritel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (data pipeline production)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kualitas data operasional dan analitik ritel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan pemantauan musiman (Bab 11C) dengan pola circuit breaker (Bab 4C).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (data pipeline production) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (registri skema Avro menegakkan evolusi skema peristiwa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pemfilteran trafik bot dari log klik sehingga metrik konversi dan rekomendasi produk terdistorsi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/data-quality-testing">dbt Data Quality Testing</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>C. Kesehatan &amp; Riset Klinis: Integritas Rekam Medis dan Privasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kesehatan &amp; Riset Klinis: Integritas Rekam Medis dan Privasi — Menjaga keutuhan data pasien, validasi satuan pengukuran klinis, serta pengamanan kolom sensitif dalam laporan validasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data pipeline production) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (data pipeline production).</p>
+  <p>Hasil belajar 17C: Menjaga keutuhan data pasien, validasi satuan pengukuran klinis, serta pengamanan kolom sensitif dalam laporan validasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (data pipeline production) dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Kerangka: Flink memproses aliran berdasar waktu kejadian; kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Validasi rentang fisiologis wajar, konsistensi kode diagnosis standar (ICD-10), masking PII/PHI pada Data Docs dan tabel `store_failures`, serta audit akses.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gunakan mode `result_format=&#x27;BOOLEAN_ONLY&#x27;` atau masking hash untuk kolom identitas pasien pada setiap log pengujian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Spark memproses batch lewat DAG operasi terdistribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa bahwa tanggal pulang rawat inap tidak mendahului tanggal masuk, serta berat/tinggi badan berada dalam rentang biologis wajar untuk usia pasien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Rumah sakit meningkatkan keandalan riset klinis setelah menertibkan pencampuran satuan suhu Celsius/Fahrenheit dan mg/dL vs mmol/L melalui validasi otomatis. Latihan: tentukan aturan pengamanan privasi untuk log validasi data medis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (data pipeline production). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (data pipeline production)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada kualitas data teknis; keputusan medis klinis dan kepatuhan hukum penuh berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyoroti kehati-hatian penyimpanan log hasil uji dari Bab 6A dan 7C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak nama lengkap dan hasil tes pasien secara mentah ke pesan Slack atau log CI saat uji format gagal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>D. Telekomunikasi &amp; IoT: Volume Masif dan Sensor Rusak</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Telekomunikasi &amp; IoT: Volume Masif dan Sensor Rusak — Mengelola kualitas data miliaran rekaman per hari dari menara jaringan atau perangkat sensor dengan gangguan koneksi lapangan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data pipeline production) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 17D: Mengelola kualitas data miliaran rekaman per hari dari menara jaringan atau perangkat sensor dengan gangguan koneksi lapangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production) dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: lakehouse menggabungkan danau dan gudang (Delta, Iceberg)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Validasi streaming sampling (5%), deteksi sensor beku (stuck-at-constant value), penanganan data terlambat, dan kontrol biaya scan partisi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data pipeline production) sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (aplikasi (data pipeline production)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (data pipeline production) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Deteksi sensor beku: `stddev(value_over_last_24_hours) == 0` dan `count &gt; 0` menandakan sensor terus mengirim angka identik akibat gangguan perangkat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data pipeline production) diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data pipeline production) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gabungkan validasi skema 100% di ingestion dengan pemantauan agregat per perangkat per jam agar biaya komputasi tetap proporsional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data pipeline production) dari awal sampai akhir: rumusan soal, penerapan pakem Spark memproses batch lewat DAG operasi terdistribusi pada aplikasi (data pipeline production), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data pipeline production) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data pipeline production) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Operator jaringan mendeteksi 180 sensor suhu ruang server macet karena uji varians nol berjalan otomatis tiap jam. Latihan: pilih strategi sampling dan windowing untuk 10 juta event IoT/menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (data pipeline production)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penanganan kualitas data volume tinggi di industri IoT/telko.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (data pipeline production)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data pipeline production) sebagai bahan mentahnya.</p>
+  <p>Menerapkan teknik streaming (Bab 4B) dan sampling cerdas (Bab 3E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memantau apakah sensor aktif mengirim pesan tanpa memeriksa apakah nilai yang dikirim selalu statis atau tidak masuk akal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>; <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (data pipeline production)</h3></summary>
+  <summary><h3>E. Ringkasan Pelajaran Lintas Industri dan Pola Sukses Bersama</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ringkasan Pelajaran Lintas Industri dan Pola Sukses Bersama — Menarik prinsip universal yang konsisten muncul pada seluruh implementasi kualitas data yang berhasil.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data pipeline production) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (data pipeline production). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data pipeline production) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 17E: Menarik prinsip universal yang konsisten muncul pada seluruh implementasi kualitas data yang berhasil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (data pipeline production) dalam besaran dan hubungan kunci pada aplikasi (data pipeline production)</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Mulai dari dampak bisnis tertinggi, integrasi shift-left dengan produser, visibilitas lineage, komunikasi insiden manusiawi, dan kesederhanaan aturan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (data pipeline production), dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (data pipeline production) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (data pipeline production), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiga metrik universal: cakupan tabel Tier-0/1, MTTD/MTTR insiden, dan rasio deteksi internal vs keluhan pengguna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (data pipeline production).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (data pipeline production), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun evaluasi setengah halaman per domain yang menyandingkan 3 masalah kualitas paling sering terjadi dengan 3 pengaman otomatis yang telah terpasang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (data pipeline production) yang memuat aplikasi (data pipeline production): diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada aplikasi (data pipeline production) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (data pipeline production) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (data pipeline production), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Organisasi di berbagai industri menunjukkan pola serupa: investasi kecil pada deteksi dini selalu jauh lebih murah daripada pemadaman darurat di akhir bulan. Latihan: rangkum 3 prinsip prioritas untuk organisasi Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi (data pipeline production) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sintesis studi kasus sebelum masuk ke proyek akhir terpadu di Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (data pipeline production)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data pipeline production) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi (data pipeline production) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan seluruh teori dan praktik Bab 1–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meniru mentah-mentah arsitektur kompleks perusahaan raksasa tanpa menyesuaikannya dengan skala tim dan kebutuhan bisnis sendiri.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://www.conduktor.io/glossary/great-expectations-data-testing-framework">Great Expectations Testing Framework</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</h2></summary>
+<summary><h2>Bab 18: Proyek Akhir Terpadu — Membangun Pipeline Kualitas Data End-to-End</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini; Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness; Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness; Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian data quality (completeness dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (data quality (completeness; accuracy; consistency) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data quality (completeness, accuracy, consistency, timeliness meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Merangkai seluruh komponen dari profiling, penulisan aturan, integrasi CI/CD, pemantauan anomali, lineage, hingga runbook menjadi satu sistem produksi utuh.</p>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness</h3></summary>
+  <summary><h3>A. Spesifikasi Kasus Proyek dan Pemetaan Tier Tabel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait data quality (completeness dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data quality (completeness, accuracy, consistency, timeliness, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data quality (completeness, accuracy, consistency, timeliness.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness yang memuat data quality (completeness: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada data quality (completeness, accuracy, consistency, timeliness baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data quality (completeness diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data quality (completeness, accuracy, consistency, timeliness, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Ruang subbab sebelumnya ("Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian data quality (completeness, accuracy, consistency, timeliness dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Flink memproses aliran berdasar waktu kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Spesifikasi Kasus Proyek dan Pemetaan Tier Tabel — Merumuskan skenario pipeline e-commerce mini (raw -&gt; staging -&gt; mart) lengkap dengan target SLA dan matriks prioritas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 18A: Merumuskan skenario pipeline e-commerce mini (raw -&gt; staging -&gt; mart) lengkap dengan target SLA dan matriks prioritas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang data quality (completeness dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Skema tabel `raw_orders`, `raw_customers`, `stg_orders`, `dim_customers`, dan `fct_daily_sales`; definisi pemilik dan target freshness.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target proyek: Tier-1 `fct_daily_sales` memiliki SLA freshness &lt;= 30 menit, kelengkapan PK 100%, akurasi rekonsiliasi selisih &lt;= 0,01%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun tabel spesifikasi mencakup: nama tabel, tier, kolom kunci, frekuensi muat, aturan kualitas wajib, serta kontak pemilik data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dataset simulasi berisi 5 cacat sengaja (duplikat order_id, NULL email, harga negatif, status typo, keterlambatan 4 jam) untuk menguji ketangguhan sistem. Latihan: siapkan spesifikasi 1 halaman proyek Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proyek terpadu berskala produksi ringan yang dapat dijalankan di laptop atau sandbox cloud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai data quality (completeness — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam data quality (completeness dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); kerangka kerja terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness") dan subbab berikutnya ("Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai data quality (completeness, accuracy, consistency, timeliness</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data quality (completeness, accuracy, consistency, timeliness secara tepat dalam rangkaian pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok data quality (completeness tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai data quality (completeness dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness</li>
-    <li>Pokok accuracy pada subbab ini</li>
-    <li>Pokok consistency pada subbab ini</li>
-    <li>Kerangka: Airflow mengorkestrasi pekerjaan yang saling bergantung; dimensi hitung terkait: registri skema Avro menegakkan evolusi skema peristiwa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti data quality (completeness, accuracy, consistency, timeliness sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — data quality (completeness; accuracy; consistency — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur data quality (completeness, accuracy, consistency, timeliness diringkas oleh pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi data quality (completeness, accuracy, consistency, timeliness pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus data quality (completeness dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada data quality (completeness, accuracy, consistency, timeliness, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data data quality (completeness yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang data quality (completeness, accuracy, consistency, timeliness dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam data quality (completeness, accuracy, consistency, timeliness" sebagai bekal masuk; tanpa bekal itu, data quality (completeness, accuracy, consistency, timeliness kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar data quality (completeness, accuracy, consistency, timeliness untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil data quality (completeness, accuracy, consistency, timeliness sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Data Quality: Testing dan Monitoring" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Rekayasa Data dan Pipeline). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Airflow mengorkestrasi pekerjaan yang saling bergantung diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem Spark memproses batch lewat DAG operasi terdistribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: registri skema Avro menegakkan evolusi skema peristiwa; dimensi hitung terkait: Spark memproses batch lewat DAG operasi terdistribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Rekayasa Data dan Pipeline — dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Spark memproses batch lewat DAG operasi terdistribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Flink memproses aliran berdasar waktu kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring dengan pakem registri skema Avro menegakkan evolusi skema peristiwa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mewujudkan teori prioritisasi Bab 2E dan SLA Bab 14B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung menulis skrip tes tanpa mendokumentasikan skema target, pemilik, dan kriteria lulus yang jelas.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Tahap 1: Data Profiling dan Penyusunan Suite Validasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 1: Data Profiling dan Penyusunan Suite Validasi — Menjalankan profiling awal pada data mentah lalu menulis kombinasi aturan dbt tests, Great Expectations, atau SodaCL.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 18B: Menjalankan profiling awal pada data mentah lalu menulis kombinasi aturan dbt tests, Great Expectations, atau SodaCL.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dbt mentransformasi dengan SQL di dalam gudang data; kerangka kerja terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Eksplorasi distribusi numerik/kategorikal, penulisan generic tests, 2 singular tests rekonsiliasi, 1 unit test SQL mock, dan aturan format email/nominal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cakupan minimal proyek: &gt;= 15 pemeriksaan aktif di seluruh lapisan staging hingga mart dengan pemisahan severity `warn` vs `error`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Flink memproses aliran berdasar waktu kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan kelima cacat sengaja pada dataset simulasi tertangkap tepat oleh aturan yang dirancang tanpa menghasilkan alarm palsu pada data bersih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Spark memproses batch lewat DAG operasi terdistribusi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan profiling awal mengungkap 2,3% nilai sentinel `&#x27;unknown&#x27;` pada kolom kota sebelum aturan `accepted_values` dikunci. Latihan: jalankan suite lengkap dan catat rasio keberhasilan tiap aturan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada tahap implementasi aturan kualitas proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem registri skema Avro menegakkan evolusi skema peristiwa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan praktik langsung Bab 3, Bab 5, Bab 7, dan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Flink memproses aliran berdasar waktu kejadian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melewatkan tahap profiling sehingga ambang validasi tidak sesuai dengan karakteristik data sampel sebenarnya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>; <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Tahap 2: Integrasi Quality Gate CI/CD dan Pola WAP</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: dbt mentransformasi dengan SQL di dalam gudang data</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Airflow mengorkestrasi pekerjaan yang saling bergantung pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Spark memproses batch lewat DAG operasi terdistribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 2: Integrasi Quality Gate CI/CD dan Pola WAP — Menghubungkan seluruh rangkaian uji ke alur Pull Request CI dan orkestrasi pipeline harian dengan mekanisme quarantine.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring.</p>
+  <p>Hasil belajar 18C: Menghubungkan seluruh rangkaian uji ke alur Pull Request CI dan orkestrasi pipeline harian dengan mekanisme quarantine.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dimensi hitung terkait: Flink memproses aliran berdasar waktu kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Workflow CI pada PR (sintaks, unit test, slim test), DAG terjadwal dengan circuit breaker, serta pemisahan baris gagal ke tabel `quarantine_orders`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Verifikasi gate: sengaja masukkan 1 bug duplikasi join pada cabang uji dan pastikan job CI otomatis gagal dengan pesan error yang jelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: registri skema Avro menegakkan evolusi skema peristiwa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konfigurasi langkah WAP: bangun `fct_daily_sales_stage`, jalankan suite validasi penuh, baru publikasikan ke `fct_daily_sales` bila seluruh check `error` lulus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Flink memproses aliran berdasar waktu kejadian pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji simulasi membuktikan pengguna BI tetap melihat snapshot bersih kemarin ketika batch cacat dikirim ke pipeline hari ini. Latihan: dokumentasikan screenshot/log kegagalan CI dan pemulihan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada integrasi otomatis proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem Airflow mengorkestrasi pekerjaan yang saling bergantung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Bab 4C, Bab 9A, dan Bab 9C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem registri skema Avro menegakkan evolusi skema peristiwa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan pipeline tetap mempublikasikan tabel produksi meskipun validasi tahap audit berstatus gagal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.conduktor.io/glossary/dbt-tests-and-data-quality-checks">dbt Tests and Data Quality Checks</a>; <a href="https://docs.greatexpectations.io/docs/0.18/oss/guides/validation/validate_data_overview/">Great Expectations Validation Workflow</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Tahap 3: Monitoring Freshness, Anomali, dan Lineage</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 3: Monitoring Freshness, Anomali, dan Lineage — Menambahkan pemantauan volume/freshness otomatis, satu detektor anomali berbasis Z-score/IQR, serta pelacakan lineage OpenLineage.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring.</p>
+  <p>Hasil belajar 18D: Menambahkan pemantauan volume/freshness otomatis, satu detektor anomali berbasis Z-score/IQR, serta pelacakan lineage OpenLineage.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Spark memproses batch lewat DAG operasi terdistribusi; kerangka kerja terkait: Airflow mengorkestrasi pekerjaan yang saling bergantung</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Jadwal cek freshness per jam, skrip pembanding volume terhadap baseline 7 hari, emisi event lineage dasar, dan deduplikasi pesan notifikasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Rekayasa Data dan Pipeline: dbt mentransformasi dengan SQL di dalam gudang data. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hasil monitoring: dasbor sederhana menampilkan status terkini tabel, nilai lag terakhir, dan riwayat 7 hari pass rate suite uji.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Airflow mengorkestrasi pekerjaan yang saling bergantung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Simulasikan penurunan volume 60% pada satu batch harian; verifikasi sistem membunyikan alert beserta informasi node hulu paling mungkin terdampak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem registri skema Avro menegakkan evolusi skema peristiwa pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kombinasi pengujian deterministik + detektor anomali + lineage menutup celah kegagalan baik yang diketahui maupun tak terduga. Latihan: uji skenario keterlambatan data 2 jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: data Quality: Testing dan Monitoring dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup komponen teknis operasional proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Rekayasa Data dan Pipeline. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem lakehouse menggabungkan danau dan gudang (Delta, Iceberg); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Mengoperasionalkan Bab 10, Bab 11, dan Bab 12 secara terpadu.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan monitoring tanpa menguji simulasi alert sehingga format pesan dan kanal tujuan baru ketahuan salah saat insiden nyata.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>; <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tahap 4: Penulisan Kontrak Data, Runbook, dan Presentasi Akhir</h3></summary>
+
+  <p><strong>Brief:</strong> Tahap 4: Penulisan Kontrak Data, Runbook, dan Presentasi Akhir — Melengkapi proyek teknis dengan kontrak data YAML, satu runbook pemulihan insiden, dan ringkasan metrik nilai bisnis.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 18E: Melengkapi proyek teknis dengan kontrak data YAML, satu runbook pemulihan insiden, dan ringkasan metrik nilai bisnis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Berkas `contract_orders.yml` berversi SemVer, runbook 1 halaman dengan kueri diagnostik, ringkasan hasil postmortem simulasi, dan checklist serah terima.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist selesai proyek: 1) Profiling terdokumentasi, 2) Suite uji 100% lulus di data bersih, 3) CI &amp; WAP aktif, 4) Alert &amp; lineage teruji, 5) Kontrak &amp; runbook tersedia.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun ringkasan eksekutif setengah halaman yang menunjukkan berapa jenis cacat data yang kini terblokir otomatis beserta estimasi penghematan jam kerja.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Serah terima proyek lengkap memudahkan tim lain mengadopsi arsitektur kualitas data yang sama untuk domain berikutnya. Latihan: lakukan simulasi tabletop insiden 20 menit menggunakan runbook Anda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup seluruh buku *Data Quality: Testing dan Monitoring*. Pengujian perangkat lunak aplikasi dibahas terpisah pada Buku 24–29.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 1–17 menjadi portofolio dan acuan implementasi nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengakhiri proyek tepat setelah skrip berjalan tanpa menyusun kontrak data dan panduan pemulihan operasional bagi tim.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.getdbt.com/blog/getting-started-data-quality-management">dbt Data Quality Management</a>; <a href="https://docs.soda.io/">Soda Data Quality Documentation</a>; <a href="https://openlineage.io/docs/">OpenLineage Specification Docs</a>.</p>
 
   </details>
 
