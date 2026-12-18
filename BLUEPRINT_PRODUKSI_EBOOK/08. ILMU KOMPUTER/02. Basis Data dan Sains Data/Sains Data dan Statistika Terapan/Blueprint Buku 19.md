@@ -1,5914 +1,3135 @@
-<h1>Statistik Inferensial: Uji-t dan ANOVA</h1>
+<h1>Blueprint Buku 19 — Statistik Inferensial: Uji-t dan ANOVA</h1>
+
+<p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Sains Data dan Statistika Terapan</code> &rsaquo; <code>Blueprint Buku 19.md</code>.</p>
+<p><strong>Batas Cakupan:</strong> Statistik inferensial (t-test, ANOVA, chi-square, korelasi Pearson/Spearman; p-value; confidence interval; power analysis); aplikasi (riset, A/B testing). TIDAK membahas regresi (dibahas di Buku 20)</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Mahasiswa sains data, analis data, peneliti kuantitatif, dan praktisi produk yang telah menguasai statistik deskriptif (Buku 18) serta dasar probabilitas untuk melakukan pengujian hipotesis, eksperimen A/B, dan analisis varian secara ketat.</p>
 
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> Statistik inferensial (t-test, ANOVA, chi-square, korelasi Pearson/Spearman; p-value; confidence interval; power analysis); aplikasi (riset, A/B testing). TIDAK membahas regresi (dibahas di Buku 20)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</h2></summary>
+<summary><h2>Bab 1: Dari Deskriptif ke Inferensial — Variabilitas Sampel</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menjembatani ringkasan sampel (Buku 18) menuju pengambilan kesimpulan populasi dengan memahami distribusi sampling, galat baku, dan Teorema Limit Pusat.</p>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Parameter Populasi vs Statistik Sampel dan Ketidakpastian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Parameter Populasi vs Statistik Sampel dan Ketidakpastian — Memahami mengapa setiap sampel acak menghasilkan estimasi berbeda dan mengapa statistik inferensial wajib mengukur ketidakpastian tersebut.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA.</p>
+  <p>Hasil belajar 1A: Memahami mengapa setiap sampel acak menghasilkan estimasi berbeda dan mengapa statistik inferensial wajib mengukur ketidakpastian tersebut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Inferensi statistik sebagai jembatan sampel ke populasi, bias seleksi vs variasi acak, serta syarat keterwakilan sampel acak.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Estimator titik: x-bar menduga mu, s menduga sigma, p-hat menduga p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung variasi sampel: jika dua tim mengambil masing-masing n=50 pelanggan secara acak, keduanya tidak akan memperoleh rata-rata identik hingga desimal kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Survei cepat 100 pengguna dari 500.000 pelanggan menunjukkan tingkat puas 74%; inferensi memberi rentang wajar bagi angka populasi sebenarnya. Latihan: bedakan sampling error vs measurement error.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada inferensi parametrik dan non-parametrik klasik; pemodelan regresi dibahas pada Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kelanjutan langsung dari statistik deskriptif Buku 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap nilai rata-rata dari satu sampel kecil pasti sama persis dengan nilai populasi tanpa melaporkan ketidakpastian.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Standard Error (SE) vs Standard Deviation (SD)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Standard Error (SE) vs Standard Deviation (SD) — Membedakan ukuran sebaran pengamatan individu (SD) dari ukuran ketelitian estimasi rata-rata sampel (SE).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1B: Membedakan ukuran sebaran pengamatan individu (SD) dari ukuran ketelitian estimasi rata-rata sampel (SE).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Rumus SE = s / sqrt(n), makna penurunan SE saat n meningkat 4x (SE turun 2x), serta kapan laporan wajib memakai SD vs SE.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SE(x-bar) = s / sqrt(n); SE(p-hat) = sqrt(p-hat * (1 - p-hat) / n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika s = 20 dan n = 100, maka SE = 20 / 10 = 2,0. Untuk memotong SE menjadi 1,0, ukuran sampel harus dinaikkan menjadi n = 400 (empat kali lipat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Banyak grafik makalah memakai error bar SE supaya batang tampak pendek dan meyakinkan padahal pembaca ingin tahu variasi individu (SD). Latihan: hitung SE untuk n = 25, 100, 400.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada konsep galat baku rata-rata dan proporsi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi penyebut langsung pada statistik uji-t dan lebar interval kepercayaan Bab 2–4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan SD dan SE dalam penulisan laporan dengan menulis &#x27;mean ± SE&#x27; seolah menjelaskan sebaran individu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Teorema Limit Pusat (Central Limit Theorem / CLT)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Teorema Limit Pusat (Central Limit Theorem / CLT) — Memahami mengapa distribusi rata-rata sampel mendekati bentuk normal lonceng meskipun populasi asal berpola miring ketika n cukup besar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1C: Memahami mengapa distribusi rata-rata sampel mendekati bentuk normal lonceng meskipun populasi asal berpola miring ketika n cukup besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Syarat independensi pengamatan, aturan praktis n &gt;= 30 (lebih besar bila populasi sangat miring), dan implikasinya terhadap uji-t/Z.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk n cukup besar: x-bar ~ N(mu, sigma^2 / n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Populasi waktu tunggu sangat miring kanan tetap menghasilkan rata-rata sampel mendekati normal ketika n = 50 hingga n = 100 per pengambilan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Simulasi Python 1.000 kali pengambilan sampel dari distribusi eksponensial memperlihatkan histogram rata-rata sampel berubah rapi menjadi lonceng. Latihan: identifikasi kasus di mana n=30 belum cukup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjelaskan intuisi operasional CLT tanpa pembuktian fungsi pembangkit momen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Membenarkan penggunaan interval kepercayaan dan uji rata-rata pada sampel besar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira CLT menyatakan bahwa data *mentah* individu ikut berubah menjadi distribusi normal saat sampel diperbesar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Distribusi t Student vs Distribusi Normal Baku (Z)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Distribusi t Student vs Distribusi Normal Baku (Z) — Memilih distribusi referensi yang tepat ketika standar deviasi populasi (sigma) tidak diketahui dan digantikan oleh SD sampel (s).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1D: Memilih distribusi referensi yang tepat ketika standar deviasi populasi (sigma) tidak diketahui dan digantikan oleh SD sampel (s).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Derajat bebas (df = n - 1), ekor lebih tebal pada distribusi t untuk sampel kecil, dan konvergensi menuju kurva Z saat df &gt; 30–100.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Statistik t = (x-bar - mu_0) / (s / sqrt(n)) dengan df = n - 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada alpha=0,05 dua sisi, nilai kritis Z = 1,960; pada distribusi t dengan df=5, nilai kritis melebar menjadi 2,571 demi mengakomodasi ketidakpastian `s`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menguji sampel laboratorium n=8 memakai nilai kritis Z akan meremehkan peluang salah menolak H0. Latihan: bandingkan t kritis untuk df = 5, 15, 30, dan 120.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan distribusi t sebelum digunakan penuh pada Bab 4–6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: statistik Inferensial: Uji-t dan ANOVA untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang p-value". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melengkapi standardisasi Z-score dari Buku 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tetap memakai angka keramat 1,96 untuk sampel sangat kecil (n &lt; 15) padahal standar deviasi populasi tidak diketahui.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Alur Kerja Baku Uji Inferensial 6 Langkah</h3></summary>
+
+  <p><strong>Brief:</strong> Alur Kerja Baku Uji Inferensial 6 Langkah — Menerapkan prosedur disiplin sebelum menjalankan fungsi statistik di perangkat lunak agar kesimpulan terhindar dari bias.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 1E: Menerapkan prosedur disiplin sebelum menjalankan fungsi statistik di perangkat lunak agar kesimpulan terhindar dari bias.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>1) Rumuskan H0/H1, 2) Tetapkan alpha dan ukuran efek minimum, 3) Verifikasi asumsi, 4) Hitung statistik uji &amp; p-value, 5) Hitung CI &amp; effect size, 6) Tarik kesimpulan dalam konteks domain.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selalu dokumentasikan alpha (misal 0,05) dan arah uji (satu sisi vs dua sisi) *sebelum* melihat data.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengurutan tegas mencegah kebiasaan mengubah uji dua sisi menjadi satu sisi hanya karena p-value awal bernilai 0,06.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Peneliti medis mendaftarkan protokol uji (pre-registration) agar langkah 1–3 tidak bergeser saat hasil awal keluar. Latihan: terapkan 6 langkah pada satu skenario perbandingan produk.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kerangka kerja konsisten untuk seluruh Bab 2–17.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan hipotesis (Bab 2), CI (Bab 3), dan power (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memanggil fungsi `scipy.stats` lalu mencari-cari penjelasan hipotesis setelah melihat nilai p &lt; 0,05.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang p-value</h2></summary>
+<summary><h2>Bab 2: Logika Uji Hipotesis, p-Value, dan Kesalahan Keputusan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian p-value dan kedudukannya dalam bab ini; Mekanisme p-value langkah demi langkah; Penerapan p-value pada kasus nyata; Pertanyaan terbuka terkait p-value. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang p-value sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian p-value dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian p-value dalam sejarah perkembangan pemahaman tentang p-value</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme p-value langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang p-value. Ke depan, hasilnya diteruskan ke "Mekanisme p-value langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang p-value dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memahami makna sejati hipotesis nol, nilai p, risiko kesalahan Tipe I/II, serta perbedaan signifikansi statistik dari signifikansi praktis.</p>
 
   <details>
-  <summary><h3>B. Mekanisme p-value langkah demi langkah</h3></summary>
+  <summary><h3>A. Hipotesis Nol (H0) dan Hipotesis Alternatif (H1)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Hipotesis Nol (H0) dan Hipotesis Alternatif (H1) — Merumuskan pasangan hipotesis yang saling eksklusif, dapat diuji secara matematis, dan berfokus pada parameter populasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 2A: Merumuskan pasangan hipotesis yang saling eksklusif, dapat diuji secara matematis, dan berfokus pada parameter populasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme p-value langkah demi langkah dalam sejarah perkembangan pemahaman tentang p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Notasi H0: mu_1 = mu_2 vs H1: mu_1 != mu_2 (dua sisi) atau &gt; / &lt; (satu sisi), alasan selalu menyebut parameter populasi bukan statistik sampel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>H0 selalu memuat tanda kesamaan (=, &lt;=, &gt;=) sebagai posisi awal &#x27;tidak ada efek atau perbedaan&#x27;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada eksperimen tombol checkout baru, H0: p_baru = p_lama dan H1: p_baru != p_lama (direkomendasikan dua sisi untuk menangkap efek baik maupun buruk).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji satu sisi yang ceroboh bisa melewatkan penurunan konversi drastis sebesar -20% karena hanya menguji arah kenaikan. Latihan: tulis pasangan H0/H1 untuk 4 kasus riset.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian p-value dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan p-value pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perumusan hipotesis klasik frequentist.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian p-value dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan p-value pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang p-value dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langkah 1 dari alur baku Bab 1E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis hipotesis menggunakan statistik sampel seperti `x-bar_1 != x-bar_2` alih-alih parameter populasi `mu_1 != mu_2`.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan p-value pada kasus nyata</h3></summary>
+  <summary><h3>B. Makna Sebenarnya dan Salah Tafsir p-Value</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Makna Sebenarnya dan Salah Tafsir p-Value — Menafsirkan nilai p secara akurat sebagai probabilitas data (atau lebih ekstrem) jika H0 benar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 2B: Menafsirkan nilai p secara akurat sebagai probabilitas data (atau lebih ekstrem) jika H0 benar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan p-value pada kasus nyata dalam sejarah perkembangan pemahaman tentang p-value</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Definisi kondisional P(data ekstrem | H0 benar), mengapa p-value BUKAN P(H0 benar), dan bukan ukuran besar efek.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>p = P(T_stat &gt;= t_obs | H0 benar) untuk uji ekor kanan (kali 2 pada uji simetris dua sisi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika p = 0,03, artinya apabila tidak ada perbedaan nyata di populasi, kita hanya akan melihat hasil seekstrem ini dalam 3 dari 100 eksperimen ulang acak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pernyataan keliru &#x27;ada peluang 97% obat bekerja&#x27; sering muncul karena membalik probabilitas bersyarat P(D|H0) menjadi P(H0|D). Latihan: koreksi 3 kalimat tafsir p-value yang salah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang p-value. Ruang subbab sebelumnya ("Mekanisme p-value langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi frequentist sesuai prinsip ASA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme p-value langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang p-value dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendasari seluruh pengambilan keputusan uji pada Bab 4–11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menafsirkan p = 0,04 sebagai &#x27;efeknya kuat&#x27; atau p = 0,07 sebagai &#x27;bukti pasti tidak ada efek&#x27;.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait p-value</h3></summary>
+  <summary><h3>C. Kesalahan Tipe I (alpha) dan Tipe II (beta)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kesalahan Tipe I (alpha) dan Tipe II (beta) — Menyeimbangkan risiko positif palsu dan negatif palsu sesuai biaya nyata dari masing-masing keputusan salah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 2C: Menyeimbangkan risiko positif palsu dan negatif palsu sesuai biaya nyata dari masing-masing keputusan salah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait p-value dalam sejarah perkembangan pemahaman tentang p-value</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Tabel kontingensi 2x2 keputusan uji, alpha (false positive, umum 0,05), beta (false negative, umum 0,20), dan statistical power (1 - beta = 0,80).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>alpha = P(Tolak H0 | H0 benar); beta = P(Gagal tolak H0 | H1 benar); Power = 1 - beta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada sistem deteksi cacat keselamatan pesawat, biaya beta (gagal menangkap bahaya) jauh lebih besar sehingga toleransi dirancang ketat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim produk memilih alpha = 0,01 pada perubahan berisiko tinggi agar tidak meluncurkan fitur mahal hanya karena kebetulan statistik. Latihan: identifikasi mana kesalahan Tipe I dan II pada 3 kasus industri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang p-value. Ruang subbab sebelumnya ("Penerapan p-value pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas konsep risiko kesalahan uji tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan p-value pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menjadi masukan utama analisis power dan ukuran sampel pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan alpha menjadi 0,001 tanpa menambah ukuran sampel `n`, sehingga nilai beta melonjak dan uji kehilangan daya deteksi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam p-value</h3></summary>
+  <summary><h3>D. Signifikansi Statistik vs Signifikansi Praktis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Signifikansi Statistik vs Signifikansi Praktis — Menilai apakah perbedaan yang memiliki p &lt; 0,05 benar-benar cukup besar dan bernilai untuk ditindaklanjuti secara bisnis atau klinis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 2D: Menilai apakah perbedaan yang memiliki p &lt; 0,05 benar-benar cukup besar dan bernilai untuk ditindaklanjuti secara bisnis atau klinis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam p-value dalam sejarah perkembangan pemahaman tentang p-value</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Bahaya sampel sangat besar (n = 1.000.000 membuat selisih mikro 0,01% menjadi p &lt; 0,0001), serta penetapan Minimum Detectable Effect (MDE).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Selalu laporkan tiga serangkai: `(p-value, estimasi selisih + 95% CI, effect size)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Eksperimen 2 juta pengunjung menghasilkan kenaikan konversi dari 5,00% menjadi 5,02% (p=0,002); secara bisnis selisih 0,02% tidak sebanding dengan biaya pemeliharaan fitur baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menetapkan ambang praktis minimal +0,5 poin persentase sebelum A/B test melindungi tim dari merilis kompleksitas tanpa dampak finansial nyata. Latihan: nilai 3 hasil uji berdasarkan keduanya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi praktis hasil inferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang p-value untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada p-value". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang p-value dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung keputusan rilis pada studi kasus A/B testing Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan nilai p &lt; 0,05 sebagai satu-satunya alasan peluncuran fitur tanpa mengecek besar selisih dan biaya operasionalnya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Masalah Multiple Comparisons dan Koreksi Bonferroni / BH</h3></summary>
+
+  <p><strong>Brief:</strong> Masalah Multiple Comparisons dan Koreksi Bonferroni / BH — Mengendalikan lonjakan alarm palsu ketika melakukan banyak uji hipotesis secara bersamaan pada satu eksperimen atau dataset.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2E: Mengendalikan lonjakan alarm palsu ketika melakukan banyak uji hipotesis secara bersamaan pada satu eksperimen atau dataset.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Inflasi family-wise error rate `1 - (1 - alpha)^m`, koreksi Bonferroni (`alpha / m`), serta kontrol False Discovery Rate Benjamini-Hochberg (FDR).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan alpha = 0,05 dan m = 20 uji independen, peluang minimal 1 hasil positif palsu = 1 - 0,95^20 = 64,2%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada koreksi Bonferroni untuk 10 perbandingan pasangan, gunakan ambang baru alpha_adj = 0,05 / 10 = 0,005 per uji.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menguji 15 metrik bisnis sekaligus dalam satu dashboard A/B test hampir pasti memunculkan 1 angka &#x27;hijau palsu&#x27; akibat kebetulan. Latihan: hitung FWER dan ambang Bonferroni untuk m = 5 dan m = 12.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar pengendalian error ganda; uji post-hoc ANOVA khusus dibahas pada Bab 8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Prinsip penting bagi eksperimen multi-varian dan post-hoc ANOVA.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya 1 uji yang kebetulan memiliki p = 0,04 sambil menyembunyikan 19 uji lain yang gagal signifikan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada p-value</h2></summary>
+<summary><h2>Bab 3: Estimasi Interval dan Confidence Interval (CI)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian p-value dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar p-value; Mekanisme p-value langkah demi langkah; Penerapan p-value pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada p-value sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian p-value dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Pada akhir subbab, pembaca sanggup membedakan p-value dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada p-value.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian p-value dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada p-value. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada p-value. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada p-value dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menyajikan estimasi rentang yang jujur dan informatif untuk rata-rata, selisih dua rata-rata, serta proporsi populasi.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar p-value</h3></summary>
+  <summary><h3>A. Konstruksi dan Interpretasi Benar Confidence Interval 95%</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konstruksi dan Interpretasi Benar Confidence Interval 95% — Memahami makna frekuensi jangka panjang CI 95% sebagai prosedur penangkapan parameter, bukan probabilitas tetap setelah satu sampel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 3A: Memahami makna frekuensi jangka panjang CI 95% sebagai prosedur penangkapan parameter, bukan probabilitas tetap setelah satu sampel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Pokok hubungan dasar p-value pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Rumus `estimasi ± nilai_kritis * SE`, margin of error (MOE), dan perbedaan makna sebelum vs sesudah pengambilan sampel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CI 95% untuk rata-rata: `x-bar ± t_{0,025, df} * (s / sqrt(n))`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika x-bar = 50, s = 12, n = 36 (df=35, t≈2,03), maka SE = 2,0 dan MOE = 4,06 → CI 95% = [45,94; 54,06].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pernyataan tepat: &#x27;Bila prosedur sampling diulang 100 kali, sekitar 95 dari interval yang terbentuk akan memuat rata-rata populasi sebenarnya.&#x27; Latihan: hitung CI 95% dan 99% dari satu sampel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian p-value dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme p-value langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi interval kepercayaan frequentist.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian p-value dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme p-value langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menjadi pasangan wajib p-value dalam setiap laporan hasil uji.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada p-value rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada p-value. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengatakan &#x27;ada peluang 95% parameter populasi berada di dalam angka [45,94; 54,06] yang sudah terhitung ini&#x27;.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme p-value langkah demi langkah</h3></summary>
+  <summary><h3>B. Hubungan Erat Confidence Interval dan Uji Hipotesis Dua Sisi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Hubungan Erat Confidence Interval dan Uji Hipotesis Dua Sisi — Memakai rentang CI untuk langsung membaca hasil uji dua sisi sekaligus menilai ketepatan (presisi) estimasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 3B: Memakai rentang CI untuk langsung membaca hasil uji dua sisi sekaligus menilai ketepatan (presisi) estimasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme p-value langkah demi langkah dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Aturan nol di dalam vs di luar CI 95% untuk selisih dua kelompok, serta keunggulan CI dalam memperlihatkan lebar ketidakpastian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada uji dua sisi alpha=0,05: jika nilai H0 (misal 0) berada di *luar* CI 95%, maka p &lt; 0,05 (tolak H0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selisih konversi +2,0% dengan CI 95% [-0,3%; +4,3%] tidak signifikan (memuat 0), tetapi memberi tahu bahwa efek sebesar +4,3% masih mungkin terjadi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Visualisasi forest plot menampilkan titik estimasi dan garis CI 95% memudahkan pembaca membandingkan 5 varian sekaligus dalam satu pandangan. Latihan: putuskan tolak/gagal tolak H0 dari 4 contoh CI.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar p-value") dan subbab berikutnya ("Penerapan p-value pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada kesesuaian taraf alpha dan tingkat kepercayaan 1-alpha.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan p-value pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada p-value dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani Bab 3 ke seluruh bab uji-t (Bab 4–6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap CI yang sangat lebar dan memuat nol sebagai &#x27;bukti bahwa kedua perlakuan setara&#x27;.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan p-value pada kasus nyata</h3></summary>
+  <summary><h3>C. Confidence Interval untuk Proporsi dan Aturan Wilson</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Confidence Interval untuk Proporsi dan Aturan Wilson — Menghitung rentang ketidakpastian persentase seperti tingkat konversi atau tingkat cacat secara akurat terutama saat proporsi kecil.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 3C: Menghitung rentang ketidakpastian persentase seperti tingkat konversi atau tingkat cacat secara akurat terutama saat proporsi kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan p-value pada kasus nyata dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Formula Wald klasik (`p-hat ± z*sqrt(p(1-p)/n)`), syarat minimal sukses/gagal &gt;= 10, serta keunggulan interval Wilson pada `n` kecil atau `p` dekat 0/1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>MOE Wald = z * sqrt(p-hat * (1 - p-hat) / n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Dari 200 pengunjung terdapat 40 pembeli (p-hat = 0,20): SE = sqrt(0,2*0,8/200) = 0,0283, sehingga CI 95% ≈ [14,45%; 25,55%].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada tingkat klik sangat rendah (0,5%) dengan sampel kecil, rumus Wald bisa menghasilkan batas bawah negatif yang tidak masuk akal; Wilson mencegah hal tersebut. Latihan: hitung CI proporsi untuk 3 survei.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada p-value. Ruang subbab sebelumnya ("Mekanisme p-value langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada estimasi proporsi satu sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme p-value langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar estimasi tingkat konversi pada A/B testing Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval kepercayaan adalah margin keamanan bagi eksekutif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan rumus Wald biasa saat hanya ada 2 kejadian sukses dari 100 percobaan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait p-value</h3></summary>
+  <summary><h3>D. Menentukan Ukuran Sampel Berdasarkan Margin of Error Target</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menentukan Ukuran Sampel Berdasarkan Margin of Error Target — Menghitung berapa banyak responden yang dibutuhkan sebelum survei dimulai agar lebar CI tidak melampaui batas presisi yang diinginkan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 3D: Menghitung berapa banyak responden yang dibutuhkan sebelum survei dimulai agar lebar CI tidak melampaui batas presisi yang diinginkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait p-value dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Rumus invers MOE untuk proporsi (`p=0,5` sebagai kasus terburuk paling konservatif) dan untuk rata-rata (`n = (z*s/E)^2`).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk proporsi: `n = ceil((z^2 * p * (1 - p)) / E^2)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk mencapai margin of error ±3% pada tingkat kepercayaan 95% (z=1,96, p=0,5): n = (1,96^2 * 0,25) / 0,03^2 = 1.067,1 -&gt; 1.068 responden.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Memperkecil margin of error dari ±4% ke ±2% membutuhkan ukuran sampel 4x lipat lebih besar sehingga biaya survei juga meningkat. Latihan: hitung n untuk MOE ±5%, ±3%, dan ±1%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan p-value pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perencanaan presisi estimasi sebelum survei; perencanaan daya uji dua kelompok dibahas di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan p-value pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada p-value dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghemat biaya riset sejak tahap perencanaan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menentukan jumlah responden survei secara tebakan (misal &#x27;cukup 50 orang&#x27;) tanpa menghitung margin of error yang dihasilkan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam p-value</h3></summary>
+  <summary><h3>E. Bootstrap Confidence Interval (Pengantar Non-Parametrik)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam p-value dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada p-value. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait p-value") dan subbab berikutnya ("Sintesis sementara mengenai p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Bootstrap Confidence Interval (Pengantar Non-Parametrik) — Memperoleh interval kepercayaan untuk statistik sulit seperti median atau rasio tanpa bergantung pada asumsi normalitas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3E: Memperoleh interval kepercayaan untuk statistik sulit seperti median atau rasio tanpa bergantung pada asumsi normalitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai p-value dalam parameter penentu dan sensitivitasnya pada p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Konsep resampling dengan pengembalian (B = 2.000–10.000 kali), pengambilan persentil 2,5% dan 97,5%, dan ketersediaannya di SciPy.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bootstrap CI 95% persentil = [P2,5(theta*), P97,5(theta*)] dari B distribusi sampel ulang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk mengestimasi CI median lama pengiriman yang sangat miring, lakukan resampling 5.000 kali lalu baca batas bawah dan atas persentilnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Metode bootstrap sangat populer di sains data modern untuk mengestimasi ketidakpastian metrik bisnis kompleks seperti ARPU atau P95. Latihan: jelaskan mengapa resampling harus memakai pengembalian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada p-value. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual; implementasi Python ditunjukkan ringkas di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada p-value untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami power analysis)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada p-value dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Solusi alternatif ketika asumsi normalitas uji klasik terlanggar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan resampling bootstrap pada sampel yang sejak awal sangat kecil (n &lt; 10) atau bias sehingga gagal mewakili populasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami power analysis)</h2></summary>
+<summary><h2>Bab 4: One-Sample t-Test dan Uji Proporsi Satu Sampel</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme power analysis) langkah demi langkah; Salah tafsir yang lazim mengenai power analysis); Pertanyaan terbuka terkait power analysis); Perbandingan dengan pendekatan lain dalam power analysis). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami power analysis) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguji apakah rata-rata atau proporsi suatu sampel tunggal berbeda secara signifikan dari nilai tolok ukur (benchmark) target.</p>
 
   <details>
-  <summary><h3>A. Mekanisme power analysis) langkah demi langkah</h3></summary>
+  <summary><h3>A. One-Sample t-Test: Konsep, Rumus, dan Contoh Terhitung</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> One-Sample t-Test: Konsep, Rumus, dan Contoh Terhitung — Membandingkan rata-rata sampel terhadap satu nilai target tetap mu_0 ketika standar deviasi populasi tidak diketahui.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami power analysis). Pada akhir subbab, pembaca sanggup membedakan power analysis) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami power analysis).</p>
+  <p>Hasil belajar 4A: Membandingkan rata-rata sampel terhadap satu nilai target tetap mu_0 ketika standar deviasi populasi tidak diketahui.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme power analysis) langkah demi langkah dalam perbandingan pendekatan dalam memahami power analysis)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Hipotesis H0: mu = mu_0, statistik t = (x-bar - mu_0)/(s/sqrt(n)), derajat bebas n-1, dan pembacaan p-value.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — power analysis) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami power analysis). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>t = (x-bar - mu_0) / (s / sqrt(n)); df = n - 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Target waktu muat halaman &lt;= 2,0 dtk. Sampel n=25 menghasilkan x-bar=2,28 dtk, s=0,60 dtk -&gt; SE=0,12, t = 0,28/0,12 = 2,33 (df=24, p≈0,028 dua sisi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pabrik memeriksa apakah berat bersih kemasan kopi benar-benar mencapai label 250 gram dari sampel acak harian. Latihan: hitung statistik t dan putuskan hasil uji untuk 2 skenario benchmark.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami power analysis). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji satu sampel untuk data numerik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, power analysis) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami power analysis). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Fondasi menuju uji dua sampel independen pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada power analysis) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami power analysis). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membandingkan dua kelompok terpisah menggunakan uji satu sampel dengan menganggap mean kelompok kedua sebagai konstanta pasti.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai power analysis)</h3></summary>
+  <summary><h3>B. Asumsi One-Sample t-Test dan Pemeriksaan Kelayakan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Asumsi One-Sample t-Test dan Pemeriksaan Kelayakan — Memastikan hasil p-value sah dengan memeriksa independensi, normalitas (terutama saat n kecil), dan ketiadaan outlier ekstrem.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4B: Memastikan hasil p-value sah dengan memeriksa independensi, normalitas (terutama saat n kecil), dan ketiadaan outlier ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai power analysis) dalam perbandingan pendekatan dalam memahami power analysis)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Independensi observasi acak, grafik Q-Q plot/histogram untuk n &lt; 30, ketahanan t-test terhadap kemiringan ringan pada n &gt;= 30, serta alternatif non-parametrik Wilcoxon.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan praktis: n &lt; 15 (wajib cukup normal, tanpa outlier); n = 15–30 (waspadai skewness kuat); n &gt; 30 (relatif robust berkat CLT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika n=12 dan satu nilai melonjak 10x lipat, pertimbangkan Wilcoxon signed-rank test sebagai pemeriksaan silang robust.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menjalankan Q-Q plot sebelum t-test pada sampel 14 pasien langsung mengungkap ekor kanan ekstrem. Latihan: tentukan apakah asumsi terpenuhi pada 3 deskripsi dataset.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami power analysis) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme power analysis) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada verifikasi asumsi praktis sebelum memakai uji t.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme power analysis) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Prasyarat kualitas analisis untuk seluruh keluarga uji parametrik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada power analysis) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami power analysis). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan uji independensi pada data deret waktu yang saling berautokorelasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait power analysis)</h3></summary>
+  <summary><h3>C. Effect Size Cohen&#x27;s d untuk Satu Sampel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Effect Size Cohen&#x27;s d untuk Satu Sampel — Mengukur seberapa besar selisih rata-rata sampel dari benchmark dalam satuan standar deviasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami power analysis). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil power analysis) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 4C: Mengukur seberapa besar selisih rata-rata sampel dari benchmark dalam satuan standar deviasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait power analysis) dalam perbandingan pendekatan dalam memahami power analysis)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Rumus d = (x-bar - mu_0) / s, patokan umum Cohen (0,2 kecil, 0,5 sedang, 0,8 besar) sebagai panduan kasar lintas bidang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cohen&#x27;s d = (x-bar - mu_0) / s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada contoh waktu muat subbab 4A (selisih 0,28 dtk, s=0,60 dtk), diperoleh d = 0,28/0,60 = 0,47 (efek mendekati sedang).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua penelitian melaporkan p=0,01 namun satunya punya d=0,12 dan satunya d=0,95; effect size langsung menyingkap mana yang berdampak kuat. Latihan: hitung dan tafsirkan d untuk 3 kasus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami power analysis). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai power analysis)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ukuran efek terstandardisasi untuk satu sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Diperlukan juga saat menjalankan power analysis pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan patokan 0,2/0,5/0,8 sebagai hukum kaku tanpa mempertimbangkan konteks domain penelitian.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam power analysis)</h3></summary>
+  <summary><h3>D. Uji Proporsi Satu Sampel (z-Test Proporsi)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Proporsi Satu Sampel (z-Test Proporsi) — Menguji apakah persentase keberhasilan suatu sampel berbeda dari target historis atau SLA bisnis p_0.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4D: Menguji apakah persentase keberhasilan suatu sampel berbeda dari target historis atau SLA bisnis p_0.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam power analysis) dalam perbandingan pendekatan dalam memahami power analysis)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Hipotesis H0: p = p_0, penggunaan p_0 (bukan p-hat) pada standar galat uji, syarat n*p_0 &gt;= 10 dan n*(1-p_0) &gt;= 10, serta alternatif binomial eksak.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>z = (p-hat - p_0) / sqrt(p_0 * (1 - p_0) / n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Target penyelesaian keluhan hari yang sama adalah 80%. Dari n=200 tiket, 174 selesai tepat waktu (p-hat=0,87). SE_0 = sqrt(0,8*0,2/200)=0,0283, z = 0,07/0,0283 = 2,47 (p≈0,013).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila n*p_0 &lt; 10 (kejadian langka seperti rasio gagal bayar 0,5%), gunakan uji binomial eksak alih-alih aproksimasi normal Z. Latihan: hitung z-stat proporsi untuk 2 contoh SLA.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami power analysis). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait power analysis)") dan subbab berikutnya ("Sintesis sementara mengenai power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada uji proporsi satu kelompok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Dasar bagi uji perbedaan dua proporsi dan chi-square (Bab 9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai `p-hat` alih-alih `p_0` di penyebut SE saat menghitung statistik uji hipotesis nol.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai power analysis)</h3></summary>
+  <summary><h3>E. Alternatif Non-Parametrik: Wilcoxon Signed-Rank Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Alternatif Non-Parametrik: Wilcoxon Signed-Rank Test — Menggunakan uji berbasis peringkat bertanda ketika data satu sampel atau berpasangan sangat miring dan berukuran kecil.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4E: Menggunakan uji berbasis peringkat bertanda ketika data satu sampel atau berpasangan sangat miring dan berukuran kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai power analysis) dalam perbandingan pendekatan dalam memahami power analysis)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Prinsip mengurutkan selisih absolut |x_i - m_0|, pemberian tanda positif/negatif, pengujian median/simetri, dan pembandingan dengan t-test.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hipotesis umum: H0 menyatakan distribusi selisih simetris di sekitar m_0 (sering diinterpretasikan pada median bila simetris).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sangat berguna pada sampel n=10..20 ber-outlier ekstrem di mana mean tidak lagi mewakili pusat data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat hasil t-test dan Wilcoxon berlawanan tajam, periksa segera keberadaan outlier yang menarik nilai mean. Latihan: pilih uji terbaik antara t-test dan Wilcoxon untuk 4 skenario.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami power analysis). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan praktis alternatif non-parametrik satu sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami power analysis) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi (riset, A/B testing)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Melengkapi rangkaian uji satu sampel sebelum masuk ke dua sampel independen (Bab 5).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap uji non-parametrik bebas dari seluruh asumsi (tetap mensyaratkan independensi pengamatan).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Bukti dan data mengenai aplikasi (riset, A/B testing)</h2></summary>
+<summary><h2>Bab 5: Two-Sample Independent t-Test dan Welch&#x27;s t-Test</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (riset, A/B testing); Mekanisme aplikasi (riset, A/B testing) langkah demi langkah; Penerapan aplikasi (riset, A/B testing) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai aplikasi (riset, A/B testing) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan rata-rata dari dua kelompok yang tidak saling berkaitan secara tepat dengan mengutamakan varian Welch yang aman terhadap varians tak sama.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)</h3></summary>
+  <summary><h3>A. Student&#x27;s t-Test (Varians Sama) vs Welch&#x27;s t-Test (Varians Tak Sama)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Student&#x27;s t-Test (Varians Sama) vs Welch&#x27;s t-Test (Varians Tak Sama) — Memahami mengapa Welch&#x27;s t-test (`equal_var=False`) direkomendasikan sebagai default modern untuk membandingkan dua kelompok independen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (riset dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5A: Memahami mengapa Welch&#x27;s t-test (`equal_var=False`) direkomendasikan sebagai default modern untuk membandingkan dua kelompok independen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai aplikasi (riset, A/B testing)</li>
-    <li>Pokok hubungan dasar aplikasi (riset pada subbab ini</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Rumus pooled variance pada Student&#x27;s t-test, rumus Welch dengan penyesuaian derajat bebas Welch-Satterthwaite, dan bahaya bila n1 != n2 sekaligus varians timpang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Welch t = (x-bar_1 - x-bar_2) / sqrt(s_1^2/n_1 + s_2^2/n_2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada `scipy.stats.ttest_ind(a, b, equal_var=False)`, SciPy otomatis menghitung derajat bebas Welch-Satterthwaite tanpa memaksa asumsi kesamaan varians.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dalam simulasi SciPy ketika varians dan ukuran dua kelompok berbeda, Student&#x27;s t-test menghasilkan p=0,052 sementara Welch menghasilkan p=0,191 (mencegah alarm palsu). Latihan: bandingkan kedua rumus pada 1 contoh numerik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (riset, A/B testing). Ruang subbab berikutnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu langsung pada dokumentasi resmi `scipy.stats.ttest_ind`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (riset, A/B testing) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (riset, A/B testing) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Tulang punggung perbandingan rata-rata A/B testing di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (riset, A/B testing), kekeliruan khas pembaca adalah tertukar antara aplikasi (riset dan a/B testing), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan default `equal_var=True` tanpa memverifikasi kesamaan varians terlebih dahulu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi (riset, A/B testing) langkah demi langkah</h3></summary>
+  <summary><h3>B. Memeriksa Homogenitas Varians dengan Levene&#x27;s Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memeriksa Homogenitas Varians dengan Levene&#x27;s Test — Menguji apakah kedua kelompok memiliki keragaman yang serupa sekaligus memahami batas penggunaannya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Pada akhir subbab, pembaca sanggup membedakan aplikasi (riset dari a/B testing) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi (riset, A/B testing).</p>
+  <p>Hasil belajar 5B: Menguji apakah kedua kelompok memiliki keragaman yang serupa sekaligus memahami batas penggunaannya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (riset dalam bukti dan data mengenai aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Prinsip uji Levene (berbasis median lebih robust dari Bartlett), interpretasi p-value Levene, serta alasan tidak bergantung mutlak pada pra-uji dua tahap.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (riset, A/B testing), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika p Levene &lt; 0,05, tolak kesamaan varians dan wajib gunakan Welch&#x27;s t-test.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (riset, A/B testing).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (riset, A/B testing), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Praktik modern: gunakan langsung Welch&#x27;s t-test sejak awal karena performanya hampir setara Student saat varians sama dan jauh lebih aman saat varians berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (riset, A/B testing) yang memuat aplikasi (riset: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada aplikasi (riset, A/B testing) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (riset diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (riset, A/B testing), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua kelompok waktu tunggu layanan memiliki SD 4 menit dan SD 18 menit; Levene menolak homogenitas (p &lt; 0,001). Latihan: evaluasi kapan penggunaan Welch lebih tepat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)") dan subbab berikutnya ("Penerapan aplikasi (riset, A/B testing) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pengujian kesamaan varians pendukung dua kelompok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (riset, A/B testing) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Juga relevan untuk persiapan asumsi ANOVA di Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (riset, A/B testing) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melakukan pra-uji normalitas dan homogenitas secara kaku sebagai satu-satunya saklar pemilihan uji pada sampel besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi (riset, A/B testing) pada kasus nyata</h3></summary>
+  <summary><h3>C. Effect Size Cohen&#x27;s d untuk Dua Kelompok Independen</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Effect Size Cohen&#x27;s d untuk Dua Kelompok Independen — Mengukur besar perbedaan rata-rata dua kelompok secara terstandardisasi menggunakan simpangan baku gabungan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (riset — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 5C: Mengukur besar perbedaan rata-rata dua kelompok secara terstandardisasi menggunakan simpangan baku gabungan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (riset dalam bukti dan data mengenai aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Rumus `s_pooled`, interpretasi Cohen&#x27;s d (serta koreksi bias kecil Hedges&#x27; g untuk n &lt; 20), dan pelaporan bersama CI 95%.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>d = (x-bar_1 - x-bar_2) / s_pooled; s_pooled = sqrt(((n1-1)*s1^2 + (n2-1)*s2^2) / (n1+n2-2)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika skor belajar metode baru naik +6 poin dengan s_pooled = 10, maka d = 0,60 (efek sedang menuju besar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua kursus menunjukkan peningkatan signifikan statistik; perbandingan Cohen&#x27;s d (0,25 vs 0,72) memperjelas kursus mana yang lebih efektif secara nyata. Latihan: hitung Cohen&#x27;s d untuk 2 contoh data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ukuran efek terstandardisasi dua kelompok independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (riset, A/B testing) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Input penting perencanaan sampel eksperimen di Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (riset, A/B testing), kekeliruan khas pembaca adalah tertukar antara aplikasi (riset dan a/B testing), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung d memakai hanya SD kelompok kontrol tanpa menjelaskan pilihan pembagi yang digunakan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing)</h3></summary>
+  <summary><h3>D. Menangani Outlier dan Alternatif Mann-Whitney U Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menangani Outlier dan Alternatif Mann-Whitney U Test — Menerapkan uji non-parametrik berbasis peringkat dua kelompok ketika data numerik sangat miring atau berskala ordinal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (riset dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5D: Menerapkan uji non-parametrik berbasis peringkat dua kelompok ketika data numerik sangat miring atau berskala ordinal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai aplikasi (riset, A/B testing)</li>
-    <li>Pokok kegagalan model aplikasi (riset pada subbab ini</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Cara kerja Mann-Whitney U (menguji pergeseran stokastik P(X &gt; Y)), kasus nilai kembar (ties), serta interpretasi hati-hati apakah benar menguji median.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — aplikasi (riset; a/B testing) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (riset, A/B testing). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Statistik U mencerminkan berapa kali pengamatan di grup A mengalahkan pengamatan di grup B dalam urutan peringkat gabungan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika dua kelompok sama-sama miring kanan tajam seperti durasi rawat inap, sajikan Median [IQR] berdampingan dengan hasil uji Mann-Whitney U.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu pasien dengan lama rawat 120 hari mengacaukan mean kelompok kontrol; Mann-Whitney U membantu memverifikasi apakah perbedaan tetap konsisten secara peringkat. Latihan: pilih Welch vs Mann-Whitney untuk 4 dataset.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Penerapan aplikasi (riset, A/B testing) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Alternatif non-parametrik langsung untuk Bab 5A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (riset, A/B testing) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (riset, A/B testing) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi perangkat analisis dua kelompok independen.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim Mann-Whitney U selalu menguji perbedaan median murni bahkan ketika bentuk distribusi kedua kelompok sangat berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi (riset, A/B testing)</h3></summary>
+  <summary><h3>E. Contoh Lengkap End-to-End Uji Dua Kelompok Independen</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Contoh Lengkap End-to-End Uji Dua Kelompok Independen — Menyusun contoh utuh dari formulasi hipotesis, pengecekan visual, eksekusi Welch t-test, CI, Cohen&#x27;s d, hingga kalimat kesimpulan akhir.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (riset, A/B testing). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (riset tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5E: Menyusun contoh utuh dari formulasi hipotesis, pengecekan visual, eksekusi Welch t-test, CI, Cohen&#x27;s d, hingga kalimat kesimpulan akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (riset dalam bukti dan data mengenai aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Format pelaporan lengkap seperti jurnal/laporan bisnis, penghindaran jargon berlebihan, dan verifikasi bahwa sampel benar-benar independen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (riset, A/B testing), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Format ringkas APA: `t(df) = X,XX, p = 0,XXX, d = X,XX, 95% CI [LL, UL]`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (riset, A/B testing).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (riset, A/B testing), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Contoh kalimat laporan: &#x27;Grup B (M=42,5, SD=8,1, n=60) mencatat skor lebih tinggi dibanding Grup A (M=38,2, SD=6,4, n=58), Welch t(110,4)=3,21, p=0,002, d=0,59, 95% CI selisih [1,64; 6,96].&#x27;</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (riset, A/B testing) yang memuat aplikasi (riset: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada aplikasi (riset, A/B testing) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (riset diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (riset, A/B testing), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Model pelaporan ini dapat langsung dipakai sebagai template skripsi, jurnal, atau dokumen hasil eksperimen produk. Latihan: susun satu paragraf pelaporan lengkap dari angka latihan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sintesis praktis seluruh Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi (riset, A/B testing) untuk dipakai pada bab berikutnya, "Power analysis)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pembanding langsung bagi data berpasangan pada Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji independen pada data sebelum-sesudah milik subjek yang sama sehingga membuang kekuatan statistik desain berpasangan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Power analysis)</h2></summary>
+<summary><h2>Bab 6: Paired t-Test untuk Data Berpasangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian power analysis) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar power analysis); Bukti, data, dan contoh pendukung power analysis); Salah tafsir yang lazim mengenai power analysis). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan power analysis) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian power analysis) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian power analysis) dalam power analysis)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini power analysis) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, power analysis) meletakkan bekal bagi seluruh rangkaian power analysis). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memanfaatkan struktur pengukuran berulang pada subjek yang sama untuk meningkatkan daya deteksi uji secara signifikan.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar power analysis)</h3></summary>
+  <summary><h3>A. Konsep Desain Berpasangan dan Pengurangan Variasi Antar-Subjek</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konsep Desain Berpasangan dan Pengurangan Variasi Antar-Subjek — Memahami mengapa menganalisis selisih tiap pasangan (`d_i = x_i - y_i`) menghilangkan variasi alami antar individu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil power analysis) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6A: Memahami mengapa menganalisis selisih tiap pasangan (`d_i = x_i - y_i`) menghilangkan variasi alami antar individu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam power analysis)</li>
-    <li>Pokok hubungan dasar power analysis) pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Contoh sebelum-sesudah (pre-post), studi kembar/matched pairs, desain crossover A-lalu-B vs B-lalu-A, serta keuntungan efisiensi sampel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: power analysis) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Definisikan `d_i = x_{sesudah, i} - x_{sebelum, i}`; paired t-test identik dengan one-sample t-test pada `d_i` terhadap `mu_d = 0`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada power analysis) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal power analysis) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika nilai dasar tiap peserta sangat beragam (40 hingga 95) tetapi semua peserta konsisten naik +4 poin setelah pelatihan, selisih `d_i` memiliki SD sangat kecil sehingga efek mudah terdeteksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi power analysis) diambil kasus yang memuat power analysis), lalu power analysis) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data power analysis) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga power analysis) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menguji kecepatan lari 30 atlet sebelum dan sesudah program latihan menggunakan desain berpasangan jauh lebih tajam dibanding merekrut 60 atlet berbeda. Latihan: bedakan desain independen vs berpasangan pada 6 kasus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam power analysis). Ruang subbab sebelumnya ("Pengertian power analysis) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain dua waktu/perlakuan berpasangan; &gt;2 waktu pengukuran dibahas pada pengantar ANOVA berulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian power analysis) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan power analysis) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan keterkaitan langsung dengan Bab 4A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada power analysis), kekeliruan khas pembaca adalah tertukar antara power analysis) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan pasangan dan menjalankan independent t-test sehingga gagal mendeteksi perbaikan yang sebenarnya konsisten.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung power analysis)</h3></summary>
+  <summary><h3>B. Rumus, Derajat Bebas, dan Interval Kepercayaan Selisih</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam power analysis)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung power analysis) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam power analysis). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar power analysis)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai power analysis)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Rumus, Derajat Bebas, dan Interval Kepercayaan Selisih — Menghitung statistik uji t berpasangan dan CI 95% atas rata-rata selisih menggunakan simpangan baku selisih `s_d`.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai power analysis) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 6B: Menghitung statistik uji t berpasangan dan CI 95% atas rata-rata selisih menggunakan simpangan baku selisih `s_d`.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai power analysis) dalam power analysis)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Langkah: hitung vektor selisih `d_i`, cari mean `d-bar` dan SD `s_d`, lalu `t = d-bar / (s_d / sqrt(n))` dengan `df = n_pasangan - 1`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: power analysis) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — power analysis) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam power analysis). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>CI 95% = `d-bar ± t_{0,025, n-1} * (s_d / sqrt(n))`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada power analysis) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal power analysis) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada n=16 pasien dengan d-bar = -5,2 mmHg dan s_d = 8,0 mmHg: SE_d = 2,0, t = -2,60 (df=15, p≈0,020), CI 95% = [-9,46; -0,94] mmHg.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi power analysis) diambil kasus yang memuat power analysis), lalu power analysis) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data power analysis) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga power analysis) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Catat bahwa derajat bebas selalu `jumlah pasangan - 1` (15), bukan total baris pengukuran (32 - 2 = 30). Latihan: hitung statistik t dan CI dari 6 pasang angka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam power analysis). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung power analysis)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur numerik baku untuk dua pengukuran berpasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan power analysis) dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pelengkap teknis langsung dari subbab 6A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada power analysis), kekeliruan khas pembaca adalah tertukar antara power analysis) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah memasukkan `df = 2n - 2` alih-alih `n - 1` saat melapor hasil uji berpasangan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan power analysis)</h3></summary>
+  <summary><h3>C. Asumsi Normalitas Selisih dan Risiko Efek Urutan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Asumsi Normalitas Selisih dan Risiko Efek Urutan — Memeriksa normalitas pada *selisih* `d_i` (bukan data mentah masing-masing kelompok) serta mewaspadai efek belajar/kelelahan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai power analysis) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 6C: Memeriksa normalitas pada *selisih* `d_i` (bukan data mentah masing-masing kelompok) serta mewaspadai efek belajar/kelelahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan power analysis) dalam power analysis)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Evaluasi Q-Q plot `d_i`, efek carryover dan efek urutan pada eksperimen berulang, serta pentingnya pengacakan urutan (counterbalancing).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah power analysis), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Asumsi utama: pasangan independen antar-subjek dan distribusi selisih `d_i` mendekati normal (atau n &gt;= 30).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks power analysis).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada power analysis), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Dalam uji rasa dua minuman, separuh peserta mencicipi A lalu B dan separuh lagi B lalu A agar rasa sisa tidak membiaskan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang power analysis) yang memuat power analysis): diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada power analysis) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada power analysis) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada power analysis), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Seorang analis sempat panik melihat histogram data mentah bimodal, padahal distribusi *selisih* `d_i` berbentuk lonceng sangat rapi. Latihan: periksa risiko carryover pada 3 desain eksperimen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini power analysis) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai power analysis)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas verifikasi asumsi statistik dan desain dasar eksperimen berpasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghindari kesalahan metodologis sebelum pengumpulan data.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada power analysis) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval kepercayaan adalah margin keamanan bagi eksekutif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menguji normalitas hanya pada kolom sebelum dan sesudah secara terpisah, padahal yang diuji t-test adalah kolom selisihnya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam power analysis)</h3></summary>
+  <summary><h3>D. Effect Size Paired Cohen&#x27;s d_z dan Alternatif Wilcoxon</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Effect Size Paired Cohen&#x27;s d_z dan Alternatif Wilcoxon — Mengukur besar efek desain berpasangan secara transparan serta beralih ke Wilcoxon bila distribusi selisih sangat miring.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil power analysis) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 6D: Mengukur besar efek desain berpasangan secara transparan serta beralih ke Wilcoxon bila distribusi selisih sangat miring.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam power analysis) dalam power analysis)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Rumus `d_z = d-bar / s_d`, peringatan bahwa `d_z` umumnya lebih besar dari d independen sehingga label penamaan wajib jelas, dan uji Wilcoxon signed-rank.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah power analysis), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selalu tulis notasi `d_z` agar pembaca tidak membandingkannya keliru dengan Cohen&#x27;s `d` independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks power analysis).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada power analysis), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika selisih nilai penghematan energi per rumah memiliki satu outlier panel surya ekstrem, gunakan uji Wilcoxon untuk verifikasi silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang power analysis) yang memuat power analysis): diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada power analysis) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada power analysis) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada power analysis), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan riset transparan mencantumkan baik `d-bar` dalam satuan asli maupun `d_z` terstandardisasi. Latihan: hitung `d_z` dari contoh subbab 6B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam power analysis). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan power analysis)") dan subbab berikutnya ("Sintesis sementara mengenai power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada ukuran efek dan alternatif non-parametrik dua pengukuran berpasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi rangkaian uji dua kelompok Bab 5 dan Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencantumkan angka `d_z` tinggi tanpa menjelaskan bahwa nilainya dihitung dari simpangan baku selisih `s_d`.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai power analysis)</h3></summary>
+  <summary><h3>E. Pohon Keputusan Pemilihan Uji-t: One-Sample, Welch, atau Paired</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pohon Keputusan Pemilihan Uji-t: One-Sample, Welch, atau Paired — Memilih jenis uji-t yang tepat secara cepat berdasarkan jumlah kelompok dan struktur hubungan antar pengamatan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian power analysis). Pada akhir subbab, pembaca sanggup membedakan power analysis) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam power analysis).</p>
+  <p>Hasil belajar 6E: Memilih jenis uji-t yang tepat secara cepat berdasarkan jumlah kelompok dan struktur hubungan antar pengamatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai power analysis) dalam power analysis)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Ringkasan 3 pertanyaan kunci: 1) Ada berapa kelompok/pengukuran? 2) Apakah subjek sama/berpasangan? 3) Apakah data numerik layak memakai mean?</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>1 kelompok vs target -&gt; One-sample t; 2 kelompok bebas -&gt; Welch t; 2 waktu/pasangan sama -&gt; Paired t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika terdapat 3 kelompok atau lebih, jangan mengulang uji-t berpasangan berkali-kali — beralihlah ke One-Way ANOVA (Bab 7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menggunakan pohon keputusan sederhana mencegah kesalahan metodologi paling sering di skripsi dan evaluasi produk. Latihan: petakan 6 kasus riset ke uji yang paling tepat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam power analysis). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup seluruh keluarga uji-t sebelum masuk ke ANOVA pada Bab 7–8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal power analysis) untuk dipakai pada bab berikutnya, "Aplikasi (riset, A/B testing)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Transisi langsung ke One-Way ANOVA di Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan 3 uji-t terpisah untuk membandingkan 3 cabang toko sekaligus sehingga menggembungkan risiko positif palsu.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Aplikasi (riset, A/B testing)</h2></summary>
+<summary><h2>Bab 7: One-Way ANOVA dan Welch&#x27;s ANOVA</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian aplikasi (riset, A/B testing) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing); Mekanisme aplikasi (riset, A/B testing) langkah demi langkah; Penerapan aplikasi (riset, A/B testing) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi (riset, A/B testing) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan rata-rata dari tiga kelompok atau lebih dalam satu uji serentak tanpa menggembungkan kesalahan Tipe I.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (riset, A/B testing) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Mengapa Tidak Memakai Banyak Uji-t? Logika Rasio F</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengapa Tidak Memakai Banyak Uji-t? Logika Rasio F — Memahami konsep pemecahan variasi total menjadi variasi antar-kelompok (sinyal) dan variasi dalam-kelompok (derau).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian aplikasi (riset, A/B testing). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (riset tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 7A: Memahami konsep pemecahan variasi total menjadi variasi antar-kelompok (sinyal) dan variasi dalam-kelompok (derau).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (riset dalam aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Masalah inflasi alpha saat membandingkan k kelompok (`k*(k-1)/2` pasangan), dekomposisi `SST = SSB + SSW`, dan interpretasi statistik F.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (riset, A/B testing) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>F = MSB / MSW = (SSB / (k - 1)) / (SSW / (N - k)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (riset, A/B testing) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (riset, A/B testing) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk k=5 kelompok terdapat 10 uji-t pasangan sehingga peluang minimal 1 salah positif mencapai 40,1%. Satu uji ANOVA mengunci alpha tetap pada 5%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (riset dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada aplikasi (riset, A/B testing), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (riset yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (riset, A/B testing) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila rata-rata antar kelompok berbeda jauh sementara variasi di dalam tiap kelompok sempit, nilai F akan jauh lebih besar dari 1 (p kecil). Latihan: hitung jumlah pasangan untuk k = 3, 4, 5, 6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (riset, A/B testing). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada prinsip pemecahan nilai NIST Engineering Statistics Handbook.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (riset, A/B testing) meletakkan bekal bagi seluruh rangkaian aplikasi (riset, A/B testing). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (riset, A/B testing) sebagai bahan mentahnya.</p>
+  <p>Kelanjutan langsung dari batasan uji-t pada Bab 6E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira F signifikan (p &lt; 0,05) otomatis berarti *semua* kelompok saling berbeda satu sama lain.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)</h3></summary>
+  <summary><h3>B. Membaca dan Menyusun Tabel ANOVA Secara Utuh</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membaca dan Menyusun Tabel ANOVA Secara Utuh — Menghitung dan menafsirkan setiap kolom tabel ANOVA: Source, SS, df, MS, F, dan p-value.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian aplikasi (riset, A/B testing). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (riset — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 7B: Menghitung dan menafsirkan setiap kolom tabel ANOVA: Source, SS, df, MS, F, dan p-value.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam aplikasi (riset, A/B testing)</li>
-    <li>Pokok hubungan dasar aplikasi (riset pada subbab ini</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Derajat bebas antara (`k-1`), dalam (`N-k`), total (`N-1`), Mean Square (`SS/df`), serta pemeriksaan penjumlahan SS dan df.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total check: `df_between + df_within = df_total = N - 1`; `SSB + SSW = SST`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Contoh 3 kelompok (n=10 tiap grup, N=30): df_between=2, df_within=27. Jika SSB=180 dan SSW=270, maka MSB=90, MSW=10, F = 90/10 = 9,00 (p &lt; 0,001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Membaca tabel ANOVA standar pada keluaran perangkat lunak statistik memungkinkan verifikasi cepat terhadap salah input kategori atau jumlah observasi. Latihan: lengkapi sel kosong pada tabel ANOVA 4 kelompok.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Pengertian aplikasi (riset, A/B testing) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan tabel ANOVA satu arah standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (riset, A/B testing) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan aplikasi (riset, A/B testing) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar bagi ukuran efek eta-squared (7D) dan uji post-hoc (Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (riset, A/B testing), kekeliruan khas pembaca adalah tertukar antara aplikasi (riset dan a/B testing), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah membagi `SSB` dengan `N-k` atau lupa bahwa `df_between = k - 1`.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi (riset, A/B testing) langkah demi langkah</h3></summary>
+  <summary><h3>C. Asumsi One-Way ANOVA dan Welch&#x27;s ANOVA (`equal_var=False`)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Asumsi One-Way ANOVA dan Welch&#x27;s ANOVA (`equal_var=False`) — Memverifikasi independensi, normalitas residual, dan homogenitas varians, serta memilih Welch&#x27;s ANOVA saat varians timpang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian aplikasi (riset, A/B testing). Pada akhir subbab, pembaca sanggup membedakan aplikasi (riset dari a/B testing) dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (riset, A/B testing).</p>
+  <p>Hasil belajar 7C: Memverifikasi independensi, normalitas residual, dan homogenitas varians, serta memilih Welch&#x27;s ANOVA saat varians timpang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (riset dalam aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemeriksaan plot residual vs prediksi, uji Levene, dampak ketidakseimbangan ukuran sampel (`n_i` tak sama), dan fitur `f_oneway(..., equal_var=False)` di SciPy.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SciPy v1.18 mendukung `stats.f_oneway(g1, g2, g3, equal_var=False)` untuk Welch&#x27;s ANOVA langsung tanpa mengasumsikan homoskedastisitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika satu kelompok kecil (n=10) memiliki varians 5x lipat lebih besar dari kelompok lain (n=40), ANOVA klasik dapat sangat menyesatkan; beralihlah ke Welch&#x27;s ANOVA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Visualisasi residual Q-Q plot dan boxplot berdampingan lebih informatif daripada hanya membaca satu p-value uji asumsi. Latihan: evaluasi 3 profil varians kelompok.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi (riset, A/B testing) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)") dan subbab berikutnya ("Penerapan aplikasi (riset, A/B testing) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada dokumentasi resmi `scipy.stats.f_oneway`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (riset, A/B testing) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan aplikasi (riset, A/B testing) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sejajar dengan strategi memilih Welch&#x27;s t-test di Bab 5A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (riset, A/B testing), kekeliruan khas pembaca adalah tertukar antara aplikasi (riset dan a/B testing), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menguji normalitas hanya pada gabungan seluruh data mentah alih-alih pada residual atau masing-masing kelompok.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan aplikasi (riset, A/B testing) pada kasus nyata</h3></summary>
+  <summary><h3>D. Effect Size ANOVA: Eta-Squared (eta^2) dan Omega-Squared</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Effect Size ANOVA: Eta-Squared (eta^2) dan Omega-Squared — Mengukur berapa persen total variasi hasil yang dijelaskan oleh perbedaan keanggotaan kelompok.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian aplikasi (riset, A/B testing). Pada akhir subbab, pembaca sanggup membedakan aplikasi (riset dari a/B testing) dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (riset, A/B testing).</p>
+  <p>Hasil belajar 7D: Mengukur berapa persen total variasi hasil yang dijelaskan oleh perbedaan keanggotaan kelompok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (riset dalam aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Rumus `eta^2 = SSB / SST`, sifat bias positif kecil pada `eta^2`, koreksi tak bias `omega^2`, serta panduan interpretasi praktis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (riset, A/B testing) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>eta^2 = SSB / SST; omega^2 = (SSB - (k-1)*MSW) / (SST + MSW).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (riset, A/B testing) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (riset, A/B testing) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada contoh subbab 7B (SSB=180, SSW=270, SST=450, k=3, MSW=10): `eta^2 = 180/450 = 0,40` (40%) dan `omega^2 = (180-20)/460 = 0,348` (34,8%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (riset dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada aplikasi (riset, A/B testing), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (riset yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (riset, A/B testing) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah eksperimen besar dengan n=10.000 bisa menghasilkan F signifikan (p=0,001) namun `eta^2 = 0,002` (hanya 0,2% variasi terjelaskan). Latihan: hitung eta^2 dan omega^2 dari satu tabel ANOVA.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ukuran efek global untuk ANOVA satu arah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (riset, A/B testing) sebagai bahan mentahnya.</p>
+  <p>Melengkapi pelaporan tabel ANOVA sebelum masuk ke uji lanjutan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (riset, A/B testing) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi (riset, A/B testing). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis eta^2 = 0,40 sebagai &#x27;rata-rata naik 40%&#x27;, padahal artinya &#x27;40% variasi total dijelaskan oleh faktor kelompok&#x27;.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)</h3></summary>
+  <summary><h3>E. Alternatif Non-Parametrik: Kruskal-Wallis H Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Alternatif Non-Parametrik: Kruskal-Wallis H Test — Membandingkan distribusi 3 kelompok independen atau lebih ketika data sangat miring, ordinal, atau sarat outlier ekstrem.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian aplikasi (riset, A/B testing). Pada akhir subbab, pembaca sanggup membedakan aplikasi (riset dari a/B testing) dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (riset, A/B testing).</p>
+  <p>Hasil belajar 7E: Membandingkan distribusi 3 kelompok independen atau lebih ketika data sangat miring, ordinal, atau sarat outlier ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (riset dalam aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Prinsip pemeringkatan gabungan seluruh observasi, statistik H, syarat ukuran tiap kelompok &gt;= 5, serta tindak lanjut post-hoc Dunn&#x27;s test.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (riset, A/B testing) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kruskal-Wallis memperluas logika Mann-Whitney U dari 2 kelompok menjadi k &gt;= 3 kelompok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (riset, A/B testing) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (riset, A/B testing) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika nilai waktu penyembuhan memiliki skewness ekstrem pada 4 rumah sakit, laporkan Median [IQR] tiap grup dan jalankan Kruskal-Wallis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (riset dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada aplikasi (riset, A/B testing), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (riset yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (riset, A/B testing) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketika hasil ANOVA klasik dan Kruskal-Wallis sepakat, kepercayaan terhadap kesimpulan menjadi jauh lebih kokoh. Latihan: tentukan uji omnibus yang tepat untuk 4 skenario 3-kelompok.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Penerapan aplikasi (riset, A/B testing) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup bab uji omnibus multi-kelompok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (riset, A/B testing) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi (riset, A/B testing) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami p-value". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (riset, A/B testing) sebagai bahan mentahnya.</p>
+  <p>Jembatan menuju uji post-hoc Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (riset, A/B testing) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi (riset, A/B testing). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjalankan Kruskal-Wallis lalu langsung melanjutkan dengan post-hoc Tukey HSD alih-alih uji pasangan berbasis peringkat (Dunn).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Perbandingan pendekatan dalam memahami p-value</h2></summary>
+<summary><h2>Bab 8: Uji Post-Hoc dan Pengantar Two-Way ANOVA</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian p-value dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar p-value; Bukti, data, dan contoh pendukung p-value; Penerapan p-value pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami p-value sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian p-value dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian p-value dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami p-value. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menentukan pasangan kelompok mana saja yang benar-benar berbeda setelah uji omnibus signifikan, serta mengenali konsep interaksi dua faktor.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar p-value</h3></summary>
+  <summary><h3>A. Tukey&#x27;s HSD (Honestly Significant Difference)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tukey&#x27;s HSD (Honestly Significant Difference) — Membandingkan seluruh pasangan rata-rata kelompok sekaligus sembari menjaga tingkat kesalahan keluarga (FWER) tetap &lt;= 5%.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 8A: Membandingkan seluruh pasangan rata-rata kelompok sekaligus sembari menjaga tingkat kesalahan keluarga (FWER) tetap &lt;= 5%.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Pokok hubungan dasar p-value pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Syarat hanya dijalankan pasca ANOVA signifikan (atau terencana), interval kepercayaan simultan untuk tiap pasangan, dan pembacaan tabel selisih.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hanya klaim pasangan (i, j) berbeda bila p_adj Tukey &lt; 0,05 (atau 0 di luar CI simultan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tiga metode pengajaran (A, B, C) menghasilkan ANOVA p=0,004. Tukey HSD mengungkap B &gt; A (p=0,003), tetapi B vs C (p=0,42) dan A vs C (p=0,09) tidak berbeda signifikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menampilkan grafik CI simultan Tukey langsung membantu pemangku kepentingan melihat urutan peringkat perlakuan yang jelas. Latihan: tafsirkan tabel Tukey 3 pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami p-value. Ruang subbab sebelumnya ("Pengertian p-value dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk varians homogen; untuk varians tak sama gunakan Games-Howell (8B).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian p-value dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami p-value dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Tindak lanjut wajib setelah Bab 7B signifikan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melaporkan &#x27;B lebih baik dari C&#x27; hanya karena rata-rata sampel B lebih besar meskipun p_adj Tukey = 0,42.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung p-value</h3></summary>
+  <summary><h3>B. Games-Howell dan Perbandingan Terencana (Bonferroni/Holm)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung p-value pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami p-value. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar p-value") dan subbab berikutnya ("Penerapan p-value pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan p-value pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan p-value pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Games-Howell dan Perbandingan Terencana (Bonferroni/Holm) — Memilih uji lanjutan yang tepat ketika varians antar kelompok tidak sama atau ketika peneliti hanya menguji sebagian kecil pasangan yang dirancang sejak awal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8B: Memilih uji lanjutan yang tepat ketika varians antar kelompok tidak sama atau ketika peneliti hanya menguji sebagian kecil pasangan yang dirancang sejak awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan p-value pada kasus nyata dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Keunggulan Games-Howell pasca Welch&#x27;s ANOVA, metode Holm-Bonferroni yang lebih bertenaga dari Bonferroni biasa, dan penghematan daya uji melalui hipotesis terencana.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Urutan Holm: urutkan m p-value dari terkecil ke terbesar; bandingkan `p_(i)` terhadap `alpha / (m - i + 1)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika dari 4 perlakuan Anda hanya perlu membandingkan 3 perlakuan baru terhadap 1 kontrol (Dunnett/Holm), daya deteksi jauh lebih tinggi daripada menguji semua 6 pasangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada studi laboratorium dengan varians heterogen, kombinasi Welch&#x27;s ANOVA + Games-Howell melindungi eksperimen dari false positive. Latihan: terapkan koreksi Holm pada 4 nilai p.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung p-value") dan subbab berikutnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pilihan post-hoc modern untuk kondisi non-ideal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami p-value dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Tukey HSD (8A) dan peringatan Multiple Comparisons (Bab 2E).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai koreksi Bonferroni kaku untuk 15 pasangan sehingga daya deteksi hancur dan melewatkan efek nyata.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait p-value</h3></summary>
+  <summary><h3>C. Konsep Two-Way ANOVA: Main Effect dan Interaction Effect</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Konsep Two-Way ANOVA: Main Effect dan Interaction Effect — Memahami cara menganalisis dua faktor kategorikal sekaligus serta mengapa efek interaksi harus selalu diperiksa lebih dulu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8C: Memahami cara menganalisis dua faktor kategorikal sekaligus serta mengapa efek interaksi harus selalu diperiksa lebih dulu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait p-value dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Faktor A, Faktor B, interaksi A x B, plot interaksi (garis sejajar vs berpotongan), dan bahaya menafsirkan main effect mentah saat interaksi kuat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model konseptual: Y = grand_mean + efek_A + efek_B + interaksi_AxB + error.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sebuah aplikasi menemukan tombol hijau unggul pada pengguna desktop tetapi justru kalah pada pengguna ponsel (garis plot interaksi bersilangan jelas).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Membaca efek utama saja (&#x27;warna hijau rata-rata netral&#x27;) akan menyembunyikan peluang optimasi terpisah per perangkat. Latihan: baca 3 sketsa plot interaksi (sejajar, menyempit, bersilangan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami p-value. Ruang subbab sebelumnya ("Penerapan p-value pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual ANOVA dua arah sesuai NIST; pemodelan linear umum penuh dibahas di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan p-value pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Memperluas One-Way ANOVA (Bab 7) ke desain faktorial sederhana.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan rata-rata efek utama tanpa memisahkan efek sederhana (simple effects) ketika interaksi signifikan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang p-value</h3></summary>
+  <summary><h3>D. Desain Seimbang vs Tak Seimbang pada ANOVA Faktorial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Desain Seimbang vs Tak Seimbang pada ANOVA Faktorial — Mengenali mengapa jumlah observasi berbeda per sel mengubah perhitungan Sum of Squares (Tipe I, II, III).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 8D: Mengenali mengapa jumlah observasi berbeda per sel mengubah perhitungan Sum of Squares (Tipe I, II, III).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang p-value dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Sifat ortogonal pada desain seimbang (semua sel `n` sama), perbedaan praktis SS Type I (sekuensial) vs Type II/III, dan pentingnya mengecek ukuran tiap sel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada desain tak seimbang, urutan penulisan variabel memengaruhi hasil SS Type I secara signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu tampilkan tabel ukuran sel `n` pada setiap kombinasi Faktor A x B sebelum menjalankan ANOVA dua arah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Data observasi dunia nyata hampir selalu memiliki ukuran sel timpang sehingga pemilihan SS Type II atau III wajib didokumentasikan jelas. Latihan: cek keseimbangan dari tabel 2x3 contoh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami p-value. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait p-value") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesadaran praktis bagi pengguna perangkat lunak statistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menghindari perbedaan angka tersembunyi antar pustaka R/Python/SPSS.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan `anova_lm` default (Type I) pada data tak seimbang tanpa menyadari hasil F bergantung pada urutan kolom rumus.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam p-value</h3></summary>
+  <summary><h3>E. Pengantar Singkat Repeated Measures ANOVA</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengantar Singkat Repeated Measures ANOVA — Mengenali kapan pengukuran berulang &gt;= 3 waktu pada subjek yang sama memerlukan model khusus guna memperhitungkan korelasi dalam-subjek.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian perbandingan pendekatan dalam memahami p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 8E: Mengenali kapan pengukuran berulang &gt;= 3 waktu pada subjek yang sama memerlukan model khusus guna memperhitungkan korelasi dalam-subjek.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam p-value dalam perbandingan pendekatan dalam memahami p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Perluasan paired t-test ke &gt;= 3 titik waktu, konsep sphericity (Mauchly), koreksi Greenhouse-Geisser, dan alternatif non-parametrik Friedman test.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Contoh desain: skor kepuasan pelanggan diukur di Bulan 1, Bulan 3, dan Bulan 6 pada kohort pengguna yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Mengabaikan ketergantungan antar-waktu dengan menjalankan One-Way ANOVA biasa melanggar asumsi independensi dan membiaskan p-value.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Studi pelatihan mengukur performa di awal, akhir kursus, dan tindak lanjut 3 bulan kemudian. Latihan: pilih uji tepat untuk 3 skenario pengukuran berulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami p-value. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual; model mixed-effects lanjutan berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami p-value untuk dipakai pada bab berikutnya, "Pendalaman: confidence interval". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menutup bab keluarga ANOVA sebelum beralih ke data kategorikal di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan 3 pengukuran dari satu pasien yang sama sebagai 3 pasien berbeda dalam One-Way ANOVA biasa.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pendalaman: confidence interval</h2></summary>
+<summary><h2>Bab 9: Uji Chi-Square dan Analisis Tabel Kontingensi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme confidence interval langkah demi langkah; Batas keabsahan dan kegagalan model confidence interval; Sejarah singkat pemahaman tentang confidence interval; Teknik pengukuran yang terkait dengan confidence interval. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: confidence interval sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguji hubungan maupun kesesuaian distribusi untuk data kategorikal menggunakan uji Chi-Square, Fisher&#x27;s Exact, dan ukuran efek Cramer&#x27;s V.</p>
 
   <details>
-  <summary><h3>A. Mekanisme confidence interval langkah demi langkah</h3></summary>
+  <summary><h3>A. Chi-Square Goodness-of-Fit Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Chi-Square Goodness-of-Fit Test — Menguji apakah frekuensi kategori sampel sesuai dengan proporsi teoretis atau distribusi historis yang diharapkan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian pendalaman: confidence interval. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil confidence interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 9A: Menguji apakah frekuensi kategori sampel sesuai dengan proporsi teoretis atau distribusi historis yang diharapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme confidence interval langkah demi langkah dalam pendalaman: confidence interval</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Hipotesis kesesuaian proporsi, perhitungan frekuensi harapan `E_i = n * p_i`, rumus `sum((O_i - E_i)^2 / E_i)`, dan derajat bebas `k - 1`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: confidence interval dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — confidence interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: confidence interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>chi^2 = sum((O_i - E_i)^2 / E_i); df = k - 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada confidence interval bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal confidence interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pengujian keadilan dadu (n=120, E_i=20 tiap sisi) atau verifikasi rasio trafik A/B test benar-benar 50:50 (Sample Ratio Mismatch / SRM!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: confidence interval diambil kasus yang memuat confidence interval, lalu confidence interval dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data confidence interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga confidence interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada A/B testing, uji goodness-of-fit menangkap bug routing apabila trafik yang seharusnya 50:50 justru tercatat 52:48 pada 20.000 pengguna. Latihan: hitung chi^2 SRM untuk contoh A/B test.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: confidence interval. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada uji kesesuaian satu variabel kategorikal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, confidence interval meletakkan bekal bagi seluruh rangkaian pendalaman: confidence interval. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pendalaman: confidence interval dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kunci utama pemeriksaan validitas eksperimen pada Bab 15B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada confidence interval, kekeliruan khas pembaca adalah tertukar antara confidence interval dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan angka *persentase* langsung ke rumus chi-square alih-alih angka *frekuensi hitung* (count) mentah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model confidence interval</h3></summary>
+  <summary><h3>B. Chi-Square Test of Independence pada Tabel R x C</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian pendalaman: confidence interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok confidence interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: confidence interval</li>
-    <li>Pokok kegagalan model confidence interval pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti confidence interval sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — confidence interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: confidence interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur confidence interval diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi confidence interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus confidence interval dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada confidence interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data confidence interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang confidence interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: confidence interval. Ruang subbab sebelumnya ("Mekanisme confidence interval langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme confidence interval langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil confidence interval sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang confidence interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Chi-Square Test of Independence pada Tabel R x C — Menguji apakah terdapat asosiasi signifikan antara dua variabel kategorikal dalam tabel kontingensi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian pendalaman: confidence interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai confidence interval — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 9B: Menguji apakah terdapat asosiasi signifikan antara dua variabel kategorikal dalam tabel kontingensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang confidence interval dalam pendalaman: confidence interval</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Hipotesis independensi, frekuensi harapan `E_{ij} = (total_baris_i * total_kolom_j) / N`, derajat bebas `(R-1)*(C-1)`, dan koreksi kontinuitas Yates untuk 2x2.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti confidence interval sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (confidence interval) diurai lebih dulu, sebab kekeliruan pada pendalaman: confidence interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>dof = (R - 1) * (C - 1); di SciPy: `chi2_contingency(observed)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur confidence interval diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi confidence interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tabel 2x2 konversi (A vs B x Beli vs Tidak Beli) memiliki df = 1. Bila chi^2 signifikan (p &lt; 0,05), terdapat perbedaan proporsi konversi antar kedua varian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus confidence interval dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada confidence interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data confidence interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang confidence interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tim retensi menguji apakah tingkat churn berbeda signifikan antar 4 jenis paket langganan dalam satu uji terpadu. Latihan: hitung frekuensi harapan satu sel pada tabel 2x3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: confidence interval. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model confidence interval") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu langsung pada dokumentasi `scipy.stats.chi2_contingency`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil confidence interval sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan confidence interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian pendalaman: confidence interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok confidence interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan confidence interval dalam pendalaman: confidence interval</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah confidence interval, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — confidence interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: confidence interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks confidence interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada confidence interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: confidence interval yang memuat confidence interval: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada confidence interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada confidence interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada confidence interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: confidence interval dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang confidence interval") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Tindak lanjut inferensial dari crosstab deskriptif Buku 18 Bab 11E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada confidence interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan independensi pengamatan (misal satu pengguna dihitung 5 kali pada tabel klik tanpa deduplikasi).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam confidence interval</h3></summary>
+  <summary><h3>C. Syarat Frekuensi Harapan &gt;= 5 dan Fisher&#x27;s Exact Test</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Syarat Frekuensi Harapan &gt;= 5 dan Fisher&#x27;s Exact Test — Menangani tabel berukuran kecil atau kejadian langka di mana aproksimasi distribusi chi-square tidak lagi valid.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian pendalaman: confidence interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok confidence interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9C: Menangani tabel berukuran kecil atau kejadian langka di mana aproksimasi distribusi chi-square tidak lagi valid.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam confidence interval dalam pendalaman: confidence interval</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pedoman seluruh frekuensi harapan `E_{ij} &gt;= 5`, risiko aproksimasi buruk saat sel bernilai 0–3, serta penggunaan Fisher&#x27;s Exact Test (tabel 2x2) atau uji permutasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: confidence interval dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (confidence interval) diurai lebih dulu, sebab kekeliruan pada pendalaman: confidence interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika ada sel dengan E_{ij} &lt; 5 pada tabel 2x2, gunakan `scipy.stats.fisher_exact(table)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada confidence interval bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal confidence interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji efek samping obat langka dengan hanya 1 vs 4 kejadian pada sampel kecil wajib memakai Fisher&#x27;s Exact alih-alih chi-square klasik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: confidence interval diambil kasus yang memuat confidence interval, lalu confidence interval dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data confidence interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga confidence interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penggabungan kategori langka yang masuk akal secara domain juga membantu memenuhi syarat pada tabel besar. Latihan: periksa apakah 3 contoh tabel memenuhi syarat chi-square.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: confidence interval. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan keabsahan uji kategorikal sesuai catatan resmi SciPy.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: confidence interval untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan p-value". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pendalaman: confidence interval dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pengamanan metodologis subbab 9B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tetap mempercayai p-value chi-square pada tabel 2x2 dengan sel berisi frekuensi 0 atau 1.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Effect Size Kategorikal: Odds Ratio, Relative Risk, dan Cramer&#x27;s V</h3></summary>
+
+  <p><strong>Brief:</strong> Effect Size Kategorikal: Odds Ratio, Relative Risk, dan Cramer&#x27;s V — Mengukur kekuatan asosiasi secara bermakna agar p-value kecil pada tabel besar tidak disalahartikan sebagai efek kuat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 9D: Mengukur kekuatan asosiasi secara bermakna agar p-value kecil pada tabel besar tidak disalahartikan sebagai efek kuat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Relative Risk (RR), Odds Ratio (OR) pada tabel 2x2, serta Cramer&#x27;s V (`sqrt(chi^2 / (N * min(R-1, C-1)))`) pada tabel R x C.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cramer&#x27;s V berkisar [0, 1]; untuk df_min=1: 0,1 kecil, 0,3 sedang, 0,5 besar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada N = 50.000 pengguna, uji chi-square sering menghasilkan p &lt; 0,0001 walaupun Cramer&#x27;s V hanya 0,02 (asosiasi nyaris nihil secara praktis).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Relative Risk sangat mudah dibaca tim bisnis (&#x27;risiko churn 1,8x lebih tinggi pada pengguna yang tidak menyelesaikan onboarding&#x27;). Latihan: hitung RR dan Cramer&#x27;s V dari tabel 2x2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ukuran efek tabel kontingensi sebelum masuk ke pemodelan regresi logistik (Buku 20).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Konsisten dengan kewajiban pelaporan effect size Bab 2D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan Odds Ratio sebesar 2,0 sebagai &#x27;kemungkinan 2 kali lipat&#x27; pada kejadian yang umum (&gt; 10%).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Residual Terstandardisasi untuk Membaca Sel Penyumbang Utama</h3></summary>
+
+  <p><strong>Brief:</strong> Residual Terstandardisasi untuk Membaca Sel Penyumbang Utama — Menemukan kategori spesifik mana yang paling bertanggung jawab mendorong hasil uji chi-square menjadi signifikan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 9E: Menemukan kategori spesifik mana yang paling bertanggung jawab mendorong hasil uji chi-square menjadi signifikan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus residual Pearson `(O - E) / sqrt(E)`, penafsiran tanda positif/negatif, dan identifikasi nilai `|residual| &gt; 2` (atau ambang konservatif disesuaikan).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Residual &gt; +2 berarti observasi jauh lebih sering dari harapan; &lt; -2 berarti jauh lebih jarang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada tabel 3x4 jenis keluhan x wilayah, residual +4,1 di sel (Kerusakan Kemasan, Luar Pulau) langsung menunjuk fokus perbaikan operasional.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menganalisis residual menghindarkan tim dari kesimpulan kabur &#x27;ada asosiasi di suatu tempat dalam tabel&#x27;. Latihan: identifikasi sel pendorong utama dari tabel residual contoh.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup analisis tabel kontingensi sebelum masuk ke korelasi (Bab 10).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Setara dengan peran post-hoc setelah uji omnibus ANOVA (Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada kalimat &#x27;terdapat hubungan signifikan antar variabel&#x27; tanpa menyebutkan kategori mana yang berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Contoh penerapan gagasan p-value</h2></summary>
+<summary><h2>Bab 10: Korelasi Pearson dan Spearman secara Inferensial</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar p-value; Batas keabsahan dan kegagalan model p-value; Salah tafsir yang lazim mengenai p-value; Pertanyaan terbuka terkait p-value. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan p-value sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguji apakah hubungan linear maupun monoton yang tampak pada sampel benar-benar signifikan secara statistik dan bukan kebetulan acak.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar p-value</h3></summary>
+  <summary><h3>A. Uji Signifikansi Korelasi Pearson (r)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Signifikansi Korelasi Pearson (r) — Menguji hipotesis nol tidak adanya hubungan linear populasi (H0: rho = 0) beserta interval kepercayaan Fisher.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 10A: Menguji hipotesis nol tidak adanya hubungan linear populasi (H0: rho = 0) beserta interval kepercayaan Fisher.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan p-value</li>
-    <li>Pokok hubungan dasar p-value pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Transformasi statistik `t = r * sqrt((n-2)/(1-r^2))`, `df = n - 2`, penggunaan `scipy.stats.pearsonr`, dan interval kepercayaan `res.confidence_interval()`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>t = r * sqrt((n - 2) / (1 - r^2)); df = n - 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada n=25 dan r=0,42: df=23, t = 0,42 * sqrt(23 / 0,8236) = 0,42 * 5,284 = 2,22 (p≈0,036 dua sisi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan `pearsonr(x, y)`, SciPy sekaligus menghitung p-value eksak berbasis distribusi beta dan CI transformasi Fisher. Latihan: hitung statistik t dan df untuk n=18, r=-0,55.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan p-value. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu langsung pada dokumentasi resmi `scipy.stats.pearsonr`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan p-value. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan p-value dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan ukuran deskriptif korelasi Buku 18 Bab 11C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap r = 0,12 dengan p = 0,001 pada sampel n=1.000 sebagai &#x27;korelasi kuat&#x27; padahal R^2 hanya 1,4%.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model p-value</h3></summary>
+  <summary><h3>B. Syarat Asumsi Pearson dan Bahaya Hubungan Non-Linear</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan p-value</li>
-    <li>Pokok kegagalan model p-value pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan p-value. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar p-value") dan subbab berikutnya ("Salah tafsir yang lazim mengenai p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Syarat Asumsi Pearson dan Bahaya Hubungan Non-Linear — Memeriksa kelayakan uji korelasi linear melalui scatter plot, normalitas bivariat, serta ketiadaan outlier ekstrem.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 10B: Memeriksa kelayakan uji korelasi linear melalui scatter plot, normalitas bivariat, serta ketiadaan outlier ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai p-value dalam contoh penerapan gagasan p-value</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pemeriksaan pola lengkung (kuadratik/abs(x)), efek outlier titik pengungkit, dan sifat homoskedastisitas sebaran.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh SciPy: pada Y = |X| dengan X ~ N(0,1), `pearsonr` bernilai ~0 meski Y sepenuhnya ditentukan oleh X!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu tampilkan scatter plot terlebih dahulu sebelum menguji Pearson agar tidak tertipu korelasi nol palsu pada pola lengkung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Satu titik data yang jauh terpisah di pojok kanan atas dapat membalik tanda korelasi dari negatif menjadi positif signifikan. Latihan: identifikasi 3 kasus di mana Pearson gagal menangkap pola nyata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan p-value. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model p-value") dan subbab berikutnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi kelayakan inferensi korelasi linear.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah kesalahan interpretasi sebelum masuk ke Spearman (10C).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melaporkan hanya angka r dan p-value korelasi tanpa memvisualisasikan scatter plot.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait p-value</h3></summary>
+  <summary><h3>C. Uji Signifikansi Korelasi Peringkat Spearman (rho)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Signifikansi Korelasi Peringkat Spearman (rho) — Menguji hubungan monoton pada data ordinal, sangat miring, atau memiliki outlier kuat menggunakan `scipy.stats.spearmanr`.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10C: Menguji hubungan monoton pada data ordinal, sangat miring, atau memiliki outlier kuat menggunakan `scipy.stats.spearmanr`.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait p-value dalam contoh penerapan gagasan p-value</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Uji dua sisi dan satu sisi, aproksimasi distribusi t untuk sampel besar, uji permutasi eksak untuk sampel kecil, dan penanganan nilai kembar (ties).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gunakan `stats.spearmanr(x, y, alternative=&#x27;two-sided&#x27;)` untuk menguji apakah asosiasi monoton berbeda dari nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk sampel kecil (n &lt; 15), aktifkan metode permutasi guna memperoleh p-value eksak tanpa bergantung pada aproksimasi asimtotik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hubungan antara peringkat kualitas layanan (1–5) dan skor kepuasan nasabah diuji tepat dengan Spearman alih-alih Pearson. Latihan: pilih Pearson vs Spearman untuk 4 kasus riset.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan p-value. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai p-value") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu langsung pada dokumentasi resmi `scipy.stats.spearmanr`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan p-value dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pendamping inferensial dari Buku 18 Bab 11D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Spearman kebal terhadap semua bentuk hubungan non-linear (pola U tetap menghasilkan rho mendekati nol).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html">SciPy spearmanr Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam p-value</h3></summary>
+  <summary><h3>D. Interpretasi R^2 (Koefisien Determinasi Sederhana) dan Batas Kausalitas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Interpretasi R^2 (Koefisien Determinasi Sederhana) dan Batas Kausalitas — Mengubah korelasi `r` menjadi proporsi variasi bersama dan mengingatkan batas klaim sebab-akibat pada data observasional.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 10D: Mengubah korelasi `r` menjadi proporsi variasi bersama dan mengingatkan batas klaim sebab-akibat pada data observasional.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam p-value dalam contoh penerapan gagasan p-value</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Rumus `R^2 = r^2`, perbedaan korelasi vs kausalitas, variabel perancu (confounder), serta korelasi semu (spurious correlation).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika r = 0,50, maka R^2 = 0,25 (hanya 25% variasi dijelaskan bersama; 75% sisanya oleh faktor lain).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Korelasi tinggi antara penjualan es krim dan kasus tenggelam disebabkan oleh variabel perancu musim panas, bukan sebab-akibat langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengungkapan R^2 membantu mencegah penafsiran berlebihan atas korelasi lemah yang signifikan karena ukuran sampel besar. Latihan: hitung R^2 untuk r = 0,1, 0,3, 0,5, 0,7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan p-value. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait p-value") dan subbab berikutnya ("Sintesis sementara mengenai p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi koefisien determinasi dua variabel; pemodelan garis regresi lengkap dibahas pada Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan p-value dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Buku 19 ke Buku 20 (Regresi Linear).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan korelasi signifikan otomatis membuktikan X menyebabkan Y tanpa desain eksperimen acak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai p-value</h3></summary>
+  <summary><h3>E. Koreksi Multiple Testing pada Matriks Korelasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Koreksi Multiple Testing pada Matriks Korelasi — Menghindari jebakan positif palsu saat menghitung p-value untuk seluruh pasangan kolom sekaligus dalam satu heatmap.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian contoh penerapan gagasan p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 10E: Menghindari jebakan positif palsu saat menghitung p-value untuk seluruh pasangan kolom sekaligus dalam satu heatmap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai p-value dalam contoh penerapan gagasan p-value</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Jumlah pasangan unik `m = k*(k-1)/2`, inflasi FWER, dan penerapan koreksi Holm atau Benjamini-Hochberg (FDR).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk matriks 10 variabel terdapat m = 10*9/2 = 45 uji korelasi simultan; peluang &gt;= 1 alarm palsu = 90,1% jika tidak dikoreksi!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan FDR Benjamini-Hochberg untuk eksplorasi puluhan variabel secara terukur sebelum menguji ulang kandidat kuat di dataset independen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menandai hanya pasangan yang lolos koreksi FDR membersihkan 8 dari 12 bintang &#x27;*&#x27; semu pada tabel korelasi penelitian. Latihan: hitung jumlah pasangan m untuk k = 6 dan k = 15 variabel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan langsung Bab 2E pada analisis korelasi multivariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan p-value untuk dipakai pada bab berikutnya, "Teknik analisis terkait p-value". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menutup bab uji korelasi sebelum masuk ke uji proporsi dan non-parametrik lanjutan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencari sel paling merah di matriks 20x20 lalu menjadikannya hipotesis utama tanpa koreksi error ganda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait p-value</h2></summary>
+<summary><h2>Bab 11: Uji Perbedaan Dua Proporsi dan Rasio Laju</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar p-value; Mekanisme p-value langkah demi langkah; Bukti, data, dan contoh pendukung p-value; Sejarah singkat pemahaman tentang p-value. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait p-value sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguji perbedaan persentase konversi, klik, atau keberhasilan antara dua kelompok independen secara tepat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar p-value</h3></summary>
+  <summary><h3>A. Two-Proportion z-Test dengan Pooled Proportion</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Two-Proportion z-Test dengan Pooled Proportion — Menghitung statistik z dan p-value untuk menguji H0: p_1 = p_2 pada eksperimen konversi dua kelompok besar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 11A: Menghitung statistik z dan p-value untuk menguji H0: p_1 = p_2 pada eksperimen konversi dua kelompok besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait p-value</li>
-    <li>Pokok hubungan dasar p-value pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Proporsi gabungan `p_pool = (x1 + x2)/(n1 + n2)`, SE gabungan di bawah H0, syarat minimal sukses/gagal &gt;= 10 pada kedua grup, dan kesetaraannya dengan chi-square 2x2.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>z = (p1 - p2) / sqrt(p_pool * (1 - p_pool) * (1/n1 + 1/n2)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Grup A: 120/1.000 (12,0%), Grup B: 155/1.000 (15,5%). p_pool=275/2.000=0,1375, SE=0,0154, z = -0,035/0,0154 = -2,27 (p≈0,023 dua sisi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Perhatikan bahwa `z^2` pada uji dua proporsi dua sisi persis sama dengan nilai statistik chi-square 2x2 tanpa koreksi Yates. Latihan: hitung z-stat dan p-value untuk satu contoh A/B test.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait p-value. Ruang subbab berikutnya ("Mekanisme p-value langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perbandingan dua proporsi independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian teknik analisis terkait p-value. Ke depan, hasilnya diteruskan ke "Mekanisme p-value langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Tulang punggung analitik A/B test konversi pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada p-value rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait p-value. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai proporsi terpisah di dalam rumus SE saat menghitung statistik uji (yang seharusnya memakai `p_pool`).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme p-value langkah demi langkah</h3></summary>
+  <summary><h3>B. Confidence Interval untuk Selisih Dua Proporsi (Unpooled SE)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Confidence Interval untuk Selisih Dua Proporsi (Unpooled SE) — Menghitung rentang ketidakpastian selisih konversi `p1 - p2` secara presisi tanpa memaksakan asumsi p1 = p2.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 11B: Menghitung rentang ketidakpastian selisih konversi `p1 - p2` secara presisi tanpa memaksakan asumsi p1 = p2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme p-value langkah demi langkah dalam teknik analisis terkait p-value</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Rumus unpooled SE untuk CI: `sqrt(p1(1-p1)/n1 + p2(1-p2)/n2)`, perbandingan lift absolut vs relatif, dan interpretasi bisnis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CI 95% = `(p1 - p2) ± z_{0,025} * sqrt(p1(1-p1)/n1 + p2(1-p2)/n2)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada contoh subbab 11A, selisih B - A = +3,5 poin persen dengan unpooled SE = 0,0154 -&gt; CI 95% = [+0,48%; +6,52%].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menyampaikan selisih dalam rentang (+0,5 hingga +6,5 poin persen) membantu tim bisnis memprediksi skenario pendapatan konservatif maupun optimistis. Latihan: hitung CI 95% selisih dua proporsi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar p-value") dan subbab berikutnya ("Bukti, data, dan contoh pendukung p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi interval selisih dua proporsi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi uji hipotesis subbab 11A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa membedakan &#x27;+3,5 poin persen&#x27; dari &#x27;kenaikan relatif +29,2%&#x27; saat melapor ke manajemen.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung p-value</h3></summary>
+  <summary><h3>C. Relative Lift vs Absolute Difference dan Risiko Rasio</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait p-value</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung p-value pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait p-value. Ruang subbab sebelumnya ("Mekanisme p-value langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme p-value langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Relative Lift vs Absolute Difference dan Risiko Rasio — Menghitung peningkatan relatif secara akurat dan mengetahui kapan perbedaan kecil terlihat spektakuler akibat basis rendah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 11C: Menghitung peningkatan relatif secara akurat dan mengetahui kapan perbedaan kecil terlihat spektakuler akibat basis rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang p-value dalam teknik analisis terkait p-value</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Rumus `lift_rel = (p_B - p_A) / p_A`, ketidakpastian rasio proporsi, dan contoh perbandingan CTR 0,1% vs 0,2%.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Absolute diff = p_B - p_A; Relative lift = (p_B - p_A) / p_A * 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>CTR naik dari 0,1% ke 0,2% tampak &#x27;naik +100%&#x27; secara relatif, padahal hanya menambah 1 klik tambahan dari setiap 1.000 tayangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laporan eksperimen modern selalu menampilkan kedua angka (absolut dan relatif) beserta total volume transaksi. Latihan: hitung lift absolut dan relatif untuk 3 skenario konversi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait p-value. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung p-value") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pelaporan eksperimen produk digital.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait p-value dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan p-value dalam teknik analisis terkait p-value</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait p-value. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang p-value") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menerapkan kewaspadaan base rate pada inferensi proporsi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada p-value rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait p-value. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengumumkan &#x27;konversi naik dua kali lipat&#x27; tanpa menyebut angka awal (base rate) yang sangat kecil.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam p-value</h3></summary>
+  <summary><h3>D. Uji McNemar untuk Data Kategorikal Berpasangan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji McNemar untuk Data Kategorikal Berpasangan — Menguji perubahan proporsi biner (Ya/Tidak) pada subjek yang sama sebelum dan sesudah intervensi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian teknik analisis terkait p-value. Pada akhir subbab, pembaca sanggup membedakan p-value dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait p-value.</p>
+  <p>Hasil belajar 11D: Menguji perubahan proporsi biner (Ya/Tidak) pada subjek yang sama sebelum dan sesudah intervensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam p-value dalam teknik analisis terkait p-value</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Tabel kontingensi berpasangan 2x2 (fokus pada sel diskordan `b` dan `c`), statistik `chi^2 = (|b-c|-1)^2 / (b+c)`, dan kegunaan saat membandingkan dua model klasifikasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hanya pasangan yang berubah (Ya-&gt;Tidak atau Tidak-&gt;Ya) yang memberi informasi perbedaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Dua model ML dievaluasi pada 1.000 data uji yang sama: Model A benar &amp; B salah (b=45), A salah &amp; B benar (c=22); McNemar menguji apakah 45 vs 22 berbeda signifikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji McNemar adalah pasangan kategorikal dari paired t-test (Bab 6). Latihan: hitung statistik McNemar untuk tabel 2x2 berpasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait p-value. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji khusus data biner berpasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait p-value untuk dipakai pada bab berikutnya, "P-value". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghindari kesalahan memakai uji proporsi independen pada subjek yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan jumlah prediksi benar kedua model ke uji chi-square independen biasa padahal data uji yang dipakai identik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Uji Dua Proporsi untuk Kejadian Sangat Langka (Exact)</h3></summary>
+
+  <p><strong>Brief:</strong> Uji Dua Proporsi untuk Kejadian Sangat Langka (Exact) — Menangani eksperimen tingkat kecacatan atau konversi ekstrem rendah di mana aproksimasi normal Z tidak layak dipakai.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 11E: Menangani eksperimen tingkat kecacatan atau konversi ekstrem rendah di mana aproksimasi normal Z tidak layak dipakai.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kriteria gagal syarat normal (`n*p &lt; 10`), penerapan Fisher&#x27;s Exact Test untuk 2x2, dan peringatan dibutuhkannya sampel masif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada rasio 0,2% (2 per 1.000), jumlah sampel minimal agar `n*p &gt;= 10` sudah mencapai n = 5.000 per kelompok.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan `scipy.stats.fisher_exact` ketika satu atau lebih sel tabel 2x2 bernilai &lt; 5 kejadian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menguji perbedaan tingkat error checkout 0,1% vs 0,05% memerlukan ratusan ribu sesi agar memiliki daya deteksi memadai. Latihan: cek kecukupan syarat normal untuk 3 skenario langka.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pelengkap keamanan uji proporsi langka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 9C ke uji konversi produk.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kalkulator A/B test normal biasa untuk metrik kejadian sangat jarang dengan total hanya belasan konversi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pengantar Uji Rasio Laju Kejadian (Rate Ratio / Poisson)</h3></summary>
+
+  <p><strong>Brief:</strong> Pengantar Uji Rasio Laju Kejadian (Rate Ratio / Poisson) — Membandingkan frekuensi kejadian per satuan waktu atau paparan (misal error per 1.000 jam atau kecelakaan per 100.000 km).</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 11F: Membandingkan frekuensi kejadian per satuan waktu atau paparan (misal error per 1.000 jam atau kecelakaan per 100.000 km).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konsep laju kejadian `lambda = k / T`, perbedaan paparan waktu antar kelompok, serta pengecekan asumsi independensi antar kejadian.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rate ratio = (k_1 / T_1) / (k_2 / T_2); log-normal CI hampiran untuk sampel besar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Layanan A mencatat 18 gangguan dalam 1.200 jam (15/1.000 jam) dibanding Layanan B dengan 30 gangguan dalam 3.000 jam (10/1.000 jam).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perbandingan jumlah mentah keluhan tanpa membagi lama waktu paparan akan selalu menyudutkan produk yang memiliki basis pengguna lebih besar. Latihan: hitung rate ratio untuk 2 contoh operasional.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar konseptual; regresi Poisson lengkap dibahas di buku pemodelan lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab proporsi menuju perencanaan Power Analysis pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan langsung jumlah kejadian absolut antara dua sistem dengan durasi pemantauan berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: P-value</h2></summary>
+<summary><h2>Bab 12: Power Analysis dan Perhitungan Ukuran Sampel</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian p-value dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar p-value; Mekanisme p-value langkah demi langkah; Bukti, data, dan contoh pendukung p-value. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan p-value sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian p-value dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian p-value dalam p-value</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam p-value. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian p-value. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Merancang eksperimen yang tepat sasaran sebelum data dikumpulkan agar tidak membuang waktu maupun gagal mendeteksi efek yang benar-benar ada.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar p-value</h3></summary>
+  <summary><h3>A. Empat Parameter Power Analysis yang Saling Terkait</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Empat Parameter Power Analysis yang Saling Terkait — Memahami keseimbangan antara ukuran sampel (n), effect size (d/MDE), alpha, dan power (1 - beta).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12A: Memahami keseimbangan antara ukuran sampel (n), effect size (d/MDE), alpha, dan power (1 - beta).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam p-value</li>
-    <li>Pokok hubungan dasar p-value pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Aturan &#x27;ketahui 3 untuk menghitung parameter ke-4&#x27;, standar industri (alpha=0,05, power=0,80), dan mengapa power &lt; 0,50 berisiko tinggi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam p-value. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menurunkan MDE setengahnya menuntut ukuran sampel sekitar **4 kali lipat** lebih besar!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan `statsmodels.stats.power.TTestIndPower().solve_power(effect_size=0.5, alpha=0.05, power=0.8)` untuk memperoleh `n ≈ 64` per kelompok (total 128).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menghitung sampel di muka menghindari eksperimen sia-sia yang terlalu kecil sehingga berakhir &#x27;tidak meyakinkan&#x27; (underpowered). Latihan: sebutkan dampak menaikkan power dari 80% ke 90% terhadap `n`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini p-value dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian p-value dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme p-value langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu langsung pada dokumentasi resmi `statsmodels.stats.power.TTestIndPower`.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian p-value dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme p-value langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan p-value dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan konsep Tipe I/II (Bab 2C) dengan perencanaan eksperimen nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada p-value, kekeliruan khas pembaca adalah tertukar antara p-value dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjalankan eksperimen tanpa menghitung ukuran sampel terlebih dahulu lalu kecewa karena hasil selalu p &gt; 0,05.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme p-value langkah demi langkah</h3></summary>
+  <summary><h3>B. Menghitung Ukuran Sampel untuk Two-Sample t-Test di Python</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung Ukuran Sampel untuk Two-Sample t-Test di Python — Menggunakan `TTestIndPower` untuk skenario rasio ukuran kelompok seimbang (1:1) maupun tidak seimbang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 12B: Menggunakan `TTestIndPower` untuk skenario rasio ukuran kelompok seimbang (1:1) maupun tidak seimbang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme p-value langkah demi langkah dalam p-value</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Parameter `effect_size`, `nobs1`, `alpha`, `power`, `ratio`, `alternative`; interpretasi kurva plot power vs n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total sampel = `nobs1 + ratio * nobs1`; pembagian 50:50 (`ratio=1,0`) selalu meminimalkan total sampel yang dibutuhkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk mendeteksi efek kecil `d = 0,2` (alpha=0,05, power=0,80, dua sisi), dibutuhkan ~394 sampel per kelompok (total 788).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kurva power visual (`plot_power`) membantu tim pimpinan melihat langsung biaya waktu tambahan jika menargetkan deteksi efek lebih kecil. Latihan: bandingkan n untuk d = 0,2, 0,5, dan 0,8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam p-value. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar p-value") dan subbab berikutnya ("Bukti, data, dan contoh pendukung p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi praktis `statsmodels` untuk perencanaan t-test independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai langsung dalam desain riset dan eksperimen.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai rasio 90:10 untuk menekan risiko rilis tanpa menyadari bahwa ukuran total sampel harus melonjak jauh lebih besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung p-value</h3></summary>
+  <summary><h3>C. Menghitung Ukuran Sampel untuk Eksperimen Proporsi (A/B Test)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung Ukuran Sampel untuk Eksperimen Proporsi (A/B Test) — Menentukan jumlah pengunjung per varian berdasarkan konversi dasar (baseline) dan Minimum Detectable Effect (MDE).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 12C: Menentukan jumlah pengunjung per varian berdasarkan konversi dasar (baseline) dan Minimum Detectable Effect (MDE).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam p-value</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung p-value pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Rumus hampiran `n ≈ 16 * p*(1-p) / MDE^2` (untuk alpha=0,05 dua sisi &amp; power=0,80), serta estimasi durasi eksperimen berbasis trafik harian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Durasi hari = `ceil(Total_Sampel / Trafik_Harian_Eligible)` (lalu bulatkan ke kelipatan minggu penuh, minimal 1–2 minggu).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Dengan baseline p=0,10 dan MDE absolut 0,02 (naik ke 0,12): n ≈ 16 * 0,10 * 0,90 / 0,02^2 = 3.600 per varian (total 7.200 pengunjung).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang p-value yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika trafik harian adalah 1.000 pengguna, eksperimen butuh minimal 8 hari lalu dijalankan genap 14 hari agar mencakup dua siklus hari kerja dan akhir pekan penuh. Latihan: hitung n dan durasi untuk baseline 5%, MDE 1%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam p-value. Ruang subbab sebelumnya ("Mekanisme p-value langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perencanaan praktis ukuran sampel uji konversi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme p-value langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Prasyarat utama sebelum meluncurkan A/B testing di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan eksperimen setelah 2 hari hanya karena jumlah konversi sudah terlihat &#x27;menjanjikan&#x27;.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model p-value</h3></summary>
+  <summary><h3>D. Bahaya Observed (Post-Hoc) Power</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Bahaya Observed (Post-Hoc) Power — Memahami mengapa menghitung ulang power memakai nilai efek hasil sampel setelah uji selesai bersifat sirkular dan menyesatkan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 12D: Memahami mengapa menghitung ulang power memakai nilai efek hasil sampel setelah uji selesai bersifat sirkular dan menyesatkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam p-value</li>
-    <li>Pokok kegagalan model p-value pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Hubungan matematis 1-ke-1 antara observed power dan p-value, alasan p tinggi selalu menghasilkan observed power rendah, dan cara benar menafsirkan uji tak signifikan melalui CI.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada p-value umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Observed power hanyalah transformasi ulang dari p-value dan tidak memberi informasi tambahan baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setelah uji selesai dan gagal menolak H0, laporkan batas atas/bawah CI 95% untuk menunjukkan efek sebesar apa yang sudah dapat dikesampingkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi p-value diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Reviewer jurnal modern secara tegas menolak pelaporan post-hoc power sebagai pembelaan atas hasil negatif. Latihan: jelaskan mengapa CI 95% lebih jujur daripada observed power.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam p-value. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung p-value") dan subbab berikutnya ("Pertanyaan terbuka terkait p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan metodologis penting pasca eksperimen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan p-value dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegaskan perbedaan perencanaan prospektif vs evaluasi retrospektif.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung &#x27;power setelah data masuk&#x27; lalu mengklaim hasil p = 0,12 membuktikan tidak ada efek.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait p-value</h3></summary>
+  <summary><h3>E. Strategi Meningkatkan Daya Uji Tanpa Memperbesar Sampel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi Meningkatkan Daya Uji Tanpa Memperbesar Sampel — Mengenali teknik desain yang meningkatkan power statistik ketika ukuran sampel dibatasi oleh biaya atau trafik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian p-value. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12E: Mengenali teknik desain yang meningkatkan power statistik ketika ukuran sampel dibatasi oleh biaya atau trafik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait p-value dalam p-value</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Penggunaan desain berpasangan (Bab 6), pengurangan noise pengukuran, penargetan segmen relevan (bukan seluruh trafik), dan pengurangan jumlah varian simultan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di p-value, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Meningkatkan presisi pengukuran (memperkecil SD derau) meningkatkan effect size `d = selisih / SD` dan menurunkan kebutuhan sampel secara kuadratik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Membatasi A/B test fitur checkout hanya pada pengguna yang *sampai di halaman checkout* menghilangkan derau 70% pengunjung yang tidak pernah masuk keranjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu perbaikan filter populasi sasaran dapat memangkas durasi eksperimen dari 6 minggu menjadi 2 minggu tanpa mengorbankan power. Latihan: sebutkan 3 cara menaikkan daya deteksi uji.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam p-value. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup blok perencanaan sampel sebelum masuk ke implementasi Python Bab 13–14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal p-value untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
+  <p>Menyatukan desain eksperimen dan statistika.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengencerkan hasil eksperimen dengan memasukkan seluruh trafik yang tidak mungkin terpengaruh perubahan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</h2></summary>
+<summary><h2>Bab 13: Implementasi Lengkap dengan Python (SciPy &amp; statsmodels)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah; Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi; Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata; Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjalankan seluruh rangkaian uji-t, ANOVA, chi-square, korelasi, dan power analysis secara rapi dan terverifikasi di Python.</p>
 
   <details>
-  <summary><h3>A. Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Uji-t Lengkap dan Pelaporan Otomatis di SciPy</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji-t Lengkap dan Pelaporan Otomatis di SciPy — Memanggil `ttest_1samp`, `ttest_ind(..., equal_var=False)`, dan `ttest_rel` sekaligus mengekstrak statistik t, p-value, derajat bebas, dan CI.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 13A: Memanggil `ttest_1samp`, `ttest_ind(..., equal_var=False)`, dan `ttest_rel` sekaligus mengekstrak statistik t, p-value, derajat bebas, dan CI.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme statistik inferensial (t-test dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Atribut objek `TtestResult` (`statistic`, `pvalue`, `df`, `confidence_interval()`), opsi `nan_policy=&#x27;omit&#x27;`, dan parameter `alternative`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh: `res = stats.ttest_ind(a, b, equal_var=False, nan_policy=&#x27;omit&#x27;); ci = res.confidence_interval(0.95)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Membungkus fungsi uji dalam satu helper Python memastikan Cohen&#x27;s d, CI, dan `n` tiap kelompok selalu tercetak bersama p-value.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Skrip seragam mencegah kesalahan lupa menyetel `equal_var=False` saat tim menganalisis eksperimen harian. Latihan: tulis helper `report_welch(a, b)`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengacu pada API resmi SciPy v1.18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik inferensial (t-test, ANOVA, chi-square, korelasi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Implementasi langsung Bab 4–6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan keberadaan nilai `NaN` sehingga fungsi default `nan_policy=&#x27;propagate&#x27;` mengembalikan hasil `nan`.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>B. Menjalankan One-Way ANOVA, Welch ANOVA, dan Tukey HSD</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung statistik inferensial (t-test pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") dan subbab berikutnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menjalankan One-Way ANOVA, Welch ANOVA, dan Tukey HSD — Mengotomasi pengujian multi-kelompok mulai dari pemeriksaan varians, uji omnibus `f_oneway`, hingga uji lanjutan post-hoc.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 13B: Mengotomasi pengujian multi-kelompok mulai dari pemeriksaan varians, uji omnibus `f_oneway`, hingga uji lanjutan post-hoc.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan statistik inferensial (t-test dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Fungsi `stats.f_oneway(..., equal_var=False)`, `stats.kruskal(...)`, dan `stats.tukey_hsd(...)` di SciPy modern.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh: `res = stats.f_oneway(g1, g2, g3, equal_var=False)` diikuti `stats.tukey_hsd(g1, g2, g3)` bila homogen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sandingkan keluaran ANOVA klasik dengan visualisasi boxplot berdampingan untuk langsung memeriksa pola outlier dan varians.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menghitung eta-squared dari `groupby` memudahkan pelaporan langsung dalam notebook analisis. Latihan: jalankan alur lengkap untuk 3 kelompok data contoh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi langsung Bab 7–8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup otomatisasi perbandingan rata-rata multi-kelompok.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada statistik inferensial (t-test, ANOVA, chi-square, korelasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjalankan `tukey_hsd` dengan mengasumsikan varians homogen ketika satu kelompok memiliki SD jauh lebih besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>C. Uji Chi-Square, Fisher&#x27;s Exact, dan Residual Tabel di Python</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Chi-Square, Fisher&#x27;s Exact, dan Residual Tabel di Python — Memeriksa frekuensi harapan minimal, menghitung statistik chi-square, serta mencetak tabel residual untuk menafsirkan kategori dominan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 13C: Memeriksa frekuensi harapan minimal, menghitung statistik chi-square, serta mencetak tabel residual untuk menafsirkan kategori dominan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai statistik inferensial (t-test dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pemakaian `res = stats.chi2_contingency(obs)`, inspeksi `res.expected_freq`, `res.dof`, dan fallback `stats.fisher_exact(obs)` bila 2x2 dengan sel &lt; 5.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cek cepat otomatis: `if (res.expected_freq &lt; 5).any(): peringatkan atau gunakan Fisher Exact`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung residual Pearson langsung dengan NumPy: `residuals = (obs - res.expected_freq) / np.sqrt(res.expected_freq)`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Fungsi pemeriksa otomatis melindungi tim dari melaporkan p-value chi-square yang tidak sah pada segmen kecil. Latihan: tulis skrip verifikasi dan residual untuk tabel 2x3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi langsung Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Siap dipakai pada pemeriksaan SRM A/B test Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa memanggil `res.expected_freq` sebelum mempercayai hasil p-value tabel kontingensi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>D. Uji Korelasi dan Metode Resampling/Permutasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Uji Korelasi dan Metode Resampling/Permutasi — Memanfaatkan parameter `method=stats.PermutationMethod()` pada `pearsonr`, `spearmanr`, dan `ttest_ind` untuk sampel kecil atau non-normal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 13D: Memanfaatkan parameter `method=stats.PermutationMethod()` pada `pearsonr`, `spearmanr`, dan `ttest_ind` untuk sampel kecil atau non-normal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang statistik inferensial (t-test dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Penggunaan `scipy.stats.pearsonr` dan `spearmanr`, parameter `random_state` agar hasil dapat diulang, dan bootstrap CI.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh: `rng = np.random.default_rng(42); res = stats.pearsonr(x, y, method=stats.PermutationMethod(n_resamples=9999, random_state=rng))`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu kunci seed acak (`default_rng(42)`) agar rekan tim memperoleh angka p-value simulasi yang sama persis saat mengulang notebook.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji permutasi modern menghilangkan banyak kekhawatiran asumsi parametrik klasik pada dataset eksperimen berukuran kecil. Latihan: bandingkan p-value parametrik vs permutasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Memanfaatkan fitur resampling bawaan SciPy modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Implementasi praktis Bab 3E dan Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan uji permutasi atau bootstrap tanpa mengunci seed sehingga angka laporan berubah sedikit setiap kali sel dijalankan ulang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html">SciPy pearsonr Manual</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html">SciPy spearmanr Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>E. Alat Otomasi Power Analysis dan Visualisasi Kurva Power</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Alat Otomasi Power Analysis dan Visualisasi Kurva Power — Menggunakan `statsmodels` untuk menghitung tabel ukuran sampel bagi berbagai kombinasi efek dan daya deteksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
+  <p>Hasil belajar 13E: Menggunakan `statsmodels` untuk menghitung tabel ukuran sampel bagi berbagai kombinasi efek dan daya deteksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam statistik inferensial (t-test dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Kelas `TTestIndPower`, metode `.solve_power()` dan `.plot_power()`, serta pembuatan tabel sensitivitas MDE vs durasi eksperimen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selalu hasilkan tabel 3 skenario (optimistis, realistis, konservatif) agar pemangku kepentingan memahami rentang waktu riset.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Misal tampilkan berapa sampel yang diperlukan untuk MDE 0,5%, 1,0%, dan 1,5% pada baseline konversi saat ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kurva power interaktif memudahkan rapat perencanaan kuartalan untuk memilih eksperimen mana yang layak dijalankan dengan trafik yang ada. Latihan: buat skrip Python penghasil tabel 3 skenario.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi praktis Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan statistik inferensial (t-test, ANOVA, chi-square, korelasi untuk dipakai pada bab berikutnya, "Keterkaitan p-value dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Menutup bab Python menuju tata cara verifikasi asumsi menyeluruh (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap `effect_size` pada `TTestIndPower` sama dengan selisih mentah tanpa membaginya dengan standar deviasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan p-value dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 14: Diagnostik Asumsi dan Validasi Reprodusibilitas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian p-value dan kedudukannya dalam bab ini; Mekanisme p-value langkah demi langkah; Bukti, data, dan contoh pendukung p-value; Sejarah singkat pemahaman tentang p-value. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan p-value dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian p-value dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian p-value dalam keterkaitan p-value dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: p-value dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada keterkaitan p-value dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada p-value bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal p-value dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan p-value dengan bahasan lain di buku ini diambil kasus yang memuat p-value, lalu p-value dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data p-value dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga p-value harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan p-value dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme p-value langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, p-value meletakkan bekal bagi seluruh rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme p-value langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan p-value dengan bahasan lain di buku ini dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memastikan setiap kesimpulan inferensial berdiri di atas pemeriksaan asumsi visual yang masuk akal dan alur analisis yang dapat diulang.</p>
 
   <details>
-  <summary><h3>B. Mekanisme p-value langkah demi langkah</h3></summary>
+  <summary><h3>A. Q-Q Plot dan Uji Normalitas (Shapiro-Wilk) Secara Bijak</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Q-Q Plot dan Uji Normalitas (Shapiro-Wilk) Secara Bijak — Membaca grafik Q-Q plot secara visual dan memahami mengapa uji formal normalitas sering terlalu sensitif pada sampel besar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14A: Membaca grafik Q-Q plot secara visual dan memahami mengapa uji formal normalitas sering terlalu sensitif pada sampel besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme p-value langkah demi langkah dalam keterkaitan p-value dengan bahasan lain di buku ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Cara membaca deviasi ekor pada Q-Q plot, keunggulan inspeksi visual dibanding p-value Shapiro-Wilk, dan batasan Shapiro pada `n &gt; 5.000`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada keterkaitan p-value dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada `n` besar, penyimpangan kecil yang tidak berbahaya tetap membuat Shapiro-Wilk menolak normalitas (p &lt; 0,05).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gabungkan selalu Q-Q plot, nilai skewness/kurtosis, dan ukuran `n` sebelum memutuskan beralih ke uji non-parametrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan p-value dengan bahasan lain di buku ini yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mahasiswa yang hanya berpegang pada `p Shapiro = 0,03` di sampel n=1.500 sering meninggalkan t-test secara tidak perlu. Latihan: nilai normalitas dari 3 pola Q-Q plot.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan p-value dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian p-value dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada evaluasi asumsi distribusi praktis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian p-value dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghindari otomatisasi keputusan mekanis yang keliru.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadikan p-value uji Shapiro-Wilk sebagai satu-satunya hakim untuk menentukan uji parametrik vs non-parametrik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung p-value</h3></summary>
+  <summary><h3>B. Memeriksa Independensi dan Deteksi Pseudo-Replication</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai p-value — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan p-value dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung p-value pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti p-value sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (p-value) diurai lebih dulu, sebab kekeliruan pada keterkaitan p-value dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur p-value diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi p-value pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus p-value dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada p-value, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data p-value yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang p-value dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan p-value dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme p-value langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme p-value langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil p-value sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memeriksa Independensi dan Deteksi Pseudo-Replication — Mengidentifikasi kesalahan klasik memperlakukan pengamatan berulang atau berkelompok sebagai titik data yang saling bebas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil p-value dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 14B: Mengidentifikasi kesalahan klasik memperlakukan pengamatan berulang atau berkelompok sebagai titik data yang saling bebas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang p-value dalam keterkaitan p-value dengan bahasan lain di buku ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Unit randomisasi vs unit analisis, contoh beberapa klik dari 1 pengguna, beberapa siswa dalam 1 kelas, dan dampak mengecilnya p-value secara semu.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — p-value — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan p-value dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika satu pengguna menghasilkan 10 baris event, agregasikan ke level pengguna terlebih dahulu (1 baris per unit randomisasi) sebelum menjalankan t-test.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Menganggap 500 klik dari 20 pengguna sebagai `n=500` menggembungkan jumlah derajat bebas secara palsu dan memicu alarm positif palsu parah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan p-value dengan bahasan lain di buku ini yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menyadari pseudo-replication menyelamatkan banyak eksperimen aplikasi mobile dari kesimpulan rilis fitur yang salah arah. Latihan: temukan potensi pseudo-replication pada 3 desain studi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan p-value dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung p-value") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi terpenting di seluruh statistika inferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan p-value", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan p-value</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan p-value secara tepat dalam rangkaian keterkaitan p-value dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok p-value tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan p-value dalam keterkaitan p-value dengan bahasan lain di buku ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah p-value, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — p-value — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan p-value dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks p-value.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada p-value, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan p-value dengan bahasan lain di buku ini yang memuat p-value: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada p-value baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada p-value diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada p-value, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan p-value dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang p-value") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang p-value" sebagai bekal masuk; tanpa bekal itu, p-value kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan p-value dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Statistik inferensial (t-test, ANOVA, chi-square, korelasi". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Prasyarat sahnya Bab 4–11 dan A/B testing Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada p-value ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pelanggaran independensi karena mengira sampel besar (CLT) dapat memperbaikinya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji A/A dan Pemeriksaan Kesehatan Instrumentasi</h3></summary>
+
+  <p><strong>Brief:</strong> Uji A/A dan Pemeriksaan Kesehatan Instrumentasi — Menguji sistem eksperimen dengan membandingkan dua varian yang identik guna memastikan tidak ada bias bawaan pada alat pencatatan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 14C: Menguji sistem eksperimen dengan membandingkan dua varian yang identik guna memastikan tidak ada bias bawaan pada alat pencatatan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tujuan uji A/A (memastikan false positive ~5% dan p-value berdistribusi uniform), deteksi Sample Ratio Mismatch (SRM), dan pengecekan logging event.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika uji A/A menghasilkan perbedaan signifikan berulang kali atau rasio trafik melenceng (SRM p &lt; 0,001), hentikan eksperimen dan perbaiki platform.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Simpan riwayat 10–20 uji A/A berkala untuk membuktikan keandalan platform A/B testing sebelum keputusan bisnis besar bergantung padanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tim menemukan bug cache CDN yang terus mengirim pengguna ponsel lambat ke varian B berkat uji A/A awal. Latihan: sebutkan 3 penyebab umum kegagalan uji A/A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Validasi infrastruktur eksperimen praktis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan langsung menuju Bab 15 (A/B Testing di Industri).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempercayai hasil A/B test pertama pada platform baru tanpa pernah memvalidasinya dengan uji A/A atau pemeriksaan SRM.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Masalah P-Hacking, HARKing, dan Krisis Replikasi</h3></summary>
+
+  <p><strong>Brief:</strong> Masalah P-Hacking, HARKing, dan Krisis Replikasi — Mengenali praktik analisis buruk yang membuat hasil penelitian tampak meyakinkan namun gagal ketika diulang pada data baru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 14D: Mengenali praktik analisis buruk yang membuat hasil penelitian tampak meyakinkan namun gagal ketika diulang pada data baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Definisi p-hacking (mengutak-atik outlier, metrik, atau berhenti dini demi p &lt; 0,05), HARKing (merumuskan hipotesis setelah melihat hasil), serta pencegahan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencegahan utama: 1) Pra-registrasi rencana analisis, 2) Pisahkan eksplorasi dari konfirmasi, 3) Laporkan seluruh uji yang dicoba.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Menguji 5 definisi metrik berbeda lalu hanya menerbitkan satu yang menghasilkan p=0,04 adalah bentuk klasik p-hacking.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Budaya transparansi membuat hasil &#x27;belum signifikan&#x27; tetap dihargai sebagai temuan jujur yang menghemat biaya salah rilis. Latihan: identifikasi 3 praktik berisiko p-hacking.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Integritas metodologi inferensial untuk sains dan industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menopang kredibilitas kesimpulan riset Bab 16–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus satu demi satu titik outlier sampai p-value berubah dari 0,06 menjadi 0,049.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Checklist Validasi Sebelum Mengambil Keputusan dari Hasil Uji</h3></summary>
+
+  <p><strong>Brief:</strong> Checklist Validasi Sebelum Mengambil Keputusan dari Hasil Uji — Menerapkan 6 verifikasi wajib sebelum menyampaikan rekomendasi akhir berbasis statistik inferensial.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 14E: Menerapkan 6 verifikasi wajib sebelum menyampaikan rekomendasi akhir berbasis statistik inferensial.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>1) Cek SRM &amp; independensi, 2) Cek kecukupan sampel &amp; durasi, 3) Cek asumsi visual, 4) Laporkan CI &amp; effect size, 5) Cek multiple testing, 6) Verifikasi dampak bisnis/praktis.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selalu lampirkan tautan skrip reproduksi beserta versi dataset saat menyimpan keputusan eksperimen.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Satu halaman checklist mempercepat peer review dan melindungi organisasi dari kesalahan keputusan yang mahal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tim eksperimen besar mewajibkan tanda centang checklist sebelum fitur baru digulirkan ke 100% pengguna. Latihan: audit 1 hasil eksperimen pendek dengan 6 poin ini.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup blok metodologi menuju studi kasus industri dan riset.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Panduan operasional langsung bagi Bab 15–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada satu pertanyaan tunggal &#x27;Apakah p &lt; 0,05?&#x27; untuk menyetujui peluncuran besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Statistik inferensial (t-test, ANOVA, chi-square, korelasi</h2></summary>
+<summary><h2>Bab 15: Studi Kasus Industri — A/B Testing di Produk Digital</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian statistik inferensial (t-test, ANOVA, chi-square, korelasi dan kedudukannya dalam bab ini; Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah; Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata; Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian statistik inferensial (t-test, ANOVA, chi-square, korelasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab berikutnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik inferensial (t-test, ANOVA, chi-square, korelasi meletakkan bekal bagi seluruh rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ke depan, hasilnya diteruskan ke "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menerapkan seluruh rangkaian inferensi secara disiplin pada eksperimen produk digital mulai dari perancangan hingga keputusan rilis.</p>
 
   <details>
-  <summary><h3>B. Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Merancang Metrik Utama (OEC) dan Guardrail Metrics</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Merancang Metrik Utama (OEC) dan Guardrail Metrics — Memilih tepat satu metrik keputusan utama beserta metrik pengaman agar optimasi jangka pendek tidak merusak kesehatan jangka panjang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
+  <p>Hasil belajar 15A: Memilih tepat satu metrik keputusan utama beserta metrik pengaman agar optimasi jangka pendek tidak merusak kesehatan jangka panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Overall Evaluation Criterion (OEC), guardrail metrics (latensi, crash rate, churn, pendapatan/pengguna), dan pencegahan Goodhart&#x27;s law.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan rilis: OEC meningkat signifikan secara statistik &amp; praktis, sekaligus *tidak ada* guardrail metric yang memburuk secara bermakna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Meningkatkan klik tombol beli dengan menyembunyikan informasi biaya kirim menaikkan konversi sesaat namun memperburuk tingkat pembatalan (guardrail).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pembatasan tepat satu metrik utama menghindarkan tim dari jebakan multiple comparisons saat rapat keputusan rilis. Latihan: tetapkan 1 OEC dan 3 guardrail untuk uji desain halaman harga.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Pengertian statistik inferensial (t-test, ANOVA, chi-square, korelasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan praktis desain eksperimen produk digital.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian statistik inferensial (t-test, ANOVA, chi-square, korelasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Menghindari inflasi error Bab 2E pada eksperimen nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih 12 metrik sekaligus sebagai &#x27;metrik utama&#x27; lalu memilih salah satu yang kebetulan hijau.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata</h3></summary>
+  <summary><h3>B. Deteksi Sample Ratio Mismatch (SRM) Sebelum Membaca Hasil</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi Sample Ratio Mismatch (SRM) Sebelum Membaca Hasil — Menjalankan uji chi-square goodness-of-fit pada jumlah pengguna per varian sebagai gerbang validitas mutlak pertama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 15B: Menjalankan uji chi-square goodness-of-fit pada jumlah pengguna per varian sebagai gerbang validitas mutlak pertama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pengecekan rasio aktual vs target (misal 50:50), ambang peringatan ketat `p &lt; 0,001`, dan akar masalah umum (bot filtering, redirect lambat, bug hashing).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gunakan `chi2_contingency` atau `chisquare([n_A, n_B], f_exp=[N/2, N/2])`; bila p &lt; 0,001, eksperimen **tidak valid** untuk disimpulkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sampel 10.250 vs 9.750 pada split 50:50 menghasilkan chi^2 = 12,5 (p = 0,0004) — menandakan adanya kebocoran trafik yang wajib diinvestigasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu langkah pemeriksaan 5 detik ini mampu mencegah keputusan rilis senilai miliaran rupiah akibat bias trafik tersembunyi. Latihan: hitung chi^2 SRM untuk 2 contoh split trafik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi industri langsung dari Bab 9A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Gerbang pertama pada checklist Bab 14E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan analisis konversi dan merayakan kemenangan ketika jumlah pengguna kedua varian ternyata timpang tidak wajar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>C. Bahaya Peeking (Optional Stopping) dan Solusi Praktis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Bahaya Peeking (Optional Stopping) dan Solusi Praktis — Memahami mengapa mengintip dashboard p-value setiap hari dan langsung berhenti saat p &lt; 0,05 menggembungkan false positive jauh di atas 5%.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 15C: Memahami mengapa mengintip dashboard p-value setiap hari dan langsung berhenti saat p &lt; 0,05 menggembungkan false positive jauh di atas 5%.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Simulasi lonjakan alpha dari 5% menjadi 25–30% akibat peeking harian, disiplin menunggu horizon waktu tetap (fixed horizon), serta pengantar singkat sequential testing.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prinsip dasar fixed-horizon: tetapkan `n` di awal (Bab 12), pantau SRM dan guardrail untuk keamanan, tetapi ambil keputusan akhir hanya setelah `n` tercapai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika membutuhkan penghentian dini saat eksperimen berjalan, gunakan metode alpha-spending / sequential boundary yang dirancang khusus — bukan p-value biasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menghapus kebiasaan menghentikan A/B test di hari ketiga meningkatkan rasio keberhasilan nyata fitur setelah rilis ke 100% pengguna. Latihan: jelaskan perbedaan memantau guardrail vs peeking metrik utama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pencegahan optional stopping pada eksperimen klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Melengkapi perencanaan ukuran sampel Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melihat grafik harian dan langsung menghentikan eksperimen tepat pada hari pertama garis p-value menyentuh 0,04.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>D. Menangani Novelty Effect dan Siklus Mingguan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik inferensial (t-test — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menangani Novelty Effect dan Siklus Mingguan — Menjalankan eksperimen minimal 1–2 minggu penuh guna meredam bias rasa ingin tahu sesaat dan variasi perilaku hari kerja vs akhir pekan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 15D: Menjalankan eksperimen minimal 1–2 minggu penuh guna meredam bias rasa ingin tahu sesaat dan variasi perilaku hari kerja vs akhir pekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Perbedaan perilaku pengguna baru vs lama, perbandingan kurva efek Minggu 1 vs Minggu 2, dan pengamatan efek musiman gajian/promo.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Durasi minimum aman: `max(durasi_power_analysis, 14 hari)` untuk produk dengan siklus mingguan jelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika fitur baru melonjak tajam di 3 hari pertama lalu melandai mendekati nol di hari ke-10, besar kemungkinan itu hanyalah novelty effect.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menjalankan eksperimen genap dua minggu penuh memberikan estimasi dampak jangka panjang yang jauh lebih dapat diandalkan. Latihan: evaluasi 2 pola tren harian eksperimen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pertimbangan eksternalitas waktu dalam A/B testing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Melengkapi perhitungan durasi sampel Bab 12C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengambil keputusan fitur tahunan hanya dari data trafik akhir pekan saat promo besar sedang berlangsung.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>E. Menulis Dokumen Keputusan A/B Test (Ship / Iterate / Rollback)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menulis Dokumen Keputusan A/B Test (Ship / Iterate / Rollback) — Merangkum hasil eksperimen secara transparan, objektif, dan dapat ditindaklanjuti dalam satu halaman dokumen keputusan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian statistik inferensial (t-test, ANOVA, chi-square, korelasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik inferensial (t-test — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 15E: Merangkum hasil eksperimen secara transparan, objektif, dan dapat ditindaklanjuti dalam satu halaman dokumen keputusan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai statistik inferensial (t-test dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Header status, verifikasi SRM &amp; power, tabel metrik OEC + CI + lift + p-value, tabel guardrail, risiko, dan keputusan akhir.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tiga kemungkinan keputusan resmi: 1) Ship (rilis penuh), 2) Iterate (perbaiki &amp; uji ulang), 3) Rollback/Discard (batalkan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tampilkan secara eksplisit efek estimasi terkonservatif (batas bawah CI 95%) untuk memproyeksikan dampak finansial aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dokumentasi rapi membangun basis pengetahuan organisasi tentang fitur apa yang benar-benar berhasil dan apa yang gagal. Latihan: susun 1 memo keputusan A/B test dari data simulasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup studi kasus industri A/B testing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal statistik inferensial (t-test, ANOVA, chi-square, korelasi untuk dipakai pada bab berikutnya, "Model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sintesis praktis Bab 2, 3, 5, 9, 11, 12, dan 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyimpan tangkapan layar dashboard p-value tanpa mencatat konteks desain, ukuran sampel, atau hasil guardrail.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</h2></summary>
+<summary><h2>Bab 16: Studi Kasus Riset Akademik dan Eksperimen Lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah; Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi; Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi; Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mempraktikkan pelaporan uji-t, ANOVA, dan chi-square sesuai standar ketat publikasi ilmiah dan penelaahan sejawat.</p>
 
   <details>
-  <summary><h3>A. Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Membandingkan Tiga Kurikulum Belajar (One-Way ANOVA + Tukey)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membandingkan Tiga Kurikulum Belajar (One-Way ANOVA + Tukey) — Menjalankan analisis lengkap perbandingan nilai akhir 3 kelas eksperimen mulai dari pemeriksaan asumsi hingga uji post-hoc.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
+  <p>Hasil belajar 16A: Menjalankan analisis lengkap perbandingan nilai akhir 3 kelas eksperimen mulai dari pemeriksaan asumsi hingga uji post-hoc.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme statistik inferensial (t-test dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Penyajian tabel ringkasan (n, Mean, SD tiap kelas), tabel ANOVA lengkap (F, df, p, eta^2), dan tabel perbandingan pasangan Tukey HSD.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Format laporan: `F(2, 87) = 6,42, p = 0,002, eta^2 = 0,13` diikuti rincian p_adj tiap pasangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sertakan grafik boxplot berdampingan dengan anotasi kelompok huruf homogenitas agar pembaca menangkap hierarki kelas seketika.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh lengkap ini menunjukkan bagaimana menyandingkan temuan statistik dengan diskusi keterbatasan desain kelas. Latihan: tuliskan bagian &#x27;Hasil&#x27; 1 paragraf dari data ANOVA contoh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh kasus riset pendidikan deskriptif-inferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik inferensial (t-test, ANOVA, chi-square, korelasi meletakkan bekal bagi seluruh rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 7 dan Bab 8 secara utuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada statistik inferensial (t-test, ANOVA, chi-square, korelasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (klasifikasi memprediksi kategori; regresi memprediksi angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menuliskan hanya `F = 6,42, p &lt; 0,05` tanpa derajat bebas, ukuran efek, maupun hasil perbandingan pasangan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>B. Evaluasi Intervensi Sebelum-Sesudah (Paired t-Test + CI)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung statistik inferensial (t-test pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Evaluasi Intervensi Sebelum-Sesudah (Paired t-Test + CI) — Menganalisis efektivitas program pelatihan keterampilan atau intervensi kesehatan sederhana dengan pengukuran pra-dan-pasca.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
+  <p>Hasil belajar 16B: Menganalisis efektivitas program pelatihan keterampilan atau intervensi kesehatan sederhana dengan pengukuran pra-dan-pasca.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai statistik inferensial (t-test dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pengecekan normalitas selisih `d_i`, pelaporan `M_diff`, `SD_diff`, `95% CI`, `t(df)`, `p`, dan `d_z`, serta peringatan ketiadaan kelompok kontrol.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Selalu bahas kemungkinan faktor luar (seperti maturasi alami atau regresi ke rata-rata) bila tidak ada kelompok kontrol pembanding.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Desain pre-post tanpa kontrol berguna sebagai studi awal, namun klaim sebab-akibat kuat tetap membutuhkan Randomized Controlled Trial (RCT).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Peneliti menyertakan grafik garis berpasangan (slope graph) untuk memperlihatkan lintasan perubahan tiap individu peserta. Latihan: interpretasikan satu studi pre-post lengkap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh kasus riset terapan berpasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan Bab 6 dengan kejujuran batas desain.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengklaim intervensi pasti penyebab tunggal perubahan padahal studi tidak memiliki kelompok kontrol pembanding.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>C. Analisis Survei Hubungan Demografi dan Preferensi (Chi-Square)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Analisis Survei Hubungan Demografi dan Preferensi (Chi-Square) — Menguji hubungan antara kelompok usia atau wilayah terhadap pilihan layanan menggunakan tabel kontingensi dan Cramer&#x27;s V.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16C: Menguji hubungan antara kelompok usia atau wilayah terhadap pilihan layanan menggunakan tabel kontingensi dan Cramer&#x27;s V.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam statistik inferensial (t-test dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Validasi syarat `E_ij &gt;= 5`, perhitungan chi^2, p-value, Cramer&#x27;s V, serta pemeriksaan residual sel dominan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tampilkan baik frekuensi absolut `n` maupun persentase baris `%` di dalam tabel publikasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Residual terstandardisasi &gt; +2 memperjelas kelompok usia mana yang jauh lebih menyukai kanal layanan digital dibanding tatap muka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menambahkan Cramer&#x27;s V mencegah pembaca melebih-lebihkan asosiasi lemah pada survei nasional berjumlah ribuan responden. Latihan: lengkapi pelaporan dari 1 tabel 3x3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh kasus riset survei kategorikal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 9 secara lengkap.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan hanya persentase pada tabel kontingensi tanpa mencantumkan total `n` tiap baris.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>D. Menyajikan Ringkasan Hasil Uji Inferensial yang Bebas Bias Publikasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyajikan Ringkasan Hasil Uji Inferensial yang Bebas Bias Publikasi — Menulis laporan hasil penelitian secara jujur termasuk saat hipotesis tidak terdukung (hasil null).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
+  <p>Hasil belajar 16D: Menulis laporan hasil penelitian secara jujur termasuk saat hipotesis tidak terdukung (hasil null).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai statistik inferensial (t-test dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Cara melaporkan hasil tak signifikan secara informatif (sebutkan CI 95% dan ukuran sampel), menghindari &#x27;trending toward significance&#x27; pada p=0,06.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gunakan bahasa netral: &#x27;tidak ditemukan bukti cukup untuk menolak H0&#x27; alih-alih &#x27;terbukti tidak ada perbedaan&#x27;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Menunjukkan interval kepercayaan membantu peneliti berikutnya merencanakan studi replikasi dengan ukuran sampel lebih memadai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Transparansi hasil null mencegah duplikasi eksperimen gagal yang mahal oleh peneliti lain. Latihan: perbaiki 2 kalimat interpretasi hasil p=0,08 yang kurang tepat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Etika komunikasi ilmiah hasil inferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar power analysis)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Selaras dengan pencegahan p-hacking Bab 14D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut p = 0,07 sebagai &#x27;mendekati signifikan&#x27; atau &#x27;hampir signifikan&#x27; untuk memaksakan narasi positif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Transisi dari Inferensi Perbandingan ke Pemodelan Regresi (Buku 20)</h3></summary>
+
+  <p><strong>Brief:</strong> Transisi dari Inferensi Perbandingan ke Pemodelan Regresi (Buku 20) — Mengenali keterbatasan uji-t, ANOVA, dan korelasi tunggal ketika peneliti perlu mengontrol banyak variabel perancu sekaligus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 16E: Mengenali keterbatasan uji-t, ANOVA, dan korelasi tunggal ketika peneliti perlu mengontrol banyak variabel perancu sekaligus.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kapan cukup memakai uji-t/ANOVA/chi-square vs kapan beralih ke regresi linear/logistik berganda, serta kesamaan matematis ANOVA sebagai kasus khusus regresi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji-t &amp; ANOVA secara prinsip memodelkan rata-rata Y berdasarkan prediktor kategorikal; regresi memperluasnya ke banyak prediktor kontinu &amp; kategorikal sekaligus.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika ingin menguji efek obat sembari mengontrol usia, jenis kelamin, dan berat badan pasien, beralihlah ke regresi berganda (Buku 20).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Peta transisi ini membantu pembaca merencanakan langkah belajar berikutnya secara runtut tanpa melompati fondasi. Latihan: klasifikasikan 4 pertanyaan riset ke Buku 19 atau Buku 20.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jembatan batas cakupan tegas antara Buku 19 dan Buku 20.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan pembaca melanjutkan ke Buku 20.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa melakukan puluhan stratifikasi terpisah dengan uji-t ketika variabel perancu berjumlah banyak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc23.htm">NIST Engineering Statistics Handbook — ANOVA</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar power analysis)</h2></summary>
+<summary><h2>Bab 17: Strategi Memilih Uji Statistik yang Tepat (Peta Lengkap)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian power analysis) dan kedudukannya dalam bab ini; Mekanisme power analysis) langkah demi langkah; Bukti, data, dan contoh pendukung power analysis); Pertanyaan terbuka terkait power analysis). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar power analysis) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian power analysis) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian power analysis) dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: power analysis) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — power analysis) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar power analysis). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada power analysis) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal power analysis) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar power analysis) diambil kasus yang memuat power analysis), lalu power analysis) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data power analysis) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga power analysis) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar power analysis). Ruang subbab berikutnya ("Mekanisme power analysis) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, power analysis) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar power analysis). Ke depan, hasilnya diteruskan ke "Mekanisme power analysis) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar power analysis) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menyediakan acuan cepat lintas seluruh metode buku ini agar praktisi tidak pernah salah memilih uji berdasarkan tipe data dan desain studi.</p>
 
   <details>
-  <summary><h3>B. Mekanisme power analysis) langkah demi langkah</h3></summary>
+  <summary><h3>A. Matriks Pemilihan Uji: 1 Kelompok vs 2 Kelompok vs &gt;= 3 Kelompok</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Matriks Pemilihan Uji: 1 Kelompok vs 2 Kelompok vs &gt;= 3 Kelompok — Merangkum seluruh pilihan parametrik dan non-parametrik ke dalam satu tabel keputusan yang mudah dihafal dan diterapkan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok power analysis) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 17A: Merangkum seluruh pilihan parametrik dan non-parametrik ke dalam satu tabel keputusan yang mudah dihafal dan diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme power analysis) langkah demi langkah dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Peta berdasarkan tipe variabel hasil (numerik vs kategorikal biner/multi-kategori), jumlah kelompok, dan struktur hubungan (bebas vs berpasangan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: power analysis) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Numerik 2 bebas -&gt; Welch t / Mann-Whitney; Numerik &gt;=3 bebas -&gt; Welch ANOVA / Kruskal-Wallis; Kategorikal bebas -&gt; Chi-Square / Fisher Exact.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada power analysis) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal power analysis) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Verifikasi cepat 3 langkah: 1) Apa skala variabel Y? 2) Berapa kelompok/variabel X? 3) Apakah pengamatan saling bebas atau berpasangan?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar power analysis) diambil kasus yang memuat power analysis), lalu power analysis) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data power analysis) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga power analysis) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Gunakan matriks ini sebagai halaman penanda saat memulai analisis eksperimen atau meninjau naskah rekan kerja. Latihan: pilih uji untuk 8 kombinasi skenario.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar power analysis). Ruang subbab sebelumnya ("Pengertian power analysis) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkasan seluruh metode yang dibahas pada Bab 4–11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian power analysis) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar power analysis) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan semua bab teknis menjadi satu sistem keputusan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada power analysis), kekeliruan khas pembaca adalah tertukar antara power analysis) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memilih uji semata karena paling sering didengar (misal selalu memakai Student t-test) tanpa melihat tipe variabel dan desain.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung power analysis)</h3></summary>
+  <summary><h3>B. Panduan Keputusan: Parametrik vs Non-Parametrik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai power analysis) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung power analysis) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah power analysis), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks power analysis).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada power analysis), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar power analysis) yang memuat power analysis): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada power analysis) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada power analysis) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada power analysis), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar power analysis). Ruang subbab sebelumnya ("Mekanisme power analysis) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme power analysis) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait power analysis)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Panduan Keputusan: Parametrik vs Non-Parametrik — Menimbang ukuran sampel, bentuk distribusi, keberadaan outlier, dan tujuan inferensi sebelum memilih jalur parametrik atau berbasis peringkat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil power analysis) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 17B: Menimbang ukuran sampel, bentuk distribusi, keberadaan outlier, dan tujuan inferensi sebelum memilih jalur parametrik atau berbasis peringkat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait power analysis) dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Kelebihan parametrik (power lebih tinggi, CI selisih mean langsung), kapan non-parametrik lebih aman (ordinal, miring kuat pada n kecil, outlier tak teratasi).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (power analysis)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar power analysis) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jangan lupa: pada n besar, uji-t Welch cukup tangguh terhadap skewness moderat; untuk data sangat miring dengan outlier bisnis nyata, laporkan keduanya sebagai uji sensitivitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bila uji parametrik dan non-parametrik memberi kesimpulan searah, keyakinan terhadap temuan meningkat drastis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pendekatan uji sensitivitas menghindarkan peneliti dari tuduhan &#x27;memilih uji yang paling menguntungkan&#x27;. Latihan: evaluasi 3 skenario perbatasan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar power analysis) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung power analysis)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan pemilihan uji yang pragmatis dan seimbang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang power analysis)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai power analysis) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang power analysis) dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah power analysis), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks power analysis).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada power analysis), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar power analysis) yang memuat power analysis): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada power analysis) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada power analysis) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada power analysis), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar power analysis). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait power analysis)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan power analysis)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan power analysis)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan power analysis) secara tepat dalam rangkaian pertanyaan terbuka seputar power analysis). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil power analysis) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan power analysis) dalam pertanyaan terbuka seputar power analysis)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti power analysis) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — power analysis) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar power analysis), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur power analysis) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi power analysis) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus power analysis) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada power analysis), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data power analysis) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang power analysis) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar power analysis). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang power analysis)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang power analysis)" sebagai bekal masuk; tanpa bekal itu, power analysis) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar power analysis) untuk dipakai pada bab berikutnya, "Studi kasus: confidence interval pada sistem nyata". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil power analysis) sebagai bahan mentahnya.</p>
+  <p>Melengkapi diskusi asumsi pada Bab 4B, 5D, 7E, dan 14A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada power analysis) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar power analysis). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Selalu menghindar dari uji-t hanya karena distribusi sedikit tidak simetris pada sampel n=500.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Panduan Pelaporan Lengkap: Angka Wajib per Jenis Uji</h3></summary>
+
+  <p><strong>Brief:</strong> Panduan Pelaporan Lengkap: Angka Wajib per Jenis Uji — Memastikan setiap tabel dan paragraf hasil uji menyajikan statistik kunci secara konsisten tanpa ada informasi penting yang terlewat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 17C: Memastikan setiap tabel dan paragraf hasil uji menyajikan statistik kunci secara konsisten tanpa ada informasi penting yang terlewat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Daftar field wajib untuk uji-t (`t, df, p, d, CI`), ANOVA (`F, df1, df2, p, eta^2, post-hoc`), Chi-square (`chi^2, df, p, V/OR, residual`), dan Korelasi (`r/rho, n, p, CI`).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan presisi desimal: laporkan p-value tepat 3 desimal (misal `p = 0,024`; untuk nilai sangat kecil tulis `p &lt; 0,001`, bukan `p = 0,000`).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sertakan selalu ukuran sampel aktual (`n`) dan ukuran deskriptif tiap kelompok (Mean/SD atau Median/IQR) di samping hasil uji inferensial.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengikuti panduan pelaporan ini langsung meningkatkan kualitas publikasi dan memudahkan pembaca mengecek ulang perhitungan Anda. Latihan: lengkapi 1 laporan singkat yang kurang komponen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar pelaporan lintas disiplin ilmu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan seluruh contoh Bab 5–11 dan 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan `p = 0,000` (secara matematis p-value tidak pernah tepat nol pada uji kontinu).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Daftar Periksa Audit Metodologi untuk Reviewer dan Mentor</h3></summary>
+
+  <p><strong>Brief:</strong> Daftar Periksa Audit Metodologi untuk Reviewer dan Mentor — Menyediakan 8 pertanyaan kritis untuk menilai keabsahan laporan statistik inferensial buatan sendiri maupun orang lain.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 17D: Menyediakan 8 pertanyaan kritis untuk menilai keabsahan laporan statistik inferensial buatan sendiri maupun orang lain.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Keterwakilan sampel, independensi, SRM, kecukupan power, ketepatan pilihan uji, koreksi uji ganda, CI/effect size, dan kehati-hatian klaim kausalitas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika salah satu dari 3 pilar utama (independensi, SRM, integritas tanpa p-hacking) gagal, tunda pengambilan keputusan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan 8 pertanyaan ini saat melakukan tinjauan rekan sejawat pada pull request notebook atau draf makalah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit singkat 10 menit sering menemukan kesalahan derajat bebas atau salah tafsir CI sebelum naskah dikirim. Latihan: audit 1 studi ringkas contoh.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Alat evaluasi kualitas inferensi praktis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi checklist eksekusi Bab 14E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempercayai grafik cantik dan p &lt; 0,05 tanpa memeriksa bagaimana data dikumpulkan dan diuji.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Kesalahan Inferensial Paling Mahal di Praktik Nyata</h3></summary>
+
+  <p><strong>Brief:</strong> Ringkasan Kesalahan Inferensial Paling Mahal di Praktik Nyata — Mengulas ulang 5 kesalahan terbesar yang berulang di industri dan akademik agar pembaca tidak terjebak kembali.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 17E: Mengulas ulang 5 kesalahan terbesar yang berulang di industri dan akademik agar pembaca tidak terjebak kembali.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>1) Salah tafsir p-value, 2) Peeking tanpa batas koreksi, 3) Mengabaikan signifikansi praktis, 4) Mengabaikan pseudo-replication/SRM, 5) Mencampur korelasi dengan kausalitas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan penutup: statistik inferensial adalah alat pengambil keputusan di tengah ketidakpastian, bukan mesin pencetak kepastian mutlak.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kombinasikan selalu pemahaman domain, desain eksperimen bersih, visualisasi jujur, dan statistik tepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menghindari lima kesalahan inti ini langsung menempatkan praktisi di atas standar analisis rata-rata industri. Latihan: pilih 1 kesalahan yang paling sering Anda temui dan tulis langkah pencegahannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis penutup sebelum proyek akhir terpadu Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh pelajaran Bab 1–16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memandang nilai p sebagai satu-satunya tolok ukur kebenaran ilmiah maupun keputusan bisnis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi kasus: confidence interval pada sistem nyata</h2></summary>
+<summary><h2>Bab 18: Proyek Akhir Terpadu — Analisis Inferensial End-to-End</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar confidence interval; Bukti, data, dan contoh pendukung confidence interval; Penerapan confidence interval pada kasus nyata; Sejarah singkat pemahaman tentang confidence interval. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: confidence interval pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merangkai seluruh alur mulai dari perencanaan power, pemeriksaan asumsi, eksekusi Python, uji koreksi, hingga penulisan memo keputusan akhir.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar confidence interval</h3></summary>
+  <summary><h3>A. Tahap 1: Perumusan Hipotesis dan Perencanaan Ukuran Sampel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 1: Perumusan Hipotesis dan Perencanaan Ukuran Sampel — Menetapkan pertanyaan riset, pasangan H0/H1, alpha, MDE bisnis, metrik guardrail, serta menghitung kebutuhan sampel prospektif di `statsmodels`.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan confidence interval dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: confidence interval pada sistem nyata.</p>
+  <p>Hasil belajar 18A: Menetapkan pertanyaan riset, pasangan H0/H1, alpha, MDE bisnis, metrik guardrail, serta menghitung kebutuhan sampel prospektif di `statsmodels`.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Pokok hubungan dasar confidence interval pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pemilihan uji dari matriks Bab 17A, dokumentasi rencana analisis sebelum melihat data (mini pre-registration), dan perhitungan durasi eksperimen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah confidence interval, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — confidence interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: confidence interval pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keluaran Tahap 1: dokumen rencana eksperimen 1 halaman berisi H0/H1, OEC, guardrail, MDE, n target, dan kode `solve_power`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks confidence interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada confidence interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan nilai alpha (0,05) dan arah uji (dua sisi) terkunci tertulis sebelum membuka dataset pengujian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: confidence interval pada sistem nyata yang memuat confidence interval: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada confidence interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada confidence interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada confidence interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perencanaan awal ini mencegah jebakan HARKing dan memastikan proyek siap dipertanggungjawabkan. Latihan: siapkan rencana untuk skenario perbandingan 2–3 varian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: confidence interval pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap perencanaan proyek akhir Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, confidence interval meletakkan bekal bagi seluruh rangkaian studi kasus: confidence interval pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengoperasionalkan Bab 1E, Bab 2, dan Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada confidence interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompat langsung ke pemanggilan fungsi uji sebelum menuliskan hipotesis dan MDE yang ditargetkan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung confidence interval</h3></summary>
+  <summary><h3>B. Tahap 2: Audit Data, Cek SRM, dan Diagnostik Asumsi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil confidence interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung confidence interval pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah confidence interval, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — confidence interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: confidence interval pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks confidence interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada confidence interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: confidence interval pada sistem nyata yang memuat confidence interval: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada confidence interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada confidence interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada confidence interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: confidence interval pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar confidence interval") dan subbab berikutnya ("Penerapan confidence interval pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan confidence interval pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan confidence interval pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 2: Audit Data, Cek SRM, dan Diagnostik Asumsi — Memeriksa kelengkapan data, potensi duplikasi/pseudo-replication, uji SRM (bila eksperimen), serta eksplorasi visual Q-Q plot dan boxplot.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan confidence interval dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: confidence interval pada sistem nyata.</p>
+  <p>Hasil belajar 18B: Memeriksa kelengkapan data, potensi duplikasi/pseudo-replication, uji SRM (bila eksperimen), serta eksplorasi visual Q-Q plot dan boxplot.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan confidence interval pada kasus nyata dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Agregasi ke level unit analisis independen, perhitungan deskriptif awal (Mean/SD dan Median/IQR), serta pemeriksaan varians antar kelompok.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: confidence interval dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — confidence interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: confidence interval pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keluaran Tahap 2: laporan pemeriksaan pra-uji berisi hasil SRM, tabel `n` aktual, dan grafik diagnostik visual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada confidence interval bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal confidence interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika terdapat outlier ekstrem atau varians timpang, catat keputusan memakai Welch&#x27;s t-test/ANOVA atau alternatif non-parametrik beserta alasannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: confidence interval pada sistem nyata diambil kasus yang memuat confidence interval, lalu confidence interval dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data confidence interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga confidence interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Audit awal memastikan seluruh p-value yang akan dihitung pada tahap berikutnya berdiri di atas data yang sah. Latihan: dokumentasikan pemeriksaan asumsi untuk dataset proyek Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: confidence interval pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung confidence interval") dan subbab berikutnya ("Sejarah singkat pemahaman tentang confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap validasi kelayakan proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: confidence interval pada sistem nyata dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan Bab 14 dan Buku 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada confidence interval, kekeliruan khas pembaca adalah tertukar antara confidence interval dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melewatkan pengecekan duplikasi entitas dan langsung memproses tabel event mentah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>; <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang confidence interval</h3></summary>
+  <summary><h3>C. Tahap 3: Eksekusi Uji Statistik Utama, CI, dan Effect Size</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok confidence interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang confidence interval dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti confidence interval sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — confidence interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: confidence interval pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur confidence interval diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi confidence interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus confidence interval dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada confidence interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data confidence interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang confidence interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: confidence interval pada sistem nyata. Ruang subbab sebelumnya ("Penerapan confidence interval pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan confidence interval pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil confidence interval sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan confidence interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 3: Eksekusi Uji Statistik Utama, CI, dan Effect Size — Menjalankan uji utama di SciPy (Welch t, ANOVA+post-hoc, chi-square/Fisher, atau korelasi) lengkap dengan CI 95% dan ukuran efek.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan confidence interval dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: confidence interval pada sistem nyata.</p>
+  <p>Hasil belajar 18C: Menjalankan uji utama di SciPy (Welch t, ANOVA+post-hoc, chi-square/Fisher, atau korelasi) lengkap dengan CI 95% dan ukuran efek.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan confidence interval dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Penerapan koreksi multiple testing bila &gt; 1 perbandingan, pengujian sensitivitas non-parametrik, dan pencatatan kunci seed acak untuk permutasi/bootstrap.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah confidence interval, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (confidence interval) diurai lebih dulu, sebab kekeliruan pada studi kasus: confidence interval pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keluaran Tahap 3: notebook Python bersih yang dapat dijalankan ulang dari awal hingga akhir tanpa error.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks confidence interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada confidence interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan semua output utama dirangkum ke dalam satu tabel terpadu berisi estimasi, CI 95%, statistik uji, df, p-value, dan effect size.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: confidence interval pada sistem nyata yang memuat confidence interval: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada confidence interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada confidence interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada confidence interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pengujian silang parametrik vs non-parametrik memperkuat keyakinan terhadap hasil proyek. Latihan: jalankan dan verifikasi tabel keluaran uji Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: confidence interval pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang confidence interval") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap komputasi inti proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan Bab 4–11 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada confidence interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya mencetak p-value mentah ke layar tanpa menyertakan CI 95%, ukuran efek, maupun `n` aktual.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html">SciPy ttest_ind Manual</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html">SciPy f_oneway Manual</a>; <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy chi2_contingency Manual</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam confidence interval</h3></summary>
+  <summary><h3>D. Tahap 4: Evaluasi Guardrail dan Penilaian Signifikansi Praktis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai confidence interval — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam confidence interval dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah confidence interval, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — confidence interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: confidence interval pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks confidence interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada confidence interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: confidence interval pada sistem nyata yang memuat confidence interval: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada confidence interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada confidence interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada confidence interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: confidence interval pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan confidence interval") dan subbab berikutnya ("Sintesis sementara mengenai confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai confidence interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai confidence interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 4: Evaluasi Guardrail dan Penilaian Signifikansi Praktis — Memeriksa apakah peningkatan pada metrik utama disertai penurunan pada metrik pengaman serta menghitung estimasi dampak nyata.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan confidence interval secara tepat dalam rangkaian studi kasus: confidence interval pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil confidence interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18D: Memeriksa apakah peningkatan pada metrik utama disertai penurunan pada metrik pengaman serta menghitung estimasi dampak nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai confidence interval dalam studi kasus: confidence interval pada sistem nyata</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Analisis rasio biaya vs manfaat menggunakan estimasi konservatif (batas bawah CI), pengecekan stabilitas antar segmen utama, dan daftar keterbatasan studi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: confidence interval dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — confidence interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: confidence interval pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keluaran Tahap 4: tabel perbandingan guardrail serta taksiran dampak praktis dalam satuan bisnis/domain (rupiah, jam, atau poin persen).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada confidence interval bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal confidence interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tandai tegas bila ada perbedaan signifikan secara statistik yang ternyata terlalu kecil untuk bernilai secara praktis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: confidence interval pada sistem nyata diambil kasus yang memuat confidence interval, lalu confidence interval dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data confidence interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga confidence interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penilaian menyeluruh menghindarkan keputusan sempit yang hanya mengejar satu angka hijau. Latihan: lakukan analisis sensitivitas batas bawah CI untuk proyek Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: confidence interval pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam confidence interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap pertimbangan keputusan praktis proyek akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam confidence interval" sebagai bekal masuk; tanpa bekal itu, confidence interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: confidence interval pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: confidence interval pada sistem nyata dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah; Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi; Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata; Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme statistik inferensial (t-test dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik inferensial (t-test, ANOVA, chi-square, korelasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengoperasionalkan Bab 2D dan Bab 15A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Merekomendasikan implementasi mahal semata-mata karena `p = 0,01` tanpa menghitung proyeksi nilai bersihnya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
+  <summary><h3>E. Tahap 5: Penyusunan Memo Keputusan Akhir dan Tinjauan Mutu</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung statistik inferensial (t-test pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") dan subbab berikutnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tahap 5: Penyusunan Memo Keputusan Akhir dan Tinjauan Mutu — Menyusun laporan akhir 1 halaman siap baca dengan struktur answer-first, grafik pendukung, keputusan tegas, serta checklist audit Bab 17D.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 18E: Menyusun laporan akhir 1 halaman siap baca dengan struktur answer-first, grafik pendukung, keputusan tegas, serta checklist audit Bab 17D.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan statistik inferensial (t-test dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Format bisnis (`Ship / Iterate / Rollback`) atau format akademik (`Abstract / Results / Limitations`), verifikasi desimal &amp; ketiadaan `p = 0,000`, serta saran studi lanjut (regresi Buku 20).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Checklist kelulusan: 1) Rencana prospektif jelas, 2) SRM &amp; asumsi lulus, 3) CI &amp; effect size lengkap, 4) Guardrail &amp; praktis dinilai, 5) Kode reproduksibel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sertakan satu paragraf penutup yang mengidentifikasi variabel perancu apa yang layak dimodelkan secara simultan di Buku 20 (Regresi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dokumen akhir ini menjadi portofolio lengkap kemampuan statistik inferensial Anda untuk keperluan karier maupun penelitian. Latihan: finalisasi memo keputusan 1 halaman.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup buku *Statistik Inferensial: Uji-t dan ANOVA*. Pemodelan regresi dibahas penuh pada Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
+  <p>Menyatukan seluruh materi Bab 1–17 dan mengantar ke Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menutup laporan dengan klaim pasti absolut tanpa mengakui batas ketidakpastian interval kepercayaan dan konteks sampel.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai statistik inferensial (t-test dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pada akhir subbab, pembaca sanggup membedakan statistik inferensial (t-test dari ANOVA dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang statistik inferensial (t-test dalam mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik statistik inferensial (t-test, ANOVA, chi-square, korelasi untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi (riset, A/B testing)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Model teoretis untuk aplikasi (riset, A/B testing)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (riset, A/B testing); Mekanisme aplikasi (riset, A/B testing) langkah demi langkah; Pertanyaan terbuka terkait aplikasi (riset, A/B testing); Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi (riset, A/B testing) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (riset dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok hubungan dasar aplikasi (riset pada subbab ini</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (riset, A/B testing), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (riset, A/B testing).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (riset, A/B testing), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (riset, A/B testing) yang memuat aplikasi (riset: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada aplikasi (riset, A/B testing) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (riset diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (riset, A/B testing), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (riset, A/B testing) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (riset, A/B testing) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi (riset, A/B testing). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (riset, A/B testing) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (klasifikasi memprediksi kategori; regresi memprediksi angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi (riset, A/B testing) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (riset tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (riset dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (riset, A/B testing) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi (riset; a/B testing) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (riset, A/B testing). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (riset, A/B testing) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (riset, A/B testing) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (riset dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada aplikasi (riset, A/B testing), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (riset yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (riset, A/B testing) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (riset, A/B testing) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (riset, A/B testing) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi (riset, A/B testing). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi (riset, A/B testing)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (riset dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (riset dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (riset, A/B testing) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (riset, A/B testing) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (riset, A/B testing) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (riset dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada aplikasi (riset, A/B testing), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (riset yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (riset, A/B testing) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Mekanisme aplikasi (riset, A/B testing) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (riset, A/B testing) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (riset, A/B testing) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (riset tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (riset dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (riset, A/B testing), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (riset, A/B testing).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (riset, A/B testing), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (riset, A/B testing) yang memuat aplikasi (riset: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi (riset, A/B testing) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (riset diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (riset, A/B testing), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (riset, A/B testing)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Pada akhir subbab, pembaca sanggup membedakan aplikasi (riset dari a/B testing) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (riset, A/B testing).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (riset dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (riset, A/B testing) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (aplikasi (riset; a/B testing)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (riset, A/B testing) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (riset, A/B testing) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (riset, A/B testing) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (riset, A/B testing) diambil kasus yang memuat aplikasi (riset, lalu aplikasi (riset, A/B testing) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (riset dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (riset, A/B testing) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (riset, A/B testing) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (riset, A/B testing)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (riset, A/B testing) dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (riset, A/B testing), kekeliruan khas pembaca adalah tertukar antara aplikasi (riset dan a/B testing), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (riset, A/B testing)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (riset, A/B testing) secara tepat dalam rangkaian model teoretis untuk aplikasi (riset, A/B testing). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (riset dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (riset dalam model teoretis untuk aplikasi (riset, A/B testing)</li>
-    <li>Pokok a/B testing) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (riset, A/B testing), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (riset; a/B testing) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (riset, A/B testing), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (riset, A/B testing).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (riset, A/B testing), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (riset, A/B testing) yang memuat aplikasi (riset: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada aplikasi (riset, A/B testing) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (riset diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (riset, A/B testing), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (riset, A/B testing). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (riset, A/B testing)" sebagai bekal masuk; tanpa bekal itu, aplikasi (riset, A/B testing) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi (riset, A/B testing) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar statistik inferensial (t-test, ANOVA, chi-square, korelasi; Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah; Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi; Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik inferensial (t-test — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok hubungan dasar statistik inferensial (t-test pada subbab ini</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab berikutnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, statistik inferensial (t-test, ANOVA, chi-square, korelasi meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ke depan, hasilnya diteruskan ke "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada statistik inferensial (t-test, ANOVA, chi-square, korelasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme statistik inferensial (t-test dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — statistik inferensial (t-test; ANOVA; chi-square — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok statistik inferensial (t-test tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung statistik inferensial (t-test pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah statistik inferensial (t-test, ANOVA, chi-square, korelasi, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks statistik inferensial (t-test, ANOVA, chi-square, korelasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi yang memuat statistik inferensial (t-test: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada statistik inferensial (t-test diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah") dan subbab berikutnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme statistik inferensial (t-test, ANOVA, chi-square, korelasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil statistik inferensial (t-test dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan statistik inferensial (t-test dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada statistik inferensial (t-test, ANOVA, chi-square, korelasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik inferensial (t-test — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan statistik inferensial (t-test dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: statistik inferensial (t-test, ANOVA, chi-square, korelasi dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (statistik inferensial (t-test; ANOVA; chi-square) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada statistik inferensial (t-test, ANOVA, chi-square, korelasi bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi diambil kasus yang memuat statistik inferensial (t-test, lalu statistik inferensial (t-test, ANOVA, chi-square, korelasi dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data statistik inferensial (t-test dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga statistik inferensial (t-test, ANOVA, chi-square, korelasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan statistik inferensial (t-test, ANOVA, chi-square, korelasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, kekeliruan khas pembaca adalah tertukar antara statistik inferensial (t-test dan ANOVA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam statistik inferensial (t-test, ANOVA, chi-square, korelasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan statistik inferensial (t-test, ANOVA, chi-square, korelasi secara tepat dalam rangkaian salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai statistik inferensial (t-test — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam statistik inferensial (t-test dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi</li>
-    <li>Pokok ANOVA pada subbab ini</li>
-    <li>Pokok chi-square pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — statistik inferensial (t-test; ANOVA; chi-square — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur statistik inferensial (t-test, ANOVA, chi-square, korelasi diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi statistik inferensial (t-test, ANOVA, chi-square, korelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus statistik inferensial (t-test dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada statistik inferensial (t-test, ANOVA, chi-square, korelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data statistik inferensial (t-test yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan statistik inferensial (t-test, ANOVA, chi-square, korelasi" sebagai bekal masuk; tanpa bekal itu, statistik inferensial (t-test, ANOVA, chi-square, korelasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang statistik inferensial (t-test, ANOVA, chi-square, korelasi untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil statistik inferensial (t-test, ANOVA, chi-square, korelasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistik Inferensial: Uji-t dan ANOVA" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sains Data dan Statistika Terapan. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: statistik Inferensial: Uji-t dan ANOVA dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p><strong>Sumber:</strong> <a href="https://www.openintro.org/book/os/">OpenIntro Statistics (Official Textbook)</a>; <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestIndPower.html">statsmodels TTestIndPower Manual</a>.</p>
 
   </details>
 
