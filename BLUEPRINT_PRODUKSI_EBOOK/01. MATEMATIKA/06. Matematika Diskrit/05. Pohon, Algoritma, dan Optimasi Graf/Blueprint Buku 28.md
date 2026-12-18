@@ -2,2428 +2,2287 @@
 
 <h2>Daftar Bab Buku 28</h2>
 
-<p><strong>Batas Cakupan:</strong> penelusuran graf lewat BFS dan DFS beserta kegunaannya pada jalur serta keterhubungan; penelusuran pohon khusus menjadi milik Buku 25, Dijkstra menjadi milik Buku 27, implementasi program penelusuran menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> penelusuran graf lewat Breadth-First Search (BFS) dan Depth-First Search (DFS) beserta pohon penelusuran, jarak tak berbobot, deteksi siklus, graf terputus, klasifikasi sisi graf berarah, DAG, pengurutan topologis, perbandingan kompleksitas, serta kajian kasus penyebaran informasi. Penelusuran pohon berakar khusus menjadi milik Buku 25, algoritma Dijkstra (bobot tak negatif) menjadi milik Buku 27, representasi matriks/daftar menjadi milik Buku 18, dan implementasi pemrograman penuh berada di cabang Ilmu Komputer.</p>
+
+<p><strong>Pustaka Rujukan Utama:</strong> <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen, Leiserson, Rivest, &amp; Stein (2001), <em>Introduction to Algorithms</em> (2nd ed., Ch. 22)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011), <em>Algorithms</em> (4th ed., Ch. 4.1)</a>; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (8th ed.)</a>.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan penelusuran graf</h2></summary>
+<summary><h2>Bab 1: Gagasan Penelusuran Graf</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui mengunjungi semua simpul; Perbedaan urutan; Contoh kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan penelusuran graf sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka menjelaskan tujuan sistematis penelusuran graf: mengunjungi setiap simpul dan memeriksa sisi yang terjangkau tanpa mengulang kunjungan. Konsep penandaan status simpul, pilihan struktur data antrean vs tumpukan, serta pembedaan batas dari Buku 25 dan Buku 27 meletakkan dasar bagi BFS dan DFS. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Mengunjungi semua simpul</h3></summary>
+  <summary><h3>A. Tujuan penelusuran sistematis simpul dan sisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengunjungi semua simpul secara tepat dalam rangkaian gagasan penelusuran graf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengunjungi semua simpul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa penelusuran graf dibutuhkan untuk menemukan keterjangkauan, jalur, dan struktur keterhubungan secara lengkap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengunjungi semua simpul dalam gagasan penelusuran graf</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kunjungan tepat satu kali per simpul terjangkau.</li>
+    <li>Pemeriksaan sisi insiden guna menemukan tetangga baru.</li>
+    <li>Menjamin terminasi pada graf yang memuat siklus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengunjungi semua simpul, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (mengunjungi semua simpul) diurai lebih dulu, sebab kekeliruan pada gagasan penelusuran graf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Diberikan graf G = (V, E) dan simpul asal s ∈ V, penelusuran graf (graph traversal) memetakan himpunan semua simpul v yang memiliki lintasan dari s ke v (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengunjungi semua simpul.</p>
+  <p>Mulai dari simpul asal s, periksa seluruh tetangga yang belum pernah ditandai, lalu lanjutkan mengikuti aturan antrean atau tumpukan hingga habis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengunjungi semua simpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tetapkan simpul awal s.</li>
+    <li>Catat setiap simpul yang baru ditemukan agar tidak dikunjungi ulang.</li>
+    <li>Berhenti ketika tidak ada lagi simpul aktif yang dapat dieksplorasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penelusuran graf yang memuat mengunjungi semua simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada mengunjungi semua simpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: pada graf lintasan P_4 = (A - B - C - D) mulai dari A, penelusuran sistematis mengunjungi keempat simpul {A, B, C, D} tepat satu kali dan memeriksa 3 sisi {AB, BC, CD}.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengunjungi semua simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengunjungi semua simpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: daftar semua simpul yang terjangkau dari A pada graf G = ({A,B,C,D}, {AB, CD}) (hanya {A, B}).</li>
+    <li>Latihan: sebutkan mengapa tanpa penanda kunjungan, graf segitiga A-B-C-A dapat berputar tanpa henti.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan penelusuran graf. Ruang subbab berikutnya ("Perbedaan urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas gagasan umum penelusuran graf; penelusuran pohon berakar khusus (preorder, inorder, postorder) menjadi milik Buku 25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengunjungi semua simpul meletakkan bekal bagi seluruh rangkaian gagasan penelusuran graf. Ke depan, hasilnya diteruskan ke "Perbedaan urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi fondasi sebelum membedakan mekanisme BFS (Bab 2) dan DFS (Bab 3). Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Perbedaan urutan</h3></summary>
+  <summary><h3>B. Penanda tiga warna: belum dikunjungi, sedang diproses, selesai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan urutan secara tepat dalam rangkaian gagasan penelusuran graf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan urutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami konvensi tiga status simpul (putih, abu-abu, hitam) untuk melacak kemajuan penelusuran secara presisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbedaan urutan dalam gagasan penelusuran graf</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Putih: simpul belum ditemukan sama sekali.</li>
+    <li>Abu-abu: simpul sudah ditemukan dan sedang berada di antrean atau tumpukan rekursi.</li>
+    <li>Hitam: seluruh tetangga simpul telah selesai diperiksa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan urutan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — perbedaan urutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan penelusuran graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konvensi CLRS memberi status color[u] ∈ {PUTIH, ABU-ABU, HITAM} pada setiap simpul u ∈ V sehingga tepat saat u ditemukan pertama kali, warnanya berubah dari putih menjadi abu-abu (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan urutan.</p>
+  <p>Perbarui status simpul tepat ketika ia dimasukkan ke struktur kerja (bukan saat dikeluarkan) guna mencegah duplikasi entri.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan urutan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Inisialisasi seluruh simpul ke warna PUTIH.</li>
+    <li>Ubah PUTIH → ABU-ABU saat simpul pertama kali ditemukan.</li>
+    <li>Ubah ABU-ABU → HITAM setelah seluruh daftar tetangganya selesai dipindai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penelusuran graf yang memuat perbedaan urutan: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada perbedaan urutan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: pada graf segitiga {A, B, C}, saat mulai dari A: A menjadi ABU-ABU; ketika B dan C ditemukan dari A, keduanya menjadi ABU-ABU sebelum A berubah menjadi HITAM.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan urutan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan urutan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: hitung berapa kali setiap simpul dapat berubah dari PUTIH menjadi ABU-ABU (tepat satu kali).</li>
+    <li>Latihan: jelaskan arti jika masih ada simpul berwarna PUTIH saat penelusuran dari A selesai (simpul tersebut tak terjangkau dari A).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan penelusuran graf. Ruang subbab sebelumnya ("Mengunjungi semua simpul") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada model konseptual status tiga warna; tidak membahas optimasi bit-mask memori.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengunjungi semua simpul" sebagai bekal masuk; tanpa bekal itu, perbedaan urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai seragam pada BFS (Bab 2), DFS (Bab 3), dan deteksi siklus berarah (Bab 6 dan Bab 8). Sumber: Cormen dkk. (2001).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan urutan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan lazim adalah baru menandai simpul sebagai dikunjungi saat dikeluarkan dari antrean; akibatnya satu simpul dapat dimasukkan berkali-kali oleh tetangga berbeda.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
+  <summary><h3>C. Pengaruh urutan daftar ketetanggaan (adjacency list)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian gagasan penelusuran graf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyadari bahwa urutan kunjungan penelusuran tidak selalu tunggal karena bergantung pada urutan tetangga pada tiap simpul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kecil dalam gagasan penelusuran graf</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konvensi alfabetis atau numerik menaik membuat jejak penelusuran deterministik.</li>
+    <li>Dua urutan berbeda sama-sama sah selama mematuhi aturan antrean/tumpukan.</li>
+    <li>Struktur pohon penelusuran dapat berubah tanpa mengubah keterjangkauan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kecil, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada gagasan penelusuran graf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Representasi daftar ketetanggaan Adj[u] menentukan urutan tetangga v yang diperiksa ketika simpul u diproses (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kecil.</p>
+  <p>Sebelum memulai penelusuran manual, urutkan setiap daftar tetangga secara alfabetis (A, B, C, ...) agar langkah mudah diaudit.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis daftar tetangga tiap simpul dalam urutan menaik.</li>
+    <li>Ikuti urutan itu secara konsisten di seluruh langkah penelusuran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penelusuran graf yang memuat contoh kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: pada graf bintang dengan pusat A dan daun {B, C, D}, urutan Adj[A] = [B, C, D] memberi kunjungan A-B-C-D, sedangkan [D, C, B] memberi A-D-C-B. Keduanya benar.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: berikan dua urutan kunjungan BFS yang sama-sama sah dari A pada siklus C_4 (A-B-C-D-A): A, B, D, C dan A, D, B, C.</li>
+    <li>Latihan: jelaskan apa yang tetap tidak berubah walau urutan tetangga diacak (jarak minimum tiap simpul dari A).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan penelusuran graf. Ruang subbab sebelumnya ("Perbedaan urutan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas cara membangun struktur data daftar ketetanggaan dalam kode program.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbedaan urutan" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan disiplin urutan baku untuk tabel langkah Bab 9 dan latihan Bab 13–14. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Perbedaan prinsip antrean FIFO dan tumpukan LIFO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan penelusuran graf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan dua struktur kendali utama yang membedakan BFS (melebar) dan DFS (mendalam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan penelusuran graf</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>FIFO (First-In, First-Out): simpul tertua di antrean diproses lebih dulu → penelusuran berlapis (BFS).</li>
+    <li>LIFO (Last-In, First-Out): simpul terbaru di tumpukan diproses lebih dulu → penelusuran menukik (DFS).</li>
+    <li>Pergantian struktur kendali saja sudah mengubah pola penelusuran secara menyeluruh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan penelusuran graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Antrean Q melayani operasi enqueue di belakang dan dequeue di depan (FIFO), sedangkan tumpukan S melayani push dan pop di puncak yang sama (LIFO) (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Pilih antrean saat Anda ingin menjamin lapisan jarak terdekat; pilih tumpukan saat ingin menelusuri satu cabang sampai ujung sebelum mundur.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Catat isi antrean/tumpukan pada setiap langkah.</li>
+    <li>Pastikan ujung pengambilan sesuai aturan (depan untuk BFS, puncak untuk DFS).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penelusuran graf yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: jika B lalu C dimasukkan ke wadah dari A, antrean (BFS) akan mengeluarkan B lebih dulu dan kemudian C sebelum anak-anak B diproses. Tumpukan (DFS) dengan urutan push C lalu B juga mengambil B, tetapi langsung menyelami tetangga B sebelum menyentuh C.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: dari isi wadah [B, C, D] (B masuk pertama, D masuk terakhir), sebutkan elemen yang keluar duluan pada antrean (B) dan pada tumpukan (D).</li>
+    <li>Latihan: hubungkan BFS dengan gelombang air dan DFS dengan penjelajahan lorong labirin.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan penelusuran graf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menjelaskan logika konseptual FIFO/LIFO; implementasi array/linked list berada di cabang Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pembeda inti antara Bab 2 (BFS) dan Bab 3 (DFS). Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
+  <summary><h3>E. Batas cakupan terhadap Dijkstra dan penelusuran pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian gagasan penelusuran graf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menandai kunjungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan kapan penelusuran BFS/DFS sudah cukup dan kapan harus beralih ke algoritma berbobot atau penelusuran pohon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menandai kunjungan dalam gagasan penelusuran graf</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>BFS menjamin jalur terpendek hanya bila semua sisi tak berbobot (bobot seragam = 1).</li>
+    <li>Jalur terpendek graf berbobot tak negatif menjadi milik Dijkstra (Buku 27).</li>
+    <li>Penelusuran khusus pohon biner/berakar menjadi milik Buku 25.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menandai kunjungan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — latihan menandai kunjungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan penelusuran graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika bobot sisi bervariasi w(e) &gt; 0, jumlah sisi paling sedikit (BFS) belum tentu sama dengan jumlah bobot terkecil (Dijkstra) (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menandai kunjungan bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa label sisi sebelum memilih BFS: jika semua sisi tanpa bobot, pakai BFS; jika berbobot berbeda, pindah ke Buku 27.</p>
   <ul>
-    <li>Tulis ulang soal latihan menandai kunjungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek apakah graf berlabel bobot numerik tidak seragam.</li>
+    <li>Jika ya, catat bahwa Buku 28 tidak menjamin optimalitas bobot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan penelusuran graf diambil kasus yang memuat latihan menandai kunjungan, lalu latihan menandai kunjungan dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: jalur A-C langsung memiliki bobot 10 (1 sisi), sedangkan A-B-C memiliki bobot 2 + 3 = 5 (2 sisi). BFS memilih A-C (1 sisi), padahal jalur terpendek berbobot adalah A-B-C (bobot 5).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menandai kunjungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menandai kunjungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: tentukan algoritma yang tepat untuk mencari rute transit paling sedikit antar stasiun (BFS).</li>
+    <li>Latihan: tentukan algoritma yang tepat untuk mencari rute tol termurah (Dijkstra, Buku 27).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan penelusuran graf. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga kebersihan batas materi antar buku dalam rumpun 05.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan penelusuran graf dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian gagasan penelusuran graf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa antrean tumpukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam gagasan penelusuran graf</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa antrean tumpukan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa antrean tumpukan) diurai lebih dulu, sebab kekeliruan pada gagasan penelusuran graf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa antrean tumpukan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa antrean tumpukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan penelusuran graf diambil kasus yang memuat memeriksa antrean tumpukan, lalu memeriksa antrean tumpukan dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa antrean tumpukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa antrean tumpukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan penelusuran graf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan penelusuran graf untuk dipakai pada bab berikutnya, "BFS langkah demi langkah". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan penelusuran graf dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 1 dan mengantar pembaca langsung ke mekanisme BFS pada Bab 2. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa antrean tumpukan, kekeliruan khas pembaca adalah tertukar antara memeriksa antrean tumpukan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jangan memakai BFS mentah untuk mengklaim jarak terpendek pada peta berbobot kilometer berbeda; selalu periksa asumsi bobot seragam.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Ringkasan notasi baku penelusuran graf</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyeragamkan simbol G = (V, E), color[u], d[u], f[u], π[u], Q, dan S agar konsisten sepanjang seluruh bab.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>V dan E: himpunan simpul dan sisi; |V| = n dan |E| = m.</li>
+    <li>Adj[u]: daftar tetangga yang dapat dijangkau satu langkah dari u.</li>
+    <li>color, d, f, π: empat atribut status utama tiap simpul.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsistensi notasi mencegah ambiguitas saat beralih dari pseudokode konseptual ke tabel pelacakan manual (Cormen dkk., 2001).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan satu tabel legenda notasi di tepi catatan bila mengerjakan soal graf berukuran ≥ 7 simpul.</p>
+  <ul>
+    <li>Tulis definisi d[u] (jarak pada BFS, waktu temuan pada DFS).</li>
+    <li>Bedakan antrean Q (FIFO) dan tumpukan S (LIFO).</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pemakaian: pada graf K_4, n = |V| = 4, m = |E| = 6, sehingga setiap Adj[u] berisi tepat 3 simpul.</p>
+  <ul>
+    <li>Latihan: sebutkan dua arti berbeda simbol d[u] antara Bab 2 (jarak) dan Bab 3 (waktu temuan).</li>
+    <li>Latihan: cek berapa nilai m pada graf bintang 6 simpul (5 sisi).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menyeragamkan notasi untuk lingkup Buku 28.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dengan standar simbol yang dipakai di seluruh Bab 2–18. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: BFS langkah demi langkah</h2></summary>
+<summary><h2>Bab 2: BFS Langkah demi Langkah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui memakai antrean; Mengunjungi tetangga; Contoh kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan BFS langkah demi langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara kerja Breadth-First Search (BFS) secara operasional menggunakan antrean FIFO, dari inisialisasi simpul asal hingga pelacakan gerak antrean, pencatatan jarak d[v], dan pohon pendahulu π[v]. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Memakai antrean</h3></summary>
+  <summary><h3>A. Inisialisasi antrean, jarak d[s] = 0, dan pendahulu π[u]</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai antrean secara tepat dalam rangkaian BFS langkah demi langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai antrean dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyiapkan empat larik status BFS secara bersih sebelum iterasi pertama dimulai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai antrean dalam BFS langkah demi langkah</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>d[s] = 0 dan d[u] = ∞ untuk semua u ≠ s.</li>
+    <li>color[s] = ABU-ABU dan color[u] = PUTIH untuk semua u ≠ s.</li>
+    <li>π[u] = NIL untuk semua u ∈ V, dan Q = [s].</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai antrean sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memakai antrean — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada kondisi awal BFS(G, s), hanya simpul asal s yang berstatus ABU-ABU di dalam antrean Q dengan jarak d[s] = 0 (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai antrean diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Buat tabel berisi kolom Simpul, Warna, d[u], dan π[u], lalu isi baris inisialisasi sebelum masuk perulangan.</p>
   <ul>
-    <li>Berangkat dari definisi memakai antrean pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tulis d[s] = 0 dan warna ABU-ABU pada simpul asal.</li>
+    <li>Pastikan seluruh simpul lain masih PUTIH, jarak ∞, dan pendahulu NIL.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai antrean dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memakai antrean, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: pada graf 5 simpul {A, B, C, D, E} mulai dari A: Q = [A], d = {A:0, B:∞, C:∞, D:∞, E:∞}, π = {semua: NIL}.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai antrean yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai antrean dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: tuliskan keadaan awal BFS(G, C) untuk graf 4 simpul {A, B, C, D} (Q = [C], d[C] = 0, lainnya ∞).</li>
+    <li>Latihan: sebutkan mengapa jarak awal u ≠ s diset ∞ alih-alih 0.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS langkah demi langkah. Ruang subbab berikutnya ("Mengunjungi tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas tahap inisialisasi satu simpul asal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai antrean meletakkan bekal bagi seluruh rangkaian BFS langkah demi langkah. Ke depan, hasilnya diteruskan ke "Mengunjungi tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai antrean sebagai bahan mentahnya.</p>
+  <p>Langsung dilanjutkan oleh aturan iterasi antrean pada Subbab 2B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengunjungi tetangga</h3></summary>
+  <summary><h3>B. Siklus dequeue, pemindaian tetangga, dan enqueue simpul baru</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengunjungi tetangga secara tepat dalam rangkaian BFS langkah demi langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengunjungi tetangga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjalankan langkah inti BFS dengan mengeluarkan simpul depan u dan memasukkan semua tetangga putihnya ke belakang antrean.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengunjungi tetangga dalam BFS langkah demi langkah</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ambil u = dequeue(Q).</li>
+    <li>Untuk tiap v ∈ Adj[u]: jika color[v] = PUTIH, set color[v] = ABU-ABU, d[v] = d[u] + 1, π[v] = u, lalu enqueue(Q, v).</li>
+    <li>Setelah semua tetangga u diperiksa, set color[u] = HITAM.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengunjungi tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (mengunjungi tetangga) diurai lebih dulu, sebab kekeliruan pada BFS langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap sisi tak berarah dipindai paling banyak dua kali (sekali dari tiap ujung), dan setiap simpul masuk-keluar antrean paling banyak satu kali (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengunjungi tetangga diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jaga antrean selalu terurut dari jarak terkecil ke terbesar di setiap iterasi.</p>
   <ul>
-    <li>Berangkat dari definisi mengunjungi tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Selalu perbarui d[v], π[v], dan warna SEBELUM melanjutkan ke tetangga berikutnya.</li>
+    <li>Tandai u HITAM tepat ketika loop tetangga u berakhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengunjungi tetangga dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada mengunjungi tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: graf G = ({A,B,C,D,E}, {AB, AC, BD, CE}), mulai dari A. Langkah 1: dequeue A → enqueue B, C (d[B]=1, d[C]=1, π=A), Q=[B, C]. Langkah 2: dequeue B → enqueue D (d[D]=2, π[D]=B), Q=[C, D]. Langkah 3: dequeue C → enqueue E (d[E]=2, π[E]=C), Q=[D, E].</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengunjungi tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengunjungi tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: lanjutkan langkah 4 dan 5 hingga antrean kosong (dequeue D, lalu dequeue E; tidak ada simpul putih baru).</li>
+    <li>Latihan: sebutkan urutan kunjungan lengkap (A, B, C, D, E).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS langkah demi langkah. Ruang subbab sebelumnya ("Memakai antrean") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penelusuran manual tanpa kode bahasa tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai antrean" sebagai bekal masuk; tanpa bekal itu, mengunjungi tetangga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengunjungi tetangga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian BFS langkah demi langkah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam BFS langkah demi langkah</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada BFS langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS langkah demi langkah diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS langkah demi langkah. Ruang subbab sebelumnya ("Mengunjungi tetangga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengunjungi tetangga" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS langkah demi langkah dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan bukti ekspansi berlapis pada Subbab 2C. Sumber: Rosen (2019).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kecil, kekeliruan khas pembaca adalah tertukar antara contoh kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jangan lupa mengubah warna tetangga v menjadi ABU-ABU saat enqueue; jika ditunda, simpul yang memiliki dua orang tua akan masuk antrean dua kali.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Jaminan penjelajahan berlapis (level-by-level)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian BFS langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam BFS langkah demi langkah.</p>
+  <p>Memahami sifat kunci BFS bahwa seluruh simpul berjarak k diproses tuntas sebelum simpul berjarak k + 1 dimulai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam BFS langkah demi langkah</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Invarian antrean: Q selalu hanya memuat nilai jarak d dan d + 1 secara berurutan.</li>
+    <li>Urutan penemuan simpul selalu tak menurun menurut jarak d[v].</li>
+    <li>Lapisan L_0 = {s}, L_1 = tetangga s, L_2 = tetangga baru dari L_1, dst.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sifat FIFO memastikan jika v_1 ditemukan sebelum v_2 maka d[v_1] ≤ d[v_2] sepanjang seluruh eksekusi BFS (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Kelompokkan simpul menurut nilai d[v] untuk memvisualisasikan cincin gelombang BFS.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat lapisan L_k = {v ∈ V : d[v] = k}.</li>
+    <li>Pastikan tidak ada sisi graf tak berarah yang melompati dua lapisan (selisih |d[u] - d[v]| ≤ 1).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh dari graf Subbab 2B: L_0 = {A}, L_1 = {B, C}, L_2 = {D, E}. Setiap sisi {AB, AC, BD, CE} hanya menghubungkan lapisan bersebelahan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: tambahkan sisi {BC} pada graf tadi; cek selisih lapisan |d[B] - d[C]| = |1 - 1| = 0 (sah!).</li>
+    <li>Latihan: jelaskan mengapa sisi {AD} tidak mungkin ada bila d[D] = 2 (seharusnya D ditemukan di L_1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS langkah demi langkah. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada graf tak berarah; pada digraf sisi mundur dapat melompat kembali ke lapisan lebih kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan langsung ke pembuktian jarak terpendek Bab 5. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>D. Jejak lengkap pada graf contoh 6 simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian BFS langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan memeriksa antrean tumpukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam BFS langkah demi langkah.</p>
+  <p>Mempraktikkan satu penelusuran BFS utuh pada graf tak berarah 6 simpul yang memuat siklus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam BFS langkah demi langkah</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Graf: V = {A, B, C, D, E, F}, E = {AB, AC, BC, BD, CE, DF, EF}.</li>
+    <li>Urutan alfabetis pada setiap daftar tetangga.</li>
+    <li>Verifikasi status akhir: 6 simpul HITAM, Q kosong.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa antrean tumpukan dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penelusuran lengkap menghasilkan urutan kunjungan deterministik A → B → C → D → E → F beserta nilai d dan π tunggal (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa antrean tumpukan bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat kolom Langkah, Simpul Dequeue, Tetangga Baru Enqueue, dan Isi Antrean Sesudahnya.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa antrean tumpukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Dequeue A → tambah B(1,A), C(1,A); Q=[B,C].</li>
+    <li>Dequeue B → C sudah abu-abu (lewati), tambah D(2,B); Q=[C,D].</li>
+    <li>Dequeue C → tambah E(2,C); Q=[D,E].</li>
+    <li>Dequeue D → tambah F(3,D); Q=[E,F].</li>
+    <li>Dequeue E → F sudah abu-abu (lewati); Q=[F]. Dequeue F → selesai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS langkah demi langkah diambil kasus yang memuat memeriksa antrean tumpukan, lalu memeriksa antrean tumpukan dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil akhir: d = {A:0, B:1, C:1, D:2, E:2, F:3} dan π = {A:NIL, B:A, C:A, D:B, E:C, F:D}. Jalur dari A ke F adalah A-B-D-F (3 sisi).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa antrean tumpukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa antrean tumpukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: periksa apakah ada jalur lain panjang 3 dari A ke F (ada: A-C-E-F).</li>
+    <li>Latihan: sebutkan sisi mana yang tidak masuk pohon BFS ({BC, EF}).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS langkah demi langkah. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Satu contoh utama sebagai acuan perbandingan dengan DFS pada Bab 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal BFS langkah demi langkah untuk dipakai pada bab berikutnya, "DFS langkah demi langkah". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS langkah demi langkah dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahan rujukan silang bagi Bab 4 (pohon penelusuran) dan Bab 11 (perbandingan BFS vs DFS). Sumber: Rosen (2019).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Rekonstruksi jalur dari s ke t melalui pendahulu π</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menelusuri balik penunjuk orang tua π[v] untuk membangun jalur terpendek eksplisit dari simpul asal s ke tujuan t.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mulai dari t, lalu bergerak ke π[t], π[π[t]], hingga mencapai s.</li>
+    <li>Balikkan urutan simpul agar terbaca dari s ke t.</li>
+    <li>Jika d[t] = ∞ (π[t] = NIL dan t ≠ s), maka t tak terjangkau.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang jalur hasil telusur balik pendahulu π selalu tepat sama dengan d[t] sisi (Cormen dkk., 2001).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ikuti rantai π mundur dari tujuan sampai menemukan s, lalu balik arah panahnya.</p>
+  <ul>
+    <li>Periksa d[t] &lt; ∞ terlebih dahulu.</li>
+    <li>Telusuri mundur t → π[t] → ... → s dan balik urutannya.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh dari graf 6 simpul Subbab 2D dengan tujuan t = F: F ← π[F]=D ← π[D]=B ← π[B]=A. Dibalik menjadi A → B → D → F (panjang 3 = d[F]).</p>
+  <ul>
+    <li>Latihan: rekonstruksi jalur A ke E pada graf 2D (A → C → E, panjang 2).</li>
+    <li>Latihan: jelaskan apa yang terjadi bila π[t] = NIL saat t ≠ s (tidak ada jalur).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rekonstruksi menghasilkan satu jalur terpendek; pencacahan seluruh jalur terpendek tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dan membuka pembandingan dengan penelusuran mendalam DFS pada Bab 3. Sumber: Cormen dkk. (2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan urutan jalur dibalik dari tujuan ke asal; kesalahan umum ialah melaporkan F-D-B-A sebagai jalur dari A ke F.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Uji variasi urutan simpul asal BFS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengamati bagian mana dari hasil BFS yang berubah dan mana yang tetap invarian saat simpul awal diganti.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan kunjungan dan pohon pendahulu π berubah mengikuti simpul asal s.</li>
+    <li>Jumlah simpul terjangkau |V_s| dalam komponen yang sama tetap sama.</li>
+    <li>Jarak d[v] = δ(s, v) selalu mengukur jarak dari sumber s yang baru.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengubah simpul awal pada komponen terhubung tetap menjangkau seluruh anggota komponen dalam waktu O(|V| + |E|) (Rosen, 2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan BFS singkat dari simpul lain pada graf yang sama lalu bandingkan dua tabel profil jaraknya.</p>
+  <ul>
+    <li>Pilih simpul ujung sebagai sumber kedua.</li>
+    <li>Bandingkan nilai eksentrisitas ε(s_1) dan ε(s_2).</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pada graf 6 simpul Bab 2D: dari s = A diperoleh d[F] = 3 dan ε(A) = 3; jika dimulai dari s = B (Adj[B]=[A,C,D]), didapat d[F] = 2 (B-D-F) dan ε(B) = 2.</p>
+  <ul>
+    <li>Latihan: cek jarak simetris δ(A, F) vs δ(F, A) pada graf tak berarah (sama-sama 3).</li>
+    <li>Latihan: apakah simetri berlaku pada digraf? (tidak selalu).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada graf tak berarah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan intuisi diameter graf untuk Bab 5. Sumber: Rosen (2019).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: DFS langkah demi langkah</h2></summary>
+<summary><h2>Bab 3: DFS Langkah demi Langkah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui memakai tumpukan; Masuk sedalam mungkin; Contoh kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan DFS langkah demi langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme Depth-First Search (DFS) yang menelusuri satu cabang sedalam mungkin sebelum melakukan backtrack. Pembahasan mencakup versi rekursif maupun tumpukan iteratif, pencatatan waktu temuan/selesai (d[u]/f[u]), serta perbandingan jejak langsung dengan graf 6 simpul Bab 2D. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Memakai tumpukan</h3></summary>
+  <summary><h3>A. Mekanisme menyelam dalam dan kembali (backtracking)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai tumpukan secara tepat dalam rangkaian DFS langkah demi langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai tumpukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami alur dasar DFS: pilih satu tetangga putih, teruskan hingga buntu, lalu mundur ke simpul sebelumnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai tumpukan dalam DFS langkah demi langkah</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dari BFS, DFS tidak menyelesaikan seluruh tetangga simpul asal dulu.</li>
+    <li>Backtrack terjadi ketika seluruh tetangga simpul aktif sudah tidak berwarna putih.</li>
+    <li>Proses berlanjut dari simpul sebelumnya sampai tumpukan kembali kosong.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai tumpukan sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (memakai tumpukan) diurai lebih dulu, sebab kekeliruan pada DFS langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prinsip DFS adalah selalu memperluas sisi dari simpul yang paling baru ditemukan selama masih memiliki tetangga putih yang belum dijelajahi (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai tumpukan diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ikuti rantai tetangga pertama yang masih putih secara berurutan; hanya mundur satu langkah bila menemui jalan buntu.</p>
   <ul>
-    <li>Berangkat dari definisi memakai tumpukan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Kunjungi simpul u dan tandai ABU-ABU.</li>
+    <li>Lompat langsung ke tetangga putih pertama v dari Adj[u].</li>
+    <li>Jika tidak ada tetangga putih tersisa, tandai u HITAM dan kembali ke π[u].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai tumpukan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memakai tumpukan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada lintasan bercabang A-B-C dan A-D: mulai dari A, DFS menyelam A → B → C (buntu, tandai C hitam), backtrack ke B (hitam), backtrack ke A, baru menyelam ke D (hitam), lalu A (hitam).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai tumpukan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai tumpukan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: bandingkan urutan kunjungan contoh di atas terhadap BFS (BFS: A, B, D, C; DFS: A, B, C, D).</li>
+    <li>Latihan: sebutkan titik backtrack pertama pada pohon contoh.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam DFS langkah demi langkah. Ruang subbab berikutnya ("Masuk sedalam mungkin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada intuisi gerak menyelam dan kembali; implementasi kode berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai tumpukan meletakkan bekal bagi seluruh rangkaian DFS langkah demi langkah. Ke depan, hasilnya diteruskan ke "Masuk sedalam mungkin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai tumpukan sebagai bahan mentahnya.</p>
+  <p>Dasar bagi bentuk rekursif dan iteratif pada Subbab 3B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Masuk sedalam mungkin</h3></summary>
+  <summary><h3>B. DFS rekursif dan DFS iteratif dengan tumpukan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masuk sedalam mungkin secara tepat dalam rangkaian DFS langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan masuk sedalam mungkin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam DFS langkah demi langkah.</p>
+  <p>Menghubungkan pemanggilan rekursif DFS-VISIT(u) dengan simulasi tumpukan eksplisit LIFO.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok masuk sedalam mungkin dalam DFS langkah demi langkah</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rekursi menggunakan call stack otomatis untuk mengingat titik backtrack.</li>
+    <li>Versi iteratif memakai tumpukan eksplisit S dengan urutan push terbalik agar sesuai alfabet.</li>
+    <li>Perbedaan kecil: versi iteratif kadang memasukkan simpul yang sama dua kali bila penandaan dilakukan saat pop.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masuk sedalam mungkin, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — masuk sedalam mungkin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>DFS-VISIT(u) menandai u ABU-ABU, memanggil DFS-VISIT(v) secara rekursif untuk setiap v putih di Adj[u], lalu menandai u HITAM saat kembali (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masuk sedalam mungkin.</p>
+  <p>Pada pengerjaan manual, ikuti struktur call stack vertikal atau catat push/pop secara konsisten.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masuk sedalam mungkin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis daftar simpul yang sedang aktif di tumpukan.</li>
+    <li>Untuk menyamai urutan alfabet versi rekursif dalam versi iteratif, push tetangga dari urutan terbesar ke terkecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang DFS langkah demi langkah yang memuat masuk sedalam mungkin: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada masuk sedalam mungkin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: jika Adj[A] = [B, C], pada versi iteratif kita push C dulu lalu B sehingga tumpukan [C, B] (puncak B). Pop pertama langsung mengeluarkan B, persis seperti panggilan rekursif pertama DFS-VISIT(B).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masuk sedalam mungkin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masuk sedalam mungkin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: jika Adj[A] = [B, D, E], tuliskan urutan push agar pop pertama adalah B (E, D, B).</li>
+    <li>Latihan: jelaskan kapan tumpukan iteratif menyusut (saat tidak ada tetangga putih tersisa).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai tumpukan") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas risiko stack overflow memori spesifik bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai tumpukan" sebagai bekal masuk; tanpa bekal itu, masuk sedalam mungkin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembaca mencatat cap waktu pada Subbab 3C. Sumber: Sedgewick &amp; Wayne (2011).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menukar urutan push pada DFS iteratif bila tujuannya mencocokkan jejak rekursif alfabetis.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
+  <summary><h3>C. Cap waktu penemuan d[u] dan penyelesaian f[u]</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian DFS langkah demi langkah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat pasangan cap waktu (d[u]/f[u]) untuk menangkap struktur kurung bersarang (parenthesis structure) dalam DFS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kecil dalam DFS langkah demi langkah</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penghitung global time dimulai dari 0 dan naik 1 setiap kali simpul ditemukan atau diselesaikan.</li>
+    <li>d[u]: waktu saat u berubah PUTIH → ABU-ABU.</li>
+    <li>f[u]: waktu saat u berubah ABU-ABU → HITAM (selalu berlaku d[u] &lt; f[u]).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kecil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada DFS langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema Kurung (Parenthesis Theorem): untuk setiap dua simpul u dan v, interval [d[u], f[u]] dan [d[v], f[v]] saling lepas sepenuhnya atau salah satunya termuat penuh di dalam yang lain (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kecil diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Naikkan time tepat dua kali per simpul, sehingga pada graf |V| simpul nilai f terbesar tepat sama dengan 2|V|.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Set time += 1; d[u] = time saat masuk ke u.</li>
+    <li>Set time += 1; f[u] = time tepat sebelum keluar dari u.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kecil dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada contoh kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada lintasan A-B-C: masuk A (1), masuk B (2), masuk C (3), keluar C (4), keluar B (5), keluar A (6). Interval: A=[1,6], B=[2,5], C=[3,4]. Nilai akhir time = 6 = 2×3.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: cek apakah interval [2,5] dan [3,4] bersarang (ya, C adalah keturunan B).</li>
+    <li>Latihan: berapa nilai f terbesar pada graf 6 simpul (12).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Masuk sedalam mungkin") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penghitungan d[u]/f[u]; penerapannya untuk klasifikasi sisi berarah dibahas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masuk sedalam mungkin" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kecil sebagai bahan mentahnya.</p>
+  <p>Menjadi alat kunci bagi deteksi siklus (Bab 6) dan klasifikasi sisi graf berarah (Bab 8). Sumber: Cormen dkk. (2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Sering terjadi salah hitung lupa menaikkan time ketika backtrack; ingat bahwa setiap simpul wajib memakan tepat dua angka (satu masuk, satu keluar).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Jejak lengkap pada graf contoh 6 simpul yang sama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian DFS langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam DFS langkah demi langkah.</p>
+  <p>Menelusuri graf 6 simpul yang sama persis dengan Bab 2D menggunakan DFS agar kontrasnya terlihat tajam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam DFS langkah demi langkah</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Graf: V = {A,B,C,D,E,F}, E = {AB, AC, BC, BD, CE, DF, EF}.</li>
+    <li>Aturan urutan alfabetis.</li>
+    <li>Pencatatan d[u]/f[u] dan perbandingan jalur A ke F dibanding BFS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DFS langkah demi langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>DFS menyelam dalam satu lintasan panjang A → B → C → E → F → D sebelum kembali ke A (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat waktu masuk dan keluar setiap simpul secara berurutan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>A(1) → B(2) → C(3) → E(4) → F(5) → D(6).</li>
+    <li>D tidak punya tetangga putih → tutup D(7).</li>
+    <li>Kembali ke F → tutup F(8), E(9), C(10), B(11), A(12).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFS langkah demi langkah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil akhir: urutan temuan A, B, C, E, F, D. Jalur pohon DFS dari A ke F adalah A-B-C-E-F (4 sisi), lebih panjang dibanding jalur terpendek BFS (A-B-D-F, 3 sisi)!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan sisi mana yang bukan sisi pohon DFS ({AC, BD}).</li>
+    <li>Latihan: verifikasi bahwa interval D=[6,7] berada di dalam F=[5,8].</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam DFS langkah demi langkah. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Memakai graf contoh yang sama dengan Bab 2D untuk perbandingan langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan DFS langkah demi langkah dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dianalisis lebih lanjut sebagai perbandingan struktur pohon pada Bab 4 dan Bab 11. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>E. Sifat urutan kunjungan DFS dan ketidakjaminan jalur terpendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian DFS langkah demi langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan mengapa DFS tidak boleh dipakai untuk mencari jalur terpendek meski tetap andal menentukan keterjangkauan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam DFS langkah demi langkah</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>DFS menemukan satu jalur sah dari s ke t, tetapi bukan tentu yang terpendek.</li>
+    <li>Pada contoh 6 simpul, DFS menemukan jalur panjang 4 alih-alih panjang 3.</li>
+    <li>Kekuatan DFS terletak pada deteksi siklus, struktur bersarang, dan efisiensi memori cabang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat urutan dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (mencatat urutan) diurai lebih dulu, sebab kekeliruan pada DFS langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena DFS memilih cabang pertama hingga buntu tanpa membandingkan jarak, ia tidak memiliki sifat optimalitas lapisan jarak (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat urutan bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan DFS untuk pertanyaan ya/tidak ('apakah t terjangkau?') dan BFS untuk pertanyaan kuantitatif ('berapa jarak minimum ke t?').</p>
   <ul>
-    <li>Tulis ulang soal mencatat urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cocokkan tujuan masalah sebelum memilih algoritma.</li>
+    <li>Pada graf ber-siklus, jangan anggap jalur pertama DFS sebagai rute terpendek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFS langkah demi langkah diambil kasus yang memuat mencatat urutan, lalu mencatat urutan dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: pada graf C_4 = (A-B-C-D-A), DFS dari A dengan urutan [B, D] menghasilkan jalur ke D sepanjang 3 (A-B-C-D), padahal jarak sebenarnya hanya 1 (A-D).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: berikan contoh graf 3 simpul tempat DFS dari A ke C menghasilkan panjang 2 alih-alih 1 (segitiga A-B-C-A).</li>
+    <li>Latihan: sebutkan satu keunggulan DFS dibanding BFS pada graf pohon sangat lebar (pemakaian memori lebih kecil).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas iterative deepening DFS (IDDFS).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal DFS langkah demi langkah untuk dipakai pada bab berikutnya, "Pohon penelusuran". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan DFS langkah demi langkah dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 3 dan mempersiapkan pembangunan pohon penelusuran pada Bab 4. Sumber: Sedgewick &amp; Wayne (2011).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Jangan mengira penambahan tanda kunjungan otomatis membuat DFS menemukan jalur terpendek; penandaan hanya mencegah putaran tak hingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Membaca struktur rekursi melalui pohon panggilan DFS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggambarkan urutan masuk-keluar pemanggilan DFS-VISIT sebagai pohon panggilan bersarang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap pemanggilan rekursif menjadi satu simpul dalam pohon panggilan.</li>
+    <li>Daun pohon adalah simpul tanpa tetangga putih tersisa.</li>
+    <li>Tinggi pohon panggilan menentukan pemakaian memori call stack.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon panggilan rekursi DFS berkorespondensi satu-ke-satu dengan pohon rentang DFS pada komponen terhubung (Sedgewick &amp; Wayne, 2011).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gambar garis indentasi vertikal untuk memvisualisasikan kedalaman call stack selama penelusuran.</p>
+  <ul>
+    <li>Tambah satu tab indentasi tiap kali memanggil DFS-VISIT(v).</li>
+    <li>Kurangi satu tab saat menutup simpul v.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pada lintasan A-B-C: DFS(A) → indent DFS(B) → indent DFS(C) → tutup C → tutup B → tutup A. Kedalaman maksimum = 3 bingkai.</p>
+  <ul>
+    <li>Latihan: gambar indentasi untuk pohon bintang pusat A dengan daun B, C, D (kedalaman maksimum = 2 bingkai).</li>
+    <li>Latihan: hubungkan jumlah bingkai maksimum dengan risiko stack overflow pada rantai sangat panjang.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tanpa pembahasan optimasi tail-recursion compiler.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan menjembatani struktur pohon penelusuran pada Bab 4. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pohon penelusuran</h2></summary>
+<summary><h2>Bab 4: Pohon Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui mencatat simpul pendahulu; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setiap penelusuran BFS maupun DFS pada graf terhubung otomatis membentuk subgraf merentang berupa pohon (spanning tree). Bab ini membedah struktur pohon BFS, pohon DFS, pemisahan sisi pohon dari sisi bukan pohon, serta cara membaca leluhur dan kedalaman simpul. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Mencatat simpul pendahulu</h3></summary>
+  <summary><h3>A. Pembentukan pohon rentang dari array pendahulu π</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat simpul pendahulu secara tepat dalam rangkaian pohon penelusuran. Pada akhir subbab, pembaca sanggup membedakan mencatat simpul pendahulu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon penelusuran.</p>
+  <p>Membangun subgraf pohon penelusuran G_π = (V_π, E_π) langsung dari pasangan (π[v], v).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat simpul pendahulu dalam pohon penelusuran</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Simpul akar pohon adalah simpul asal s (π[s] = NIL).</li>
+    <li>Himpunan sisi pohon: E_π = {(π[v], v) : v ∈ V dan π[v] ≠ NIL}.</li>
+    <li>Pada graf terhubung berorde |V|, jumlah sisi pohon selalu tepat |V| - 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat simpul pendahulu dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — mencatat simpul pendahulu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Subgraf pendahulu G_π bebas siklus dan terhubung dari akar s sehingga selalu berupa pohon berakar (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat simpul pendahulu bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ambil semua baris tabel hasil BFS/DFS yang memiliki π[v] ≠ NIL lalu gambar sisi dari π[v] ke v.</p>
   <ul>
-    <li>Tulis ulang soal mencatat simpul pendahulu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung banyak simpul yang terjangkau r = |V_π|.</li>
+    <li>Verifikasi bahwa tepat terdapat r - 1 sisi di dalam E_π.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon penelusuran diambil kasus yang memuat mencatat simpul pendahulu, lalu mencatat simpul pendahulu dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh dari BFS Bab 2D (6 simpul): E_π = {AB, AC, BD, CE, DF}. Banyak sisi = 5 = 6 - 1. Sisa sisi graf asal = {BC, EF}.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat simpul pendahulu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat simpul pendahulu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: bangun E_π dari DFS Bab 3D ({AB, BC, CE, EF, FD}; 5 sisi).</li>
+    <li>Latihan: sebutkan mengapa pohon penelusuran tidak mungkin memuat siklus.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon penelusuran. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada komponen terhubung yang memuat s; hutan penelusuran untuk graf terputus dibahas di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencatat simpul pendahulu meletakkan bekal bagi seluruh rangkaian pohon penelusuran. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon penelusuran dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan perbandingan sifat tinggi pohon BFS vs DFS pada Subbab 4B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Perbandingan bentuk dan tinggi pohon BFS vs pohon DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan geometri kedua pohon: pohon BFS cenderung pendek dan lebar, sedangkan pohon DFS cenderung tinggi dan ramping.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pohon penelusuran</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tinggi pohon BFS sama dengan jarak terjauh max d[v] dari akar s.</li>
+    <li>Tinggi pohon DFS dapat mencapai |V| - 1 pada graf padat sekalipun.</li>
+    <li>Bentuk pohon sangat memengaruhi kedalaman rekursi dan memori.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada graf contoh 6 simpul Subbab 2D/3D, pohon BFS memiliki tinggi 3 sementara pohon DFS membentuk satu rantai tunggal setinggi 5 (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Hitung panjang lintasan terpanjang dari akar ke daun pada masing-masing pohon hasil penelusuran.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ukur tinggi h_BFS = max d[v].</li>
+    <li>Ukur tinggi h_DFS = panjang lintasan akar-daun terpanjang di G_π.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon penelusuran yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh perbandingan pada graf lengkap K_5 mulai dari A: pohon BFS ber-tinggi 1 (semua {B,C,D,E} langsung anak A), sedangkan pohon DFS ber-tinggi 4 (rantai A-B-C-D-E).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: tentukan tinggi pohon BFS dan DFS pada graf siklus C_6 (h_BFS = 3, h_DFS = 5).</li>
+    <li>Latihan: jelaskan kasus graf di mana pohon BFS dan pohon DFS tepat identik (graf pohon itu sendiri).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon penelusuran. Ruang subbab sebelumnya ("Mencatat simpul pendahulu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan geometris kualitatif untuk membangun intuisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat simpul pendahulu" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan ke pemilahan sisi pohon dan bukan pohon pada Subbab 4C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Sisi pohon dan sisi bukan pohon (sisi silang vs sisi balik)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan sisi yang menemukan simpul putih (sisi pohon) dari sisi yang mengarah ke simpul non-putih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pohon penelusuran</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pada graf tak berarah BFS, semua sisi bukan pohon disebut sisi silang (cross edge) dan hanya menghubungkan lapisan bersebelahan atau sama.</li>
+    <li>Pada graf tak berarah DFS, semua sisi bukan pohon adalah sisi balik (back edge) yang menghubungkan simpul ke leluhurnya.</li>
+    <li>Tidak ada sisi silang dalam DFS graf tak berarah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pohon penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada DFS graf tak berarah, setiap sisi (u, v) selalu berupa sisi pohon atau sisi balik; keberadaan minimal satu sisi balik menandakan adanya siklus (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa apakah kedua ujung sisi bukan pohon berada dalam satu garis leluhur-keturunan.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai semua sisi di E_π sebagai sisi pohon.</li>
+    <li>Untuk tiap sisi sisa (u, v), cek apakah u leluhur v (sisi balik) atau bukan (sisi silang).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh BFS Bab 2D: sisi sisa {BC, EF} keduanya menghubungkan simpul pada lapisan sama (L_1 dan L_2) sehingga berupa sisi silang. Contoh DFS Bab 3D: sisi sisa {AC, BD} menghubungkan keturunan ke leluhurnya (A leluhur C, B leluhur D), keduanya sisi balik!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: buktikan pada graf tak berarah segitiga A-B-C-A, sisi C-A adalah sisi balik pada DFS dari A.</li>
+    <li>Latihan: hitung jumlah sisi bukan pohon pada graf terhubung berorde n dan ukuran m (tepat m - n + 1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon penelusuran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klasifikasi lengkap 4 jenis sisi (termasuk forward edge) pada digraf dibahas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar pembuktian algoritma deteksi siklus pada Bab 6. Sumber: Cormen dkk. (2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Sisi balik dan sisi pohon harus dihitung pada graf tak berarah tanpa menganggap sisi dari anak ke orang tua langsung (u → π[u]) sebagai sisi balik palsu.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Membaca kedalaman simpul dan relasi leluhur-keturunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan interval cap waktu DFS atau rantai π untuk memutuskan hubungan leluhur dengan cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pohon penelusuran</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>v keturunan w jika w terletak di jalur dari akar s menuju v.</li>
+    <li>Uji cepat via DFS: v keturunan w ⇔ d[w] &lt; d[v] &lt; f[v] &lt; f[w].</li>
+    <li>Kedalaman BFS = d[v] = jarak minimum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pohon penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema Jalan Putih (White-Path Theorem) menjamin v adalah keturunan w di hutan DFS jika dan hanya jika pada waktu d[w] terdapat jalur dari w ke v yang seluruhnya berisi simpul putih (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa posisi pasangan angka [d[v], f[v]] terhadap [d[w], f[w]] tanpa perlu menggambar ulang pohon.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tulis interval [d, f] tiap simpul dari hasil DFS.</li>
+    <li>Jika interval v berada penuh di dalam interval w, simpulkan w adalah leluhur v.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh dari DFS Bab 3D: interval A=[1,12], B=[2,11], C=[3,10], E=[4,9], F=[5,8], D=[6,7]. Karena [6,7] ⊂ [3,10], D adalah keturunan C.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: cek apakah E dan D memiliki hubungan leluhur pada pohon DFS Bab 3D (ya, [6,7] ⊂ [4,9], E leluhur D).</li>
+    <li>Latihan: cek hubungan B dan C pada pohon BFS Bab 2D (saudara sekandung, keduanya anak A).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon penelusuran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada pembacaan pohon hasil penelusuran graf.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung untuk memeriksa deteksi siklus di Bab 6. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
+  <summary><h3>E. Memeriksa keabsahan pohon rentang hasil penelusuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian pohon penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menandai kunjungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan 3 uji cepat untuk memastikan gambar pohon penelusuran bebas dari kesalahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menandai kunjungan dalam pohon penelusuran</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji 1: jumlah sisi tepat sama dengan (jumlah simpul terjangkau) - 1.</li>
+    <li>Uji 2: semua sisi pohon benar-benar ada dalam graf asal G.</li>
+    <li>Uji 3: tidak ada siklus dan setiap simpul selain akar punya tepat satu orang tua.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menandai kunjungan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (latihan menandai kunjungan) diurai lebih dulu, sebab kekeliruan pada pohon penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Subgraf dengan r simpul dan r - 1 sisi yang terhubung dijamin merupakan pohon yang sah (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menandai kunjungan bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lakukan ketiga pengecekan tersebut pada setiap jawaban tabel BFS maupun DFS.</p>
   <ul>
-    <li>Tulis ulang soal latihan menandai kunjungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung jumlah nilai π[v] ≠ NIL.</li>
+    <li>Periksa bahwa setiap pasangan (π[v], v) tercantum di E.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon penelusuran diambil kasus yang memuat latihan menandai kunjungan, lalu latihan menandai kunjungan dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: pada BFS Bab 2D, r = 6 simpul, |E_π| = 5 = 6 - 1, seluruh sisi {AB, AC, BD, CE, DF} ada di E, dan setiap simpul selain A punya tepat satu π.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menandai kunjungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menandai kunjungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: temukan kesalahan pada kandidat pohon E_π = {AB, AC, BC, BD} untuk 5 simpul (memuat siklus A-B-C-A dan tidak menjangkau simpul kelima).</li>
+    <li>Latihan: perbaiki banyak sisi yang sah untuk 7 simpul terhubung (6 sisi).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Validasi dasar untuk satu komponen terhubung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon penelusuran dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian pohon penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa antrean tumpukan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam pohon penelusuran</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa antrean tumpukan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa antrean tumpukan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa antrean tumpukan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa antrean tumpukan dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa antrean tumpukan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa antrean tumpukan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa antrean tumpukan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pohon penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon penelusuran untuk dipakai pada bab berikutnya, "BFS dan jarak tak berbobot". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa antrean tumpukan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 4 dan melangkah ke aplikasi utama BFS: jarak tak berbobot pada Bab 5. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: BFS dan jarak tak berbobot</h2></summary>
+<summary><h2>Bab 5: BFS dan Jarak Tak Berbobot</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui tingkat simpul tercatat; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan BFS dan jarak tak berbobot sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kekuatan terbesar BFS adalah jaminannya menemukan jarak lintasan terpendek δ(s, v) pada setiap graf tak berbobot. Bab ini menguraikan arti jarak graf, bukti intuitif optimalitas BFS, tabel jarak dari satu sumber, diameter graf, serta kapan jaminan jarak gagal. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Tingkat simpul tercatat</h3></summary>
+  <summary><h3>A. Definisi jarak graf δ(s, v) dan eksentrisitas simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tingkat simpul tercatat secara tepat dalam rangkaian BFS dan jarak tak berbobot. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tingkat simpul tercatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan jarak graf (jumlah sisi minimum) dari jarak geometris bidang gambar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tingkat simpul tercatat dalam BFS dan jarak tak berbobot</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>δ(s, v) = jumlah sisi terkecil dari semua jalur s ke v.</li>
+    <li>Jika tidak ada jalur, didefinisikan δ(s, v) = ∞.</li>
+    <li>Eksentrisitas ε(s) = max_{v ∈ V} δ(s, v) untuk graf terhubung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tingkat simpul tercatat, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — tingkat simpul tercatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS dan jarak tak berbobot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada graf tak berbobot G = (V, E), BFS(G, s) menghitung tepat d[v] = δ(s, v) bagi setiap simpul v ∈ V (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tingkat simpul tercatat.</p>
+  <p>Hitung jarak berdasarkan banyaknya sisi yang dilalui, bukan panjang garis visual pada diagram.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tingkat simpul tercatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jalankan BFS dari s.</li>
+    <li>Baca d[v] untuk tiap simpul v, lalu ambil maksimumnya sebagai ε(s).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang BFS dan jarak tak berbobot yang memuat tingkat simpul tercatat: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada tingkat simpul tercatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh pada graf 6 simpul Bab 2D: δ(A, A)=0, δ(A, B)=1, δ(A, C)=1, δ(A, D)=2, δ(A, E)=2, δ(A, F)=3. Eksentrisitas ε(A) = 3.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tingkat simpul tercatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tingkat simpul tercatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: hitung δ(s, s) untuk setiap simpul (selalu 0).</li>
+    <li>Latihan: hitung eksentrisitas simpul tengah B pada lintasan A-B-C (ε(B) = 1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS dan jarak tak berbobot. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku pada graf tak berbobot (seluruh sisi dianggap berbobot 1).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tingkat simpul tercatat meletakkan bekal bagi seluruh rangkaian BFS dan jarak tak berbobot. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar pembuktian kebenaran jarak pada Subbab 5B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Bukti intuitif mengapa BFS selalu menemukan jarak terpendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian BFS dan jarak tak berbobot. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami argumen induksi sederhana bahwa tidak ada simpul berjarak k yang bisa terlambat ditemukan di lapisan k + 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam BFS dan jarak tak berbobot</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ketimpangan segitiga: δ(s, v) ≤ δ(s, u) + 1 untuk setiap sisi (u, v).</li>
+    <li>Batas atas: selalu berlaku d[v] ≥ δ(s, v).</li>
+    <li>Karena antrean FIFO memproses seluruh simpul L_{k-1} lebih dulu, simpul L_k pasti ditemukan tepat saat d = k.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada BFS dan jarak tak berbobot umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema Kebenaran BFS: saat BFS berakhir, d[v] = δ(s, v) untuk semua v ∈ V, baik yang terjangkau maupun yang tak terjangkau (d[v] = ∞) (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jelaskan dengan analogi gelombang melingkar: gelombang jari-jari k selalu menyentuh titik berjarak k sebelum meluas ke jari-jari k + 1.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Buktikan tidak mungkin ada jalan pintas panjang &lt; k ke simpul v yang belum disentuh L_{k-1}.</li>
+    <li>Simpulkan d[v] = δ(s, v).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh sanggahan: andaikan v berjarak sebenarnya δ(s, v) = 2 lewat jalur s-u-v, tetapi BFS salah memberi d[v] = 3. Karena u berjarak 1, u diproses di L_1 sebelum simpul L_2 mana pun sehingga saat u dipindai, v langsung ditemukan dengan d[v] = 1 + 1 = 2 (kontradiksi!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: periksa ketimpangan segitiga pada sisi (C, E) di Bab 2D (δ(A, E) = 2 ≤ δ(A, C) + 1 = 2).</li>
+    <li>Latihan: jelaskan mengapa penghapusan FIFO (diganti LIFO) meruntuhkan argumen ini.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS dan jarak tak berbobot. Ruang subbab sebelumnya ("Tingkat simpul tercatat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian konseptual padat; bukti induksi formal lengkap merujuk CLRS Bagian 22.2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tingkat simpul tercatat" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menjamin keandalan seluruh perhitungan jarak pada Subbab 5C–D. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Menghitung tabel jarak dari satu sumber dan graf multi-sumber</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian BFS dan jarak tak berbobot. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam BFS dan jarak tak berbobot.</p>
+  <p>Menyusun tabel jarak lengkap dari satu simpul s dan mengenal ide BFS multi-sumber sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam BFS dan jarak tak berbobot</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Satu kali BFS memberi vektor jarak untuk seluruh simpul sekaligus.</li>
+    <li>BFS multi-sumber: inisialisasi beberapa simpul asal sekaligus ke dalam Q dengan jarak 0.</li>
+    <li>Cocok untuk masalah jarak ke stasiun pemadam/rumah sakit terdekat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS dan jarak tak berbobot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menjalankan BFS dengan antrean awal Q = {s_1, s_2, ..., s_r} (d[s_i] = 0) menghasilkan jarak minimum tiap simpul ke himpunan sumber {s_1, ..., s_r} (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Masukkan semua simpul sumber pada tahap inisialisasi sebelum iterasi pertama dimulai.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai semua simpul sumber ABU-ABU dengan d = 0.</li>
+    <li>Jalankan siklus dequeue/enqueue seperti BFS biasa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada lintasan A-B-C-D-E dengan dua sumber {A, E}: inisialisasi Q = [A, E], d[A]=d[E]=0. Iterasi memberi d[B]=1 (dari A), d[D]=1 (dari E), dan d[C]=2.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung jarak tiap simpul ke {A, D} pada graf 6 simpul Bab 2D (d = {A:0, B:1, C:1, D:0, E:2, F:1}).</li>
+    <li>Latihan: berapa kali BFS diperlukan untuk mencari jarak semua pasangan simpul (|V| kali).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS dan jarak tak berbobot. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencarian jarak semua pasangan berbobot (Floyd-Warshall) di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Mengaitkan BFS dengan soal cerita infrastruktur di Bab 15. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menaksir diameter dan radius graf terhubung via BFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian BFS dan jarak tak berbobot. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan hasil BFS dari beberapa atau semua simpul untuk menentukan jarak terjauh antar pasangan simpul (diameter).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam BFS dan jarak tak berbobot</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Diameter diam(G) = max_{u, v ∈ V} δ(u, v) = max_u ε(u).</li>
+    <li>Radius rad(G) = min_u ε(u).</li>
+    <li>Pusat graf adalah simpul dengan eksentrisitas sama dengan radius.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS dan jarak tak berbobot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk setiap graf terhubung berlaku ketidaksamaan rad(G) ≤ diam(G) ≤ 2·rad(G) (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Jalankan BFS dari tiap simpul untuk mendapatkan eksentrisitas ε(u), lalu ambil nilai minimum dan maksimumnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Catat max d[v] untuk tiap sumber u.</li>
+    <li>Ambil min ε(u) sebagai radius dan max ε(u) sebagai diameter.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang BFS dan jarak tak berbobot yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh pada lintasan 5 simpul P_5 = (A-B-C-D-E): ε(A)=4, ε(B)=3, ε(C)=2, ε(D)=3, ε(E)=4. Jadi radius = 2 (pusat di C) dan diameter = 4.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: tentukan radius dan diameter graf siklus C_6 (rad = 3, diam = 3).</li>
+    <li>Latihan: tentukan diameter graf lengkap K_n untuk n ≥ 2 (selalu 1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS dan jarak tak berbobot. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada graf kecil yang dapat dihitung manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pada batas berlakunya BFS terhadap graf berbobot di Subbab 5E. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>E. Kapan BFS gagal memberi jarak terpendek (graf berbobot)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian BFS dan jarak tak berbobot. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa antrean tumpukan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan contoh tandingan nyata yang membuktikan BFS tidak optimal pada graf berbobot non-seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam BFS dan jarak tak berbobot</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jalur lebih sedikit sisi bisa jauh lebih mahal total bobotnya.</li>
+    <li>Solusi benar untuk bobot tak negatif adalah algoritma Dijkstra (Buku 27).</li>
+    <li>BFS tetap sah jika bobot sisi seragam positif c &gt; 0 (dikalikan c).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa antrean tumpukan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS dan jarak tak berbobot, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada graf berbobot tak seragam, jumlah sisi minimum tidak meminimalkan Σ w(e), sehingga asumsi dasar BFS gugur (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa antrean tumpukan.</p>
+  <p>Selalu audit label bobot sisi sebelum menjalankan BFS untuk tujuan optimasi jarak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa antrean tumpukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa apakah semua bobot bernilai sama.</li>
+    <li>Jika berbeda, rujuk Buku 27 (Dijkstra) atau Bellman-Ford.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang BFS dan jarak tak berbobot yang memuat memeriksa antrean tumpukan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada memeriksa antrean tumpukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: segitiga berbobot w(A,B) = 1, w(B,C) = 2, w(A,C) = 9. BFS memilih A → C (1 sisi, bobot 9). Jalur terpendek sesungguhnya A → B → C (2 sisi, bobot 3).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa antrean tumpukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa antrean tumpukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: buat satu contoh tandingan graf 4 simpul di mana BFS kalah bobot oleh jalur 3 sisi.</li>
+    <li>Latihan: sebutkan syarat pada bobot sisi agar hasil jalur BFS tetap optimal (semua bobot bernilai sama c &gt; 0).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS dan jarak tak berbobot. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan algoritma Dijkstra secara teknis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal BFS dan jarak tak berbobot untuk dipakai pada bab berikutnya, "DFS dan deteksi siklus". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 5 dan beralih ke aplikasi khas DFS: deteksi siklus pada Bab 6. Sumber: Cormen dkk. (2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bobot sisi pada graf jaringan jalan adalah salah satu kekeliruan pemodelan paling umum di lapangan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: DFS dan deteksi siklus</h2></summary>
+<summary><h2>Bab 6: DFS dan Deteksi Siklus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui kembali ke simpul dikunjungi; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan DFS dan deteksi siklus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Salah satu aplikasi klasik DFS adalah mendeteksi apakah graf memuat siklus secara efisien dalam waktu O(|V| + |E|). Bab ini membedakan aturan deteksi siklus pada graf tak berarah dan graf berarah, membuktikan peran sisi balik, serta melatih pelacakan satu siklus eksplisit. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Kembali ke simpul dikunjungi</h3></summary>
+  <summary><h3>A. Ciri siklus lewat keberadaan sisi balik pada graf tak berarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kembali ke simpul dikunjungi secara tepat dalam rangkaian DFS dan deteksi siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kembali ke simpul dikunjungi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memakai aturan sederhana DFS: jika ditemukan tetangga yang sudah dikunjungi DAN bukan orang tua langsung π[u], graf pasti bersiklus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kembali ke simpul dikunjungi dalam DFS dan deteksi siklus</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Syarat v ≠ π[u] wajib agar sisi balik ke orang tua sendiri tidak dianggap siklus palsu.</li>
+    <li>Keberadaan satu sisi balik sudah cukup membuktikan graf memiliki minimal satu siklus.</li>
+    <li>Graf tak berarah tanpa siklus adalah pohon atau hutan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kembali ke simpul dikunjungi dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — kembali ke simpul dikunjungi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DFS dan deteksi siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Graf tak berarah G memiliki siklus jika dan hanya jika penelusuran DFS menemukan sisi (u, v) ke simpul non-putih v dengan v ≠ π[u] (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kembali ke simpul dikunjungi bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Saat memindai setiap tetangga v dari simpul aktif u, periksa dua kondisi: sudah dikunjungi dan bukan π[u].</p>
   <ul>
-    <li>Tulis ulang soal kembali ke simpul dikunjungi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jika v PUTIH, lanjutkan DFS-VISIT(v) dengan π[v] = u.</li>
+    <li>Jika v bukan PUTIH dan v ≠ π[u], laporkan 'SIKLUS DITEMUKAN'.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFS dan deteksi siklus diambil kasus yang memuat kembali ke simpul dikunjungi, lalu kembali ke simpul dikunjungi dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh pada graf segitiga {A,B,C}: A → B (π[B]=A) → C (π[C]=B). Dari C, tetangga A bukan putih dan A ≠ π[C]=B, maka sisi (C, A) adalah sisi balik → siklus C-B-A-C ditemukan!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kembali ke simpul dikunjungi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kembali ke simpul dikunjungi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: jelaskan mengapa sisi (B, A) saat memeriksa B bukan sisi balik (karena A = π[B]).</li>
+    <li>Latihan: tentukan apakah graf P_5 memiliki siklus (tidak ada sisi balik).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DFS dan deteksi siklus. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku khusus pada graf sederhana tak berarah; pada multigraf, sisi ganda langsung membentuk siklus panjang 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kembali ke simpul dikunjungi meletakkan bekal bagi seluruh rangkaian DFS dan deteksi siklus. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan DFS dan deteksi siklus dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar bagi pembedaan siklus graf berarah di Subbab 6B. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada kembali ke simpul dikunjungi, kekeliruan khas pembaca adalah tertukar antara kembali ke simpul dikunjungi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan paling fatal pada deteksi siklus graf tak berarah adalah melupakan syarat v ≠ π[u], sehingga setiap sisi tunggal langsung dituduh siklus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Perbedaan deteksi siklus pada graf berarah (status abu-abu)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian DFS dan deteksi siklus. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam DFS dan deteksi siklus.</p>
+  <p>Memahami mengapa syarat 'bukan orang tua' tidak cukup pada digraf, sehingga kita harus memeriksa status warna ABU-ABU.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam DFS dan deteksi siklus</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pada digraf, sisi ke simpul HITAM (cross/forward edge) bukan siklus.</li>
+    <li>Siklus berarah ada jika dan hanya jika ditemukan sisi ke simpul ABU-ABU (sedang ada di call stack).</li>
+    <li>Contoh diamond A → B, A → C, B → D, C → D bukan siklus meski D dikunjungi dua jalur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS dan deteksi siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Digraf G bersifat asiklik (DAG) jika dan hanya jika DFS pada G tidak menemukan satu pun sisi balik yang menunjuk ke simpul berstatus ABU-ABU (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Cek apakah tetangga v saat ini sedang berada di tumpukan rekursi aktif (color[v] = ABU-ABU).</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika v PUTIH, lanjutkan rekursi.</li>
+    <li>Jika v ABU-ABU, laporkan siklus berarah.</li>
+    <li>Jika v HITAM, abaikan (itu bukan siklus).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh diamond A → B → D dan A → C → D: saat menyelam dari C ke D, D sudah berstatus HITAM (bukan ABU-ABU), sehingga tidak ada siklus! Sebaliknya, bila ada sisi D → A, A sedang ABU-ABU → siklus A-B-D-A.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: uji apakah {A→B, B→C, A→C} memuat siklus berarah (tidak, C sudah HITAM saat diperiksa dari A).</li>
+    <li>Latihan: ubah satu arah agar muncul siklus (balik menjadi C→A).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS dan deteksi siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kembali ke simpul dikunjungi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klasifikasi penuh sisi digraf diulas mendalam pada Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kembali ke simpul dikunjungi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Melindungi pembaca dari kesalahan memakai aturan graf tak berarah pada graf berarah. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Pelacakan ulang satu siklus konkret saat sisi balik ditemukan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian DFS dan deteksi siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun daftar simpul siklus utuh dengan menelusuri rantai π dari ujung u kembali ke tujuan v.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam DFS dan deteksi siklus</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Saat sisi balik (u, v) terdeteksi, v adalah leluhur u di pohon DFS.</li>
+    <li>Telusuri mundur u → π[u] → π[π[u]] → ... → v.</li>
+    <li>Tutup lintasan dengan kembali ke u (v → ... → u → v).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada DFS dan deteksi siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Panjang siklus yang direkonstruksi dari sisi balik (u, v) sama dengan selisih kedalaman pohon (depth[u] - depth[v]) + 1 (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hentikan telusur balik π tepat ketika tiba di simpul v, lalu balik urutannya.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Mulai dari u, ikuti π hingga mencapai v.</li>
+    <li>Tambahkan sisi penutup u → v.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh dari DFS Bab 3D: saat di simpul C (π[C]=B, π[B]=A), ditemukan sisi balik (C, A). Telusur balik: C → B → A. Dibalik + penutup: A - B - C - A (panjang 3).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: temukan siklus yang ditutup oleh sisi balik (D, B) pada DFS Bab 3D (D-F-E-C-B-D, panjang 5).</li>
+    <li>Latihan: verifikasi semua sisi siklus tersebut ada di graf asal.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DFS dan deteksi siklus. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menampilkan satu siklus yang terdeteksi lebih dulu; pencacahan seluruh siklus sederhana di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Berguna dalam audit keterhubungan dan debugging graf pada Bab 12 dan Bab 14. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Bukti mengapa tidak ada siklus yang luput dari DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian DFS dan deteksi siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara ringkas mengapa pemeriksaan DFS menyeluruh (termasuk graf terputus) menjamin setiap siklus pasti terdeteksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam DFS dan deteksi siklus</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ambil simpul v pertama dari suatu siklus C yang ditemukan oleh DFS.</li>
+    <li>Seluruh simpul lain pada C pasti putih saat d[v] dan terjangkau dari v.</li>
+    <li>Menurut Teorema Jalan Putih, seluruh C berada di subpohon v sehingga sisi terakhir menuju v pasti menjadi sisi balik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DFS dan deteksi siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika suatu komponen memuat siklus C, maka penelusuran DFS wajib menemukan minimal satu sisi balik di dalam komponen tersebut (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ingat satu kunci logis: simpul siklus pertama yang berubah ABU-ABU tetap menunggu di tumpukan hingga simpul siklus terakhir menunjuk balik ke arahnya.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai simpul pertama siklus v.</li>
+    <li>Amati bahwa simpul tetangga u di siklus tidak mungkin menjadi HITAM sebelum sisi (u, v) diperiksa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada siklus 4 simpul A-B-C-D-A: simpul A pertama kali ABU-ABU; ketika DFS merambat A→B→C→D, saat berada di D simpul A masih ABU-ABU sehingga sisi balik (D, A) tidak mungkin terlewat.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: sebutkan mengapa deteksi siklus graf terputus wajib mengulang DFS dari setiap simpul yang masih putih.</li>
+    <li>Latihan: apakah dua sisi balik terpisah selalu berarti ada dua siklus berbeda? (ya).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS dan deteksi siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Disajikan dalam bentuk argumen naratif yang mudah diikuti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembahasan graf terputus pada Bab 7. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>E. Kompleksitas cek siklus dan perbedaan dengan metode Union-Find</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian DFS dan deteksi siklus. Pada akhir subbab, pembaca sanggup membedakan mencatat urutan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam DFS dan deteksi siklus.</p>
+  <p>Mengetahui biaya waktu O(|V| + |E|) dari deteksi siklus DFS dan membandingkannya singkat dengan konteks pohon rentang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam DFS dan deteksi siklus</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>DFS cukup memeriksa setiap simpul dan sisi satu kali: O(|V| + |E|).</li>
+    <li>Cek siklus berhenti lebih dini segera setelah satu sisi balik pertama ditemukan.</li>
+    <li>Pada graf berarah asiklik (DAG), DFS sekaligus menghasilkan urutan topologis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — mencatat urutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS dan deteksi siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas atas jumlah sisi pada graf sederhana tak berarah tanpa siklus adalah |V| - 1; bila |E| ≥ |V|, graf pasti memuat siklus tanpa perlu menelusuri habis (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat urutan diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan aturan cepat |E| ≥ |V| pada graf sederhana tak berarah sebelum menjalankan DFS penuh.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung |V| dan |E| terlebih dahulu.</li>
+    <li>Jika graf sederhana tak berarah dan |E| ≥ |V|, langsung simpulkan ada siklus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat urutan dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada mencatat urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: graf 5 simpul dengan 6 sisi sederhana tak berarah pasti bersiklus karena 6 ≥ 5. Pada graf 5 simpul dengan 4 sisi, cek dengan DFS (bisa berupa pohon atau gabungan siklus + simpul terisolasi).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: simpulkan cepat apakah graf sederhana tak berarah 10 simpul dan 12 sisi bersiklus (ya, 12 ≥ 10).</li>
+    <li>Latihan: sebutkan batas maksimum sisi hutan 10 simpul (9 sisi).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam DFS dan deteksi siklus. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas struktur data Disjoint-Set Union (Union-Find) secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal DFS dan deteksi siklus untuk dipakai pada bab berikutnya, "BFS pada graf terputus". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat urutan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 6 dan mempersiapkan penanganan graf terputus pada Bab 7. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: BFS pada graf terputus</h2></summary>
+<summary><h2>Bab 7: BFS pada Graf Terputus</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui mengulang dari simpul baru; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan BFS pada graf terputus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Graf nyata sering kali tidak terhubung utuh, melainkan terpecah menjadi beberapa pulau (komponen). Bab ini menjelaskan mengapa satu kali pemanggilan BFS(G, s) tidak cukup, bagaimana membungkusnya dengan perulangan luar, dan bagaimana membentuk hutan penelusuran beserta daftar komponen. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Mengulang dari simpul baru</h3></summary>
+  <summary><h3>A. Mengapa satu kali BFS(G, s) meninggalkan simpul putih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengulang dari simpul baru secara tepat dalam rangkaian BFS pada graf terputus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengulang dari simpul baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali kondisi graf terputus ketika antrean sudah kosong tetapi masih tersisa simpul yang belum berwarna hitam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengulang dari simpul baru dalam BFS pada graf terputus</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Simpul yang tetap PUTIH berada di komponen berbeda dari s.</li>
+    <li>Jarak d[u] untuk simpul tersebut tetap bernilai ∞.</li>
+    <li>Penelusuran tunggal hanya menjamin cakupan satu komponen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengulang dari simpul baru dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — mengulang dari simpul baru — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS pada graf terputus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada graf tak berarah G, himpunan simpul yang berubah HITAM setelah BFS(G, s) tepat sama dengan komponen terhubung yang memuat s (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengulang dari simpul baru bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Setelah antrean Q kosong, selalu pindai daftar seluruh simpul V untuk memastikan apakah ada simpul berstatus PUTIH tersisa.</p>
   <ul>
-    <li>Tulis ulang soal mengulang dari simpul baru dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan jumlah simpul yang dikunjungi dengan |V|.</li>
+    <li>Jika kurang dari |V|, graf dipastikan terputus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS pada graf terputus diambil kasus yang memuat mengulang dari simpul baru, lalu mengulang dari simpul baru dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: G = ({A,B,C,D,E}, {AB, BC, DE}). BFS(G, A) mengunjungi {A, B, C} lalu berhenti dengan Q kosong. Simpul D dan E tetap PUTIH (d[D]=d[E]=∞).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengulang dari simpul baru dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengulang dari simpul baru harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan jarak d[D] dari A pada contoh di atas (∞).</li>
+    <li>Latihan: berapa banyak komponen graf tersebut (2 komponen: {A,B,C} dan {D,E}).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam BFS pada graf terputus. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada deteksi keterputusan lewat BFS pada graf tak berarah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengulang dari simpul baru meletakkan bekal bagi seluruh rangkaian BFS pada graf terputus. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS pada graf terputus dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung mengarah pada solusi perulangan luar di Subbab 7B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Algoritma pembungkus perulangan luar untuk seluruh simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian BFS pada graf terputus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menambahkan loop luar 'untuk setiap u ∈ V: jika color[u] = PUTIH, jalankan BFS(G, u)' agar seluruh graf terpetakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam BFS pada graf terputus</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap pemanggilan baru BFS menandai dimulainya satu komponen baru.</li>
+    <li>Penghitung komponen c naik tepat satu kali tiap loop luar memicu BFS.</li>
+    <li>Kompleksitas total tetap O(|V| + |E|).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS pada graf terputus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Banyaknya pemanggilan BFS dari loop luar tepat sama dengan jumlah komponen terhubung dalam graf tak berarah G (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Inisialisasi seluruh simpul ke PUTIH satu kali di awal (jangan di-reset saat berpindah komponen).</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Set comp_count = 0.</li>
+    <li>Loop tiap u ∈ V sesuai urutan alfabet: bila PUTIH, naikkan comp_count dan jalankan BFS(G, u).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS pada graf terputus diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh pada G = ({A,B,C,D,E,F}, {AB, DE}): loop luar memicu BFS(A) → {A,B} (K1), lewati B, picu BFS(C) → {C} (K2), picu BFS(D) → {D,E} (K3), lewati E, picu BFS(F) → {F} (K4). Total: 4 komponen.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: hitung jumlah pemanggilan BFS jika graf berisi 5 simpul tanpa satu pun sisi (5 kali).</li>
+    <li>Latihan: jelaskan apa yang rusak bila warna seluruh simpul di-reset ke PUTIH tiap iterasi loop luar (mengulang komponen sama terus-menerus).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam BFS pada graf terputus. Ruang subbab sebelumnya ("Mengulang dari simpul baru") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya untuk graf tak berarah; komponen terhubung kuat digraf memakai Kosaraju/Tarjan (di luar buku).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengulang dari simpul baru" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS pada graf terputus dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian BFS pada graf terputus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam BFS pada graf terputus</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS pada graf terputus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini BFS pada graf terputus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pelabelan nomor komponen pada Subbab 7C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam BFS pada graf terputus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jangan lupa memeriksa simpul terisolasi (derajat 0); tiap simpul terisolasi tetap sah membentuk satu komponen beranggotakan 1 simpul.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Pelabelan nomor komponen id[v] pada setiap simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian BFS pada graf terputus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merekam nomor identitas komponen pada setiap simpul sehingga uji keterhubungan antar dua simpul menjadi O(1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam BFS pada graf terputus</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Simpan id[v] = comp_count saat v pertama kali ditemukan.</li>
+    <li>Dua simpul u dan v terhubung jika dan hanya jika id[u] == id[v].</li>
+    <li>Sangat berguna untuk kueri keterhubungan berulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada BFS pada graf terputus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setelah BFS menyeluruh selesai, fungsi id: V → {1, ..., k} mempartisi V menjadi tepat k kelas ekuivalensi keterhubungan (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat array id[v] berdampingan dengan tabel warna dan jarak.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tetapkan id[u] = comp_count saat memulai BFS baru di u.</li>
+    <li>Salin id[v] = id[u] ke setiap tetangga putih yang masuk antrean.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS pada graf terputus diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh dari Subbab 7B: id = {A:1, B:1, C:2, D:3, E:3, F:4}. Untuk menguji apakah B dan E terhubung, cukup cek id[B] (1) == id[E] (3) → salah (tidak terhubung).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: uji keterhubungan A–B dan D–E memakai array id di atas.</li>
+    <li>Latihan: sebutkan ukuran masing-masing komponen (2, 1, 2, 1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini BFS pada graf terputus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada partisi statis graf yang tidak berubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS pada graf terputus dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terhubung langsung dengan rangkuman komponen pada Bab 10. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
+  <summary><h3>D. Hutan BFS (breadth-first forest) dan hitung jumlah sisi pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian BFS pada graf terputus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menandai kunjungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggeneralisasi rumus banyak sisi pohon rentang menjadi rumus hutan penelusuran pada k komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menandai kunjungan dalam BFS pada graf terputus</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap komponen membentuk satu pohon BFS terpisah.</li>
+    <li>Jika G memiliki n simpul dan k komponen, total sisi hutan tepat n - k.</li>
+    <li>Seluruh akar hutan memiliki π[r] = NIL.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menandai kunjungan, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — latihan menandai kunjungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam BFS pada graf terputus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Banyaknya akar yang memenuhi π[r] = NIL tepat sama dengan banyaknya komponen k, sehingga |E_forest| = |V| - k (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menandai kunjungan.</p>
+  <p>Hitung berapa banyak simpul ber-nilai π = NIL lalu cocokkan dengan rumus |E_forest| = |V| - k.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menandai kunjungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jumlahkan sisi seluruh pohon komponen.</li>
+    <li>Verifikasi sama dengan |V| - k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang BFS pada graf terputus yang memuat latihan menandai kunjungan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada latihan menandai kunjungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh pada G = ({A,B,C,D,E,F}, {AB, DE}) dengan n = 6 dan k = 4: hutan memiliki 2 sisi ({AB, DE}) dan 4 akar ({A, C, D, F}). Cek: 6 - 4 = 2 (cocok!).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menandai kunjungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menandai kunjungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: graf 12 simpul terpecah atas 3 komponen; berapa total sisi hutan BFS-nya (9 sisi).</li>
+    <li>Latihan: jika hutan BFS 8 simpul memiliki 5 sisi, berapa jumlah komponennya (3 komponen).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini BFS pada graf terputus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas sifat hitung hutan pada graf tak berarah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas rumus Bab 4A ke graf tak terhubung. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>E. Contoh pelacakan lengkap graf 7 simpul tiga komponen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian BFS pada graf terputus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa antrean tumpukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyelesaikan satu kasus graf terputus 7 simpul secara lengkap dari loop luar hingga tabel id dan jarak per komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam BFS pada graf terputus</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>V = {A,B,C,D,E,F,G}, E = {AB, AC, DE, EF, DF}.</li>
+    <li>Komponen 1: {A, B, C} (pohon); Komponen 2: {D, E, F} (segitiga); Komponen 3: {G} (terisolasi).</li>
+    <li>Jarak d dihitung relatif terhadap akar masing-masing komponen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa antrean tumpukan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di BFS pada graf terputus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap komponen memperoleh satu nilai akar sendiri dengan d[akar] = 0 dan jarak terpendek lokal di dalam pulau tersebut (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa antrean tumpukan bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pisahkan hasil penelusuran dalam blok tabel K1, K2, dan K3 agar keterbacaannya jelas.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa antrean tumpukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>K1 (akar A): d = {A:0, B:1, C:1}.</li>
+    <li>K2 (akar D): d = {D:0, E:1, F:1}.</li>
+    <li>K3 (akar G): d = {G:0}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi BFS pada graf terputus diambil kasus yang memuat memeriksa antrean tumpukan, lalu memeriksa antrean tumpukan dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ringkasan akhir: jumlah komponen k = 3, jumlah sisi hutan = 7 - 3 = 4 ({AB, AC, DE, DF}), dan sisi bukan pohon = {EF}.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa antrean tumpukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa antrean tumpukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: periksa apakah ada sisi antara {A,B,C} dan {D,E,F} (tidak ada).</li>
+    <li>Latihan: sebutkan jarak dari A ke E (∞) dan dari D ke F (1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini BFS pada graf terputus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup kajian BFS graf terputus dalam satu contoh terpadu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal BFS pada graf terputus untuk dipakai pada bab berikutnya, "DFS pada graf berarah". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan BFS pada graf terputus dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pijakan perbandingan sebelum beralih ke DFS graf berarah di Bab 8. Sumber: Rosen (2019).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: DFS pada graf berarah</h2></summary>
+<summary><h2>Bab 8: DFS pada Graf Berarah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui arah penelusuran menentukan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan DFS pada graf berarah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pada graf berarah (digraf), sisi hanya boleh dilalui mengikuti arah panah. Bab ini memperkenalkan klasifikasi empat jenis sisi DFS (tree, back, forward, cross), kriteria DAG, serta pengantar pengurutan topologis berbasis waktu selesai f[u]. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Arah penelusuran menentukan</h3></summary>
+  <summary><h3>A. Aturan mengikuti arah panah dan simpul sumber/tenggelam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arah penelusuran menentukan secara tepat dalam rangkaian DFS pada graf berarah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arah penelusuran menentukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyesuaikan pemindaian tetangga DFS agar hanya menempuh sisi keluar (out-edge) u → v.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arah penelusuran menentukan dalam DFS pada graf berarah</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sisi masuk v → u tidak boleh dilalui mundur dari u.</li>
+    <li>Simpul tanpa sisi keluar (sink) langsung berubah HITAM.</li>
+    <li>Loop luar tetap wajib karena tidak semua simpul dapat dijangkau dari satu titik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arah penelusuran menentukan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — arah penelusuran menentukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada digraf G = (V, E), daftar ketetanggaan Adj[u] hanya berisi simpul v sedemikian rupa sehingga pasangan terurut (u, v) ∈ E (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arah penelusuran menentukan bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan arah panah diperiksa sebelum memasukkan tetangga v ke pemanggilan rekursif DFS-VISIT.</p>
   <ul>
-    <li>Tulis ulang soal arah penelusuran menentukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tulis daftar out-neighbors untuk tiap simpul.</li>
+    <li>Jalankan loop luar DFS bila masih ada simpul PUTIH.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFS pada graf berarah diambil kasus yang memuat arah penelusuran menentukan, lalu arah penelusuran menentukan dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: digraf {A→B, C→B, B→D}. Mulai dari A: A(1) → B(2) → D(3), tutup D(4), B(5), A(6). Simpul C tetap PUTIH sehingga loop luar memulai DFS(C): C(7) → (B sudah hitam), tutup C(8).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arah penelusuran menentukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arah penelusuran menentukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan mengapa C tidak terjangkau dari A (panah C→B mengarah masuk ke B).</li>
+    <li>Latihan: sebutkan simpul sink pada contoh (D).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS pada graf berarah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penelusuran dasar digraf.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arah penelusuran menentukan meletakkan bekal bagi seluruh rangkaian DFS pada graf berarah. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan DFS pada graf berarah dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar bagi klasifikasi 4 jenis sisi pada Subbab 8B. Sumber: Cormen dkk. (2001).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Klasifikasi empat jenis sisi: tree, back, forward, dan cross</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan setiap sisi berarah (u, v) saat pertama kali dipindai berdasarkan warna v dan hubungan interval [d, f].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tree edge: v berstatus PUTIH saat ditemukan.</li>
+    <li>Back edge: v berstatus ABU-ABU (v leluhur u, termasuk self-loop u → u).</li>
+    <li>Forward edge: v berstatus HITAM dan d[u] &lt; d[v].</li>
+    <li>Cross edge: v berstatus HITAM dan d[v] &lt; d[u].</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam setiap penelusuran DFS pada digraf, seluruh sisi (u, v) ∈ E terpartisi tepat ke salah satu dari empat kelas: tree, back, forward, atau cross (Cormen dkk., 2001).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat status warna simpul tujuan v tepat sebelum memproses sisi (u, v).</p>
+  <ul>
+    <li>PUTIH → tree edge.</li>
+    <li>ABU-ABU → back edge.</li>
+    <li>HITAM → bandingkan d[u] dan d[v] untuk memisahkan forward dan cross.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pada Bab 8A: sisi A→B dan B→D adalah tree edge; sisi C→B saat dipindai di t=7 melihat B HITAM dengan d[B]=2 &lt; d[C]=7, sehingga C→B adalah cross edge!</p>
+  <ul>
+    <li>Latihan: klasifikasikan sisi A→D pada digraf {A→B, B→D, A→D} bila A→B dieksplorasi dulu (A→D melihat D HITAM dengan d[A]=1 &lt; d[D]=3 → forward edge).</li>
+    <li>Latihan: klasifikasikan self-loop u→u (back edge).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi hanya berlaku tepat untuk urutan DFS yang sedang dijalankan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sangat penting bagi pembuktian DAG dan urutan topologis di Subbab 8C–D. Sumber: Cormen dkk. (2001).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada arah penelusuran menentukan, kekeliruan khas pembaca adalah tertukar antara arah penelusuran menentukan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Perhatikan bahwa sisi forward maupun cross sama-sama melihat simpul tujuan berwarna HITAM; jangan menganggap keduanya sebagai siklus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>C. Graf berarah asiklik (DAG) dan ketiadaan back edge</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian DFS pada graf berarah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan hasil klasifikasi sisi Subbab 8B untuk mengenali DAG secara pasti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam DFS pada graf berarah</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>DAG (Directed Acyclic Graph): digraf tanpa siklus berarah.</li>
+    <li>Model alami bagi prasyarat mata kuliah dan jadwal ketergantungan tugas.</li>
+    <li>Uji pasti: jalankan DFS menyeluruh; DAG ⇔ 0 back edge.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sebuah digraf G bersifat asiklik (DAG) jika dan hanya jika DFS pada G tidak menghasilkan satu pun back edge (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selama menelusuri digraf, langsung beri tanda 'ADA SIKLUS' jika melihat sisi menuju simpul ABU-ABU.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Abaikan forward dan cross edge dalam keputusan asiklik.</li>
+    <li>Hanya back edge (termasuk u → u) yang membatalkan status DAG.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh prasyarat kuliah: Kalkulus1 → Kalkulus2 → PersDiff dan Kalkulus1 → Fisika1. Seluruh sisi membentuk tree/forward/cross tanpa back edge → DAG valid.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: apa artinya bila ada back edge dalam daftar prasyarat kuliah? (kebuntuan melingkar/circular dependency).</li>
+    <li>Latihan: uji apakah {A→B, B→C, C→A} DAG (bukan, C→A back edge).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DFS pada graf berarah. Ruang subbab sebelumnya ("Arah penelusuran menentukan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pencarian himpunan umpan balik minimum (feedback arc set).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arah penelusuran menentukan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Prasyarat langsung bagi pengurutan topologis pada Subbab 8D. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Pengantar pengurutan topologis lewat urutan f[u] menurun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian DFS pada graf berarah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun urutan linear simpul-simpul DAG sehingga setiap sisi (u, v) selalu bergerak dari kiri ke kanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam DFS pada graf berarah</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Aturan emas: jika ada sisi u → v, maka u muncul sebelum v.</li>
+    <li>Cara DFS: urutkan semua simpul berdasarkan waktu selesai f[u] dari terbesar ke terkecil.</li>
+    <li>Urutan topologis tidak selalu tunggal pada satu DAG.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada DFS pada graf berarah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada DAG, setiap sisi (u, v) memenuhi f[u] &gt; f[v], sehingga daftar simpul berurut f[u] menurun selalu merupakan urutan topologis yang sah (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Setelah DFS selesai penuh, baca kembali simpul dari f terbesar hingga f terkecil.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Verifikasi tidak ada back edge (pastikan DAG).</li>
+    <li>Urutkan simpul berdasarkan kolom f[u] secara menurun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFS pada graf berarah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh dari Bab 8A: f[C]=8, f[A]=6, f[B]=5, f[D]=4. Urutan topologis: C, A, B, D. Cek semua panah: C→B (C kiri B), A→B (A kiri B), B→D (B kiri D). Semua sah!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan urutan topologis lain yang sah untuk contoh di atas (A, C, B, D).</li>
+    <li>Latihan: mengapa urutan topologis mustahil dibuat bila ada siklus (tidak ada simpul yang bisa diletakkan paling kiri).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DFS pada graf berarah. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengurutan topologis versi algoritma Kahn (indegree/antrean) cukup disebut sebagai catatan tanpa menggantikan DFS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan DFS pada graf berarah dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kegunaan praktis terpenting dari cap waktu f[u] DFS Bab 3C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>E. Ringkasan perbandingan DFS graf tak berarah vs berarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian DFS pada graf berarah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum perbedaan utama sifat sisi dan interpretasi hasil DFS pada kedua jenis graf.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam DFS pada graf berarah</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Graf tak berarah hanya punya tree &amp; back edge; digraf punya 4 kelas sisi.</li>
+    <li>Uji siklus tak berarah: v non-putih &amp; v ≠ π[u]; digraf: v ABU-ABU.</li>
+    <li>Digraf membuka konsep DAG dan urutan topologis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada DFS pada graf berarah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Perbedaan arah sisi mengubah simetri keterjangkauan sehingga pemeriksaan warna ABU-ABU mutlak diperlukan pada digraf (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selalu tentukan jenis graf (tak berarah vs berarah) di baris pertama lembar kerja sebelum memulai DFS.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cek panah pada diagram.</li>
+    <li>Pilih aturan deteksi siklus yang sesuai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh kontras: segitiga A-B-C tak berarah selalu bersiklus, sedangkan digraf A→B, B→C, A→C adalah DAG bebas siklus.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: sebutkan satu jenis sisi yang ada di digraf tapi tidak ada di DFS tak berarah (cross edge / forward edge).</li>
+    <li>Latihan: tuliskan aturan cek siklus singkat untuk masing-masing jenis graf.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFS pada graf berarah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup kajian digraf dasar sebelum masuk format tabel langkah Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menjadi rujukan cepat ketika beralih antara latihan graf tak berarah dan berarah. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>F. Contoh utuh klasifikasi dan pengurutan topologis digraf 5 simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian DFS pada graf berarah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa antrean tumpukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjalankan satu latihan mini lengkap pada digraf 5 simpul mulai dari DFS, klasifikasi sisi, uji DAG, hingga urutan topologis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam DFS pada graf berarah</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>V = {P, Q, R, S, T}, E = {P→Q, P→R, Q→S, R→S, R→T, S→T}.</li>
+    <li>Seluruh sisi mengarah maju sehingga merupakan DAG.</li>
+    <li>Hitung nilai d/f, klasifikasikan ke-6 sisi, lalu tulis urutan topologis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa antrean tumpukan sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFS pada graf berarah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada DAG berurut indeks topologis, jumlah back edge selalu nol dan setiap sisi memenuhi f[u] &gt; f[v] (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa antrean tumpukan diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jalankan DFS alfabetis dari P, klasifikasikan sisi sisa, lalu urutkan simpul berdasarkan f menurun.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa antrean tumpukan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>P(1)→Q(2)→S(3)→T(4), tutup T(5), S(6), Q(7).</li>
+    <li>Dari P ke R(8): R→S (hitam, d[R]=8 &gt; d[S]=3 → cross), R→T (hitam, d[R]=8 &gt; d[T]=4 → cross), tutup R(9), P(10).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa antrean tumpukan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memeriksa antrean tumpukan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kunci: nilai f = P(10), R(9), Q(7), S(6), T(5) → urutan topologis P, R, Q, S, T. Ke-6 sisi: 4 tree (PQ, QS, ST, PR) + 2 cross (RS, RT), 0 back edge (sah DAG!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa antrean tumpukan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa antrean tumpukan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: periksa apakah P, Q, R, S, T juga merupakan urutan topologis yang sah (ya).</li>
+    <li>Latihan: tambahkan sisi T→P dan jelaskan jenis sisi barunya (back edge → merusak DAG).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam DFS pada graf berarah. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh terpadu berorde kecil untuk menutup Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal DFS pada graf berarah untuk dipakai pada bab berikutnya, "Tabel langkah penelusuran". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa antrean tumpukan sebagai bahan mentahnya.</p>
+  <p>Langsung memperkuat kemampuan mengerjakan Bab 14C–D. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Tabel langkah penelusuran</h2></summary>
+<summary><h2>Bab 9: Tabel Langkah Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui kolom langkah; Kolom isi antrean atau tumpukan; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel langkah penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengerjaan manual BFS dan DFS sangat rentan galat jika dicatat acak di pinggir kertas. Bab ini menetapkan format tabel baku yang mudah diaudit ulang—baik untuk antrean BFS, tumpukan/rekursi DFS, maupun tabel akhir status simpul. Rujukan utama bab: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom langkah</h3></summary>
+  <summary><h3>A. Template kolom baku tabel pelacakan BFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom langkah secara tepat dalam rangkaian tabel langkah penelusuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan lima kolom standar untuk merekam setiap iterasi dequeue BFS tanpa kehilangan informasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom langkah dalam tabel langkah penelusuran</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kolom: Langkah | Simpul u (Dequeue) | Tetangga Baru Enqueue | Isi Antrean Q | Urutan Kunjungan.</li>
+    <li>Setiap baris mewakili tepat satu operasi dequeue.</li>
+    <li>Baris 0 digunakan khusus untuk kondisi awal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom langkah, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — kolom langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel langkah penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tabel iterasi berbaris tunggal per operasi dequeue menjaga konsistensi antara isi Q dan array jarak d[v] (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom langkah.</p>
+  <p>Siapkan header lima kolom sebelum memindai tetangga pertama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Isi Baris 0 dengan u = '-', Enqueue = s, Q = [s].</li>
+    <li>Berhenti saat kolom Isi Antrean Q bertuliskan kosong [].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel langkah penelusuran yang memuat kolom langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada kolom langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh Baris 0–2 pada graf P_3 (A-B-C): (0 | - | A | [A] | A), (1 | A | B | [B] | A,B), (2 | B | C | [C] | A,B,C), (3 | C | - | [] | A,B,C).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: tambahkan Baris 1–3 untuk graf Bintang pusat A dengan daun {B, C, D}.</li>
+    <li>Latihan: cek bahwa jumlah baris iterasi (tanpa Baris 0) selalu sama dengan jumlah simpul terjangkau.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel langkah penelusuran. Ruang subbab berikutnya ("Kolom isi antrean atau tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format tabel kerja manual untuk graf kecil hingga ~10 simpul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom langkah meletakkan bekal bagi seluruh rangkaian tabel langkah penelusuran. Ke depan, hasilnya diteruskan ke "Kolom isi antrean atau tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (permutasi siklis (n-1)! dan unsur sama terbagi faktorial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dipakai seragam di seluruh paket latihan BFS pada Bab 13. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom isi antrean atau tumpukan</h3></summary>
+  <summary><h3>B. Template kolom baku tabel pelacakan DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom isi antrean atau tumpukan secara tepat dalam rangkaian tabel langkah penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom isi antrean atau tumpukan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan format tabel pelacakan DFS yang mencatat waktu masuk/keluar serta isi call stack.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom isi antrean atau tumpukan dalam tabel langkah penelusuran</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kolom: Waktu (t) | Aksi (Masuk/Tutup) | Simpul u | Stack Aktif | Keterangan Sisi.</li>
+    <li>Setiap simpul menghasilkan tepat dua baris (satu Masuk, satu Tutup).</li>
+    <li>Nilai akhir t tepat sama dengan 2|V|.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom isi antrean atau tumpukan sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — kolom isi antrean atau tumpukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel langkah penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format baris ganda per simpul mencegah lupa menaikkan penghitung waktu saat proses backtrack berlangsung (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom isi antrean atau tumpukan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Isi satu aksi per kenaikan nilai t; catat sisi balik segera di kolom Keterangan Sisi.</p>
   <ul>
-    <li>Berangkat dari definisi kolom isi antrean atau tumpukan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Mulai dari t = 1 saat masuk ke simpul asal.</li>
+    <li>Akhiri dengan stack kosong dan t = 2×(jumlah simpul).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom isi antrean atau tumpukan dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada kolom isi antrean atau tumpukan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada lintasan A-B: (1 | Masuk | A | [A] | akar), (2 | Masuk | B | [A,B] | tree AB), (3 | Tutup | B | [A] | selesai), (4 | Tutup | A | [] | selesai).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom isi antrean atau tumpukan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom isi antrean atau tumpukan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: perluas tabel menjadi 6 baris untuk lintasan A-B-C.</li>
+    <li>Latihan: cek posisi baris Tutup C (harus di t = 4).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel langkah penelusuran. Ruang subbab sebelumnya ("Kolom langkah") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pencatatan manual rekursif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom langkah" sebagai bekal masuk; tanpa bekal itu, kolom isi antrean atau tumpukan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom isi antrean atau tumpukan sebagai bahan mentahnya.</p>
+  <p>Dipakai seragam pada paket latihan DFS Bab 14. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Tabel ringkasan akhir: warna, d, f, π, dan komponen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel langkah penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum hasil akhir penelusuran menjadi satu tabel profil per simpul yang siap diaudit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel langkah penelusuran</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Untuk BFS: Simpul | Warna | d[v] | π[v] | id.</li>
+    <li>Untuk DFS: Simpul | Warna | d[v] | f[v] | π[v].</li>
+    <li>Memudahkan verifikasi silang antar kolom dalam hitungan detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel langkah penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menyajikan tabel profil akhir terpisah dari tabel langkah mencegah kekeliruan membaca nilai sementara sebagai hasil akhir (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Susun baris simpul secara alfabetis agar pembaca langsung menemukan simpul mana pun.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Salin nilai d, f, π terakhir dari tabel langkah.</li>
+    <li>Pastikan seluruh simpul terjangkau berstatus HITAM.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel langkah penelusuran diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh ringkasan BFS Bab 2D: A(H, 0, NIL, 1), B(H, 1, A, 1), C(H, 1, A, 1), D(H, 2, B, 1), E(H, 2, C, 1), F(H, 3, D, 1).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: buat tabel ringkasan DFS untuk Bab 3D (6 simpul).</li>
+    <li>Latihan: verifikasi tidak ada satu pun sel kosong pada kolom d dan f.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel langkah penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom isi antrean atau tumpukan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format tabel ringkas siap pakai untuk laporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom isi antrean atau tumpukan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel langkah penelusuran dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi alat verifikasi utama sebelum menjawab pertanyaan jalur atau komponen. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Mencatat langkah penolakan tetangga yang sudah dikunjungi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel langkah penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membiasakan pencatatan eksplisit saat tetangga dilewati karena sudah ABU-ABU atau HITAM.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel langkah penelusuran</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tulis catatan singkat seperti 'B (sudah ABU-ABU, lewati)'.</li>
+    <li>Mencegah keraguan saat mengaudit ulang apakah tetangga itu terlupa atau sengaja dilewati.</li>
+    <li>Pada DFS, kolom ini langsung menangkap sisi balik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel langkah penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dokumentasi eksplisit alasan penolakan sisi membuat jejak audit penelusuran dapat direproduksi oleh pembaca lain tanpa tebak-tebakan (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tambahkan tanda kurung ringkas di kolom Tetangga/Keterangan setiap kali melihat simpul non-putih.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tulis status warnanya.</li>
+    <li>Tulis apakah sisi tersebut pohon, silang, atau balik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada Bab 2D baris Dequeue B: Adj[B] = [A, C, D] → 'A (HITAM), C (ABU-ABU, cross), D (PUTIH → enqueue)'.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: tuliskan catatan pemindaian Adj[F] = [D, E] pada baris terakhir BFS Bab 2D.</li>
+    <li>Latihan: sebutkan manfaat catatan ini untuk pemeriksaan ujian.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel langkah penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konvensi pencatatan praktis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel langkah penelusuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membantu mempercepat diagnosis kesalahan umum pada Bab 12. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>E. Daftar periksa audit tabel sebelum menyimpulkan jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian tabel langkah penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melakukan pemeriksaan 4 butir akhir pada tabel langkah dan tabel ringkasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam tabel langkah penelusuran</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cek 1: semua simpul V muncul tepat satu kali di urutan kunjungan.</li>
+    <li>Cek 2: jumlah sisi pohon = |V| - k.</li>
+    <li>Cek 3: pada BFS, jarak tidak pernah melompat lebih dari +1.</li>
+    <li>Cek 4: pada DFS, nilai max f[u] = 2|V|.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat urutan dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (mencatat urutan) diurai lebih dulu, sebab kekeliruan pada tabel langkah penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keempat aturan kekekalan ini hampir selalu langsung menangkap kesalahan ketik atau simpul yang terlewat (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat urutan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Centang keempat aturan di tepi tabel sebelum menulis kesimpulan naratif.</p>
   <ul>
-    <li>Tulis ulang soal mencatat urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung total simpul yang keluar dari Q/stack.</li>
+    <li>Bandingkan max f[u] terhadap 2|V|.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel langkah penelusuran diambil kasus yang memuat mencatat urutan, lalu mencatat urutan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh audit DFS 6 simpul: 6 simpul masuk &amp; 6 tutup, max f = 12 = 2×6, 5 sisi pohon = 6 - 1. Lolos seluruh uji.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: temukan pelanggaran jika tabel DFS 5 simpul berhenti di t = 9 (ada 1 simpul belum ditutup).</li>
+    <li>Latihan: cek pelanggaran bila BFS memiliki A→B(1)→D(3) (jarak melompat +2, salah!).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel langkah penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 9 sebagai standar kendali mutu pencatatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel langkah penelusuran untuk dipakai pada bab berikutnya, "Penelusuran dan komponen". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan tabel langkah penelusuran dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan pencatatan tabel ke analisis komponen Bab 10. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Penelusuran dan komponen</h2></summary>
+<summary><h2>Bab 10: Penelusuran dan Komponen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui menghitung komponen terhubung; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penelusuran dan komponen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan BFS maupun DFS untuk membedah struktur keterhubungan graf secara praktis: menghitung jumlah komponen, menentukan ukuran komponen terbesar, menguji apakah dua simpul saling terhubung, hingga mengecek graf bipartit melalui pewarnaan dua warna. Rujukan utama bab: <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>; <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Menghitung komponen terhubung</h3></summary>
+  <summary><h3>A. Menghitung jumlah komponen terhubung pada graf tak berarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung komponen terhubung secara tepat dalam rangkaian penelusuran dan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung komponen terhubung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memakai loop luar BFS/DFS untuk memperoleh bilangan komponen k secara eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung komponen terhubung dalam penelusuran dan komponen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>k = 1 berarti graf terhubung utuh.</li>
+    <li>k &gt; 1 berarti graf terputus atas k pulau terpisah.</li>
+    <li>Hasil k sama persis baik memakai BFS maupun DFS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung komponen terhubung sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — menghitung komponen terhubung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran dan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jumlah komponen terhubung adalah invarian graf yang sama sekali tidak bergantung pada pilihan algoritma (BFS/DFS) maupun simpul awal (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung komponen terhubung diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jalankan loop luar dan naikkan penghitung komponen tiap kali menemukan simpul berstatus PUTIH.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung komponen terhubung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Verifikasi bahwa semua simpul masuk tepat ke satu komponen.</li>
+    <li>Cek rumus |E_forest| = |V| - k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung komponen terhubung dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menghitung komponen terhubung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: graf 8 simpul dengan sisi {1-2, 2-3, 4-5, 6-7, 7-8, 6-8} menghasilkan 3 komponen: {1,2,3}, {4,5}, dan {6,7,8}.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung komponen terhubung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung komponen terhubung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung jumlah komponen bila sisi {3-4} ditambahkan (turun menjadi 2).</li>
+    <li>Latihan: berapa banyak sisi minimum untuk menghubungkan k komponen menjadi 1 (k - 1 sisi).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran dan komponen. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada komponen terhubung graf tak berarah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung komponen terhubung meletakkan bekal bagi seluruh rangkaian penelusuran dan komponen. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung komponen terhubung sebagai bahan mentahnya.</p>
+  <p>Melanjutkan ke perhitungan ukuran komponen pada Subbab 10B. Sumber: Sedgewick &amp; Wayne (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menentukan ukuran tiap komponen dan komponen terbesar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung |K_i| selama penelusuran dan memilih komponen raksasa (terbesar) untuk analisis jaringan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Siapkan penghitung lokal size = 0 di tiap awal BFS/DFS komponen baru.</li>
+    <li>Naikkan size += 1 setiap kali simpul baru ditandai.</li>
+    <li>Jumlah seluruh ukuran wajib sama dengan |V|: Σ |K_i| = |V|.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Partisi komponen terhubung menjaga identitas jumlah Σ_{i=1}^k |K_i| = |V| sebagai audit kelengkapan (Rosen, 2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat pasangan (id, anggota, ukuran) dalam daftar ringkas setelah loop luar selesai.</p>
+  <ul>
+    <li>Bandingkan nilai |K_i| untuk menemukan maksimum.</li>
+    <li>Laporkan daftar anggota komponen terbesar.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh dari Subbab 10A: K1 = {1,2,3} (ukuran 3), K2 = {4,5} (ukuran 2), K3 = {6,7,8} (ukuran 3). Jumlah: 3+2+3 = 8 = |V|. Ukuran terbesar: 3 (seri antara K1 dan K3).</p>
+  <ul>
+    <li>Latihan: jika 10 simpul terbagi menjadi 3 komponen berukuran 4, 5, ?, tentukan ukuran komponen ketiga (1).</li>
+    <li>Latihan: sebutkan dampak penghapusan sisi jembatan terhadap ukuran komponen (terbelah dua).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis ukuran sederhana untuk graf statis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Relevan untuk kajian penyebaran informasi Bab 18. Sumber: Rosen (2019).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji keterhubungan sepasang simpul (s–t connectivity)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjawab pertanyaan cepat apakah terdapat lintasan dari s ke t memakai BFS/DFS tunggal atau tabel id.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk 1 kueri: jalankan BFS/DFS dari s dan berhenti segera saat t ditemukan (early exit).</li>
+    <li>Untuk banyak kueri: bangun array id sekali (O(|V|+|E|)), lalu jawab tiap kueri dalam O(1).</li>
+    <li>Dua simpul beda komponen tidak mungkin memiliki lintasan penghubung.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencarian keterhubungan s–t adalah bentuk keputusan paling dasar dari penelusuran graf (Sedgewick &amp; Wayne, 2011).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih early exit jika hanya bertanya satu pasang; pilih pra-hitung id jika terdapat puluhan kueri.</p>
+  <ul>
+    <li>Cek id[s] == id[t] bila tabel id tersedia.</li>
+    <li>Jika tidak, jalankan penelusuran dari s hingga t muncul atau wadah kosong.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pada Subbab 10A: kueri (1, 3) → terhubung (id sama = 1); kueri (1, 5) → tidak terhubung (id 1 ≠ 2).</p>
+  <ul>
+    <li>Latihan: pada graf 100 simpul dengan 50 kueri keterhubungan, strategi mana lebih hemat? (pra-hitung tabel id sekali).</li>
+    <li>Latihan: sebutkan batas atas kueri bila kita memakai early exit BFS (bisa berhenti di langkah pertama jika s-t bertetangga).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kueri dinamis dengan penyisipan/penghapusan sisi online.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan ke uji keterhubungan dua sisi / bipartit pada Subbab 10D. Sumber: Sedgewick &amp; Wayne (2011).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Uji graf bipartit dengan pewarnaan dua warna BFS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memodifikasi BFS agar menugaskan dua warna bergantian (merah/biru) pada tiap lapisan jarak untuk menguji apakah graf bipartit.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Graf bipartit ⇔ dapat diwarnai 2 warna tanpa dua simpul bertetangga berwarna sama.</li>
+    <li>BFS memberi warna 0 pada L_genap dan warna 1 pada L_ganjil.</li>
+    <li>Konflik warna (dua tetangga berwarna sama) membuktikan adanya siklus ganjil.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema klasik menyatakan graf tak berarah bersifat bipartit jika dan hanya jika tidak memuat siklus berpanjang ganjil, yang terdeteksi langsung saat BFS menemukan sisi di lapisan yang sama (Rosen, 2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ulangi pewarnaan BFS pada setiap komponen bila graf terputus.</p>
+  <ul>
+    <li>Warnai akar s dengan warna 0.</li>
+    <li>Tiap tetangga putih v diberi warna (1 - warna[u]).</li>
+    <li>Jika v sudah berwarna sama dengan warna[u], simpulkan BUKAN bipartit.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: siklus C_4 (A-B-C-D-A): A(0) → B(1), D(1) → C(0). Semua sisi menghubungkan warna berbeda → BIPARTIT! Pada segitiga C_3: A(0) → B(1), C(1); sisi BC menghubungkan 1–1 → BUKAN bipartit.</p>
+  <ul>
+    <li>Latihan: uji apakah siklus C_6 bipartit (ya, panjang genap).</li>
+    <li>Latihan: uji apakah graf lengkap K_4 bipartit (tidak, memuat segitiga).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan BFS untuk uji 2-pewarnaan saja; pewarnaan umum k-warna milik Buku 21.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan fleksibilitas BFS di luar masalah jarak. Sumber: Rosen (2019).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung komponen terhubung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penelusuran dan komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pada graf terputus, satu komponen bisa bipartit sementara komponen lain memuat segitiga; pastikan loop luar memeriksa seluruh komponen.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>E. Menentukan jembatan konseptual dari komponen ke konektivitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penelusuran dan komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenal singkat peran penghapusan satu simpul atau sisi terhadap bertambahnya jumlah komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam penelusuran dan komponen</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sisi jembatan (bridge): jika dihapus, jumlah komponen k naik 1.</li>
+    <li>Simpul potong (cut vertex): jika dihapus, komponen terbelah.</li>
+    <li>Penjelasan intuitif sebagai pengantar teori konektivitas lanjut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada penelusuran dan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada graf pohon, seluruh n - 1 sisinya merupakan jembatan karena penghapusan satu sisi mana pun menaikkan jumlah komponen dari 1 menjadi 2 (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji satu sisi kandidat dengan memeriksa apakah masih ada jalur alternatif (siklus) yang menghubungkan kedua ujungnya.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika sisi berada pada suatu siklus, ia BUKAN jembatan.</li>
+    <li>Jika tidak berada pada siklus mana pun, ia adalah jembatan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada graf 6 simpul {A,B,C,D,E,F} dengan sisi {AB, BC, CA, CD, DE, EF, FD}: sisi CD adalah satu-satunya jembatan. Menghapus CD memecah graf menjadi 2 komponen: {A,B,C} dan {D,E,F}.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: sebutkan semua jembatan pada graf lintasan P_4 (ketiga sisinya: AB, BC, CD).</li>
+    <li>Latihan: berapa banyak jembatan pada siklus C_5 (0 jembatan).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran dan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung komponen terhubung") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma Tarjan low-link secara teknis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung komponen terhubung" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penelusuran dan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penelusuran dan komponen</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada penelusuran dan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran dan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penelusuran dan komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penelusuran dan komponen</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran dan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran dan komponen yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran dan komponen. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian penelusuran dan komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menandai kunjungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menandai kunjungan dalam penelusuran dan komponen</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menandai kunjungan sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — latihan menandai kunjungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran dan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menandai kunjungan diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menandai kunjungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menandai kunjungan dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada latihan menandai kunjungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menandai kunjungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menandai kunjungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran dan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menandai kunjungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menandai kunjungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penelusuran dan komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian penelusuran dan komponen. Pada akhir subbab, pembaca sanggup membedakan memeriksa antrean tumpukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran dan komponen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam penelusuran dan komponen</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa antrean tumpukan dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — memeriksa antrean tumpukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran dan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa antrean tumpukan bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa antrean tumpukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran dan komponen diambil kasus yang memuat memeriksa antrean tumpukan, lalu memeriksa antrean tumpukan dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa antrean tumpukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa antrean tumpukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran dan komponen. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penelusuran dan komponen untuk dipakai pada bab berikutnya, "Membandingkan BFS dan DFS". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran dan komponen dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 10 dan menuju perbandingan menyeluruh BFS vs DFS pada Bab 11. Sumber: Rosen (2019).</p>
 
   </details>
 
@@ -2432,448 +2291,420 @@
 <details>
 <summary><h2>Bab 11: Membandingkan BFS dan DFS</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui urutan kunjungan berbeda; Contoh pembanding; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan BFS dan DFS sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memilih antara BFS dan DFS bergantung pada tujuan masalah, bentuk graf, dan batasan memori. Bab ini menyusun perbandingan terstruktur di lima dimensi utama beserta panduan keputusan cepat. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Urutan kunjungan berbeda</h3></summary>
+  <summary><h3>A. Tabel perbandingan struktur data, waktu, memori, dan jalur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan kunjungan berbeda secara tepat dalam rangkaian membandingkan BFS dan DFS. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan kunjungan berbeda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan spesifikasi inti BFS dan DFS secara berdampingan dalam satu ringkasan padat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan kunjungan berbeda dalam membandingkan BFS dan DFS</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Struktur data: antrean FIFO (BFS) vs tumpukan/rekursi LIFO (DFS).</li>
+    <li>Waktu (adjacency list): sama-sama O(|V| + |E|).</li>
+    <li>Memori puncak: lebar maksimum graf (BFS) vs kedalaman maksimum graf (DFS).</li>
+    <li>Jalur terpendek tak berbobot: dijamin (BFS) vs tidak dijamin (DFS).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti urutan kunjungan berbeda sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — urutan kunjungan berbeda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Walau memiliki kompleksitas waktu asimtotik identik O(|V| + |E|), BFS dan DFS sangat berbeda dalam penggunaan memori serta sifat jalur yang dihasilkan (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur urutan kunjungan berbeda diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan tabel pembanding empat dimensi sebelum memilih algoritma pada soal aplikasi.</p>
   <ul>
-    <li>Berangkat dari definisi urutan kunjungan berbeda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cocokkan kebutuhan jalur terpendek.</li>
+    <li>Pertimbangkan lebar vs kedalaman graf.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan kunjungan berbeda dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada urutan kunjungan berbeda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: pada pohon biner sempurna setinggi h = 10 (2.047 simpul), lapisan terbawah BFS menampung 1.024 simpul sekaligus, sedangkan stack DFS hanya menampung paling banyak 11 simpul!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data urutan kunjungan berbeda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang urutan kunjungan berbeda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: kebalikannya, pada graf lintasan panjang 1.000 simpul, berapa isi maksimum antrean BFS (1 simpul) vs stack DFS (1.000 simpul).</li>
+    <li>Latihan: sebutkan kesamaan waktu tempuh keduanya pada adjacency list.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan BFS dan DFS. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada perbandingan konseptual dan skala teoretis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan kunjungan berbeda meletakkan bekal bagi seluruh rangkaian membandingkan BFS dan DFS. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan kunjungan berbeda sebagai bahan mentahnya.</p>
+  <p>Menyiapkan analisis memori lebih rinci di Subbab 11B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
+  <summary><h3>B. Perbandingan pemakaian memori pada graf lebar vs graf dalam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian membandingkan BFS dan DFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis kapan memori menjadi penentu utama antara memilih antrean BFS atau tumpukan DFS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam membandingkan BFS dan DFS</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Graf bercabang lebar (breadth-heavy): BFS memakan memori jauh lebih besar.</li>
+    <li>Graf rantai panjang (depth-heavy): DFS memakan memori jauh lebih besar.</li>
+    <li>Batas atas terburuk keduanya tetap O(|V|).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada graf berfaktor cabang b dan kedalaman d, memori BFS berskala O(b^d) sedangkan memori DFS berskala O(b·d) atau O(d) untuk rekursi murni (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Perkirakan rasio lebar terhadap tinggi graf sebelum memilih struktur kerja.</p>
   <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jika jumlah tetangga tiap simpul besar &amp; dangkal → DFS lebih hemat RAM.</li>
+    <li>Jika graf panjang seperti koridor tunggal → BFS lebih hemat RAM.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan BFS dan DFS diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: pada pohon dengan faktor cabang b = 4 dan kedalaman d = 5, lapisan terakhir memuat 4^5 = 1.024 simpul (antrean BFS besar), sedangkan rekursi DFS hanya menahan 6 bingkai tumpukan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: hitung ukuran lapisan terakhir pohon biner (b = 2) pada kedalaman d = 8 (256 simpul).</li>
+    <li>Latihan: jelaskan mengapa dalam graf kisi m×n BFS menyimpan sekitar min(m, n) hingga m+n simpul di garis depan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan BFS dan DFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Urutan kunjungan berbeda") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa pembahasan teknik pembatasan memori seperti IDDFS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan kunjungan berbeda" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan BFS dan DFS dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pada perbandingan kemampuan aplikasi di Subbab 11C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kesesuaian algoritma menurut jenis masalah graf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan BFS dan DFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan enam persoalan graf populer ke algoritma yang paling cocok.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan BFS dan DFS</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Jarak/rute terpendek tak berbobot → BFS.</li>
+    <li>Uji bipartit dua warna → BFS.</li>
+    <li>Deteksi siklus berarah &amp; urutan topologis → DFS.</li>
+    <li>Komponen terhubung &amp; keterjangkauan → BFS maupun DFS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Memilih algoritma sesuai sifat invarian yang dibutuhkan menghindari kerja ganda dan kegagalan logika (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tentukan keluaran inti soal terlebih dahulu: jarak minimum, struktur dependensi, atau sekadar daftar anggota komponen.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jika soal menyebut 'langkah minimum' → BFS.</li>
+    <li>Jika soal menyebut 'prasyarat/urutan tugas/siklus berarah' → DFS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan BFS dan DFS diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: (1) langkah minimum papan catur untuk kuda → BFS. (2) mendeteksi referensi melingkar antar berkas → DFS. (3) menghitung jumlah pulau di peta kisi → keduanya sah.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: pilih algoritma terbaik untuk mencari derajat pemisahan jejaring sosial (BFS).</li>
+    <li>Latihan: pilih algoritma terbaik untuk menyusun urutan kompilasi modul (DFS topologis).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan BFS dan DFS. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berbatas pada masalah yang dicakup Buku 28.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan BFS dan DFS dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berfungsi sebagai panduan cepat sebelum latihan cerita Bab 15. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perbedaan pada contoh yang sama: urutan kunjungan &amp; pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan BFS dan DFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi kembali kontras hasil BFS vs DFS pada graf 6 simpul dari Bab 2D dan Bab 3D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam membandingkan BFS dan DFS</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Urutan kunjungan BFS: A, B, C, D, E, F.</li>
+    <li>Urutan kunjungan DFS: A, B, C, E, F, D.</li>
+    <li>Panjang jalur A→F: BFS = 3 (optimal), DFS = 4 (tidak optimal).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Graf yang sama dan simpul awal yang sama tetap menghasilkan pohon rentang serta jarak yang jauh berbeda saat strategi antrean diganti tumpukan (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Letakkan kedua gambar pohon berdampingan untuk memeriksa tinggi dan lokasi sisi bukan pohon.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan d[F]: BFS 3 vs jalur DFS 4.</li>
+    <li>Bandingkan jenis sisi sisa: BFS cross ({BC, EF}) vs DFS back ({AC, BD}).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan BFS dan DFS diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ringkasan kontras pada graf 6 simpul: BFS melebar dengan dua cabang utama (B dan C), sedangkan DFS melurus menjadi satu rantai tunggal A-B-C-E-F-D tanpa percabangan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan satu simpul yang posisinya jauh lebih awal di BFS dibanding DFS pada graf tersebut (D: ke-4 di BFS, ke-6 di DFS).</li>
+    <li>Latihan: sebutkan mengapa sisi EF menjadi tree edge di DFS tapi cross edge di BFS.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan BFS dan DFS. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan ulang contoh baku Bab 2D/3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan BFS dan DFS dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memantapkan pemahaman konseptual sebelum masuk diagnosis kesalahan umum Bab 12. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>E. Pohon keputusan singkat memilih BFS atau DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian membandingkan BFS dan DFS. Pada akhir subbab, pembaca sanggup membedakan memeriksa antrean tumpukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan BFS dan DFS.</p>
+  <p>Merangkum aturan pilih 3 langkah praktis untuk digunakan saat membaca soal baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam membandingkan BFS dan DFS</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Langkah 1: cek apakah butuh jarak/lapisan minimum (ya → BFS).</li>
+    <li>Langkah 2: cek apakah butuh urutan topologis/deteksi siklus berarah (ya → DFS).</li>
+    <li>Langkah 3: jika bebas (komponen/keterjangkauan), pilih yang lebih hemat memori.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa antrean tumpukan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa antrean tumpukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan BFS dan DFS. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pohon keputusan sederhana menghilangkan keraguan saat menghadapi soal gabungan seperti pada Bab 17 (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa antrean tumpukan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jawab ketiga pertanyaan biner secara berurutan sebelum mulai menggambar tabel langkah.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa antrean tumpukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai kata kunci 'minimum/terpendek/lapisan'.</li>
+    <li>Tandai kata kunci 'siklus berarah/prasyarat/topologis'.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan BFS dan DFS diambil kasus yang memuat memeriksa antrean tumpukan, lalu memeriksa antrean tumpukan dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh: soal 'apakah ada rute dari gudang ke toko dan berapa perpindahan minimumnya?' memuat kata 'minimum' → langsung pilih BFS.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa antrean tumpukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa antrean tumpukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: tentukan pilihan untuk 'apakah semua simpul terhubung?' (bebas; pilih salah satu).</li>
+    <li>Latihan: tentukan pilihan untuk 'susun jadwal tugas berprasyarat' (DFS).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan BFS dan DFS. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan algoritma berbobot (Dijkstra) yang sudah dipetakan di Bab 1E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan BFS dan DFS untuk dipakai pada bab berikutnya, "Kesalahan umum penelusuran". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan BFS dan DFS dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 11 dan melangkah ke klinik kesalahan umum Bab 12. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum penelusuran</h2></summary>
+<summary><h2>Bab 12: Kesalahan Umum Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui lupa menandai dikunjungi; Salah mengelola antrean; Berhenti terlalu awal; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah kekeliruan yang paling sering merusak hasil BFS dan DFS manual: terlambat menandai simpul, mencampur aturan FIFO/LIFO, salah mendeteksi siklus palsu, melupakan graf terputus, dan salah hitung cap waktu DFS. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Lupa menandai dikunjungi</h3></summary>
+  <summary><h3>A. Baru menandai simpul saat dikeluarkan dari antrean (BFS ganda)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menandai dikunjungi secara tepat dalam rangkaian kesalahan umum penelusuran. Pada akhir subbab, pembaca sanggup membedakan lupa menandai dikunjungi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum penelusuran.</p>
+  <p>Memperbaiki kesalahan menaruh tanda dikunjungi saat dequeue sehingga satu simpul masuk antrean berkali-kali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa menandai dikunjungi dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gejala: isi antrean membengkak dan simpul muncul ganda dalam Q.</li>
+    <li>Dampak: nilai d[v] dan π[v] berisiko tertimpa.</li>
+    <li>Koreksi: ubah warna PUTIH → ABU-ABU tepat saat enqueue.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa menandai dikunjungi sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — lupa menandai dikunjungi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penandaan saat enqueue menjamin setiap simpul masuk antrean tepat satu kali sepanjang eksekusi BFS (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa menandai dikunjungi diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selalu lakukan empat aksi serentak dalam satu paket: warna=ABU-ABU, d=d[u]+1, π=u, enqueue.</p>
   <ul>
-    <li>Berangkat dari definisi lupa menandai dikunjungi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jangan memisahkan perintah enqueue dari pengubahan warna.</li>
+    <li>Periksa Q tiap langkah: tidak boleh ada huruf simpul duplikat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa menandai dikunjungi dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada lupa menandai dikunjungi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada diamond {A-B, A-C, B-D, C-D}: jika D tidak diwarnai saat dimasukkan oleh B, maka saat C diproses D akan dimasukkan lagi → Q berisi [D, D] dan D dikunjungi dua kali!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa menandai dikunjungi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa menandai dikunjungi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: audit antrean [C, D, D, E] dan identifikasi tanda bahayanya (D duplikat).</li>
+    <li>Latihan: perbaiki urutan langkah untuk menghindari duplikasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum penelusuran. Ruang subbab berikutnya ("Salah mengelola antrean") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada BFS antrean.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lupa menandai dikunjungi meletakkan bekal bagi seluruh rangkaian kesalahan umum penelusuran. Ke depan, hasilnya diteruskan ke "Salah mengelola antrean", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa menandai dikunjungi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah mengelola antrean</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah mengelola antrean secara tepat dalam rangkaian kesalahan umum penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah mengelola antrean tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah mengelola antrean dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah mengelola antrean, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — salah mengelola antrean — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah mengelola antrean.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah mengelola antrean, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum penelusuran yang memuat salah mengelola antrean: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada salah mengelola antrean baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah mengelola antrean diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah mengelola antrean, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa menandai dikunjungi") dan subbab berikutnya ("Berhenti terlalu awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menandai dikunjungi" sebagai bekal masuk; tanpa bekal itu, salah mengelola antrean kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berhenti terlalu awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Berhenti terlalu awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berhenti terlalu awal secara tepat dalam rangkaian kesalahan umum penelusuran. Pada akhir subbab, pembaca sanggup membedakan berhenti terlalu awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum penelusuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok berhenti terlalu awal dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti berhenti terlalu awal sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (berhenti terlalu awal) diurai lebih dulu, sebab kekeliruan pada kesalahan umum penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur berhenti terlalu awal diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi berhenti terlalu awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus berhenti terlalu awal dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada berhenti terlalu awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data berhenti terlalu awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang berhenti terlalu awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum penelusuran. Ruang subbab sebelumnya ("Salah mengelola antrean") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah mengelola antrean" sebagai bekal masuk; tanpa bekal itu, berhenti terlalu awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil berhenti terlalu awal sebagai bahan mentahnya.</p>
+  <p>Mencegah galat terbesar pada latihan Bab 13. Sumber: Cormen dkk. (2001).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada berhenti terlalu awal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum penelusuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Aturan praktis: bila di dalam kolom Antrean Q Anda melihat satu simpul muncul dua kali, segera hentikan dan cek kembali langkah penandaan warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>B. Mencampur perilaku antrean dan tumpukan di tengah langkah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendeteksi saat pengerjaan BFS tiba-tiba mengambil elemen dari belakang (atau DFS mengambil dari depan).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gejala: jarak BFS tidak berurut naik (mis. d = 0, 1, 2, 1).</li>
+    <li>Penyebab: kehilangan fokus antara ujung kiri dan kanan daftar.</li>
+    <li>Koreksi: tandai label 'DEPAN → ... ← BELAKANG' di atas kolom antrean.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satu kali kesalahan mengambil elemen dari belakang antrean merusak seluruh jaminan jarak terpendek BFS (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Coret simpul yang diambil dari sisi kiri antrean BFS (atau dari sisi kanan tumpukan DFS).</p>
   <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Beri tanda panah arah keluar-masuk pada wadah.</li>
+    <li>Cek bahwa jarak simpul yang di-dequeue pada BFS tidak pernah turun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum penelusuran diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh salah: Q = [B, C], lalu dequeue B → tambah D sehingga Q = [C, D]. Jika pembaca keliru mengambil D (belakang) alih-alih C (depan), ia sedang menjalankan DFS terselubung.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: perbaiki urutan yang salah dari contoh Q = [C, D] (ambil C terlebih dahulu).</li>
+    <li>Latihan: cek indikator jarak tak menurun untuk mengaudit apakah langkah Anda murni BFS.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Berhenti terlalu awal") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konsistensi mekanik penelusuran manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berhenti terlalu awal" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum penelusuran dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berlaku pada seluruh latihan Bab 13 dan Bab 14. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>C. Menganggap sisi ke orang tua sebagai siklus pada graf tak berarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian kesalahan umum penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghindari alarm siklus palsu ketika DFS memindai kembali sisi yang baru saja dilalui.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pada graf tak berarah, sisi (u, v) tercatat di Adj[u] maupun Adj[v].</li>
+    <li>Saat memproses v, u pasti muncul di Adj[v] dengan status ABU-ABU.</li>
+    <li>Itu bukan siklus karena u adalah π[v].</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — mencatat urutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pengecualian v ≠ π[u] wajib diterapkan pada setiap pemeriksaan sisi balik graf tak berarah (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat urutan diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tulis nilai π[u] di samping simpul aktif sebelum mulai memindai daftar tetangganya.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai tetangga yang sama dengan π[u] sebagai 'orang tua (lewati)'.</li>
+    <li>Laporkan siklus hanya jika v non-putih DAN v ≠ π[u].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat urutan dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada mencatat urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada lintasan dua simpul A-B: mulai A → B (π[B]=A). Saat di B, melihat A ABU-ABU bukanlah siklus karena A = π[B].</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: periksa graf bintang K_{1,3}: berapa siklus sesungguhnya? (0 siklus).</li>
+    <li>Latihan: tentukan kapan sisi menuju A benar-benar berarti siklus (jika π[u] ≠ A).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum penelusuran. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus graf sederhana tak berarah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum penelusuran untuk dipakai pada bab berikutnya, "Latihan BFS". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat urutan sebagai bahan mentahnya.</p>
+  <p>Menguatkan aturan Bab 6A. Sumber: Sedgewick &amp; Wayne (2011).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya pada multigraf dengan sisi ganda sejajar (dua sisi berbeda menghubungkan A dan B) barulah sisi kedua menuju π[u] membentuk siklus panjang 2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Melupakan loop luar pada graf terputus atau digraf</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperbaiki kecenderungan menghentikan penelusuran begitu wadah kosong tanpa memeriksa simpul putih tersisa.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: hasil urutan kunjungan berisi lebih sedikit simpul dari |V|.</li>
+    <li>Dampak: jumlah komponen dihitung kurang dari sebenarnya dan siklus di komponen lain terlewat.</li>
+    <li>Koreksi: akhiri setiap soal dengan cek 'panjang urutan == |V|?'.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanpa perulangan luar di seluruh V, BFS/DFS dapat melewatkan seluruh komponen terpisah atau simpul terisolasi (Cormen dkk., 2001).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan selalu banyaknya simpul yang telah ditandai HITAM dengan total |V| pada soal.</p>
+  <ul>
+    <li>Coret setiap simpul di daftar V saat selesai.</li>
+    <li>Jika masih ada simpul belum tercoret, mulai BFS/DFS baru dari simpul itu.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada digraf {A→B, C→D}, berhenti setelah A→B menyisakan {C, D} tak terlaporkan. Dengan loop luar, DFS(C) langsung dijalankan untuk melengkapi {C, D}.</p>
+  <ul>
+    <li>Latihan: hitung simpul yang terlewat bila berhenti setelah BFS(A) pada Bab 7E (4 simpul: D, E, F, G).</li>
+    <li>Latihan: tulis kriteria penghentian benar (seluruh V berstatus HITAM).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada BFS maupun DFS.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengingat kembali aturan Bab 7B dan Bab 8A. Sumber: Cormen dkk. (2001).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah cap waktu DFS akibat lupa menaikkan penghitung saat backtrack</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mencegah kesalahan tidak menaikkan time ketika menutup simpul sehingga nilai f[u] bertabrakan atau max f &lt; 2|V|.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: terdapat dua simpul dengan waktu sama atau f terbesar ≠ 2|V|.</li>
+    <li>Penyebab: menganggap hanya saat masuk (d[u]) yang memakan waktu.</li>
+    <li>Koreksi: setiap event Masuk dan Tutup wajib menaikkan t sebesar +1.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam penelusuran DFS standar, seluruh 2|V| angka bulat dari 1 sampai 2|V| harus terpakai tepat satu kali sebagai nilai d[u] atau f[u] (Cormen dkk., 2001).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan cek cepat: susun semua nilai d dan f yang Anda tulis dan pastikan membentuk himpunan lengkap {1, 2, ..., 2|V|}.</p>
+  <ul>
+    <li>Periksa tidak ada angka ganda.</li>
+    <li>Pastikan d[u] &lt; f[u] pada setiap baris simpul.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh audit pada 3 simpul A-B-C: himpunan nilai d dan f adalah {1, 2, 3, 4, 5, 6} → valid! Jika muncul {1, 2, 3, 3, 4, 5}, pasti terjadi kesalahan penghitung waktu saat backtrack.</p>
+  <ul>
+    <li>Latihan: audit pasangan d/f {A:1/5, B:2/4, C:3/4} (salah: angka 4 ganda dan max f = 5 ≠ 6).</li>
+    <li>Latihan: perbaiki nilai f[B] dan f[A] (f[B]=5, f[A]=6).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada ketelitian pencatatan cap waktu manual.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan membekali pembaca sebelum latihan intensif Bab 13–14. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
@@ -2882,266 +2713,210 @@
 <details>
 <summary><h2>Bab 13: Latihan BFS</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan BFS sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berisi paket latihan terstruktur BFS dari graf kecil 5 simpul, graf ber-siklus 7 simpul, graf kisi 2×3, hingga verifikasi tabel jarak dan pembahasan kunci bertahap. Rujukan utama bab: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal kecil</h3></summary>
+  <summary><h3>A. Latihan BFS graf tak berarah 5 simpul sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan BFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih kelancaran membuat tabel antrean 5 kolom pada graf kecil dengan satu siklus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kecil dalam latihan BFS</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Graf: V = {A,B,C,D,E}, E = {AB, AC, BD, CD, DE}, mulai dari A.</li>
+    <li>Gunakan urutan alfabetis di seluruh daftar tetangga.</li>
+    <li>Hitung urutan kunjungan, jarak d[v], dan pohon BFS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kecil, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (soal kecil) diurai lebih dulu, sebab kekeliruan pada latihan BFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu siklus 4 simpul (A-B-D-C-A) menguji kedisiplinan menandai simpul D tepat saat enqueue agar tidak masuk antrean dua kali (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kecil.</p>
+  <p>Ikuti template tabel Bab 9A secara lengkap hingga antrean kosong.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Baris 1 dequeue A → enqueue B, C.</li>
+    <li>Baris 2 dequeue B → enqueue D.</li>
+    <li>Baris 3 dequeue C → D sudah abu-abu (lewati).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan BFS yang memuat soal kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada soal kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kunci: Q bergerak [A] → [B,C] → [C,D] → [D] → [E] → []. Urutan kunjungan: A, B, C, D, E. Jarak: d = {A:0, B:1, C:1, D:2, E:3}. Pohon BFS: {AB, AC, BD, DE}.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan lanjutan: mulai BFS dari E dan hitung jarak baru d[A] (tetap 3).</li>
+    <li>Latihan lanjutan: sebutkan sisi bukan pohon saat mulai dari A ({CD}).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan BFS dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan pemanasan berorde 5 simpul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan BFS. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan kelancaran sebelum meningkat ke graf 7 simpul pada Subbab 13B. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal sedang</h3></summary>
+  <summary><h3>B. Latihan BFS graf bercabang 7 simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan BFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal sedang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan BFS pada graf yang lebih padat untuk menguji pencatatan sisi silang dan rekonstruksi jalur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sedang dalam latihan BFS</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Graf: V = {1,2,3,4,5,6,7}, E = {1-2, 1-3, 2-4, 2-5, 3-5, 3-6, 4-7, 5-7, 6-7}.</li>
+    <li>Mulai dari simpul 1 dengan urutan numerik menaik.</li>
+    <li>Cari seluruh jarak d[v] dan satu jalur terpendek dari 1 ke 7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal sedang, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — soal sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan BFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada graf berlapis rapat, simpul 5 dan 7 sama-sama dapat dicapai lewat beberapa jalur berbeda sehingga disiplin urutan numerik menentukan π[v] (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal sedang.</p>
+  <p>Lacak setiap langkah dequeue dan tandai tiap sisi silang yang terdeteksi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal sedang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>L_0 = {1}, L_1 = {2, 3}.</li>
+    <li>L_2 = {4, 5, 6} (5 masuk lewat 2; dari 3 dilewati).</li>
+    <li>L_3 = {7} (7 masuk lewat 4; dari 5 dan 6 dilewati).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan BFS yang memuat soal sedang: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada soal sedang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kunci: urutan kunjungan 1, 2, 3, 4, 5, 6, 7. Jarak d = {1:0, 2:1, 3:1, 4:2, 5:2, 6:2, 7:3}. Jalur terpendek: 1 → 2 → 4 → 7 (3 sisi). Sisi bukan pohon: {3-5, 5-7, 6-7}.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal sedang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal sedang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: hitung berapa banyak jalur terpendek panjang 3 dari 1 ke 7 (ada 4: 1-2-4-7, 1-2-5-7, 1-3-5-7, 1-3-6-7).</li>
+    <li>Latihan: verifikasi jumlah sisi pohon = 6 = 7 - 1.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan BFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada graf tak berarah terhubung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pada representasi kisi di Subbab 13C. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan BFS pada graf kisi 2×3 (grid)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan BFS. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan BFS pada peta petak 2 baris × 3 kolom di mana tiap petak bertetangga secara ortogonal (atas/bawah/kiri/kanan).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan BFS</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simpul: (1,1), (1,2), (1,3), (2,1), (2,2), (2,3).</li>
+    <li>Tidak ada gerak diagonal; jarak Manhattan sama dengan jarak BFS.</li>
+    <li>Mulai dari sudut kiri atas (1,1).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan BFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada graf kisi m×n tanpa rintangan, jarak BFS dari (r_1, c_1) ke (r_2, c_2) tepat sama dengan jarak Manhattan |r_1 - r_2| + |c_1 - c_2| (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ubah petak menjadi label pendek agar antrean tetap rapi (mis. r1c1 atau A..F).</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>L_0 = {(1,1)}.</li>
+    <li>L_1 = {(1,2), (2,1)}.</li>
+    <li>L_2 = {(1,3), (2,2)}.</li>
+    <li>L_3 = {(2,3)}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan BFS diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: d(1,1→2,3) = |1-2| + |1-3| = 3 sisi. Semua petak memiliki selisih |d[u]-d[v]| = 1 sehingga graf kisi otomatis bersifat bipartit!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: jika petak (1,2) dan (2,2) ditutup (tembok), apakah (2,3) terjangkau dari (1,1)? (tidak).</li>
+    <li>Latihan: jika hanya (2,2) ditutup, hitung jarak baru ke (2,3) (tetap 3 lewat (1,1)-(1,2)-(1,3)-(2,3)).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan BFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya graf kisi kecil tanpa diagonal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan BFS dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan penyelesaian soal labirin jaringan pada Bab 15. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan BFS graf terputus dengan simpul terisolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan BFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguji penerapan loop luar BFS pada graf 6 simpul yang memuat satu simpul terisolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan BFS</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>V = {A,B,C,D,E,F}, E = {AB, BC, DE}.</li>
+    <li>Tentukan urutan komponen, array id, dan sisi hutan.</li>
+    <li>Pastikan simpul F tidak terlewat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan BFS. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Simpul F berderajat 0 wajib tetap tercatat sebagai komponen ke-3 berukuran 1 dengan d[F] = 0 (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Jalankan loop luar alfabetis A sampai F.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>BFS(A) → K1 = {A, B, C}.</li>
+    <li>BFS(D) → K2 = {D, E}.</li>
+    <li>BFS(F) → K3 = {F}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan BFS yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kunci: k = 3 komponen, id = {A:1, B:1, C:1, D:2, E:2, F:3}, total sisi hutan = 6 - 3 = 3 ({AB, BC, DE}).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: tambahkan sisi {CF} dan hitung ulang jumlah komponen (2 komponen).</li>
+    <li>Latihan: uji apakah A dan E terhubung (tidak).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan BFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Memperkuat prosedur Bab 7B–D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diikuti pembahasan audit mandiri pada Subbab 13E. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
+  <summary><h3>E. Pembahasan kunci dan verifikasi silang jarak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian latihan BFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menandai kunjungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyajikan daftar periksa verifikasi cepat terhadap seluruh kunci latihan Subbab 13A–D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menandai kunjungan dalam latihan BFS</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Cek 1: semua |V| simpul dikunjungi tepat satu kali.</li>
+    <li>Cek 2: pada setiap sisi (u, v), |d[u] - d[v]| ≤ 1.</li>
+    <li>Cek 3: |E_tree| = |V| - k.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menandai kunjungan dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (latihan menandai kunjungan) diurai lebih dulu, sebab kekeliruan pada latihan BFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Audit |d[u] - d[v]| ≤ 1 pada seluruh sisi graf tak berarah adalah uji matematis terkuat untuk membuktikan tabel jarak BFS bebas galat (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menandai kunjungan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa satu per satu sisi bukan pohon hasil latihan 13A–C.</p>
   <ul>
-    <li>Tulis ulang soal latihan menandai kunjungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>13A sisi CD: |d[C] - d[D]| = |1 - 2| = 1 ≤ 1 (sah).</li>
+    <li>13B sisi 3-5: |1 - 2| = 1; sisi 5-7: |2 - 3| = 1; sisi 6-7: |2 - 3| = 1 (sah).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan BFS diambil kasus yang memuat latihan menandai kunjungan, lalu latihan menandai kunjungan dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Seluruh latihan 13A–D lolos ketiga aturan kekekalan: tidak ada duplikasi antrean, tidak ada loncatan jarak ≥ 2, dan jumlah sisi hutan tepat |V| - k.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menandai kunjungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menandai kunjungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: cari kesalahan pada klaim jarak d = {A:0, B:1, D:3} untuk graf {AB, BD} (melanggar |1-3|=2 &gt; 1).</li>
+    <li>Latihan: perbaiki menjadi d[D] = 2.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan BFS. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 13 dan membuka paket latihan DFS di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan BFS dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian latihan BFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa antrean tumpukan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam latihan BFS</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa antrean tumpukan, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (memeriksa antrean tumpukan) diurai lebih dulu, sebab kekeliruan pada latihan BFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa antrean tumpukan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa antrean tumpukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan BFS yang memuat memeriksa antrean tumpukan: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada memeriksa antrean tumpukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa antrean tumpukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa antrean tumpukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan BFS. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan BFS untuk dipakai pada bab berikutnya, "Latihan DFS". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa antrean tumpukan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi penyeimbang langsung bagi paket latihan DFS Bab 14. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
@@ -3150,716 +2925,622 @@
 <details>
 <summary><h2>Bab 14: Latihan DFS</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan DFS sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pengerjaan DFS lengkap pada graf tak berarah, deteksi siklus, digraf berklasifikasi sisi, serta pengurutan topologis DAG menggunakan format tabel waktu d[u]/f[u] Bab 9B. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal kecil</h3></summary>
+  <summary><h3>A. Latihan DFS graf tak berarah 5 simpul dengan cap waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan DFS. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencatat urutan masuk/keluar d[u]/f[u] lengkap pada graf 5 simpul yang sama dengan Latihan 13A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kecil dalam latihan DFS</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Graf: V = {A,B,C,D,E}, E = {AB, AC, BD, CD, DE}, mulai dari A.</li>
+    <li>Gunakan urutan alfabetis.</li>
+    <li>Hitung d[u], f[u], dan identifikasi sisi balik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (soal kecil) diurai lebih dulu, sebab kekeliruan pada latihan DFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena semua simpul terhubung dari A, nilai waktu selesai terbesar tepat f[A] = 2×5 = 10 (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kecil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ikuti alur menyelam A → B → D → C (tutup C!) lalu kembali ke D → E.</p>
   <ul>
-    <li>Tulis ulang soal soal kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Masuk: A(1) → B(2) → D(3) → C(4).</li>
+    <li>C lihat A abu-abu (back edge CA), tutup C(5).</li>
+    <li>Dari D ke E(6) → tutup E(7), D(8), B(9), A(10).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan DFS diambil kasus yang memuat soal kecil, lalu soal kecil dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: d/f = {A:1/10, B:2/9, C:4/5, D:3/8, E:6/7}. Sisi balik: {CA}. Siklus ditemukan: A - B - D - C - A (panjang 4).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: bandingkan jalur pohon DFS dari A ke C (A-B-D-C, panjang 3) terhadap BFS (A-C, panjang 1).</li>
+    <li>Latihan: verifikasi bahwa interval {1..10} lengkap tanpa ganda.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan DFS. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Memakai graf yang sama dengan Bab 13A untuk kontras langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan DFS. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan DFS dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pada latihan deteksi siklus digraf di Subbab 14B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal sedang</h3></summary>
+  <summary><h3>B. Latihan deteksi siklus pada digraf 5 simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan DFS. Pada akhir subbab, pembaca sanggup membedakan soal sedang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan DFS.</p>
+  <p>Menguji kemampuan membedakan back edge (siklus) dari cross/forward edge pada graf berarah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sedang dalam latihan DFS</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Digraf 1: {A→B, B→C, C→D, D→B, A→E}.</li>
+    <li>Digraf 2: {A→B, B→C, A→C, C→D, B→D}.</li>
+    <li>Tentukan mana yang DAG dan mana yang memuat siklus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal sedang, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — soal sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hanya sisi yang menunjuk simpul berstatus ABU-ABU yang membuktikan adanya siklus berarah (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal sedang.</p>
+  <p>Catat stack aktif pada tiap langkah dan periksa warna tujuan setiap sisi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal sedang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pada Digraf 1: A→B→C→D, sisi D→B menunjuk B yang sedang ABU-ABU → SIKLUS!</li>
+    <li>Pada Digraf 2: seluruh sisi menuju simpul putih atau hitam → DAG.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan DFS yang memuat soal sedang: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada soal sedang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kunci: Digraf 1 memuat siklus B → C → D → B (panjang 3). Digraf 2 adalah DAG murni (A→C adalah forward edge dan B→D adalah cross/forward edge tergantung urutan).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal sedang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal sedang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: ubah arah satu sisi pada Digraf 2 sehingga tercipta siklus panjang 3 (mis. balik A→C menjadi C→A).</li>
+    <li>Latihan: sebutkan semua simpul yang tetap terjangkau dari A di Digraf 1 (semua 5 simpul).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan DFS. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada deteksi siklus digraf berorde kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan latihan pengurutan topologis pada Subbab 14C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan pengurutan topologis DAG prasyarat tugas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan DFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun urutan pengerjaan 6 tugas berprasyarat menggunakan urutan f[u] menurun hasil DFS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan DFS</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tugas: {A,B,C,D,E,F}, panah prasyarat: {A→C, B→C, B→D, C→E, D→E, E→F}.</li>
+    <li>Jalankan DFS mulai dari A sesuai alfabet dengan loop luar.</li>
+    <li>Urutkan hasil berdasarkan f menurun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Urutan topologis valid memastikan seluruh prasyarat setiap tugas selesai sebelum tugas tersebut dimulai (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jalankan DFS(A), lalu lanjutkan loop luar ke B yang masih putih.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>DFS(A): A(1)→C(2)→E(3)→F(4), tutup F(5), E(6), C(7), A(8).</li>
+    <li>DFS(B): B(9)→D(10)→(E hitam), tutup D(11), B(12).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan DFS diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci nilai f: B(12), D(11), A(8), C(7), E(6), F(5). Urutan topologis: B, D, A, C, E, F. Cek seluruh 6 panah: semuanya mengarah ke kanan!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: berikan satu urutan topologis lain yang sah (mis. A, B, C, D, E, F).</li>
+    <li>Latihan: verifikasi apakah B, A, C, D, E, F juga sah (ya).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan DFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menggunakan metode DFS waktu selesai f[u].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan DFS dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ditutup dengan klasifikasi penuh sisi digraf di Subbab 14D. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan klasifikasi lengkap seluruh sisi digraf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan DFS. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan DFS.</p>
+  <p>Menguji ketelitian melabeli keempat kelas sisi (tree, back, forward, cross) pada satu hasil DFS utuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan DFS</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gunakan digraf Subbab 14B (Digraf 2) ditambah sisi E→B dan B→B.</li>
+    <li>Jalankan DFS mulai dari A dengan urutan alfabet.</li>
+    <li>Labeli setiap sisi tepat satu dari 4 kategori.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan DFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap sisi digraf harus diuji berdasarkan kondisi warna simpul tujuan tepat pada saat sisi tersebut pertama kali dipindai (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Susun daftar semua sisi lalu tulis kolom (Warna v, d[u] vs d[v], Jenis Sisi).</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>A(1)→B(2)→C(3)→D(4), tutup D(5), C(6), B(7), A(8).</li>
+    <li>A→C (C hitam, d[A]=1 &lt; d[C]=3) → forward.</li>
+    <li>B→D (D hitam, d[B]=2 &lt; d[D]=4) → forward.</li>
+    <li>B→B (B abu-abu) → back.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika ditambah simpul E(9) dengan sisi E→B (B hitam, d[B]=2 &lt; d[E]=9) → E→B adalah cross edge. Seluruh 4 jenis sisi muncul tepat dalam satu latihan!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung jumlah tree edge dari contoh 5 simpul (A,B,C,D,E) dengan 2 komponen (3 tree edge: A→B, B→C, C→D).</li>
+    <li>Latihan: buktikan mengapa tidak ada cross edge yang menuju simpul putih.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan DFS. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menekankan presisi waktu evaluasi warna.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Diikuti pembahasan audit Teorema Kurung pada Subbab 14E. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>E. Pembahasan kunci dan uji Teorema Kurung pada hasil DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian latihan DFS. Pada akhir subbab, pembaca sanggup membedakan memeriksa antrean tumpukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan DFS.</p>
+  <p>Memvalidasi seluruh pasangan [d[u], f[u]] pada latihan Subbab 14A–D memakai Teorema Kurung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam latihan DFS</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Interval dua simpul harus saling lepas penuh atau bersarang penuh.</li>
+    <li>Tidak boleh terjadi tumpang tindih parsial seperti [1, 4] dan [3, 6].</li>
+    <li>Total angka tepat {1..2|V|}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa antrean tumpukan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — memeriksa antrean tumpukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan DFS. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Teorema Kurung menjamin struktur rekursi DFS sahih secara matematis (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa antrean tumpukan.</p>
+  <p>Gambar garis rentang sederhana untuk mengecek apakah ada interval yang saling menyilang.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa antrean tumpukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>14A: A=[1,10], B=[2,9], D=[3,8], C=[4,5], E=[6,7] — semua bersarang bersih.</li>
+    <li>14C: [1,8] dan [9,12] saling lepas penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan DFS yang memuat memeriksa antrean tumpukan: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada memeriksa antrean tumpukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh kunci latihan 14A–D memenuhi Teorema Kurung tanpa satu pun tumpang tindih parsial dan nilai f maksimum selalu sama dengan 2|V|.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa antrean tumpukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa antrean tumpukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: temukan pelanggaran Teorema Kurung pada {[1,4], [2,5]} (tumpang tindih parsial — mustahil terjadi pada DFS sah).</li>
+    <li>Latihan: periksa apakah [4,5] dan [6,7] di 14A saling lepas (ya, C dan E bersaudara).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan DFS. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 14 dan siap memasuki aplikasi soal cerita Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan DFS untuk dipakai pada bab berikutnya, "Soal cerita penelusuran jaringan". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi gerbang menuju soal cerita jaringan pada Bab 15. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita penelusuran jaringan</h2></summary>
+<summary><h2>Bab 15: Soal Cerita Penelusuran Jaringan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca data sambungan; Memilih cara; Menelusuri; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penelusuran jaringan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan skenario nyata ke dalam graf, memilih strategi penelusuran yang tepat (BFS atau DFS), menjalankan langkah penyelesaian ringkas, dan menafsirkan hasilnya kembali ke bahasa masalah. Rujukan utama bab: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data sambungan</h3></summary>
+  <summary><h3>A. Transit kereta minimum antar stasiun (BFS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data sambungan secara tepat dalam rangkaian soal cerita penelusuran jaringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data sambungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memodelkan jaringan stasiun kereta tanpa bobot waktu dan mencari rute dengan jumlah perhentian paling sedikit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data sambungan dalam soal cerita penelusuran jaringan</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simpul: stasiun; sisi: jalur langsung antar dua stasiun.</li>
+    <li>Karena yang dicari adalah minimum transit/perhentian, BFS adalah pilihan tepat.</li>
+    <li>Hasil akhir: rute eksplisit dan banyaknya perhentian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data sambungan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (membaca data sambungan) diurai lebih dulu, sebab kekeliruan pada soal cerita penelusuran jaringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada jaringan transit tak berbobot, setiap sisi mewakili satu segmen perjalanan sehingga BFS langsung menghasilkan rute minimum transit (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data sambungan.</p>
+  <p>Jalankan BFS dari stasiun asal hingga stasiun tujuan ditemukan, lalu rekonstruksi jalur memakai π.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data sambungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Stasiun: {S1..S6}, jalur: {S1-S2, S1-S3, S2-S4, S3-S5, S4-S6, S5-S6}.</li>
+    <li>Asal S1, tujuan S6.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penelusuran jaringan yang memuat membaca data sambungan: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada membaca data sambungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil BFS: S1(0) → S2(1), S3(1) → S4(2), S5(2) → S6(3). Rute minimum transit: S1 → S2 → S4 → S6 (3 segmen, 2 stasiun transit).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data sambungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data sambungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: jika jalur langsung S2-S6 dibuka, berapa jumlah segmen minimum baru (2 segmen).</li>
+    <li>Latihan: sebutkan mengapa DFS tidak cocok untuk jaminan transit minimum.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita penelusuran jaringan. Ruang subbab berikutnya ("Memilih cara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memperhitungkan waktu tempuh berbeda (ranah Dijkstra Buku 27).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data sambungan meletakkan bekal bagi seluruh rangkaian soal cerita penelusuran jaringan. Ke depan, hasilnya diteruskan ke "Memilih cara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan ke skenario jaringan komputer pada Subbab 15B. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memilih cara</h3></summary>
+  <summary><h3>B. Verifikasi keterjangkauan paket pada jaringan lokal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih cara secara tepat dalam rangkaian soal cerita penelusuran jaringan. Pada akhir subbab, pembaca sanggup membedakan memilih cara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penelusuran jaringan.</p>
+  <p>Memeriksa apakah dua komputer dalam jaringan kabel dapat saling berkomunikasi dan mengidentifikasi komputer terisolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih cara dalam soal cerita penelusuran jaringan</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Simpul: perangkat komputer/router; sisi: tautan kabel aktif.</li>
+    <li>Gunakan BFS/DFS loop luar untuk memetakan subnet terpisah.</li>
+    <li>Laporkan apakah komputer sumber dan tujuan berada di satu komponen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih cara dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — memilih cara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penelusuran jaringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji keterjangkauan paket antar perangkat setara langsung dengan uji keterhubungan s–t pada graf jaringan (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih cara bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bangun array id komponen dari daftar tautan kabel aktif.</p>
   <ul>
-    <li>Tulis ulang soal memilih cara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Perangkat: {R1, PC1, PC2, PC3, PC4, PC5}.</li>
+    <li>Tautan aktif: {R1-PC1, R1-PC2, PC2-PC3, PC4-PC5}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita penelusuran jaringan diambil kasus yang memuat memilih cara, lalu memilih cara dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil: K1 = {R1, PC1, PC2, PC3}, K2 = {PC4, PC5}. PC1 dapat menjangkau PC3 (id sama = 1), tetapi tidak dapat menjangkau PC5 (id 1 ≠ 2). Tambahan 1 kabel saja (mis. PC3-PC4) langsung menyatukan jaringan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih cara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih cara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: sebutkan jalur dari PC1 ke PC3 (PC1 - R1 - PC2 - PC3).</li>
+    <li>Latihan: hitung minimum kabel baru agar seluruh 6 perangkat saling terhubung (1 kabel).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penelusuran jaringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data sambungan") dan subbab berikutnya ("Menelusuri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada topologi fisik biner aktif/mati tanpa kapasitas bandwidth.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data sambungan" sebagai bekal masuk; tanpa bekal itu, memilih cara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menelusuri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita penelusuran jaringan dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori komponen Bab 10 ke masalah dunia nyata. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menelusuri</h3></summary>
+  <summary><h3>C. Deteksi kebuntuan dependensi paket perangkat lunak (DFS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri secara tepat dalam rangkaian soal cerita penelusuran jaringan. Pada akhir subbab, pembaca sanggup membedakan menelusuri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penelusuran jaringan.</p>
+  <p>Memodelkan dependensi antar pustaka perangkat lunak sebagai digraf dan memakai DFS untuk menangkap ketergantungan melingkar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menelusuri dalam soal cerita penelusuran jaringan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simpul: modul; panah A→B artinya modul A membutuhkan B.</li>
+    <li>Siklus berarah berarti instalasi mustahil diurutkan (deadlock).</li>
+    <li>Gunakan status warna ABU-ABU DFS untuk mendeteksi siklus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menelusuri, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menelusuri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penelusuran jaringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketergantungan modul perangkat lunak bebas konflik tepat ketika graf dependensinya merupakan DAG (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menelusuri.</p>
+  <p>Jalankan DFS berarah; jika tidak ada back edge, susun urutan instalasi dari f menaik/menurun sesuai konvensi arah panah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menelusuri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Modul: {App, Auth, DB, Net}.</li>
+    <li>Ketergantungan: {App→Auth, App→Net, Auth→DB, Net→Auth}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penelusuran jaringan yang memuat menelusuri: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada menelusuri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil DFS dari App: App(1) → Auth(2) → DB(3) tutup(4), tutup Auth(5), Net(6) → (Auth hitam, cross edge), tutup Net(7), App(8). Tidak ada back edge → DAG sah! Urutan instalasi (dari dasar ke atas): DB, Auth, Net, App.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menelusuri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menelusuri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: jika ditambah DB→App, apa yang terjadi? (muncul back edge DB→App → siklus instalasi gagal!).</li>
+    <li>Latihan: verifikasi tidak ada ketergantungan melingkar pada graf awal.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penelusuran jaringan. Ruang subbab sebelumnya ("Memilih cara") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan konseptual dependensi tanpa manajer paket tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih cara" sebagai bekal masuk; tanpa bekal itu, menelusuri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung Bab 8C–D. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menavigasi labirin petak dengan BFS jarak terpendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita penelusuran jaringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengubah peta labirin sederhana menjadi graf kisi untuk menentukan langkah keluar tercepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita penelusuran jaringan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Petak kosong = simpul; dinding = tidak ada simpul.</li>
+    <li>Gerak hanya horizontal atau vertikal (bobot 1 per langkah).</li>
+    <li>BFS menjamin jumlah langkah keluar terkecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penelusuran jaringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Masalah jalur keluar tercepat di labirin diskrit adalah kasus khusus BFS pada subgraf kisi (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Tandai simpul awal dengan 0 dan isi lapisan angka 1, 2, 3 langsung pada peta petak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Mulai dari petak S (d = 0).</li>
+    <li>Sebarkan angka k+1 ke seluruh petak kosong tetangga yang belum terisi sampai menyentuh T.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penelusuran jaringan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh labirin 3×3 dengan dinding di (1,2) dan (2,2), S di (1,1), T di (1,3): S(1,1)=0 → (2,1)=1 → (3,1)=2 → (3,2)=3 → (3,3)=4 → (2,3)=5 → T(1,3)=6 langkah. Tidak ada rute lebih pendek.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: bila dinding (2,2) dibuka, berapa langkah minimum baru dari S ke T? (4 langkah: (1,1)-(2,1)-(2,2)-(2,3)-(1,3)).</li>
+    <li>Latihan: jelaskan mengapa DFS bisa tersesat lebih lama di jalan buntu sebelum menemukan T.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penelusuran jaringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menelusuri") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ukuran labirin kecil untuk simulasi manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Perluasan langsung dari graf kisi Latihan 13C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>E. Validasi model graf sebelum menarik kesimpulan dunia nyata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian soal cerita penelusuran jaringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah asumsi pemodelan (arah, bobot, simpul hilang) benar-benar cocok dengan situasi soal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam soal cerita penelusuran jaringan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cek 1: apakah jalan satu arah sudah digambar berarah?</li>
+    <li>Cek 2: apakah bobot waktu/biaya memang seragam?</li>
+    <li>Cek 3: apakah hasil jalur benar-benar dapat dilewati di kenyataan?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — mencatat urutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penelusuran jaringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Algoritma BFS/DFS yang dieksekusi sempurna tetap memberi jawaban menyesatkan bila representasi graf asalnya tidak akurat (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat urutan diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tuliskan satu kalimat verifikasi asumsi tepat di bawah jawaban numerik akhir.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cocokkan aturan satu arah/dua arah.</li>
+    <li>Cocokkan arti satuan 1 sisi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat urutan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada mencatat urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: pada soal kereta Subbab 15A, hasil 2 transit akurat untuk meminimalkan jumlah pemberhentian, tetapi bila jalur S1-S2 macet 60 menit sedangkan jalur lain 5 menit, asumsi tak berbobot tidak lagi memadai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: sebutkan satu asumsi tersembunyi pada model kabel Subbab 15B (semua kabel menyala dua arah tanpa kegagalan paket).</li>
+    <li>Latihan: perbaiki kesimpulan bila terdapat jalan satu arah pada labirin.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penelusuran jaringan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 15 dan mempersiapkan analisis kuantitatif langkah pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita penelusuran jaringan untuk dipakai pada bab berikutnya, "Menaksir banyak langkah". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat urutan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat urutan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita penelusuran jaringan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjaga akurasi penerapan teori graf dalam praktik. Sumber: Rosen (2019).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir banyak langkah</h2></summary>
+<summary><h2>Bab 16: Menaksir Banyak Langkah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghitung secara konkret berapa kali operasi dasar dilakukan pada BFS dan DFS—mengapa keduanya sama-sama berjalan dalam waktu O(|V| + |E|) dengan adjacency list, tetapi membengkak ke O(|V|^2) bila memakai adjacency matrix. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Menghitung kerja simpul dan sisi pada daftar ketetanggaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir banyak langkah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan jumlah operasi total dengan menjumlahkan biaya inisialisasi simpul dan biaya pemindaian sisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir banyak langkah</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inisialisasi warna, d, π: tepat |V| operasi.</li>
+    <li>Operasi antrean/tumpukan: paling banyak |V| masuk dan |V| keluar.</li>
+    <li>Pemindaian sisi: Σ_{u ∈ V} deg(u) = 2|E| (tak berarah) atau |E| (berarah).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan representasi daftar ketetanggaan, total waktu BFS maupun DFS adalah Θ(|V| + |E|) pada seluruh graf yang terhubung (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung |V| + 2|E| untuk memperkirakan langkah kerja pada graf tak berarah.</p>
   <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat |V| dan |E|.</li>
+    <li>Gunakan Lemma Jabat Tangan: Σ deg(u) = 2|E|.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada graf 10 simpul dan 15 sisi tak berarah: inisialisasi 10 langkah, enqueue/dequeue maks 20 langkah, pemindaian sisi 2×15 = 30 langkah. Total sekitar 60 operasi dasar.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung banyak pemindaian sisi pada digraf 10 simpul dan 15 sisi berarah (tepat 15).</li>
+    <li>Latihan: sebutkan mengapa pada graf padat (|E| ≈ |V|^2), O(|V| + |E|) disederhanakan menjadi O(|V|^2).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak langkah. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konstanta mesin mikroprosesor nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir banyak langkah. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
+  <p>Dasar perbandingan terhadap matriks ketetanggaan di Subbab 16B. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Dampak representasi matriks ketetanggaan O(|V|^2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menaksir banyak langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami mengapa mengganti adjacency list menjadi adjacency matrix memaksa pemindaian seluruh baris meski tetangga sedikit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menaksir banyak langkah</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap simpul u yang diproses wajib memindai |V| kolom baris ke-u.</li>
+    <li>Untuk |V| simpul, total pemeriksaan sel matriks = |V|^2.</li>
+    <li>Boros untuk graf jarang (sparse) seperti jaringan jalan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menaksir banyak langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada matriks ketetanggaan, kompleksitas waktu BFS dan DFS menjadi Θ(|V|^2) terlepas dari seberapa kecil nilai |E| (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Bandingkan angka |V|^2 terhadap |V| + 2|E| untuk memilih representasi paling hemat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jika |E| jauh lebih kecil dari |V|^2 → pakai adjacency list.</li>
+    <li>Jika graf hampir lengkap (|E| ≈ |V|^2/2) → matriks kompetitif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak langkah yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh pada graf jarang 1.000 simpul dan 2.000 sisi: adjacency list memindai 1.000 + 4.000 = 5.000 elemen, sedangkan matriks ketetanggaan wajib memindai 1.000 × 1.000 = 1.000.000 sel (200 kali lebih banyak!).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: bandingkan biaya pada graf 50 simpul dan 60 sisi (list: 170 vs matriks: 2.500).</li>
+    <li>Latihan: hitung rasio penghematan pada graf 100 simpul dan 100 sisi (list: 300 vs matriks: 10.000 → ~33×).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak langkah. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Representasi matriks ketetanggaan merujuk Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan keputusan struktur data dengan efisiensi algoritma. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Taksiran batas bawah dan atas untuk pohon vs graf lengkap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir banyak langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan biaya penelusuran pada dua ekstrem: graf paling jarang yang terhubung (pohon) dan graf paling padat (graf lengkap).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir banyak langkah</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pohon berorde n: |E| = n - 1 → total langkah O(n).</li>
+    <li>Graf lengkap K_n: |E| = n(n-1)/2 → total langkah O(n^2).</li>
+    <li>Graf terputus tanpa sisi: tetap O(n) akibat loop luar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir banyak langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk graf sederhana terhubung berorde n, jumlah sisi memenuhi n - 1 ≤ |E| ≤ n(n-1)/2 sehingga waktu BFS/DFS berada di antara Θ(n) dan Θ(n^2) (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Masukkan rumus |E| untuk masing-masing kelas graf ke ekspresi |V| + 2|E|.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pohon n = 20: |E| = 19 → pemindaian sisi = 38.</li>
+    <li>Lengkap K_{20}: |E| = 190 → pemindaian sisi = 380 (10 kali lipat!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh konkret: pada n = 100, pohon hanya butuh 100 + 198 = 298 langkah, sedangkan K_{100} butuh 100 + 9.900 = 10.000 langkah (≈ 33,5 kali lebih besar).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung jumlah pemindaian sisi pada siklus C_{50} (100).</li>
+    <li>Latihan: hitung jumlah pemindaian sisi pada K_{10} (90).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak langkah. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan asimtotik pada adjacency list.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Memperjelas rentang kinerja algoritma pada berbagai kepadatan graf. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir puncak isi antrean BFS dan stack DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir banyak langkah. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak langkah.</p>
+  <p>Memperkirakan kebutuhan ruang ekstra O(|V|) berdasarkan lebar atau tinggi maksimum graf.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir banyak langkah</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Antrean BFS: puncak sama dengan ukuran lapisan terbesar plus sebagian lapisan berikutnya.</li>
+    <li>Stack DFS: puncak sama dengan panjang lintasan rekursi terdalam.</li>
+    <li>Total ruang mencakup larik warna/d/π/id: tetap Θ(|V|).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir banyak langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Walau ukuran antrean atau stack dapat bervariasi tajam, larik status per simpul memastikan memori total kedua algoritma selalu Θ(|V|) (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Taksir lebar puncak untuk BFS dan kedalaman puncak untuk DFS sebelum mengalokasikan memori.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pada pohon biner seimbang 1.023 simpul: lebar BFS ≈ 512, kedalaman DFS ≈ 10.</li>
+    <li>Pada lintasan 1.000 simpul: lebar BFS = 1, kedalaman DFS = 1.000.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh: menelusuri graf grid persegi 100×100 (10.000 simpul). Garis depan BFS paling lebar hanya sekitar 100–141 simpul (diagonal grid), sedangkan DFS bisa melingkar sedalam hampir 10.000 simpul!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung lebar puncak BFS pada graf bintang 100 daun (100 simpul di L_1).</li>
+    <li>Latihan: hitung kedalaman puncak DFS pada graf bintang yang sama (2 simpul: pusat + 1 daun).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada taksiran ruang bantu tanpa overhead bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menandai kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir banyak langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melengkapi tabel perbandingan memori Bab 11B. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menandai kunjungan</h3></summary>
+  <summary><h3>E. Latihan cepat menaksir biaya saat graf diperbesar dua kali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menandai kunjungan secara tepat dalam rangkaian menaksir banyak langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menandai kunjungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih intuisi penskalaan: apa yang terjadi pada waktu penelusuran ketika ukuran graf (n dan m) digandakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menandai kunjungan dalam menaksir banyak langkah</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pada graf jarang (m = c·n): menggandakan n hanya menggandakan waktu (~2×).</li>
+    <li>Pada graf padat (m ≈ n^2/2): menggandakan n melipatempatkan waktu (~4×).</li>
+    <li>Pada matriks ketetanggaan: selalu melipatempatkan waktu (~4×).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menandai kunjungan, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — latihan menandai kunjungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sifat linear O(|V| + |E|) menjadikan BFS/DFS amat skalabel untuk jaringan besar yang jarang seperti web dan jejaring sosial (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menandai kunjungan.</p>
+  <p>Substitusikan 2n ke rumus biaya masing-masing kasus lalu hitung rasio terhadap biaya awal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menandai kunjungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rasio jarang: (2n + 2m)/(n + m) = 2.</li>
+    <li>Rasio padat: (2n)^2 / n^2 = 4.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak langkah yang memuat latihan menandai kunjungan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada latihan menandai kunjungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: jejaring kota dengan rata-rata 4 jalan per persimpangan (graf jarang, m ≈ 2n). Jika jumlah persimpangan naik dari 10.000 ke 20.000, waktu BFS hanya naik ~2 kali lipat (bukan 4 kali lipat).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menandai kunjungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menandai kunjungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: hitung faktor kenaikan waktu BFS bila n naik 10× pada graf pohon (10×).</li>
+    <li>Latihan: hitung faktor kenaikan waktu pada graf K_n bila n naik 10× (~100×).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 16 sebelum menggabungkan BFS dan DFS pada Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menandai kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menandai kunjungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa antrean tumpukan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian menaksir banyak langkah. Pada akhir subbab, pembaca sanggup membedakan memeriksa antrean tumpukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak langkah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam menaksir banyak langkah</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa antrean tumpukan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — memeriksa antrean tumpukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa antrean tumpukan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa antrean tumpukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak langkah yang memuat memeriksa antrean tumpukan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa antrean tumpukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa antrean tumpukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa antrean tumpukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak langkah. Ruang subbab sebelumnya ("Latihan menandai kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menandai kunjungan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak langkah untuk dipakai pada bab berikutnya, "Gabungan BFS dan DFS". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan bekal efisiensi untuk kajian kasus Bab 18. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
@@ -3868,460 +3549,420 @@
 <details>
 <summary><h2>Bab 17: Gabungan BFS dan DFS</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca graf; Menelusuri dua cara; Membandingkan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan BFS dan DFS sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Banyak persoalan graf kompleks memadukan kekuatan BFS dan DFS dalam satu alur kerja: misalnya memakai DFS untuk mendeteksi siklus atau mengurutkan tugas, lalu memakai BFS untuk mengukur jarak minimum atau memvalidasi lapisan keterhubungan. Rujukan utama bab: <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>; <a href="https://algs4.cs.princeton.edu/">Sedgewick &amp; Wayne (2011)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca graf</h3></summary>
+  <summary><h3>A. Mendeteksi komponen &amp; siklus (DFS) lalu jarak minimum (BFS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca graf secara tepat dalam rangkaian gabungan BFS dan DFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca graf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkai dua fase penelusuran berurutan pada satu graf tak berarah untuk memperoleh profil struktural lengkap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca graf dalam gabungan BFS dan DFS</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Fase 1 (DFS): hitung jumlah komponen k dan cek keberadaan siklus (sisi balik).</li>
+    <li>Fase 2 (BFS): dari simpul asal s pada komponen utama, hitung jarak terpendek d[v] dan diameter lokal.</li>
+    <li>Total biaya gabungan tetap O(|V| + |E|).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca graf sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — membaca graf — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menjalankan satu kali DFS dilanjutkan satu kali BFS hanya menggandakan faktor konstanta tanpa mengubah orde asimtotik O(|V| + |E|) (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca graf diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Reset array warna ke PUTIH sebelum memulai Fase 2 agar BFS tidak melewati simpul yang sudah HITAM dari DFS.</p>
   <ul>
-    <li>Berangkat dari definisi membaca graf pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Simpan hasil k dan status siklus dari Fase 1.</li>
+    <li>Reset warna dan jalankan BFS pada Fase 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca graf dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada membaca graf, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada graf 6 simpul {A,B,C,D,E,F}, E = {AB, BC, CA, DE, EF}: Fase 1 DFS menemukan k = 2 komponen dan 1 siklus (A-B-C-A). Fase 2 BFS dari A memberi jarak lokal {A:0, B:1, C:1} dan mengonfirmasi D, E, F tak terjangkau (∞).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca graf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca graf dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: jelaskan apa yang terjadi bila lupa mereset array warna antara Fase 1 dan Fase 2 (BFS langsung berhenti kosong!).</li>
+    <li>Latihan: sebutkan batas maksimum jarak lokal komponen K1 (1).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan BFS dan DFS. Ruang subbab berikutnya ("Menelusuri dua cara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penggabungan dua fase sekuensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca graf meletakkan bekal bagi seluruh rangkaian gabungan BFS dan DFS. Ke depan, hasilnya diteruskan ke "Menelusuri dua cara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca graf sebagai bahan mentahnya.</p>
+  <p>Dasar bagi pola validasi silang di Subbab 17B–C. Sumber: Cormen dkk. (2001).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca graf rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan BFS dan DFS. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ingat selalu mereset warna ke PUTIH di antara dua penelusuran terpisah; ini kesalahan integrasi paling sering pada alur multi-fase.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menelusuri dua cara</h3></summary>
+  <summary><h3>B. Memeriksa konsistensi hasil komponen BFS dan DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri dua cara secara tepat dalam rangkaian gabungan BFS dan DFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menelusuri dua cara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memakai kedua algoritma untuk saling mengaudit ketepatan partisi komponen pada graf manual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menelusuri dua cara dalam gabungan BFS dan DFS</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Himpunan simpul komponen K_i harus identik antara BFS dan DFS.</li>
+    <li>Jumlah total komponen k wajib sama.</li>
+    <li>Perbedaan sekecil apa pun menandakan ada sisi terlewat atau salah penandaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menelusuri dua cara sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (menelusuri dua cara) diurai lebih dulu, sebab kekeliruan pada gabungan BFS dan DFS umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat invarian keterhubungan menjamin partisi komponen hasil BFS selalu berimpit sempurna dengan partisi komponen hasil DFS (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menelusuri dua cara diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan daftar anggota komponen dari BFS dan DFS setelah mengurutkan tiap daftar.</p>
   <ul>
-    <li>Berangkat dari definisi menelusuri dua cara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Urutkan anggota K_i hasil BFS.</li>
+    <li>Urutkan anggota K_i hasil DFS lalu bandingkan satu per satu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menelusuri dua cara dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menelusuri dua cara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh pada Bab 17A: BFS memberi komponen {{A,B,C}, {D,E,F}} dan DFS juga memberi {{A,B,C}, {D,E,F}}. Walau urutan kunjungan internal berbeda (A,B,C vs A,C,B), himpunannya identik.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menelusuri dua cara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menelusuri dua cara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: audit bila BFS memberi {{A,B},{C,D,E}} sementara DFS memberi {{A,B,C},{D,E}} (pasti ada salah satu penelusuran yang salah membaca sisi BC atau CD).</li>
+    <li>Latihan: sebutkan hal yang tidak wajib sama di antara keduanya (nilai jarak/tinggi pohon).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan BFS dan DFS. Ruang subbab sebelumnya ("Membaca graf") dan subbab berikutnya ("Membandingkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur audit silang manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca graf" sebagai bekal masuk; tanpa bekal itu, menelusuri dua cara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menelusuri dua cara sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pada alur kerja gabungan untuk digraf di Subbab 17C. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan</h3></summary>
+  <summary><h3>C. Alur gabungan digraf: uji DAG (DFS) lalu jarak lapisan (BFS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan secara tepat dalam rangkaian gabungan BFS dan DFS. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjalankan pemeriksaan asiklik dengan DFS diikuti perhitungan jarak tahapan minimum dengan BFS pada proyek DAG.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dalam gabungan BFS dan DFS</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Langkah 1 (DFS): pastikan tidak ada ketergantungan melingkar (back edge = 0).</li>
+    <li>Langkah 2 (DFS): catat urutan topologis f[u] menurun.</li>
+    <li>Langkah 3 (BFS): hitung kedalaman tahapan minimum dari simpul awal proyek s.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — membandingkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menggabungkan validasi DAG dari DFS dengan lapis jarak BFS memungkinkan kita mengetahui sekaligus kelayakan jadwal dan panjang tahapan kritis tak berbobot (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan.</p>
+  <p>Hentikan alur di Langkah 1 bila ditemukan siklus berarah; perbaiki dulu dependensinya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan DAG sebelum menghitung lapisan BFS.</li>
+    <li>Bandingkan posisi di urutan topologis dengan lapisan BFS d[v].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan BFS dan DFS yang memuat membandingkan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada membandingkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh proyek {A→B, A→C, B→D, C→D}: Langkah 1 bebas siklus (DAG). Langkah 2 urutan topologis A, C, B, D. Langkah 3 BFS dari A memberi lapisan d = {A:0, B:1, C:1, D:2} (minimal 2 gelombang pengerjaan paralel).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: tambahkan sisi D→A; langkah mana yang langsung berhenti? (Langkah 1, siklus berarah).</li>
+    <li>Latihan: hitung banyak gelombang minimum bila ada sisi A→E→F→D (tetap 2 gelombang ke D karena BFS mengambil jalur terpendek lewat B/C; untuk lintasan terpanjang proyek dipakai CPM/bobot).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan BFS dan DFS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menelusuri dua cara") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jarak terpanjang jalur kritis proyek berbobot tidak dicakup di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri dua cara" sebagai bekal masuk; tanpa bekal itu, membandingkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memperjelas batas gabungan BFS+DFS pada digraf. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perbandingan jalur hasil BFS dan DFS pada satu pasangan (s, t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan BFS dan DFS. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi selisih panjang jalur antara keluaran BFS dan keluaran DFS untuk sepasang simpul yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gabungan BFS dan DFS</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hitung selisih panjang: ΔL = |P_DFS| - |P_BFS| ≥ 0.</li>
+    <li>Selisih nol terjadi pada graf pohon atau saat DFS kebetulan menempuh jalur terpendek.</li>
+    <li>Selisih besar sering muncul pada graf padat berorde tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan BFS dan DFS, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk setiap graf tak berarah dan setiap pasangan terhubung (s, t), panjang jalur pohon BFS selalu kurang dari atau sama dengan jalur pohon DFS (Sedgewick &amp; Wayne, 2011).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Rekonstruksi kedua jalur memakai masing-masing array π, lalu hitung jumlah sisinya.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat |P_BFS| = d[t].</li>
+    <li>Catat |P_DFS| = jumlah sisi dari s ke t di pohon DFS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan BFS dan DFS diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh pada graf 6 simpul Bab 2D/3D (s=A, t=F): |P_BFS| = 3 (A-B-D-F) sedangkan |P_DFS| = 4 (A-B-C-E-F). Selisih ΔL = 1 sisi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: hitung ΔL pada graf lengkap K_6 mulai dari A ke F dengan urutan alfabet (|P_BFS| = 1, |P_DFS| = 5 → ΔL = 4).</li>
+    <li>Latihan: sebutkan kapan ΔL selalu 0 untuk semua pasangan (graf pohon).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan BFS dan DFS. Ruang subbab sebelumnya ("Membandingkan") dan subbab berikutnya ("Memeriksa antrean tumpukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan kuantitatif sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa antrean tumpukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan BFS dan DFS dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup kajian perbandingan dan siap masuk kajian kasus utama Bab 18. Sumber: Sedgewick &amp; Wayne (2011).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa antrean tumpukan</h3></summary>
+  <summary><h3>E. Ringkasan kesiapan menuju kajian kasus dan buku berikutnya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa antrean tumpukan secara tepat dalam rangkaian gabungan BFS dan DFS. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa antrean tumpukan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan penguasaan seluruh konsep Buku 28 sekaligus menghubungkannya ke buku lanjutan di rumpun 05.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa antrean tumpukan dalam gabungan BFS dan DFS</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konsep inti tuntas: BFS, DFS, pohon penelusuran, jarak tak berbobot, deteksi siklus, graf terputus, digraf/DAG, dan kompleksitas.</li>
+    <li>Penerapan akhir dirangkum pada kajian kasus penyebaran informasi (Bab 18).</li>
+    <li>Optimasi jalur berbobot dilanjutkan ke Buku 27 (Dijkstra).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa antrean tumpukan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — memeriksa antrean tumpukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan BFS dan DFS. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penguasaan penuh penelusuran dasar menjadi prasyarat esensial bagi seluruh algoritma graf tingkat lanjut dalam kurikulum Matematika Diskrit (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa antrean tumpukan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tinjau daftar 4 indikator kesiapan sebelum masuk Bab 18.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa antrean tumpukan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Mampu membuat tabel BFS lengkap bebas duplikasi.</li>
+    <li>Mampu membuat tabel DFS dengan d/f sesuai Teorema Kurung.</li>
+    <li>Mampu mendeteksi siklus tak berarah maupun berarah.</li>
+    <li>Mampu menghitung biaya O(|V|+|E|) vs O(|V|^2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa antrean tumpukan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memeriksa antrean tumpukan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Semua 4 indikator akan diuji langsung sekaligus dalam kajian kasus penyebaran informasi 8 simpul pada Bab 18.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa antrean tumpukan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa antrean tumpukan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: pilih satu konsep paling menantang dan ulang satu contoh dari Bab 13 atau 14.</li>
+    <li>Latihan: catat perbedaan batas Buku 25, Buku 27, dan Buku 28.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan BFS dan DFS. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rangkuman transisi sebelum bab studi kasus akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa antrean tumpukan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan BFS dan DFS untuk dipakai pada bab berikutnya, "Kajian kasus penyebaran informasi". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa antrean tumpukan sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 17 langsung ke kajian kasus Bab 18. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penyebaran informasi</h2></summary>
+<summary><h2>Bab 18: Kajian Kasus Penyebaran Informasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penelusuran Graf: BFS dan DFS" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca jaringan; Menelusuri; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penyebaran informasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menerapkan seluruh alat Buku 28 pada satu studi kasus terpadu: memodelkan penyebaran informasi di jaringan komunikasi 8 orang (2 klaster terpisah), menghitung gelombang sebaran per jam via BFS, mendeteksi jalur putaran via DFS, mengevaluasi biaya, dan merumuskan rekomendasi penambahan tautan. Rujukan utama bab: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>; <a href="https://users.dcc.uchile.cl/~voyanede/cc4102/introduction.to.Algorithms.pdf">Cormen dkk. (2001)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca jaringan</h3></summary>
+  <summary><h3>A. Spesifikasi jaringan komunikasi dan pemodelan graf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jaringan secara tepat dalam rangkaian kajian kasus penyebaran informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca jaringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerjemahkan data pertemanan 8 orang ke dalam graf tak berarah G = (V, E) beserta asumsi laju penyebaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jaringan dalam kajian kasus penyebaran informasi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>V = {A, B, C, D, E, F, G, H} (8 anggota).</li>
+    <li>E = {AB, AC, BC, BD, CE, DE, FG, GH} (8 saluran langsung).</li>
+    <li>Asumsi: pesan diteruskan ke seluruh kontak langsung dalam tepat 1 jam (bobot seragam = 1 jam).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca jaringan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — membaca jaringan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyebaran informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan asumsi waktu penerusan seragam 1 jam per saluran, lapisan jarak BFS d[v] persis sama dengan jam pertama anggota v menerima informasi (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca jaringan.</p>
+  <p>Tulis daftar ketetanggaan alfabetis seluruh 8 anggota sebelum memulai penelusuran.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca jaringan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Cek derajat tiap simpul dan verifikasi Lemma Jabat Tangan: Σ deg = 16 = 2×8.</li>
+    <li>Tetapkan pengirim pertama s = A pada jam t = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyebaran informasi yang memuat membaca jaringan: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada membaca jaringan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Daftar tetangga: A:[B,C], B:[A,C,D], C:[A,B,E], D:[B,E], E:[C,D], F:[G], G:[F,H], H:[G]. Terlihat 2 kelompok terpisah sejak pemeriksaan awal!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca jaringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca jaringan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: sebutkan anggota dengan kontak terbanyak (B dan C, masing-masing 3).</li>
+    <li>Latihan: hitung rata-rata derajat graf (16/8 = 2).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penyebaran informasi. Ruang subbab berikutnya ("Menelusuri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model deterministik ideal tanpa penolakan pesan atau jeda acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca jaringan meletakkan bekal bagi seluruh rangkaian kajian kasus penyebaran informasi. Ke depan, hasilnya diteruskan ke "Menelusuri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca jaringan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi masukan langsung untuk simulasi gelombang BFS Subbab 18B. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menelusuri</h3></summary>
+  <summary><h3>B. Simulasi gelombang sebaran informasi dengan BFS dari A</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri secara tepat dalam rangkaian kajian kasus penyebaran informasi. Pada akhir subbab, pembaca sanggup membedakan menelusuri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyebaran informasi.</p>
+  <p>Melacak jam penerimaan pesan tiap anggota memakai tabel antrean BFS 5 kolom hingga antrean kosong.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menelusuri dalam kajian kasus penyebaran informasi</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>t = 0 jam: {A}.</li>
+    <li>t = 1 jam: {B, C}.</li>
+    <li>t = 2 jam: {D, E}.</li>
+    <li>Simpul {F, G, H} tetap PUTIH (tidak terjangkau dari A).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menelusuri, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — menelusuri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penyebaran informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Simulasi BFS membuktikan 5 dari 8 anggota menerima pesan dalam maksimum 2 jam, sedangkan 3 anggota sisanya tidak pernah menerima info tanpa jembatan eksternal (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menelusuri.</p>
+  <p>Jalankan tabel antrean mulai Q = [A] hingga kosong; catat setiap sisi silang.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menelusuri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Dequeue A → B(1,A), C(1,A).</li>
+    <li>Dequeue B → D(2,B); C dilewati (cross).</li>
+    <li>Dequeue C → E(2,C). Dequeue D → E dilewati (cross). Dequeue E → selesai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyebaran informasi yang memuat menelusuri: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menelusuri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Profil waktu tiba (d): A=0 jam, B=1 jam, C=1 jam, D=2 jam, E=2 jam, F=∞, G=∞, H=∞. Jalur tercepat ke E: A → C → E (2 jam).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menelusuri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menelusuri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Latihan: sebutkan dua sisi silang dalam komponen pertama ({BC, DE}).</li>
+    <li>Latihan: jika informasi dimulai dari D, berapa jam maksimum agar {A,B,C,D,E} tahu? (2 jam).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penyebaran informasi. Ruang subbab sebelumnya ("Membaca jaringan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi berfokus pada satu sumber awal A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jaringan" sebagai bekal masuk; tanpa bekal itu, menelusuri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dilanjutkan oleh analisis siklus dan komponen via DFS pada Subbab 18C. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Audit komponen dan siklus redundansi dengan DFS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus penyebaran informasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyebaran informasi.</p>
+  <p>Menjalankan DFS menyeluruh (loop luar) untuk memastikan jumlah klaster dan menemukan siklus penguat jalur cadangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus penyebaran informasi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Komponen 1 (akar A): {A, B, C, D, E} — mengandung siklus.</li>
+    <li>Komponen 2 (akar F): {F, G, H} — berupa lintasan tanpa siklus (pohon).</li>
+    <li>Siklus menjamin pesan tetap sampai walau satu saluran putus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penyebaran informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penggunaan DFS loop luar memetakan struktur redundansi sekaligus mengonfirmasi hasil partisi komponen BFS (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jalankan DFS alfabetis dari A, lalu lanjutkan loop luar dari F.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>DFS(A): A(1)→B(2)→C(3)→E(4)→D(5), tutup D(6), E(7), C(8), B(9), A(10). Back edge: {CA, DB}.</li>
+    <li>DFS(F): F(11)→G(12)→H(13), tutup H(14), G(15), F(16). Tanpa siklus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Ringkasan DFS: max f = 16 = 2×8 (sah). K1 memiliki 2 sisi balik ({CA, DB}), sehingga aman dari putusnya 1 tautan. K2 tidak memiliki siklus sama sekali (putus 1 tautan membelah K2).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: sebutkan siklus yang ditutup back edge CA (A-B-C-A, panjang 3).</li>
+    <li>Latihan: sebutkan satu tautan paling rentan di K2 (FG dan GH, keduanya jembatan).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penyebaran informasi. Ruang subbab sebelumnya ("Menelusuri") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit berbatas pada analisis topologi dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus penyebaran informasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyiapkan rekomendasi intervensi pada Subbab 18D. Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Rekomendasi penambahan satu tautan untuk cakupan penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penyebaran informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih lokasi satu tautan baru paling efektif agar pesan dari A menjangkau seluruh 8 orang dengan waktu maksimum terpendek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penyebaran informasi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menambah 1 tautan antar K1 dan K2 menyatukan graf menjadi k = 1.</li>
+    <li>Opsi 1: hubungkan D–F (simpul terjauh ke ujung K2) → waktu ke H = 2+1+2 = 5 jam.</li>
+    <li>Opsi 2: hubungkan C–G (simpul tengah ke pusat K2) → waktu ke F dan H = 1+1+1 = 3 jam!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penyebaran informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menghubungkan simpul tengah komponen sumber (C) ke pusat komponen terpisah (G) meminimalkan jarak maksimum global (eksentrisitas A turun dari ∞ menjadi 3 jam) (Rosen, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan nilai max d[v] dari A pada beberapa kandidat tautan penghubung.</p>
   <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Uji opsi tautan E–F: d[H] = 2 + 1 + 2 = 5 jam.</li>
+    <li>Uji opsi tautan B–G: d[F] = d[H] = 1 + 1 + 1 = 3 jam.</li>
+    <li>Uji opsi tautan C–G: d[F] = d[H] = 1 + 1 + 1 = 3 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penyebaran informasi diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Rekomendasi terbaik: tambahkan tautan B–G atau C–G. Seluruh 8 anggota menerima pesan dari A dalam maksimal 3 jam (hemat 2 jam penuh dibanding tautan ujung D–F atau E–F!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Latihan: jika tautan yang ditambahkan adalah A–G, berapa waktu maksimum baru dari A ke seluruh 8 anggota? (2 jam: B,C,G di jam 1; D,E,F,H di jam 2!).</li>
+    <li>Latihan: jelaskan mengapa A–G lebih optimal bila sumber selalu A.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penyebaran informasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis berbasis sumber tetap A; untuk sumber acak dipertimbangkan pusat graf.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus penyebaran informasi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mendemonstrasikan nilai praktis analisis BFS/DFS dalam perancangan jaringan. Sumber: Rosen (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat urutan</h3></summary>
+  <summary><h3>E. Evaluasi keterbatasan model, biaya skala, dan penutup Buku 28</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat urutan secara tepat dalam rangkaian kajian kasus penyebaran informasi. Pada akhir subbab, pembaca sanggup membedakan mencatat urutan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyebaran informasi.</p>
+  <p>Mengevaluasi biaya komputasi bila jaringan membesar serta menutup batas cakupan Buku 28 dengan rapi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat urutan dalam kajian kasus penyebaran informasi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Biaya kasus 8 simpul: |V| + 2|E| = 8 + 16 = 24 operasi dasar (adjacency list).</li>
+    <li>Bila jaringan tumbuh 1.000× (n = 8.000, jarang): waktu tetap linear ~24.000 operasi.</li>
+    <li>Batas akhir: jika saluran punya waktu tunda berbeda (mis. 5 menit vs 40 menit), beralih ke Dijkstra (Buku 27).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (mencatat urutan) diurai lebih dulu, sebab kekeliruan pada kajian kasus penyebaran informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gabungan pemodelan graf, simulasi BFS, audit siklus DFS, dan analisis biaya linear O(|V| + |E|) memberikan kerangka analisis jaringan yang lengkap dan terukur (Cormen dkk., 2001).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat urutan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Simpulkan seluruh capaian kajian kasus dalam satu paragraf akhir yang menyebut batas asumsi.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat bahwa model mengasumsikan laju seragam 1 jam.</li>
+    <li>Petakan langkah lanjutan ke Buku 27 (jalur terpendek berbobot).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat urutan dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada mencatat urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penutup kasus: dengan tautan baru C–G, 8/8 simpul terjangkau (100%), max waktu sebar dari A turun dari ∞ menjadi 3 jam, dan 24 operasi dasar cukup untuk memverifikasi seluruh jaringan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Latihan: hitung banyak operasi dasar jika jaringan diperluas menjadi 80 simpul dan 80 saluran (240 operasi).</li>
+    <li>Latihan: sebutkan perbedaan paling pokok antara hasil Buku 28 (BFS) dan Buku 27 (Dijkstra).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyebaran informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Buku 28 secara utuh tanpa mencuri algoritma Dijkstra Buku 27.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat urutan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Pohon, Algoritma, dan Optimasi Graf. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat urutan sebagai bahan mentahnya.</p>
+  <p>Menjadi penutup resmi Buku 28 (Penelusuran Graf: BFS dan DFS). Sumber: Cormen dkk. (2001).</p>
 
   </details>
 
