@@ -1,2845 +1,3826 @@
 <h1>Pinjaman dan Skedul Angsuran</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA | Cabang 07. Matematika Keuangan | Rumpun 03. Pinjaman, Amortisasi, dan Penyusutan | Berkas: <code>Blueprint Buku 10.md</code> | No. Tracker: 229 (Baris 236)</p>
-
-<p><strong>Batas Cakupan:</strong> Buku ini membahas pemodelan matematis pinjaman langsung, persamaan nilai, angsuran tetap, rekurensi skedul, dekomposisi bunga-pokok, saldo tertunggak (metode prospektif dan retrospektif), uang muka dan rasio LTV, masa tenggang, pembayaran <em>balloon</em> dan <em>drop payment</em>, pelunasan dipercepat, skema pokok tetap vs. anuitas, perubahan suku bunga (<em>repricing</em>), perhitungan APR menurut metode aktuaria Regulation Z, aturan klasik <em>Merchant's Rule</em> dan <em>U.S. Rule</em>, audit pembulatan, serta studi kasus KKB dan KPR. Analisis <em>refinancing</em> dan konsolidasi utang tingkat lanjut berada di Buku 11, sedangkan <em>sinking fund</em> dan metode penyusutan aset tetap berada di Buku 12.</p>
-
-<p><strong>Profil Pembaca &amp; Prasyarat:</strong> Mahasiswa matematika keuangan, aktuaria, ekonomi, serta praktisi analis kredit dan perencana keuangan yang telah menguasai nilai waktu uang dasar, bunga majemuk nominal/efektif, dan anuitas dasar.</p>
-
 <h2>Daftar Bab Buku 10</h2>
 
-<ul>
-  <li>Bab 1: Anatomi Kontrak Pinjaman, Pokok, dan Konvensi Bunga (5 subbab)</li>
-  <li>Bab 2: Persamaan Nilai Pinjaman dan Suku Bunga Periodik (6 subbab)</li>
-  <li>Bab 3: Angsuran Tetap (Level-Payment) dan Penentuan Cicilan (5 subbab)</li>
-  <li>Bab 4: Skedul Angsuran dan Rekurensi Saldo Pinjaman (5 subbab)</li>
-  <li>Bab 5: Dekomposisi Bagian Bunga dan Bagian Pokok Tiap Periode (6 subbab)</li>
-  <li>Bab 6: Saldo Pinjaman Tertunggak dengan Metode Prospektif (5 subbab)</li>
-  <li>Bab 7: Saldo Pinjaman Tertunggak dengan Metode Retrospektif (5 subbab)</li>
-  <li>Bab 8: Kesetaraan Prospektif-Retrospektif dan Rekonsiliasi Audit (5 subbab)</li>
-  <li>Bab 9: Pinjaman dengan Uang Muka (Down Payment) dan Rasio LTV (6 subbab)</li>
-  <li>Bab 10: Masa Tenggang (Grace Period), Bunga Ditangguhkan, dan Kapitalisasi (5 subbab)</li>
-  <li>Bab 11: Pembayaran Balloon dan Drop Payment pada Akhir Tenor (5 subbab)</li>
-  <li>Bab 12: Pembayaran Dipercepat, Pelunasan Sebagian, dan Pemangkasan Tenor (5 subbab)</li>
-  <li>Bab 13: Pinjaman Pokok Tetap (Equal Principal) vs. Anuitas Tetap (5 subbab)</li>
-  <li>Bab 14: Perubahan Suku Bunga (Repricing) dan Suku Bunga Mengambang (5 subbab)</li>
-  <li>Bab 15: Biaya Provisi, Administrasi, dan Perhitungan APR Menurut Metode Aktuaria (5 subbab)</li>
-  <li>Bab 16: Aturan Merchant's Rule dan U.S. Rule pada Pembayaran Tidak Teratur (5 subbab)</li>
-  <li>Bab 17: Konstruksi Tabel Skedul Pinjaman dan Audit Pembulatan Akhir (6 subbab)</li>
-  <li>Bab 18: Studi Kasus Kredit Kendaraan Bermotor dan Bunga Flat vs. Efektif (5 subbab)</li>
-  <li>Bab 19: Studi Kasus Kredit Pemilikan Rumah (KPR) dan Kemampuan Bayar (DTI) (5 subbab)</li>
-  <li>Bab 20: Verifikasi Lintas-Metode, Sensitivitas Total Bunga, dan Panduan Implementasi (5 subbab)</li>
-</ul>
+<p><strong>Batas Cakupan:</strong> pinjaman — pokok, bunga, dan skedul angsuran: angsuran tetap, bagian bunga-pokok tiap pembayaran, saldo tertunggak dengan metode prospektif serta retrospektif, uang muka, masa tenggang, pembayaran ekstra, provisi, pelunasan akhir drop/balloon, refinancing, serta kajian kasus pinjaman usaha; anuitas level murni menjadi milik Buku 06 dan valuasi obligasi berada di rumpun 04.</p>
+
+<p><strong>Pustaka Rujukan Utama:</strong> <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017), <em>Mathematics of Investment and Credit</em> (7th ed.)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019), <em>Mathematical Interest Theory</em> (3rd ed.)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022), <em>Principles of Managerial Finance</em> (16th ed.)</a>.</p>
 
 <details>
-<summary><h2>Bab 1: Anatomi Kontrak Pinjaman, Pokok, dan Konvensi Bunga</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menetapkan istilah kontrak, parameter pokok, konvensi tanggal jatuh tempo, dan basis suku bunga sebelum memasuki persamaan nilai.</p>
+<summary><h2>Bab 1: Gagasan Pinjaman dan Amortisasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab pembuka mengenalkan anatomi pinjaman—pokok awal L, tingkat bunga efektif i, tenor n, serta pemisahan porsi bunga dan pokok dalam tiap pembayaran. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Pokok pinjaman, pencairan bersih, dan tanggal nilai</h3></summary>
+  <summary><h3>A. Komponen utama pinjaman: pokok, bunga, tenor, angsuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedakan nominal pokok kontrak dari dana bersih yang diterima debitur pada tanggal pencairan serta menetapkan tanggal acuan perhitungan bunga.</p>
+  <p>Mengidentifikasi keempat parameter dasar setiap kontrak pinjaman.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Identifikasi nominal pokok bruto ($L$) pada akad kredit.</li>
-      <li>Pembedaan dana bersih diterima ($L_{\text{bersih}}$) setelah potongan biaya muka.</li>
-      <li>Penetapan tanggal nilai ($t=0$) sebagai titik awal argo bunga pinjaman.</li>
-      <li>Pemisahan pencairan tunggal dari pencairan bertahap pada proyek konstruksi.</li>
+    <li>L: pokok pinjaman awal di t = 0.</li>
+    <li>i: bunga efektif per periode pembayaran.</li>
+    <li>n: banyak periode angsuran; R: besar angsuran.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok pinjaman $L$ (satuan rupiah) menyatakan nilai awal kewajiban kontraktual pada $t=0$. Dana bersih $L_{\text{bersih}} = L - F$ dengan $F$ sebagai biaya muka yang dipotong langsung saat pencairan.</p>
+  <p>Amortisasi adalah proses pelunasan pokok dan bunga pinjaman secara bertahap lewat rangkaian pembayaran periodik (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun garis waktu dari $t=0$ hingga $t=n$, catat $L$ sebagai arus masuk debitur, $F$ sebagai arus keluar di $t=0$, dan cocokkan tanggal mulai bunga dengan klausul akad. [S1] [S2]</p>
+  <p>Catat L, i, n, dan frekuensi pembayaran di baris pertama lembar kerja.</p>
+  <ul>
+    <li>Pastikan i sudah disesuaikan dengan frekuensi angsuran.</li>
+    <li>Bedakan pokok diterima L dari total uang yang dikembalikan n·R.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kontrak Rp120.000.000,00 dengan potongan provisi 1,5% (Rp1.800.000,00) menghasilkan $L_{\text{bersih}} = \text{Rp118.200.000,00}$, namun kewajiban dasar amortisasi tetap dihitung dari $L = \text{Rp120.000.000,00}$. Latihan: Jika pinjaman Rp85.000.000,00 dikenai potongan administrasi Rp1.275.000,00, tentukan $L_{\text{bersih}}$ dan rasio $F/L$.</p>
+  <p>Pinjaman L = 100.000, i = 8%/thn, n = 5 thn menghasilkan angsuran tetap R = 25.045,65/thn (total bayar = 125.228,23).</p>
+  <ul>
+    <li>Hitung total beban bunga (total bayar - L = 25.228,23).</li>
+    <li>Identifikasi satuan periode bila angsuran bulanan.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas struktur nominal awal pada $t=0$; perhitungan suku bunga efektif akibat potongan biaya muka (APR) dibahas terpisah pada Bab 15.</p>
+  <p>Dasar anatomi pinjaman; teori anuitas level murni berada di Buku 06.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi bagi persamaan nilai pinjaman di Bab 2 serta analisis biaya provisi di Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung cicilan bulanan dari dana bersih $L_{\text{bersih}}$ alih-alih dari pokok kontrak $L$ ketika provisi dipotong di muka, sehingga cicilan meleset dari tabel resmi bank.</p>
+  <p>Fondasi seluruh skedul angsuran Bab 2–18.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Konvensi tanggal jatuh tempo dan periode pembayaran</h3></summary>
+  <summary><h3>B. Beda bunga efektif, nominal (APR), dan bunga flat</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan panjang interval antar-pembayaran ($1/m$ tahun) secara konsisten serta menangani tanggal jatuh tempo pada akhir bulan pendek.</p>
+  <p>Membedakan perhitungan bunga atas sisa saldo (efektif/anuitas) dari bunga flat atas pokok awal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penetapan frekuensi bayar tahunan $m$ (bulanan $m=12$, triwulanan $m=4$, semesteran $m=2$).</li>
-      <li>Aturan akhir bulan untuk tanggal 29, 30, dan 31 saat melewati bulan Februari.</li>
-      <li>Perbedaan interval reguler dan periode pertama yang lebih pendek atau panjang (<em>odd first period</em>).</li>
-      <li>Dampak hari libur perbankan terhadap geseran tanggal setor aktual.</li>
+    <li>Bunga efektif dihitung dari sisa saldo berjalan B_{t-1}.</li>
+    <li>Bunga flat dihitung tetap dari pokok awal L sehingga tarif efektif sebenarnya jauh lebih tinggi.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Frekuensi pembayaran $m \in \{1,2,4,12,26,52\}$ menentukan jumlah periode dalam satu tahun. Panjang periode satuan (<em>unit-period</em>) dilambangkan $\Delta t = 1/m$ tahun sesuai konvensi Regulation Z.</p>
+  <p>Tarif bunga flat r_flat selama n bulan mendekati hampir dua kali tarif efektif tahunan yang setara (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Petakan setiap jatuh tempo $t_k$ untuk $k=1,\dots,n$. Bila kontrak dimulai tanggal 31 Januari dengan pembayaran bulanan, tetapkan konvensi akhir bulan (28/29 Februari, 31 Maret, 30 April) secara seragam. [S4] [S1]</p>
+  <p>Selalu konversi penawaran bunga flat ke bunga efektif sebelum membandingkan dua bank.</p>
+  <ul>
+    <li>Hitung total pembayaran opsi flat.</li>
+    <li>Hitung tingkat bunga efektif dari persamaan nilai.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kredit 36 bulan yang cair 30 Desember 2026 dengan angsuran tiap akhir bulan memiliki jatuh tempo kedua pada 28 Februari 2027 (bukan tahun kabisat) dan berakhir 30 Desember 2029. Latihan: Tentukan lima tanggal jatuh tempo pertama untuk pinjaman kuartalan yang cair 31 Mei 2027.</p>
+  <p>Pinjaman 12.000 selama 12 bln dengan bunga flat 1%/bln menagih bunga 120/bln (cicilan 1.120/bln). Bunga efektif riilnya ≈ 1,80%/bln (~23,9%/thn!).</p>
+  <ul>
+    <li>Hitung total bunga opsi flat (1.440).</li>
+    <li>Jelaskan mengapa pokok terus berkurang namun bunga flat tidak ikut turun.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas denda keterlambatan harian atau restrukturisasi gagal bayar; fokus terbatas pada penetapan kalender kontraktual reguler.</p>
+  <p>Hanya mengenalkan kontras dasar flat vs efektif.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mengacu pada penetapan tanggal nilai Bab 1A dan digunakan langsung pada pemilihan suku bunga periodik Bab 2B.</p>
+  <p>Melindungi pembaca dari salah banding penawaran kredit.</p>
+
   <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh bulan selalu tepat 30 hari pada perhitungan bunga harian aktual, sehingga terjadi selisih bunga pada Februari dan bulan 31 hari.</p>
+  <p>Jangan pernah membandingkan langsung angka 1% flat dengan 1% efektif; keduanya adalah ukuran yang sama sekali berbeda.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Klasifikasi sistem bunga pada kontrak kredit ritel dan korporasi</h3></summary>
+  <summary><h3>C. Prinsip nilai sekarang: L = PV seluruh angsuran</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedakan mekanisme bunga efektif majemuk, bunga nominal $i^{(m)}$, bunga <em>flat</em>, dan bunga <em>add-on</em> dalam dokumen penawaran pinjaman.</p>
+  <p>Menghubungkan pinjaman langsung dengan persamaan nilai Buku 09 di tanggal fokus t = 0.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Bunga efektif periodik $i$ yang bekerja pada sisa saldo berjalan.</li>
-      <li>Konversi bunga nominal tahunan $i^{(m)}$ yang dimajemukkan $m$ kali per tahun.</li>
-      <li>Struktur bunga <em>flat</em> yang selalu dikalikan pokok awal $L$.</li>
-      <li>Implikasi keterbandingan biaya pinjaman lintas lembaga keuangan.</li>
+    <li>Sisi kiri: pokok L diterima hari ini.</li>
+    <li>Sisi kanan: jumlah PV seluruh angsuran masa depan.</li>
+    <li>Jika saldo akhir t = n tepat nol, persamaan nilai terpenuhi.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Suku bunga nominal tahunan $i^{(m)}$ menghasilkan suku bunga periodik $i = i^{(m)}/m$ dan suku bunga efektif tahunan $i_{\text{eff}} = (1 + i^{(m)}/m)^m - 1$. Suku bunga <em>flat</em> $r_f$ menetapkan beban bunga konstan $L \cdot r_f / m$ per bulan.</p>
+  <p>Pada kontrak pinjaman standar tanpa biaya lain, berlaku L = Σ_{t=1}^n R_t (1 + i)^{-t} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa klausul akad untuk mengidentifikasi basis perkalian bunga: apakah dikalikan sisa saldo $B_{t-1}$ (efektif/anuitas) atau dikalikan pokok awal $L$ (<em>flat</em>). Konversikan semua penawaran ke $i_{\text{eff}}$ sebelum membandingkan. [S1] [S3]</p>
+  <p>Gunakan persamaan nilai ini sebagai jangkar saat memodifikasi jadwal angsuran.</p>
+  <ul>
+    <li>Tulis L di sisi kiri.</li>
+    <li>Pastikan seluruh angsuran didiskontokan ke t = 0.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tawaran $i^{(12)} = 12\%$ setara dengan $i = 1\%$ per bulan dan $i_{\text{eff}} = (1{,}01)^{12} - 1 \approx 12{,}6825\%$ per tahun. Latihan: Hitung $i_{\text{eff}}$ untuk kredit dengan $i^{(4)} = 10\%$ dan bandingkan dengan $i^{(12)} = 9{,}9\%$.</p>
+  <p>Pada contoh L = 100.000, i = 8%, n = 5: 25.045,65 × a_{5,8%} = 25.045,65 × 3.992710 = 100.000,00.</p>
+  <ul>
+    <li>Uji perubahan i ke 10% (R naik ke 26.379,75).</li>
+    <li>Hubungkan rumus ini kembali ke Buku 06.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan penuh kredit kendaraan berbasis bunga <em>flat</em> versus efektif beserta pencarian IRR disajikan pada Bab 18.</p>
+  <p>Prinsip dasar pinjaman berlevel.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan istilah dasar Bab 1A dengan formulasi persamaan nilai di Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan begitu saja bunga nominal $i^{(12)} = 12\%$ dengan bunga efektif tahunan $12\%$, padahal pengmajemukan bulanan menaikkan biaya riil sebesar 0,6825 poin persentase.</p>
+  <p>Dasar bagi rumus angsuran tetap Bab 2.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Hak dan kewajiban pembayaran dalam skema amortisasi langsung</h3></summary>
+  <summary><h3>D. Jenis pola pelunasan: amortisasi, pokok tetap, sinking fund</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip dasar pelunasan amortisasi langsung di mana setiap cicilan sekaligus melunasi bunga berjalan dan mengurangi saldo pokok.</p>
+  <p>Mengenal tiga pola utama pelunasan pinjaman dalam praktik perbankan dan korporasi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Posisi hukum debitur dan kreditur atas jadwal arus kas yang mengikat.</li>
-      <li>Urutan alokasi setiap pembayaran masuk: bunga jatuh tempo lebih dahulu, lalu reduksi pokok.</li>
-      <li>Syarat keberhasilan pelunasan tepat nol pada akhir tenor $t=n$.</li>
-      <li>Perbedaan mendasar amortisasi langsung dari skema <em>sinking fund</em>.</li>
+    <li>Amortisasi angsuran tetap: R konstan, porsi bunga turun, pokok naik.</li>
+    <li>Pelunasan pokok tetap: pokok L/n konstan, total angsuran turun.</li>
+    <li>Sinking fund: hanya bayar bunga periodik, pokok dikumpulkan di dana terpisah.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam amortisasi langsung, pembayaran $R_t$ pada periode $t$ dipecah menjadi bagian bunga $I_t = i B_{t-1}$ dan bagian pokok $P_t = R_t - I_t$, dengan saldo baru $B_t = B_{t-1} - P_t$ dan kondisi batas $B_n = 0$.</p>
+  <p>Ketiga skema memiliki total PV tepat sama dengan L pada tingkat bunga i yang sama (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi setiap perjanjian pinjaman dengan tiga syarat: (1) $B_0 = L$, (2) $I_t$ dibayar tuntas tiap periode sehingga tidak menumpuk di luar kesepakatan, dan (3) $\sum_{t=1}^{n} P_t = L$. [S1] [S2]</p>
+  <p>Pilih skema sesuai profil kemampuan kas debitur.</p>
+  <ul>
+    <li>Jika butuh cicilan seragam → amortisasi.</li>
+    <li>Jika sanggup bayar besar di awal → pokok tetap.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp50.000.000,00 berbunga $i=1\%$ per bulan dengan pembayaran bulan pertama Rp2.500.000,00 mengalokasikan $I_1 = \text{Rp500.000,00}$ untuk bunga dan $P_1 = \text{Rp2.000.000,00}$ untuk pokok, sehingga $B_1 = \text{Rp48.000.000,00}$. Latihan: Hitung $I_2$, $P_2$, dan $B_2$ bila $R_2 = \text{Rp2.500.000,00}$.</p>
+  <p>Pada L = 100.000, i = 8%, n = 5: amortisasi menagih total bunga 25.228,23, sedangkan pokok tetap (20.000/thn) hanya menagih total bunga 24.000,00!</p>
+  <ul>
+    <li>Hitung bunga tahun ke-1 untuk kedua skema (sama-sama 8.000,00!).</li>
+    <li>Jelaskan mengapa total bunga pokok tetap lebih murah.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Skema <em>sinking fund</em> (tabungan pelunasan terpisah dengan bunga berbeda) berada di luar cakupan buku ini dan dibahas pada Buku 12.</p>
+  <p>Pengenalan ringkas tiga pola; sinking fund dibahas dalam bab khusus seri ini.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi anatomi kontrak Bab 1 dan menjadi pengantar bagi Bab 4 (skedul angsuran) serta Bab 5 (dekomposisi bunga-pokok).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangi pokok lebih dahulu sebelum menghitung bunga berjalan, sehingga total bunga selama tenor menjadi terlalu kecil dan melanggar definisi amortisasi baku.</p>
+  <p>Mengarah pada skedul amortisasi penuh di Bab 3.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Daftar periksa pemodelan awal sebelum menyusun skedul pinjaman</h3></summary>
+  <summary><h3>E. Batas cakupan terhadap anuitas dan valuasi obligasi</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menyusun daftar periksa input wajib agar model matematis pinjaman bebas dari ambiguitas kontrak dan siap diverifikasi ulang.</p>
+  <p>Menegaskan posisi Buku 10 di antara Buku 06–09 (anuitas &amp; persamaan nilai) dan Buku 14 (obligasi).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Kelengkapan enam parameter utama: $L$, $i^{(m)}$, $m$, $n$, tanggal cair, dan $F$.</li>
-      <li>Konfirmasi aturan pembulatan sen/rupiah serta perlakuan sisa pembulatan pada angsuran terakhir.</li>
-      <li>Verifikasi keberadaan uang muka, masa tenggang, atau <em>balloon payment</em>.</li>
-      <li>Pencatatan asumsi basis hari (30/360, <em>actual/365</em>, atau <em>actual/360</em>).</li>
+    <li>Rumus anuitas dasar milik Buku 06.</li>
+    <li>Skedul pinjaman, saldo prospektif/retrospektif, dan balloon milik Buku 10.</li>
+    <li>Harga dan amortisasi premi/diskonto obligasi milik rumpun 04.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Basis hari $\text{DCF} = d / D$ dengan $d$ jumlah hari dalam periode dan $D \in \{360, 365, 366\}$. Parameter wajib direkam dalam vektor kontrak $\theta = (L, i^{(m)}, m, n, F, \text{DCF})$.</p>
+  <p>Batas cakupan menjaga fokus Buku 10 sepenuhnya pada pelunasan kredit dan audit saldo utang (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum menghitung satu pun angka di lembar kerja, isi seluruh komponen $\theta$, tandai parameter implisit dengan sumber dokumen resminya, dan uji konsistensi satuan waktu antara $i$ dan $n$. [S2] [S4]</p>
+  <p>Gunakan rujukan silang saat berjumpa rumus faktor a_n.</p>
+  <ul>
+    <li>Fokus pada jadwal pokok-bunga.</li>
+    <li>Rujuk Buku 14 bila ada kupon dan nilai nominal terpisah.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Vektor kontrak KPR $\theta = (\text{Rp600.000.000,00},\ 9\%,\ 12,\ 180,\ \text{Rp6.000.000,00},\ \text{bulanan reguler})$ memaksa $i = 0{{,}}75\%$ per bulan dan $n=180$ bulan. Latihan: Susun vektor $\theta$ lengkap untuk kredit usaha 4 tahun dengan pembayaran semesteran dan provisi 0,75%.</p>
+  <p>Pinjaman rumah (KPR) dan kredit kendaraan adalah ranah inti Buku 10.</p>
+  <ul>
+    <li>Bedakan pinjaman amortisasi dari obligasi kupon tetap.</li>
+    <li>Lanjut ke Bab 2 (Angsuran Tetap).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup penilaian risiko kredit atau skor kelayakan debitur (SLIK); cakupan dibatasi pada parameter matematis skedul.</p>
+  <p>Menutup Bab 1.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 1 dan menjadi gerbang masukan bagi perumusan persamaan nilai di Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampurkan tenor tahunan $T=5$ langsung ke dalam rumus angsuran bulanan tanpa mengalikan $n = 12T = 60$.</p>
+  <p>Keterkaitan rumpun 02 ke rumpun 03.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Persamaan Nilai Pinjaman dan Suku Bunga Periodik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merumuskan fondasi matematis persamaan nilai di $t=0$ dan $t=n$ beserta penyelarasan frekuensi bunga terhadap periode pembayaran.</p>
+<summary><h2>Bab 2: Angsuran Tetap (Level Payment Amortization)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan rumus angsuran tetap R = L / a_n, konversi frekuensi bulanan, penentuan tenor n, dan dampak perubahan suku bunga terhadap cicilan. Rujukan utama bab: <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Prinsip persamaan nilai pada titik evaluasi $t=0$</h3></summary>
+  <summary><h3>A. Rumus angsuran tetap R = L / a_{n,i}</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merumuskan persamaan kesetimbangan antara nilai pinjaman di $t=0$ dan jumlah nilai sekarang seluruh pembayaran masa depan.</p>
+  <p>Menurunkan rumus pembayaran periodik tetap dari L = R · a_{n,i}.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Aksioma ekuivalensi nilai waktu uang pada satu tanggal fokal.</li>
-      <li>Representasi faktor diskonto $v = (1+i)^{-1}$ untuk setiap arus kas $R_t$.</li>
-      <li>Formulasi umum untuk pembayaran seragam maupun pembayaran berubah-ubah.</li>
-      <li>Interpretasi ekonomis residu nol saat seluruh cicilan didiskontokan.</li>
+    <li>a_{n,i} = [1 - (1+i)^{-n}] / i.</li>
+    <li>R = L · i / [1 - (1+i)^{-n}].</li>
+    <li>Sama dengan fungsi PMT pada kalkulator finansial.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor diskonto periodik $v = (1+i)^{-1}$. Persamaan nilai pinjaman di $t=0$ berbentuk $L = \sum_{t=1}^{n} R_t v^t$ untuk seluruh $t=1,\dots,n$.</p>
+  <p>Angsuran tetap R memenuhi R = L / a_{n,i} sehingga setiap periode melunasi bunga berjalan sekaligus mencicil sebagian pokok (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan tanggal fokal $t=0$, tentukan suku bunga periodik $i$ yang selaras dengan frekuensi pembayaran, kalikan tiap $R_t$ dengan $v^t$, lalu selesaikan parameter yang belum diketahui. [S1] [S2]</p>
+  <p>Hitung faktor a_{n,i} dengan 6 angka desimal sebelum membagi L.</p>
+  <ul>
+    <li>Hitung v^n = (1+i)^{-n}.</li>
+    <li>Bagi (1 - v^n) dengan i untuk a_n, lalu hitung L / a_n.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp10.000.000,00 dilunasi dengan dua pembayaran: Rp5.000.000,00 di $t=1$ dan $X$ di $t=2$ pada $i=10\%$ per tahun. Persamaan $10 = 5/1{,}1 + X/1{,}21$ memberi $X = \text{Rp6.600.000,00}$. Latihan: Hitung $X$ bila $t=2$ bernilai dua kali pembayaran $t=1$.</p>
+  <p>L = 100.000, i = 8%, n = 5 → a_{5,8%} = 3,992710 → R = 100.000 / 3,992710 = 25.045,65.</p>
+  <ul>
+    <li>Hitung R untuk L = 50.000, i = 10%, n = 4 (15.773,54).</li>
+    <li>Cek batas saat i mendekati 0 (R → L/n).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku ketika suku bunga $i$ tetap sepanjang tenor; kasus suku bunga berubah (<em>repricing</em>) dibahas pada Bab 14.</p>
+  <p>Pinjaman akhir periode (ordinary).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Membangun di atas parameter $\theta$ Bab 1E dan mendasari rumus anuitas tetap Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan arus kas berbeda waktu secara langsung tanpa faktor diskonto $v^t$, sehingga menyamakan Rp1 juta hari ini dengan Rp1 juta dua tahun mendatang.</p>
+  <p>Input utama untuk skedul angsuran Bab 3.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Penyelarasan frekuensi majemuk dan frekuensi pembayaran</h3></summary>
+  <summary><h3>B. Konversi angsuran bulanan dari bunga tahunan nominal</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengonversi suku bunga nominal berfrekuensi $p$ per tahun ke suku bunga periodik efektif yang cocok dengan pembayaran berfrekuensi $m$ per tahun.</p>
+  <p>Menyesuaikan L, i_m, dan total bulan N untuk kredit bulanan seperti KPR dan kredit kendaraan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Kasus selaras $p = m$ versus kasus tidak selaras $p \neq m$.</li>
-      <li>Identitas ekuivalensi $(1 + j)^m = (1 + i^{(p)}/p)^p$.</li>
-      <li>Penerapan pada KPR yang memiliki bunga majemuk semesteran tetapi cicilan bulanan.</li>
-      <li>Pencegahan kesalahan pembagian linear $i^{(p)}/m$ ketika $p \neq m$.</li>
+    <li>i_m = j^{(12)} / 12.</li>
+    <li>N = 12 × jumlah tahun.</li>
+    <li>Rumus sama: R_bln = L / a_{N, i_m}.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Suku bunga efektif per periode pembayaran: $j = (1 + i^{(p)}/p)^{p/m} - 1$, di mana $p$ frekuensi majemuk tahunan dan $m$ frekuensi pembayaran tahunan.</p>
+  <p>Seluruh perhitungan cicilan bulanan wajib memakai suku bunga efektif per bulan dan total banyaknya bulan (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung lebih dahulu basis efektif tahunan $i_{\text{eff}} = (1 + i^{(p)}/p)^p - 1$, kemudian tarik akar ke-$m$: $j = (1+i_{\text{eff}})^{1/m} - 1$. Gunakan $j$ di seluruh rumus anuitas. [S2] [S3]</p>
+  <p>Bagi bunga tahunan nominal dengan 12 dan kalikan tenor tahun dengan 12.</p>
+  <ul>
+    <li>Jangan mencampur tahun dengan bunga bulanan.</li>
+    <li>Gunakan minimal 6 desimal untuk i_m bila hasilnya pecahan berulang.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bunga nominal semesteran $i^{(2)} = 10\%$ dengan cicilan bulanan ($m=12$) memberi $j = (1{,}05)^{2/12} - 1 \approx 0{{,}}816485\%$ per bulan (bukan $10\%/12 = 0{{,}}833333\%$). Latihan: Cari suku bunga kuartalan ekuivalen dari $i^{(12)} = 9\%$.</p>
+  <p>Pinjaman L = 120.000, bunga 12%/thn nominal bulanan (i_m = 1%/bln), tenor 12 bln → R = 10.661,85/bln (total bayar = 127.942,26).</p>
+  <ul>
+    <li>Hitung total bunga 12 bulan (7.942,26).</li>
+    <li>Bandingkan bunga bulan pertama (1.200) vs total rata-rata.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konversi suku bunga kontinu ($\delta$) secara mendalam karena berada di cabang teori nilai waktu uang (Buku 01-05).</p>
+  <p>Konversi bulanan baku.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan penting dari klasifikasi bunga Bab 1C ke perhitungan cicilan Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi $i^{(2)} = 10\%$ langsung dengan $12$ untuk cicilan bulanan, yang mengakibatkan suku bunga efektif tahunan membengkak menjadi $10{,}471\%$ alih-alih $10{,}25\%$.</p>
+  <p>Dipakai pada hampir seluruh kredit konsumen.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Anuitas biasa (akhir periode) vs. anuitas di muka (awal periode)</h3></summary>
+  <summary><h3>C. Mencari plafon pinjaman maksimum dari kemampuan cicilan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedakan struktur arus kas pembayaran akhir periode (<em>ordinary annuity</em>) dari pembayaran awal periode (<em>annuity-due</em>) dan dampaknya terhadap nilai sekarang.</p>
+  <p>Membalik rumus menjadi L_max = R_mampu · a_{n,i} untuk menentukan batas utang sehat.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi $a_{\overline{n}|i}$ untuk pembayaran di $t=1,2,\dots,n$.</li>
-      <li>Definisi $\ddot{a}_{\overline{n}|i} = (1+i) a_{\overline{n}|i}$ untuk pembayaran di $t=0,1,\dots,n-1$.</li>
-      <li>Pengaruh pembayaran awal di $t=0$ yang langsung memangkas saldo pokok.</li>
-      <li>Contoh kontrak di dunia nyata: cicilan KPR standar vs. sewa guna usaha (<em>leasing</em>).</li>
+    <li>Ukur cicilan maksimum yang aman dari pendapatan.</li>
+    <li>Hitung L_max = R_mampu × a_{n,i}.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai sekarang anuitas biasa: $a_{\overline{n}|i} = (1 - v^n)/i$. Nilai sekarang anuitas di muka: $\ddot{a}_{\overline{n}|i} = (1+i) a_{\overline{n}|i} = 1 + a_{\overline{n-1}|i}$.</p>
+  <p>Membalik persamaan angsuran langsung memberi tahu besar pokok maksimum yang dapat didukung oleh anggaran bulanan R_mampu (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah angsuran pertama jatuh tempo pada saat serah terima ($t=0$) atau satu periode kemudian ($t=1$). Jika di $t=0$, bagi $L$ dengan $\ddot{a}_{\overline{n}|i}$. [S1] [S3]</p>
+  <p>Hitung faktor a_{n,i} terlebih dahulu lalu kalikan dengan cicilan maksimum.</p>
+  <ul>
+    <li>R_mampu = 5.000/bln, i_m = 1%, N = 12.</li>
+    <li>a_{12,1%} = 11.255077.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L = \text{Rp100.000.000,00}$, $i=1\%$, $n=24$: skema akhir periode memberi $R = Rp4.707.347,22$, sedangkan skema awal periode memberi $R_{\text{due}} = Rp4.660.739,82$. Latihan: Hitung selisih total kas yang dibayarkan selama 24 bulan antara keduanya.</p>
+  <p>L_max = 5.000 × 11.2551 = 56.275,39.</p>
+  <ul>
+    <li>Hitung L_max jika tenor diperpanjang ke 24 bln (106.216,94).</li>
+    <li>Jelaskan risiko total bunga membengkak saat tenor diperpanjang.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada aplikasi pinjaman; penurunan deret geometri lengkap untuk $a_{\overline{n}|i}$ dan $\ddot{a}_{\overline{n}|i}$ telah dibahas pada Buku 06-07.</p>
+  <p>Analisis kelayakan plafon dasar.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperluas persamaan nilai Bab 2A untuk langsung dipakai dalam Bab 3 dan studi kasus <em>leasing</em> kendaraan Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan rumus $a_{\overline{n}|i}$ pada kontrak <em>in-advance</em> (pembayaran pertama saat pencairan), sehingga debitur membayar lebih mahal sebesar faktor $(1+i)$.</p>
+  <p>Aplikasi perencanaan keuangan pribadi.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menentukan sisa masa angsuran $n$ melalui logaritma</h3></summary>
+  <summary><h3>D. Mencari lama tenor n dari angsuran tetap R</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menyelesaikan jumlah periode pelunasan $n$ ketika pokok $L$, cicilan $R$, dan suku bunga $i$ telah diketahui beserta syarat kelayakan $R > iL$.</p>
+  <p>Menyelesaikan n memakai logaritma ketika L, i, dan R diketahui.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan bentuk tertutup $n = -\ln(1 - iL/R)/\ln(1+i)$.</li>
-      <li>Syarat matematis keberadaan solusi berhingga: $R > iL$.</li>
-      <li>Makna finansial bila $R = iL$ (perpetuitas bunga saja) dan $R \lt iL$ (amortisasi negatif).</li>
-      <li>Penanganan nilai $n$ pecahan melalui pembayaran penutup (<em>drop payment</em>).</li>
+    <li>Syarat wajib: R &gt; i · L (cicilan harus melebihi bunga periode pertama!).</li>
+    <li>n = -ln(1 - i·L/R) / ln(1+i).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $R > iL$ dan $i > 0$, persamaan $L = R (1-(1+i)^{-n})/i$ menghasilkan $n = -\ln(1 - iL/R)/\ln(1+i)$.</p>
+  <p>Bila R ≤ i·L, pembayaran tidak pernah menutup bunga berjalan sehingga pinjaman tidak akan pernah lunas (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama uji apakah $R > iL$. Jika terpenuhi, hitung rasio $iL/R \in (0,1)$, evaluasi logaritma natural, lalu pisahkan bagian bulat $\lfloor n \rfloor$ dan sisa pecahan. [S1] [S2]</p>
+  <p>Periksa dulu apakah R &gt; i·L sebelum menghitung logaritma.</p>
+  <ul>
+    <li>Hitung bunga pertama I_1 = i·L.</li>
+    <li>Jika R &gt; I_1, hitung n lalu bulatkan ke atas untuk pelunasan akhir lebih kecil.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp50.000.000,00 pada $i=1\%$ per bulan ($iL = \text{Rp500.000,00}$) dengan kemampuan bayar $R = \text{Rp2.000.000,00}$ memberi $n = -\ln(0{{,}}75)/\ln(1{,}01) \approx 28{,}91$ bulan. Artinya 28 cicilan penuh ditambah 1 cicilan penutup di bulan ke-29. Latihan: Cari $n$ bila $R$ dinaikkan menjadi Rp2.500.000,00.</p>
+  <p>L = 100.000, i = 8% (bunga awal 8.000), R = 30.000/thn → n = -ln(1 - 8/30)/ln(1,08) = 4,03 tahun (4 cicilan penuh + 1 drop payment kecil).</p>
+  <ul>
+    <li>Cek apa yang terjadi jika R = 8.000 (hanya bayar bunga selamanya).</li>
+    <li>Jelaskan arti nilai n pecahan.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Prosedur detail penetapan <em>drop payment</em> maupun <em>balloon payment</em> dari nilai $n$ pecahan dikembangkan penuh pada Bab 11.</p>
+  <p>Terkait langsung dengan pembayaran akhir drop payment Bab 10–12.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemecahan variabel $(L, R, n, i)$ dari persamaan nilai Bab 2A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan rumus logaritma saat $R \le iL$, sehingga muncul argumen $\ln$ non-positif (tak terdefinisi) karena cicilan tak cukup menutup bunga bulan pertama.</p>
+  <p>Menghindari jebakan utang tak lunas.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menentukan pokok maksimum pinjaman dari kapasitas angsuran</h3></summary>
+  <summary><h3>E. Dampak kenaikan suku bunga 1% pada cicilan jangka panjang</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung plafon pinjaman terbesar $L_{\max}$ yang dapat ditanggung debitur berdasarkan batas cicilan periodik $R_{\max}$, suku bunga $i$, dan tenor $n$.</p>
+  <p>Membandingkan lonjakan cicilan pada tenor pendek (5 thn) vs tenor panjang (20 thn).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pembalikan persamaan nilai menjadi $L_{\max} = R_{\max} \cdot a_{\overline{n}|i}$.</li>
-      <li>Sensitivitas $L_{\max}$ terhadap perubahan suku bunga sebesar 100 bps (1%).</li>
-      <li>Perbedaan dampak perpanjangan tenor pada pinjaman jangka pendek versus jangka panjang.</li>
-      <li>Pemanfaatan praktis saat simulasi awal plafon KPR atau kredit modal kerja.</li>
+    <li>Tenor pendek: cicilan naik moderat.</li>
+    <li>Tenor panjang: cicilan melonjak tajam akibat akumulasi bunga.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan batas cicilan $R_{\max}$ per periode, plafon maksimum dinyatakan oleh $L_{\max} = R_{\max} (1 - (1+i)^{-n})/i$.</p>
+  <p>Sensitivitas angsuran terhadap kenaikan bunga makin curam pada tenor kredit panjang seperti KPR (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan dahulu $R_{\max}$ bersih setelah menyisihkan kewajiban lain, masukkan $i$ dan $n$ yang sesuai, lalu evaluasi $a_{\overline{n}|i}$ dan kalikan dengan $R_{\max}$. Uji juga skenario kenaikan bunga $+1\%$ hingga $+2\%$. [S2] [S3]</p>
+  <p>Hitung R pada i dasar dan i + 1% untuk dua tenor berbeda.</p>
+  <ul>
+    <li>L = 100.000, tenor 5 thn: 8%→9%.</li>
+    <li>L = 100.000, tenor 20 thn: 8%→9%.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika debitur sanggup menyisihkan $R_{\max} = \text{Rp5.000.000,00}$ per bulan pada $i=0{{,}}75\%$ ($9\%$ p.a.) selama $n=180$ bulan, maka $a_{\overline{180}|0{,}0075} \approx 98{,}593409$ dan $L_{\max} \approx \text{Rp492.967.043,72}$. Latihan: Hitung penurunan $L_{\max}$ jika suku bunga naik menjadi $10{,}5\%$ p.a. ($i=0{{,}}875\%$).</p>
+  <p>Tenor 5 thn: R naik dari 25.045,65 ke 25.709,25 (+2,65%). Tenor 20 thn: naik dari 10.185,22 ke 10.954,65 (+7,80%!).</p>
+  <ul>
+    <li>Hitung kenaikan total bunga 20 tahun akibat +1% suku bunga.</li>
+    <li>Tarik implikasi bagi kredit bunga mengambang.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Batasan regulasi rasio utang terhadap pendapatan (DTI/DBR) perbankan dan uji stres rumah tangga dikaji pada Bab 19.</p>
+  <p>Menutup Bab 2.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan rumus $a_{\overline{n}|i}$ Bab 2C untuk mengantar analisis kemampuan bayar di Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan langsung $R_{\max} \times n$ sebagai plafon pinjaman, padahal hasil kali itu mencampur pokok dan total bunga yang akan dibayarkan.</p>
+  <p>Menjadi pengantar langsung skedul angsuran Bab 3.</p>
+
   </details>
 
-  <details>
-  <summary><h3>F. Menghitung nilai masa depan dan persamaan nilai di $t=n$</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan kesetaraan antara persamaan nilai di $t=0$ dan persamaan nilai di $t=n$ sebagai alat verifikasi mandiri.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Akumulasi pokok awal menjadi $L(1+i)^n$ pada akhir tenor.</li>
-      <li>Akumulasi seluruh angsuran menjadi $R s_{\overline{n}|i}$ di $t=n$.</li>
-      <li>Bukti aljabar hubungan $s_{\overline{n}|i} = (1+i)^n a_{\overline{n}|i}$.</li>
-      <li>Pemanfaatan nilai akhir sebagai uji konsistensi kedua terhadap perhitungan $L$ atau $R$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai akumulasi anuitas biasa: $s_{\overline{n}|i} = ((1+i)^n - 1)/i$. Persamaan nilai di $t=n$ menyatakan $L(1+i)^n = R s_{\overline{n}|i}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan kedua ruas persamaan nilai $t=0$ dengan faktor $(1+i)^n$. Evaluasi sisi kiri dan sisi kanan secara terpisah untuk memastikan selisih numeriknya berada dalam toleransi pembulatan. [S1] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L = \text{Rp100.000.000,00}$, $i=1\%$, $n=24$, dan $R = Rp4.707.347,22$: $L(1{,}01)^{24} = \text{Rp126.973.464,85}$, sedangkan $R s_{\overline{24}|0{,}01} = \text{Rp126.973.464,85}$. Selisih nol mengonfirmasi ketepatan $R$. Latihan: Verifikasi cicilan $L = \text{Rp40.000.000,00}$, $i=0{,}8\%$, $n=12$ pada titik $t=12$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan rekonsiliasi saldo per periode yang akan diulas pada Bab 4 dan Bab 8.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dengan mekanisme cek silang sebelum masuk ke teknik penentuan angsuran tetap Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan pengmajemukan pokok $L$ dengan $(1+i)^n$ di ruas kiri sehingga membandingkan $L$ secara keliru dengan $R s_{\overline{n}|i}$.</p>
-  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Angsuran Tetap (Level-Payment) dan Penentuan Cicilan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas faktor pemulihan modal, pembulatan angsuran, total beban bunga, sensitivitas suku bunga, dan verifikasi lembar kerja.</p>
+<summary><h2>Bab 3: Skedul Angsuran (Amortization Schedule)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun tabel amortisasi penuh lima kolom dari t = 0 sampai t = n dan memverifikasi empat identitas penjumlahan wajib. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Rumus angsuran tetap (level-payment) dan faktor pemulihan modal</h3></summary>
+  <summary><h3>A. Anatomi lima kolom tabel amortisasi baku</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menurunkan dan menafsirkan faktor pemulihan modal (<em>capital recovery factor</em>) untuk menentukan besaran cicilan tetap tiap periode.</p>
+  <p>Menetapkan struktur standar: Periode, Angsuran R, Bunga I_t, Pokok P_t, dan Saldo Akhir B_t.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi faktor pemulihan modal $\text{CRF}(i,n) = 1 / a_{\overline{n}|i}$.</li>
-      <li>Pemecahan $\text{CRF}(i,n) = i + 1/s_{\overline{n}|i}$ sebagai bunga periodik ditambah komponen pemulihan pokok.</li>
-      <li>Penggunaan praktis ketika hanya tersedia tabel faktor atau fungsi <code>PMT</code>.</li>
-      <li>Perilaku batas saat $i \to 0^+$ menuju $1/n$.</li>
+    <li>I_t = i × B_{t-1}.</li>
+    <li>P_t = R − I_t.</li>
+    <li>B_t = B_{t-1} − P_t.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Angsuran tetap: $R = L \cdot i/(1-(1+i)^{-n}) = L \cdot (i + 1/s_{\overline{n}|i})$. Pada $i=0$, digunakan batas limit $R = L/n$.</p>
+  <p>Setiap baris skedul amortisasi menyeimbangkan identitas R = I_t + P_t dan B_t = B_{t-1} − P_t (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi $L, i, n$, hitung faktor diskonto $v^n = (1+i)^{-n}$, hitung $\text{CRF} = i/(1-v^n)$, lalu kalikan dengan $L$. Periksa bahwa $R > iL$ untuk setiap $i > 0$. [S1] [S2]</p>
+  <p>Siapkan baris t = 0 berisi saldo awal B_0 = L sebelum mengisi t = 1..n.</p>
+  <ul>
+    <li>Hitung bunga selalu dari saldo akhir baris sebelumnya.</li>
+    <li>Kurangkan bunga dari R untuk memperoleh porsi pokok P_t.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$ memiliki $\text{CRF} = 0{,}0470734722$, sehingga $R = Rp4.707.347,22$. Nilai ini terurai menjadi bunga periodik $iL = \text{Rp1.000.000,00}$ plus komponen $L/s_{\overline{24}|0{,}01} = \text{Rp3.707.347,22}$. Latihan: Buktikan secara numerik bahwa $i + 1/s_{\overline{12}|0{,}015} = 1/a_{\overline{12}|0{,}015}$.</p>
+  <p>Contoh baris 1 (L=100.000, i=8%, R=25.045,65): I_1 = 8.000,00; P_1 = 17.045,65; B_1 = 82.954,35.</p>
+  <ul>
+    <li>Hitung baris 2 (I_2 = 6.636,35, P_2 = 18.409,30, B_2 = 64.545,06).</li>
+    <li>Cek apakah R = I_2 + P_2 tepat.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan <em>sinking fund</em> sebagai rekening tabungan terpisah berada di Buku 12; identitas $1/s_{\overline{n}|i}$ di sini murni dekomposisi aljabar.</p>
+  <p>Format standar manual maupun spreadsheet.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2C ke aplikasi spesifik perhitungan cicilan konstan dan menjadi input utama skedul Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis rumus penyebut sebagai $(1+i)^n - 1$ tanpa menyertakan $(1+i)^n$ di pembilang, sehingga angka cicilan keluar jauh terlalu kecil.</p>
+  <p>Dipakai di seluruh bab sisa Buku 10.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menghitung angsuran dalam presisi penuh vs. dibulatkan</h3></summary>
+  <summary><h3>B. Menyelesaikan tabel 5 tahun lengkap (t = 0..5)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengukur dampak pembulatan angsuran ke kelipatan rupiah, ratusan, atau ribuan terhadap saldo akhir $B_n$.</p>
+  <p>Menyusun seluruh lima baris contoh L = 100.000, i = 8%, n = 5 hingga saldo tepat 0,00.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Perbedaan cicilan eksak (floating-point) versus cicilan tertera kontrak (bulat).</li>
-      <li>Arah bias kumulatif saat cicilan dibulatkan ke bawah dibanding ke atas.</li>
-      <li>Korelasi antara frekuensi $n$ panjang dan besarnya penyimpangan saldo akhir.</li>
-      <li>Strategi penyesuaian khusus pada angsuran terakhir $R_n$.</li>
+    <li>t=1: I=8.000,00, P=17.045,65, B=82.954,35</li>
+    <li>t=2: I=6.636,35, P=18.409,30, B=64.545,06</li>
+    <li>t=3: I=5.163,60, P=19.882,04, B=44.663,02</li>
+    <li>t=4: I=3.573,04, P=21.472,60, B=23.190,41</li>
+    <li>t=5: I=1.855,23, P=23.190,41, B=0,00</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $R^* = \text{round}(R, \Delta)$ dengan selisih $\varepsilon = R^* - R$, maka saldo sisa akhir akibat pembulatan konstan sebesar $B_n = -\varepsilon \cdot s_{\overline{n}|i}$.</p>
+  <p>Jumlah seluruh porsi pokok Σ P_t wajib tepat sama dengan pokok pinjaman awal L = 100.000,00 (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $R$ dengan presisi penuh (minimal 10 digit di belakang koma), tentukan nilai bulat $R^*$ sesuai kebijakan bank, lalu evaluasi $-\varepsilon s_{\overline{n}|i}$ untuk memprediksi penyesuaian cicilan terakhir $R_n = R^* + B_n$. [S2] [S3]</p>
+  <p>Salin tiap saldo akhir menjadi basis perhitungan bunga baris berikutnya.</p>
+  <ul>
+    <li>Cek tren kolom Bunga (selalu turun).</li>
+    <li>Cek tren kolom Pokok (selalu naik).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $R = \text{Rp4.707.347,22}$, jika bank membulatkan ke bawah menjadi $R^* = \text{Rp4.707.347,00}$ ($\varepsilon = -0{,}22$), maka pada $n=24$ dan $i=1\%$ residu akhir adalah $0{,}22 \times 26{,}973465 = \text{Rp5,93}$. Latihan: Hitung penyesuaian $R_{120}$ jika cicilan KPR dibulatkan ke atas Rp150,00 pada $i=0{{,}}75\%$.</p>
+  <p>Seluruh lima baris membawa saldo dari 100.000,00 turun mulus menjadi 0,00 di akhir tahun ke-5.</p>
+  <ul>
+    <li>Hitung rasio P_2 / P_1 (harus tepat = 1,08!).</li>
+    <li>Hitung total kolom Bunga (25.228,23).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Detail tata cara audit pembulatan baris demi baris di lembar kerja disusun lengkap pada Bab 17.</p>
+  <p>Contoh acuan utama seluruh Buku 10.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan kesadaran numerik sebelum menyusun tabel skedul Bab 4 dan Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan suku bunga periodik $i$ menjadi 2 angka desimal (misal $0{{,}}83\%$ menggantikan $0{{,}}833333\%$), yang menimbulkan kesalahan saldo jauh lebih besar daripada membulatkan $R$.</p>
+  <p>Dirujuk kembali pada Bab 4 dan Bab 5.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menghitung total pembayaran dan total beban bunga selama tenor</h3></summary>
+  <summary><h3>C. Empat identitas audit jumlah kolom tabel</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memformulasikan total kas keluar $nR$ serta total bunga kumulatif $I_{\text{tot}} = nR - L$ sebagai metrik biaya pinjaman makro.</p>
+  <p>Memakai cek penjumlahan cepat untuk mengaudit seluruh tabel amortisasi dalam 15 detik.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Hubungan identitas antara total pembayaran, pokok awal, dan total bunga.</li>
-      <li>Rasio total bunga terhadap pokok pinjaman ($I_{\text{tot}}/L$).</li>
-      <li>Mengapa perpanjangan tenor menurunkan cicilan bulanan tetapi melambungkan $I_{\text{tot}}$.</li>
-      <li>Evaluasi cepat menggunakan kurva biaya bunga terhadap $n$.</li>
+    <li>Σ P_t = L.</li>
+    <li>Σ R_t = Σ I_t + Σ P_t.</li>
+    <li>Σ I_t = n·R − L.</li>
+    <li>B_n = 0,00.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total pembayaran kumulatif: $T = nR$. Total bunga kumulatif: $I_{\text{tot}} = nR - L = L (ni/(1 - (1+i)^{-n}) - 1)$.</p>
+  <p>Keempat identitas kekekalan menjamin tidak ada satu pun sel bunga atau pokok yang keliru (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah $R$ ditemukan, hitung $T = nR$, kurangkan $L$ untuk memperoleh $I_{\text{tot}}$, lalu hitung rasio $I_{\text{tot}}/L$ untuk membandingkan opsi tenor secara objektif. [S1] [S3]</p>
+  <p>Jumlahkan kolom Pokok dan kolom Bunga di baris Total paling bawah.</p>
+  <ul>
+    <li>Bandingkan Σ P_t terhadap L.</li>
+    <li>Bandingkan Σ I_t terhadap n·R - L.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00 dengan $i=1\%$ per bulan: pada $n=24$, $R=Rp4.707.347,22$ dan $I_{\text{tot}} = Rp12.976.333,34$. Bila tenor digandakan ke $n=48$, $R=Rp2.633.383,54$ namun $I_{\text{tot}} = Rp26.402.410,07$. Latihan: Hitung persentase kenaikan $I_{\text{tot}}$ saat tenor naik dari 24 ke 48 bulan.</p>
+  <p>Pada contoh 3B: Σ P_t = 100.000,00 = L; Σ I_t = 25.228,23 = 5×25.045,65 - 100.000,00; B_5 = 0,00.</p>
+  <ul>
+    <li>Temukan salah sel bila Σ P_t hanya 98.500 (kurang 1.500).</li>
+    <li>Catat toleransi pembulatan baris terakhir.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan faktor nilai waktu uang (NPV) atas perbedaan profil arus kas antar-tenor; perbandingan NPV dibahas pada Buku 11.</p>
+  <p>Audit wajib skedul angsuran.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memberikan indikator biaya makro yang nantinya dicocokkan dengan jumlah kolom bunga pada skedul Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan tenor lebih panjang pasti lebih menguntungkan semata-mata karena angsuran bulanannya lebih ringan, tanpa meninjau lonjakan $I_{\text{tot}}$.</p>
+  <p>Diterapkan ulang pada Bab 16.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menaksir perubahan cicilan akibat pergeseran suku bunga</h3></summary>
+  <summary><h3>D. Penyesuaian selisih pembulatan pada baris terakhir</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengukur sensitivitas $\Delta R$ saat suku bunga bergeser sebesar beberapa <em>basis points</em>.</p>
+  <p>Menangani sisa ±0,02 akibat pembulatan dua desimal angsuran tetap R.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Aproksimasi perubahan cicilan menggunakan selisih diskret $\Delta R = R(i+\Delta i) - R(i)$.</li>
-      <li>Pengertian satuan <em>basis point</em> (1 bps = 0,01% = 0,0001).</li>
-      <li>Perbandingan sensitivitas bunga antara pinjaman bertenor pendek dan panjang.</li>
-      <li>Kegunaan praktis untuk pengujian stres anggaran debitur.</li>
+    <li>Jangan mengubah saldo akhir dari 0,00.</li>
+    <li>Sesuaikan pembayaran terakhir R_n sebesar sisa B_{n-1} + I_n.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pergeseran $\Delta i$ kecil, perubahan absolut dihitung melalui $\Delta R = L[\text{CRF}(i+\Delta i, n) - \text{CRF}(i, n)]$.</p>
+  <p>Dalam praktik perbankan, angsuran terakhir selalu disesuaikan beberapa sen agar saldo penutup tepat nol (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung cicilan dasar $R(i)$, lalu ulangi perhitungan dengan $i+0{,}001$ (atau kenaikan 100 bps tahunan, yaitu $\Delta i = 0{{,}}01/12$). Hitung selisih nominal dan persentase perubahan cicilan. [S2] [S3]</p>
+  <p>Biarkan baris 1..n-1 apa adanya, lalu tetapkan R_n = B_{n-1} + I_n pada baris n.</p>
+  <ul>
+    <li>Hitung I_n = i × B_{n-1}.</li>
+    <li>Set P_n = B_{n-1} dan R_n = P_n + I_n.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $L=\text{Rp500.000.000,00}$, $n=180$ bulan, bunga $9\%$ p.a. ($i=0{,}75\%$) memberi $R=Rp5.071.332,92$. Kenaikan 100 bps ke $10\%$ p.a. menaikkan $R$ ke Rp5.373.025,59 (naik Rp301.692,67/bulan). Latihan: Ulangi perhitungan untuk $n=60$ bulan dan bandingkan sensitivitasnya.</p>
+  <p>Pada contoh 3B bila R dibulatkan jadi 25.045,65 (bukan 25.045,6455), pembayaran terakhir disesuaikan turun 0,03 menjadi 25.045,62 agar B_5 = 0,00.</p>
+  <ul>
+    <li>Hitung berapa selisih total bila R dibulatkan ke rupiah penuh.</li>
+    <li>Jelaskan mengapa bank melakukan penyesuaian di akhir.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penyesuaian ulang cicilan berdasarkan saldo tersisa di tengah tenor (<em>mid-term repricing</em>); mekanisme itu dibahas pada Bab 14.</p>
+  <p>Praktik operasional tabel amortisasi.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan analisis uji stres yang akan diterapkan pada KPR Bab 19 dan analisis sensitivitas Bab 20.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kenaikan suku bunga 1% (dari 9% ke 10%) otomatis menaikkan cicilan bulanan tepat 1%, padahal kenaikan persentasenya jauh lebih besar akibat bunga majemuk.</p>
+  <p>Menjaga konsistensi laporan.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Validasi cepat rumus cicilan melalui kalkulator finansial dan lembar kerja</h3></summary>
+  <summary><h3>E. Skedul angsuran pokok tetap (equal principal) sebagai pembanding</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghindari kesalahan tanda arus kas dan mode <code>BEGIN</code>/<code>END</code> pada kalkulator finansial serta fungsi <code>PMT</code> di Excel/Google Sheets.</p>
+  <p>Membandingkan tabel amortisasi angsuran tetap terhadap tabel pokok tetap (L/n = 20.000/thn).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Konvensi tanda arus kas (<code>PV</code> positif vs. <code>PMT</code> negatif) pada <code>PMT(rate, nper, pv, fv, type)</code>.</li>
-      <li>Pengaturan <code>type=0</code> (<code>END</code>) untuk anuitas biasa versus <code>type=1</code> (<code>BEGIN</code>) untuk anuitas di muka.</li>
-      <li>Uji silang hasil lembar kerja dengan formula eksplisit manual.</li>
-      <li>Pengamanan terhadap parameter <code>P/Y</code> dan <code>C/Y</code> tersembunyi pada kalkulator finansial.</li>
+    <li>Pokok P_t konstan = 20.000 tiap tahun.</li>
+    <li>Bunga I_t turun linear: 8.000, 6.400, 4.800, 3.200, 1.600.</li>
+    <li>Total bunga hanya 24.000 (hemat 1.228,23!).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam lembar kerja berlaku <code>PMT(i, n, L, 0, 0) = -R</code>. Untuk anuitas di muka berlaku <code>PMT(i, n, L, 0, 1) = -R / (1+i)</code>.</p>
+  <p>Skema pokok tetap melunasi utang lebih cepat di awal sehingga menghemat total bunga dibanding angsuran tetap (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu jalankan satu kasus uji baku ($L=100\text{ jt}, i=1\%, n=24$) setiap kali membuka templat baru; pastikan keluaran tepat Rp4.707.347,22 sebelum memasukkan data kontrak nyata. [S2] [S4]</p>
+  <p>Hitung baris 1–5 skema pokok tetap lalu bandingkan total bunganya.</p>
+  <ul>
+    <li>t=1 bayar 28.000; t=5 bayar 21.600.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memasukkan <code>=PMT(9%/12, 180, 500000000, 0, 0)</code> menghasilkan <code>-Rp5.071.332,76</code>. Mengubah argumen terakhir ke <code>1</code> menghasilkan <code>-Rp5.033.580,91</code>. Latihan: Tulis formula Excel untuk menghitung $L_{\max}$ dari cicilan Rp3.500.000,00, bunga $8{,}4\%$ p.a., tenor 10 tahun.</p>
+  <p>Total pembayaran pokok tetap = 124.000,00 vs amortisasi tetap = 125.228,23 (selisih hemat Rp1.228,23).</p>
+  <ul>
+    <li>Sebutkan kelemahan skema pokok tetap bagi debitur muda (cicilan awal lebih berat).</li>
+    <li>Lanjut ke Bab 4 (Saldo Pinjaman).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada validasi parameter masukan fungsi standar; tidak membangun skrip makro VBA atau otomatisasi perbankan skala penuh.</p>
+  <p>Menutup Bab 3.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perhitungan manual Bab 3A-3D sebelum merakit tabel baris penuh di Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan kalkulator BA II Plus pada mode <code>BGN</code> dari latihan sebelumnya atau lupa mengganti <code>P/Y=12</code> sehingga hasil cicilan salah sebesar faktor $(1+i)$.</p>
+  <p>Memperjelas pilihan struktur kredit.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 4: Skedul Angsuran dan Rekurensi Saldo Pinjaman</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merancang arsitektur tabel skedul angsuran baku, persamaan rekurensi maju-mundur, serta empat cek integritas tabel.</p>
+<summary><h2>Bab 4: Saldo Pinjaman Setelah Pembayaran (Prospektif vs Retrospektif)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan dua rumus cepat untuk mengetahui sisa saldo utang B_k tepat setelah pembayaran ke-k tanpa perlu menyusun seluruh tabel dari baris pertama. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Struktur kolom wajib dalam tabel skedul angsuran</h3></summary>
+  <summary><h3>A. Metode prospektif: PV seluruh sisa cicilan masa depan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merancang tata letak tabel amortisasi baku yang memuat seluruh besaran rekurensi serta mudah diaudit oleh pihak ketiga.</p>
+  <p>Menghitung saldo B_k dengan mendiskontokan n − k angsuran yang belum dibayar.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Enam kolom minimal: Periode ($t$), Saldo Awal ($B_{t-1}$), Pembayaran ($R_t$), Bunga ($I_t$), Pokok ($P_t$), dan Saldo Akhir ($B_t$).</li>
-      <li>Kolom tambahan opsional untuk audit: Bunga Kumulatif dan Pokok Kumulatif.</li>
-      <li>Penempatan baris $t=0$ khusus untuk mencatat saldo awal $B_0 = L$.</li>
-      <li>Pemisahan tegas antara sel input asumsi dan sel formula turunan.</li>
+    <li>B_k^pros = R · a_{n-k, i}.</li>
+    <li>Berfokus melihat ke depan (masa sisa tenor).</li>
+    <li>Paling cepat digunakan saat sisa tenor pendek atau saat pembayaran akhir tidak berubah.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap baris $t \ge 1$ berlaku empat persamaan: $I_t = i B_{t-1}$, $P_t = R_t - I_t$, $B_t = B_{t-1} - P_t$, serta identitas cek $R_t = I_t + P_t$.</p>
+  <p>Metode prospektif menetapkan saldo tertunggak tepat setelah pembayaran ke-k sebagai nilai sekarang dari seluruh pembayaran tersisa (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk header 6 kolom di atas baris $t=0$, isi $B_0 = L$ hanya di kolom Saldo Akhir baris $t=0$, kemudian tarik formula rekurensi ke bawah sampai baris $t=n$ dan tambahkan baris <code>TOTAL</code>. [S1] [S3]</p>
+  <p>Hitung sisa periode (n - k) lalu kalikan R × a_{n-k, i}.</p>
+  <ul>
+    <li>Contoh Bab 3B setelah k = 3: sisa n - k = 2.</li>
+    <li>B_3 = R × a_{2, 8%}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp12.000.000,00, $i=1\%$, $n=3$ memiliki $R = \text{Rp4.080.267,20}$. Baris $t=1$: $B_0=12.000.000$, $I_1=120.000$, $P_1=3.960.267,20$, $B_1=8.039.732,80$. Latihan: Lengkapi baris $t=2$ dan $t=3$ hingga $B_3=0{,}00$.</p>
+  <p>Dengan R = 25.045,65 dan a_{2,8%} = 1.783265, diperoleh B_3 = 44.663,02 (cocok tepat dengan tabel Bab 3B: 44.663,02!).</p>
+  <ul>
+    <li>Hitung B_4 dengan metode prospektif (23.190,41).</li>
+    <li>Cek kecocokan terhadap B_4 tabel.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Bab ini membahas konsep dan konstruksi dasar tabel; otomasi audit pembulatan dan rekonsiliasi massal dikaji pada Bab 17.</p>
+  <p>Berlaku tepat sesaat setelah pembayaran ke-k.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mewujudkan keluaran $R$ dari Bab 3 menjadi deret saldo per periode yang akan dianalisis sifatnya pada Bab 5-8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghilangkan baris $t=0$ atau menimpa formula $B_t$ dengan angka manual sehingga koreksi satu parameter di atas tidak merambat ke seluruh tabel.</p>
+  <p>Diuji silang dengan metode retrospektif pada Subbab 4B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme rekurensi saldo pinjaman $B_t$ antar-periode</h3></summary>
+  <summary><h3>B. Metode retrospektif: akumulasi pokok dikurangi FV cicilan lalu</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menurunkan dan memverifikasi persamaan rekurensi maju dan mundur yang mengikat dua saldo berurutan $B_{t-1}$ dan $B_t$.</p>
+  <p>Menghitung saldo B_k dengan memandang ke belakang: utang awal tumbuh hingga t=k dikurangi akumulasi k pembayaran yang sudah masuk.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Rekurensi maju: $B_t = B_{t-1}(1+i) - R_t$.</li>
-      <li>Rekurensi mundur: $B_{t-1} = (B_t + R_t) v$.</li>
-      <li>Kesesuaian bentuk rekurensi dengan pemisahan bunga-pokok $B_t = B_{t-1} - (R_t - iB_{t-1})$.</li>
-      <li>Penerapan rekurensi mundur saat hanya saldo akhir atau cicilan penutup yang diketahui.</li>
+    <li>B_k^retro = L(1+i)^k − R · s_{k, i}.</li>
+    <li>Paling tepat saat pembayaran masa depan belum diketahui atau berubah-ubah.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan beda linear orde pertama: $B_t = (1+i) B_{t-1} - R_t$, dengan kondisi awal $B_0 = L$ dan kondisi terminal $B_n = 0$.</p>
+  <p>Pada kontrak bunga tetap, metode retrospektif selalu memberikan angka identik dengan metode prospektif: B_k^retro = B_k^pros (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rekurensi maju untuk membangun tabel dari atas ke bawah; gunakan rekurensi mundur untuk memeriksa satu baris tertentu atau mengembalikan nilai $B_{n-1} = R_n v$ langsung dari pembayaran terakhir. [S1] [S2]</p>
+  <p>Gunakan k untuk menghitung s_{k,i} = ((1+i)^k - 1)/i.</p>
+  <ul>
+    <li>Hitung L×1,08^3.</li>
+    <li>Kurangkan R×s_{3,8%}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pembayaran terakhir pada $i=1\%$ adalah $R_{24}=\text{Rp4.707.347,22}$ dengan $B_{24}=0$, maka rekurensi mundur langsung memberi $B_{23} = 4.707.347{,}22 / 1{,}01 = \text{Rp4.660.739,82}$. Latihan: Hitung $B_{22}$ mundur satu langkah lagi dari $B_{23}$.</p>
+  <p>Pada k = 3: 100.000×1,259712 - 25.045,65×3,2464 = 125.971,20 - 81.308,18 = 44.663,02 (identik sempurna!).</p>
+  <ul>
+    <li>Hitung B_2 secara retrospektif dan cek terhadap tabel Bab 3B.</li>
+    <li>Sebutkan kapan retrospektif lebih unggul.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Rekurensi ini berlaku untuk skema bunga periodik konstan; kasus suku bunga berubah per periode membutuhkan $i_t$ bertanda waktu (Bab 14).</p>
+  <p>Berlaku bahkan ketika jadwal masa depan akan diubah.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti perantara langsung menuju metode saldo prospektif (Bab 6) dan retrospektif (Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan rekurensi sebagai $B_t = B_{t-1} - R_t$ tanpa menambahkan faktor bunga $(1+i)$ atau mengurangkan $I_t$ terlebih dahulu.</p>
+  <p>Menjadi fondasi refinancing Bab 10.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menyusun baris pembuka ($t=1$) dan baris penutup ($t=n$)</h3></summary>
+  <summary><h3>C. Kapan memilih prospektif dibanding retrospektif</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memverifikasi sifat khusus baris pertama dan baris terakhir skedul amortisasi, terutama hubungan $P_n = R_n v$ dan $I_n = R_n (1-v)$.</p>
+  <p>Menentukan metode terpendek menurut posisi k atau ada-tidaknya modifikasi jadwal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pada $t=1$, beban bunga selalu mencapai titik tertinggi: $I_1 = iL$.</li>
-      <li>Pada $t=n$, pokok yang dilunasi tepat sama dengan saldo awal periode terakhir: $P_n = B_{n-1}$.</li>
-      <li>Identitas cepat baris akhir untuk angsuran tetap: $P_n = R v$ dan $I_n = R(1-v) = i P_n$.</li>
-      <li>Verifikasi bahwa total seluruh baris $P_t$ tepat sama dengan $L$.</li>
+    <li>Jika pembayaran masa depan level penuh → prospektif lebih singkat.</li>
+    <li>Jika ada pembayaran ekstra masa lalu → retrospektif lebih fleksibel.</li>
+    <li>Jika k dekat 0 → retrospektif cepat; jika k dekat n → prospektif cepat.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk anuitas tetap: $I_1 = iL$, $P_1 = R - iL = R v^n$, sedangkan $P_n = B_{n-1} = R v$ dan $I_n = R(1 - v)$.</p>
+  <p>Kedua rumus sahih secara matematis; pilihan ditentukan oleh kelengkapan data masa lalu vs masa depan (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $P_1 = R v^n$ dan $P_n = R v$ secara mandiri lalu cocokkan dengan baris pertama dan baris terakhir tabel skedul. Pastikan $B_{n-1} - P_n = 0{,}00$. [S1] [S2]</p>
+  <p>Pilih satu berdasarkan apakah n - k atau k yang lebih kecil/sederhana.</p>
+  <ul>
+    <li>Jika pembayaran akhir berupa drop payment → selalu pakai retrospektif.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$, dan $R=Rp4.707.347,22$: $I_1=\text{Rp1.000.000,00}$, $P_1=\text{Rp3.707.347,22}$; di baris akhir $P_{24} = R/1{,}01 = \text{Rp4.660.739,82}$ dan $I_{24} = \text{Rp46.607,40}$. Latihan: Verifikasi rasio $P_{24} / P_1$ sama dengan $(1{,}01)^{23}$.</p>
+  <p>Untuk pinjaman 30 tahun pada pembayaran ke-350 (sisa 10 bln), prospektif hanya memakai n - k = 10.</p>
+  <ul>
+    <li>Tentukan metode terbaik pada pinjaman 20 tahun tepat setelah cicilan ke-1 (retrospektif).</li>
+    <li>Tentukan metode terbaik bila ada pembayaran ekstra di bulan ke-5 (retrospektif).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Identitas $P_t = R v^{n-t+1}$ tidak berlaku bila terdapat <em>balloon payment</em> atau <em>drop payment</em> yang mengubah ukuran $R_n$.</p>
+  <p>Pedoman efisiensi hitung.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mengantar pembuktian umum deret geometrik bagian pokok pada Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pada bulan terakhir bunga menjadi tepat nol ($I_n=0$); padahal bunga bulan terakhir masih dibebankan atas saldo $B_{n-1}$.</p>
+  <p>Dipakai ulang pada kasus refinancing.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Membaca dinamika penurunan saldo dan titik lintas separuh pokok</h3></summary>
+  <summary><h3>D. Menghitung saldo di antara dua tanggal pembayaran</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan periode $t^*$ ketika sisa saldo pinjaman tepat turun di bawah separuh pokok awal ($B_{t^*} \le L/2$).</p>
+  <p>Menentukan jumlah pelunasan dipercepat bila debitur membayar di tengah periode (mis. k + f).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Bentuk kurva saldo $B_t$ yang cekung ke bawah (menurun lambat di awal, curam di akhir).</li>
-      <li>Menaksir $t^*$ dengan menyamakan $a_{\overline{n-t}|i} = 0{,}5 a_{\overline{n}|i}$.</li>
-      <li>Mengapa pada KPR tenor panjang separuh pokok baru lunas jauh setelah separuh waktu berjalan.</li>
-      <li>Pemanfaatan informasi titik lintas bagi debitur yang merencanakan penjualan aset.</li>
+    <li>B_{k+f} = B_k · (1 + i)^f (majemuk eksak).</li>
+    <li>Atau B_k · (1 + i·f) (praktik bunga harian sederhana).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik lintas separuh pokok memenuhi $B_{t^*} = L/2$, sehingga $t^* = n + \ln((1 + v^n)/2) / \ln(1+i)$.</p>
+  <p>Pelunasan di tengah periode wajib menambahkan bunga berjalan selama pecahan waktu f sejak pembayaran terakhir (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan $n$ dan $i$ ke formula $t^*$, lalu bulatkan ke atas ke bilangan bulat $\lceil t^* \rceil$ untuk menemukan bulan pertama di mana saldo $B_t$ sudah berada di bawah $0{,}5L$. [S2] [S3]</p>
+  <p>Hitung saldo tepat di k terlebih dahulu lalu bawa maju sejauh f.</p>
+  <ul>
+    <li>B_3 = 44.663,02, f = 0,5 tahun, i = 8%.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk KPR $n=180$ bulan pada $i=0{{,}}75\%$ ($9\%$ p.a.), $v^{180} \approx 0{,}260549$, memberi $t^* = 180 + \ln(0{,}630275)/\ln(1{,}0075) \approx 118{,}21$ bulan (hampir 10 tahun, bukan 7,5 tahun). Latihan: Hitung $t^*$ jika bunga turun menjadi $6\%$ p.a. ($i=0{,}5\%$).</p>
+  <p>Majemuk eksak: B_{3,5} = 46.415,17. Bunga sederhana harian: 46.449,54.</p>
+  <ul>
+    <li>Hitung selisih kedua konvensi.</li>
+    <li>Catat mana yang lebih lazim di perbankan harian (bunga sederhana harian).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas valuasi nilai pasar properti atau ekuitas bersih rumah; fokus murni pada saldo pokok kontraktual.</p>
+  <p>Penjelasan konseptual pelunasan tengah bulan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman visual skedul Bab 4 dan mendasari keputusan pelunasan dipercepat pada Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka pada pertengahan tenor ($t=n/2$) tepat separuh utang telah lunas; pada bunga tinggi, lebih dari separuh pokok masih tersisa di $t=n/2$.</p>
+  <p>Aplikasi nyata KPR/kredit kendaraan.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Validasi integritas baris dan jumlah kolom skedul</h3></summary>
+  <summary><h3>E. Rekonsiliasi saldo dengan total porsi pokok tersisa</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjalankan empat cek konsistensi aritmetika untuk memastikan tabel skedul bebas dari kesalahan rumus atau pembulatan liar.</p>
+  <p>Membuktikan bahwa B_k tepat sama dengan penjumlahan seluruh porsi pokok masa depan P_{k+1} + ... + P_n.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Cek 1 (Konservasi pokok): $\sum_{t=1}^{n} P_t = L$.</li>
-      <li>Cek 2 (Konservasi total kas): $\sum_{t=1}^{n} R_t = \sum I_t + \sum P_t$.</li>
-      <li>Cek 3 (Total bunga): $\sum_{t=1}^{n} I_t = T - L$.</li>
-      <li>Cek 4 (Monotonitas): untuk anuitas tetap, $B_t$ turun tegas dan $P_t$ naik tegas.</li>
+    <li>B_k = Σ_{t=k+1}^n P_t.</li>
+    <li>Pengecekan tiga arah: tabel = prospektif = retrospektif.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat penutupan tabel: $|\sum_{t=1}^n P_t - L| = 0$, $|B_n| = 0$, dan $|\sum_{t=1}^n I_t - (\sum_{t=1}^n R_t - L)| = 0$.</p>
+  <p>Penyatuan ketiga sudut pandang saldo membuktikan konsistensi menyeluruh dari model amortisasi (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Di bagian bawah tabel, buat 4 sel indikator <code>OK/CEK</code> memakai fungsi <code>SUM</code> dan toleransi $\le 10^{-2}$ rupiah. Perbaiki baris pertama yang memicu ketidaksesuaian. [S1] [S3]</p>
+  <p>Jumlahkan P_4 + P_5 dari tabel Bab 3B lalu cocokkan dengan B_3.</p>
+  <ul>
+    <li>P_4 = 21.472,60</li>
+    <li>P_5 = 23.190,41</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika seorang analis lupa menyalin satu rumus bunga di baris $t=14$ pada skedul 60 bulan, Cek 1 dan Cek 3 langsung tidak seimbang terhadap $L$ dan $T-L$. Latihan: Terapkan keempat cek pada skedul 3 bulan dari Bab 4A.</p>
+  <p>P_4 + P_5 = 44.663,02 = tepat B_3 (44.663,02)!</p>
+  <ul>
+    <li>Verifikasi bahwa P_1+P_2+P_3 = L - B_3.</li>
+    <li>Lanjut ke Bab 5 (Bunga dan Pokok).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya memvalidasi konsistensi internal aritmetika; tidak menggantikan validasi klausul hukum atau kesesuaian suku bunga acuan pasar.</p>
+  <p>Menutup Bab 4.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 dengan jaminan kualitas sebelum membedah sifat geometrik bunga-pokok di Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek apakah baris terakhir tampak mendekati nol tanpa menjumlahkan seluruh kolom $P_t$ dan $I_t$ untuk menangkap kesalahan kompensasi yang saling meniadakan.</p>
+  <p>Integrasi penuh skedul dan rumus cepat.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 5: Dekomposisi Bagian Bunga dan Bagian Pokok Tiap Periode</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan struktur geometrik pelunasan pokok, rumus tertutup bunga per periode, penjumlahan rentang, dan titik balik dominasi pokok.</p>
+<summary><h2>Bab 5: Bagian Bunga dan Bagian Pokok</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengisolasi rumus cepat untuk menghitung berapa besar bunga I_t dan pokok P_t pada periode ke-t tertentu tanpa membuat seluruh tabel amortisasi. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Deret geometrik pada bagian pelunasan pokok $P_t$</h3></summary>
+  <summary><h3>A. Rumus cepat porsi pokok P_t = R · v^{n-t+1}</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membuktikan dan menggunakan pola deret geometrik dengan rasio $(1+i)$ yang mengatur kenaikan pelunasan pokok dari periode ke periode.</p>
+  <p>Membuktikan bahwa porsi pokok membentuk barisan geometri naik dengan rasio (1 + i).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pembuktian $P_t = P_{t-1}(1+i)$ pada angsuran tetap.</li>
-      <li>Bentuk tertutup $P_t = R v^{n-t+1} = P_1 (1+i)^{t-1}$.</li>
-      <li>Penghematan bunga periode lalu $i P_{t-1}$ dialihkan penuh untuk menambah porsi pokok.</li>
-      <li>Perhitungan langsung $P_t$ tanpa menyusun baris $1$ hingga $t-1$.</li>
+    <li>P_1 = R · v^n.</li>
+    <li>P_t = P_1 · (1 + i)^{t-1} = R · v^{n - t + 1}.</li>
+    <li>Makin dekat ke akhir tenor, makin besar porsi pokok.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk angsuran tetap $R$ pada suku bunga periodik $i$: $P_t = R v^{n-t+1}$ dan rasio $P_{t+k}/P_t = (1+i)^k$ untuk $1 \le t \lt t+k \le n$.</p>
+  <p>Porsi pokok dalam angsuran level tumbuh secara eksponensial pada laju i per periode: P_t = (1 + i) P_{t-1} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika $P_t$ di suatu periode telah diketahui, cari $P_{t+k}$ dengan mengalikan $(1+i)^k$. Jika hanya $R, i, n$ yang tersedia, langsung hitung $P_t = R(1+i)^{-(n-t+1)}$. [S1] [S2]</p>
+  <p>Hitung P_1 atau P_t langsung dengan eksponen (n - t + 1).</p>
+  <ul>
+    <li>Contoh Bab 3B, t = 4: n - t + 1 = 5 - 4 + 1 = 2.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$ ($R=Rp4.707.347,22$): $P_{10} = R(1{,}01)^{-15} = \text{Rp4.054.657,62}$, sedangkan $P_{15} = P_{10}(1{,}01)^5 = \text{Rp4.261.485,68}$. Latihan: Hitung $P_5$ dan $P_{20}$ tanpa membuat tabel skedul.</p>
+  <p>P_4 = 25.045,65 / 1,08^2 = 21.472,60 (cocok persis dengan tabel Bab 3B!).</p>
+  <ul>
+    <li>Hitung P_5 memakai P_4 × 1,08 (23.190,41).</li>
+    <li>Cek P_5 = R / 1,08.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Sifat rasio geometrik murni hanya berlaku apabila pembayaran $R$ tetap dan suku bunga $i$ tidak berubah sepanjang rentang $t$ hingga $t+k$.</p>
+  <p>Rumus langsung tanpa tabel.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi teorema paling sering digunakan untuk menghitung bunga/pokok langsung pada titik acak, melengkapi Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan pangkat $n-t$ alih-alih $n-t+1$ pada rumus $P_t = R v^{n-t+1}$, sehingga angka pokok meleset satu periode penuh.</p>
+  <p>Langsung dimanfaatkan di Subbab 5B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rumus langsung bagian bunga $I_t$ pada periode ke-$t$</h3></summary>
+  <summary><h3>B. Rumus cepat porsi bunga I_t = R · (1 - v^{n-t+1})</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung beban bunga tepat pada periode ke-$t$ secara tertutup tanpa perlu mencari saldo $B_{t-1}$ secara bertahap.</p>
+  <p>Menurunkan porsi bunga langsung dari selisih I_t = R − P_t.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan identitas $I_t = R - P_t = R(1 - v^{n-t+1})$.</li>
-      <li>Pemanfaatan untuk memverifikasi tagihan bunga bank di bulan tertentu.</li>
-      <li>Mengapa penurunan bunga per periode semakin cepat mendekati akhir tenor.</li>
-      <li>Hubungan antara selisih bunga $I_{t-1} - I_t$ dan kenaikan pokok $P_t - P_{t-1}$.</li>
+    <li>I_t = i · B_{t-1} = R · (1 - v^{n-t+1}).</li>
+    <li>Porsi bunga selalu turun tajam di akhir tenor.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bagian bunga periode ke-$t$: $I_t = R(1 - v^{n-t+1}) = i B_{t-1}$. Selisih antar-periode memenuhi $I_{t-1} - I_t = P_t - P_{t-1} = i P_{t-1}$.</p>
+  <p>Karena R = I_t + P_t tetap dan P_t = R·v^{n-t+1}, maka I_t = R(1 - v^{n-t+1}) (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi eksponen $n-t+1$, hitung $v^{n-t+1}$, kurangkan dari $1$, lalu kalikan dengan $R$. Cek cepat: hasil $I_t + P_t$ wajib tepat kembali ke $R$. [S1] [S3]</p>
+  <p>Gunakan hasil P_t lalu kurangkan dari R.</p>
+  <ul>
+    <li>Cek t = 1: I_1 = R(1 - v^n) = i·L = 8.000,00.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk kasus $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$ ($R=Rp4.707.347,22$): bunga bulan ke-10 adalah $I_{10} = R(1 - 1{,}01^{-15}) = \text{Rp652.689,60}$. Latihan: Hitung selisih $I_9 - I_{10}$ dan verifikasi nilainya tepat sama dengan $0{,}01 \times P_9$.</p>
+  <p>Pada contoh Bab 3B t = 4: I_4 = 25.045,65 - 21.472,60 = 3.573,04.</p>
+  <ul>
+    <li>Hitung rasio I_4 / R (porsi bunga tahun ke-4).</li>
+    <li>Bandingkan terhadap I_1 / R.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Formula mengasumsikan pembayaran tepat waktu tanpa denda atau kapitalisasi bunga tambahan.</p>
+  <p>Rumus langsung porsi bunga.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berpasangan erat dengan Bab 5A dan dipakai langsung oleh fungsi <code>IPMT</code> pada Bab 5F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung $I_t$ sebagai $i B_t$ (memakai saldo akhir periode berjalan) alih-alih $i B_{t-1}$ (saldo awal periode berjalan).</p>
+  <p>Berguna untuk pelaporan pajak bunga tahunan.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menentukan total pokok terlunasi pada rentang periode $[t_1, t_2]$</h3></summary>
+  <summary><h3>C. Total bunga yang dibayar antara periode a hingga b</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjumlahkan seluruh porsi pelunasan pokok antara periode $t_1$ dan $t_2$ (inklusif) untuk keperluan laporan pajak atau akuntansi.</p>
+  <p>Menghitung kumulatif bunga selama satu tahun pajak atau satu blok tenor tanpa menjumlahkan 12 baris satu per satu.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pemanfaatan selisih saldo $\sum_{t=t_1}^{t_2} P_t = B_{t_1 - 1} - B_{t_2}$.</li>
-      <li>Formulasi deret geometrik langsung $P_{t_1} s_{\overline{t_2-t_1+1}|i}$.</li>
-      <li>Penerapan pada pelaporan tahunan (misal total pokok bulan 13-24).</li>
-      <li>Kesesuaian dengan fungsi <code>CUMPRINC</code> pada lembar kerja.</li>
+    <li>Total bunga = (b - a + 1)·R − (B_{a-1} − B_b).</li>
+    <li>Pokok terbayar = B_{a-1} − B_b.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total pokok rentang inklusif $[t_1, t_2]$: $\sum_{t=t_1}^{t_2} P_t = B_{t_1-1} - B_{t_2} = P_{t_1} s_{\overline{t_2-t_1+1}|i}$.</p>
+  <p>Selisih saldo awal dan akhir blok tepat sama dengan pokok yang lunas sehingga sisanya pasti seluruh bunga yang dibayarkan (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan batas awal $t_1$ dan batas akhir $t_2$ inklusif. Hitung $B_{t_1-1}$ dan $B_{t_2}$ menggunakan rumus saldo prospektif, lalu ambil selisihnya. [S1] [S2]</p>
+  <p>Hitung dua saldo saja: B_{a-1} dan B_b.</p>
+  <ul>
+    <li>Untuk tahun 2–4 (a=2, b=4): selisih B_1 - B_4.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada pinjaman $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$: total pokok tahun pertama ($t=1\text{--}12$) adalah $B_0 - B_{12} = Rp47.018.442,32$. Tahun kedua ($t=13\text{--}24$) sebesar Rp52.981.557,68. Latihan: Hitung total pokok yang lunas sepanjang kuartal ke-3 (bulan 7-9).</p>
+  <p>Pokok lunas tahun 2–4 = 59.763,94. Total cicilan = 3×25.045,65 = 75.136,94. Total bunga = 15.372,99.</p>
+  <ul>
+    <li>Cek dengan menjumlahkan I_2 + I_3 + I_4 dari tabel Bab 3B.</li>
+    <li>Konfirmasi hasilnya identik.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada dekomposisi matematis; perlakuan pajak atas beban bunga korporasi atau perorangan di luar cakupan buku ini.</p>
+  <p>Teknik cepat untuk analisis laporan tahunan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan dekomposisi Bab 5 dengan rumus saldo prospektif Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan $B_{t_1} - B_{t_2}$ (lupa memakai indeks $t_1-1$), sehingga porsi pokok periode $t_1$ hilang dari penjumlahan.</p>
+  <p>Sangat praktis pada kredit bulanan.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menentukan total bunga terbayar pada rentang periode $[t_1, t_2]$</h3></summary>
+  <summary><h3>D. Titik balik saat porsi pokok melampaui porsi bunga</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung akumulasi beban bunga dalam rentang waktu tertentu dengan memanfaatkan identitas $(t_2 - t_1 + 1)R - (B_{t_1-1} - B_{t_2})$.</p>
+  <p>Menentukan periode ke-t pertama di mana P_t &gt; I_t (yaitu P_t &gt; R/2).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan identitas total bunga rentang dari total pembayaran dikurangi total pokok.</li>
-      <li>Perhitungan tahunan beban bunga tahun pertama vs. tahun terakhir KPR.</li>
-      <li>Kesesuaian dengan fungsi <code>CUMIPMT</code> di Excel/Google Sheets.</li>
-      <li>Estimasi penghematan bunga jika pinjaman ditutup sebelum akhir tahun buku.</li>
+    <li>Syarat P_t &gt; I_t ⇔ v^{n-t+1} &gt; 0,5.</li>
+    <li>Pada bunga tinggi dan tenor panjang, titik balik baru tercapai sangat lambat.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total bunga rentang inklusif $[t_1, t_2]$: $\sum_{t=t_1}^{t_2} I_t = (t_2 - t_1 + 1)R - (B_{t_1 - 1} - B_{t_2})$.</p>
+  <p>Karena P_t naik monoton dan I_t turun monoton, terdapat tepat satu periode peralihan di mana porsi pokok mengambil alih mayoritas cicilan (Vaaler dkk., 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung jumlah periode $k = t_2 - t_1 + 1$, kalikan dengan $R$ untuk memperoleh total kas keluar selama rentang tersebut, lalu kurangkan total pokok terlunasi pada rentang yang sama. [S2] [S3]</p>
+  <p>Bandingkan P_t terhadap 0,5·R.</p>
+  <ul>
+    <li>Setengah angsuran contoh 3B = 12.522,82.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$ ($R=Rp4.707.347,22$): total bunga tahun pertama ($1\text{--}12$) adalah Rp9.469.724,35. Latihan: Hitung total bunga tahun kedua ($13\text{--}24$) dan pastikan jumlah kedua tahun sama dengan $24R - L$.</p>
+  <p>Pada contoh 3B, P_1 = 17.045,65 sudah melampaui separuh angsuran sejak tahun ke-1 karena tenornya pendek (5 thn)!</p>
+  <ul>
+    <li>Cari titik balik untuk KPR 20 thn (240 bln) pada i = 1%/bln (sekitar bulan ke-171!).</li>
+    <li>Jelaskan dampak psikologis bagi debitur.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas akrual bunga harian di antara dua tanggal bayar (<em>broken-period accrued interest</em>).</p>
+  <p>Analisis struktur beban cicilan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan Bab 5C dan menyediakan angka pembanding langsung untuk evaluasi pelunasan dipercepat Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah menghitung jumlah periode inklusif sebagai $t_2 - t_1$ (kekurangan 1 bulan) sehingga total bunga meleset sebesar satu kali pembayaran penuh.</p>
+  <p>Relevan untuk keputusan refinancing.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menentukan titik balik dominasi pokok atas bunga ($P_t > I_t$)</h3></summary>
+  <summary><h3>E. Ringkasan perbandingan porsi bunga kredit pendek vs panjang</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menemukan periode tepat ketika porsi pelunasan pokok pertama kali melampaui beban bunga dalam satu cicilan bulanan.</p>
+  <p>Menunjukkan bagaimana memperpanjang tenor menaikkan total bunga drastis meski cicilan bulanan turun.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Syarat matematis $P_t > I_t \iff v^{n-t+1} > 1/2$.</li>
-      <li>Formulasi tertutup $t_c = n + 1 - \ln 2 / \ln(1+i)$.</li>
-      <li>Mengapa pada pinjaman 30 tahun berbunga 9% hampir dua dekade awal didominasi bunga.</li>
-      <li>Dampak penurunan suku bunga terhadap percepatan tercapainya $t_c$.</li>
+    <li>L = 100.000, i = 8%.</li>
+    <li>Tenor 5 thn: total bunga 25.228,23.</li>
+    <li>Tenor 20 thn: total bunga 103.704,42.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik silang $P_t = I_t$ terjadi pada $n - t_c + 1 = \ln 2 / \ln(1+i)$, sehingga $t_c = n + 1 - \ln 2 / \ln(1+i)$.</p>
+  <p>Total bunga pada pinjaman 20 tahun dapat melampaui pokok pinjamannya sendiri pada tingkat bunga 8% (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung nilai $\ln 2 / \ln(1+i)$, kurangkan dari $n+1$, lalu bulatkan ke atas untuk menentukan periode bulat pertama dengan $P_t > I_t$. [S1] [S3]</p>
+  <p>Hitung n·R - L untuk dua pilihan tenor sebelum menandatangani kredit.</p>
+  <ul>
+    <li>Bandingkan penghematan cicilan per tahun vs tambahan total bunga.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: KPR 15 tahun ($n=180$) pada $i=0{{,}}75\%$ ($9\%$ p.a.) memberi $\ln 2 / \ln(1{,}0075) \approx 92{,}76$, sehingga $t_c = 181 - 92{,}76 = 88{,}24$. Artinya mulai bulan ke-89 porsi pokok melampaui bunga. Latihan: Tentukan $t_c$ untuk pinjaman 20 tahun ($n=240$) pada bunga $10{{,}}8\%$ p.a. ($i=0{,}9\%$).</p>
+  <p>Memperpanjang tenor dari 5 ke 20 tahun menurunkan cicilan tahunan lebih dari separuh, tetapi melipatempatkan total bunga dari 25.228,23 menjadi lebih dari 103.700!</p>
+  <ul>
+    <li>Hitung rasio total bunga / pokok untuk tenor 20 tahun (&gt; 103%).</li>
+    <li>Lanjut ke Bab 6 (Uang Muka).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Jika $n \lt \ln 2 / \ln(1+i)$, maka sejak bulan pertama $P_1$ sudah lebih besar daripada $I_1$ (tidak ada titik silang).</p>
+  <p>Menutup Bab 5.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis perilaku kurva amortisasi Bab 4D dengan metrik alokasi internal per cicilan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan titik $P_t = I_t$ dengan titik separuh saldo $B_t = L/2$; kedua titik ini berada pada bulan yang berbeda.</p>
+  <p>Membangun literasi biaya utang.</p>
+
   </details>
 
-  <details>
-  <summary><h3>F. Verifikasi dekomposisi dengan PPMT, IPMT, CUMPRINC, dan CUMIPMT</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mencocokkan hasil formula tertutup manual dengan fungsi amortisasi bawaan pada Excel atau Google Sheets.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Sintaks <code>PPMT(rate, per, nper, pv)</code> dan <code>IPMT(rate, per, nper, pv)</code>.</li>
-      <li>Sintaks <code>CUMPRINC</code> dan <code>CUMIPMT</code> dengan argumen wajib <code>start_period</code>, <code>end_period</code>, dan <code>type</code>.</li>
-      <li>Memastikan tanda negatif konsisten dan jumlah <code>PPMT + IPMT = PMT</code>.</li>
-      <li>Pembuatan lembar verifikasi silang otomatis untuk seluruh tenor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap periode $t$: <code>PPMT(i, t, n, L) = -P_t</code>, <code>IPMT(i, t, n, L) = -I_t</code>, serta <code>PPMT + IPMT = PMT</code>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun satu blok pemeriksaan di lembar kerja untuk periode acak $t=1, 10, n/2, n$; bandingkan kolom manual dengan kolom fungsi bawaan dan cek bahwa selisih absolut keduanya $\le 0{{,}}01$. [S2] [S4]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>=IPMT(1%, 10, 24, 100000000)</code> menghasilkan <code>-Rp652.689,60</code> dan <code>=PPMT(1%, 10, 24, 100000000)</code> menghasilkan <code>-Rp4.054.657,62</code>, cocok dengan Bab 5A dan 5B. Latihan: Tulis formula <code>CUMIPMT</code> untuk menghitung total bunga bulan ke-13 hingga ke-24.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fungsi bawaan tersebut hanya akurat untuk pinjaman berbunga tetap dan angsuran seragam; untuk bunga mengambang gunakan tabel rekurensi Bab 14.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 dan menyiapkan fondasi teknis bagi saldo prospektif Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengisi argumen <code>type=0</code> pada <code>CUMPRINC</code>/<code>CUMIPMT</code> sehingga Excel menampilkan galat argumen tidak lengkap.</p>
-  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Saldo Pinjaman Tertunggak dengan Metode Prospektif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penghitungan sisa saldo utang pada waktu $t$ dengan mendiskontokan seluruh pembayaran masa depan yang belum jatuh tempo.</p>
+<summary><h2>Bab 6: Pinjaman dengan Uang Muka</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memodelkan peran uang muka (down payment) terhadap pokok pinjaman efektif, rasio loan-to-value (LTV), efisiensi bunga, dan likuiditas debitur. Rujukan: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Definisi dan intuisi ekonomi metode prospektif</h3></summary>
+  <summary><h3>A. Menghitung pokok efektif setelah dikurangi uang muka</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan saldo tertunggak $B_t^{\text{prosp}}$ sebagai nilai sekarang sisa kewajiban pembayaran masa depan setelah cicilan ke-$t$ dibayar.</p>
+  <p>Menentukan besarnya pokok pinjaman efektif L yang benar-benar dibebani bunga setelah harga aset dikurangi uang muka (DP).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Konsep melihat ke depan (<em>forward-looking</em>) dari titik evaluasi $t$.</li>
-      <li>Persyaratan bahwa cicilan ke-$t$ sudah tepat dibayarkan sebelum mengevaluasi $B_t$.</li>
-      <li>Penerapan langsung ketika jadwal sisa pembayaran diketahui pasti.</li>
-      <li>Keunggulan metode prospektif untuk pinjaman dengan perubahan pembayaran di masa depan.</li>
+    <li>Harga perolehan aset (V) terdiri dari ekuitas awal (DP) dan utang bank (L).</li>
+    <li>DP dibayarkan di t = 0 sehingga tidak ikut terakumulasi bunga sepanjang tenor.</li>
+    <li>Persentase DP dihitung dari harga transaksi, bukan dari plafon pinjaman.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pembayaran masa depan $R_{t+1}, \dots, R_n$ dan suku bunga periodik $i$: $B_t^{\text{prosp}} = \sum_{k=t+1}^{n} R_k v^{k-t}$.</p>
+  <p>L = V - DP = V(1 - d), dengan V harga aset, DP uang muka nominal, dan d rasio DP terhadap harga (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan titik evaluasi tepat setelah pembayaran ke-$t$, daftar seluruh arus kas tersisa $R_{t+1}$ hingga $R_n$, lalu diskontokan masing-masing ke waktu $t$ menggunakan faktor $v^{k-t}$. [S1] [S2]</p>
+  <p>Substitusikan DP = d · V ke dalam persamaan pokok efektif L = V - DP sebelum menghitung angsuran R = L / a_{n,i}.</p>
+  <ul>
+    <li>Pisahkan biaya transaksi tidak dibiayai (pajak, notaris) dari V agar pokok L tidak meleset.</li>
+    <li>Hitung R menggunakan pokok efektif L, bukan harga kotor V.</li>
+    <li>Verifikasi bahwa DP + L sama persis dengan harga aset V.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila tersisa 3 pembayaran tahunan masing-masing Rp10.000.000,00 pada $i=8\%$, maka $B_{n-3}^{\text{prosp}} = 10\,(1/1{,}08 + 1/1{,}08^2 + 1/1{,}08^3) = \text{Rp25.770.969,87}$. Latihan: Hitung $B_{n-2}^{\text{prosp}}$ dengan hanya dua pembayaran tersisa.</p>
+  <p>Aset bernilai V = 200.000 dengan d = 20% memberi DP = 40.000 dan pokok efektif L = 160.000. Pada i = 8% dan n = 10 tahun, cicilan tahunan adalah R = 160.000 / a_{10, 0,08} = 23.844,72.</p>
+  <ul>
+    <li>Jika DP dinaikkan menjadi 30% (60.000), buktikan pokok turun ke 140.000 dan R = 20.864,13.</li>
+    <li>Hitung selisih cicilan tahunan bila DP dikurangi dari 20% menjadi 10%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada tanggal jatuh tempo tepat sesudah pembayaran $R_t$; saldo di antara dua tanggal bayar memerlukan penyesuaian bunga berjalan (Bab 16).</p>
+  <p>Fokus pada pengurangan pokok di t = 0 tanpa melibatkan biaya provisi atau asuransi kredit.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Membangun langsung dari persamaan nilai Bab 2A dan dipasangkan dengan metode retrospektif di Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan cicilan ke-$t$ ke dalam penjumlahan nilai sekarang, sehingga saldo menjadi lebih besar tepat sebesar $R_t$.</p>
+  <p>Nilai L hasil subbab ini menjadi input langsung untuk perhitungan rasio risiko LTV di subbab 6B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rumus ringkas saldo prospektif untuk angsuran tetap</h3></summary>
+  <summary><h3>B. Rasio Loan-to-Value (LTV) dan dampaknya pada risiko</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menggunakan formula $B_t = R a_{\overline{n-t}|i}$ untuk menentukan sisa utang seketika pada pinjaman angsuran seragam.</p>
+  <p>Menilai tingkat eksposur risiko kredit pemberi pinjaman menggunakan rasio LTV = L / V.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan $B_t = R (1 - v^{n-t})/i$ untuk $0 \le t \le n$.</li>
-      <li>Uji titik ujung: saat $t=0$ kembali ke $L$, saat $t=n$ menghasilkan $0$.</li>
-      <li>Efisiensi hitung untuk tenor panjang seperti KPR 240 atau 360 bulan.</li>
-      <li>Kesesuaian numerik terhadap fungsi <code>PV(i, n-t, -R)</code> di lembar kerja.</li>
+    <li>LTV mengukur porsi harga aset yang dibiayai melalui utang.</li>
+    <li>Semakin tinggi DP, semakin rendah LTV dan semakin besar bantalan ekuitas awal debitur.</li>
+    <li>Bank sering menetapkan batas LTV maksimum (misalnya 80%) atau mengenakan premi risiko pada LTV tinggi.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Saldo prospektif angsuran tetap: $B_t^{\text{prosp}} = R a_{\overline{n-t}|i} = R (1 - (1+i)^{-(n-t)}) / i$.</p>
+  <p>LTV = L / V = 1 - d, dinyatakan dalam persentase (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung sisa jumlah cicilan $k = n - t$, evaluasi faktor anuitas $a_{\overline{k}|i}$, lalu kalikan dengan cicilan tetap $R$. Pastikan $k$ bukan $t$. [S1] [S3]</p>
+  <p>Bagi pokok pinjaman L dengan nilai pasar atau nilai taksiran (appraisal) terendah antara harga beli dan taksiran bank: LTV = L / min(V_beli, V_taksir).</p>
+  <ul>
+    <li>Tentukan nilai agunan yang diakui bank sebagai penyebut LTV.</li>
+    <li>Bandingkan LTV debitur terhadap ambang kebijakan kredit (misalnya 80%).</li>
+    <li>Catat potensi selisih DP wajib bila nilai taksiran lebih rendah daripada harga jual.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00, $i=1\%$, $n=24$ memiliki $R = Rp4.707.347,22$. Setelah cicilan ke-12, tersisa 12 bulan sehingga $B_{12} = R a_{\overline{12}|0{,}01} = Rp52.981.557,68$. Latihan: Hitung $B_{18}$ menggunakan $k=6$ dan bandingkan dengan nilai $B_{18} = Rp27.281.320,08$.</p>
+  <p>Pada V = 200.000, pinjaman L = 180.000 menghasilkan LTV = 90%, sedangkan L = 160.000 menghasilkan LTV = 80%, dan L = 140.000 menurunkan LTV menjadi 70%.</p>
+  <ul>
+    <li>Sebuah properti dihargai 250.000 tetapi ditaksir bank 230.000; hitung DP minimum agar LTV ≤ 80%.</li>
+    <li>Jelaskan mengapa LTV 95% rawan menimbulkan ekuitas negatif ketika harga aset turun 10%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Rumus ini tidak boleh dipakai apabila terjadi pembayaran tambahan tak terjadwal yang mengubah sisa tenor $n-t$.</p>
+  <p>Hanya membahas LTV awal pada t = 0; dinamika LTV berjalan mengikuti saldo amortisasi B_t dibahas lintas bab.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Digunakan untuk menghitung pokok rentang $[t_1, t_2]$ di Bab 5C dan menentukan sisa utang sebelum <em>repricing</em> di Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengganti sisa periode $n-t$ dengan periode berlalu $t$, yang justru menghasilkan saldo yang salah pada semua titik selain $t=n/2$.</p>
+  <p>Menghubungkan keputusan ekuitas awal dengan tingkat risiko kredit sebelum mengukur penghematan bunga di 6C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Metode prospektif untuk pembayaran bertangga atau musiman</h3></summary>
+  <summary><h3>C. Penghematan total bunga akibat menaikkan DP</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung sisa saldo pinjaman ketika arus kas masa depan terdiri atas beberapa blok pembayaran dengan nominal berbeda.</p>
+  <p>Mengukur penurunan total beban bunga sepanjang tenor saat uang muka diperbesar.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pemecahan sisa arus kas menjadi beberapa blok anuitas tertunda.</li>
-      <li>Penerapan pada kredit pertanian atau usaha musiman.</li>
-      <li>Penggunaan faktor diskonto berlapis $v^d$ untuk blok yang baru dimulai $d$ periode lagi.</li>
-      <li>Validasi bahwa tidak ada periode yang terlewat atau terhitung ganda.</li>
+    <li>Total bunga berubah proporsional terhadap pokok efektif L untuk nilai (n, i) tetap.</li>
+    <li>Setiap tambahan DP sebesar ΔDP mengurangi total bunga sebesar ΔDP · (n / a_{n,i} - 1).</li>
+    <li>Persentase penghematan bunga selalu sama dengan persentase penurunan pokok L.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika sisa arus kas terdiri dari $K$ blok dengan nominal $R^{(j)}$ selama $n_j$ periode dimulai setelah jeda $d_j$, maka $B_t^{\text{prosp}} = \sum_{j=1}^K R^{(j)} v^{d_j} a_{\overline{n_j}|i}$.</p>
+  <p>ΔI_tot = (L_1 - L_2) · (n / a_{n,i} - 1) = ΔDP · (n / a_{n,i} - 1) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gambar garis waktu sisa dari $t$ sampai $n$, kelompokkan cicilan bernominal sama, hitung nilai sekarang tiap blok tepat satu periode sebelum cicilan pertamanya, lalu diskontokan mundur ke $t$. [S1] [S2]</p>
+  <p>Hitung faktor beban bunga per satuan pokok k = n / a_{n,i} - 1, lalu kalikan dengan kenaikan DP (ΔDP) untuk memperoleh penghematan total bunga tanpa membangun dua tabel penuh.</p>
+  <ul>
+    <li>Hitung a_{n,i} dengan ketelitian minimal enam desimal.</li>
+    <li>Tentukan rasio beban bunga total terhadap pokok k = n / a_{n,i} - 1.</li>
+    <li>Kalikan k dengan ΔDP dan silang periksa terhadap selisih (nR_1 - L_1) - (nR_2 - L_2).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setelah $t=5$, debitur harus membayar Rp4.000.000,00 untuk 3 bulan berikutnya, lalu Rp6.000.000,00 untuk 4 bulan terakhir pada $i=1\%$. Maka $B_5 = 4 a_{\overline{3}|0{,}01} + 6 v^3 a_{\overline{4}|0{,}01} \approx \text{Rp34.596.028,95}$. Latihan: Hitung $B_8$ tepat saat blok pertama baru selesai.</p>
+  <p>Pada V = 200.000, n = 10, i = 8%: DP 10% memberi total bunga 88.253,08, DP 20% memberi 78.447,18, dan DP 30% memberi 68.641,28. Menaikkan DP dari 20% ke 30% (ΔDP = 20.000) menghemat bunga 9.805,90.</p>
+  <ul>
+    <li>Verifikasi faktor k = 10 / a_{10, 0,08} - 1 ≈ 0,490295 dan kalikan dengan 20.000 untuk mencocokkan 9.805,90.</li>
+    <li>Ulangi perhitungan penghematan untuk tenor 20 tahun dengan tingkat bunga tetap 8%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas anuitas bertumbuh kontinu; hanya blok diskret berhingga.</p>
+  <p>Mengasumsikan suku bunga i tidak berubah saat DP dinaikkan; diskon bunga akibat LTV rendah dapat menambah penghematan riil.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 6B menuju kasus cicilan akhir <em>balloon</em> di Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan faktor jeda $v^3$ pada blok kedua sehingga nilai sekarang blok kedua ditarik ke $t+3$ alih-alih $t$.</p>
+  <p>Angka penghematan bunga menjadi pembanding langsung dengan biaya peluang dana darurat di subbab 6D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menghitung nilai pelunasan seketika (payoff quote) dari saldo prospektif</h3></summary>
+  <summary><h3>D. Perbandingan opsi DP tinggi vs simpanan darurat</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menetapkan jumlah uang tunai yang diperlukan untuk melunasi seluruh pinjaman pada tanggal pembayaran ke-$t$ termasuk penalti pelunasan jika disyaratkan.</p>
+  <p>Menyeimbangkan keuntungan penghematan bunga dari DP tinggi terhadap kebutuhan likuiditas dana darurat debitur.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Saldo pokok bersih tepat sesudah cicilan ke-$t$: $B_t^{\text{prosp}}$.</li>
-      <li>Penambahan penalti pelunasan dini (misal $p \times B_t$) sesuai kontrak.</li>
-      <li>Pembedaan nilai pelunasan sebelum cicilan ke-$t$ ($B_{t-1}(1+i) = B_t + R_t$) versus sesudah cicilan ke-$t$ ($B_t$).</li>
-      <li>Rekonsiliasi dengan surat keterangan lunas dari kreditur.</li>
+    <li>Uang yang ditanam sebagai DP bersifat tidak likuid hingga aset dijual atau diagunkan ulang.</li>
+    <li>Biaya peluang dana DP diukur dari selisih bunga pinjaman i terhadap imbal hasil bersih simpanan aman r_s.</li>
+    <li>Jika i &gt; r_s, tambahan DP memberi keuntungan bunga positif tetapi mengurangi penyangga kas.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Biaya pelunasan tepat sesudah pembayaran $R_t$ adalah $Q_t = B_t^{\text{prosp}}(1 + p)$, di mana $p \ge 0$ adalah tarif penalti pelunasan dipercepat.</p>
+  <p>Nilai bersih biaya peluang tahunan per satuan tambahan DP: spread = i - r_s (setelah pajak bunga simpanan) (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan apakah $Q_t$ dihitung tepat sebelum atau sesudah cicilan ke-$t$ terdebet. Hitung $B_t^{\text{prosp}}$, tambahkan bunga akrual harian bila melunasi di tengah bulan, lalu terapkan penalti $p$ jika klausul berlaku. [S2] [S4]</p>
+  <p>Bandingkan tingkat bunga efektif pinjaman i dengan imbal hasil bersih tabungan darurat r_s, serta pastikan sisa kas setelah DP masih menutup minimal 3–6 bulan pengeluaran wajib.</p>
+  <ul>
+    <li>Tetapkan batas minimum dana darurat likuid yang tidak boleh diganggu.</li>
+    <li>Hitung kelebihan kas yang tersedia untuk tambahan DP.</li>
+    <li>Evaluasi spread (i - r_s) untuk menilai apakah pelunasan pokok awal unggul secara finansial.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $B_{12} = Rp52.981.557,68$ dan kontrak menetapkan penalti 2%, maka dana pelunasan tepat sesudah angsuran ke-12 adalah $Q_{12} = 1{,}02 \times B_{12} = Rp54.041.188,84$. Latihan: Tentukan total kas jika pelunasan dilakukan tepat sebelum angsuran ke-12 jatuh tempo.</p>
+  <p>Dengan i = 8% dan deposito bersih r_s = 4%, menyisihkan tambahan DP 20.000 (di luar dana darurat) memberi keuntungan spread bersih 4% per tahun atau sekitar 800 per tahun pada saldo awal, dibanding menguras seluruh kas darurat.</p>
+  <ul>
+    <li>Jika r_s naik menjadi 6% setelah pajak sementara bunga pinjaman 8%, jelaskan apakah argumen menambah DP melemah.</li>
+    <li>Susun kriteria keputusan sederhana untuk debitur dengan dana tunai 70.000 dan target dana darurat 30.000.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Analisis untung-rugi apakah pelunasan dini layak secara finansial (termasuk perbandingan <em>refinancing</em>) dikaji pada Buku 11.</p>
+  <p>Tidak menilai profil risiko investasi bergejolak (saham/kripto); perbandingan dibatasi pada instrumen kas aman setara likuiditas.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan hasil Bab 6B pada skenario nyata pelunasan penuh dan menjadi pengantar Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membayar $Q_t = B_{t-1}$ di tengah atau akhir bulan tanpa menambahkan bunga berjalan periode ke-$t$.</p>
+  <p>Melengkapi evaluasi kuantitatif di 6C dengan pertimbangan kehati-hatian arus kas sebelum audit biaya kepemilikan di 6E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Penerapan metode prospektif dengan fungsi PV lembar kerja</h3></summary>
+  <summary><h3>E. Verifikasi total biaya kepemilikan (DP + n·R)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memvalidasi perhitungan saldo prospektif secara otomatis pada banyak titik waktu memakai fungsi <code>PV</code> di spreadsheet.</p>
+  <p>Menghitung dan merekonsiliasi total arus kas keluar debitur dari pembelian hingga pelunasan penuh.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Sintaks <code>PV(rate, nper, pmt, fv, type)</code> untuk menghitung sisa saldo.</li>
-      <li>Menyertakan argumen <code>fv</code> negatif apabila terdapat <em>balloon payment</em>.</li>
-      <li>Pencegahan salah tanda antara <code>pmt</code> dan <code>fv</code>.</li>
-      <li>Uji silang hasil <code>PV</code> terhadap kolom Saldo Akhir skedul.</li>
+    <li>Total biaya kepemilikan finansial adalah TCO = DP + n · R.</li>
+    <li>Secara identitas akuntansi, TCO harus selalu sama dengan V + I_tot.</li>
+    <li>Peningkatan DP memang menurunkan n·R, tetapi menaikkan DP; hanya selisih bunga yang berubah.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pinjaman tanpa nilai residu akhir: <code>B_t = PV(i, n - t, -R, 0, 0)</code>. Dengan <em>balloon</em> tambahan $F_n$: <code>B_t = PV(i, n - t, -R, -F_n, 0)</code>.</p>
+  <p>TCO = DP + n · R = DP + L + I_tot = V + I_tot (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis formula <code>PV</code> di kolom cek pada setiap baris $t$, lalu buat kolom selisih <code>B_t_tabel - B_t_PV</code> untuk memastikan seluruh nilainya nol. [S2] [S4]</p>
+  <p>Jumlahkan DP dengan hasil kali tenor dan angsuran (n·R), kemudian bandingkan terhadap harga aset ditambah total bunga (V + I_tot) untuk memastikan tidak ada arus kas yang terlewat.</p>
+  <ul>
+    <li>Catat seluruh aliran keluar kas: DP pada t = 0 dan n cicilan R pada t = 1..n.</li>
+    <li>Hitung selisih TCO − V untuk mengisolasi biaya pembiayaan murni.</li>
+    <li>Pastikan kesetaraan TCO_1 − TCO_2 = I_tot,1 − I_tot,2 saat membandingkan dua skenario DP.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $t=10$, $n=24$, $i=1\%$, <code>=PV(1%, 14, -4707347.22, 0, 0)</code> menghasilkan <code>Rp61.212.945,40</code>. Latihan: Tulis formula <code>PV</code> untuk mencari saldo pada $t=15$ bila terdapat tambahan <em>balloon</em> Rp20.000.000,00 di $t=24$.</p>
+  <p>Untuk V = 200.000, n = 10, i = 8%: pada DP 20%, TCO = 40.000 + 10 × 23.844,72 = 278.447,18; pada DP 30%, TCO = 60.000 + 10 × 20.864,13 = 268.641,28. Selisih TCO tepat sebesar 9.805,90.</p>
+  <ul>
+    <li>Tunjukkan secara aljabar bahwa menaikkan DP sebesar ΔDP selalu menurunkan TCO sebesar ΔI_tot, bukan sebesar ΔDP.</li>
+    <li>Lanjutkan ke Bab 7 untuk menganalisis dampak penundaan pembayaran pokok (grace period).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku selama suku bunga sisa tenor konstan; perubahan suku bunga per periode harus dihitung ulang per segmen.</p>
+  <p>TCO di sini hanya mencakup komponen harga dan bunga kontrak, belum mencakup biaya perawatan aset atau pajak tahunan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dan mempersiapkan pembandingan langsung dengan metode retrospektif pada Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan argumen <code>pmt</code> bertanda positif dan <code>fv</code> bertanda negatif sehingga keduanya saling mengurangkan alih-alih menjumlah.</p>
+  <p>Menutup rangkaian Bab 6 dengan verifikasi neraca kas sebelum memasuki skema penundaan pembayaran pada Bab 7.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 7: Saldo Pinjaman Tertunggak dengan Metode Retrospektif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penghitungan sisa saldo utang dengan menengok ke belakang: membandingkan akumulasi pokok awal terhadap akumulasi pembayaran yang telah disetor.</p>
+<summary><h2>Bab 7: Pinjaman dengan Masa Tenggang (Grace Period)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menganalisis penyesuaian skedul amortisasi akibat masa tenggang pokok, kapitalisasi bunga penuh, dan pembayaran parsial. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Definisi dan intuisi akuntansi metode retrospektif</h3></summary>
+  <summary><h3>A. Masa tenggang pokok (interest-only grace period)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan saldo tertunggak $B_t^{\text{retro}}$ sebagai selisih antara akumulasi nilai pinjaman awal dan akumulasi seluruh pembayaran yang sudah dilakukan.</p>
+  <p>Menghitung cicilan selama masa tenggang ketika debitur hanya membayar bunga berjalan tanpa menyicil pokok.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Konsep melihat ke belakang (<em>backward-looking</em>) dari titik evaluasi $t$.</li>
-      <li>Tafsiran $L(1+i)^t$ sebagai total utang seandainya debitur belum membayar sama sekali.</li>
-      <li>Tafsiran $\sum_{k=1}^t R_k (1+i)^{t-k}$ sebagai tabungan hipotetis dari cicilan yang sudah disetor.</li>
-      <li>Keunggulan metode retrospektif ketika riwayat setoran awal tidak teratur.</li>
+    <li>Selama g periode awal, pembayaran tiap periode sebesar R_t = L · i.</li>
+    <li>Saldo pokok tetap konstan pada B_g = L karena tidak ada porsi pokok yang dibayar.</li>
+    <li>Amortisasi penuh dimulai pada t = g + 1 menggunakan sisa tenor m = n - g.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Saldo retrospektif pada waktu $t$: $B_t^{\text{retro}} = L(1+i)^t - \sum_{k=1}^t R_k (1+i)^{t-k}$.</p>
+  <p>R_t = L · i untuk t = 1..g; R_t = L / a_{m,i} untuk t = g+1..n (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bawa pokok awal $L$ maju ke waktu $t$ dengan faktor $(1+i)^t$, bawa setiap pembayaran $R_k$ yang telah terjadi maju ke $t$ dengan $(1+i)^{t-k}$, lalu ambil selisihnya. [S1] [S2]</p>
+  <p>Pisahkan garis waktu menjadi segmen bunga saja (1..g) dan segmen amortisasi (g+1..n), lalu hitung angsuran tetap pada segmen kedua menggunakan pokok awal L.</p>
+  <ul>
+    <li>Hitung bunga berkala L · i untuk setiap periode masa tenggang.</li>
+    <li>Pastikan saldo akhir masa tenggang B_g tetap sama dengan L.</li>
+    <li>Terapkan rumus R = L / a_{m,i} pada sisa m periode pelunasan.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp20.000.000,00 pada $i=1\%$, dengan pembayaran $R_1=\text{Rp5.000.000,00}$ dan $R_2=\text{Rp3.000.000,00}$ menghasilkan $B_2^{\text{retro}} = 20(1{,}01)^2 - [5(1{,}01) + 3] = \text{Rp12.352.000,00}$. Latihan: Hitung $B_3^{\text{retro}}$ bila $R_3=\text{Rp4.000.000,00}$.</p>
+  <p>Pinjaman L = 100.000, i = 8%, masa tenggang bunga saja g = 2 tahun lalu amortisasi 5 tahun: pembayaran t = 1..2 adalah 8.000 per tahun; pembayaran t = 3..7 adalah R = 25.045,65. Total bunga = 16.000 + 25.228,23 = 41.228,23.</p>
+  <ul>
+    <li>Hitung total bunga bila masa tenggang diperpanjang dari 2 menjadi 3 tahun dengan segmen amortisasi tetap 5 tahun.</li>
+    <li>Jelaskan mengapa beban bunga per tahun selama masa tenggang tidak pernah menurun.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Metode retrospektif tidak membutuhkan informasi sisa tenor $n$, sehingga cocok saat $n$ tidak ditentukan sejak awal (misal kartu kredit atau cicilan fleksibel).</p>
+  <p>Tidak mencakup penalti penundaan pokok atau penyesuaian suku bunga mengambang setelah masa tenggang berakhir.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi metode prospektif Bab 6 dan menjadi input pembuktian kesetaraan di Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan jumlah nominal pembayaran $\sum R_k$ tanpa memajemukkannya dengan $(1+i)^{t-k}$, yang mengabaikan bunga atas uang yang sudah disetor.</p>
+  <p>Menjadi tolok ukur perbandingan terhadap masa tenggang penuh dengan kapitalisasi bunga di subbab 7B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rumus ringkas saldo retrospektif untuk angsuran tetap</h3></summary>
+  <summary><h3>B. Masa tenggang penuh dengan kapitalisasi bunga</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menerapkan bentuk tertutup $B_t^{\text{retro}} = L(1+i)^t - R s_{\overline{t}|i}$ ketika seluruh pembayaran terdahulu bernominal sama.</p>
+  <p>Menghitung lonjakan pokok dan cicilan baru ketika debitur tidak membayar apa pun selama masa tenggang.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan rumus dari deret akumulasi anuitas biasa.</li>
-      <li>Uji batas pada $t=0$ ($s_{\overline{0}|i}=0 \implies B_0=L$).</li>
-      <li>Penerapan langsung ketika masa lalu seragam namun sisa tenor berakhir dengan <em>drop/balloon payment</em>.</li>
-      <li>Kesesuaian dengan fungsi <code>FV(i, t, -R, L, 0)</code>.</li>
+    <li>Pada masa tenggang penuh, R_t = 0 selama g periode awal.</li>
+    <li>Bunga yang tidak dibayar ditambahkan ke pokok (kapitalisasi), sehingga saldo tumbuh majemuk.</li>
+    <li>Pada akhir masa tenggang, pokok baru menjadi L* = L · (1 + i)^g.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pembayaran konstan $R$ selama $t$ periode pertama: $B_t^{\text{retro}} = L(1+i)^t - R s_{\overline{t}|i} = L(1+i)^t - R ((1+i)^t - 1)/i$.</p>
+  <p>L* = L(1 + i)^g dan angsuran pasca-tenggang R* = L* / a_{m,i} (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung nilai akumulasi pokok $L(1+i)^t$ dan nilai akumulasi cicilan $R s_{\overline{t}|i}$ dengan ketelitian tinggi, lalu kurangkan keduanya. [S1] [S3]</p>
+  <p>Akumulasikan pokok awal selama g periode menggunakan faktor (1 + i)^g, lalu hitung angsuran amortisasi penuh atas saldo L* selama m periode tersisa.</p>
+  <ul>
+    <li>Verifikasi apakah kontrak menggunakan bunga majemuk atau bunga sederhana selama masa tenggang.</li>
+    <li>Hitung saldo terkapitalisasi L* = L(1 + i)^g tepat di t = g.</li>
+    <li>Hitung R* = L* / a_{m,i} dan catat kenaikan cicilan dibanding masa tenggang pokok.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$, $R=Rp4.707.347,22$, setelah $t=12$: $L(1{,}01)^{12} = \text{Rp112.682.503,01}$, $R s_{\overline{12}|0{,}01} = \text{Rp59.699.786,84}$, sehingga $B_{12}^{\text{retro}} = Rp52.981.557,68$. Latihan: Hitung $B_{10}^{\text{retro}}$ dan cocokkan dengan nilai Rp61.212.945,40.</p>
+  <p>Untuk L = 100.000, i = 8%, g = 2 tahun tanpa pembayaran: saldo membengkak menjadi L* = 116.640,00. Saat amortisasi 5 tahun dimulai, cicilan naik menjadi R* = 29.213,24 dan total bunga mencapai 46.066,20.</p>
+  <ul>
+    <li>Hitung berapa persen kenaikan cicilan R* dibanding R tanpa kapitalisasi.</li>
+    <li>Ulangi perhitungan bila bunga dikapitalisasi pada i = 10% selama 2 tahun.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Keakuratan numerik bisa sedikit terdegradasi akibat pembatalan angka signifikan (<em>catastrophic cancellation</em>) saat $t$ besar dan $i$ besar jika $R$ dibulatkan kasar.</p>
+  <p>Diasumsikan tidak ada denda keterlambatan karena penundaan bersifat kontraktual sejak awal perjanjian.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Berpasangan langsung dengan rumus prospektif Bab 6B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan faktor $(1+i)^{t-1}$ pada pokok awal alih-alih $(1+i)^t$, sehingga kehilangan satu periode bunga akumulasi.</p>
+  <p>Angka L* dan total bunga di sini langsung dibandingkan dengan opsi interest-only di subbab 7C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menghitung sisa saldo ketika terjadi pembayaran terlewat (skip payment)</h3></summary>
+  <summary><h3>C. Membandingkan total bunga kedua jenis masa tenggang</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memodelkan lonjakan saldo utang akibat satu atau beberapa pembayaran yang terlewat sehingga bunganya terkapitalisasi.</p>
+  <p>Mengkuantifikasi tambahan biaya bunga akibat kapitalisasi dibanding pembayaran bunga rutin selama masa tenggang.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Representasi pembayaran terlewat sebagai $R_k = 0$ pada garis waktu.</li>
-      <li>Dampak bunga berbunga (<em>negative amortization</em>) saat $R_k = 0$.</li>
-      <li>Mengapa satu pembayaran terlewat menambah beban lebih besar dari $R$ di akhir tenor.</li>
-      <li>Penghitungan tambahan cicilan agar tenor tetap selesai pada $t=n$.</li>
+    <li>Kapitalisasi menimbulkan bunga atas bunga (compound interest on unpaid interest).</li>
+    <li>Selisih total bunga berasal dari faktor (1 + i)^g - 1 yang diamortisasi selama m periode.</li>
+    <li>Bagi arus kas jangka pendek, kapitalisasi meringankan kas awal tetapi membebani sisa tenor.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika pembayaran ke-$k$ bernilai nol, saldo retrospektif meningkat tepat sebesar $R (1+i)^{t-k}$ dibanding kondisi tanpa gagal bayar.</p>
+  <p>ΔI_tot = (L* - L) · (m / a_{m,i}) - g · L · i = m · (R* - R_std) - g · L · i (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan kembali nilai akumulasi $R (1+i)^{t-k}$ pada saldo normal $B_t$, atau hitung ulang langsung dengan menetapkan $R_k=0$ dalam rumus retrospektif umum. [S1] [S2]</p>
+  <p>Hitung selisih total kas keluar dari kedua skema, lalu uraikan apakah tambahan biaya tersebut sepadan dengan penghematan likuiditas sebesar g · L · i di tahun awal.</p>
+  <ul>
+    <li>Susun total pembayaran untuk skema interest-only dan skema kapitalisasi.</li>
+    <li>Kurangkan pokok awal L dari masing-masing total pembayaran.</li>
+    <li>Hitung selisih absolut dan selisih relatifnya dalam persen.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00, $i=1\%$, $n=24$, $R=Rp4.707.347,22$. Jika cicilan ke-5 terlewat ($R_5=0$), pada $t=12$ saldo menjadi lebih tinggi sebesar $R(1{,}01)^7 = Rp5.046.913,37$. Latihan: Hitung ulang cicilan baru $R_{\text{baru}}$ mulai $t=13$ agar utang tetap lunas di $t=24$.</p>
+  <p>Pada contoh L = 100.000, i = 8%, g = 2, m = 5: total bunga interest-only adalah 41.228,23, sedangkan kapitalisasi penuh menghasilkan 46.066,20. Selisih tambahan beban bunga akibat kapitalisasi adalah 4.837,98.</p>
+  <ul>
+    <li>Jelaskan mengapa selisih tersebut tepat sama dengan bunga majemuk atas pembayaran bunga yang tertunda di t = 1 dan t = 2.</li>
+    <li>Tentukan nilai sekarang (PV) kedua skema pada i = 8% untuk membuktikan keduanya tetap ekuivalen secara nilai waktu uang.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup biaya denda keterlambatan kontraktual atau pelaporan skor kredit; fokus hanya pada efek nilai waktu uang atas pokok tertunggak.</p>
+  <p>Evaluasi dilakukan dari sisi biaya bunga nominal; keuntungan likuiditas bisnis selama masa tenggang dianalisis secara terpisah.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan keluwesan metode retrospektif Bab 7A untuk mengantar analisis masa tenggang Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pembayaran yang terlewat cukup diganti satu kali nominal $R$ di bulan berikutnya tanpa menambahkan bunga kompensasi $iR$.</p>
+  <p>Menguatkan alasan pemilihan segmen skedul yang akan dirakit pada tabel amortisasi subbab 7D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Metode retrospektif saat terjadi perubahan nominal pembayaran historis</h3></summary>
+  <summary><h3>D. Menyesuaikan tabel amortisasi dengan segmen masa tenggang</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung sisa saldo setelah debitur sempat melakukan pembayaran parsial, kenaikan cicilan, atau setoran ekstra di beberapa titik masa lalu.</p>
+  <p>Menyusun tabel amortisasi kontinu lima kolom yang menggabungkan baris masa tenggang dan baris amortisasi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penerapan rumus retrospektif bertahap per segmen waktu.</li>
-      <li>Penggunaan $B_{t_1}$ sebagai saldo awal baru $L^*$ untuk segmen berikutnya.</li>
-      <li>Kelebihan efisiensi dibanding harus mengulang dari $t=0$.</li>
-      <li>Rekonsiliasi dengan mutasi rekening pinjaman bulanan.</li>
+    <li>Kolom pembayaran R_t, bunga I_t, pokok P_t, dan saldo akhir B_t tetap berlaku sama.</li>
+    <li>Pada masa tenggang penuh, kolom P_t bernilai negatif karena bunga ditambahkan ke saldo.</li>
+    <li>Baris terakhir B_n tetap wajib berakhir pada 0,00.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika pembayaran berubah dari $R_1$ (selama $t_1$ periode) menjadi $R_2$ (selama $t_2$ periode berikutnya), maka $B_{t_1+t_2}^{\text{retro}} = [L(1+i)^{t_1} - R_1 s_{\overline{t_1}|i}](1+i)^{t_2} - R_2 s_{\overline{t_2}|i}$.</p>
+  <p>B_t = B_{t-1}(1 + i) - R_t berlaku seragam untuk semua t, termasuk ketika R_t = 0 (negatif amortisasi) (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan riwayat bayar menjadi segmen bernominal konstan, hitung saldo akhir segmen pertama, bawa maju sebagai saldo pembuka segmen kedua, dan ulangi sampai titik evaluasi $t$. [S2] [S3]</p>
+  <p>Bangun tabel t = 1..g dengan aturan R_t yang sesuai kontrak, teruskan saldo B_g sebagai saldo pembuka baris g + 1, lalu selesaikan m baris amortisasi tersisa hingga B_n = 0.</p>
+  <ul>
+    <li>Beri label jelas pada baris g sebagai titik transisi segmen masa tenggang ke amortisasi.</li>
+    <li>Biarkan kolom pokok P_t bertanda minus saat terjadi kapitalisasi agar identitas B_t = B_{t-1} - P_t tetap konsisten.</li>
+    <li>Audit total ΣP_t agar tetap sama dengan pokok awal L = 100.000.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp50.000.000,00 pada $i=1\%$ dibayar Rp2.000.000,00 selama 6 bulan, lalu Rp3.000.000,00 selama 6 bulan berikutnya. Saldo akhir bulan ke-6 sebesar Rp40.706.000-an, lalu dibawa maju 6 bulan memberi $B_{12}$. Latihan: Hitung nilai eksak $B_6$ dan $B_{12}$ dengan presisi rupiah penuh.</p>
+  <p>Pada skema kapitalisasi (L = 100.000, i = 8%, g = 2): baris 1 mencatat R = 0, I = 8.000, P = -8.000, B_1 = 108.000; baris 2 mencatat R = 0, I = 8.640, P = -8.640, B_2 = 116.640,00; baris 3..7 melunasi 116.640,00 dengan R = 29.213,24.</p>
+  <ul>
+    <li>Lengkapi baris ke-3 tabel di atas (bunga, pokok, dan saldo akhir B_3).</li>
+    <li>Periksa bahwa ΣP_t untuk baris 1..7 sama dengan 100.000,00.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan suku bunga $i$ konstan di kedua segmen; jika suku bunga ikut berganti, gunakan suku bunga masing-masing segmen (Bab 14).</p>
+  <p>Batas penyusunan hanya pada skema dua segmen sederhana dengan satu tingkat suku bunga konstan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi langsung bagi analisis pelunasan dipercepat parsial di Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan dua blok $s_{\overline{t_1}|i}$ dan $s_{\overline{t_2}|i}$ secara paralel tanpa membawa maju saldo akhir segmen pertama sejauh $t_2$ periode.</p>
+  <p>Konsep pokok negatif P_t &lt; 0 pada tabel ini membuka pemahaman untuk pembayaran parsial di subbab 7E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Penerapan metode retrospektif dengan fungsi FV lembar kerja</h3></summary>
+  <summary><h3>E. Masa tenggang parsial (pembayaran di bawah bunga berjalan)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menggunakan fungsi <code>FV</code> di Excel/Google Sheets untuk menghitung dan mengaudit saldo retrospektif secara cepat.</p>
+  <p>Menghitung saldo setelah masa tenggang ketika debitur membayar cicilan tetap R_p yang lebih kecil daripada bunga L·i.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Sintaks <code>FV(rate, nper, pmt, pv, type)</code> dengan konvensi tanda arus kas.</li>
-      <li>Mengapa <code>pv = L</code> dan <code>pmt = -R</code> menghasilkan nilai <code>-B_t</code>.</li>
-      <li>Penggunaan pada skenario <em>skip payment</em> secara bertahap.</li>
-      <li>Deteksi perbedaan pembulatan antara metode prospektif dan retrospektif.</li>
+    <li>Amortisasi negatif parsial terjadi bila 0 &lt; R_p &lt; L · i.</li>
+    <li>Pertumbuhan saldo tidak secepat kapitalisasi penuh, namun saldo tetap melebihi L.</li>
+    <li>Rumus retrospektif berlaku langsung untuk mencari B_g.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam lembar kerja berlaku <code>B_t_retro = -FV(i, t, -R, L, 0)</code> atau dengan membalik tanda menjadi <code>FV(i, t, R, -L, 0)</code>.</p>
+  <p>B_g = L(1 + i)^g - R_p · s_{g,i} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan <code>FV</code> sebagai kolom pembanding paralel terhadap kolom <code>PV</code> dari Bab 6E. Hitung selisih absolut keduanya pada setiap baris; nilai di atas Rp0,01 menandakan adanya parameter atau tanda yang keliru. [S2] [S4]</p>
+  <p>Gunakan metode retrospektif pada akhir masa tenggang untuk menghitung saldo B_g, kemudian hitung angsuran normal R_baru = B_g / a_{m,i} untuk sisa m periode.</p>
+  <ul>
+    <li>Pastikan kondisi 0 &lt; R_p &lt; L · i agar analisis tidak tertukar dengan amortisasi normal.</li>
+    <li>Hitung saldo akhir tenggang B_g dengan s_{g,i}.</li>
+    <li>Terapkan rumus anuitas standar pada sisa tenor m untuk melunasi B_g.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L=100\text{ jt}, i=1\%, t=12, R=4707347.22$: <code>=FV(1%, 12, 4707347.22, -100000000, 0)</code> menghasilkan <code>-Rp52.981.557,68</code> (tanda negatif menunjukkan sisa kewajiban debitur). Latihan: Gunakan <code>FV</code> untuk menghitung saldo $B_{18}$ setelah 18 bulan.</p>
+  <p>Pada L = 100.000, i = 8%, g = 2 dengan pembayaran parsial R_p = 5.000/tahun: saldo akhir tahun ke-2 menjadi B_2 = 106.240,00. Cicilan pada 5 tahun berikutnya naik ke 26.608,49, dengan total bunga keseluruhan 43.042,47.</p>
+  <ul>
+    <li>Buktikan bahwa nilai total bunga parsial berada tepat di antara skema interest-only dan kapitalisasi penuh.</li>
+    <li>Hitung berapa minimal R_p agar saldo B_2 tidak melampaui 100.000.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada suku bunga konstan dan pembayaran seragam sepanjang $t$ periode.</p>
+  <p>Tidak memasukkan ketentuan regulator tentang batas maksimal amortisasi negatif pada kredit konsumtif.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dan menjadi bahan bukti numerik bagi Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan tanda <code>pmt</code> dan <code>pv</code> dalam fungsi <code>FV</code> sehingga fungsi justru menjumlahkan pokok dan angsuran alih-alih mengurangkannya.</p>
+  <p>Menutup Bab 7 dan menyiapkan dasar peralihan ke intervensi pelunasan pokok tambahan pada Bab 8.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Kesetaraan Prospektif-Retrospektif dan Rekonsiliasi Audit</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membuktikan secara aljabar bahwa metode prospektif dan retrospektif selalu identik bila parameter konsisten, serta menyajikan teknik rekonsiliasi selisih.</p>
+<summary><h2>Bab 8: Pembayaran Tambahan (Extra Principal Payment)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menganalisis strategi percepatan pelunasan melalui setoran pokok ekstra tunggal maupun rutin. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Bukti aljabar identitas $B_t^{\text{prosp}} = B_t^{\text{retro}}$</h3></summary>
+  <summary><h3>A. Efek setoran pokok ekstra tunggal E di t = k</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membuktikan kesamaan eksak antara kedua metode saldo tertunggak dengan memanfaatkan persamaan nilai awal pinjaman.</p>
+  <p>Menghitung saldo pinjaman tepat setelah debitur menyetor pembayaran ekstra E bersamaan dengan angsuran ke-k.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Titik awal pembuktian dari persamaan nilai $L = \sum_{k=1}^n R_k v^k$.</li>
-      <li>Pemisahan penjumlahan menjadi dua bagian: masa lalu ($1 \le k \le t$) dan masa depan ($t+1 \le k \le n$).</li>
-      <li>Perkalian kedua ruas dengan faktor $(1+i)^t$.</li>
-      <li>Penarikan identitas akhir untuk pembayaran seragam $L(1+i)^t - R s_{\overline{t}|i} = R a_{\overline{n-t}|i}$.</li>
+    <li>Seluruh setoran ekstra E yang bebas penalti langsung memotong sisa pokok B_k.</li>
+    <li>Saldo efektif baru menjadi B_k* = B_k - E.</li>
+    <li>Setoran ekstra mengurangi dasar perhitungan bunga untuk seluruh periode k+1 hingga akhir tenor.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dari $L(1+i)^t = \sum_{k=1}^t R_k (1+i)^{t-k} + \sum_{k=t+1}^n R_k v^{k-t}$, pemindahan suku pertama ke ruas kiri langsung menghasilkan $B_t^{\text{retro}} = B_t^{\text{prosp}}$.</p>
+  <p>B_k* = B_k - E, dengan syarat E positif dan tidak melebihi B_k (Rujukan: Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi syarat berlakunya bukti: (1) suku bunga $i$ konsisten di kedua arah, (2) seluruh pembayaran masa lalu telah sesuai akad, dan (3) $B_n = 0$ tepat terpenuhi. [S1] [S2]</p>
+  <p>Hitung saldo reguler B_k segera sesudah cicilan ke-k, lalu kurangkan E secara langsung tanpa membebankan bunga tambahan atas E.</p>
+  <ul>
+    <li>Pastikan dalam perjanjian kredit bahwa E dialokasikan ke pokok, bukan ditahan sebagai cicilan dimuka.</li>
+    <li>Cek potensi biaya penalti pelunasan dipercepat sebelum menyetor E.</li>
+    <li>Catat B_k* sebagai titik awal perhitungan ulang tenor atau cicilan.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L=100\text{ jt}, i=1\%, n=24$: $B_{12}^{\text{retro}} = Rp52.981.557,68$ dan $B_{12}^{\text{prosp}} = Rp52.981.557,68$, selisih tepat Rp0,00. Latihan: Buktikan secara aljabar bahwa $a_{\overline{n}|i}(1+i)^t - s_{\overline{t}|i} = a_{\overline{n-t}|i}$.</p>
+  <p>Pada L = 100.000, i = 8%, n = 10 tahun (R = 14.902,95), saldo reguler setelah cicilan ke-3 adalah B_3 = 77.590,27. Setoran ekstra E = 20.000 menurunkan saldo menjadi B_3* = 57.590,27.</p>
+  <ul>
+    <li>Jika E = 15.000 dilakukan pada t = 3, hitung B_3* yang baru.</li>
+    <li>Jelaskan perbedaan akuntansi antara memotong pokok B_k vs menaruh dana pada akun penampungan cicilan.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Identitas dapat tampak berbeda jika salah satu sisi memakai cicilan bulat $R^*$ tanpa mengoreksi pembayaran penutup $R_n$.</p>
+  <p>Mengasumsikan tidak ada denda pelunasan sebagian (prepayment penalty).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 6 dan Bab 7 sebagai fondasi verifikasi silang bagi seluruh bab aplikasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kedua metode hanya serupa secara aproksimasi; padahal secara analitik keduanya tepat identik selama persamaan nilai awal terpenuhi.</p>
+  <p>Saldo B_k* menjadi titik bercabang antara dua pilihan pasca-setoran: memperpendek tenor (8B) atau mengecilkan cicilan (8C).</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menentukan strategi pemilihan metode berdasarkan informasi yang tersedia</h3></summary>
+  <summary><h3>B. Opsi 1: cicilan tetap, tenor memendek</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memilih metode prospektif atau retrospektif yang paling cepat dan minim risiko kesalahan untuk setiap tipe soal atau data kontrak.</p>
+  <p>Menghitung sisa tenor baru ketika debitur mempertahankan besar cicilan R setelah menyetor pokok ekstra E.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pilih prospektif bila sisa pembayaran masa depan lengkap dan seragam.</li>
-      <li>Pilih retrospektif bila riwayat pembayaran awal diketahui namun pembayaran akhir tidak teratur (misal <em>balloon</em> atau <em>drop</em>).</li>
-      <li>Kriteria stabilitas numerik untuk tenor panjang.</li>
-      <li>Penggunaan keduanya sekaligus pada audit eksternal.</li>
+    <li>Mempertahankan R setelah saldo turun ke B_k* akan mempercepat pelunasan.</li>
+    <li>Jumlah sisa periode baru m* umumnya bukan bilangan bulat sehingga pembayaran terakhir berupa drop payment.</li>
+    <li>Opsi ini memberi penghematan total bunga terbesar dibanding opsi cicilan mengecil.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih kompleksitas: prospektif membutuhkan $n-t$ suku, sedangkan retrospektif membutuhkan $t$ suku (bila pembayaran berubah tiap periode).</p>
+  <p>m* = -ln(1 - B_k* · i / R) / ln(1 + i) (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa terlebih dahulu apakah pembayaran terakhir $R_n$ sama dengan cicilan reguler $R$. Jika tidak sama, gunakan retrospektif untuk menghindari kesalahan estimasi $R_n$; jika sama dan $n-t \lt t$, gunakan prospektif. [S1] [S3]</p>
+  <p>Substitusikan saldo baru B_k*, tingkat bunga i, dan cicilan lama R ke rumus logaritma tenor, lalu bulatkan ke atas bila menghitung jumlah periode sampai drop payment.</p>
+  <ul>
+    <li>Pastikan kondisi B_k* · i &lt; R terpenuhi agar argumen logaritma positif.</li>
+    <li>Hitung m* dalam satuan periode pembayaran.</li>
+    <li>Tentukan sisa bulan yang terpangkas dibanding sisa tenor semula (n - k).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pinjaman 30 bulan di mana 29 cicilan pertama Rp3.000.000,00 dan cicilan ke-30 tidak diketahui (<em>drop payment</em>), gunakan retrospektif untuk mencari $B_{29}$, lalu $R_{30} = B_{29}(1+i)$. Latihan: Pilih metode tercepat untuk mencari $B_3$ pada KPR 240 bulan.</p>
+  <p>Melanjutkan contoh 8A (B_3* = 57.590,27, R = 14.902,95, i = 8%): sisa tenor turun dari 7 tahun menjadi m* = 4,81 tahun, atau memendek sekitar 2,19 tahun.</p>
+  <ul>
+    <li>Hitung besarnya drop payment pada akhir tahun ke-8 setelah 4 kali cicilan penuh R pasca-intervensi.</li>
+    <li>Bandingkan kecepatan pelunasan jika E dinaikkan menjadi 25.000.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Untuk pinjaman dengan suku bunga mengambang historis yang belum diketahui di masa depan, hanya metode retrospektif yang dapat dihitung secara pasti.</p>
+  <p>Asumsi bank mengizinkan pemotongan tenor otomatis tanpa biaya administrasi revisi kontrak.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi pedoman operasional sebelum memasuki kasus pembayaran tak seragam Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan rumus prospektif $R a_{\overline{n-t}|i}$ pada pinjaman yang sebenarnya memiliki <em>balloon payment</em> di akhir tenor.</p>
+  <p>Hasil penghematan tenor ini dibandingkan langsung dengan strategi cicilan mengecil (recasting) pada subbab 8C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Mendiagnosis sumber selisih antara saldo prospektif dan retrospektif</h3></summary>
+  <summary><h3>C. Opsi 2: tenor tetap, cicilan mengecil (recasting)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi empat penyebab utama ketika hasil $B_t^{\text{prosp}}$ dan $B_t^{\text{retro}}$ tidak cocok saat audit.</p>
+  <p>Menghitung ulang angsuran tetap baru R_baru ketika sisa tenor (n - k) dipertahankan tetap.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penyebab 1: pembulatan cicilan $R$ ke rupiah bulat tanpa penyesuaian $R_n$.</li>
-      <li>Penyebab 2: ketidaksesuaian frekuensi majemuk ($p \neq m$).</li>
-      <li>Penyebab 3: pembayaran tambahan atau denda yang masuk ke riwayat retrospektif tetapi belum memperbarui sisa tenor.</li>
-      <li>Penyebab 4: penggunaan mode <code>BEGIN</code> pada salah satu rumus.</li>
+    <li>Recasting menyebarkan manfaat penurunan saldo B_k* ke sisa (n - k) periode.</li>
+    <li>Cicilan bulanan/tahunan turun, sehingga memberi ruang arus kas lebih lega.</li>
+    <li>Penghematan total bunga tetap signifikan tetapi lebih kecil dibanding Opsi 1.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $R^* = R + \varepsilon$, maka selisih sistematis memenuhi $B_t^{\text{retro}} - B_t^{\text{prosp}} = -\varepsilon s_{\overline{t}|i} + (R_n^{\text{aktual}} - R^*) v^{n-t}$ bila hanya diuji pada $R^*$.</p>
+  <p>R_baru = B_k* / a_{n-k, i} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih $\Delta_t = B_t^{\text{retro}} - B_t^{\text{prosp}}$. Jika $|\Delta_t|$ tumbuh geometrik sebesar $(1+i)$ per periode, periksa pembulatan $R$; jika lompat konstan, periksa $t$ atau mode <code>BEGIN/END</code>. [S2] [S3]</p>
+  <p>Bagi saldo baru B_k* dengan faktor nilai sekarang anuitas sisa tenor a_{n-k, i} untuk mendapatkan angsuran revisi R_baru.</p>
+  <ul>
+    <li>Hitung a_{n-k, i} tepat untuk sisa periode yang tidak diubah.</li>
+    <li>Tentukan penurunan cicilan per periode ΔR = R - R_baru.</li>
+    <li>Hitung total bunga baru: k·R + E + (n-k)·R_baru - L.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $\Delta_1 = 0{,}22$ dan $\Delta_{12} = 0{,}22 \times s_{\overline{12}|0{,}01} = \text{Rp2,79}$, sumbernya murni pembulatan cicilan ke bawah sebesar Rp0,22 per bulan. Latihan: Diagnosis selisih yang tepat sama besar dengan satu kali bunga $iL$.</p>
+  <p>Pada B_3* = 57.590,27, sisa 7 tahun, dan i = 8%, recasting menurunkan cicilan dari 14.902,95 menjadi R_baru = 11.061,50 (turun 3.841,45/tahun). Total bunga turun dari 49.029,49 menjadi 42.139,35, hemat 6.890,14.</p>
+  <ul>
+    <li>Buktikan bahwa ΔR tepat sama dengan E / a_{7, 0,08}.</li>
+    <li>Jelaskan situasi keuangan keluarga mana yang lebih cocok memilih recasting daripada memperpendek tenor.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya mendiagnosis selisih aritmetika; tidak menyelidiki selisih akibat penyesuaian administratif sepihak dari sistem bank.</p>
+  <p>Tidak memperhitungkan biaya tetap recasting yang kadang dikenakan bank komersial.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mengantisipasi praktik audit pembulatan pada Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung memaksa menyamakan angka akhir dengan menimpa sel saldo tanpa melacak penyebab struktural $\Delta_t$.</p>
+  <p>Melengkapi pilihan intervensi tunggal sebelum membahas kebiasaan setoran rutin pada subbab 8D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Membangun bukti independen melalui rekonsiliasi saldo ke bank</h3></summary>
+  <summary><h3>D. Menambah setoran ekstra rutin ΔR setiap bulan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membandingkan tabel perhitungan mandiri dengan rekening koran atau lembar simulasi resmi kreditur.</p>
+  <p>Memodelkan dampak penambahan cicilan tetap ΔR di atas angsuran wajib R sejak awal atau periode tertentu.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pemetaan tanggal efektif posting pembayaran versus tanggal setor.</li>
-      <li>Penyesuaian selisih basis hari (30/360 vs. <em>actual/365</em>).</li>
-      <li>Verifikasi biaya asuransi/provisi terpisah yang mungkin ditagih bersamaan dengan cicilan.</li>
-      <li>Pencatatan kertas kerja rekonsiliasi yang siap ditinjau.</li>
+    <li>Total pembayaran per periode menjadi R' = R + ΔR.</li>
+    <li>Setiap tambahan ΔR secara otomatis mengurangi saldo dan menaikkan porsi pokok pada periode berikutnya.</li>
+    <li>Makin besar ΔR, makin curam penurunan sisa tenor.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih bersih audit: $\Delta_{\text{bank}} = B_t^{\text{bank}} - B_t^{\text{model}} = \Delta_{\text{basis hari}} + \Delta_{\text{pembulatan}} + \Delta_{\text{biaya}}$.</p>
+  <p>n' = -ln(1 - L · i / (R + ΔR)) / ln(1 + i) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cocokkan tiga titik: saldo awal $B_0$, total bunga 6 bulan pertama, dan saldo bulan ke-12. Pisahkan biaya non-pinjaman (asuransi jiwa/kebakaran) sebelum membandingkan angka angsuran pokok-bunga. [S4] [S1]</p>
+  <p>Tambahkan setoran ekstra rutin ΔR ke cicilan kontrak R, lalu gunakan rumus tenor logaritmik untuk mendapatkan lama pelunasan baru n' dan penghematan bunga.</p>
+  <ul>
+    <li>Hitung R' = R + ΔR dan pastikan ΔR tidak mengganggu kebutuhan likuiditas rutin.</li>
+    <li>Gunakan rumus tenor n' untuk mengetahui jumlah periode baru.</li>
+    <li>Bandingkan total pembayaran n' · R' terhadap n · R untuk mengukur bunga yang dihemat.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tagihan bulanan bank Rp5.221.332,76 sementara model menunjukkan Rp5.071.332,76; selisih tetap Rp150.000,00 teridentifikasi sebagai premi asuransi jiwa bulanan yang ditagih dalam satu paket. Latihan: Susun catatan rekonsiliasi bila bunga bank bulan Januari 31/365 lebih besar dari model bulanan reguler.</p>
+  <p>Pada L = 100.000, i = 8%, n = 10 (R = 14.902,95), menambah ΔR = 2.000 setiap tahun (R' = 16.902,95) memangkas tenor menjadi 8,33 tahun — lebih cepat hampir 2 tahun.</p>
+  <ul>
+    <li>Hitung penghematan total bunga dari skema R' = R + 2.000 di atas.</li>
+    <li>Apa yang terjadi bila setoran ekstra setara satu cicilan ekstra per tahun dibagi rata ke 12 bulan?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memberikan opini hukum atas sengketa kontrak perbankan; berfokus pada verifikasi kuantitatif.</p>
+  <p>Tidak memasukkan variasi nominal bunga atau perubahan ΔR di tengah tenor.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori Bab 6-8 dengan kenyataan dokumen perbankan yang dibahas pada Bab 18 dan Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuduh bank melakukan kesalahan hitung bunga padahal perbedaan nominal disebabkan premi asuransi atau basis hari aktual.</p>
+  <p>Efek waktu dari setoran ekstra tersebut dipertajam melalui perbandingan awal vs akhir tenor di subbab 8E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan alur keputusan audit saldo pada waktu $t$</h3></summary>
+  <summary><h3>E. Membandingkan setoran ekstra di awal vs akhir tenor</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merangkum protokol empat langkah standar untuk menetapkan dan memvalidasi saldo pinjaman tertunggak pada titik evaluasi mana pun.</p>
+  <p>Menunjukkan mengapa setoran ekstra E yang sama menghasilkan penghematan bunga jauh lebih besar di awal tenor.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Langkah 1: konfirmasi tanggal evaluasi dan apakah cicilan ke-$t$ sudah dibayar.</li>
-      <li>Langkah 2: hitung $B_t$ dengan metode utama paling ringkas.</li>
-      <li>Langkah 3: lakukan uji silang dengan metode pasangan atau rekurensi.</li>
-      <li>Langkah 4: dokumentasikan toleransi pembulatan dan asumsi.</li>
+    <li>Satu rupiah ekstra pada periode k menghindari bunga majemuk selama (n - k) periode tersisa.</li>
+    <li>Bunga yang dihindari tumbuh eksponensial sebesar E[(1 + i)^{n-k} - 1] pada opsi tahan tenor atau sebanding nilai waktu sisa tenor.</li>
+    <li>Menunda setoran ekstra berarti membayar bunga atas saldo yang seharusnya sudah hilang.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria lulus audit: $|B_t^{\text{prosp}} - B_t^{\text{retro}}| \le \text{Rp1,00}$ untuk model eksak dan $|B_t^{\text{model}} - B_t^{\text{tabel}}| \le \text{Rp1,00}$.</p>
+  <p>Penghematan akumulasi kasar bila ditahan hingga t = n: Δ = E · [(1 + i)^{n-k} - 1] (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan keempat langkah secara berurutan pada minimal tiga titik uji ($t=1$, $t=\lfloor n/2 \rfloor$, dan $t=n-1$). Jika seluruh titik lulus, skedul siap dipakai untuk pengambilan keputusan. [S1] [S3]</p>
+  <p>Bandingkan faktor (1 + i)^{n-k} - 1 pada dua titik waktu intervensi k_awal dan k_akhir untuk memvisualisasikan daya ungkit waktu.</p>
+  <ul>
+    <li>Tentukan sisa periode (n - k) untuk masing-masing skenario waktu.</li>
+    <li>Hitung faktor penghematan (1 + i)^{n-k} - 1.</li>
+    <li>Simpulkan kapan waktu optimal menempatkan surplus kas.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengujian pada $L=100\text{ jt}, i=1\%, n=24$ di $t=1, 12, 23$ menunjukkan selisih nol rupiah di ketiga titik sehingga lolos audit internal. Latihan: Rancang daftar periksa 4 baris untuk mengaudit pinjaman usaha bertenor 36 bulan.</p>
+  <p>Untuk E = 20.000 pada tenor 10 tahun dan i = 8%: jika disetor di t = 1 (sisa 9 tahun), nilai hindaran bunganya sekitar 19.980,09; jika baru disetor di t = 8 (sisa 2 tahun), nilainya hanya 3.328,00.</p>
+  <ul>
+    <li>Hitung rasio penghematan waktu t = 1 dibanding t = 8.</li>
+    <li>Mengapa dalam praktik kredit properti, tambahan pokok 5 tahun pertama sangat menentukan total biaya kredit?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan audit akuntansi PSAK/IFRS menyeluruh atas penurunan nilai kredit.</p>
+  <p>Analisis mengabaikan biaya peluang investasi alternatif atas dana E sebelum disetorkan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup blok teori inti (Bab 1-8) sebelum memasuki modifikasi struktur pinjaman (Bab 9-14).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menguji titik $t=0$ dan $t=n$, sehingga kesalahan formula internal di tengah tenor berisiko lolos dari pemeriksaan.</p>
+  <p>Menutup Bab 8 dan mengantarkan pembahasan ke biaya tersembunyi di muka pada Bab 9.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 9: Pinjaman dengan Uang Muka (Down Payment) dan Rasio LTV</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan pemisahan harga aset dari pokok pinjaman, perhitungan rasio Loan-to-Value (LTV), biaya tutup awal, dan simulasi perubahan DP.</p>
+<summary><h2>Bab 9: Biaya Provisi dan Administrasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas penghitungan dana bersih diterima dan suku bunga efektif riil akibat biaya provisi serta administrasi. Rujukan: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Hubungan harga aset, uang muka (DP), dan pokok pinjaman</h3></summary>
+  <summary><h3>A. Dana bersih diterima (net proceeds) vs pokok kontrak</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung nominal pokok pinjaman yang dibiayai setelah mengurangkan uang muka dari harga perolehan aset.</p>
+  <p>Membedakan antara pokok kontrak L yang menjadi dasar cicilan dan kas bersih yang benar-benar diterima debitur.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi harga perolehan $P_0$, persentase uang muka $d$, dan nominal $DP = d P_0$.</li>
-      <li>Penentuan pokok terbiayai $L = P_0 - DP = P_0(1-d)$.</li>
-      <li>Mengapa bunga pinjaman hanya dihitung atas $L$ dan bukan atas $P_0$.</li>
-      <li>Perbedaan <em>booking fee</em> yang diperhitungkan ke dalam DP versus biaya hangus.</li>
+    <li>Biaya provisi dipotong di muka (upfront fee) dari plafon pinjaman saat pencairan.</li>
+    <li>Cicilan R tetap dihitung menggunakan pokok kontrak kotor L.</li>
+    <li>Akibat pemotongan ini, debitur membayar bunga atas uang yang tidak pernah diterimanya.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Uang muka: $DP = d \cdot P_0$. Pokok pinjaman: $L = P_0(1 - d)$, dengan $0 \le d \lt 1$.</p>
+  <p>NP = L - F = L(1 - f), dengan NP net proceeds, F biaya provisi nominal, dan f persentase provisi (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi harga aset bersih setelah diskon, pastikan apakah tanda jadi mengurangi DP atau biaya lain, lalu hitung $L = P_0 - DP$ sebagai input utama rumus angsuran. [S2] [S3]</p>
+  <p>Kurangkan seluruh biaya awal wajib (provisi, administrasi pencairan, biaya appraisal yang dipotong) dari pokok kontrak L untuk menentukan dana bersih NP.</p>
+  <ul>
+    <li>Daftarkan setiap komponen potongan pencairan yang bersifat wajib.</li>
+    <li>Hitung dana bersih NP = L - F.</li>
+    <li>Pertahankan L (bukan NP) saat menghitung cicilan R = L / a_{n,i}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Properti seharga Rp800.000.000,00 dibeli dengan DP 20% (Rp160.000.000,00). Pokok pinjaman adalah $L = \text{Rp640.000.000,00}$. Jika tanda jadi Rp10.000.000,00 sudah termasuk DP, sisa DP saat akad tinggal Rp150.000.000,00. Latihan: Hitung $L$ dan rasio DP jika harga mobil Rp320.000.000,00 dibeli dengan DP Rp80.000.000,00.</p>
+  <p>Pinjaman L = 100.000 dengan biaya provisi 3% (F = 3.000) hanya memberikan dana bersih NP = 97.000 kepada debitur, sementara cicilan 5 tahun pada bunga 10% tetap dihitung atas dasar 100.000.</p>
+  <ul>
+    <li>Jika selain provisi 2% ada biaya administrasi tetap 1.500 yang dipotong langsung, hitung NP dari plafon 100.000.</li>
+    <li>Jelaskan apakah uang muka (DP) termasuk biaya provisi atau bukan.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas insentif diskon bunga dari pengembang atau subsidi DP pemerintah.</p>
+  <p>Tidak memasukkan biaya opsional yang dapat dibayar terpisah atau dihindari oleh debitur.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep pokok awal Bab 1A pada pembelian aset riil yang dilanjutkan di Bab 18 dan Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung cicilan dari harga penuh properti $P_0$ tanpa mengurangkan DP, sehingga angsuran membengkak secara keliru.</p>
+  <p>Nilai NP menjadi ruas kiri persamaan nilai untuk mencari bunga efektif riil di subbab 9B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rasio Loan-to-Value (LTV) awal dan evolusi LTV berjalan</h3></summary>
+  <summary><h3>B. Menghitung bunga efektif riil termasuk provisi</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung rasio LTV saat akad maupun LTV dinamis selama masa cicilan berdasarkan penurunan saldo pokok $B_t$.</p>
+  <p>Menentukan suku bunga efektif riil i_eff (internal rate of return dari arus kas debitur) setelah memperhitungkan provisi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi $\text{LTV}_0 = L / P_0 = 1 - d$.</li>
-      <li>Definisi LTV berjalan $\text{LTV}_t = B_t / P_t$, baik dengan asumsi harga aset tetap ($P_t = P_0$) maupun terdepresiasi.</li>
-      <li>Dampak penurunan nilai kendaraan bermotor terhadap risiko LTV di atas 100% (<em>underwater loan</em>).</li>
-      <li>Hubungan batas LTV maksimum dengan kebijakan uang muka minimum.</li>
+    <li>Bunga efektif riil selalu lebih tinggi daripada bunga kontrak i apabila F &gt; 0.</li>
+    <li>Tidak ada rumus tertutup aljabar untuk i_eff pada n &gt; 2; nilai dicari secara numerik (bisection/Newton/fungsi RATE).</li>
+    <li>i_eff menyamakan nilai sekarang seluruh cicilan R dengan dana bersih NP.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio LTV berjalan: $\text{LTV}_t = B_t / P_t$. Jika harga aset terdepresiasi sebesar $\delta$ per periode, $P_t = P_0(1-\delta)^t$.</p>
+  <p>NP = R · a_{n, i_eff} = (L / a_{n,i}) · a_{n, i_eff} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan sisa saldo pinjaman $B_t$ (dari Bab 6) dengan taksiran nilai pasar aset $P_t$ pada bulan yang sama untuk memantau keamanan ekuitas debitur. [S2] [S4]</p>
+  <p>Susun persamaan nilai f(r) = R · a_{n,r} - NP = 0, lalu lakukan interpolasi linear atau iterasi numerik hingga menemukan r = i_eff.</p>
+  <ul>
+    <li>Hitung cicilan kontrak R menggunakan L dan i kontrak.</li>
+    <li>Uji dua tebakan bunga r_1 &gt; i dan r_2 &gt; r_1 untuk mengurung nilai NP.</li>
+    <li>Selesaikan dengan metode bagi dua (bisection) atau fungsi spreadsheet RATE(n, -R, NP).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mobil Rp300.000.000,00 dengan DP 15% ($L=\text{Rp255.000.000,00}$, $\text{LTV}_0 = 85\%$). Jika pada bulan ke-12 harga pasar turun 20% menjadi Rp240.000.000,00 sementara $B_{12}$ masih Rp215.000.000,00, maka $\text{LTV}_{12} = 89{,}58\%$ (naik meski cicilan lancar). Latihan: Hitung kapan $\text{LTV}_t$ turun di bawah 70% bila $P_t$ tetap.</p>
+  <p>Pada L = 100.000, i = 10%, n = 5, provisi 3% (NP = 97.000): cicilan R = 26.379,75. Penyelesaian numerik 97.000 = 26.379,75 · a_{5, i_eff} menghasilkan bunga efektif riil i_eff = 11,20% per tahun.</p>
+  <ul>
+    <li>Verifikasi hasil i_eff dengan menghitung nilai sekarang cicilan 5 tahun pada suku bunga tersebut.</li>
+    <li>Jika provisi naik menjadi 5%, periksa apakah kenaikan i_eff bersifat proporsional atau lebih curam.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Valuasi pasar aktual menggunakan metode penilai independen (appraisal) berada di luar lingkup buku ini.</p>
+  <p>Diasumsikan seluruh cicilan dibayar tepat waktu sampai lunas tanpa pelunasan dipercepat.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan penurunan saldo Bab 4D dengan profil risiko agunan kredit.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira LTV selalu menurun seiring waktu padahal pada kredit kendaraan DP tipis depresiasi aset bisa lebih cepat dari pelunasan pokok.</p>
+  <p>Hasil ini menjelaskan fenomena beratnya beban provisi pada tenor pendek di subbab 9C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Analisis dampak kenaikan DP terhadap total kas keluar dan bunga</h3></summary>
+  <summary><h3>C. Dampak provisi lebih berat pada pinjaman tenor pendek</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengukur penghematan bunga seumur tenor yang diperoleh dari setiap rupiah tambahan uang muka.</p>
+  <p>Membuktikan mengapa biaya provisi tetap F melonjakkan bunga efektif jauh lebih tajam pada pinjaman jangka pendek.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Sifat linear $R$, $I_{\text{tot}}$, dan penghematan bunga terhadap ukuran $L$.</li>
-      <li>Bukti bahwa tambahan DP sebesar $\Delta DP$ menghemat total bunga sebesar $\Delta DP \cdot (n \cdot \text{CRF}(i,n) - 1)$.</li>
-      <li>Trade-off antara memperbesar DP dan mempertahankan dana darurat likuid.</li>
-      <li>Penyusunan tabel perbandingan skenario DP 10%, 20%, dan 30%.</li>
+    <li>Pada tenor pendek, biaya F diamortisasi dalam lebih sedikit periode pembayaran.</li>
+    <li>Pendekatan kasar tambahan bunga tahunan mendekati F / (L · n_rata-rata).</li>
+    <li>Untuk tenor 1–2 tahun, provisi 3% dapat mengerek bunga efektif hingga lebih dari 200 bps.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Penghematan total bunga dari kenaikan DP sebesar $\Delta DP$: $\Delta I_{\text{hemat}} = \Delta DP \cdot (n \cdot \text{CRF}(i,n) - 1)$.</p>
+  <p>Selisih bunga efektif Δi = i_eff - i meningkat tajam saat n → 1 untuk f konstan (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi faktor pengali bunga $M = n \cdot \text{CRF}(i,n) - 1$ untuk parameter $(i,n)$ tetap. Kalikan langsung setiap opsi tambahan $\Delta DP$ dengan $M$ untuk melihat manfaat jangka panjangnya. [S1] [S3]</p>
+  <p>Bandingkan nilai i_eff untuk persentase provisi f yang sama pada dua tenor berbeda (misalnya 2 tahun vs 5 tahun) guna memetakan sensitivitas biaya awal.</p>
+  <ul>
+    <li>Hitung R dan i_eff untuk tenor pendek n_1.</li>
+    <li>Hitung R dan i_eff untuk tenor panjang n_2 dengan provisi f yang sama.</li>
+    <li>Bandingkan selisih (i_eff - i) pada kedua kasus.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada KPR $i=0{,}75\%$, $n=180$, $\text{CRF} = 0{,}01014267$, sehingga $M = 180(0{,}01014267) - 1 = 0{,}82568$. Menambah DP sebesar Rp100.000.000,00 langsung menghemat bunga sebesar Rp82.568.000,00 selama 15 tahun. Latihan: Hitung penghematan bila tenor diperpanjang menjadi 240 bulan.</p>
+  <p>Masih dengan L = 100.000, i = 10%, dan provisi 3% (NP = 97.000): pada tenor 5 tahun, i_eff = 11,20% (+1,20%); pada tenor 2 tahun, cicilan R = 57.619,05 dan i_eff melonjak ke 12,30% (+2,30%).</p>
+  <ul>
+    <li>Hitung i_eff untuk tenor 1 tahun dengan bunga kontrak 10% dan provisi 3%.</li>
+    <li>Mengapa kredit modal kerja berputar 6–12 bulan wajib menyoroti provisi dibanding bunga nominal?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak menghitung biaya peluang (<em>opportunity cost</em>) jika tambahan DP tersebut diinvestasikan di instrumen pasar modal.</p>
+  <p>Tidak memperhitungkan keringanan pajak atas biaya provisi pada laporan keuangan perusahaan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan faktor CRF dari Bab 3A untuk evaluasi keputusan uang muka.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap menaikkan DP Rp100 juta hanya menghemat total kas sebesar Rp100 juta tanpa menghitung penghematan bunga majemuknya.</p>
+  <p>Prinsip ini menjadi aturan utama saat membandingkan tawaran dua bank di subbab 9D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Total dana tunai awal (total cash to close) termasuk biaya transaksi</h3></summary>
+  <summary><h3>D. Membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung seluruh kebutuhan kas di muka ($t=0$) agar debitur tidak hanya menyiapkan DP nominal.</p>
+  <p>Menentukan penawaran kredit termurah secara objektif menggunakan tolok ukur tunggal i_eff.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Komponen kas awal: DP, biaya provisi, administrasi, asuransi, pajak pembeli, dan biaya notaris.</li>
-      <li>Pembedaan antara biaya yang dibayar tunai di muka dan biaya yang digabung ke pokok (<em>rolled into loan</em>).</li>
-      <li>Dampak kapitalisasi biaya transaksi ke pokok terhadap peningkatan cicilan dan total bunga.</li>
-      <li>Kesesuaian dengan praktik pelaporan TDP (Total Down Payment) pada kredit kendaraan.</li>
+    <li>Bunga kontrak lebih rendah belum tentu lebih murah jika provisinya jauh lebih tinggi.</li>
+    <li>Perbandingan hanya adil bila kedua penawaran diubah ke satuan bunga efektif riil pada tenor dan dana bersih setara.</li>
+    <li>Untuk menilai biaya nominal, bandingkan total arus kas bersih (n·R - NP).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total kas awal: $C_0 = DP + F_{\text{tunai}}$. Jika biaya sebesar $F_{\text{kredit}}$ dimasukkan ke pokok, maka $L_{\text{efektif}} = P_0 - DP + F_{\text{kredit}}$.</p>
+  <p>Pilih tawaran dengan nilai i_eff terkecil ketika plafon dan tenor setara (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar seluruh komponen biaya di luar DP, pisahkan mana yang wajib dibayar tunai di $t=0$ dan mana yang dikapitalisasi ke $L$, lalu hitung ulang cicilan dari $L_{\text{efektif}}$. [S4] [S2]</p>
+  <p>Hitung R dan NP untuk masing-masing bank, selesaikan i_eff masing-masing menggunakan fungsi RATE, lalu urutkan penawaran dari biaya efektif terendah.</p>
+  <ul>
+    <li>Catat bunga kontrak, persentase provisi, dan tenor kedua penawaran.</li>
+    <li>Hitung dana bersih NP dan angsuran R untuk Bank A dan Bank B.</li>
+    <li>Hitung i_eff kedua bank untuk menghindari jebakan angka bunga pemasaran.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Properti Rp600 juta, DP 20% (Rp120 juta), biaya provisi/notaris/pajak Rp36 juta dibayar tunai memberi $C_0 = \text{Rp156.000.000,00}$. Bila Rp12 juta dari biaya tersebut digabung ke KPR, $L$ naik menjadi Rp492 juta. Latihan: Hitung selisih cicilan 15 tahun ($9\%$ p.a.) jika Rp12 juta dikapitalisasi.</p>
+  <p>Tenor 4 tahun, L = 100.000: Bank A (9,5%, provisi 3%, R = 31.206,30) menghasilkan i_eff = 10,91%. Bank B (10,2%, provisi 0,5%, R = 31.683,77) menghasilkan i_eff = 10,43%. Meski bunga Bank B tampak lebih tinggi 0,7%, Bank B lebih murah secara riil!</p>
+  <ul>
+    <li>Hitung selisih total kas bersih (4R - NP) antara Bank A dan Bank B.</li>
+    <li>Berapa persen maksimum provisi Bank A agar kedua penawaran menjadi impas?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Besaran tarif pajak (BPHTB) dan jasa notaris bervariasi menurut yurisdiksi daerah sehingga tidak dibakukan sebagai angka tunggal.</p>
+  <p>Perbandingan mengasumsikan fleksibilitas pelunasan dipercepat kedua bank sama.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pemisahan biaya di Bab 1A dengan perhitungan APR di Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan TDP (Total Down Payment) dengan DP murni saat menghitung pokok $L$, sehingga pokok $L$ tampak lebih kecil dari kenyataan.</p>
+  <p>Pengembangan model serupa untuk biaya admin yang dipungut setiap bulan dibahas di subbab 9E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Skenario perbandingan DP rendah dengan asuransi kredit vs. DP standar</h3></summary>
+  <summary><h3>E. Memasukkan biaya asuransi atau admin berkala tiap cicilan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membandingkan beban total antara DP rendah yang mewajibkan premi asuransi risiko tambahan dan DP standar tanpa premi tambahan.</p>
+  <p>Mengintegrasikan biaya rutin per periode c ke dalam perhitungan suku bunga efektif riil.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pengaruh premi asuransi kredit (PMI/asuransi gagal bayar) terhadap cicilan bulanan efektif.</li>
-      <li>Cara menghitung tingkat bunga efektif implisit akibat premi tambahan.</li>
-      <li>Penentuan titik impas waktu ketika tambahan DP tertutup oleh penghematan cicilan.</li>
-      <li>Kesesuaian dengan praktik batas LTV perbankan.</li>
+    <li>Biaya administrasi bulanan atau premi asuransi kredit berkala berfungsi identik dengan tambahan angsuran.</li>
+    <li>Arus kas keluar debitur tiap periode menjadi R_tot = R + c.</li>
+    <li>Menyertakan c bersama provisi awal menghasilkan indikator biaya kredit paling lengkap (all-in effective rate).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih kas bulanan: $\Delta R = R_{\text{LTV tinggi}} + \text{PMI} - R_{\text{LTV standar}}$. Periode impas sederhana: $t_{\text{impas}} = \Delta DP / \Delta R$.</p>
+  <p>NP = (R + c) · a_{n, i_all-in} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung cicilan kedua skenario termasuk premi asuransi bulanan pada skenario DP rendah, hitung selisihnya, lalu bagi tambahan DP dengan selisih tersebut untuk memperoleh gambaran balik modal awal. [S4] [S1]</p>
+  <p>Tambahkan biaya berkala c ke angsuran pokok-bunga R, lalu selesaikan suku bunga i_all-in yang menyamakan nilai sekarang arus kas keluar total dengan dana bersih NP.</p>
+  <ul>
+    <li>Pisahkan biaya berkala wajib (admin, asuransi kredit wajib) dari premi proteksi sukarela.</li>
+    <li>Hitung total arus kas keluar per periode R_tot = R + c.</li>
+    <li>Selesaikan persamaan NP = R_tot · a_{n, i_all-in} secara numerik.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila DP rendah menghemat kas awal Rp60.000.000,00 namun menaikkan cicilan plus premi sebesar Rp1.200.000,00/bulan, maka dalam 50 bulan tambahan kas keluar telah melampaui penghematan awal. Latihan: Tambahkan faktor diskonto 6% p.a. untuk mencari titik impas yang memperhitungkan nilai waktu uang.</p>
+  <p>Pada contoh 9B (L = 100.000, i = 10%, n = 5, NP = 97.000, R = 26.379,75), tambahan biaya admin tahunan c = 1.500 menaikkan beban ke 27.879,75/tahun dan mendorong bunga efektif total menjadi 13,45%.</p>
+  <ul>
+    <li>Hitung kenaikan poin persentase (bps) akibat biaya admin 1.500 per tahun tersebut.</li>
+    <li>Susun ringkasan tiga lapis bunga: bunga kontrak, i_eff provisi, dan i_all-in dengan admin.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Skema pembatalan otomatis asuransi PMI mengikuti regulasi negara tertentu dan tidak digeneralisasi ke semua bank.</p>
+  <p>Premi asuransi jiwa/kebakaran yang memberi nilai perlindungan riil dipisah bila ingin mengukur biaya murni pendanaan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperluas analisis Bab 9C ke skenario dengan beban premi tambahan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan kedua skenario hanya dari suku bunga nominal yang tertera tanpa memasukkan biaya premi asuransi wajib.</p>
+  <p>Menutup Bab 9; selanjutnya Bab 10 membahas struktur pembayaran penutup non-seragam (drop &amp; balloon payment).</p>
+
   </details>
 
-  <details>
-  <summary><h3>F. Konstruksi skedul pinjaman beruang muka dari nilai aset hingga saldo nol</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merakit templat lengkap mulai dari blok asumsi harga aset, DP, LTV awal, hingga skedul angsuran penuh.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Pemisahan blok input aset ($P_0, d, F$) dari blok mesin amortisasi ($L, i, n, R$).</li>
-      <li>Penambahan kolom $\text{LTV}_t$ pada tabel skedul.</li>
-      <li>Penerapan cek integritas: $\sum P_t = P_0 - DP$.</li>
-      <li>Verifikasi otomatis bahwa perubahan $d$ memperbarui seluruh kolom secara dinamis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada baris $t=0$ berlaku $B_0 = P_0(1-d)$ dan $\text{LTV}_0 = 1-d$; pada baris $t=n$ berlaku $B_n = 0$ dan $\text{LTV}_n = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan tiga baris ringkasan di atas header skedul Bab 4 untuk menampilkan $P_0$, $DP$, dan $L$, lalu tautkan sel $B_0$ langsung ke formula <code>=P0*(1-d)</code>. [S1] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada skedul rumah Rp500 juta dengan DP 20%, $B_0 = \text{Rp400.000.000,00}$ dan kolom $\text{LTV}_t$ turun dari $80\%$ di $t=0$ ke $0\%$ di $t=n$. Latihan: Rancang blok input agar mampu menerima DP dalam bentuk persen maupun nominal rupiah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada templat terintegrasi satu aset; portofolio multi-pinjaman dibahas pada buku terpisah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan memberi kerangka siap pakai untuk studi kasus KPR Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengunci nilai $B_0$ secara statis (<em>hard-coded</em>) sehingga mengubah persentase DP tidak memperbarui tabel skedul.</p>
-  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Masa Tenggang (Grace Period), Bunga Ditangguhkan, dan Kapitalisasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memodelkan jeda sebelum pembayaran pertama dimulai: baik bunga tetap dibayar (interest-only), bunga dikapitalisasi, maupun bunga disubsidi.</p>
+<summary><h2>Bab 10: Pelunasan Akhir Drop dan Balloon Payment</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merumuskan pembayaran penutup lebih kecil (drop payment) dan lebih besar (balloon payment) beserta strategi penyiapan dananya. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Tiga varian masa tenggang pada kontrak pinjaman</h3></summary>
+  <summary><h3>A. Pengertian drop payment (pembayaran penutup lebih kecil)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedakan masa tenggang dengan pembayaran bunga saja (<em>interest-only</em>), masa tenggang penuh dengan kapitalisasi bunga, dan masa tenggang bebas bunga.</p>
+  <p>Menghitung pembayaran terakhir D &lt; R ketika cicilan tetap R sedikit melebihi jumlah yang dibutuhkan untuk tenor bulat.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Varian 1: <em>interest-only</em> ($R_t = iL$ sehingga saldo $B_g = L$).</li>
-      <li>Varian 2: deferment penuh ($R_t = 0$ sehingga bunga terkapitalisasi $B_g = L(1+i)^g$).</li>
-      <li>Varian 3: bebas bunga/bersubsidi ($R_t = 0$, bunga tidak berjalan sehingga $B_g = L$).</li>
-      <li>Contoh nyata: kredit pendidikan, kredit investasi proyek, dan masa promo.</li>
+    <li>Ketika n hasil perhitungan logaritma bukan bilangan bulat (misal n = k + f), pembayaran k kali sebesar R menyisakan saldo kecil.</li>
+    <li>Drop payment dibayar tepat satu periode setelah cicilan penuh terakhir (di t = k + 1).</li>
+    <li>Besarnya drop payment selalu lebih kecil daripada cicilan reguler R.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah masa tenggang selama $g$ periode, saldo awal amortisasi adalah: $B_g = L$ (varian 1 dan 3), atau $B_g = L(1+i)^g$ (varian 2).</p>
+  <p>D = B_k · (1 + i) = [L(1 + i)^k - R · s_{k,i}] · (1 + i), dengan D positif dan lebih kecil daripada R (Rujukan: Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan varian yang berlaku dari klausul akad sebelum menghitung cicilan pasca-tenggang. Tetapkan panjang masa tenggang $g$ dan sisa periode amortisasi $m = n - g$ (atau $n$ penuh sesuai akad). [S1] [S2]</p>
+  <p>Ambil k = floor(n_eksak) sebagai jumlah cicilan penuh, hitung saldo B_k sesudah cicilan ke-k, lalu akrual satu periode bunga untuk memperoleh drop payment D di t = k + 1.</p>
+  <ul>
+    <li>Hitung n_eksak = -ln(1 - Li/R) / ln(1+i).</li>
+    <li>Gunakan bilangan bulat bawah k = ⌊n_eksak⌋ untuk cicilan penuh.</li>
+    <li>Hitung D = B_k · (1 + i) dan pastikan D &lt; R.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00 pada $i=1\%$ dengan masa tenggang $g=6$ bulan: pada varian 1 debitur membayar Rp1.000.000,00/bulan lalu $B_6 = L$; pada varian 2 debitur membayar Rp0 lalu $B_6 = 100(1{,}01)^6 = \text{Rp106.152.015,06}$. Latihan: Hitung selisih saldo $B_6$ jika $g=12$ bulan.</p>
+  <p>Pinjaman L = 100.000, i = 8%, cicilan tetap R = 20.000 memberi n_eksak = 6,64 tahun. Setelah k = 6 pembayaran penuh 20.000, debitur menutup pinjaman di tahun ke-7 dengan drop payment D = 12.926,36.</p>
+  <ul>
+    <li>Verifikasi bahwa nilai sekarang 6 cicilan 20.000 ditambah PV(D) pada i = 8% sama dengan 100.000.</li>
+    <li>Jika R dinaikkan menjadi 22.000, hitung nilai k dan D yang baru.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada permodelan matematis masa tenggang kontraktual; restrukturisasi moratorium krisis dibahas dalam konteks regulasi terpisah.</p>
+  <p>Batas pembayaran penutup hanya satu periode setelah cicilan reguler terakhir.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggunakan konsep akumulasi Retrospektif Bab 7C ($R_k=0$) untuk diterapkan ke jadwal terencana.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan tidak ada pembayaran selama masa tenggang otomatis berarti bunga juga tidak berjalan.</p>
+  <p>Menjadi pasangan simetris dari pembayaran penutup besar (balloon payment) yang dibahas di subbab 10B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menghitung cicilan setelah masa tenggang bunga terkapitalisasi</h3></summary>
+  <summary><h3>B. Pengertian balloon payment (pembayaran penutup lebih besar)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung besaran cicilan $R$ pasca-masa tenggang ketika bunga selama $g$ bulan ditambahkan ke pokok pinjaman.</p>
+  <p>Menghitung pembayaran penutup besar B &gt; R ketika sisa saldo yang tersisa digabungkan pada periode ke-k.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penentuan pokok baru terkonsolidasi $L' = L(1+i)^g$.</li>
-      <li>Perhitungan cicilan $R = L' / a_{\overline{n}|i}$ jika tenor pelunasan dimulai sesudah $g$.</li>
-      <li>Perhitungan cicilan $R = L' / a_{\overline{n-g}|i}$ jika $g$ masuk dalam total tenor $n$.</li>
-      <li>Lonjakan total bunga akibat bunga berbunga selama jeda.</li>
+    <li>Balloon payment muncul bila debitur ingin menutup pinjaman lebih cepat atau kontrak membatasi cicilan rutin rendah.</li>
+    <li>Dalam konvensi standar (Broverman), balloon dibayar bersamaan dengan cicilan terakhir di t = k (total bayar = R + B) atau sebagai pembayaran tunggal lebih besar di t = k+1.</li>
+    <li>Nilai balloon selalu lebih besar daripada R.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Apabila pembayaran dimulai pada $t = g+1$ dan berlangsung sebanyak $k$ kali, maka $R = L(1+i)^g / a_{\overline{k}|i}$.</p>
+  <p>B_total(t=k+1) = [L(1 + i)^k - R · s_{k,i}] · (1 + i), dengan B_total &gt; R (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bawa pokok awal $L$ maju ke titik $t=g$ (satu periode sebelum cicilan pertama) agar kembali ke bentuk anuitas biasa, lalu bagi $B_g$ dengan $a_{\overline{k}|i}$. [S1] [S3]</p>
+  <p>Gunakan metode retrospektif pada t = k untuk mencari sisa pokok setelah k kali cicilan R, lalu bawa ke tanggal jatuh tempo balloon.</p>
+  <ul>
+    <li>Tetapkan secara tegas tanggal jatuh tempo balloon (t = k atau t = k + 1).</li>
+    <li>Hitung akumulasi pokok L(1 + i)^k dikurangi nilai masa depan cicilan R · s_{k,i}.</li>
+    <li>Pastikan konvensi tidak menggandakan cicilan R jika balloon sudah mencakup angsuran terakhir.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $L=\text{Rp100.000.000,00}$, $i=1\%$, jeda kapitalisasi $g=6$ bulan, lalu dilunasi dalam $k=24$ cicilan (mulai bulan ke-7): $B_6 = \text{Rp106.152.015,06}$, sehingga $R = B_6 / a_{\overline{24}|0{,}01} = \text{Rp4.996.943,92}$. Latihan: Bandingkan total bunga terhadap skema tanpa masa tenggang.</p>
+  <p>Pada contoh L = 100.000, i = 8%, R = 20.000, bila debitur hanya melakukan 5 kali cicilan reguler lalu melunasi seluruh sisa pokok bersama bunganya di t = 6, nilai balloon tunggal adalah 31.968,85.</p>
+  <ul>
+    <li>Bandingkan besar balloon bila pelunasan dilakukan di t = 5 tepat bersamaan dengan cicilan ke-5.</li>
+    <li>Jelaskan mengapa balloon payment sering digunakan dalam kredit properti komersial atau pembiayaan kendaraan.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan kapitalisasi bunga dihitung bulanan sama dengan frekuensi cicilan.</p>
+  <p>Tidak melibatkan risiko gagal bayar refinancing pada saat jatuh tempo balloon.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung persamaan nilai di $t=g$ yang berakar pada Bab 2A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung $R = L / a_{\overline{24}|i}$ tanpa mengalikan pokok dengan $(1+i)^6$, yang mengakibatkan saldo akhir tidak pernah lunas.</p>
+  <p>Bila nilai balloon ditetapkan di depan dalam kontrak, besar angsuran rutin R dihitung dengan metode di subbab 10C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Masa tenggang interest-only (membayar bunga saja di awal)</h3></summary>
+  <summary><h3>C. Menentukan nilai R bila balloon B sudah ditetapkan di kontrak</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menyusun skedul di mana debitur hanya membayar bunga $I_t = iL$ selama $g$ periode pertama sebelum masuk fase amortisasi penuh.</p>
+  <p>Menurunkan besar angsuran reguler R jika plafon L, tenor n, bunga i, dan nilai balloon B di t = n telah disepakati.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Stabilitas saldo pokok $B_t = L$ sepanjang $t=1,\dots,g$.</li>
-      <li>Peralihan mulus ke cicilan penuh $R = L / a_{\overline{k}|i}$ pada $t=g+1$.</li>
-      <li>Kelebihan arus kas awal dibanding beban total bunga yang lebih tinggi.</li>
-      <li>Penerapan pada kredit jembatan (<em>bridging loan</em>) dan pembiayaan proyek.</li>
+    <li>Nilai sekarang seluruh pembayaran (n cicilan R ditambah 1 balloon B) harus sama dengan L.</li>
+    <li>Dengan memindahkan PV(B) ke ruas kiri, bagian pokok yang diamortisasi oleh R adalah L - B · v^n.</li>
+    <li>Semakin besar B yang disepakati, semakin ringan cicilan rutin R.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $1 \le t \le g$: $R_t = I_t = iL$, $P_t = 0$, $B_t = L$. Untuk $g+1 \le t \le g+k$: $R_t = L/a_{\overline{k}|i}$.</p>
+  <p>L = R · a_{n,i} + B · v^n  ⇒  R = (L - B · v^n) / a_{n,i} (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun dua blok pada tabel skedul: blok pertama dengan rumus <code>P_t = 0</code> sehingga <code>B_t = B_{t-1}</code>; blok kedua menggunakan rumus anuitas tetap biasa dari saldo $B_g = L$. [S2] [S3]</p>
+  <p>Diskontokan balloon B ke t = 0 menjadi B · v^n, kurangkan dari pokok pinjaman L, lalu bagi sisanya dengan a_{n,i} untuk mendapatkan R.</p>
+  <ul>
+    <li>Pastikan B dibayar sebagai tambahan di luar angsuran ke-n (atau sesuaikan eksponen bila menggantikan R ke-n).</li>
+    <li>Hitung PV(B) = B(1 + i)^{-n}.</li>
+    <li>Selesaikan R = (L - PV(B)) / a_{n,i}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00, $i=1\%$, 6 bulan <em>interest-only</em> diikuti 24 bulan amortisasi: total bunga fase awal Rp6.000.000,00 dan fase kedua Rp12.976.333,36 (total bunga Rp18.976.333,36). Latihan: Bandingkan total bunga ini dengan skema kapitalisasi pada Bab 10B.</p>
+  <p>Pinjaman L = 100.000, i = 8%, n = 5 tahun dengan balloon tambahan B = 40.000 di t = 5: PV(B) = 27.223,33, sehingga pokok teramortisasi = 72.776,67 dan cicilan rutin R = 18.227,39.</p>
+  <ul>
+    <li>Verifikasi dengan skedul 5 baris bahwa saldo tepat sebelum pembayaran balloon di t = 5 sama dengan 40.000,00.</li>
+    <li>Hitung R bila B diperbesar menjadi 60.000.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas risiko gagal bayar pokok (<em>refinancing risk</em>) bila seluruh pokok jatuh tempo sekaligus tanpa amortisasi.</p>
+  <p>Mengasumsikan balloon B bersifat tetap tanpa opsi perpanjangan kontrak.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Membandingkan arus kas terhadap skema pokok tetap di Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan fakta bahwa selama fase <em>interest-only</em> porsi pokok sama sekali tidak berkurang, sehingga sisa pokok saat jatuh tempo masih 100%.</p>
+  <p>Angsuran R hasil subbab ini digunakan untuk menghitung selisih total bunga di subbab 10D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Evaluasi biaya tersembunyi akibat penundaan pembayaran pertama</h3></summary>
+  <summary><h3>D. Menghitung selisih total bunga skema balloon vs amortisasi penuh</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengukur kenaikan total bunga kumulatif ($\Delta I_{\text{tot}}$) antara pinjaman standar dan pinjaman dengan masa tenggang.</p>
+  <p>Membandingkan total beban bunga antara skema balloon payment dan amortisasi penuh pada plafon serta tenor sama.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Perbandingan langsung total kas keluar $g \cdot R_{\text{grace}} + k \cdot R_{\text{amort}} - L$.</li>
-      <li>Mengapa varian kapitalisasi selalu menghasilkan total bunga paling besar.</li>
-      <li>Pengukuran tingkat penghematan jika debitur memilih membayar bunga saja alih-alih kapitalisasi.</li>
-      <li>Pengambilan keputusan untuk masa tenggang opsional.</li>
+    <li>Karena pokok dilunasi lebih lambat pada skema balloon, saldo rata-rata B_t lebih tinggi.</li>
+    <li>Total bunga skema balloon selalu melebihi total bunga amortisasi penuh.</li>
+    <li>Cicilan bulanan ringan dibayar dengan harga total bunga lebih besar.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih total bunga antara kapitalisasi dan <em>interest-only</em> (tenor amortisasi sama $k$) adalah $\Delta I = L[(1+i)^g - 1] \cdot (k \cdot \text{CRF}(i,k) - 1) + L[(1+i)^g - 1 - gi]$.</p>
+  <p>I_tot,balloon = n · R_bal + B - L; I_tot,standar = n · R_std - L (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel perbandingan 3 kolom (Normal, <em>Interest-Only</em>, Kapitalisasi penuh) yang mencantumkan $B_g$, $R_{\text{amort}}$, Total Kas, dan Total Bunga. [S1] [S4]</p>
+  <p>Kurangkan total pembayaran amortisasi penuh dari total pembayaran skema balloon untuk mengisolasi biaya tambahan bunga murni.</p>
+  <ul>
+    <li>Hitung I_tot untuk kedua skema menggunakan pokok L yang identik.</li>
+    <li>Catat selisih absolut ΔI = I_tot,balloon - I_tot,standar.</li>
+    <li>Evaluasi apakah penurunan cicilan rutin sebanding dengan kenaikan total bunga.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus $L=100\text{ jt}, i=1\%, g=6, k=24$: bunga normal = Rp12,98 juta; <em>interest-only</em> = Rp18,98 juta; kapitalisasi penuh = Rp19,93 juta. Kapitalisasi menambah biaya hampir Rp1 juta di atas <em>interest-only</em>. Latihan: Hitung selisihnya jika $i=1{,}5\%$ per bulan.</p>
+  <p>Pada L = 100.000, i = 8%, n = 5 tahun: amortisasi penuh membebankan total bunga 25.228,23, sedangkan skema balloon B = 40.000 membebankan total bunga 31.136,94 — lebih mahal 5.908,71.</p>
+  <ul>
+    <li>Jelaskan hubungan antara selisih bunga tersebut dengan bunga 8% atas porsi pokok yang tertahan selama 5 tahun.</li>
+    <li>Tentukan nilai PV kedua skema pada i = 8% sebagai uji konsistensi.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan nilai waktu uang atas penundaan kas awal; analisis NPV dibahas pada Buku 11.</p>
+  <p>Belum memperhitungkan keuntungan investasi atau arus kas usaha dari selisih cicilan rutin.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memberikan metrik biaya makro sebagaimana Bab 3C untuk membandingkan fasilitas kredit.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih fitur penundaan pembayaran pertama tanpa menyadari bahwa bunga selama jeda akan digulung menjadi utang baru yang berbunga lagi.</p>
+  <p>Membawa kebutuhan perencanaan pelunasan nilai B melalui dana cadangan di subbab 10E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Konstruksi skedul pinjaman dengan masa tenggang di lembar kerja</h3></summary>
+  <summary><h3>E. Strategi menyiapkan dana pelunasan balloon payment</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membangun satu templat skedul fleksibel menggunakan logika kondisional <code>IF</code> untuk menangani $g$ periode masa tenggang.</p>
+  <p>Merancang tabungan berkala (sinking fund) untuk menghindari tekanan likuiditas saat balloon B jatuh tempo.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penambahan parameter input <code>g</code> dan indikator jenis masa tenggang (<code>IO</code> / <code>KAP</code>).</li>
-      <li>Formula <code>R_t</code> kondisional untuk $t \le g$ versus $t > g$.</li>
-      <li>Penanganan baris transisi tepat di $t = g$ dan $t = g+1$.</li>
-      <li>Cek integritas penutupan $B_{g+k} = 0$.</li>
+    <li>Menyiapkan dana B secara bertahap mencegah gagal bayar atau refinancing terpaksa di suku bunga tinggi.</li>
+    <li>Setoran sinking fund D dihitung pada tingkat imbal hasil simpanan s (biasanya s &lt; i).</li>
+    <li>Kombinasi cicilan R_bal + D memastikan debitur mandiri tanpa perlu mencari utang baru.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Logika pembayaran: untuk $t \le g$, $R_t = i B_{t-1}$ (bila <code>IO</code>) atau $0$ (bila <code>KAP</code>). Untuk $t > g$, $R_t = \text{PMT}(i, k, -B_g)$.</p>
+  <p>D = B / s_{n, s}, dengan s tingkat bunga simpanan bersih (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan referensi absolut ke sel <code>$B_g$</code> untuk mengunci pokok awal fase amortisasi. Verifikasi bahwa mengubah <code>g = 0</code> mengembalikan templat ke skedul reguler Bab 4 tanpa galat. [S2] [S3]</p>
+  <p>Gunakan faktor nilai masa depan anuitas s_{n,s} untuk membagi target balloon B menjadi setoran tahunan/bulanan teratur.</p>
+  <ul>
+    <li>Tetapkan imbal hasil bersih instrumen likuid aman (deposito/obligasi pendek) sebagai s.</li>
+    <li>Hitung setoran rutin D = B / s_{n,s}.</li>
+    <li>Bandingkan total beban kas tahunan R_bal + D terhadap angsuran amortisasi penuh R_std.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $t=6$ (akhir jeda <code>KAP</code>), kolom $I_6 = i B_5$, $R_6 = 0$, $P_6 = -I_6$ (negatif menandakan penambahan pokok), dan $B_6 = B_5 - P_6 = B_5 + I_6$. Latihan: Terapkan formula kondisional untuk $g=3$ dan $k=12$ serta cek $B_{15} = 0$.</p>
+  <p>Untuk menyiapkan balloon B = 40.000 di akhir tahun ke-5 pada tabungan berbunga s = 5%, debitur perlu menyetor D = 7.238,99 per tahun. Total kas keluar tahunan menjadi 18.227,39 + 7.238,99 = 25.466,38.</p>
+  <ul>
+    <li>Bandingkan angka total kas tahunan tersebut terhadap angsuran amortisasi penuh {fmt(pmt(100000, 5, 0.08))}.</li>
+    <li>Mengapa amortisasi penuh biasanya lebih murah daripada skema balloon + sinking fund bila s &lt; i?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memodelkan penjadwalan ulang dinamis di tengah masa tenggang.</p>
+  <p>Tidak memasukkan risiko inflasi biaya transaksi refinancing apabila debitur memilih opsi menggulirkan utang.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan menyiapkan struktur skedul bersyarat bagi <em>balloon/drop payment</em> di Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melarang nilai $P_t$ negatif di templat, padahal pada masa kapitalisasi $P_t = -I_t$ adalah representasi matematis yang tepat atas kenaikan saldo pokok.</p>
+  <p>Menutup Bab 10; selanjutnya Bab 11 membahas opsi pelunasan pinjaman lama lewat peralihan (refinancing).</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 11: Pembayaran Balloon dan Drop Payment pada Akhir Tenor</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penentuan pembayaran penutup tidak seragam, baik yang lebih besar dari cicilan reguler (balloon) maupun lebih kecil (drop payment).</p>
+<summary><h2>Bab 11: Refinancing dan Peralihan Pinjaman</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun analisis keputusan peralihan pinjaman (refinancing) dari bunga lama ke bunga baru beserta titik impas biaya. Rujukan: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Membedakan balloon payment dan drop payment secara formal</h3></summary>
+  <summary><h3>A. Menghitung sisa saldo pelunasan pinjaman lama</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan definisi serta asal-usul matematis munculnya pembayaran akhir yang berbeda dari cicilan reguler $R$.</p>
+  <p>Menentukan pokok tepat B_k yang harus dilunasi ke pemberi pinjaman lama saat refinancing dilakukan di t = k.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi <em>balloon payment</em>: $B^* > R$ dibayarkan bersamaan atau menggantikan cicilan terakhir.</li>
-      <li>Definisi <em>drop payment</em>: $D^* \lt R$ dibayarkan satu periode sesudah cicilan penuh terakhir.</li>
-      <li>Kapan keduanya muncul: nilai $n$ pecahan atau kontrak memang menyisakan nilai residu.</li>
-      <li>Penerapan komersial pada kredit kendaraan residual dan pembiayaan properti komersial.</li>
+    <li>Nilai pelunasan awal (payoff amount) didasarkan pada sisa pokok B_k, bukan jumlah nominal sisa cicilan.</li>
+    <li>Penalti pelunasan awal (bila ada) dan biaya pencairan baru dimasukkan sebagai biaya refinancing C.</li>
+    <li>Sisa tenor pinjaman baru biasanya disesuaikan sama dengan (n - k) agar perbandingan adil.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pinjaman dengan cicilan tetap $R$ selama $k = \lfloor n \rfloor$ periode penuh dan residu $r = n - k \in (0,1)$, <em>drop payment</em> pada $t = k+1$ adalah $D^* = B_k (1+i) \lt R$, sedangkan <em>balloon payment</em> pada $t = k$ adalah $R_k^{\text{bal}} = R + B_k > R$.</p>
+  <p>B_k = R_lama · a_{n-k, i_lama} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi $B_k$ memakai metode retrospektif $B_k = L(1+i)^k - R s_{\overline{k}|i}$. Jika $B_k > 0$, debitur dapat memilih menambahkannya ke cicilan ke-$k$ (<em>balloon</em>) atau melunasinya di $k+1$ (<em>drop</em>). [S1] [S2]</p>
+  <p>Gunakan rumus prospektif untuk menghitung B_k, lalu tambahkan biaya penutupan dan provisi bank baru ke dalam total biaya transaksi C.</p>
+  <ul>
+    <li>Pastikan tanggal pelaksanaan refinancing bertepatan dengan tanggal pembayaran cicilan (atau tambahkan bunga berjalan).</li>
+    <li>Hitung B_k dengan teliti menggunakan suku bunga efektif lama.</li>
+    <li>Catat seluruh biaya C secara terpisah dari pokok B_k.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp50.000.000,00, $i=1\%$, $R=\text{Rp2.000.000,00}$ memiliki $n \approx 28{,}91$. Pada $k=28$, $B_{28} \approx \text{Rp1.807.015,74}$. Maka <em>balloon</em> di bulan ke-28 adalah Rp3.807.015,74, sedangkan <em>drop payment</em> di bulan ke-29 adalah $B_{28}(1{,}01) = \text{Rp1.825.085,90}$. Latihan: Buktikan keduanya ekuivalen secara nilai waktu uang di $t=28$.</p>
+  <p>Pinjaman lama L = 500.000, bunga nominal 12%/tahun (i_b = 1%/bulan), tenor 120 bulan (R_lama = 7.173,55). Pada bulan ke-36 (sisa 84 bulan), saldo pelunasan adalah B_36 = 406.370,36.</p>
+  <ul>
+    <li>Hitung selisih antara total sisa cicilan nominal (84 × R_lama) dan saldo pelunasan B_36.</li>
+    <li>Apa dampaknya bila biaya refinancing 12.000 ikut dibiayai ke dalam plafon pinjaman baru?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas skema <em>refinancing</em> otomatis atas <em>balloon payment</em> saat jatuh tempo; hal itu dikaji di Buku 11.</p>
+  <p>Tidak memasukkan bunga harian berjalan (per-diem interest) bila refinancing dilakukan di tengah bulan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan hasil logaritma $n$ pecahan dari Bab 2D dan rumus retrospektif Bab 7B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan bagian desimal $0{,}91 \times R$ sebagai tebakan <em>drop payment</em>; meskipun cukup dekat, hasil pastinya harus dihitung via $B_k(1+i)$.</p>
+  <p>Saldo B_36 menjadi pokok awal untuk menghitung cicilan baru di subbab 11B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menghitung cicilan reguler untuk pinjaman dengan nilai residu (balloon) tetap</h3></summary>
+  <summary><h3>B. Menghitung cicilan baru dan penghematan per periode</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan angsuran berkala $R$ bila akad menetapkan pembayaran <em>balloon</em> sebesar $F_n$ yang jatuh tempo di akhir tenor $n$.</p>
+  <p>Menentukan angsuran baru R_baru pada suku bunga lebih rendah dan mengisolasi penghematan kas per periode ΔR.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Persamaan nilai dengan tambahan suku $F_n v^n$.</li>
-      <li>Rumus tertutup $R = (L - F_n v^n) / a_{\overline{n}|i}$.</li>
-      <li>Pembedaan antara nilai $F_n$ saja (menggantikan atau menambah $R$ terakhir).</li>
-      <li>Pengurangan beban arus kas bulanan dibanding amortisasi penuh.</li>
+    <li>Menyamakan sisa tenor m = n - k memastikan penurunan cicilan berasal murni dari turunnya bunga, bukan pemanjangan tenor.</li>
+    <li>Penghematan arus kas tiap periode adalah ΔR = R_lama - R_baru.</li>
+    <li>Bila bank baru memperpanjang tenor, evaluasi wajib dilakukan dengan NPV (subbab 11D).</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk nilai residu tambahan $F_n$ di $t=n$ selain $n$ cicilan reguler $R$: $L = R a_{\overline{n}|i} + F_n v^n$, sehingga $R = (L - F_n v^n) / a_{\overline{n}|i}$.</p>
+  <p>R_baru = B_k / a_{m, i_baru};  ΔR = R_lama - R_baru (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Diskontokan terlebih dahulu nilai <em>balloon</em> $F_n$ ke $t=0$ menjadi $F_n v^n$, kurangkan dari pokok $L$, lalu bagi sisanya dengan $a_{\overline{n}|i}$ untuk memperoleh cicilan $R$. [S1] [S3]</p>
+  <p>Hitung R_baru atas saldo B_k menggunakan sisa tenor m dan bunga baru i_baru, lalu hitung selisihnya terhadap R_lama.</p>
+  <ul>
+    <li>Tetapkan m = n - k sebagai tenor pembanding baku.</li>
+    <li>Hitung R_baru = B_k / a_{m, i_baru}.</li>
+    <li>Catat ΔR = R_lama - R_baru sebagai penghematan bulanan/tahunan kotor.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mobil Rp300.000.000,00 dibiayai dengan $L=\text{Rp240.000.000,00}$, $i=0{,}8\%$ per bulan, $n=36$, dan residu $F_{36} = \text{Rp80.000.000,00}$. Dengan $v^{36} = 0{,}750678$, $R = (240 - 60{,}054)/31{,}165 = \text{Rp5.774.000-an}$. Latihan: Hitung nilai eksak $R$ dan bandingkan dengan cicilan tanpa residu.</p>
+  <p>Melanjutkan contoh 11A (B_36 = 406.370,36, m = 84 bulan), jika bunga turun menjadi 9% nominal/tahun (0,75%/bulan), cicilan baru menjadi R_baru = 6.538,12. Penghematan kas per bulan adalah ΔR = 635,42.</p>
+  <ul>
+    <li>Hitung total penghematan kotor selama 84 bulan tersisa sebelum dikurangi biaya transaksi.</li>
+    <li>Berapa cicilan baru bila bank baru hanya menawarkan bunga 10,5%/tahun?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Rumus hanya berlaku jika $F_n \lt L(1+i)^n$; jika $F_n$ terlalu besar, nilai $R$ dapat bernilai negatif (tak realistis).</p>
+  <p>Asumsi kedua pinjaman memiliki struktur suku bunga tetap sepanjang sisa tenor m.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggeneralisasi rumus angsuran tetap Bab 3A dengan menambahkan argumen <code>fv</code> non-nol.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan $F_n$ langsung dari $L$ tanpa mendiskontokannya dengan $v^n$, sehingga angsuran $R$ menjadi terlalu kecil dan meleset dari pelunasan.</p>
+  <p>Angka penghematan bulanan ΔR menjadi pembagi biaya transaksi C dalam perhitungan titik impas di subbab 11C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Dekomposisi bunga dan pokok pada pinjaman balloon</h3></summary>
+  <summary><h3>C. Titik impas biaya refinancing (break-even period)</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa selama periode $t=1,\dots,n-1$, komponen bunga dari porsi residu $F_n$ selalu dibayar rutin sebesar $i F_n$.</p>
+  <p>Menghitung berapa periode waktu yang dibutuhkan agar penghematan cicilan menutupi seluruh biaya refinancing C.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pemecahan cicilan $R$ menjadi komponen amortisasi $(L - F_n)/a_{\overline{n}|i}$ ditambah bunga residu $i F_n$.</li>
-      <li>Fakta bahwa total bunga pada skema <em>balloon</em> selalu lebih besar daripada amortisasi penuh.</li>
-      <li>Evolusi saldo $B_t$ yang melandai menuju $F_n$ alih-alih nol.</li>
-      <li>Analisis baris akhir saat $R_n = R + F_n$.</li>
+    <li>Titik impas sederhana mengabaikan nilai waktu uang: T_be = C / ΔR.</li>
+    <li>Refinancing hanya menguntungkan jika debitur berencana mempertahankan pinjaman melewati T_be.</li>
+    <li>Titik impas terdiskonto memberi estimasi lebih konservatif.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas ekuivalen: $R = (L - F_n)/a_{\overline{n}|i} + i F_n$, karena $1/a_{\overline{n}|i} - v^n/a_{\overline{n}|i} = i$.</p>
+  <p>T_be,sederhana = C / ΔR;  T_be,diskonto memenuhi C = ΔR · a_{T, i_baru} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan pinjaman menjadi dua lapis virtual: satu pinjaman amortisasi penuh sebesar $L - F_n$ dan satu pinjaman <em>interest-only</em> sebesar $F_n$. Tambahkan bunga $i F_n$ pada setiap baris skedul. [S1] [S2]</p>
+  <p>Bagi total biaya transaksi C (penalti lama + provisi + notaris/appraisal baru) dengan penghematan bulanan ΔR untuk memperoleh jumlah bulan pengembalian biaya.</p>
+  <ul>
+    <li>Jumlahkan seluruh biaya keluar tunai satu kali ke dalam C.</li>
+    <li>Hitung T_be = C / ΔR dan bulatkan ke atas.</li>
+    <li>Bandingkan T_be terhadap rencana kepemilikan aset dan sisa tenor m.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $L=240\text{ jt}, F_n=80\text{ jt}, i=0{,}8\%$, debitur membayar bunga residu Rp640.000,00 setiap bulan tanpa mengurangi pokok Rp80 juta itu hingga akhir tenor. Latihan: Buktikan selisih total bunga terhadap amortisasi penuh sebesar $F_n (n i - (1 - v^n) n / a_{\overline{n}|i})$.</p>
+  <p>Dengan biaya refinancing C = 12.000 dan penghematan bulanan ΔR = 635,42, titik impas sederhana adalah T_be = 18,89 bulan (sekitar 20 bulan). Bila debitur berencana menjual properti dalam 1 tahun, refinancing justru merugikan.</p>
+  <ul>
+    <li>Hitung titik impas terdiskonto menggunakan suku bunga 0,75%/bulan.</li>
+    <li>Berapa biaya transaksi maksimum agar refinancing impas tepat dalam 12 bulan?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada dekomposisi matematis; tidak membahas risiko kredit saat nilai aset jaminan jatuh di bawah $F_n$.</p>
+  <p>Tidak memperhitungkan faktor penghematan pajak bunga kredit korporasi atau perubahan nilai agunan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyatukan konsep <em>interest-only</em> Bab 10C dengan angsuran tetap Bab 3A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap porsi pokok $F_n$ bebas bunga selama masa cicilan hanya karena baru dilunasi pada akhir tenor.</p>
+  <p>Analisis payback sederhana ini disempurnakan dengan kriteria nilai bersih sekarang (NPV) pada subbab 11D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menyusun skedul drop payment untuk batas angsuran tetap</h3></summary>
+  <summary><h3>D. Perbandingan PV seluruh sisa kewajiban lama vs baru</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merakit tabel lengkap untuk kasus di mana debitur membatasi cicilan tepat sebesar $R_{\text{maks}}$ dan menutup sisa utang dengan <em>drop payment</em>.</p>
+  <p>Menilai kelayakan refinancing secara eksak menggunakan metode Net Present Value (NPV).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penghitungan jumlah cicilan penuh $k = \lfloor n \rfloor$.</li>
-      <li>Penentuan saldo $B_k$ tepat setelah cicilan penuh terakhir.</li>
-      <li>Pembentukan baris $k+1$ dengan $I_{k+1} = i B_k$, $P_{k+1} = B_k$, dan $R_{k+1} = B_k(1+i)$.</li>
-      <li>Cek integritas penutupan $B_{k+1} = 0$.</li>
+    <li>NPV membandingkan nilai sekarang sisa cicilan lama terhadap nilai sekarang kewajiban baru ditambah biaya C.</li>
+    <li>Pada tingkat diskonto i_baru, nilai sekarang sisa cicilan baru tepat sama dengan B_k.</li>
+    <li>Refinancing layak dilakukan apabila NPV_refi &gt; 0.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $k = \lfloor -\ln(1 - iL/R_{\text{maks}})/\ln(1+i) \rfloor$, maka untuk $1 \le t \le k$ berlaku $R_t = R_{\text{maks}}$, dan pada $t=k+1$ berlaku $R_{k+1} = B_k(1+i)$.</p>
+  <p>NPV_refi = R_lama · a_{m, i_baru} - (B_k + C) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan rekurensi tabel biasa dengan $R_{\text{maks}}$ hingga baris pertama di mana $B_{t-1}(1+i) \le R_{\text{maks}}$; pada baris itu tetapkan $R_t = B_{t-1}(1+i)$ dan $B_t = 0$. [S2] [S3]</p>
+  <p>Diskontokan seluruh sisa cicilan lama (R_lama selama m periode) memakai bunga pasar baru i_baru, lalu kurangkan saldo pelunasan B_k dan biaya transaksi C.</p>
+  <ul>
+    <li>Hitung PV sisa kewajiban lama = R_lama · a_{m, i_baru}.</li>
+    <li>Tambahkan saldo pelunasan B_k dengan seluruh biaya transaksi C.</li>
+    <li>Hitung NPV_refi = PV_lama - (B_k + C) dan periksa tandanya.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $B_{28} = \text{Rp1.807.015,74}$ dan $i=1\%$, maka pada baris ke-29: $I_{29} = \text{Rp18.070,16}$, $P_{29} = \text{Rp1.807.015,74}$, $R_{29} = \text{Rp1.825.085,90}$, dan $B_{29} = 0{,}00$. Latihan: Terapkan prosedur yang sama bila $R_{\text{maks}} = \text{Rp3.000.000,00}$.</p>
+  <p>Pada contoh 11A–C: PV 84 cicilan lama (7.173,55) pada 0,75%/bulan adalah 445.864,41. Dikurangi (B_36 + C) = 418.370,36, diperoleh NPV_refi = 27.494,05 (positif, sehingga refinancing layak secara ekonomi).</p>
+  <ul>
+    <li>Jelaskan mengapa metode NPV tetap akurat meskipun bank baru menawarkan tenor yang berbeda dari 84 bulan.</li>
+    <li>Berapa nilai NPV jika biaya transaksi C melonjak menjadi 30.000?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Prosedur ini mengasumsikan $R_{\text{maks}} > iL$ agar saldo pasti menurun tiap periode.</p>
+  <p>Menggunakan suku bunga pinjaman baru sebagai tingkat diskonto; analis konservatif dapat menambahkan penyesuaian risiko.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi implementasi skedul untuk kasus Bab 11A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan rumus <code>R_t = R_maks</code> terus berjalan di baris terakhir sehingga saldo akhir $B_{k+1}$ berubah menjadi negatif.</p>
+  <p>Temuan kuantitatif dirangkum menjadi daftar periksa praktis sebelum tanda tangan kontrak di subbab 11E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Risiko arus kas dan evaluasi kelayakan pembayaran balloon</h3></summary>
+  <summary><h3>E. Daftar periksa sebelum menandatangani refinancing</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menilai kecukupan likuiditas debitur saat menghadapi lonjakan arus kas di akhir tenor serta batas rasio residu.</p>
+  <p>Menyusun prosedur verifikasi akhir agar keputusan refinancing bebas dari biaya tersembunyi atau jebakan tenor.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Rasio <em>balloon</em> terhadap pokok awal ($F_n / L$).</li>
-      <li>Perhitungan cadangan bulanan yang harus ditabung sendiri agar sanggup melunasi $F_n$.</li>
-      <li>Uji sensitivitas bila bunga tabungan cadangan lebih rendah dari bunga pinjaman.</li>
-      <li>Penerapan praktis dalam keputusan pembelian kendaraan atau ruko.</li>
+    <li>Pastikan membandingkan skenario pada sisa tenor sama (apples-to-apples).</li>
+    <li>Verifikasi klausul suku bunga tetap vs mengambang (floating) sesudah masa promo.</li>
+    <li>Hitung ulang seluruh biaya pihak ketiga: notaris, APHT, asuransi, dan penalti pelunasan.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika debitur menyisihkan dana bulanan ke instrumen berbunga $j$ per bulan, setoran cadangan wajib adalah $S = F_n / s_{\overline{n}|j}$.</p>
+  <p>Keputusan akhir valid jika NPV_refi positif, T_be di bawah rencana kepemilikan, dan i_all-in,baru di bawah i_lama (Rujukan: Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung total beban bulanan riil $R + S$ untuk membandingkan pinjaman <em>balloon</em> secara adil terhadap pinjaman amortisasi penuh tanpa residu. [S1] [S4]</p>
+  <p>Lakukan uji lima langkah sebelum eksekusi: (1) pastikan payoff letter resmi, (2) hitung C penuh, (3) uji i_eff baru, (4) periksa risiko bunga floating, dan (5) simpan bukti pelunasan jaminan lama.</p>
+  <ul>
+    <li>Minta surat pelunasan resmi (payoff statement) tertulis dari kreditur lama.</li>
+    <li>Periksa jadwal reset bunga jika penawaran baru hanya menawarkan bunga promo 1–2 tahun.</li>
+    <li>Pastikan NPV tetap positif pada skenario kenaikan bunga moderat +1%.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika $F_{36} = \text{Rp80.000.000,00}$ dan tabungan menghasilkan $j=0{,}3\%$ per bulan, debitur perlu menyisihkan $S = 80 / s_{\overline{36}|0{,}003} \approx \text{Rp2.106.000,00}$ per bulan di atas cicilan $R$. Latihan: Bandingkan $R+S$ dengan cicilan amortisasi penuh.</p>
+  <p>Sebuah tawaran KPR dengan bunga promo 6% selama 2 tahun lalu floating 12% dapat menghasilkan NPV negatif dibanding bertahan di bunga tetap 9% apabila tidak dihitung melampaui masa promo.</p>
+  <ul>
+    <li>Susun tabel banding dua opsi: promo 2 tahun + floating vs tetap 5 tahun untuk pinjaman 400.000.</li>
+    <li>Lanjutkan ke Bab 12 untuk meninjau enam kesalahan perhitungan paling sering terjadi pada pinjaman.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan nilai masa depan <em>sinking fund</em> secara penuh untuk tujuan akuntansi utang berada di Buku 12.</p>
+  <p>Hanya berfokus pada verifikasi kuantitatif dan syarat finansial utama, bukan nasihat hukum kenotariatan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dengan perspektif manajemen likuiditas sebelum memasuki topik pelunasan dipercepat Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Terpikat oleh rendahnya cicilan bulanan <em>balloon</em> tanpa memperhitungkan strategi pelunasan nilai residu di akhir masa kontrak.</p>
+  <p>Menutup rangkaian strategi lanjutan pinjaman sebelum masuk ke audit kesalahan umum pada Bab 12.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 12: Pembayaran Dipercepat, Pelunasan Sebagian, dan Pemangkasan Tenor</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkuantifikasi penghematan bunga dan pemangkasan tenor dari pembayaran ekstra baik satu kali (lump-sum) maupun rutin tiap bulan.</p>
+<summary><h2>Bab 12: Kesalahan Umum Perhitungan Pinjaman</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan enam kekeliruan teknis paling sering muncul saat menghitung cicilan, saldo, dan total bunga pinjaman. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Pengaruh setoran tambahan pokok satu kali (lump-sum prepayment)</h3></summary>
+  <summary><h3>A. Menghitung bunga dari pokok awal L alih-alih sisa saldo B_{t-1}</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung saldo baru, sisa tenor baru, atau cicilan baru setelah debitur menyetor tambahan pokok $E$ pada periode ke-$t$.</p>
+  <p>Mengoreksi kesalahan mencampuradukkan konsep bunga flat dengan bunga efektif dalam skedul amortisasi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Syarat kontrak bahwa setoran $E$ langsung mengurangi pokok (<em>principal-only</em>) bukan membayar cicilan di muka.</li>
-      <li>Opsi 1 (Recast cicilan): tenor tetap $n$, cicilan turun menjadi $R_{\text{baru}} = (B_t - E)/a_{\overline{n-t}|i}$.</li>
-      <li>Opsi 2 (Potong tenor): cicilan tetap $R$, sisa tenor memendek menjadi $k_{\text{baru}}$.</li>
-      <li>Perbandingan total penghematan bunga antara Opsi 1 dan Opsi 2.</li>
+    <li>Pada pinjaman amortisasi, bunga tiap periode I_t hanya dikenakan pada sisa saldo B_{t-1}.</li>
+    <li>Mengalikan L · i di setiap baris menghasilkan bunga flat yang melebih-lebihkan beban bunga.</li>
+    <li>Akibat kesalahan ini, total pokok ΣP_t tidak akan pernah menutup L.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah setoran ekstra $E$ pada waktu $t$, saldo menjadi $B_t' = B_t - E$. Pada Opsi 2, sisa periode baru adalah $k_{\text{baru}} = -\ln(1 - i B_t' / R) / \ln(1+i)$.</p>
+  <p>Benar: I_t = B_{t-1} · i; Salah: I_t = L · i untuk t &gt; 1 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan lebih dahulu apakah bank menerapkan opsi potong tenor atau turun cicilan. Kurangkan $E$ langsung dari $B_t$, lalu hitung ulang $k_{\text{baru}}$ (atau $R_{\text{baru}}$) dan bandingkan total bunga baru terhadap bunga awal. [S1] [S3]</p>
+  <p>Periksa kolom bunga pada tabel: nilai I_t wajib menurun seiring turunnya saldo B_{t-1}. Bila I_t konstan, koreksi segera rumus menjadi referensi sel saldo baris sebelumnya.</p>
+  <ul>
+    <li>Bandingkan I_2 terhadap I_1; pada amortisasi standar wajib berlaku I_2 &lt; I_1.</li>
+    <li>Hitung selisih bunga I_1 - I_2 dan pastikan sama dengan P_1 · i.</li>
+    <li>Gunakan uji jumlah kolom ΣP_t = L sebagai jaring pengaman akhir.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00, $i=1\%$, $n=24$ ($R=\text{Rp4.707.347,22}$). Di $t=12$ saldo $B_{12} = \text{Rp52.982.716,17}$. Jika menyetor $E=\text{Rp15.000.000,00}$ ($B_{12}'=\text{Rp37.982.716,17}$) dengan cicilan tetap, sisa tenor turun dari 12 bulan ke $k_{\text{baru}} \approx 8{,}45$ bulan (lunas ~3,5 bulan lebih cepat). Latihan: Hitung $R_{\text{baru}}$ bila memilih opsi turun cicilan.</p>
+  <p>Pada pinjaman L = 100.000, i = 8%, n = 5 (R = 25.045,65): bunga benar tahun ke-2 adalah 82.954,35 × 8% = 6.636,35; menggunakan L · i keliru memberi 8.000,00 (lebih catat 1.363,65 dalam satu tahun saja).</p>
+  <ul>
+    <li>Hitung akumulasi kesalahan selama 5 tahun bila bunga selalu dihitung dari pokok awal L.</li>
+    <li>Jelaskan mengapa bank tetap wajib menginformasikan suku bunga efektif di samping angka bunga flat.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Belum mencakup potongan penalti pelunasan dini; analisis net setelah penalti dibahas pada Bab 12D.</p>
+  <p>Batas koreksi pada skema amortisasi efektif; bunga flat hanya dibahas sebagai pembanding.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggunakan nilai saldo $B_t$ dari Bab 6B dan rumus logaritma tenor dari Bab 2D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyetor uang ekstra tanpa konfirmasi tertulis bahwa dana langsung memotong pokok, sehingga bank justru menahannya sebagai uang muka angsuran bulan depan (tidak menghemat bunga).</p>
+  <p>Melengkapi kesalahan formula saldo prospektif yang dibahas pada subbab 12B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Strategi tambahan cicilan rutin bulanan (extra monthly payment)</h3></summary>
+  <summary><h3>B. Salah memakai pangkat n vs (n - k) pada saldo prospektif</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung pemendekan tenor dan penghematan bunga kumulatif ketika debitur menambahkan nominal konstan $\Delta R$ pada setiap cicilan.</p>
+  <p>Menghindari penggunaan sisa jumlah pembayaran yang keliru saat mencari saldo B_k secara prospektif.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pembentukan pembayaran efektif baru $R' = R + \Delta R$.</li>
-      <li>Penghitungan tenor baru $n' = -\ln(1 - iL / R') / \ln(1+i)$.</li>
-      <li>Besarnya penghematan bunga pada KPR 15-20 tahun akibat tambahan Rp500.000,00/bulan.</li>
-      <li>Aturan praktis kapan tambahan rutin lebih efektif daripada menunggu dana besar.</li>
+    <li>Metode prospektif mendiskontokan sisa cicilan masa depan, bukan seluruh cicilan awal.</li>
+    <li>Pada akhir periode ke-k dari total n periode, jumlah cicilan tersisa adalah n - k.</li>
+    <li>Memakai pangkat n akan selalu mengembalikan pokok awal L.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total penghematan bunga kotor: $\Delta I = (n R - L) - (n' R' - L) = nR - n'R'$, dengan $n'$ dievaluasi presisi termasuk pecahan.</p>
+  <p>Benar: B_k = R · a_{n-k, i}; Salah: R · a_{n, i} atau R · a_{k, i} (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan $\Delta R$ ke $R$ untuk memperoleh $R'$, hitung $n'$, susun baris akhir untuk <em>drop payment</em>, lalu bandingkan total kas keluar baru terhadap $nR$. [S2] [S3]</p>
+  <p>Gambar garis waktu dari t = 0 sampai n, tandai titik evaluasi k, lalu hitung secara visual jumlah panah cicilan di sebelah kanan k sebagai eksponen negatif pada v^{n-k}.</p>
+  <ul>
+    <li>Tentukan total tenor n dan titik evaluasi k secara eksplisit.</li>
+    <li>Hitung selisih m = n - k sebelum menulis rumus anuitas.</li>
+    <li>Uji silang hasil prospektif terhadap rumus retrospektif B_k = L(1+i)^k - R · s_{k,i}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada KPR Rp500.000.000,00, $i=0{,}75\%$, $n=180$, $R=\text{Rp5.071.332,76}$ ($I_{\text{tot}}=\text{Rp412.839.897,00}$). Menambah $\Delta R = \text{Rp500.000,00}$ memangkas tenor menjadi ~152,2 bulan (hemat ~28 bulan) dan memangkas puluhan juta bunga. Latihan: Hitung persentase penghematan bunga jika $\Delta R = \text{Rp1.000.000,00}$.</p>
+  <p>Pada L = 100.000, i = 8%, n = 10 (R = 14.902,95), saldo benar setelah k = 4 adalah R · a_{6, 0,08} = 68.894,54. Kesalahan memakai k = 4 menghasilkan 49.360,46 yang keliru hampir 20.000.</p>
+  <ul>
+    <li>Buktikan secara numerik bahwa B_4 retrospektif juga tepat sama dengan 68.894,54.</li>
+    <li>Mengapa kesalahan ini makin mencolok pada k kecil di awal tenor?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Asumsi bahwa $\Delta R$ konsisten dibayarkan tanpa jeda sepanjang sisa tenor.</p>
+  <p>Berlaku pada pinjaman angsuran tetap dengan suku bunga konstan.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggunakan prinsip yang sama dengan Bab 11D untuk menentukan <em>drop payment</em> pada periode terakhir $n'$.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung penghematan bunga hanya dengan mengalikan $R \times (n - n')$ tanpa memperhitungkan tambahan $\Delta R$ yang telah disetor selama $n'$ bulan.</p>
+  <p>Kesalahan umum berikutnya terkait konversi satuan waktu tahunan ke bulanan pada subbab 12C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Metode pembayaran dwi-mingguan (biweekly payment) vs. bulanan</h3></summary>
+  <summary><h3>C. Lupa mengonversi bunga tahunan ke bulanan pada KPR</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedakan mekanisme setoran setengah cicilan setiap dua minggu (26 kali/tahun = 13 bulan penuh) dan mengukur percepatan pelunasannya.</p>
+  <p>Mencegah ketidakcocokan unit waktu antara suku bunga tahunan i dan cicilan bulanan n.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Mengapa 26 pembayaran sebesar $R/2$ setara dengan 13 cicilan bulanan dalam setahun.</li>
-      <li>Perbedaan <em>true biweekly</em> (bunga dihitung per 2 minggu) vs. <em>simulated biweekly</em> (1/12 cicilan ekstra per bulan).</li>
-      <li>Dampak penurunan tenor pada pinjaman jangka panjang.</li>
-      <li>Evaluasi biaya administrasi bila pihak ketiga menawarkan program dwi-mingguan.</li>
+    <li>Dalam rumus R = L / a_{n,i}, satuan waktu i dan n wajib identik.</li>
+    <li>Memakai bunga tahunan 9% langsung untuk n = 120 bulan akan menghasilkan cicilan raksasa.</li>
+    <li>Untuk bunga nominal majemuk bulanan (j_12), gunakan i_b = j_12 / 12.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Ekuivalensi tahunan: $26 \times (R/2) = 13 R$, sehingga terdapat tambahan pokok efektif $R/12$ per bulan pada skema simulasi bulanan.</p>
+  <p>Konversi nominal: i_b = j_12 / 12; Konversi efektif: i_b = (1 + i_eff)^{1/12} - 1 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alih-alih membayar biaya layanan program dwi-mingguan, uji skenario menaikkan cicilan bulanan menjadi $(13/12)R$ dan bandingkan penghematan bunganya. [S4] [S2]</p>
+  <p>Periksa dua atribut input sebelum memasukkan angka ke rumus: apakah bunga yang dikutip bersifat nominal atau efektif, dan berapa frekuensi pembayaran per tahun m.</p>
+  <ul>
+    <li>Bagi suku bunga nominal dengan 12 untuk cicilan bulanan, atau gunakan akar pangkat 12 untuk bunga efektif.</li>
+    <li>Kalikan jumlah tahun tenor dengan 12 untuk mendapatkan n bulanan.</li>
+    <li>Lakukan uji kewajaran: cicilan bulanan wajar selalu sedikit di atas L/n + L·i_b/2.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $R=\text{Rp4.800.000,00}$, membayar setengahnya tiap 2 minggu memberi total Rp62.400.000,00/tahun, identik dengan membayar Rp5.200.000,00 tiap bulan (ekstra Rp400.000,00/bulan). Latihan: Hitung pemangkasan tenor pada pinjaman 180 bulan ($i=0{,}75\%$) bila menerapkan ekstra $R/12$.</p>
+  <p>KPR L = 500.000, 10 tahun (120 bulan), j_12 = 12% (i_b = 1%): cicilan benar R = 7.173,55. Jika keliru memakai i = 12% per bulan, rumus memberi 60.000,07/bulan — hampir 9 kali lipat!</p>
+  <ul>
+    <li>Hitung perbedaan cicilan bulanan antara i_b = 0,12/12 = 1% dan i_b = (1,12)^{1/12} - 1 ≈ 0,9489%.</li>
+    <li>Susun tabel konversi cepat untuk pembayaran kuartalan dan semesteran.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada kesetaraan arus kas; penjadwalan gaji dwi-mingguan di luar bahasan.</p>
+  <p>Fokus pada keselarasan unit waktu nominal/efektif; tidak membahas konvensi hari actual/360.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Merupakan kasus khusus Bab 12B dengan $\Delta R = R/12$.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan jumlah 26 periode dwi-mingguan dengan 24 periode semi-bulanan (dua kali sebulan), sehingga melupakan satu bulan penuh cicilan ekstra.</p>
+  <p>Selain kesalahan parameter bunga, kesalahan perbandingan antarbank karena mengabaikan provisi dibahas di 12D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menghitung penghematan bersih setelah penalti pelunasan dipercepat</h3></summary>
+  <summary><h3>D. Mengabaikan biaya provisi dalam perbandingan tawaran bank</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menilai apakah pelunasan ekstra tetap menguntungkan setelah memperhitungkan klausul penalti $p \times E$.</p>
+  <p>Mengingatkan risiko bias keputusan ketika hanya membandingkan suku bunga brosur tanpa menghitung i_eff.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi penalti proporsional $P_{\text{denda}} = p \cdot E$ dan penalti tetap.</li>
-      <li>Penghematan bunga bersih: $\Delta I_{\text{bersih}} = \Delta I_{\text{kotor}} - p E$.</li>
-      <li>Penentuan titik waktu paling optimal dalam masa tenor untuk melakukan setoran ekstra.</li>
-      <li>Syarat kelayakan ekonomis: $\Delta I_{\text{kotor}} > p E$.</li>
+    <li>Biaya provisi awal mengurangi dana bersih NP tetapi tidak mengurangi cicilan R.</li>
+    <li>Bunga kontrak lebih rendah sering disertai provisi atau admin lebih tinggi.</li>
+    <li>Pada tenor pendek, efek provisi melampaui perbedaan bunga kontrak kecil.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pelunasan ekstra sebesar $E$ pada waktu $t$ menguntungkan secara nominal apabila $\Delta I_{\text{kotor}}(t, E) - p E > 0$.</p>
+  <p>Bandingkan i_eff yang memenuhi NP = R · a_{n, i_eff}, bukan suku bunga kontrak nominal (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung terlebih dahulu penghematan bunga kotor $\Delta I_{\text{kotor}}$ (Bab 12A), kurangkan nominal penalti $p E$, lalu bandingkan apakah rasio $\Delta I_{\text{bersih}}/E$ masih memadai. [S2] [S4]</p>
+  <p>Masukkan seluruh biaya wajib awal dan rutin ke dalam perhitungan arus kas debitur sebelum memilih pemberi pinjaman.</p>
+  <ul>
+    <li>Tanyakan rincian tertulis provisi, admin, dan biaya appraisal dari setiap bank.</li>
+    <li>Hitung dana bersih NP = L - F untuk masing-masing tawaran.</li>
+    <li>Hitung dan urutkan penawaran berdasarkan i_eff terendah.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika setoran $E=\text{Rp15.000.000,00}$ pada $t=12$ menghemat bunga kotor Rp1.050.000,00 sementara penalti bank 2% adalah Rp300.000,00, penghematan bersih masih positif Rp750.000,00. Latihan: Cari tarif penalti maksimum $p_{\max}$ yang membuat pelunasan menjadi impas.</p>
+  <p>Pada pinjaman 4 tahun sebesar 100.000, tawaran 9,5% dengan provisi 3% ternyata lebih mahal secara efektif (11,17%) daripada tawaran 10,2% dengan provisi 0,5% (10,48%) — menghemat hampir 0,69% per tahun.</p>
+  <ul>
+    <li>Sebutkan dua skenario ketika biaya provisi 2% dapat diabaikan atau menjadi kurang menentukan.</li>
+    <li>Jelaskan bagaimana menyertakan biaya asuransi kredit wajib dalam evaluasi.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membandingkan terhadap imbal hasil alternatif bila dana $E$ ditaruh di deposito atau SBN (<em>opportunity cost</em>).</p>
+  <p>Terbatas pada perbandingan biaya pembiayaan murni tanpa menilai kecepatan layanan atau layanan digital.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan komponen penalti dari Bab 6D ke dalam analisis pelunasan sebagian Bab 12A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mengurungkan niat melunasi hanya karena mendengar kata penalti tanpa menghitung perbandingan nominal terhadap penghematan bunga.</p>
+  <p>Kesalahan mekanis pada penutupan tabel amortisasi diulas pada subbab 12E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menyusun skedul pembanding sebelum dan sesudah prepayment</h3></summary>
+  <summary><h3>E. Tidak menyesuaikan baris terakhir sehingga B_n ≠ 0</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membangun tabel komparasi berdampingan untuk memvisualisasikan perbedaan saldo $B_t$, tenor, dan total bunga akibat pelunasan ekstra.</p>
+  <p>Mengatasi sisa saldo beberapa sen akibat pembulatan dua desimal pada angsuran dan bunga tiap baris.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penambahan kolom opsional <code>Ekstra (E_t)</code> pada tabel skedul Bab 4.</li>
-      <li>Formula <code>B_t = MAX(0, B_{t-1} - P_t - E_t)</code> agar saldo tidak minus.</li>
-      <li>Pembuatan ringkasan KPI: Tenor Hemat, Bunga Hemat, dan Rasio Efektivitas.</li>
-      <li>Cek integritas $\sum (P_t + E_t) = L$.</li>
+    <li>Pembulatan R, I_t, dan P_t ke dua desimal menimbulkan galat kumulatif kecil.</li>
+    <li>Tanpa penyesuaian baris terakhir, tabel dapat berakhir pada saldo 0,03 atau -0,02.</li>
+    <li>Praktik baku menetapkan P_n = B_{n-1} dan R_n = B_{n-1} + I_n agar B_n = 0,00.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan kolom ekstra $E_t$: $I_t = i B_{t-1}$, $R_t = \min(R, B_{t-1}(1+i))$, $P_t = R_t - I_t$, dan $B_t = \max(0, B_{t-1} - P_t - E_t)$.</p>
+  <p>Baris penutup: P_n = B_{n-1},  I_n = B_{n-1} · i,  R_n = P_n + I_n  ⇒  B_n = 0,00 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gandakan skedul dasar menjadi dua blok sejajar (Dasar vs. Dipercepat), tautkan ke satu sel input <code>E_t</code>, dan tampilkan selisih total bunga di baris paling atas sebagai KPI. [S1] [S3]</p>
+  <p>Jangan paksakan R_n sama persis dengan R bila saldo B_{n-1} setelah pembulatan berbeda beberapa sen; catat selisih pembulatan pada keterangan bawah tabel.</p>
+  <ul>
+    <li>Periksa saldo akhir B_n setelah seluruh baris diisi.</li>
+    <li>Jika |B_n| kecil (misal ≤ 0,10), sesuaikan P_n dan R_n di baris terakhir.</li>
+    <li>Verifikasi kembali ΣP_t = L setelah penyesuaian.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus Bab 12A ($E_{12}=15\text{ jt}$), baris ke-21 menampilkan $B_{21}=0$ pada skedul Dipercepat, sedangkan skedul Dasar masih menyisakan saldo sekitar Rp13,8 juta. Latihan: Tambahkan baris ke-2 untuk melihat efek dua kali setoran ekstra ($E_6$ dan $E_{12}$).</p>
+  <p>Jika sebelum penyesuaian baris ke-5 menyisakan B_5 = 0,02 karena pembulatan ke bawah pada R, maka pada baris ke-5 cicilan dinaikkan sebesar 0,02 agar B_5 tepat menjadi 0,00.</p>
+  <ul>
+    <li>Mengapa galat pembulatan membesar pada KPR 240 atau 360 bulan?</li>
+    <li>Tunjukkan cara membedakan selisih pembulatan (beberapa sen) dari kesalahan rumus (ratusan atau ribuan).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Asumsi bahwa setiap setoran ekstra diizinkan tanpa syarat minimal atau periode kunci (<em>lock-in period</em>).</p>
+  <p>Penyesuaian hanya sah untuk galat pembulatan kecil, bukan untuk menutupi salah rumus.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 dan menjadi alat simulasi praktis pada studi kasus KPR Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan $E_t$ dari kolom pembayaran $R_t$ tanpa memastikannya teralokasi penuh ke pokok (mengurangi $B_t$), sehingga bunga bulan berikutnya tidak turun maksimal.</p>
+  <p>Kesalahan konseptual keenam mengenai hubungan nonlinear bunga dan tenor dibahas di subbab 12F.</p>
+
   </details>
+
+  <details>
+  <summary><h3>F. Menganggap total bunga sebanding linear dengan tenor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meluruskan anggapan keliru bahwa menggandakan tenor akan menggandakan total bunga.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat tenor n diperpanjang, cicilan R turun tetapi saldo berkurang jauh lebih lambat.</li>
+    <li>Pada tenor panjang, porsi awal cicilan hampir seluruhnya habis untuk membayar bunga.</li>
+    <li>Akibatnya, total bunga tumbuh lebih cepat daripada linear (cembung terhadap n).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi I_tot(n) = L(n / a_{n,i} - 1) bersifat naik dan cembung untuk i &gt; 0 (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung total bunga untuk n, 2n, dan 3n pada plafon serta suku bunga konstan untuk melihat rasio pertumbuhannya yang melampaui 2 kali lipat.</p>
+  <ul>
+    <li>Pilih pasangan (L, i) tetap.</li>
+    <li>Hitung I_tot pada tenor 5, 10, dan 20 tahun.</li>
+    <li>Hitung rasio I_tot(20) / I_tot(10) untuk membuktikan ketidaklinearan.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada L = 100.000, i = 8%: tenor 5 tahun membayar bunga 25.228,23; tenor 10 tahun membayar 49.029,49; tenor 20 tahun membayar 103.704,42 — menggandakan tenor dari 10 ke 20 tahun menaikkan bunga lebih dari 2,11 kali lipat!</p>
+  <ul>
+    <li>Hitung rasio total bunga terhadap pokok untuk tenor 30 tahun pada bunga 8%.</li>
+    <li>Lanjutkan ke Bab 13 untuk mempraktikkan soal perhitungan angsuran tetap dan skedul.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Diasumsikan tingkat suku bunga i tidak berubah antar pilihan tenor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 sebagai bekal audit sebelum masuk ke rangkaian latihan berhitung di Bab 13.</p>
+
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 13: Pinjaman Pokok Tetap (Equal Principal) vs. Anuitas Tetap</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan skema amortisasi pokok tetap (angsuran menurun) terhadap anuitas tetap (angsuran konstan) dari segi rumus, saldo, dan total bunga.</p>
+<summary><h2>Bab 13: Latihan Angsuran Tetap dan Skedul</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini berisi latihan terhitung bertahap untuk menguasai rumus angsuran tetap, konversi bulanan, dan skedul perbandingan. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Struktur matematis pinjaman pokok tetap (equal principal)</h3></summary>
+  <summary><h3>A. Latihan angsuran tetap tahunan 4 tahun</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merumuskan cicilan, bunga, dan saldo pinjaman pada skema di mana pelunasan pokok selalu sama besar sebesar $L/n$ tiap periode.</p>
+  <p>Menghitung angsuran tetap tahunan R dan total bunga dari pinjaman 4 tahun tanpa kalkulator finansial.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pokok konstan $P_t = L/n$ untuk semua $t=1,\dots,n$.</li>
-      <li>Penurunan saldo linear $B_t = L (1 - t/n)$.</li>
-      <li>Beban bunga deret aritmetika $I_t = i L (1 - (t-1)/n)$.</li>
-      <li>Total angsuran menurun linear $R_t = L/n + i B_{t-1}$.</li>
+    <li>Gunakan parameter L = 80.000, i = 9%/tahun, n = 4 tahun.</li>
+    <li>Hitung v = 1 / 1,09 dan a_{4, 0,09} secara bertahap.</li>
+    <li>Periksa kewajaran: R harus berada sedikit di atas L/4 = 20.000.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada skema pokok tetap: $P_t = L/n$, $B_t = L(n-t)/n$, $I_t = iL(n-t+1)/n$, dan $R_t = L/n + iL(n-t+1)/n$.</p>
+  <p>R = L / a_{4, 0,09} = 80.000 · 0,09 / (1 - 1,09^{-4}) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi $L$ dengan $n$ untuk mengisi seluruh kolom $P_t$, lalu hitung bunga tiap bulan secara linear dari $B_{t-1}$ dan jumlahkan $R_t = P_t + I_t$. [S1] [S2]</p>
+  <p>Hitung faktor diskonto 1,09^{-4}, kurangkan dari 1, bagi dengan 0,09 untuk mendapatkan a_{4, 0,09}, lalu bagi 80.000 dengan nilai tersebut.</p>
+  <ul>
+    <li>Hitung 1,09^4 = 1,41158161 dan kebalikannya v^4 = 0,70842521.</li>
+    <li>Peroleh a_{4, 0,09} = (1 - 0,70842521) / 0,09 = 3,23971988.</li>
+    <li>Hitung R = 80.000 / 3,23971988.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman $L=\text{Rp100.000.000,00}$, $i=1\%$, $n=24$ memberi $P_t = \text{Rp4.166.666,67}$ tetap. Cicilan pertama $R_1 = 4.166.666{,}67 + 1.000.000{,}00 = \text{Rp5.166.666,67}$, lalu turun tepat Rp41.666,67 tiap bulan hingga $R_{24} = \text{Rp4.208.333,33}$. Latihan: Hitung $R_{12}$ dan $B_{12}$ secara langsung tanpa membuat tabel.</p>
+  <p>Hasil eksak: R = 24.693,49 per tahun. Total pembayaran 4 tahun = 98.773,97, sehingga total bunga adalah 18.773,97.</p>
+  <ul>
+    <li>Ulangi perhitungan dengan suku bunga turun ke 8% dan catat penghematan bunga totalnya.</li>
+    <li>Pastikan total bunga tidak meleset lebih dari 0,05 akibat pembulatan tengah.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Skema ini lazim pada kredit korporasi/investasi jangka menengah di Indonesia; jarang dipakai pada KPR ritel karena cicilan awal tinggi.</p>
+  <p>Latihan dibatasi pada pembayaran tahunan di akhir periode (ordinary annuity).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding langsung terhadap anuitas tetap yang dibahas di Bab 3-5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis $I_t = iL(n-t)/n$ (memakai saldo akhir) alih-alih $iL(n-t+1)/n$ (memakai saldo awal).</p>
+  <p>Nilai R ini langsung diisikan ke skedul amortisasi 4 baris pada subbab 13B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rumus tertutup total bunga skema pokok tetap</h3></summary>
+  <summary><h3>B. Latihan tabel amortisasi lengkap 4 baris</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung total bunga selama tenor menggunakan deret aritmetika $I_{\text{tot}}^{\text{PT}} = i L (n+1)/2$.</p>
+  <p>Menyusun tabel amortisasi penuh t = 1..4 dari soal 13A dan memverifikasi saldo akhir nol.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penurunan rumus dari penjumlahan $1 + 2 + \dots + n = n(n+1)/2$.</li>
-      <li>Perbandingan rata-rata saldo terutang yang selalu tepat setengah $L$ (plus penyesuaian awal).</li>
-      <li>Mengapa total bunga selalu lebih kecil dibanding anuitas tetap pada $(L, i, n)$ yang sama.</li>
-      <li>Kecepatan perhitungan tanpa membangun satu baris pun tabel.</li>
+    <li>Saldo pembuka baris 1 adalah 80.000,00.</li>
+    <li>Setiap baris menghitung I_t = B_{t-1} · 0,09, P_t = R - I_t, dan B_t = B_{t-1} - P_t.</li>
+    <li>Lakukan penyesuaian pembulatan bila diperlukan pada baris ke-4.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total bunga kumulatif pokok tetap: $I_{\text{tot}}^{\text{PT}} = \frac{i L (n + 1)}{2}$. Total pembayaran: $T = L + I_{\text{tot}}^{\text{PT}}$.</p>
+  <p>B_t = B_{t-1} - (R - B_{t-1} · 0,09) (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan suku bunga periodik $i$ dengan pokok $L$, lalu kalikan faktor $(n+1)/2$. Bandingkan langsung terhadap $nR - L$ dari skema anuitas. [S1] [S3]</p>
+  <p>Isi berurutan baris t = 1 hingga t = 4 tanpa melompati baris, lalu jumlahkan seluruh kolom pokok dan bunga untuk audit.</p>
+  <ul>
+    <li>Baris 1: I_1 = 80.000 × 0,09 = 7.200,00.</li>
+    <li>Baris 2–3: gunakan saldo akhir baris sebelumnya sebagai dasar bunga baru.</li>
+    <li>Baris 4: pastikan B_4 = 0,00 dan ΣP_t = 80.000,00.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $L=100\text{ jt}, i=1\%, n=24$, total bunga pokok tetap adalah $0{,}01 \times 100 \times 25/2 = \text{Rp12.500.000,00}$. Sebagai bandingannya, anuitas tetap menghasilkan Rp12.976.333,36 (hemat Rp476.333,36). Latihan: Hitung selisih total bunga bila tenor menjadi $n=60$ bulan.</p>
+  <p>Ringkasan 4 baris: t=1 (I=7.200,00, P=17.493,49, B=62.506,51); t=2 (I=5.625,59, P=19.067,91, B=43.438,60); t=3 (I=3.909,47, P=20.784,02, B=22.654,58); t=4 (I=2.038,91, P=22.654,58, B=0,00).</p>
+  <ul>
+    <li>Periksa rasio P_2 / P_1 dan pastikan nilainya mendekati 1,09.</li>
+    <li>Jumlahkan kolom bunga I_1 + I_2 + I_3 + I_4 dan cocokkan dengan 13A.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan total bunga nominal tidak mempertimbangkan perbedaan nilai waktu uang atas cicilan awal yang lebih berat pada pokok tetap.</p>
+  <p>Pembulatan tampilan ke dua desimal dengan perhitungan internal presisi penuh.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perhitungan total bunga makro Bab 3C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan faktor $n/2$ alih-alih $(n+1)/2$, yang membuat total bunga kurang sebesar $iL/2$.</p>
+  <p>Berlanjut ke latihan frekuensi bulanan 24 periode di subbab 13C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Titik potong angsuran dan profil arus kas kedua skema</h3></summary>
+  <summary><h3>C. Latihan angsuran bulanan 24 bulan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menemukan periode tepat ketika cicilan skema pokok tetap turun ke bawah cicilan konstan anuitas tetap.</p>
+  <p>Mempraktikkan konversi bunga nominal tahunan ke bulanan pada kredit berdurasi 2 tahun.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Kondisi awal: $R_1^{\text{PT}} > R^{\text{anuitas}}$ dan kondisi akhir: $R_n^{\text{PT}} \lt R^{\text{anuitas}}$.</li>
-      <li>Penentuan bulan silang $t^*$ ketika $R_{t^*}^{\text{PT}} \le R^{\text{anuitas}}$.</li>
-      <li>Kaitan dengan kesamaan nilai sekarang (NPV kedua skema tetap tepat sama dengan $L$ di bunga $i$).</li>
-      <li>Dampak pada kelayakan arus kas tahun pertama debitur.</li>
+    <li>Parameter: L = 120.000, j_12 = 12% (bunga bulanan i_b = 1%), n = 24 bulan.</li>
+    <li>Gunakan faktor a_{24, 0,01} untuk memperoleh R bulanan.</li>
+    <li>Hitung total bunga 24 bulan sebagai 24R - L.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik silang terjadi saat $L/n + iL(n-t^*+1)/n = R$, yaitu $t^* = n + 1 - \frac{n}{i}\left(\frac{R}{L} - \frac{1}{n}\right)$.</p>
+  <p>R = 120.000 / a_{24, 0,01} = 120.000 · 0,01 / (1 - 1,01^{-24}) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan kolom $R_t$ kedua skema dalam satu tabel gabungan; tandai bulan pertama di mana selisih $R_t^{\text{PT}} - R$ berubah tanda dari positif ke negatif. [S2] [S3]</p>
+  <p>Konversi j_12 = 12% menjadi i_b = 0,01 terlebih dahulu, lalu hitung faktor anuitas 24 bulan.</p>
+  <ul>
+    <li>Hitung 1,01^{-24} ≈ 0,78756613.</li>
+    <li>Hitung a_{24, 0,01} ≈ 21,24338726.</li>
+    <li>Bagi 120.000 dengan a_{24, 0,01} dan hitung 24R - 120.000.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $L=100\text{ jt}, i=1\%, n=24$, $R=\text{Rp4.707.347,22}$ dan $R_1^{\text{PT}}=\text{Rp5.166.666,67}$ (turun Rp41.666,67/bulan). Sekitar bulan ke-12 cicilan pokok tetap mulai lebih ringan dari anuitas. Latihan: Tentukan nilai bulat $t^*$ secara eksak.</p>
+  <p>Cicilan bulanan tepat sebesar R = 5.648,82. Total pembayaran selama 24 bulan adalah 135.571,60, sehingga total bunga adalah 15.571,60.</p>
+  <ul>
+    <li>Hitung porsi bunga dan pokok pada bulan pertama (t = 1).</li>
+    <li>Ulangi perhitungan bila tenor diperpanjang menjadi 36 bulan dengan i_b tetap 1%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada perpotongan nominal; analisis preferensi risiko suku bunga dibahas pada Buku 11.</p>
+  <p>Tidak menambahkan biaya administrasi atau asuransi kredit.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyatukan tabel Bab 4 dan Bab 13A untuk membantu pemilihan struktur kontrak.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan skema pokok tetap mutlak lebih menguntungkan secara NPV di tingkat bunga pinjaman $i$, padahal NPV keduanya sama persis yaitu $L$.</p>
+  <p>Membandingkan efisiensi amortisasi tetap terhadap pokok tetap di subbab 13D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Evolusi saldo pokok dan risiko ekuitas negatif</h3></summary>
+  <summary><h3>D. Latihan membandingkan pokok tetap vs amortisasi</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membandingkan kecepatan penurunan saldo $B_t$ antara pokok tetap (linear) dan anuitas tetap (cekung).</p>
+  <p>Menghitung dan membandingkan beban bunga total antara skema angsuran pokok tetap (equal principal) dan amortisasi tetap pada soal 13A.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pada setiap $0 \lt t \lt n$, saldo pokok tetap selalu lebih rendah dari anuitas tetap.</li>
-      <li>Keunggulan pokok tetap bagi pembiayaan aset yang cepat menyusut nilainya (kendaraan/mesin).</li>
-      <li>Perhitungan selisih saldo maksimum di sekitar pertengahan tenor.</li>
-      <li>Implikasi terhadap biaya pelunasan dini (<em>payoff</em>) jika kontrak dihentikan di tengah jalan.</li>
+    <li>Pada pokok tetap 4 tahun: P_t = 80.000 / 4 = 20.000/tahun.</li>
+    <li>Bunga tiap tahun turun secara aritmetika: 7.200, 5.400, 3.600, 1.800.</li>
+    <li>Total bunga pokok tetap selalu lebih rendah daripada amortisasi tetap.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih saldo: $\Delta B_t = B_t^{\text{anuitas}} - B_t^{\text{PT}} = R a_{\overline{n-t}|i} - L(1 - t/n) > 0$ untuk $1 \le t \lt n$.</p>
+  <p>I_tot,EP = i · L · (n + 1) / 2 (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $\Delta B_t$ pada kuartil $t = n/4, n/2, 3n/4$ untuk mengukur berapa besar ruang ekuitas tambahan yang terbentuk pada skema pokok tetap. [S1] [S3]</p>
+  <p>Hitung jumlah deret aritmetika bunga skema pokok tetap, lalu kurangkan dari total bunga skema amortisasi tetap soal 13A.</p>
+  <ul>
+    <li>Hitung cicilan tahun ke-1 (20.000 + 7.200) sampai tahun ke-4 (20.000 + 1.800).</li>
+    <li>Jumlahkan seluruh bunga pokok tetap.</li>
+    <li>Hitung selisih bunga terhadap skema amortisasi tetap.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $t=12$ ($L=100\text{ jt}, i=1\%, n=24$), $B_{12}^{\text{PT}} = \text{Rp50.000.000,00}$ sedangkan $B_{12}^{\text{anuitas}} = \text{Rp52.982.716,17}$ (selisih Rp2.982.716,17). Latihan: Hitung selisih pada $t=6$ dan $t=18$.</p>
+  <p>Skema pokok tetap membebankan total bunga tepat 18.000,00, sedangkan amortisasi tetap pada 13A membebankan 18.773,97. Pokok tetap menghemat bunga 773,97.</p>
+  <ul>
+    <li>Jelaskan mengapa cicilan awal pokok tetap (27.200) lebih berat daripada R amortisasi ({fmt(p13_R)}).</li>
+    <li>Tentukan pada tahun ke berapa angsuran pokok tetap mulai lebih ringan dari amortisasi tetap.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas akuntansi depresiasi fisik aset (materi tersebut berada di Buku 12).</p>
+  <p>Perbandingan dilakukan pada tingkat bunga dan pokok awal identik.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis LTV Bab 9B dengan variasi struktur pelunasan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pada akhir tenor kedua skema menyisakan saldo berbeda; keduanya tetap tepat berakhir di nol ($B_n = 0$).</p>
+  <p>Seluruh jawaban Bab 13 dirangkum dan diaudit secara silang pada subbab 13E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Kriteria memilih pokok tetap vs. anuitas tetap bagi debitur</h3></summary>
+  <summary><h3>E. Audit kunci seluruh latihan Bab 13</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menyusun matriks keputusan praktis berdasarkan profil pendapatan, tujuan aset, dan rencana pelunasan awal.</p>
+  <p>Memastikan konsistensi empat identitas utama pada seluruh jawaban latihan 13A–13D.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Kondisi ideal anuitas tetap: pendapatan stabil dan prioritas cicilan awal terjangkau.</li>
-      <li>Kondisi ideal pokok tetap: arus kas awal kuat atau rencana pelunasan dini/pengurangan risiko depresiasi.</li>
-      <li>Perbandingan kelayakan rasio utang terhadap pendapatan (DTI) pada bulan pertama.</li>
-      <li>Ringkasan kelebihan dan keterbatasan kuantitatif kedua skema.</li>
+    <li>Cocokkan ΣP_t = L pada tabel 13B.</li>
+    <li>Cocokkan ΣI_t = 4R - L pada 13A dan 13B.</li>
+    <li>Verifikasi rumus singkat deret bunga pada 13D.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Skema dipilih dengan memeriksa kendala $R_1 \le R_{\max}$ terlebih dahulu sebelum meminimalkan $I_{\text{tot}}$.</p>
+  <p>Empat cek: (1) ΣP_t = L; (2) ΣI_t = nR - L; (3) P_t/P_{t-1} = 1+i; (4) B_n = 0 (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji apakah pendapatan debitur lolos syarat $R_1^{\text{PT}} \le R_{\max}$. Jika lolos dan tujuan utama adalah menghemat total bunga, pokok tetap unggul; jika tidak lolos, anuitas tetap wajib dipilih. [S2] [S3]</p>
+  <p>Bandingkan keluaran rumus cepat dengan jumlah baris tabel manual; selisih absolut wajib ≤ 0,05.</p>
+  <ul>
+    <li>Audit 13A–B: 80.000,00 pokok dan total bunga 18.774,00 (cocok).</li>
+    <li>Audit 13C: 24 × 5.648,82 - 120.000 = 15.571,61 (cocok).</li>
+    <li>Audit 13D: selisih bunga 774,00 berasal dari pelunasan pokok lebih awal pada t = 1..2.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Debitur dengan batas cicilan Rp5.000.000,00/bulan pada kasus $L=100\text{ jt}, i=1\%, n=24$ lolos skema anuitas ($R=\text{Rp4.707.347,22}$) tetapi gagal uji awal skema pokok tetap ($R_1=\text{Rp5.166.666,67}$). Latihan: Tentukan berapa DP minimal agar debitur lolos syarat $R_1^{\text{PT}}$.</p>
+  <p>Seluruh hasil Bab 13 lolos audit: R(13A) = 24.693,49, ΣI(13B) = 18.773,97, R(13C) = 5.648,82, dan I_tot,EP(13D) = 18.000,00.</p>
+  <ul>
+    <li>Tuliskan ulang satu kesalahan paling mudah terjadi saat mengerjakan soal 13C tanpa kalkulator.</li>
+    <li>Lanjutkan ke Bab 14 untuk latihan saldo, isolasi pokok/bunga, dan balloon payment.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak mempertimbangkan perbedaan bunga promo antara produk bank karena parameter dibandingkan ceteris paribus.</p>
+  <p>Hanya mengaudit latihan internal Bab 13.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan mengantar kasus perubahan bunga dinamis Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merekomendasikan pokok tetap semata-mata karena total bunganya lebih kecil tanpa menguji kesanggupan membayar pada 6 bulan pertama.</p>
+  <p>Menutup Bab 13 dengan kunci jawaban terverifikasi sebelum latihan tingkat menengah di Bab 14.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 14: Perubahan Suku Bunga (Repricing) dan Suku Bunga Mengambang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memodelkan ulang skedul pinjaman ketika suku bunga berubah di tengah tenor (repricing/floating rate) melalui metode re-amortisasi saldo tersisa.</p>
+<summary><h2>Bab 14: Latihan Saldo, Pokok, Bunga, dan Balloon</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih isolasi saldo tengah tenor, pemisahan bunga-pokok periode tertentu, serta penentuan cicilan dengan balloon payment. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Mekanisme reset suku bunga dan penetapan saldo transisi $B_t$</h3></summary>
+  <summary><h3>A. Latihan saldo prospektif &amp; retrospektif di k = 5</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan langkah baku saat suku bunga berubah dari $i_1$ menjadi $i_2$ tepat setelah pembayaran ke-$t$.</p>
+  <p>Membuktikan kesamaan hasil metode prospektif dan retrospektif pada tengah tenor k = 5.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Prinsip bahwa perubahan bunga tidak mengubah saldo pokok historis $B_t$ yang sudah tercatat.</li>
-      <li>Cara menghitung $B_t$ tepat sebelum <em>reset</em> memakai metode prospektif atau tabel berjalan.</li>
-      <li>Penetapan sisa tenor $k = n - t$ untuk menghitung angsuran baru.</li>
-      <li>Konsep masa <em>fixed-rate</em> diikuti <em>floating-rate</em> pada KPR Indonesia.</li>
+    <li>Parameter: L = 200.000, i = 7%/tahun, n = 10 tahun.</li>
+    <li>Hitung angsuran R terlebih dahulu.</li>
+    <li>Bandingkan hasil R · a_{5, 0,07} dengan L(1,07)^5 - R · s_{5, 0,07}.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada titik <em>repricing</em> $t$: $B_t = R_1 a_{\overline{n-t}|i_1}$, lalu cicilan baru menjadi $R_2 = B_t / a_{\overline{n-t}|i_2}$.</p>
+  <p>B_5 = R · a_{5, 0,07} = L(1,07)^5 - R · s_{5, 0,07} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung terlebih dahulu $B_t$ memakai suku bunga lama $i_1$, lalu kunci $B_t$ sebagai pokok awal baru, ganti suku bunga ke $i_2$, dan hitung ulang cicilan dengan sisa tenor $n-t$. [S1] [S2]</p>
+  <p>Selesaikan kedua sisi secara independen tanpa saling menyalin angka tengah untuk memastikan ketepatan hitung.</p>
+  <ul>
+    <li>Hitung R = 200.000 / a_{10, 0,07}.</li>
+    <li>Hitung prospektif: R · a_{5, 0,07}.</li>
+    <li>Hitung retrospektif: 200.000(1,07)^5 - R · s_{5, 0,07}.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp500.000.000,00, $n=180$, bunga tetap 3 tahun pertama ($t=36$) sebesar $6\%$ p.a. ($i_1=0{,}5\%$, $R_1=\text{Rp4.219.284,12}$). Saldo $B_{36} = \text{Rp431.958.000-an}$. Saat bunga naik ke $9\%$ p.a. ($i_2=0{,}75\%$) untuk sisa 144 bulan, $R_2$ melonjak ke sekitar Rp4.915.000-an. Latihan: Hitung nilai eksak $B_{36}$ dan $R_2$.</p>
+  <p>Diperoleh R = 28.475,50. Metode prospektif memberi B_5 = 116.755,17, dan metode retrospektif juga tepat memberi B_5 = 116.755,17.</p>
+  <ul>
+    <li>Hitung berapa persen pokok awal yang belum lunas setelah setengah masa tenor berjalan.</li>
+    <li>Mengapa B_5 selalu lebih besar daripada 100.000 (50% dari L)?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memprediksi arah suku bunga acuan bank sentral; model menerima skenario $i_2$ sebagai input.</p>
+  <p>Tidak memperhitungkan perubahan suku bunga di tengah tenor.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung hasil saldo prospektif Bab 6B ke perubahan kondisi kontrak.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung ulang $R_2$ menggunakan pokok awal $L$ dan tenor penuh $n$, alih-alih saldo tersisa $B_t$ dan sisa tenor $n-t$.</p>
+  <p>Saldo B_5 langsung dipakai untuk mengisolasi komponen bunga dan pokok tahun ke-6 di subbab 14B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menghitung ulang sisa tenor bila cicilan dijaga konstan saat bunga naik</h3></summary>
+  <summary><h3>B. Latihan isolasi bunga dan pokok periode ke-6</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menganalisis opsi alternatif saat <em>repricing</em>: mempertahankan nominal cicilan $R_1$ dan membiarkan sisa tenor memanjang (atau memendek).</p>
+  <p>Menghitung P_6 dan I_6 secara langsung tanpa menyusun lima baris tabel sebelumnya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Syarat keberadaan solusi berhingga: $R_1 > i_2 B_t$.</li>
-      <li>Terjadinya amortisasi negatif bila $R_1 \lt i_2 B_t$.</li>
-      <li>Perhitungan sisa tenor baru $k_{\text{baru}} = -\ln(1 - i_2 B_t / R_1)/\ln(1+i_2)$.</li>
-      <li>Trade-off antara kenyamanan arus kas bulanan dan kenaikan drastis total bunga.</li>
+    <li>Gunakan rumus cepat P_t = R · v^{n-t+1} untuk t = 6, n = 10.</li>
+    <li>Hitung I_6 = R - P_6.</li>
+    <li>Silang periksa I_6 dengan B_5 × 0,07.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selama $R_1 > i_2 B_t$, sisa periode baru adalah $k_{\text{baru}} = -\ln(1 - i_2 B_t / R_1) / \ln(1+i_2)$.</p>
+  <p>P_6 = R · (1,07)^{-5};  I_6 = R - P_6 = B_5 · 0,07 (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji dulu apakah $R_1$ masih sanggup menutup bunga bulan pertama pasca-<em>reset</em> ($i_2 B_t$). Jika ya, hitung $k_{\text{baru}}$ dan selisih perpanjangan tenor $k_{\text{baru}} - (n-t)$. [S2] [S3]</p>
+  <p>Tentukan sisa periode inklusif (n - t + 1) = 5, lalu hitung P_6 dan I_6; verifikasi penjumlahannya sama dengan R.</p>
+  <ul>
+    <li>Pastikan eksponen v adalah 10 - 6 + 1 = 5 (bukan 4).</li>
+    <li>Hitung P_6 = R / 1,07^5.</li>
+    <li>Cocokkan I_6 terhadap B_5 × 0,07 dari subbab 14A.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus Bab 14A ($B_{36} \approx 432\text{ jt}, i_2=0{,}75\%$), bunga bulan ke-37 saja sebesar Rp3.240.000,00. Karena $R_1=4.219.284$ masih lebih besar, pinjaman tetap lunas namun sisa tenor membengkak dari 144 bulan menjadi lebih dari 190 bulan. Latihan: Tentukan batas suku bunga $i_{2,\max}$ di mana $R_1$ tak lagi cukup membayar bunga.</p>
+  <p>Untuk periode ke-6: P_6 = 20.302,64 dan I_6 = 8.172,86. Uji silang B_5 × 0,07 = 8.172,86 — cocok sempurna.</p>
+  <ul>
+    <li>Hitung P_10 dan I_10 pada tahun terakhir tanpa membuat tabel penuh.</li>
+    <li>Hitung rasio P_6 / P_5 untuk memverifikasi faktor 1,07.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Banyak kontrak KPR mewajibkan penyesuaian cicilan ($R_2$) alih-alih perpanjangan tenor; pastikan memeriksa klausul akad.</p>
+  <p>Hanya berlaku untuk skema cicilan konstan R.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan syarat $R > iL$ Bab 2D pada konteks suku bunga mengambang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira menahan cicilan lama saat bunga naik tidak membawa konsekuensi apa pun bagi panjang masa utang.</p>
+  <p>Menjadi batu loncatan untuk menjumlahkan seluruh bunga lima tahun terakhir di subbab 14C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Skema bunga berjenjang (step-rate) dan batas kenaikan (rate cap)</h3></summary>
+  <summary><h3>C. Latihan total bunga tahun 6 sampai 10</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memodelkan kontrak yang memuat beberapa tingkat bunga berbeda secara terjadwal serta mekanisme batas atas kenaikan bunga (<em>cap</em>).</p>
+  <p>Menghitung total bunga pada paruh kedua pinjaman tanpa menjumlahkan lima baris bunga satu per satu.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Representasi segmen suku bunga $[i_1, i_2, i_3]$ pada rentang periode masing-masing.</li>
-      <li>Mekanisme <em>periodic cap</em> (batas kenaikan per kali reset) dan <em>lifetime cap</em> (batas maksimum seumur tenor).</li>
-      <li>Perhitungan cicilan bertahap dari satu segmen ke segmen berikutnya.</li>
-      <li>Pengaruh batas atas terhadap pengamanan anggaran debitur.</li>
+    <li>Total kas keluar pada periode 6..10 adalah 5 · R.</li>
+    <li>Total pokok yang dilunasi pada periode 6..10 tepat sama dengan saldo B_5.</li>
+    <li>Selisih keduanya adalah total bunga periode 6..10.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas suku bunga efektif pasca-<em>reset</em> ke-$s$: $i_s^{\text{berlaku}} = \min(i_s^{\text{pasar}},\ i_{s-1} + c_{\text{per}},\ i_1 + c_{\text{life}})$.</p>
+  <p>Σ_{t=6}^{10} I_t = 5 · R - B_5 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan suku bunga berlaku tiap blok menggunakan fungsi <code>MIN</code> terhadap kedua <em>cap</em>, lalu jalankan re-amortisasi saldo bertahap dari blok pertama hingga blok terakhir. [S4] [S1]</p>
+  <p>Kurangkan saldo awal periode ke-6 (B_5) dari total pembayaran pada segmen tersebut (5R).</p>
+  <ul>
+    <li>Hitung 5 · R untuk paruh kedua tenor.</li>
+    <li>Kurangkan B_5 = 116.819,70.</li>
+    <li>Bandingkan beban bunga paruh kedua terhadap total bunga paruh pertama (5R - (L - B_5)).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman 5 tahun dengan bunga 10% tahun 1-2, 12% tahun 3-4, dan 14% tahun 5 (contoh <em>step-rate</em> CFPB) harus dihitung per segmen menggunakan saldo akhir tiap blok sebagai saldo awal blok berikutnya. Latihan: Terapkan <em>periodic cap</em> 1,5% per reset pada contoh tersebut.</p>
+  <p>Total pembayaran tahun 6..10 sebesar 142.377,50, dikurangi pokok lunas B_5 = 116.755,17, menghasilkan total bunga paruh kedua tepat 25.622,33.</p>
+  <ul>
+    <li>Hitung total bunga paruh pertama (tahun 1..5) dan buktikan jauh lebih besar daripada paruh kedua.</li>
+    <li>Jelaskan implikasi temuan ini bagi strategi refinancing di paruh kedua tenor.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Standar pengungkapan APR tunggal untuk <em>step-rate</em> dibahas pada Bab 15.</p>
+  <p>Batas perhitungan pada rentang tahun penuh 6 hingga 10.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperluas konsep <em>repricing</em> tunggal Bab 14A menjadi multi-segmen.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merata-ratakan ketiga tingkat bunga secara aritmetika untuk mencari satu cicilan tetap, padahal metode itu melanggar rekurensi saldo.</p>
+  <p>Berlanjut ke soal latihan balloon payment di subbab 14D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menghitung suku bunga efektif gabungan (composite yield) pada pinjaman repricing</h3></summary>
+  <summary><h3>D. Latihan balloon payment B = 40.000 di t = 5</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung satu tingkat bunga efektif gabungan (IRR) untuk mengevaluasi keseluruhan kontrak multi-bunga dari $t=0$ hingga $t=n$.</p>
+  <p>Menghitung angsuran tahunan R bila terdapat balloon payment tetap B = 40.000 pada akhir tahun ke-5.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penyusunan garis waktu penuh berisi $L$ di $t=0$ dan deret cicilan $[R_1, R_2, \dots, R_n]$.</li>
-      <li>Pemanfaatan fungsi <code>IRR</code> pada lembar kerja.</li>
-      <li>Mengapa bunga gabungan lebih dekat ke bunga pada tahun-tahun awal (saat saldo masih besar).</li>
-      <li>Kesesuaian dengan pedoman <em>composite APR</em> pada Regulation Z § 1026.22.</li>
+    <li>Parameter: L = 100.000, i = 8%, n = 5, balloon tambahan B = 40.000 di t = 5.</li>
+    <li>Kurangkan PV(B) = 40.000 / 1,08^5 dari 100.000.</li>
+    <li>Bagi sisa pokok teramortisasi dengan a_{5, 0,08}.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Suku bunga periodik gabungan $i^*$ adalah akar dari persamaan nilai $L = \sum_{t=1}^{n} R_t (1 + i^*)^{-t}$, dan bunga nominal gabungan $i^{(12)} = 12 i^*$.</p>
+  <p>R = (100.000 - 40.000 · 1,08^{-5}) / a_{5, 0,08} (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan arus kas lengkap mulai $t=0$ (bernilai $+L$) hingga $t=n$ (bernilai $-R_t$) ke satu kolom, lalu panggil fungsi <code>=IRR(rentang)*12</code>. [S4] [S2]</p>
+  <p>Gunakan metode penguraian pokok teramortisasi dan pokok balloon untuk menyelesaikan R dalam dua langkah aritmetika.</p>
+  <ul>
+    <li>Hitung 40.000 × 0,68058320 = 27.223,33.</li>
+    <li>Hitung pokok teramortisasi = 72.776,67.</li>
+    <li>Bagi dengan a_{5, 0,08} = 3,99271004.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menurut CFPB § 1026.22, pinjaman USD 10.000 bertenor 5 tahun dengan bunga 10% (2 th), 12% (2 th), 14% (1 th) menghasilkan APR gabungan 10,75% (jauh di bawah rata-rata sederhana 11,6% karena saldo awal jauh lebih besar). Latihan: Hitung IRR gabungan untuk kasus Bab 14A.</p>
+  <p>Cicilan reguler tahun 1..5 adalah R = 18.227,39. Di akhir tahun ke-5 debitur membayar R + 40.000 = 58.227,39, sehingga saldo menutup pada 0,00.</p>
+  <ul>
+    <li>Susun baris ke-1 dan ke-5 tabel amortisasi soal ini untuk memverifikasi saldo akhir tepat 40.000 sebelum balloon dibayar.</li>
+    <li>Hitung total bunga keseluruhan skema ini.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Hanya mengukur tingkat bunga gabungan tanpa memasukkan potongan biaya provisi awal (dibahas pada Bab 15).</p>
+  <p>Mengasumsikan balloon dibayar sebagai tambahan terpisah di atas R ke-5.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan metode numerik IRR untuk perhitungan APR di Bab 15 dan bunga efektif dari <em>flat</em> di Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil rata-rata berbobot waktu atas tingkat bunga tiap segmen tanpa memperhitungkan bahwa saldo pokok jauh lebih besar di awal tenor.</p>
+  <p>Rekapitulasi seluruh kunci jawaban Bab 14 dilakukan di subbab 14E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Membangun skedul pinjaman suku bunga mengambang yang fleksibel</h3></summary>
+  <summary><h3>E. Rekapitulasi audit dan kunci Bab 14</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merakit tabel skedul yang menerima satu kolom input suku bunga $i_t$ per baris sehingga siap disimulasikan untuk segala skenario pasar.</p>
+  <p>Memverifikasi silang seluruh angka kunci 14A–14D agar bebas dari salah pangkat atau salah tanda.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penambahan kolom <code>i_t</code> (suku bunga periodik berlaku pada bulan $t$).</li>
-      <li>Formula <code>R_t</code> otomatis memakai fungsi <code>PMT(i_t, n - t + 1, -B_{t-1})</code> ketika <code>i_t &lt;&gt; i_{t-1}</code>.</li>
-      <li>Pengujian skenario dasar, optimis (-100 bps), dan pesimis (+200 bps).</li>
-      <li>Verifikasi penutupan $B_n = 0$ di akhir seluruh skenario.</li>
+    <li>Cek kesetaraan prospektif vs retrospektif di 14A.</li>
+    <li>Cek P_6 + I_6 = R di 14B.</li>
+    <li>Cek total bunga paruh 1 + paruh 2 = 10R - L di 14C.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Logika re-amortisasi per baris: jika $i_t = i_{t-1}$ maka $R_t = R_{t-1}$; jika $i_t \neq i_{t-1}$ maka $R_t = \text{PMT}(i_t, n-t+1, -B_{t-1})$.</p>
+  <p>Kunci integritas: (I_{1..5} + I_{6..10}) = 10 · R - 200.000 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan kolom <code>i_t</code> tepat di sebelah kanan periode $t$, gunakan referensi dinamis pada rumus bunga $I_t = i_t B_{t-1}$, dan uji dengan mengubah satu sel $i_{37}$ untuk memastikan seluruh baris ke bawah ikut menyesuaikan. [S2] [S3]</p>
+  <p>Bandingkan setiap angka hasil rumus cepat terhadap saldo berjalan dan pastikan selisih pembulatan berada dalam batas wajar.</p>
+  <ul>
+    <li>Audit 14A: B_5 prospektif dan retrospektif sama di 116.819,70.</li>
+    <li>Audit 14B: P_6 + I_6 = 20.300,32 + 8.177,38 = 28.477,70 = R.</li>
+    <li>Audit 14D: PV(5R) + PV(40.000) = 100.000,00.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $i_1$ sampai $i_{36}$ diisi $0{,}5\%$ dan $i_{37}$ sampai $i_{180}$ diisi $0{,}75\%$, skedul otomatis mere-amortisasi di baris ke-37 dan tetap tepat nol di baris ke-180. Latihan: Simulasikan tiga kenaikan bertahap masing-masing +0,5% p.a. setiap 24 bulan.</p>
+  <p>Semua latihan Bab 14 terverifikasi: B_5 = 116.755,17, P_6 = 20.302,64, I_6 = 8.172,86, ΣI(6..10) = 25.622,33, dan R_bal(14D) = 18.227,39.</p>
+  <ul>
+    <li>Catatan diri: bagian mana yang paling rentan salah eksponen (n-k vs n-t+1)?</li>
+    <li>Lanjut ke Bab 15 untuk soal cerita dunia nyata (KPR, kendaraan, modal kerja).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Asumsi perubahan suku bunga hanya terjadi tepat pada tanggal jatuh tempo bulanan.</p>
+  <p>Ringkasan audit terbatas pada soal latihan Bab 14.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 dan menyediakan templat adaptif untuk uji stres KPR Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan satu sel input bunga global absolut <code>$i$</code> sehingga tidak mampu melacak riwayat bunga yang berbeda antar-periode.</p>
+  <p>Menutup Bab 14 dan membuka penerapan kontekstual di Bab 15.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Biaya Provisi, Administrasi, dan Perhitungan APR Menurut Metode Aktuaria</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan cara memasukkan seluruh biaya muka ke dalam perhitungan Annual Percentage Rate (APR) sesuai metodologi aktuaria Regulation Z.</p>
+<summary><h2>Bab 15: Soal Cerita Kredit Rumah, Kendaraan, dan Modal Kerja</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerjemahkan rumus amortisasi ke dalam skenario kredit rumah (KPR), kredit kendaraan bermotor, dan modal kerja usaha. Rujukan: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Pemisahan suku bunga kontrak dari biaya keuangan (finance charge)</h3></summary>
+  <summary><h3>A. Simulasi KPR dengan DP 20% dan bunga tetap 5 tahun</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi komponen biaya mana yang wajib masuk ke dalam perhitungan APR dan bagaimana biaya tersebut menurunkan dana bersih diterima.</p>
+  <p>Menghitung cicilan bulanan KPR dan sisa pokok saat masa bunga tetap berakhir di bulan ke-60.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Konsep <em>amount financed</em>: $L_{\text{bersih}} = L - F_{\text{wajib}}$.</li>
-      <li>Biaya yang umumnya masuk <em>finance charge</em>: provisi, biaya administrasi kredit, biaya survei wajib.</li>
-      <li>Perbedaan antara biaya muka dibayar tunai vs. dipotong langsung dari pencairan.</li>
-      <li>Mengapa dua bank dengan bunga kontrak sama bisa memiliki APR berbeda jauh.</li>
+    <li>Harga rumah 1.000.000, DP 20% (200.000), pokok KPR L = 800.000.</li>
+    <li>Tenor 15 tahun (180 bulan), bunga tetap 5 tahun pertama j_12 = 6% (i_b = 0,5%/bulan).</li>
+    <li>Saldo B_60 menjadi dasar penyesuaian saat bunga mulai mengambang.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan keseimbangan APR (metode aktuaria): $L - F = \sum_{t=1}^{n} R_t (1 + i_{\text{APR}})^{-t}$.</p>
+  <p>R = 800.000 / a_{180, 0,005};  B_60 = R · a_{120, 0,005} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan semua biaya wajib yang dibayar debitur demi memperoleh kredit, jumlahkan menjadi $F$, kurangkan dari $L$ untuk mendapatkan <em>amount financed</em>, sementara cicilan $R_t$ tetap dihitung dari $L$. [S4] [S1]</p>
+  <p>Hitung R bulanan atas tenor penuh 180 bulan, lalu gunakan rumus prospektif untuk mengetahui sisa pokok tepat pada bulan ke-60.</p>
+  <ul>
+    <li>Konversi bunga tetap 6%/tahun menjadi 0,5%/bulan.</li>
+    <li>Hitung cicilan bulanan selama 60 bulan pertama.</li>
+    <li>Cari sisa saldo B_60 untuk menyiapkan simulasi risiko suku bunga floating.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp100.000.000,00, bunga kontrak $i^{(12)}=12\%$, $n=24$ ($R=\text{Rp4.707.347,22}$). Dengan potongan provisi 2% ($F=\text{Rp2.000.000,00}$), debitur hanya menerima Rp98.000.000,00 di $t=0$ namun tetap mengangsur Rp4.707.347,22/bulan. Latihan: Tentukan arus kas bersih di $t=0$ bila ditambah biaya admin Rp500.000,00.</p>
+  <p>Cicilan bulanan KPR selama 5 tahun pertama adalah R = 6.750,85. Setelah 60 bulan mencicil, sisa pokok pinjaman masih B_60 = 608.072,79 (sekitar 76,01% dari pokok awal).</p>
+  <ul>
+    <li>Hitung kenaikan cicilan bulanan di tahun ke-6 bila suku bunga mengambang melonjak menjadi 10%/tahun.</li>
+    <li>Susun strategi apakah bonus tahunan sebaiknya dialokasikan ke pokok KPR pada masa bunga tetap.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Pengaturan biaya spesifik yang dikecualikan dari <em>finance charge</em> merujuk pada regulasi lokal; prinsip matematis merujuk pada CFPB Regulation Z.</p>
+  <p>Belum memasukkan biaya notaris, pajak pembeli (BPHTB), dan asuransi jiwa kredit.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti pembedaan $L$ dan $L_{\text{bersih}}$ dari Bab 1A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung APR dengan menyertakan pokok penuh $L$ (melupakan potongan $F$), sehingga APR keluar tepat sama dengan bunga kontrak.</p>
+  <p>Mengilustrasikan risiko perubahan bunga setelah masa promo yang dievaluasi ulang di subbab 15E.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menyelesaikan APR bulanan dengan metode numerik dan fungsi IRR/RATE</h3></summary>
+  <summary><h3>B. Kredit kendaraan 3 tahun bunga flat vs efektif</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan tingkat bunga periodik efektif $i_{\text{APR}}$ yang menyelesaikan persamaan $L - F = R a_{\overline{n}|i_{\text{APR}}}$ beserta konversi tahunannya.</p>
+  <p>Mengonversi penawaran kredit kendaraan bunga flat menjadi suku bunga efektif riil yang setara.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Ketiadaan rumus aljabar tertutup untuk mencari $i$ dari $a_{\overline{n}|i}$.</li>
-      <li>Penggunaan fungsi <code>RATE(n, -R, L-F)</code> untuk pembayaran seragam.</li>
-      <li>Penggunaan fungsi <code>IRR</code> untuk arus kas tidak seragam.</li>
-      <li>Pembedaan antara APR nominal ($12 \cdot i_{\text{APR}}$) dan APY/EAR efektif tahunan ($(1+i_{\text{APR}})^{12}-1$).</li>
+    <li>Pokok kendaraan L = 180.000, tenor 36 bulan, bunga flat 6%/tahun.</li>
+    <li>Total bunga flat = 180.000 × 6% × 3 = 32.400; cicilan R = (180.000 + 32.400) / 36.</li>
+    <li>Suku bunga efektif hampir dua kali lipat dari angka bunga flat yang diiklankan.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Berdasarkan Appendix J Regulation Z: $\text{APR} = m \cdot i_{\text{APR}}$, sedangkan suku bunga efektif tahunan $\text{EAR} = (1 + i_{\text{APR}})^m - 1$.</p>
+  <p>R_flat = L(1 + r_flat · t_thn) / n;  cari i_b dari L = R_flat · a_{36, i_b} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pinjaman seragam, gunakan <code>=RATE(n, -R, L-F)*12</code>. Selalu periksa hasil dengan mensubstitusikan kembali $i_{\text{APR}}$ ke rumus $R a_{\overline{n}|i_{\text{APR}}}$ untuk memastikan nilainya kembali ke $L-F$. [S4] [S2]</p>
+  <p>Hitung cicilan bulanan R dari rumus bunga flat, lalu cari i_b secara numerik menggunakan fungsi RATE(36, -R, 180.000) untuk mendapatkan j_12 dan EAR.</p>
+  <ul>
+    <li>Hitung total bunga flat dan cicilan bulanan tetap.</li>
+    <li>Gunakan metode iterasi numerik untuk memperoleh suku bunga bulanan efektif i_b.</li>
+    <li>Hitung j_12 = 12 · i_b dan EAR = (1 + i_b)^{12} - 1.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Melanjutkan kasus Bab 15A ($L-F=98\text{ jt}, n=24, R=\text{Rp4.707.347,22}$): <code>=RATE(24, -4707347.22, 98000000)</code> memberi $i_{\text{APR}} \approx 1{,}1705\%$/bulan, sehingga $\text{APR} = 14{,}05\%$ (naik >2 poin persentase di atas bunga kontrak 12%) dan $\text{EAR} = 14{,}99\%$. Latihan: Hitung APR bila tenor diperpanjang menjadi 48 bulan dengan provisi 2% tetap.</p>
+  <p>Cicilan bulanan adalah R = 5.900,00. Suku bunga efektif bulanan yang tersembunyi mencapai 0,92%, setara j_12 = 11,08%/tahun (EAR 11,66%) — hampir 2× angka brosur 6%!</p>
+  <ul>
+    <li>Hitung ulang jika bunga flat naik menjadi 8%/tahun selama 48 bulan.</li>
+    <li>Mengapa aturan praktis 'bunga efektif ≈ 1,8 × bunga flat' cukup akurat untuk kredit 3–5 tahun?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan seluruh interval pembayaran seragam (reguler).</p>
+  <p>Tidak memasukkan premi asuransi kendaraan (all-risk/TLO) yang umumnya dibundel dalam cicilan dealer.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menggunakan teknik pencarian akar numerik yang juga dipakai pada Bab 14D dan Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan APR versi Regulation Z ($12 \times i_{\text{APR}}$) dengan EAR ($(1+i_{\text{APR}})^{12}-1$) saat membandingkan dokumen dari yurisdiksi berbeda.</p>
+  <p>Memperkuat literasi konsumen di samping kasus modal kerja musiman pada subbab 15C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Toleransi akurasi APR dan konsep unit-period dalam Regulation Z</h3></summary>
+  <summary><h3>C. Kredit modal kerja musiman dengan grace period</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Memahami standar ketepatan resmi $\pm 1/8\%$ (transaksi reguler) dan $\pm 1/4\%$ (transaksi tidak reguler) serta penentuan <em>unit-period</em>.</p>
+  <p>Merancang jadwal cicilan usaha musiman yang membutuhkan masa tenggang pokok selama masa produksi awal.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi <em>unit-period</em> sebagai interval umum tersering ($\le 1$ tahun).</li>
-      <li>Aturan toleransi $\pm 0{,}125\%$ untuk transaksi reguler dan $\pm 0{,}25\%$ untuk transaksi tidak reguler menurut § 1026.22(a).</li>
-      <li>Perbedaan perlakuan transaksi tunggal (<em>single advance, single payment</em>).</li>
-      <li>Tujuan toleransi untuk mencegah sengketa teknis akibat pembulatan desimal.</li>
+    <li>Plafon 300.000, i_b = 1%/bulan, masa tenggang bunga saja 3 bulan sebelum panen/penjualan.</li>
+    <li>Setelah bulan ke-3, pokok dilunasi merata selama 9 bulan (total siklus 12 bulan).</li>
+    <li>Total pembayaran bunga lebih ringan dibanding kapitalisasi penuh.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat kepatuhan: $|\text{APR}_{\text{terungkap}} - \text{APR}_{\text{eksak}}| \le 0{,}125\%$ (reguler) atau $\le 0{,}25\%$ (tidak reguler).</p>
+  <p>Bulan 1..3: R = 300.000 × 0,01 = 3.000; Bulan 4..12: R = 300.000 / a_{9, 0,01} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi dahulu apakah seluruh interval dan nominal pembayaran seragam (reguler) atau memuat jeda/<em>balloon</em> (tidak reguler) untuk menetapkan batas toleransi verifikasi. [S4] [S1]</p>
+  <p>Pisahkan segmen arus kas awal (bunga saja) dari segmen arus kas pelunasan setelah pendapatan usaha masuk.</p>
+  <ul>
+    <li>Hitung beban bunga bulanan selama masa tenggang 3 bulan.</li>
+    <li>Hitung angsuran bulanan 9 bulan terakhir.</li>
+    <li>Verifikasi total bunga keseluruhan dibanding opsi amortisasi 12 bulan sejak awal.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika APR eksak suatu KPR reguler adalah 14,05%, maka rentang pengungkapan yang dinilai akurat berada pada 13,925% hingga 14,175%. Latihan: Tentukan apakah APR 14,20% untuk pinjaman tidak reguler dengan APR eksak 14,00% memenuhi syarat toleransi.</p>
+  <p>Selama 3 bulan awal usaha hanya membayar bunga 3.000/bulan. Mulai bulan ke-4 hingga ke-12, cicilan pelunasan menjadi 35.022,11/bulan.</p>
+  <ul>
+    <li>Bandingkan skema di atas dengan masa tenggang penuh (kapitalisasi 3 bulan).</li>
+    <li>Kapan kredit musiman memerlukan cadangan kas tambahan jika masa panen mundur 1 bulan?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Merupakan standar acuan CFPB AS yang dipelajari sebagai tolok ukur matematis keterbukaan informasi kredit.</p>
+  <p>Skenario tidak memasukkan fluktuasi harga komoditas atau pendapatan usaha.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan konvensi tanggal jatuh tempo Bab 1B dengan standar kepatuhan angka.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan batas toleransi tidak reguler $\pm 0{,}25\%$ pada pinjaman anuitas standar yang seharusnya mengikuti batas ketat $\pm 0{,}125\%$.</p>
+  <p>Melanjutkan aplikasi praktis ke keputusan pelunasan dini dengan bonus tahunan di subbab 15D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dampak provisi pada pinjaman pendek vs. jangka panjang</h3></summary>
+  <summary><h3>D. Keputusan pelunasan dini memakai bonus tahunan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan secara kuantitatif mengapa potongan provisi tetap $F$ melambungkan APR secara drastis pada pinjaman bertenor pendek tetapi kecil pada tenor panjang.</p>
+  <p>Mengevaluasi pilihan memakai bonus tahunan 25.000 untuk melunasi sebagian pokok KPR vs menaruh di deposito bersih.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penyebaran beban biaya muka $F$ ke sepanjang umur tenor $n$.</li>
-      <li>Aproksimasi cepat kenaikan APR: $\Delta \text{APR} \approx \frac{2 F}{L \cdot T}$ (untuk tenor $T$ tahun pendek).</li>
-      <li>Risiko melunasi lebih cepat saat debitur sudah membayar provisi tinggi di muka.</li>
-      <li>Pemilihan paket kredit: bunga rendah + provisi tinggi vs. bunga sedang + provisi nol.</li>
+    <li>Bandingkan suku bunga efektif KPR (misal 9%) terhadap hasil bersih deposito setelah pajak (misal 4,5%).</li>
+    <li>Jika dana darurat sudah aman, melunasi pokok KPR memberi imbal hasil bebas risiko setara 9% bersih.</li>
+    <li>Jika bunga KPR sedang promo rendah (4%), menaruh bonus di deposito berpotensi lebih fleksibel.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketika $n \to \infty$, pengaruh biaya tetap $F/L$ terhadap $i_{\text{APR}}$ menyusut karena teramortisasi dalam lebih banyak periode.</p>
+  <p>Keuntungan bersih tahun pertama ≈ E · (i_pinjaman - r_simpanan_bersih) (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung APR untuk tenor 6, 12, 24, dan 60 bulan dengan potongan provisi tetap 2%. Buat perbandingan agar debitur memahami bahaya biaya admin tetap pada pinjaman jangka pendek. [S4] [S2]</p>
+  <p>Periksa tiga gerbang keputusan: (1) kecukupan dana darurat, (2) penalti pelunasan dipercepat, dan (3) spread (i_pinjaman - r_simpanan_bersih).</p>
+  <ul>
+    <li>Hitung penalti pelunasan sebagian (bila ada) dan kurangkan dari penghematan bunga.</li>
+    <li>Hitung selisih bunga bersih per tahun.</li>
+    <li>Simpulkan alokasi optimal bonus antara dana darurat dan pokok pinjaman.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Provisi 2% pada bunga kontrak 12% menaikkan APR menjadi sekitar 19,2% pada tenor 6 bulan, 15,8% pada 12 bulan, 14,05% pada 24 bulan, dan hanya ~12,9% pada 60 bulan. Latihan: Cari titik impas (bulan ke berapa) antara Tawaran A (bunga 9%, provisi 2%) dan Tawaran B (bunga 9,5%, provisi 0%).</p>
+  <p>Bonus 25.000 yang dipakai memotong pokok KPR berbunga 9% (bebas penalti) menghemat bunga sekitar 2.250 di tahun pertama — jauh di atas bunga bersih deposito 4,5% (1.125).</p>
+  <ul>
+    <li>Berapa batas penalti maksimum (dalam persen) agar pelunasan dini masih menguntungkan jika sisa tenor 3 tahun?</li>
+    <li>Susun skenario terbalik saat bunga promo KPR hanya 3,75%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Aproksimasi cepat tidak menggantikan pencarian akar eksak untuk keputusan kontrak akhir.</p>
+  <p>Tidak membahas strategi investasi ekuitas berisiko tinggi sebagai pembanding bonus.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis biaya transaksi Bab 9D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai biaya provisi 2% selalu ringan pada semua kredit tanpa melihat seberapa pendek tenor pinjaman.</p>
+  <p>Menyiapkan analisis kewaspadaan suku bunga mengambang di subbab 15E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Uji banding dua penawaran kredit berbeda struktur biaya</h3></summary>
+  <summary><h3>E. Evaluasi batas asumsi risiko suku bunga mengambang</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menyusun prosedur perbandingan adil antara dua produk kredit yang berbeda kombinasi bunga kontrak, provisi, dan administrasi.</p>
+  <p>Menguji ketahanan arus kas debitur apabila suku bunga mengambang naik +1% hingga +3% setelah masa bunga tetap berakhir.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Standarisasi arus kas bersih kedua opsi di $t=0$ hingga $t=n$.</li>
-      <li>Pembandingan ganda melalui metrik APR dan total kas keluar bersih.</li>
-      <li>Pemeriksaan kesetaraan tenor $n$ sebelum membandingkan APR.</li>
-      <li>Pengambilan keputusan ketika debitur berencana melunasi lebih awal.</li>
+    <li>Perubahan suku bunga pada saldo besar di awal tenor memicu lonjakan cicilan signifikan.</li>
+    <li>Uji tekanan (stress test) wajib dilakukan sebelum menandatangani plafon maksimum.</li>
+    <li>Menjaga rasio cicilan terhadap pendapatan ≤ 30% memberi ruang aman terhadap kenaikan bunga.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika kedua tawaran memiliki tenor $n$ sama, opsi dengan $i_{\text{APR}}$ lebih rendah selalu mendominasi dari segi biaya efektif.</p>
+  <p>Uji tekanan: hitung R_stress = B_k / a_{n-k, i_base + Δi} untuk Δi ∈ {+1%, +2%, +3%} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun dua kolom arus kas di lembar kerja (mulai $t=0$ sebesar $L-F$ hingga $t=n$ sebesar $-R$), hitung <code>IRR</code> masing-masing, lalu pilih opsi dengan APR terendah (serta cek ulang pada skenario pelunasan dipercepat di $t=n/2$). [S4] [S1]</p>
+  <p>Ambil saldo proyeksi B_60 dari skenario 15A, hitung ulang angsuran untuk 120 bulan tersisa pada tiga tingkat kenaikan bunga, lalu bandingkan dengan pendapatan rumah tangga.</p>
+  <ul>
+    <li>Hitung B_k tepat pada akhir masa bunga tetap.</li>
+    <li>Hitung R pada skenario dasar, +1%, +2%, dan +3%.</li>
+    <li>Tentukan plafon aman bila rasio cicilan maksimum adalah 30% dari penghasilan.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bank A menawarkan $L=100\text{ jt}, n=24$, bunga 11%, provisi 3% ($L-F=97\text{ jt}, R=\text{Rp4.660.784,48}$, APR 14,13%). Bank B menawarkan bunga 12,5%, provisi 0,5% ($L-F=99{,}5\text{ jt}, R=\text{Rp4.730.731,20}$, APR 13,02%). Bank B lebih murah secara efektif. Latihan: Cek apakah Bank B tetap lebih murah jika kedua pinjaman dilunasi penuh di bulan ke-12.</p>
+  <p>Dari saldo KPR B_60 = 608.072,79 (sisa 120 bulan), cicilan dasar pada 6% adalah 6.750,85. Jika bunga naik ke 9% (+3%), cicilan melonjak menjadi 7.702,81 (+951,95/bulan).</p>
+  <ul>
+    <li>Hitung lonjakan cicilan pada skenario bunga 11% (+5%).</li>
+    <li>Lanjutkan ke Bab 16 untuk mempelajari prosedur audit kebenaran skedul angsuran.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak menyertakan penilaian kualitas layanan, fleksibilitas penalti, atau syarat jaminan tambahan.</p>
+  <p>Tidak memodelkan produk hedging suku bunga (interest rate cap/swap).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menjadi kerangka uji perbandingan pada Bab 18 dan Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung memilih Bank A hanya karena bunga promosinya 11% lebih kecil dari 12,5% tanpa mengonversi potongan provisi 3% menjadi APR.</p>
+  <p>Menutup rangkaian studi kasus konsumen dan membuka kerangka audit matematis pada Bab 16.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Aturan Merchant's Rule dan U.S. Rule pada Pembayaran Tidak Teratur</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan dua metode klasik penyelesaian pinjaman jangka pendek dengan pembayaran parsial tidak berjadwal: Merchant's Rule dan U.S. Rule.</p>
+<summary><h2>Bab 16: Memeriksa Kebenaran Skedul Angsuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun empat pengujian audit matematis untuk memvalidasi setiap skedul amortisasi sebelum dipakai atau diterbitkan. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Mekanisme Merchant's Rule pada pinjaman berbunga sederhana</h3></summary>
+  <summary><h3>A. Uji jumlah pokok Σ P_t sama dengan L</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan cara menghitung sisa utang menggunakan bunga sederhana di mana pokok awal dan setiap setoran parsial masing-masing diakumulasikan ke tanggal jatuh tempo.</p>
+  <p>Memastikan tidak ada pokok pinjaman yang hilang atau terhitung ganda di sepanjang tabel amortisasi.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Asumsi bunga sederhana (tidak berbunga-berbunga) hingga tanggal jatuh tempo $T$.</li>
-      <li>Akumulasi pokok awal: $L(1 + r T)$.</li>
-      <li>Akumulasi tiap setoran parsial $R_k$ yang dibayar pada $t_k$: $R_k(1 + r(T - t_k))$.</li>
-      <li>Saldo akhir di $T$: selisih kedua akumulasi tersebut.</li>
+    <li>Penjumlahan seluruh kolom porsi pokok P_1 sampai P_n harus tepat sama dengan pokok awal L.</li>
+    <li>Uji ini langsung menangkap kesalahan rumus saldo atau salah tanda plus/minus.</li>
+    <li>Pada spreadsheet, buat baris Total di bawah tabel menggunakan SUM().</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Menurut <em>Merchant's Rule</em>: $B_T^{\text{MR}} = L(1 + rT) - \sum_{k=1}^{m} R_k [1 + r(T - t_k)]$.</p>
+  <p>Σ_{t=1}^{n} P_t = L (toleransi pembulatan maksimal ±0,01 setelah penyesuaian baris akhir) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konversikan seluruh jarak waktu ke pecahan tahun menggunakan basis hari kontrak (misal 365 hari), majukan $L$ ke $T$, majukan setiap $R_k$ ke $T$, lalu kurangkan. [S1] [S4]</p>
+  <p>Hitung jumlah kolom P_t, kurangkan dari L, dan pastikan selisihnya nol sebelum menerbitkan tabel.</p>
+  <ul>
+    <li>Masukkan rumus =SUM(P1:Pn) pada kaki kolom pokok.</li>
+    <li>Bandingkan hasil terhadap sel plafon awal L.</li>
+    <li>Lacak baris pertama yang menyebabkan selisih bila ≠ 0.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp10.000.000,00 berbunga sederhana $r=12\%$ setahun jatuh tempo 180 hari ($T=180/360=0{,}5$). Debitur membayar Rp4.000.000,00 pada hari ke-60. Maka $B_T = 10(1{,}06) - 4(1 + 0{,}12 \times 120/360) = 10{,}60 - 4{,}16 = \text{Rp6.440.000,00}$. Latihan: Hitung $B_T$ jika ada setoran kedua Rp3.000.000,00 pada hari ke-120.</p>
+  <p>Pada tabel 4 tahun Bab 13B (L = 80.000,00), penjumlahan kolom pokok memberikan 80.000,00 — selisih tepat 0,00.</p>
+  <ul>
+    <li>Jika jumlah pokok tercatat 80.000,04, apa langkah koreksi standar pada baris ke-4?</li>
+    <li>Mengapa uji ini tetap penting meskipun tabel dibuat otomatis oleh rumus spreadsheet?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Lazim hanya untuk pinjaman jangka pendek ($\le 1$ tahun); bukan standar KPR atau kredit konsumen jangka panjang.</p>
+  <p>Tidak mendeteksi kesalahan suku bunga selama konsisten secara internal (perlu uji silang 16B).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Memperkenalkan variasi non-amortisasi majemuk sesuai cakupan Broverman Bab 3.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan faktor $(1+r)^{T-t_k}$ (bunga majemuk) alih-alih bunga sederhana $1 + r(T-t_k)$ saat menerapkan <em>Merchant's Rule</em>.</p>
+  <p>Uji integritas pertama ini dipadukan dengan uji rasio pertumbuhan pokok di subbab 16B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme U.S. Rule dan perlakuan bunga terakrual tak terbayar</h3></summary>
+  <summary><h3>B. Uji rasio pertumbuhan pokok P_t / P_{t-1} = 1 + i</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip <em>U.S. Rule</em> yang membebankan bunga akrual ke setiap tanggal pembayaran parsial tanpa mengapitalisasi bunga yang belum lunas.</p>
+  <p>Mendeteksi kesalahan rumus bunga atau salah referensi sel pada tabel angsuran tetap.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Setiap kali pembayaran $R_k$ masuk di $t_k$, hitung bunga akrual $I_k = B_{k-1} \cdot r \cdot (t_k - t_{k-1})$.</li>
-      <li>Jika $R_k \ge I_k$, bayar lunas bunga akrual lalu sisa $R_k - I_k$ mengurangi pokok $B_{k-1}$.</li>
-      <li>Jika $R_k \lt I_k$, tidak terjadi kapitalisasi; bunga sisa ditampung terpisah hingga pembayaran berikutnya cukup menutupnya.</li>
-      <li>Kesesuaian dengan standar hukum CFPB § 1026.22.</li>
+    <li>Pada amortisasi angsuran tetap berbunga konstan, porsi pokok tumbuh secara geometris dengan rasio (1 + i).</li>
+    <li>Satu sel bunga yang keliru diketik langsung mematahkan rasio P_t / P_{t-1}.</li>
+    <li>Berlaku untuk seluruh baris reguler sebelum baris penyesuaian pembulatan akhir.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $R_k \ge I_k^{\text{akrual}}$: $B_k = B_{k-1} - (R_k - I_k^{\text{akrual}})$. Jika $R_k \lt I_k^{\text{akrual}}$, maka $B_k = B_{k-1}$ dan bunga tertunda $U_k = I_k^{\text{akrual}} - R_k$.</p>
+  <p>P_t / P_{t-1} = 1 + i untuk t = 2..n-1 (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutkan seluruh transaksi secara kronologis, hitung selisih hari dari transaksi sebelumnya, uji apakah $R_k$ menutup seluruh bunga tertunda plus bunga baru, lalu perbarui saldo pokok dan kantong bunga tertunda. [S1] [S4]</p>
+  <p>Tambahkan kolom bantu rasio P_t / P_{t-1} selama proses audit dan pastikan nilainya konstan sebesar 1 + i di setiap baris.</p>
+  <ul>
+    <li>Hitung P_2 / P_1 dan P_3 / P_2.</li>
+    <li>Bandingkan hasilnya dengan faktor 1 + i.</li>
+    <li>Periksa ulang baris di mana rasio menyimpang lebih dari 0,001.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Melanjutkan kasus Bab 16A ($L=10\text{ jt}, r=12\%$, bayar Rp4.000.000,00 hari ke-60): bunga hari 0-60 adalah $10 \times 0{,}12 \times 60/360 = \text{Rp200.000,00}$, sehingga pokok turun menjadi $B_{60} = 10 - 3{,}8 = \text{Rp6.200.000,00}$. Di hari ke-180, $B_{180} = 6{,}2(1 + 0{,}12 \times 120/360) = \text{Rp6.448.000,00}$. Latihan: Hitung selisihnya dengan <em>Merchant's Rule</em>.</p>
+  <p>Pada tabel Bab 13B (i = 9%), rasio P_2 / P_1 = 1,09 dan P_3 / P_2 = 1,09 — keduanya konstan di 1,09.</p>
+  <ul>
+    <li>Jelaskan mengapa rasio ini tidak berlaku pada skema angsuran pokok tetap (equal principal).</li>
+    <li>Apa yang terjadi pada rasio bila ada setoran pokok ekstra E di baris ke-k?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Berbeda dari metode aktuaria yang mengapitalisasi bunga tak terbayar ke dalam pokok berbunga.</p>
+  <p>Hanya berlaku untuk segmen angsuran tetap dengan suku bunga konstan dan tanpa intervensi ekstra.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Membandingkan langsung aturan non-kapitalisasi terhadap metode aktuaria Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggabungkan bunga yang belum terbayar $U_k$ ke dalam pokok $B_k$ saat $R_k \lt I_k$, yang mengubah <em>U.S. Rule</em> menjadi metode aktuaria.</p>
+  <p>Melanjutkan pemeriksaan lintas waktu menuju uji silang saldo B_k di subbab 16C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Perbedaan hasil akhir antara U.S. Rule, Merchant's Rule, dan metode aktuaria</h3></summary>
+  <summary><h3>C. Uji silang saldo B_k terhadap rumus prospektif</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membandingkan secara kuantitatif saldo akhir ketiga metode ketika pembayaran dilakukan teratur, lebih besar dari bunga, atau lebih kecil dari bunga.</p>
+  <p>Memverifikasi keakuratan saldo berjalan di tengah tabel tanpa perlu mengecek ulang setiap baris di atasnya.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Pada contoh Bab 16A-16B, <em>U.S. Rule</em> memberi saldo lebih besar Rp8.000,00 daripada <em>Merchant's Rule</em>.</li>
-      <li>Penyebab selisih: pada <em>U.S. Rule</em> bunga Rp200.000,00 dipetik lebih awal dan langsung menghasilkan bunga lagi secara tersirat.</li>
-      <li>Kesetaraan <em>U.S. Rule</em> dan metode aktuaria ketika setiap pembayaran selalu $\ge$ bunga terakrual.</li>
-      <li>Mengapa debitur perlu mengetahui metode yang dipakai kreditur pada kontrak jangka pendek.</li>
+    <li>Ambil satu atau dua titik tengah k (misal k = n/2).</li>
+    <li>Hitung B_k independen memakai R · a_{n-k, i}.</li>
+    <li>Bandingkan hasil terhadap angka saldo B_k pada tabel.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Selisih klasik 1-setoran ($R_1 \ge I_1$): $B_T^{\text{USR}} - B_T^{\text{MR}} = L r^2 t_1 (T - t_1) > 0$.</p>
+  <p>B_k(tabel) ≈ R · a_{n-k, i} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung ketiga metode berdampingan pada dua kasus: (a) $R_1 > I_1$ (setoran cukup menutup bunga), dan (b) $R_1 \lt I_1$ (setoran kurang dari bunga) agar perbedaan perlakuan terlihat jelas. [S1] [S4]</p>
+  <p>Pilih baris acak di tengah skedul panjang (seperti bulan ke-60 pada KPR 180 bulan) dan uji silang terhadap nilai sekarang sisa cicilan.</p>
+  <ul>
+    <li>Catat sisa baris m = n - k dari titik uji.</li>
+    <li>Hitung R · a_{m, i} menggunakan kalkulator/rumus PV.</li>
+    <li>Pastikan selisihnya hanya sebesar efek pembulatan kecil.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Verifikasi rumus selisih pada Bab 16A-16B: $10.000.000 \times (0{,}12)^2 \times (60/360) \times (120/360) = \text{Rp8.000,00}$, tepat cocok dengan $\text{Rp6.448.000,00} - \text{Rp6.440.000,00}$. Latihan: Tentukan berapa selisihnya jika pembayaran dilakukan di hari ke-90 (titik tengah).</p>
+  <p>Pada tabel 4 tahun Bab 13B di k = 2: saldo tabel tercatat 43.438,60, sedangkan uji prospektif R · a_{2, 0,09} menghasilkan 43.438,60 — cocok sempurna.</p>
+  <ul>
+    <li>Lakukan uji silang pada k = 3 tabel 13B.</li>
+    <li>Bagaimana uji prospektif disesuaikan bila terdapat balloon payment B di t = n?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sengketa hukum yurisdiksi lokal mengenai metode mana yang wajib dipakai jika kontrak diam.</p>
+  <p>Pada skema dengan balloon B, tambahkan B · v^{n-k} pada rumus uji prospektif.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyatukan teori klasik Broverman Bab 3.4 dengan aturan regulasi CFPB Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira <em>Merchant's Rule</em> dan <em>U.S. Rule</em> selalu memberikan angka akhir yang persis sama.</p>
+  <p>Mengarah ke pemeriksaan penutup saldo akhir nol di subbab 16D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Menghitung bunga akrual harian di antara dua tanggal jatuh tempo</h3></summary>
+  <summary><h3>D. Uji penutup B_n = 0,00 dan catatan pembulatan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan beban bunga berjalan untuk pelunasan di tengah bulan (<em>odd-day payoff</em>) berdasarkan selisih hari aktual.</p>
+  <p>Memastikan saldo akhir tepat nol dan mendokumentasikan penyesuaian sen pada catatan kaki tabel.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Konvensi jumlah hari: <em>actual/365</em>, <em>actual/360</em>, dan 30/360.</li>
-      <li>Perhitungan <em>per diem interest</em> (bunga per hari) dari saldo pokok terakhir.</li>
-      <li>Penentuan total kas pelunasan di hari ke-$d$ sesudah tanggal jatuh tempo terakhir.</li>
-      <li>Mengapa surat pelunasan resmi bank selalu mencantumkan tanggal kedaluwarsa penawaran.</li>
+    <li>Tabel amortisasi profesional wajib menutup di B_n = 0,00.</li>
+    <li>Jika baris terakhir disesuaikan untuk menyerap pembulatan, cantumkan selisihnya secara transparan.</li>
+    <li>Hindari menyisakan saldo -0,01 atau +0,03 tanpa penjelasan.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Bunga harian (<em>per diem</em>): $I_{\text{hari}} = B_t \cdot r_{\text{tahunan}} / D$, dengan $D \in \{360, 365\}$. Total pelunasan setelah $d$ hari adalah $Q = B_t + d \cdot I_{\text{hari}}$.</p>
+  <p>B_n = 0,00;  selisih pembulatan δ = R_n - R dicatat bila δ ≠ 0 (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari tanggal pembayaran terakhir dan tanggal rencana pelunasan, hitung selisih hari kalender $d$, kalikan $B_t$ dengan $r/D$ untuk memperoleh <em>per diem</em>, lalu tambahkan $d \cdot I_{\text{hari}}$ ke $B_t$. [S4] [S2]</p>
+  <p>Periksa sel terakhir kolom saldo, lakukan penyesuaian kecil bila perlu, dan tulis catatan kaki mengenai besar pembulatan.</p>
+  <ul>
+    <li>Verifikasi nilai B_n tepat nol.</li>
+    <li>Catat jika R_n berbeda dari R standar karena pembulatan dua desimal.</li>
+    <li>Pastikan ulang identitas ΣI_t = ΣR_t - L.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saldo KPR $B_{36} = \text{Rp431.958.000,00}$, bunga 9% p.a., basis <em>actual/365</em> memberi bunga harian Rp106.510,19/hari. Jika melunasi 12 hari sesudah jatuh tempo bulan ke-36, total pokok plus bunga berjalan adalah Rp433.236.122,30. Latihan: Hitung selisihnya jika bank memakai basis <em>actual/360</em>.</p>
+  <p>Skedul yang baik menampilkan catatan: 'Cicilan baris ke-n disesuaikan sebesar +0,01 akibat pembulatan dua desimal bunga berjalan, sehingga saldo akhir tepat 0,00.'</p>
+  <ul>
+    <li>Berapa batas toleransi selisih pembulatan wajar untuk tabel 120 bulan?</li>
+    <li>Apa tanda bahwa selisih B_n ≠ 0 berasal dari kesalahan rumus, bukan pembulatan?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Belum mencakup penalti pelunasan dini atau biaya administrasi penutupan rekening.</p>
+  <p>Tidak berlaku untuk pinjaman yang sengaja menyisakan balloon payment.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perhitungan <em>payoff quote</em> Bab 6D agar akurat pada tanggal acak non-jatuh tempo.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melunasi hanya sebesar saldo akhir bulan lalu tanpa menyediakan bunga berjalan <em>per diem</em>, sehingga rekening tetap tercatat menunggak sisa bunga.</p>
+  <p>Keempat uji dirangkum ke dalam daftar periksa cepat di subbab 16E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menyusun log transaksi tanggal acak untuk audit pinjaman jangka pendek</h3></summary>
+  <summary><h3>E. Checklist audit akhir empat langkah</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merancang tabel transaksi berbasis tanggal kalender aktual (bukan periode 1, 2, 3 tetap) untuk mengaudit kontrak kredit fleksibel.</p>
+  <p>Menggabungkan seluruh pengujian Bab 16 menjadi daftar periksa baku satu menit sebelum tabel digunakan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Kolom wajib: Tanggal, Deskripsi, Selisih Hari ($\Delta d$), Bunga Akrual, Kantong Bunga Tertunda, Pembayaran, dan Saldo Pokok.</li>
-      <li>Penggunaan fungsi selisih tanggal di spreadsheet (<code>=A3-A2</code>).</li>
-      <li>Pemisahan tegas antara logika <em>U.S. Rule</em> dan logika kapitalisasi.</li>
-      <li>Pemanfaatan untuk memverifikasi pinjaman modal kerja atau rekening koran.</li>
+    <li>Langkah 1: ΣP_t = L.</li>
+    <li>Langkah 2: ΣI_t = ΣR_t - L.</li>
+    <li>Langkah 3: P_t / P_{t-1} = 1 + i (segmen tetap).</li>
+    <li>Langkah 4: B_k(tabel) = PV sisa kewajiban dan B_n = 0,00.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada setiap baris transaksi ke-$k$: $\Delta d_k = \text{Tgl}_k - \text{Tgl}_{k-1}$ dan $I_k = B_{k-1} \cdot r \cdot \Delta d_k / D$.</p>
+  <p>Prosedur kendali mutu tabel amortisasi empat gerbang (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan fungsi <code>MIN</code> untuk menentukan berapa porsi pembayaran yang masuk ke bunga tertunda dan bunga baru, sisanya otomatis mengurangi saldo pokok. [S1] [S4]</p>
+  <p>Jalankan keempat pemeriksaan secara berurutan pada setiap tabel baru maupun tabel modifikasi pasca-intervensi.</p>
+  <ul>
+    <li>Centang ΣP_t dan ΣI_t di baris total bawah tabel.</li>
+    <li>Centang rasio 1 + i pada minimal dua pasang baris berurutan.</li>
+    <li>Centang B_k tengah dan B_n akhir.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada baris hari ke-60, <code>=A3-A2</code> menghasilkan 60 hari, bunga Rp200.000,00 terpotong lunas dari setoran Rp4.000.000,00, dan saldo turun menjadi Rp6.200.000,00. Latihan: Simulasikan setoran kecil Rp100.000,00 di hari ke-60 (kurang dari bunga) untuk memantau kantong bunga tertunda Rp100.000,00.</p>
+  <p>Tabel yang lulus keempat gerbang audit dijamin konsisten secara akuntansi dan matematis tanpa risiko selisih tersembunyi.</p>
+  <ul>
+    <li>Terapkan daftar periksa ini pada tabel KPR 10 tahun buatan sendiri.</li>
+    <li>Lanjutkan ke Bab 17 untuk menggabungkan amortisasi dengan pelunasan alternatif.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan sistem <em>core banking</em> untuk transaksi harian berjumlah ribuan.</p>
+  <p>Dikhususkan bagi audit aritmetika skedul, bukan audit kepatuhan hukum perjanjian kredit.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dan menyiapkan keahlian perancangan tabel audit di Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung selisih hari dengan asumsi setiap bulan 30 hari padahal tanggal pada lembar kerja berformat kalender aktual.</p>
+  <p>Menutup Bab 16 dan membuka variasi gabungan lintas metode di Bab 17.</p>
+
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Konstruksi Tabel Skedul Pinjaman dan Audit Pembulatan Akhir</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas tata kelola perancangan templat skedul profesional, pengendalian pembulatan per baris, penyesuaian cicilan terakhir, dan uji ketahanan formula.</p>
+<summary><h2>Bab 17: Gabungan Amortisasi dan Pelunasan Alternatif</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memadukan amortisasi klasik dengan reset suku bunga, sinking fund, grace period, dan konsolidasi pinjaman. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Arsitektur lembar kerja profesional: pemisahan input, mesin hitung, dan ringkasan</h3></summary>
+  <summary><h3>A. Amortisasi dengan reset suku bunga di tahun ke-k</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menata struktur lembar kerja amortisasi dalam tiga zona terpisah agar bebas kesalahan pengeditan dan mudah dibaca pihak lain.</p>
+  <p>Menghitung ulang cicilan R_2 ketika suku bunga berubah dari i_1 menjadi i_2 mulai periode k+1.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Zona Ringkasan Eksekutif (KPI: $R$, $I_{\text{tot}}$, $T$, APR, dan status cek integritas).</li>
-      <li>Zona Input Parameter yang diberi penanda warna khusus dan validasi data.</li>
-      <li>Zona Mesin Skedul berisi seluruh baris $t=0$ hingga $t=n$ tanpa satu pun angka diketik manual.</li>
-      <li>Penerapan nama rentang (<em>Named Ranges</em>) untuk keterbacaan formula.</li>
+    <li>Segmen pertama (1..k) dihitung memakai i_1 dan tenor penuh n.</li>
+    <li>Saldo tepat saat reset adalah B_k = R_1 · a_{n-k, i_1}.</li>
+    <li>Segmen kedua (k+1..n) mengamortisasi B_k memakai suku bunga baru i_2.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap sel rumus di zona skedul hanya merujuk pada zona input melalui referensi absolut (misal <code>$C$5</code>) atau baris tepat di atasnya.</p>
+  <p>R_1 = L / a_{n, i_1};  B_k = R_1 · a_{n-k, i_1};  R_2 = B_k / a_{n-k, i_2} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan 6 input inti di baris 3-8, letakkan 4 indikator cek integritas tepat di sampingnya, dan mulai header tabel skedul pada baris 12 ke bawah dengan fitur <em>freeze panes</em>. [S2] [S3]</p>
+  <p>Bagi waktu menjadi dua rezim bunga, bawa saldo akhir rezim pertama sebagai pokok pembuka rezim kedua, lalu hitung R_2.</p>
+  <ul>
+    <li>Hitung R_1 menggunakan n penuh dan i_1.</li>
+    <li>Hitung saldo B_k di titik reset.</li>
+    <li>Hitung R_2 menggunakan sisa tenor (n - k) dan i_2.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat pengguna mengubah tenor dari 180 ke 120 bulan pada satu sel input, seluruh 4 KPI di atas dan baris skedul otomatis berhenti di $B_{120}=0$. Latihan: Terapkan validasi data agar sel input bunga menolak nilai negatif atau lebih dari 100%.</p>
+  <p>Pinjaman L = 150.000, n = 6 tahun, i_1 = 7% (tahun 1–2) lalu reset menjadi i_2 = 9% (tahun 3–6): R_1 = 31.469,37, saldo B_2 = 106.593,40, dan cicilan baru tahun 3–6 melonjak menjadi R_2 = 32.902,04.</p>
+  <ul>
+    <li>Hitung kenaikan cicilan R_2 - R_1 dalam nominal dan persen.</li>
+    <li>Ulangi bila bunga reset turun dari 7% menjadi 6%.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada perancangan tata letak spreadsheet fungsional; tidak membahas estetika desain grafis dashboard.</p>
+  <p>Satu kali reset suku bunga terjadwal; reset berulang tiap tahun menggunakan pola rekursif sama.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menyempurnakan tabel dasar Bab 4 menjadi produk kerja yang siap dipakai ulang di Bab 18-20.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur angka input langsung di dalam formula baris (misal <code>=B12*0.0075</code>), sehingga saat suku bunga berubah hanya sebagian baris yang diperbarui.</p>
+  <p>Melanjutkan perbandingan skema ke pelunasan alternatif sinking fund di subbab 17B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Kebijakan pembulatan bunga dan cicilan per baris (round-to-rupiah/sen)</h3></summary>
+  <summary><h3>B. Perbandingan biaya amortisasi vs sinking fund</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membandingkan dampak pembulatan di tingkat tampilan (format angka) terhadap pembulatan nilai tersimpan memakai fungsi <code>ROUND</code>.</p>
+  <p>Membandingkan total beban tahunan antara amortisasi standar dan kombinasi bunga saja + dana pelunasan (sinking fund).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Perbedaan kritis antara membulatkan tampilan sel versus membulatkan nilai komputasi dengan <code>ROUND(x, 0)</code> atau <code>ROUND(x, 2)</code>.</li>
-      <li>Bagaimana pembulatan nilai tersimpan mencegah selisih '1 rupiah hantu' saat tabel dicetak dan dijumlahkan manual.</li>
-      <li>Penggunaan <code>ROUND(i * B_{t-1}, 2)</code> dan <code>ROUND(R, 2)</code> secara konsisten.</li>
-      <li>Pemantauan akumulasi selisih pembulatan pada baris akhir $t=n$.</li>
+    <li>Pada sinking fund, debitur membayar bunga tetap L·i ke kreditur dan menyetor D = L / s_{n,s} ke rekening cadangan.</li>
+    <li>Jika suku bunga tabungan s sama dengan bunga pinjaman i, kedua skema memiliki pembayaran tahunan identik.</li>
+    <li>Dalam praktik nyata s &lt; i sehingga amortisasi standar hampir selalu lebih murah.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada kebijakan pembulatan presisi $d$ desimal: $I_t^* = \text{ROUND}(i B_{t-1}^*, d)$, $P_t^* = R_t^* - I_t^*$, dan $B_t^* = B_{t-1}^* - P_t^*$.</p>
+  <p>R_am = L / a_{n,i};  Total_SF = L · i + L / s_{n,s} (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan jumlah desimal $d$ (0 untuk rupiah penuh, 2 untuk sen) di satu sel konfigurasi, lalu bungkus rumus bunga dan cicilan reguler dalam fungsi <code>ROUND</code>. [S2] [S3]</p>
+  <p>Hitung total kas keluar tahunan kedua metode, lalu bandingkan selisihnya terhadap spread (i - s).</p>
+  <ul>
+    <li>Hitung R_am = L / a_{n,i}.</li>
+    <li>Hitung setoran dana cadangan D = L / s_{n,s} dan tambahkan bunga L · i.</li>
+    <li>Simpulkan metode termurah berdasar tanda (Total_SF - R_am).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila $I_t = \text{Rp1.234.567,44}$ dibulatkan hanya di tampilan, jumlah 12 baris dapat tampak meleset Rp3,00 dari hasil penjumlahan manual. Memakai <code>ROUND(..., 0)</code> membuat seluruh penjumlahan cetak 100% cocok. Latihan: Ukur selisih $B_{24}$ antara tanpa <code>ROUND</code> dan dengan <code>ROUND(..., 0)</code>.</p>
+  <p>Pinjaman L = 100.000, n = 5, bunga pinjaman i = 10%, imbal hasil sinking fund s = 6%: amortisasi menuntut 26.379,75/tahun. Sinking fund menuntut bunga 10.000 + setoran 17.739,64 = 27.739,64/tahun — lebih mahal 1.359,89 setiap tahun.</p>
+  <ul>
+    <li>Buktikan secara numerik bahwa bila s = 10%, Total_SF tepat sama dengan R_am.</li>
+    <li>Kapan perusahaan tetap memilih struktur mirip sinking fund (misal untuk obligasi)?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembulatan khusus akuntansi perbankan berbasis <em>banker's rounding</em> (<em>round half to even</em>).</p>
+  <p>Tidak memasukkan risiko gagal bayar atau pajak bunga rekening sinking fund.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan analisis bias pembulatan Bab 3B ke tingkat baris penuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan kolom tabel tercetak dengan kalkulator lalu bingung mengapa hasilnya berbeda beberapa rupiah dari baris <code>TOTAL</code> Excel.</p>
+  <p>Memperkaya pilihan struktur pelunasan sebelum menggabungkan grace period dan setoran ekstra di 17C.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Penyesuaian otomatis angsuran terakhir $R_n$ agar saldo tepat nol</h3></summary>
+  <summary><h3>C. Menggabungkan grace period dengan pembayaran ekstra</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Merumuskan logika kondisional baris penutup sehingga berapa pun residu pembulatan yang terkumpul, saldo akhir $B_n$ selalu persis 0,00.</p>
+  <p>Memodelkan strategi mitigasi beban bunga setelah masa tenggang berakhir melalui setoran ekstra E.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Formula khusus baris terakhir $t=n$: $P_n = B_{n-1}$ dan $R_n = B_{n-1} + I_n$.</li>
-      <li>Generalisasi ke seluruh baris memakai <code>IF(t=n, B_{t-1}+I_t, R)</code>.</li>
-      <li>Pemeriksaan besaran penyesuaian $|R_n - R|$ agar tidak menyembunyikan kesalahan formula besar.</li>
-      <li>Pengaturan otomatis ketika tenor $n$ diubah secara dinamis.</li>
+    <li>Masa tenggang (terutama kapitalisasi) memperbesar saldo B_g.</li>
+    <li>Setoran ekstra E saat bisnis kembali pulih dapat langsung memangkas kelebihan pokok akibat kapitalisasi.</li>
+    <li>Menyetor tepat sebesar bunga yang terkapitalisasi (L* - L) mengembalikan saldo ke pokok awal.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Formula pembayaran kondisional: $R_t = \begin{cases} R^* & \text{jika } t \lt n \\ B_{t-1}^* + I_t^* & \text{jika } t = n \end{cases}$, yang menjamin $B_n^* = 0$ tepat.</p>
+  <p>B_g* = L(1 + i)^g - E (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan formula kondisional di kolom pembayaran dan pasang ambang peringatan bila $|R_n - R^*|$ melebihi Rp10.000,00 (tanda adanya kesalahan input, bukan sekadar pembulatan). [S1] [S3]</p>
+  <p>Hitung saldo pasca-tenggang L*, kurangkan setoran pemulihan E, lalu tentukan ulang cicilan atau sisa tenor.</p>
+  <ul>
+    <li>Hitung selisih kapitalisasi ΔL = L(1 + i)^g - L.</li>
+    <li>Evaluasi opsi melunasi ΔL sekaligus saat usaha mulai menghasilkan kas.</li>
+    <li>Hitung sisa bunga yang dapat dihemat selama sisa tenor m.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada skedul 24 bulan dengan cicilan bulat Rp4.707.347,00, formula baris ke-24 otomatis menyesuaikan $R_{24}$ menjadi sekitar Rp4.707.353,00 (selisih ~Rp6,00) dan menghasilkan $B_{24}=0{,}00$. Latihan: Tulis formula Google Sheets yang memadukan <code>IF</code> dan <code>ROUND</code> untuk baris $t=1\dots 360$.</p>
+  <p>Pada contoh Bab 7B (L = 100.000, i = 8%, g = 2 kapitalisasi → L* = 116.640,00), jika debitur langsung menyetor ekstra E = 16.640 di t = 2, saldo kembali tepat ke 100.000 dan cicilan turun kembali ke 25.045,65.</p>
+  <ul>
+    <li>Hitung penghematan total bunga dari tindakan pemulihan E = 16.640 di atas.</li>
+    <li>Bandingkan efeknya jika dana 16.640 baru disetorkan 2 tahun kemudian (t = 4).</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Jika selisih $R_n - R^*$ sangat besar (ribuan hingga jutaan rupiah), periksa kembali pembulatan suku bunga $i$ atau mode <code>BEGIN/END</code>.</p>
+  <p>Diasumsikan dana E tersedia tunai saat periode tenggang selesai.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menjamin syarat penutupan tabel $B_n=0$ yang diminta oleh Cek Integritas Bab 4E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghapus sisa Rp5,93 di $B_{24}$ dengan mengetik angka 0 manual, sehingga merusak konsistensi $\sum P_t = L$.</p>
+  <p>Strategi penataan utang berlanjut ke konsolidasi dua pinjaman berbeda bunga di subbab 17D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Pencegahan bug klasik spreadsheet: tanda minus, sel kosong, dan tenor melampaui batas</h3></summary>
+  <summary><h3>D. Menggabungkan dua pinjaman berbeda bunga menjadi satu</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi dan mengeliminasi empat galat teknis paling umum ketika skedul amortisasi diadaptasi untuk berbagai tenor $n$.</p>
+  <p>Menghitung suku bunga efektif ekuivalen hasil penggabungan (konsolidasi) dua utang berbeda.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Menyembunyikan baris $t > n$ dengan <code>IF(t > $n, "", ...)</code> agar tidak muncul saldo negatif.</li>
-      <li>Penggunaan <code>IFERROR</code> hanya untuk baris kosong terencana, bukan menyembunyikan kesalahan rumus.</li>
-      <li>Pencegahan referensi melingkar (<em>circular reference</em>).</li>
-      <li>Uji ketahanan pada tiga kondisi ekstrem: $i=0\%$, $n=1$, dan $n=360$.</li>
+    <li>Menjumlahkan dua pokok menjadi L_tot = L_1 + L_2 dan dua cicilan menjadi R_tot = R_1 + R_2.</li>
+    <li>Suku bunga efektif gabungan i_eq bukan rata-rata aritmetika sederhana, melainkan rata-rata tertimbang melalui persamaan anuitas.</li>
+    <li>Berguna sebagai patokan saat mencari satu pinjaman konsolidasi baru.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat perlindungan batas: untuk setiap $t > n$, keluaran baris wajib kosong/nol dan tidak ikut menambah error pada fungsi <code>SUM</code>.</p>
+  <p>L_1 + L_2 = (R_1 + R_2) · a_{n, i_eq} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan pengujian kotak hitam (<em>black-box test</em>) dengan memasukkan tiga kasus ekstrem ($i=0\%$, $n=1$, $n=360$) lalu pastikan tidak ada satu pun galat <code>#DIV/0!</code>, <code>#VALUE!</code>, atau <code>#NUM!</code> yang muncul. [S2] [S4]</p>
+  <p>Hitung total pokok dan total angsuran saat ini, lalu selesaikan i_eq secara numerik; setiap tawaran konsolidasi baru wajib memberi bunga di bawah i_eq.</p>
+  <ul>
+    <li>Hitung R_1 dan R_2 untuk masing-masing pinjaman pada tenor pembanding sama.</li>
+    <li>Jumlahkan L_tot dan R_tot.</li>
+    <li>Cari i_eq dengan interpolasi atau fungsi RATE(n, -R_tot, L_tot).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=0\%$, rumus klasik $L i/(1-(1+i)^{-n})$ menghasilkan <code>#DIV/0!</code>; gunakan <code>IF(i=0, L/n, PMT(...))</code> untuk menanganinya dengan aman. Latihan: Modifikasi rumus skedul Anda agar tetap mulus ketika $n=1$ bulan.</p>
+  <p>Pinjaman 1: 60.000 (10%, 4 thn) + Pinjaman 2: 40.000 (12%, 4 thn) memberi total cicilan 32.097,63/tahun. Suku bunga efektif gabungan adalah i_eq = 10,80%.</p>
+  <ul>
+    <li>Bandingkan i_eq tersebut dengan rata-rata tertimbang sederhana (0,6×10% + 0,4×12% = 10,80%).</li>
+    <li>Apakah tawaran konsolidasi satu bank berbunga 10,5% tanpa provisi layak diambil?</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penanganan error makro atau integrasi API perbankan.</p>
+  <p>Menyederhanakan kedua utang agar memiliki sisa tenor n yang sama.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Melengkapi daftar cek teknis sebelum templat digunakan untuk simulasi kasus nyata.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan <code>IFERROR(rumus, 0)</code> secara menyeluruh sehingga galat formula serius tertutupi diam-diam oleh angka nol.</p>
+  <p>Menyiapkan pembaca beralih dari topik pinjaman ke valuasi obligasi dan penyusutan di subbab 17E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Membangun tabel ringkasan tahunan dari skedul bulanan</h3></summary>
+  <summary><h3>E. Batas peralihan ke valuasi obligasi dan penyusutan</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Meringkas skedul bulanan yang panjang (misal 180-360 baris) ke dalam tabel tahunan yang ringkas menggunakan fungsi <code>SUMIFS</code>.</p>
+  <p>Menjelaskan keterkaitan matematika amortisasi pinjaman dengan valuasi obligasi dan jadwal penyusutan aset.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penambahan kolom penanda tahun: <code>Tahun = ROUNDUP(t/12, 0)</code>.</li>
-      <li>Agregasi pokok tahunan, bunga tahunan, dan total bayar tahunan dengan <code>SUMIFS</code>.</li>
-      <li>Saldo akhir tahun diambil dari baris bulan ke-$12k$ menggunakan <code>INDEX/MATCH</code> atau <code>XLOOKUP</code>.</li>
-      <li>Verifikasi bahwa jumlah seluruh tahun kembali sama dengan jumlah total skedul bulanan.</li>
+    <li>Amortisasi premi/diskonto obligasi memakai prinsip bunga efektif yang identik dengan amortisasi utang.</li>
+    <li>Perbedaannya terletak pada arus kas: obligasi membayar kupon tetap lalu melunasi nominal di akhir (mirip balloon).</li>
+    <li>Jadwal penyusutan (depreciation) membagi harga perolehan aset tetap sebagai beban akuntansi, bukan arus kas utang.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total pokok tahun ke-$k$: $\sum_{t=12(k-1)+1}^{12k} P_t$; saldo akhir tahun ke-$k$: $B_{12k}$.</p>
+  <p>Obligasi: P = Fr · a_{n,i} + C · v^n (identik struktur dengan persamaan balloon Bab 10C) (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel 15 baris (untuk KPR 15 tahun) di sebelah kanan skedul, gunakan <code>SUMIFS</code> berbasis kolom <code>Tahun</code>, dan cek bahwa kolom Total Pokok Tahunan tepat berjumlah $L$. [S1] [S3]</p>
+  <p>Tandai perbedaan istilah: pokok pinjaman menjadi nilai buku obligasi, bunga menjadi kupon/biaya bunga efektif, dan sisa saldo nol menjadi penebusan nominal.</p>
+  <ul>
+    <li>Petakan variabel (L, R, i, B_t) ke konteks obligasi (P, Fr, y, BV_t).</li>
+    <li>Pisahkan laporan arus kas utang dari beban penyusutan non-kas pada analisis pajak.</li>
+    <li>Rujuk buku lanjutan cabang 03 untuk pendalaman obligasi dan penyusutan.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada KPR 15 tahun ($L=500\text{ jt}, i=0{,}75\%$), tabel ringkasan menampilkan secara jelas bahwa pada Tahun 1 debitur membayar bunga jauh lebih besar daripada pokok, sedangkan pada Tahun 15 hampir seluruh cicilan menjadi pokok. Latihan: Tambahkan kolom persentase pokok lunas kumulatif per tahun.</p>
+  <p>Struktur obligasi 5 tahun kupon 8% (nilai nominal 100.000) sama persis secara matematis dengan pinjaman balloon 100.000 dengan bunga saja.</p>
+  <ul>
+    <li>Identifikasi satu perbedaan utama antara jadwal penyusutan garis lurus dan skedul pokok tetap.</li>
+    <li>Lanjutkan ke Bab 18 untuk kajian kasus terpadu lima tahun.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Asumsi tahun ke-1 dimulai tepat dari periode $t=1$ (tidak dipotong tahun kalender Januari-Desember).</p>
+  <p>Batas cakupan berakhir pada pengantar konseptual; perhitungan obligasi &amp; penyusutan penuh berada di Buku 11–12.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan agregasi rentang Bab 5C-5D ke penyajian laporan tahunan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan kolom Saldo Akhir dalam tabel ringkasan tahunan (saldo adalah variabel stok, bukan arus kas sehingga tidak boleh dijumlahkan).</p>
+  <p>Menutup Bab 17 sebagai jembatan terakhir menuju kajian kasus menyeluruh pada Bab 18.</p>
+
   </details>
 
-  <details>
-  <summary><h3>F. Daftar periksa audit akhir sebelum distribusi templat skedul</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menetapkan protokol 6 titik audit final untuk memastikan berkas skedul bebas dari kesalahan aritmetika maupun pelanggaran asumsi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Cek 1: $\sum P_t = L$ dan $B_n = 0{,}00$.</li>
-      <li>Cek 2: $\sum R_t = \sum I_t + \sum P_t$.</li>
-      <li>Cek 3: kecocokan 3 titik saldo dengan rumus prospektif/retrospektif.</li>
-      <li>Cek 4: batas kewajaran penyesuaian cicilan terakhir $|R_n - R^*|$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cek 5: uji kasus $i=0\%$ dan $n=1$. Cek 6: dokumentasi jelas atas basis hari, konvensi akhir bulan, dan satuan mata uang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai keenam cek pada satu panel <code>STATUS AUDIT</code> di pojok kanan atas templat memakai formula otomatis yang berubah menjadi teks <code>LULUS</code> hanya bila seluruh kondisi bernilai <code>TRUE</code>. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Panel status menampilkan <code>LULUS</code> bila <code>AND(ABS(sum_P - L)&lt;0.01, ABS(B_n)&lt;0.01, ...)</code> terpenuhi. Latihan: Lakukan audit 6 titik pada skedul Bab 18 dan Bab 19.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Audit ini berlaku untuk integritas matematis berkas; aspek kepatuhan regulasi konsumen ditinjau terpisah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 sebagai prasyarat sebelum menyusun dua studi kasus besar (Bab 18 dan Bab 19).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengirimkan templat skedul ke pengguna akhir tanpa mengunci sel formula atau tanpa menyertakan panel cek otomatis.</p>
-  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi Kasus Kredit Kendaraan Bermotor dan Bunga Flat vs. Efektif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan seluruh prinsip skedul pinjaman pada kasus nyata kredit kendaraan bermotor (KKB), membedah bunga flat, TDP, dan konversi ke bunga efektif.</p>
+<summary><h2>Bab 18: Kajian Kasus Pinjaman Usaha Lima Tahun</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh keterampilan Buku 10 dalam satu kajian kasus kredit modal kerja usaha lima tahun beserta skenario intervensi dan uji tekanan. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Anatomi penawaran KKB: OTR, TDP, DP murni, dan pokok utang</h3></summary>
+  <summary><h3>A. Spesifikasi kredit modal kerja dan pilihan skema</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Membedah brosur simulasi kredit kendaraan bermotor untuk mengekstrak pokok pembiayaan sebenarnya ($L$).</p>
+  <p>Mendokumentasikan parameter kontrak kredit modal kerja 5 tahun dan memilih skema amortisasi dasar.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Definisi harga OTR (<em>On The Road</em>).</li>
-      <li>Perbedaan DP murni dan TDP (<em>Total Down Payment</em>) yang mencakup angsuran pertama (ADDM), provisi, admin, dan asuransi.</li>
-      <li>Skema ADDB (<em>Angsuran Dibayar Di Belakang</em>) vs. ADDM (<em>Angsuran Dibayar Di Muka</em>).</li>
-      <li>Penghitungan nilai pokok yang benar-benar dibiayai perusahaan pembiayaan.</li>
+    <li>Plafon pinjaman L = 100.000, suku bunga efektif tahunan i = 8%, tenor n = 5 tahun.</li>
+    <li>Pembayaran dilakukan tahunan di akhir periode (ordinary annuity).</li>
+    <li>Skema dasar menggunakan amortisasi angsuran tetap agar beban arus kas usaha mudah diprediksi.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada skema ADDM, pembayaran awal di $t=0$ mencakup $DP + R + F_{\text{tunai}}$, sehingga sisa pokok yang diamortisasi sebanyak $n-1$ kali adalah $L_{\text{sisa}} = P_0 - DP - R$ (atau seluruhnya berbasis $\ddot{a}_{\overline{n}|i}$).</p>
+  <p>R = 100.000 / a_{5, 0,08} = 25.045,65 (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tanyakan rincian komponen TDP sebelum membandingkan dua brosur diler; pisahkan biaya asuransi kendaraan agar tidak bercampur dengan pokok atau bunga. [S4] [S2]</p>
+  <p>Verifikasi tidak ada provisi pemotongan awal sehingga dana bersih NP = L = 100.000 sebelum menyusun skedul.</p>
+  <ul>
+    <li>Tetapkan tujuan penggunaan dana modal kerja dan kapasitas bayar usaha.</li>
+    <li>Pilih skema angsuran tetap sebagai skenario dasar (baseline).</li>
+    <li>Catat parameter lengkap untuk diuji terhadap intervensi ekstra (18C) dan kenaikan bunga (18D).</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mobil OTR Rp300.000.000,00, DP 20% (Rp60 juta), $L = \text{Rp240.000.000,00}$. Bila skema ADDM, angsuran bulan pertama langsung masuk ke TDP sehingga sisa cicilan tinggal 35 bulan lagi setelah serah terima unit. Latihan: Hitung pokok bersih bila asuransi Rp15 juta dikapitalisasi ke pokok.</p>
+  <p>Dengan L = 100.000, i = 8%, dan n = 5, cicilan tahunan tetap sebesar R = 25.045,65 dan total bunga dasar diproyeksikan sebesar 25.228,23.</p>
+  <ul>
+    <li>Hitung rasio total bunga terhadap pokok awal (25,23%).</li>
+    <li>Siapkan templat lima kolom kosong untuk diisi pada subbab 18B.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perbandingan tarif premi asuransi TLO versus <em>all-risk</em> secara rinci.</p>
+  <p>Fokus pada satu fasilitas kredit tunggal dalam mata uang rupiah.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 2C (anuitas di muka) dan Bab 9D (total kas awal).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung suku bunga efektif dari TDP penuh tanpa memisahkan uang muka, asuransi, dan biaya admin.</p>
+  <p>Spesifikasi dasar ini menjadi fondasi penyusunan tabel penuh di subbab 18B.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Rumus cicilan bunga flat dan mengapa tidak mencerminkan bunga efektif</h3></summary>
+  <summary><h3>B. Penyusunan skedul amortisasi penuh dan audit 4 identitas</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menghitung angsuran bulanan dari tawaran bunga <em>flat</em> $r_f$ dan membuktikan mengapa nilainya hampir dua kali lipat bunga efektif.</p>
+  <p>Menyelesaikan tabel amortisasi lengkap t = 0..5 dan memverifikasi keempat gerbang audit Bab 16.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Rumus angsuran <em>flat</em>: $R_{\text{flat}} = L/n + L \cdot r_f / 12$.</li>
-      <li>Mengapa bunga <em>flat</em> selalu mengalikan pokok awal $L$ meski saldo terus berkurang.</li>
-      <li>Aproksimasi cepat: $i_{\text{eff}} \approx \frac{2 n}{n + 1} r_f$.</li>
-      <li>Visualisasi perbandingan bunga bulanan tetap vs. bunga efektif atas saldo menurun.</li>
+    <li>Hitung berturut-turut I_t, P_t, dan B_t dari baris 1 hingga baris 5.</li>
+    <li>Sesuaikan baris ke-5 bila timbul galat pembulatan sen.</li>
+    <li>Audit jumlah pokok, jumlah bunga, rasio pertumbuhan pokok, dan saldo penutup.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Total bunga <em>flat</em> selama $T = n/12$ tahun adalah $I_{\text{flat}} = L \cdot r_f \cdot T$, dan cicilan bulanan $R_{\text{flat}} = (L + I_{\text{flat}}) / n$.</p>
+  <p>Audit wajib: ΣP_t = 100.000,00; ΣI_t = 5R - 100.000; P_t/P_{t-1} = 1,08; B_5 = 0,00 (Vaaler, Harper, &amp; Daniel, 2019).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $R_{\text{flat}}$ dari brosur, lalu hitung suku bunga efektif bulanan sebenarnya dengan <code>=RATE(n, -R_flat, L)*12</code>. [S1] [S4]</p>
+  <p>Susun baris t = 1..5 lengkap, lalu isi baris total di kaki tabel untuk menguji keempat identitas secara bersamaan.</p>
+  <ul>
+    <li>Baris 1: I_1 = 8.000,00; P_1 = 17.045,65; B_1 = 82.954,35.</li>
+    <li>Baris 2: I_2 = 6.636,35; P_2 = 18.409,30; B_2 = 64.545,05.</li>
+    <li>Baris 5: tutup saldo tepat pada B_5 = 0,00.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $L=\text{Rp240.000.000,00}$, $n=36$ bulan, bunga <em>flat</em> $r_f = 5\%$ p.a. memberi total bunga Rp36.000.000,00 dan $R_{\text{flat}} = \text{Rp7.666.666,67}$/bulan. Hasil <code>RATE</code> menunjukkan bunga efektif sebenarnya sebesar ~9,31% p.a. (hampir dua kali lipat angka <em>flat</em>!). Latihan: Gunakan aproksimasi $\frac{2n}{n+1}r_f$ untuk menaksir nilainya.</p>
+  <p>Pada akhir tahun ke-2 saldo tepat B_2 = 64.545,06. Total pokok ΣP_t = 100.000,00 dan total bunga ΣI_t = 25.228,23 — lulus penuh 4 identitas audit.</p>
+  <ul>
+    <li>Verifikasi rasio P_2 / P_1 = 18.409,30 / 17.045,65 = 1,0800.</li>
+    <li>Periksa saldo prospektif B_2 = R · a_{3, 0,08}.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Aproksimasi $\frac{2n}{n+1}r_f$ makin meleset pada tenor sangat panjang atau bunga tinggi; selalu verifikasi dengan <code>RATE</code>.</p>
+  <p>Menyajikan skenario dasar tanpa gangguan arus kas maupun perubahan bunga.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan definisi bunga <em>flat</em> Bab 1C ke teknik numerik Bab 15B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan tawaran KKB bunga <em>flat</em> 5% secara langsung dengan KPR bunga efektif 8% dan menyimpulkan KKB jauh lebih murah.</p>
+  <p>Saldo B_2 dari tabel teraudit ini dipakai pada kedua skenario perubahan di 18C dan 18D.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menyusun skedul amortisasi efektif ekuivalen untuk KKB bunga flat</h3></summary>
+  <summary><h3>C. Skenario intervensi: setoran ekstra Rp20.000 di akhir tahun ke-2</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menerjemahkan satu cicilan <em>flat</em> ke dalam tabel amortisasi efektif standar agar debitur tahu sisa pokok sebenarnya saat ingin melunasi dini.</p>
+  <p>Mengevaluasi dampak penyetoran surplus usaha 20.000 pada t = 2 dengan opsi recasting (tenor tetap 5 tahun).</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Penggunaan $i_{\text{eff}}$ bulanan hasil <code>RATE</code> untuk menjalankan rekurensi $I_t = i_{\text{eff}} B_{t-1}$.</li>
-      <li>Perbedaan antara saldo akuntansi efektif $B_t$ dan perhitungan sisa pokok sederhana versi konsumen.</li>
-      <li>Dampak aturan <em>Rule of 78s</em> (bila masih digunakan pada sebagian kredit lama) versus metode efektif.</li>
-      <li>Uji penutupan $B_n = 0$ tepat di bulan terakhir.</li>
+    <li>Saldo reguler B_2 berkurang langsung menjadi B_2* = B_2 - 20.000.</li>
+    <li>Sisa tenor 3 tahun dipertahankan sehingga cicilan tahun 3–5 turun.</li>
+    <li>Mengurangi beban bunga sekaligus memperlonggar likuiditas usaha.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada metode efektif ekuivalen: $I_t = i_{\text{eff}}/12 \cdot B_{t-1}$, $P_t = R_{\text{flat}} - I_t$, dan $B_t = B_{t-1} - P_t$.</p>
+  <p>R_baru = (B_2 - 20.000) / a_{3, 0,08} (Zutter &amp; Smart, 2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Isi sel bunga periodik dengan keluaran <code>RATE(n, -R_flat, L)</code> tanpa pembulatan kasar, lalu jalankan rekurensi 6 kolom seperti Bab 4. [S1] [S2]</p>
+  <p>Kurangkan 20.000 dari saldo B_2 hasil 18B, lalu hitung ulang cicilan tetap untuk 3 tahun tersisa dan hitung total bunga baru.</p>
+  <ul>
+    <li>Hitung B_2* = B_2 - 20.000.</li>
+    <li>Hitung R_baru untuk tahun ke-3, ke-4, dan ke-5.</li>
+    <li>Hitung total bunga skenario intervensi dan bandingkan terhadap baseline 18B.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus Bab 18B ($L=240\text{ jt}, n=36, R=\text{Rp7.666.666,67}$), di bulan ke-1 bunga efektif adalah Rp1.862.000-an (bukan Rp1.000.000,00). Setelah 12 bulan, sisa pokok efektif lebih tinggi dibanding dugaan linear 2/3 pokok awal. Latihan: Hitung saldo efektif $B_{12}$ dan bandingkan dengan $240 \times 24/36 = 160\text{ jt}$.</p>
+  <p>Saldo turun dari 64.545,06 menjadi B_2* = 44.545,06. Cicilan tahun 3–5 turun tajam menjadi 17.284,98/tahun. Total bunga keseluruhan turun menjadi 21.946,22, menghemat 3.282,01.</p>
+  <ul>
+    <li>Hitung perkiraan penghematan waktu bila cicilan lama 25.045,65 dipertahankan tetap setelah setoran 20.000.</li>
+    <li>Jelaskan syarat dana darurat usaha sebelum memutuskan menyetor ekstra 20.000.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Kontrak pembiayaan konsumen aktual di Indonesia tunduk pada klausul akad masing-masing perusahaan pembiayaan.</p>
+  <p>Tidak memperhitungkan biaya penalti pelunasan sebagian.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kepada debitur mengapa pelunasan dini KKB terasa lebih mahal dari sisa jumlah cicilan dikurangi bunga rata-rata.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung sisa pokok KKB setelah separuh tenor sebagai tepat $L/2$; pada bunga efektif porsi awal didominasi bunga.</p>
+  <p>Memberikan kontras positif terhadap skenario tekanan kenaikan bunga pada subbab 18D.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Analisis skema kredit kendaraan dengan bunga promo 0% vs. diskon tunai</h3></summary>
+  <summary><h3>D. Skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Menentukan secara objektif apakah lebih menguntungkan mengambil promo 'bunga 0%' atau mengambil diskon pembelian tunai plus pinjaman normal.</p>
+  <p>Mengukur dampak kenaikan suku bunga +2% pada tahun 3–5 terhadap cicilan tahunan dan total bunga pinjaman.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Mengidentifikasi biaya tersembunyi pada promo bunga 0% (kehilangan diskon tunai, admin lebih tinggi, DP lebih besar).</li>
-      <li>Memperlakukan diskon tunai yang hilang sebagai <em>finance charge</em> implisit $F$.</li>
-      <li>Menghitung APR implisit dari skema promo 0%.</li>
-      <li>Pengambilan keputusan berdasarkan nilai sekarang arus kas.</li>
+    <li>Asumsi bunga mengambang naik dari 8% menjadi 10% mulai t = 3.</li>
+    <li>Saldo awal rezim bunga baru adalah B_2 dari skedul dasar 18B.</li>
+    <li>Kenaikan cicilan harus dapat diserap oleh margin laba usaha.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika harga tunai setelah diskon adalah $P_{\text{tunai}}$ dan harga promo 0% adalah $P_{\text{promo}}$, maka bunga implisit tersembunyi setara dengan $F = P_{\text{promo}} - P_{\text{tunai}}$.</p>
+  <p>R_stress = B_2 / a_{3, 0,10} (Broverman, 2017).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung cicilan promo 0% dari $P_{\text{promo}} - DP$, lalu masukkan pokok riil $P_{\text{tunai}} - DP$ ke dalam fungsi <code>=RATE(n, -R_promo, P_tunai - DP)*12</code>. [S4] [S2]</p>
+  <p>Hitung ulang anuitas untuk sisa 3 tahun menggunakan saldo B_2 dan bunga 10%, lalu hitung tambahan total biaya bunga.</p>
+  <ul>
+    <li>Gunakan B_2 = 64.545,05 sebagai saldo pembuka tahun ke-3.</li>
+    <li>Hitung R_stress = B_2 / a_{3, 0,10}.</li>
+    <li>Bandingkan total bunga skenario tekanan terhadap baseline 18B.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mobil OTR Rp300 juta; beli tunai diskon Rp20 juta ($P_{\text{tunai}}=280\text{ jt}$). Promo 0% 24 bulan tanpa diskon ($DP=60\text{ jt}$) memberi cicilan Rp10.000.000,00/bulan. Pokok riil sebenarnya Rp220 juta, sehingga <code>RATE(24, -10000000, 220000000)*12</code> mengungkap bunga implisit sekitar 8,5% p.a. Latihan: Cari titik di mana diskon tunai membuat promo 0% tepat sama murahnya dengan kredit bank 7,5% p.a.</p>
+  <p>Kenaikan bunga menjadi 10% mendorong cicilan tahun 3–5 naik dari 25.045,65 menjadi R_stress = 25.954,52 (+908,88/tahun). Total bunga keseluruhan membengkak menjadi 27.954,86 (+2.726,63).</p>
+  <ul>
+    <li>Hitung bagaimana setoran ekstra 20.000 di t = 2 (seperti 18C) mampu meredam dampak kenaikan bunga 10%.</li>
+    <li>Tentukan berapa margin cadangan kas tahunan minimum yang harus disiapkan pemilik usaha.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan perbedaan nilai jual kembali kendaraan atau manfaat likuiditas dana tunai.</p>
+  <p>Kenaikan bunga hanya dimodelkan satu kali di awal tahun ke-3.</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep <em>finance charge</em> implisit dari Bab 15A ke keputusan konsumen sehari-hari.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Percaya begitu saja bahwa label 'bunga 0%' bebas biaya tanpa menanyakan selisih harga terhadap pembelian tunai.</p>
+  <p>Seluruh temuan skenario dasar, intervensi, dan tekanan dirangkum pada subbab penutup 18E.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Simulasi pelunasan dini dan perbandingan dua leasing kendaraan</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 10</h3></summary>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Mengintegrasikan perhitungan TDP, bunga efektif, APR dengan admin, dan simulasi pelunasan di bulan ke-18 pada dua penawaran leasing.</p>
+  <p>Menyintesis pembelajaran seluruh 18 bab menjadi panduan keputusan kredit praktis yang dapat langsung diterapkan.</p>
+
   <h4>Poin bahasan</h4>
   <ul>
-      <li>Standarisasi arus kas bersih ($t=0$ berupa harga aset riil dikurangi TDP) kedua leasing.</li>
-      <li>Perhitungan total kas keluar penuh tenor dan skenario berhenti di bulan ke-18.</li>
-      <li>Pembandingan metrik APR aktual setelah biaya provisi dan admin.</li>
-      <li>Rekomendasi keputusan berbasis angka.</li>
+    <li>Baseline: total bunga 25.228,23 dengan cicilan stabil 25.045,65.</li>
+    <li>Intervensi ekstra: menghemat bunga 3.249,21 sekaligus menurunkan cicilan tahun 3–5.</li>
+    <li>Tekanan bunga: menaikkan total bunga 2.617,32 dan cicilan tahun 3–5 menjadi 25.954,53.</li>
   </ul>
+
   <h4>Definisi &amp; notasi</h4>
-  <p>Arus kas efektif di $t=0$ untuk pembandingan dua leasing adalah $L_{\text{riil}} = P_0 - \text{TDP}$, di mana premi asuransi terpisah harus dikeluarkan dari kedua opsi secara simetris.</p>
+  <p>Keputusan kredit sehat bertumpu pada tiga pilar: audit skedul (Bab 16), bunga efektif riil (Bab 9), dan uji tekanan bunga (Bab 15 &amp; 18). Rujukan: Broverman (2017); Vaaler, Harper, &amp; Daniel (2019); Zutter &amp; Smart (2022).</p>
+
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun satu lembar perbandingan berdampingan untuk Leasing A dan Leasing B dengan baris parameter standar, APR, total bunga, dan estimasi saldo <em>payoff</em> bulan ke-18. [S4] [S1]</p>
+  <p>Gunakan urutan evaluasi: (1) pastikan biaya efektif all-in, (2) bangun &amp; audit skedul penuh, (3) siapkan cadangan kas untuk skenario tekanan +2%, dan (4) lakukan pelunasan ekstra saat likuiditas berlebih.</p>
+  <ul>
+    <li>Simpan tabel amortisasi teraudit sebagai acuan pemantauan saldo tiap tahun.</li>
+    <li>Prioritaskan dana darurat usaha sebelum menyetorkan ekstra pokok.</li>
+    <li>Lakukan tinjauan opsi refinancing setiap kali suku bunga pasar turun ≥ 1,5%.</li>
+  </ul>
+
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Leasing A menawarkan bunga <em>flat</em> 4,8% + admin Rp3 juta; Leasing B menawarkan bunga <em>flat</em> 5,1% + admin Rp500 ribu. Untuk pinjaman Rp200 juta tenor 36 bulan, evaluasi APR menunjukkan selisih biaya riil yang tipis namun Leasing B lebih hemat jika dilunasi dini di bulan ke-18. Latihan: Hitung kedua APR secara eksak.</p>
+  <p>Rekap kajian kasus 5 tahun: baseline total bunga 25.228,23; intervensi ekstra Rp20.000 di t = 2 menurunkan total bunga ke 21.946,22; tekanan bunga 10% menaikkan total bunga ke 27.954,86.</p>
+  <ul>
+    <li>Refleksi penutup: susun rencana evaluasi untuk satu pinjaman aktif Anda menggunakan keempat gerbang audit Buku 10.</li>
+  </ul>
+
   <h4>Batas Cakupan</h4>
-  <p>Studi kasus bersifat edukatif menggunakan angka simulasi realistis.</p>
+  <p>Menutup seluruh rangkaian materi Buku 10 (Pinjaman dan Skedul Angsuran).</p>
+
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18 dan menunjukkan kesiapan metode untuk studi kasus berdurasi jauh lebih panjang di Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya membandingkan nominal cicilan bulanan kedua leasing sambil mengabaikan perbedaan besarnya TDP yang dibayar di awal.</p>
+  <p>Menjadi penutup tuntas sebelum melangkah ke Buku 11 (Dana Pelunasan dan Penyusutan) pada cabang 03.</p>
+
   </details>
+
 </details>
-
-<details>
-<summary><h2>Bab 19: Studi Kasus Kredit Pemilikan Rumah (KPR) dan Kemampuan Bayar (DTI)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyusun kajian kasus menyeluruh KPR jangka panjang: fase fixed-to-floating, uji rasio utang terhadap pendapatan (DTI), dan strategi pelunasan dipercepat.</p>
-
-  <details>
-  <summary><h3>A. Pengaturan parameter KPR: harga rumah, DP, masa fixed, dan bunga floating</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan seluruh parameter kontrak KPR standar berjangka 15-20 tahun ke dalam vektor model $\theta$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Pemisahan fase bunga tetap promosi (misal 3 tahun) dan fase bunga mengambang (sisa 12-17 tahun).</li>
-      <li>Penentuan rasio LTV awal sesuai DP 15-20%.</li>
-      <li>Pencatatan biaya akad: provisi 1%, administrasi, notaris, dan asuransi jiwa/kebakaran.</li>
-      <li>Penerapan arsitektur templat multi-bunga Bab 14E.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh vektor KPR: $P_0 = \text{Rp800.000.000,00}$, $d=20\%$ ($L=\text{Rp640.000.000,00}$), $n=180$ bulan, $i_1^{(12)}=6{,}5\%$ (bulan 1-36), estimasi $i_2^{(12)}=10{,}5\%$ (bulan 37-180).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Isi blok input templat Bab 17A dengan pemisahan biaya tunai ($C_0$) dan pokok ($L$), lalu isi kolom suku bunga $i_t$ sesuai durasi masa <em>fixed</em>. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada masa <em>fixed</em> 3 tahun ($i_1=6{,}5\%/12$), cicilan awal adalah Rp5.575.087,00/bulan. Setelah bulan ke-36, saldo tersisa sekitar Rp555 juta yang kemudian dire-amortisasi selama 144 bulan pada 10,5% p.a. menjadi sekitar Rp6.803.000,00/bulan (lonjakan ~22%). Latihan: Hitung ulang lonjakan jika bunga <em>floating</em> naik menjadi 12% p.a.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Suku bunga <em>floating</em> masa depan bersifat tidak pasti sehingga wajib dianalisis dalam beberapa skenario, bukan satu angka pasti.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 9 (DP/LTV), Bab 14 (<em>repricing</em>), dan Bab 17 (templat skedul).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai keterjangkauan KPR hanya dari cicilan tahun pertama pada masa bunga promo tanpa menyimulasikan lonjakan saat memasuki masa <em>floating</em>.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Rasio utang terhadap pendapatan (DTI/DBR) dan batas aman angsuran</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung rasio beban utang terhadap penghasilan bersih bulanan baik pada fase promo maupun fase bunga mengambang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Definisi $\text{DTI} = \frac{R_{\text{KPR}} + R_{\text{utang lain}}}{\text{Pendapatan Bersih Bulanan}}$.</li>
-      <li>Acuan kehati-hatian umum perbankan: batas DTI sekitar 30%-40%.</li>
-      <li>Menentukan pendapatan minimal yang diperlukan agar lolos uji stres bunga naik +200 bps.</li>
-      <li>Pemisahan antara angsuran KPR tunggal (<em>front-end ratio</em>) dan seluruh kewajiban (<em>back-end ratio</em>).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pendapatan bersih minimum aman: $Y_{\min} = (R_{\text{stres}} + R_{\text{utang lain}}) / \text{DTI}_{\max}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung DTI pada tiga titik: saat masa <em>fixed</em>, saat masuk masa <em>floating</em> dasar, dan saat skenario stres (+200 bps). Pastikan ketiganya berada dalam batas aman anggaran keluarga. [S4] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila penghasilan bersih Rp18.000.000,00/bulan tanpa utang lain, cicilan promo Rp5.575.087,00 memberi DTI 31,0% (aman). Namun saat naik ke Rp6.803.000,00 pada masa <em>floating</em>, DTI naik menjadi 37,8%. Latihan: Tentukan batas penghasilan minimum bila masih ada cicilan motor Rp1.500.000,00/bulan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ambang batas DTI spesifik berbeda antar-bank dan profil pekerjaan debitur.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan keluaran $R_1$ dan $R_2$ dari Bab 19A untuk pengujian kelayakan finansial pribadi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung DTI memakai penghasilan kotor sebelum pajak atau melupakan cicilan kartu kredit/kendaraan yang masih aktif.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Uji stres kenaikan suku bunga (+100 bps, +200 bps, +300 bps)</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun matriks sensitivitas untuk mengukur ketahanan arus kas rumah tangga jika suku bunga acuan naik drastis selama masa mengambang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Skenario dasar ($i_2$), moderat ($i_2 + 1\%$), tinggi ($i_2 + 2\%$), dan ekstrem ($i_2 + 3\%$).</li>
-      <li>Pengukuran lonjakan cicilan bulanan, perubahan total bunga kumulatif, dan pergeseran DTI.</li>
-      <li>Identifikasi cadangan dana darurat yang dibutuhkan untuk menahan guncangan bunga.</li>
-      <li>Cara mengomunikasikan risiko suku bunga secara transparan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih beban tahunan akibat stres: $\Delta T_{\text{thn}} = 12 \times (R_{\text{stres}} - R_{\text{dasar}})$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Salin nilai saldo transisi $B_{36}$ lalu jalankan fungsi <code>PMT</code> untuk empat tingkat bunga <em>floating</em> dalam satu tabel ringkas 4 kolom. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada saldo $B_{36} = \text{Rp555 juta}$ dan sisa 144 bulan: pada 10,5% cicilan ~Rp6,80 juta; pada 11,5% ~Rp7,12 juta; pada 12,5% ~Rp7,45 juta; pada 13,5% ~Rp7,79 juta. Kenaikan +300 bps menambah beban hampir Rp1 juta/bulan. Latihan: Hitung tambahan total bunga kumulatif selama 12 tahun untuk skenario +300 bps.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menguji pergeseran satu kali di $t=37$; tidak memodelkan jalur suku bunga stokastik acak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas uji sensitivitas Bab 3D ke dalam simulasi KPR penuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan skenario ekstrem dengan anggapan suku bunga pasti selalu rendah sepanjang 15-20 tahun.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Analisis skenario pelunasan dipercepat KPR (ekstra rutin vs. bonus tahunan)</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan efisiensi antara menambah cicilan rutin bulanan dan menyetorkan bonus tahunan sekaligus pada bulan ke-12, 24, 36, dst.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Opsi A: ekstra Rp1.000.000,00 setiap bulan sejak tahun ke-4.</li>
-      <li>Opsi B: setoran ekstra Rp12.000.000,00 sekali setahun di akhir tiap tahun.</li>
-      <li>Mengapa Opsi A selalu sedikit lebih hemat bunga (memotong pokok lebih awal 11 bulan di tiap tahunnya).</li>
-      <li>Dampak penalti pelunasan dini jika klausul bank mengenakannya.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keunggulan waktu Opsi A atas Opsi B per tahun mendekati bunga majemuk atas uang muka angsuran sepanjang bulan ke-1 hingga ke-11.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan templat skedul fleksibel Bab 12E untuk membandingkan total bunga dan bulan lunas akhir dari Opsi A dan Opsi B secara berdampingan. [S1] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika kedua opsi menyetor total ekstra sama Rp12 juta/tahun ke pokok KPR berbunga 10,5%, Opsi A memangkas bunga lebih banyak karena setiap Rp1 juta langsung bekerja menurunkan dasar bunga sebulan lebih cepat. Latihan: Jalankan simulasi keduanya pada $B_{36}=\text{Rp555 juta}$ untuk menemukan selisih bulan lunasnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perbandingan mengasumsikan bonus tahunan benar-benar disisihkan penuh tanpa dipakai kebutuhan lain.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan teknik Bab 12A-12B ke konteks nyata KPR jangka panjang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menahan uang tambahan di tabungan berbunga 2% selama 12 bulan untuk menunggu terkumpul sebelum disetor ke KPR berbunga 10,5%.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Rekapitulasi kurva saldo, porsi bunga kumulatif, dan kesiapan keputusan KPR</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan seluruh hasil KPR ke dalam satu lembar ringkasan yang menampilkan kapan separuh pokok lunas, kapan $P_t > I_t$, dan total biaya bunga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Tiga indikator strategis: titik lintas $t^*$ ($B_t \le L/2$), titik balik $t_c$ ($P_t > I_t$), dan rasio $I_{\text{tot}}/L$.</li>
-      <li>Ringkasan kebutuhan kas awal ($C_0$) vs. dana darurat tersisa.</li>
-      <li>Batas perbandingan dengan opsi menyewa atau <em>refinancing</em> di masa depan.</li>
-      <li>Kriteria kesiapan menandatangani akad KPR.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio beban bunga jangka panjang: $I_{\text{tot}} / L$, yang pada KPR 15-20 tahun kerap mendekati atau melampaui $100\%$ pokok awal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkum seluruh temuan Bab 19A-19D dalam satu kotak ringkasan eksekutif berisi angka eksak untuk skenario dasar dan skenario stres. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada KPR 15 tahun dengan 3 tahun <em>fixed</em> 6,5% dan 12 tahun <em>floating</em> 10,5%, total pembayaran kumulatif bisa mencapai ~Rp1,18 miliar untuk pinjaman Rp640 juta (total bunga ~Rp540 juta atau ~84% pokok). Latihan: Buat rekomendasi 3 poin untuk memangkas rasio $I_{\text{tot}}/L$ di bawah 60%.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis finansial KPR tidak menggantikan pertimbangan stabilitas karier, lokasi, atau nilai sentimental tempat tinggal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 19 dan memberi dasar bagi panduan verifikasi akhir di Bab 20.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya melihat harga rumah dan angsuran bulan pertama tanpa mengetahui total bunga seumur kontrak.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 20: Verifikasi Lintas-Metode, Sensitivitas Total Bunga, dan Panduan Implementasi</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kerangka audit lintas-metode, analisis sensitivitas multi-variabel, serta panduan transisi ke topik lanjutan Buku 11-12.</p>
-
-  <details>
-  <summary><h3>A. Rekonsiliasi tiga jalur: tabel skedul, rumus tertutup, dan fungsi finansial</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjalankan pengujian silang tiga arah untuk memastikan setiap angka kunci ($R, B_t, I_t, P_t$) konsisten 100% lintas metode.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Jalur 1: rekurensi baris demi baris tabel skedul (Bab 4 &amp; Bab 17).</li>
-      <li>Jalur 2: rumus tertutup aljabar ($a_{\overline{n}|i}$, $s_{\overline{n}|i}$, $Rv^{n-t+1}$, prospektif/retrospektif).</li>
-      <li>Jalur 3: fungsi bawaan spreadsheet (<code>PMT</code>, <code>PV</code>, <code>FV</code>, <code>PPMT</code>, <code>IPMT</code>, <code>RATE</code>).</li>
-      <li>Penetapan batas toleransi selisih absolut $\le \text{Rp1,00}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks verifikasi: $\max(|x_{\text{tabel}} - x_{\text{rumus}}|,\ |x_{\text{rumus}} - x_{\text{fungsi}}|) \le \epsilon$, dengan $\epsilon = \text{Rp1,00}$ untuk model eksak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih 5 titik uji representatif ($t=1, \lfloor n/4 \rfloor, \lfloor n/2 \rfloor, \lfloor 3n/4 \rfloor, n$), isi nilai dari ketiga jalur dalam satu tabel audit, lalu hitung selisih maksimum. [S1] [S2]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada pinjaman $L=100\text{ jt}, i=1\%, n=24$ di $t=12$: ketiga jalur kompak menghasilkan $B_{12}=\text{Rp52.982.716,17}$ dengan selisih Rp0,00. Latihan: Terapkan matriks 3 jalur pada pinjaman pokok $L=350\text{ jt}, i=0{,}85\%, n=60$ di titik $t=25$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus untuk pinjaman berbunga tetap seragam; pada bunga mengambang, Jalur 2 diganti verifikasi per segmen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh teknik verifikasi dari Bab 3, 5, 6, 7, 8, dan 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengandalkan satu jalur komputasi (misal hanya mengcopy-paste templat orang lain) tanpa pernah memverifikasi secara independen.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Matriks sensitivitas dua arah (tenor $n$ vs. suku bunga $i$) atas total bunga</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membangun peta panas numerik (<em>data table</em>) dua dimensi untuk melihat interaksi antara tenor dan suku bunga terhadap cicilan dan total bunga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Sumbu vertikal: opsi tenor (36, 60, 120, 180, 240 bulan).</li>
-      <li>Sumbu horizontal: variasi suku bunga tahunan (6%, 8%, 10%, 12%, 14%).</li>
-      <li>Mengidentifikasi wilayah di mana total bunga mulai melampaui pokok pinjaman ($I_{\text{tot}} > L$).</li>
-      <li>Pemanfaatan praktis saat menegosiasikan paket kredit.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas psikologis $I_{\text{tot}} = L$ tercapai ketika $n \cdot \text{CRF}(i, n) = 2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat dua tabel matriks 5x5 berdampingan (satu menampilkan cicilan $R$ per Rp100 juta pokok, satu menampilkan total bunga $I_{\text{tot}}$ per Rp100 juta pokok) memakai fitur <code>Data Table</code> atau formula referensi campuran. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada suku bunga 10% p.a., batas $I_{\text{tot}} = L$ terlewati sekitar tenor 17-18 tahun; pada bunga 12% p.a., batas tersebut sudah terlewati sekitar tenor 14-15 tahun. Latihan: Hitung pasangan $(n, i)$ yang memberikan $I_{\text{tot}}/L = 50\%$ pada bunga 9% p.a.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Matriks dihitung per Rp100 juta pokok sehingga berlaku skalabel linear untuk segala nominal $L$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggeneralisasi analisis Bab 3C dan Bab 19C ke ruang parameter dua dimensi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengevaluasi sensitivitas satu arah (ubah bunga saja atau tenor saja) sehingga mengabaikan efek amplifikasi ganda saat keduanya tinggi.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Katalog kesalahan kritis dalam praktik penyusunan skedul pinjaman</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengompilasi daftar 10 kesalahan paling mahal dalam pemodelan pinjaman beserta gejala deteksi dini dan koreksinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Kesalahan satuan waktu: $i^{(12)}$ tidak dibagi 12 atau $T$ tahun tidak dikali 12.</li>
-      <li>Kesalahan basis bunga: menyamakan <em>flat</em> dengan efektif atau $p \neq m$.</li>
-      <li>Kesalahan struktur: mode <code>BEGIN/END</code> terbalik, lupa DP, lupa kapitalisasi masa tenggang.</li>
-      <li>Kesalahan audit: menimpa saldo akhir manual atau mengabaikan provisi dalam APR.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kesalahan dipetakan sebagai triplet: <em>(Kesalahan, Gejala Numerik, Prosedur Koreksi)</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jadikan katalog ini sebagai daftar periksa praproduksi sebelum menerbitkan laporan simulasi pinjaman untuk klien, manajemen, atau buku ajar. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Gejala cicilan berbeda tepat sebesar faktor $(1+i)$ langsung menunjuk pada kesalahan mode <code>BEGIN/END</code>. Gejala bunga bulan pertama sama dengan bunga bulan terakhir menunjuk pada pemakaian rumus bunga <em>flat</em>. Latihan: Identifikasi gejala numerik bila provisi 2% lupa dimasukkan ke persamaan APR.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kesalahan hukum penyusunan perjanjian kredit di hadapan notaris.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh bagian 'Kesalahan umum' lintas Bab 1 hingga Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengandalkan inspeksi visual sekilas atas ribuan baris tabel alih-alih mengenali gejala sistematis kesalahan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Peta implementasi komputasi ringkas untuk pengembang dan analis</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mendokumentasikan pseudokode atau alur algoritma bersih untuk mengotomatisasi pembangkitan skedul pinjaman di Python atau perangkat lunak keuangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Struktur input data tervalidasi (<code>L, i_period, n, extra_payments, rounding</code>).</li>
-      <li>Loop rekurensi $t=1\dots n$ dengan penanganan kondisi $i=0$ dan baris penutup $R_n$.</li>
-      <li>Pencarian akar biseksi/Newton-Raphson untuk APR ketika fungsi bawaan tidak tersedia.</li>
-      <li>Pengujian unit (<em>unit test</em>) otomatis berbasis kasus uji baku.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap unit test memverifikasi: <code>abs(sum(P) - L) &lt; 0.01</code>, <code>abs(B[-1]) &lt; 0.01</code>, dan <code>pmt(100e6, 0.01, 24) == 4707347.22</code>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis fungsi murni tanpa ketergantungan global, simpan skedul dalam struktur daftar kamus (<em>list of dicts</em>), lalu jalankan cek 3 jalur terhadap hasil spreadsheet. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fungsi <code>bal_prosp(R, i, n, t)</code> dan <code>bal_retro(L, R, i, t)</code> pada kasus uji baku mengembalikan selisih floating-point di bawah $10^{-6}$ rupiah. Latihan: Rancang unit test untuk skema <em>grace period</em> kapitalisasi 6 bulan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada logika algoritmik inti; tidak membahas desain antarmuka web, basis data, atau keamanan produksi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani buku teks matematika keuangan dengan praktik otomasi komputasi modern.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan tipe data floating-point tanpa kebijakan pembulatan eksplisit pada laporan keuangan berformat rupiah.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Jembatan ke topik lanjutan: Buku 11 (Amortisasi/Refinancing) dan Buku 12 (Sinking Fund/Penyusutan)</h3></summary>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menegaskan batas cakupan akhir Buku 10 serta memetakan keterampilan mana yang langsung menjadi prasyarat bagi buku-buku berikutnya dalam cabang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-      <li>Cakupan Buku 10 yang telah tuntas: skedul langsung, saldo prospektif/retrospektif, DP, grace, balloon/drop, prepayment, repricing, APR, dan aturan klasik.</li>
-      <li>Materi yang dilanjutkan ke Buku 11: perbandingan metode amortisasi tingkat lanjut, analisis NPV <em>refinancing</em>, dan konsolidasi utang.</li>
-      <li>Materi yang dilanjutkan ke Buku 12: tabungan pelunasan terpisah (<em>sinking fund</em>) dan metode penyusutan aset tetap.</li>
-      <li>Materi yang dilanjutkan ke cabang berikutnya: valuasi obligasi dan instrumen pendapatan tetap.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Transisi prasyarat: penguasaan $B_t = R a_{\overline{n-t}|i} = L(1+i)^t - R s_{\overline{t}|i}$ dan perhitungan APR menjadi input langsung evaluasi <em>refinancing</em> di Buku 11.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum melangkah ke Buku 11, pastikan pembaca dapat menyelesaikan satu studi kasus KPR utuh (Bab 19) dan meloloskan seluruh 6 cek audit (Bab 17F) tanpa bantuan templat siap jadi. [S1] [S2]</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat mengevaluasi apakah KPR dengan $B_{36}=\text{Rp555 jt}$ layak di-<em>refinance</em> dari bunga 10,5% ke 8,5% dengan biaya akad baru Rp15 juta, seluruh keterampilan Buku 10 (saldo $B_{36}$, cicilan baru, dan titik impas biaya) langsung dipakai sebagai titik awal Buku 11. Latihan: Tulis tiga pertanyaan riset yang harus dijawab oleh Buku 11 menggunakan keluaran Buku 10.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mulai membahas teori obligasi, durasi Macaulay, atau penyusutan garis lurus/saldo menurun ganda di dalam Buku 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian 20 bab Buku 10 secara tuntas dan bebas tumpang tindih dengan buku tetangga.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan mekanisme <em>sinking fund</em> atau penyusutan aset ke dalam buku ini sehingga mengaburkan fokus utama pada skedul angsuran pinjaman.</p>
-  </details>
-</details>
-
-<h2>Daftar Pustaka</h2>
-
-<ol>
-  <li><strong>[S1]</strong> Broverman, S. A. (2017). <em>Mathematics of Investment and Credit</em> (Edisi ke-7). ACTEX Learning. ISBN 978-1-63588-221-6. Bab 3: <em>Loan Repayment</em> (hlm. 191-227).</li>
-  <li><strong>[S2]</strong> Vaaler, L. J. F., Harper, S. K., &amp; Daniel, J. W. (2019). <em>Mathematical Interest Theory</em> (Edisi ke-3, AMS/MAA Textbooks Vol. 57). American Mathematical Society. Bab <em>Loan Repayment</em>.</li>
-  <li><strong>[S3]</strong> Kellison, S. G. (2009). <em>The Theory of Interest</em> (Edisi ke-3). McGraw-Hill. Bab pembentukan skedul amortisasi dan saldo pinjaman tertunggak.</li>
-  <li><strong>[S4]</strong> Consumer Financial Protection Bureau (CFPB). <em>Regulation Z (12 CFR Part 1026), § 1026.22 Determination of Annual Percentage Rate &amp; Appendix J</em>. <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/j/">https://www.consumerfinance.gov/rules-policy/regulations/1026/j/</a></li>
-</ol>
