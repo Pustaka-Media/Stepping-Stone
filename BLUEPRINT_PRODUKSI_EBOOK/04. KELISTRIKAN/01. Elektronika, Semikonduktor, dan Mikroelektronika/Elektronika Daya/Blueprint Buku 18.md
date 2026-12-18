@@ -761,7 +761,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk satu periode, $v_o(\theta)=V_m\sin\theta$ jika $\alpha\leq\theta\leq\pi$, dan $v_o(\theta)=0$ pada interval lainnya. Arus beban adalah $i_o(\theta)=v_o(\theta)/R$. Untuk membuat sketsa, tandai $\alpha$ dan $\pi$, gambar potongan sinus di antaranya, lalu tetapkan keluaran nol di luar interval tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika $V_m=100\ \text{V}$, $R=20\ \Omega$, dan $\alpha=\pi/2$, maka pada $\theta=3\pi/4$, $v_o=100\sin(3\pi/4)=50\sqrt{2}\ \text{V}\approx70{,}71\ \text{V}$ dan $i_o=5\sqrt{2}\ \text{A}\approx7{,}071\ \text{A}$. Latihan: untuk nilai rangkaian yang sama, hitung $v_o$ dan $i_o$ pada $\theta=5\pi/6$.</p>
+<p>Jika $V_m=100\ \text{V}$, $R=20\ \Omega$, dan $\alpha=\pi/2$, maka pada $\theta=3\pi/4$, $v_o=100\sin(3\pi/4)=50\sqrt{2}\ \text{V}\approx70{,}71\ \text{V}$ dan $i_o=2{,}5\sqrt{2}\ \text{A}\approx3{,}536\ \text{A}$. Latihan: untuk nilai rangkaian yang sama, hitung $v_o$ dan $i_o$ pada $\theta=5\pi/6$.</p>
 <h4>Batas Cakupan</h4>
 <p>Model menganggap sumber sinusoidal ideal, SCR ideal, dan beban murni resistif; efek induktansi, komutasi paksa, dan rangkaian pemicu TRIAC-DIAC berada di luar subbab ini. IGBT dibahas di Buku 19, rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
@@ -1414,7 +1414,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan kuadran yang terjadi pada kedua polaritas setengah siklus, lalu bandingkan arus pulsa minimum dengan $I_{GT,\max}$ untuk masing-masing kuadran. Pastikan arus beban setelah penyalaan mencapai $I_L$ dan periksa batas arus serta disipasi TRIAC. Untuk beban resistif sinusoidal, gunakan rumus tegangan efektif di atas; rumus tersebut tidak langsung berlaku pada beban induktif atau bentuk arus yang terdistorsi oleh karakteristik beban.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk tegangan sumber sinusoidal $120\ \mathrm{V_{RMS}}$ dan $\alpha=\pi/2$, $V_m=120\sqrt{2}\ \mathrm{V}$ dan $\sin(2\alpha)=0$. Maka $V_{RMS}=120\sqrt{(1/2+0)/(2\pi)}$? Dengan memasukkan $\alpha=\pi/2$ secara tepat ke bentuk ternormalisasi, diperoleh $V_{RMS}=V_m\sqrt{(\pi/2)/(2\pi)}=V_m/2=60\sqrt{2}\ \mathrm{V}\approx84{,}85\ \mathrm{V}$. Soal latihan: untuk sumber $100\ \mathrm{V_{RMS}}$ dan sudut penyalaan $\alpha=\pi/3$, hitung tegangan efektif beban resistif ideal menggunakan rumus pada subbab ini.</p>
+<p>Contoh: untuk tegangan sumber sinusoidal $120\ \mathrm{V_{RMS}}$ dan $\alpha=\pi/2$, $V_m=120\sqrt{2}\ \mathrm{V}$ dan $\sin(2\alpha)=0$. Dengan memasukkan $\alpha=\pi/2$ secara tepat ke bentuk ternormalisasi, diperoleh $V_{RMS}=V_m\sqrt{(\pi/2)/(2\pi)}=V_m/2=60\sqrt{2}\ \mathrm{V}\approx84{,}85\ \mathrm{V}$. Soal latihan: untuk sumber $100\ \mathrm{V_{RMS}}$ dan sudut penyalaan $\alpha=\pi/3$, hitung tegangan efektif beban resistif ideal menggunakan rumus pada subbab ini.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membatasi penerapan pada dimmer pengendali fasa berbasis TRIAC dan DIAC; IGBT tidak dibahas karena menjadi cakupan Buku 19 rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
@@ -1578,7 +1578,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dari persamaan $RC\,dv_C/dt+v_C=v_s(t)$, solusi untuk kondisi awal $v_C(0)=0$ adalah $v_C(x)=\frac{V_m}{1+(\omega RC)^2}\left[\sin x-\omega RC\cos x+\omega RC\,e^{-x/(\omega RC)}\right]$. Untuk menghitung tegangan pada sudut tertentu, tentukan $f$, hitung $\omega=2\pi f$, hitung $q=\omega RC$, lalu substitusikan $x$ dan $q$ ke persamaan. Persamaan ini memodelkan pengisian sebelum sakelar pemicu menghantarkan; setelah DIAC atau TRIAC menghantar, kondisi rangkaian berubah.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk $V_m=100\ \mathrm{V}$, $f=50\ \mathrm{Hz}$, $R=10\ \mathrm{k\Omega}$, dan $C=1{,}00\ \mathrm{\mu F}$, diperoleh $RC=0{,}0100\ \mathrm{s}$ dan $q=2\pi(50)(0{,}0100)=\pi$. Pada $x=\pi/2$, persamaan memberi $v_C/V_m=[1+\pi e^{-1/2}]/(1+\pi^2)$, sehingga $v_C\approx26{,}8\ \mathrm{V}$. Latihan: hitung $v_C$ pada $x=\pi$ untuk nilai komponen yang sama dan nyatakan hasil dalam volt.</p>
+<p>Contoh: untuk $V_m=100\ \mathrm{V}$, $f=50\ \mathrm{Hz}$, $R=10\ \mathrm{k\Omega}$, dan $C=1{,}00\ \mathrm{\mu F}$, diperoleh $RC=0{,}0100\ \mathrm{s}$ dan $q=2\pi(50)(0{,}0100)=\pi$. Pada $x=\pi/2$, persamaan memberi $v_C/V_m=[1+\pi e^{-1/2}]/(1+\pi^2)$, sehingga $v_C\approx26{,}73\ \mathrm{V}$. Latihan: hitung $v_C$ pada $x=\pi$ untuk nilai komponen yang sama dan nyatakan hasil dalam volt.</p>
 <h4>Batas Cakupan</h4>
 <p>Model dibatasi pada pengisian RC ideal sebelum pemicuan dan tidak menggambarkan seluruh jaringan pemicu, arus gerbang, atau pengaruh toleransi komponen. Bab ini membahas SCR, TRIAC, dan DIAC; IGBT tidak dibahas karena termasuk Buku 19, rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
@@ -1785,7 +1785,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $\tau=RC$. Untuk toleransi kecil dan batas terburuk, gunakan $\tau_{\min}=R_{\min}C_{\min}$ serta $\tau_{\max}=R_{\max}C_{\max}$; pada pendekatan perubahan relatif kecil, $\delta_\tau\approx\delta_R+\delta_C$. Setelah itu, periksa tegangan picu DIAC, arus pulsa gerbang, arus pengunci, dan disipasi komponen berdasarkan lembar data.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk $R=100$ k$\Omega$ dan $C=100$ nF, $\tau=(100\,000)(100\times10^{-9})=0{,}010$ s, atau 10 ms. Jika toleransi masing-masing $\pm5\%$ dan $\pm10\%$, maka $\tau_{\min}=90$ k$\Omega\times90$ nF = 8,1 ms dan $\tau_{\max}=110$ k$\Omega\times110$ nF = 12,1 ms. Latihan: hitung rentang $\tau$ untuk $R=47$ k$\Omega$ $\pm5\%$ dan $C=220$ nF $\pm10\%$.</p>
+<p>Untuk $R=100$ k$\Omega$ dan $C=100$ nF, $\tau=(100\,000)(100\times10^{-9})=0{,}010$ s, atau 10 ms. Jika toleransi masing-masing $\pm5\%$ dan $\pm10\%$, maka $\tau_{\min}=95$ k$\Omega\times90$ nF = 8,55 ms dan $\tau_{\max}=105$ k$\Omega\times110$ nF = 11,55 ms. Latihan: hitung rentang $\tau$ untuk $R=47$ k$\Omega$ $\pm5\%$ dan $C=220$ nF $\pm10\%$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan mencakup penyetelan pemicu RC–DIAC untuk SCR/TRIAC dan aplikasi kendali fasa; tidak merancang catu daya terisolasi atau pengendali semikonduktor lain. IGBT dibahas di Buku 19, Rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
@@ -1863,7 +1863,7 @@
 <li>Perhitungan arus dan daya beban resistif.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
- kurang dari p lebih dari $R$ adalah resistansi beban dalam ohm, $V_o$ adalah tegangan efektif keluaran dalam volt, $I_o$ adalah arus efektif beban dalam ampere, dan $P_o$ adalah daya aktif dalam watt. Untuk gelombang sinusoidal simetris dan sakelar ideal, bentuk gelombang keluaran pada setengah siklus positif bernilai nol untuk $0\leq\omega t&lt;\alpha$ dan mengikuti sumber untuk $\alpha\leq\omega t\leq\pi$. Sumber: Rashid (2014), Bab 11; Hart (2011), Bab 4. kurang dari /p lebih dari 
+<p>$R$ adalah resistansi beban dalam ohm, $V_o$ adalah tegangan efektif keluaran dalam volt, $I_o$ adalah arus efektif beban dalam ampere, dan $P_o$ adalah daya aktif dalam watt. Untuk gelombang sinusoidal simetris dan sakelar ideal, bentuk gelombang keluaran pada setengah siklus positif bernilai nol untuk $0\leq\omega t\lt\alpha$ dan mengikuti sumber untuk $\alpha\leq\omega t\leq\pi$. Sumber: Rashid (2014), Bab 11; Hart (2011), Bab 4.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk beban R, $V_o=V_s\sqrt{1-\alpha/\pi+\sin(2\alpha)/(2\pi)}$, dengan $0\leq\alpha\leq\pi$. Selanjutnya, $I_o=V_o/R$ dan $P_o=V_o^2/R$. Langkah hitung: ubah sudut ke radian, substitusikan ke persamaan tegangan, lalu hitung arus dan daya memakai nilai R.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1967,7 +1967,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk beban R ideal, hitung $V_o$ dari persamaan subbab B, lalu $P_o=V_o^2/R$ dan $I_o=V_o/R$. Prosedur pemilihan: tentukan tegangan dan arus maksimum beban, pilih perangkat dengan batas nominal dan kemampuan suhu yang sesuai, periksa pemicuan serta komutasi, lalu evaluasi kebutuhan peredam transien dan kesesuaian harmonik terhadap persyaratan yang berlaku. Jaringan peredam RC harus dirancang menurut karakteristik perangkat dan rangkaian, bukan ditentukan hanya dari satu nilai baku.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dimmer ideal dengan $V_s=230\ \mathrm{V}$, $R=529\ \Omega$, dan $\alpha=\pi/2$ menghasilkan $V_o=230/\sqrt{2}=162{,}63\ \mathrm{V}$, $I_o=162{,}63/529=0{,}307\ \mathrm{A}$, dan $P_o=162{,}63^2/529=50{,}0\ \mathrm{W}$. Latihan: untuk beban resistif yang sama, hitung tegangan dan daya keluaran saat $\alpha=\pi/3$, lalu jelaskan dua pemeriksaan yang diperlukan sebelum memilih TRIAC.</p>
+<p>Contoh: dimmer ideal dengan $V_s=120\ \mathrm{V}$, $R=48\ \Omega$, dan $\alpha=\pi/2$ menghasilkan $V_o=120/\sqrt{2}=84{,}85\ \mathrm{V}$, $I_o=84{,}85/48=1{,}768\ \mathrm{A}$, dan $P_o=84{,}85^2/48=150{,}0\ \mathrm{W}$. Latihan: untuk beban resistif yang sama, hitung tegangan dan daya keluaran saat $\alpha=\pi/3$, lalu jelaskan dua pemeriksaan yang diperlukan sebelum memilih TRIAC.</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh dimmer mengasumsikan beban R ideal; kompatibilitas lampu elektronik atau beban induktif harus dinilai berdasarkan karakteristik produsennya. Bab ini tidak membahas konverter DC-DC atau IGBT, yang menjadi materi Buku 19.</p>
 <h4>Keterkaitan</h4>
@@ -1999,7 +1999,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk sumber sinusoidal dan beban resistif ideal, $V_o^2/V_s^2 = [\pi-\alpha+(\sin 2\alpha)/2]/\pi$ dan $P=V_o^2/R$. Langkah hitung: tentukan $\alpha$, hitung rasio kuadrat tegangan, ambil akar positif untuk memperoleh $V_o$, lalu hitung daya. Rumus ini mengasumsikan penyalaan simetris pada kedua polaritas dan TRIAC menghantar sampai arus beban mencapai nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: sumber $V_s=230\ \mathrm{V}$, beban $R=529\ \Omega$, dan $\alpha=\pi/2$. Karena $\sin\pi=0$, diperoleh $V_o^2/V_s^2=1/2$, $V_o=230/\sqrt{2}\ \mathrm{V}$, dan $P=(230^2/2)/529=50\ \mathrm{W}$ tepat. Latihan: hitung rasio kuadrat tegangan dan daya untuk beban yang sama saat $\alpha=\pi/3$.</p>
+<p>Contoh: sumber $V_s=220\ \mathrm{V}$, beban $R=121\ \Omega$, dan $\alpha=\pi/2$. Karena $\sin\pi=0$, diperoleh $V_o^2/V_s^2=1/2$, $V_o=220/\sqrt{2}\ \mathrm{V}$, dan $P=(220^2/2)/121=200\ \mathrm{W}$ tepat. Latihan: hitung rasio kuadrat tegangan dan daya untuk beban yang sama saat $\alpha=\pi/3$.</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis dibatasi pada sumber sinusoidal, kendali fasa simetris, dan model beban resistif; pengaruh transien filamen dan harmonik hanya dikenali sebagai batas model. Bab ini tidak membahas IGBT; topik tersebut berada di Buku 19, Rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
@@ -2074,7 +2074,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk beban resistif ideal, $P_r=V_o^2/R_h$. Prosedur: tentukan resistansi operasi beban, hitung tegangan efektif yang diperlukan $V_o=\sqrt{P_rR_h}$, cari sudut penyalaan dari persamaan pada Subbab A, kemudian tentukan rentang jaringan RC dan periksa pemicuan serta batas rating komponen. Untuk lampu pijar, hasil hitung merupakan perkiraan karena resistansi filamen berubah terhadap temperatur.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pemanas resistif $R_h=529\ \Omega$ pada sumber 230 V ditargetkan bekerja pada 50 W. Tegangan efektif yang diperlukan ialah $V_o=\sqrt{50\times529}=\sqrt{26\,450}=230/\sqrt{2}\ \mathrm{V}$; persamaan kendali fasa memberi $\alpha=\pi/2$, sebab rasio kuadrat tegangan tepat $1/2$. Latihan: untuk beban yang sama, tentukan tegangan efektif yang diperlukan agar daya idealnya 25 W dan jelaskan apakah sudut penyalaan dapat diperoleh langsung dari perbandingan daya.</p>
+<p>Contoh: pemanas resistif $R_h=121\ \Omega$ pada sumber 220 V ditargetkan bekerja pada 200 W. Tegangan efektif yang diperlukan ialah $V_o=\sqrt{200\times121}=\sqrt{24\,200}=220/\sqrt{2}\ \mathrm{V}$; persamaan kendali fasa memberi $\alpha=\pi/2$, sebab rasio kuadrat tegangan tepat $1/2$. Latihan: untuk beban yang sama, tentukan tegangan efektif yang diperlukan agar daya idealnya 25 W dan jelaskan apakah sudut penyalaan dapat diperoleh langsung dari perbandingan daya.</p>
 <h4>Batas Cakupan</h4>
 <p>Rancangan dibatasi pada dimmer lampu pijar dan pemanas resistif satu fasa dengan kendali TRIAC, DIAC, dan RC; tidak mencakup beban motor atau konverter frekuensi. Bab ini tidak membahas IGBT; topik tersebut berada di Buku 19, Rumpun Elektronika Daya.</p>
 <h4>Keterkaitan</h4>
