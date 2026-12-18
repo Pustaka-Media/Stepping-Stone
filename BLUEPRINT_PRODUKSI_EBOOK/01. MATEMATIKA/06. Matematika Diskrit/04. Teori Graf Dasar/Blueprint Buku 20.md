@@ -240,7 +240,7 @@
   <h4>Poin bahasan</h4><p>Analisis keseimbangan masuk-keluar untuk simpul awal, internal, dan akhir; kontradiksi saat mulai dari simpul genap; kebebasan memilih salah satu dari dua simpul ganjil sebagai titik mulai.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada jejak terbuka T = (v_0, e_1, ..., e_m, v_m) dengan v_0 != v_m, pasangan simpul ujung adalah {v_0, v_m}. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap simpul internal v berbeda dari ujung mengalami jumlah masuk = keluar, sehingga deg(v) genap. Simpul awal v_0 keluar satu kali lebih banyak daripada masuk (out = in + 1), sehingga deg(v_0) = 2*in + 1 (ganjil). Simpul akhir v_m masuk satu kali lebih banyak (in = out + 1), sehingga deg(v_m) = 2*out + 1 (ganjil).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada graf rumah berdiagonal dengan simpul ganjil a (deg 3) dan b (deg 3), setiap rute Euler harus berawal di a dan berakhir di b, atau berawal di b dan berakhir di a. Jika mulai dari atap e (deg 2), penelusuran akan kehabisan sisi keluar di a atau b sebelum seluruh sisi terpakai. Latihan: buktikan pada graf K_4 dikurangi 1 sisi (diamond graph) bahwa rute harus menghubungkan dua simpul berderajat 3? Periksa derajatnya terlebih dahulu!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf rumah berdiagonal dengan simpul ganjil a (deg 3) dan b (deg 3), setiap rute Euler harus berawal di a dan berakhir di b, atau berawal di b dan berakhir di a. Jika mulai dari atap e (deg 2), penelusuran akan kehabisan sisi keluar di a atau b sebelum seluruh sisi terpakai. Latihan: periksa barisan derajat graf K_4 dikurangi 1 sisi (diamond graph), lalu buktikan bahwa setiap jejak Euler pada graf tersebut harus menghubungkan dua simpul berderajat 3.</p>
   <h4>Batas Cakupan</h4><p>Menyelesaikan kebingungan memilih simpul awal pada graf semi-Eulerian tanpa menjalankan seluruh algoritma.</p>
   <h4>Keterkaitan</h4><p>Memandu langkah inisialisasi simpul awal algoritma Fleury dan Hierholzer untuk kasus terbuka pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mengira graf semi-Eulerian boleh dimulai dari simpul mana saja seperti pada sirkuit Euler.</p>
@@ -358,7 +358,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjalankan algoritma Fleury langkah demi langkah pada graf Eulerian maupun semi-Eulerian sambil mencatat jembatan.</p>
   <h4>Poin bahasan</h4><p>Pemilihan titik awal (sembarang untuk Eulerian, simpul ganjil untuk semi-Eulerian); aturan 'jangan bakar jembatan kecuali tidak ada pilihan lain'; pembaruan graf sisa setelah tiap langkah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada langkah berjalan di graf sisa H, sisi e insiden dengan simpul aktif u disebut aman bila e bukan jembatan di H, atau bila deg_H(u) = 1. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada langkah berjalan di graf sisa H, sisi e insiden dengan simpul aktif u disebut aman bila e bukan jembatan di H, atau bila deg_H(u) = 1. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan Fleury (1883): (1) mulai dari u = x (simpul ganjil bila ada, atau sembarang bila semua genap); (2) bila masih ada sisi di u, pilih sisi e = uv yang bukan jembatan di H kecuali e adalah satu-satunya sisi insiden dengan u; (3) tambahkan e ke jejak, hapus e dari H (dan buang simpul terisolasi), lalu pindahkan u &lt;- v; (4) ulangi hingga E(H) kosong.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada graf amplop dengan simpul ganjil a dan b (persegi bawah ab,bc,cd,da, diagonal ac,bd, serta atap ce,de; deg(a)=3, deg(b)=3, deg(c)=4, deg(d)=4, deg(e)=2). Mulai a: sisi ab,ac,ad tak satu pun jembatan; pilih ab. Di b: sisa bc,bd, pilih bc. Di c: sisa ca,cd,ce; sisi ce bukan jembatan karena c tetap terhubung ke e lewat lintasan cd-de. Pilih cd, lalu da, ac, ce, ed, db berakhir di b (8 sisi lengkap). Latihan: jalankan Fleury pada graf kupu-kupu mulai dari simpul pusat.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengimplementasikan struktur data dinamis lanjutan Thorup (2000) untuk jembatan; pembahasan difokuskan pada versi DFS standar.</p>
@@ -370,7 +370,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menjelaskan invariansi kebenaran Fleury dan menghitung kompleksitas waktu serta ruang versi DFS standar.</p>
   <h4>Poin bahasan</h4><p>Invariansi loop: graf sisa H selalu memiliki tepat 0 atau 2 simpul ganjil dan maksimal 1 komponen non-trivial; biaya uji jembatan per langkah O(|V|+|E|).</p>
-  <h4>Definisi &amp; notasi</h4><p>Invariansi H(t) setelah t sisi dihapus menyatakan: (i) H(t) punya tepat satu komponen bersisi; (ii) simpul aktif u_t memiliki paritas ganjil jika tujuan belum tercapai (semi-Eulerian) atau tepat dua simpul ganjil {u_0, u_t}. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Invariansi H(t) setelah t sisi dihapus menyatakan: (i) H(t) punya tepat satu komponen bersisi; (ii) simpul aktif u_t memiliki paritas ganjil jika tujuan belum tercapai (semi-Eulerian) atau tepat dua simpul ganjil {u_0, u_t}. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk setiap dari |E| langkah, pemeriksaan apakah sisi kandidat e merupakan jembatan menggunakan DFS/BFS membutuhkan waktu O(|V|+|E|). Dengan rata-rata konstan atau hingga |E| uji di setiap langkah, batas waktu terburuk standar adalah O(|E|^2) (atau O(|V|+|E|^2)) dengan ruang O(|V|+|E|).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika pada graf kupu-kupu (simpul pusat 1 menghubungkan dua segitiga 123 dan 145) di langkah 1 kita berada di 1 dan telah berjalan 1-2-3-1, maka graf sisa adalah segitiga 145 (bebas jembatan). Bila kita justru melintasi jembatan saat masih ada siklus lokal di sisi lain, komponen lama akan terputus dan tak bisa dijangkau lagi. Latihan: hitung total operasi DFS maksimum yang dilakukan Fleury versi naif pada K_7 (21 sisi).</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas modifikasi jembatan dinamis O(log^3 n) karena jauh melampaui tujuan buku ini.</p>
@@ -382,7 +382,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menelusuri algoritma Hierholzer secara manual maupun dengan struktur tumpukan (stack) untuk menghasilkan sirkuit atau jejak Euler.</p>
   <h4>Poin bahasan</h4><p>Konstruksi sirkuit awal; penemuan simpul pada sirkuit yang masih memiliki sisi tak terpakai; penggabungan siklus baru (splice); perluasan mudah untuk jejak terbuka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tumpukan aktif S menyimpan jalur penelusuran maju; daftar keluaran L menyimpan simpul sirkuit secara terbalik saat tidak ada lagi sisi keluar yang belum dipakai dari simpul puncak S. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tumpukan aktif S menyimpan jalur penelusuran maju; daftar keluaran L menyimpan simpul sirkuit secara terbalik saat tidak ada lagi sisi keluar yang belum dipakai dari simpul puncak S. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur stack Hierholzer: (1) push simpul awal ke S; (2) selama S tidak kosong, lihat u = top(S); jika u masih memiliki sisi tak terpakai e=uv, tandai e terpakai dan push v ke S; jika tidak, pop u dari S dan append u ke L; (3) balik urutan L sebagai sirkuit/jejak Euler hasil.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada graf kupu-kupu {12,23,31,14,45,51}, mulai di 1: S=[1] -&gt; [1,2,3,1] -&gt; lanjut ke [1,2,3,1,4,5,1]. Di 1 habis sisi -&gt; pop 1 ke L=[1], pop 5,4,1,3,2,1. Balik L: [1,2,3,1,4,5,1] (6 sisi terpakai semua). Latihan: jalankan algoritma stack pada K_5 (10 sisi) dengan mencatat isi S dan L di setiap langkah.</p>
   <h4>Batas Cakupan</h4><p>Penanganan daftar ketetanggaan terindeks (iterator) agar tidak memindai ulang sisi terpakai dijelaskan di Subbab D.</p>
@@ -394,7 +394,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat membuktikan batas waktu O(|V|+|E|) dan memilih struktur data yang mencegah degradasi ke O(|E|^2).</p>
   <h4>Poin bahasan</h4><p>Penghapusan sisi O(1) dengan pointer/iterator daftar ketetanggaan dan flag edge_used; alasan setiap sisi masuk dan keluar tumpukan tepat satu kali; tabel perbandingan Fleury vs Hierholzer.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada graf tak berarah, setiap sisi e diberi ID unik dan array boolean used[e]. Setiap simpul menyimpan pointer idx[v] pada daftar ketetanggaan adj[v]. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada graf tak berarah, setiap sisi e diberi ID unik dan array boolean used[e]. Setiap simpul menyimpan pointer idx[v] pada daftar ketetanggaan adj[v]. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Biaya total = biaya inisialisasi O(|V|+|E|) + biaya memajukan idx[v] di seluruh simpul O(sum deg(v)) = O(2|E|) + biaya push/pop tiap sisi tepat sekali O(|E|). Maka waktu total Theta(|V|+|E|) dan memori Theta(|V|+|E|).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk graf jejaring jalan kota besar dengan |V|=10.000 simpul dan |E|=20.000 sisi, O(|E|^2) Fleury mencapai orde 4*10^8 operasi, sedangkan O(|V|+|E|) Hierholzer hanya orde 3*10^4 operasi (lebih dari 10.000 kali lebih cepat). Latihan: jelaskan mengapa penggunaan list.remove(e) pada Python/array biasa merusak jaminan O(|E|) Hierholzer.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas implementasi paralel GPU atau graf eksternal di disk.</p>
@@ -406,7 +406,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat memodifikasi algoritma Hierholzer dan Fleury agar menangani sisi sejajar, loop, dan dua simpul ganjil tanpa bug.</p>
   <h4>Poin bahasan</h4><p>Menandai sisi berdasarkan ID unik (bukan pasangan simpul uv); penanganan loop agar tidak dihapus dua kali; penentuan titik awal di simpul ganjil untuk kasus semi-Eulerian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf, daftar ketetanggaan menyimpan pasangan (tetangga, id_sisi). Untuk loop pada simpul v, hanya ada satu id_sisi yang harus ditandai used[id]=true sekali saat dilintasi. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk multigraf, daftar ketetanggaan menyimpan pasangan (tetangga, id_sisi). Untuk loop pada simpul v, hanya ada satu id_sisi yang harus ditandai used[id]=true sekali saat dilintasi. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika graf semi-Eulerian memiliki ujung ganjil x dan y, mulai stack Hierholzer dari x. Akibat sifat stack, penelusuran utama berakhir di y, memicu pop y terlebih dahulu sehingga setelah pembalikan L, x menjadi elemen pertama dan y menjadi elemen terakhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Graf dengan simpul {a,b}, sisi paralel e_1=ab, e_2=ab, e_3=ab, dan loop l di a memiliki deg(a)=5, deg(b)=3 (semi-Eulerian). Dengan id_sisi, mulai di a: push b via e_1, push a via e_2, push a via l (used[l]=true), push b via e_3. Hasil balik: (a, e_1, b, e_2, a, l, a, e_3, b). Latihan: telusuri kesalahan bila penandaan dilakukan dengan pasangan (u,v) tanpa id_sisi.</p>
   <h4>Batas Cakupan</h4><p>Graf berarah memerlukan penyesuaian derajat masuk/keluar yang akan ditangani di Bab 8.</p>
@@ -474,7 +474,7 @@
   <h4>Poin bahasan</h4><p>Karya E53 (1736/1741) sebagai awal teori graf; perbedaan topik dari rumus planar V-E+F=2 (E230/E231, 1752) di Buku 22; jembatan ke teori modern termasuk Hierholzer (1873) dan Edmonds &amp; Johnson (1973).</p>
   <h4>Definisi &amp; notasi</h4><p>Geometria situs (geometri posisi) adalah istilah awal Euler untuk sifat-sifat ruang yang tidak bergantung pada pengukuran panjang atau sudut. (Rujukan: Euler (1736/1741), Biggs et al. (1976)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Timeline verifikasi: 1736 Euler mempresentasikan E53 (terbit 1741); 1873 Hierholzer membuktikan konvers; 1883 Fleury menyusun algoritma penghindaran jembatan; 1962 Kwan Mei-Ko merumuskan masalah tukang pos Tiongkok; 1973 Edmonds &amp; Johnson menyelesaikannya secara polinomial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan analitis: bandingkan masalah jembatan Königsberg dengan permainan klasik 'rumah tanpa angkat pena' (graf amplop). Identifikasi perbedaan paritas jumlah simpul ganjil di antara keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perbandingan terhitung: pada multigraf jembatan Königsberg K_B, barisan derajatnya (5, 3, 3, 3) berjumlah 14 = 2 × 7 dengan |V_odd| = 4 (gagal memiliki jejak maupun sirkuit Euler); sedangkan pada graf amplop 5 simpul, barisan derajatnya (3, 3, 4, 4, 2) berjumlah 16 = 2 × 8 dengan |V_odd| = 2 (semi-Eulerian, sah dari satu simpul ganjil ke simpul ganjil lainnya). Sebagai pembeda tambahan terhadap rumus polihedron Euler (E230/E231, 1752) di Buku 22, graf sederhana planar K_4 memenuhi V − E + F = 4 − 6 + 4 = 2 meskipun K_4 tidak Eulerian (semua derajat 3). Latihan analitis: bandingkan kembali K_B dengan graf kupu-kupu (derajat 4, 2, 2, 2, 2) berdasarkan jumlah derajat dan |V_odd|, lalu jelaskan perbedaan topik E53 dari rumus polihedron planar (Biggs et al., 1976).</p>
   <h4>Batas Cakupan</h4><p>Pembahasan rumus polihedron Euler dan graf planar secara formal berada di Buku 22.</p>
   <h4>Keterkaitan</h4><p>Menutup studi historis dan menjadi transisi ke perluasan modern graf berarah di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira Euler menemukan masalah jembatan sekaligus membuktikan teorema penuh termasuk arah cukup dan rumus V-E+F=2 dalam satu makalah yang sama.</p>
@@ -734,8 +734,8 @@
   <p><strong>Catatan:</strong> Membandingkan kedua algoritma konstruksi berdasarkan kemudahan peragaan manual versus efisiensi komputasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat memilih algoritma yang sesuai dengan konteks pengerjaan (ujian kertas vs kode produksi skala besar) disertai alasannya.</p>
-  <h4>Poin bahasan</h4><p>Aspek: kompleksitas waktu, kompleksitas ruang, kebutuhan deteksi jembatan, kemudahan trace manual pada graf kecil, dan dukungan digraf.</p>
-  <h4>Definisi &amp; notasi</h4><p>Algoritma naif cocok untuk pedagogi graf kecil (|E| &lt;= 12); algoritma optimal linear wajib untuk perangkat lunak. (Rujukan: Bondy &amp; Murty (2008), Diestel (2017)).</p>
+  <h4>Poin bahasan</h4><p>Aspek: kompleksitas waktu, kompleksitas ruang, kebutuhan deteksi jembatan, kemudahan trace manual pada graf kecil, dan dukungan digraf. Sumber: Bondy &amp; Murty (2008); Diestel (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Algoritma naif cocok untuk pedagogi graf kecil (|E| &lt;= 12), sedangkan algoritma optimal linear wajib untuk perangkat lunak (Fleury, 1883; Hierholzer, 1873; Bondy &amp; Murty, 2008; Diestel, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fleury: waktu O(|E|^2) naif, ruang O(|V|+|E|), butuh uji jembatan, cocok untuk latihan visual graf kecil. Hierholzer: waktu O(|V|+|E|), ruang O(|V|+|E|), tanpa uji jembatan, cocok untuk semua skala baik tak berarah maupun berarah.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk graf dengan 100.000 sisi (perakitan DNA pendek), Fleury naif butuh ~10^{10} operasi (menit/jam), sedangkan Hierholzer hanya ~10^5 operasi (milidetik). Latihan: sebutkan satu kasus di mana Fleury tetap berguna di kelas pengantar.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma jembatan dinamis beroverhead konstan tinggi.</p>
@@ -764,9 +764,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi bukti cacat yang melupakan syarat konektivitas serta segera membangun contoh tandingan minimal.</p>
   <h4>Poin bahasan</h4><p>Contoh tandingan C_3 cup C_3 untuk sirkuit dan P_2 cup C_3 untuk jejak terbuka; perbaikan dengan memeriksa komponen G_e sebelum paritas derajat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kesalahan cukup-semu terjadi ketika syarat perlu (paritas derajat) dianggap sudah cukup tanpa menyertakan syarat keterhubungan. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan cukup-semu terjadi ketika syarat perlu (paritas derajat) dianggap sudah cukup tanpa menyertakan syarat keterhubungan. (Rujukan: Euler (1736/1741); Hierholzer (1873); Fleury (1883); Bondy &amp; Murty (2008)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pernyataan keliru: 'Semua deg(v) genap =&gt; G Eulerian.' Perbaikan eksak: 'G_e terhubung DAN semua deg(v) genap =&gt; G Eulerian.'</p>
-  <h4>Contoh &amp; latihan</h4><p>Graf G berisi dua segitiga terpisah (6 simpul, semua berderajat 2, 6 sisi) mematahkan klaim keliru tersebut. Latihan: bangun contoh tandingan graf 5 simpul dengan tepat dua simpul ganjil yang tidak memiliki jejak Euler.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graf G = K_5 ∪ C_4 (9 simpul: lima simpul berderajat 4 dan empat simpul berderajat 2, total 14 sisi) seluruhnya berderajat genap namun tetap bukan Eulerian karena memiliki dua komponen bersisi yang terpisah. Latihan: bangun contoh tandingan graf 5 simpul dengan tepat dua simpul ganjil yang tidak memiliki jejak Euler.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kesalahan analisis syarat dasar sebelum algoritma dijalankan.</p>
   <h4>Keterkaitan</h4><p>Menegaskan kembali peringatan dari Bab 3 Subbab D dan Bab 5 Subbab C.</p>
   </details>
@@ -776,7 +776,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menunjukkan contoh graf yang Eulerian tetapi tidak Hamilton, serta graf yang Hamilton tetapi tidak Eulerian.</p>
   <h4>Poin bahasan</h4><p>Sisi vs simpul; pengulangan simpul yang legal di Euler; ketiadaan karakterisasi derajat sederhana pada Hamilton.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pasangan pembeda adalah graf yang memenuhi tepat satu dari dua sifat (Eulerian XOR Hamilton). (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan pembeda adalah graf yang memenuhi tepat satu dari dua sifat (Eulerian XOR Hamilton). (Rujukan: Euler (1736/1741); Hierholzer (1873); Fleury (1883); Bondy &amp; Murty (2008)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji pembeda: jika sebuah graf memuat simpul potong (cut-vertex) yang membagi dua blok bersisi, graf tidak mungkin Hamilton namun tetap bisa Eulerian (contoh kupu-kupu). Sebaliknya, graf reguler berderajat ganjil ber-siklus penuh bersifat Hamilton namun tidak Eulerian.</p>
   <h4>Contoh &amp; latihan</h4><p>Graf kupu-kupu (2 segitiga berbagi 1 simpul) bersifat Eulerian tetapi tidak Hamilton (simpul pusat wajib dilewati dua kali). Graf K_4 (derajat 3) dan kubus Q_3 (derajat 3) bersifat Hamilton tetapi tidak Eulerian. Latihan: klasifikasikan graf Petersen (10 simpul, deg=3) terhadap kedua sifat.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mendalam teorema Dirac dan Ore untuk siklus Hamilton menjadi milik Buku 21.</p>
@@ -788,7 +788,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghitung derajat setiap simpul pada pseudograf tanpa melupakan sumbangan +2 dari setiap loop.</p>
   <h4>Poin bahasan</h4><p>Mengapa 1 loop bernilai 2 (dua ujung insiden); larangan menggabungkan sisi paralel menjadi satu sisi; pelestarian Lemma Jabat Tangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada pseudograf, deg(v) = (jumlah sisi non-loop yang insiden dengan v) + 2 * (jumlah loop di v). (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada pseudograf, deg(v) = (jumlah sisi non-loop yang insiden dengan v) + 2 * (jumlah loop di v). (Rujukan: Euler (1736/1741); Hierholzer (1873); Fleury (1883); Bondy &amp; Murty (2008)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Salah hitung umum: mengira loop menambah derajat +1 sehingga merusak paritas dan menghasilkan jumlah derajat ganjil (melanggar sum deg(v) = 2|E|). Perbaikan: hitung setiap pangkal busur/sisi yang keluar dari lingkaran kecil di sekitar simpul v.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah graf 1 simpul dengan 1 loop memiliki |E|=1 dan deg(v)=2 (genap), sehingga memiliki sirkuit Euler trivial (v, l, v). Jika loop salah dihitung sebagai 1, derajat menjadi ganjil (salah) dan melanggar 1 != 2*1. Latihan: hitung derajat semua simpul pada pseudograf 2 simpul, 1 sisi penghubung, 2 loop di simpul pertama, dan 1 loop di simpul kedua; cek apakah Eulerian atau semi-Eulerian.</p>
   <h4>Batas Cakupan</h4><p>Konvensi matriks adjasensi dengan diagonal bernilai 2 untuk loop dibahas singkat sesuai Buku 18.</p>
@@ -800,7 +800,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menunjukkan dengan argumen masuk-keluar titik tepat tempat perjalanan gagal bila dimulai dari simpul berderajat genap.</p>
   <h4>Poin bahasan</h4><p>Trace kegagalan pada graf amplop mulai dari simpul atap e; alasan matematis simpul ganjil wajib menjadi titik awal dan akhir.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kegagalan dini terjadi ketika penelusuran mencapai simpul tanpa sisi tersisa padahal masih ada sisi belum terpakai di tempat lain. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan dini terjadi ketika penelusuran mencapai simpul tanpa sisi tersisa padahal masih ada sisi belum terpakai di tempat lain. (Rujukan: Euler (1736/1741); Hierholzer (1873); Fleury (1883); Bondy &amp; Murty (2008)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika v_0 berderajat genap dan penelusuran berakhir di v_k != v_0, maka baik v_0 (out = in + 1) maupun v_k (in = out + 1) harus ganjil (kontradiksi dengan v_0 genap). Bila berakhir di v_0, v_0 genap maka kedua simpul ganjil x, y akan kekurangan pasangan insidensi sehingga tersisa sisi tak terpakai.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada graf rumah berdiagonal (ujung ganjil a,b deg=3; atap e deg=2), jika mulai dari e: e-c-d-e (kembali ke e), lalu seluruh 5 sisi bagian bawah tidak tercapai; bahkan jika lanjut e-c-a-b-c-d-b-a, sisi ed tidak pernah kembali terpakai tanpa mengulang. Latihan: periksa mengapa starting point Fleury pada P_4 tidak boleh simpul tengah b.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penelusuran ulang (backtracking) menyeluruh karena solusi tepat telah dijamin oleh teori.</p>
@@ -812,7 +812,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menemukan baris pertama yang salah pada trace algoritma Fleury atau Hierholzer berarah dan memperbaikinya.</p>
   <h4>Poin bahasan</h4><p>Contoh trace Fleury yang gagal karena membakar jembatan; kesalahan memeriksa deg^-+deg^+ genap pada digraf alih-alih deg^- == deg^+.</p>
-  <h4>Definisi &amp; notasi</h4><p>Trace cacat ialah urutan langkah algoritma yang melanggar syarat invariansi sehingga gagal menghabiskan seluruh sisi E atau busur A. (Rujukan: Euler (1736/1741), Hierholzer (1873), Fleury (1883)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Trace cacat ialah urutan langkah algoritma yang melanggar syarat invariansi sehingga gagal menghabiskan seluruh sisi E atau busur A. (Rujukan: Euler (1736/1741); Hierholzer (1873); Fleury (1883); Bondy &amp; Murty (2008)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada Fleury: sebelum menghapus e=uv, verifikasi apakah masih ada jalur u ke v tanpa e. Pada digraf: verifikasi b(v) = deg^+(v) - deg^-(v) untuk setiap simpul, bukan sekadar paritas jumlah deg^+(v) + deg^-(v).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada digraf {1-&gt;2, 2-&gt;3, 1-&gt;3}, derajat total tiap simpul adalah 2 (semua genap!), namun b(1)=+2, b(2)=0, b(3)=-2, sehingga mustahil memiliki sirkuit maupun jejak Euler berarah. Latihan: tunjukkan langkah pertama yang salah bila Fleury pada graf barbel (dua segitiga terhubung satu jembatan) langsung melintasi sisi jembatan sebelum menyelesaikan siklus segitiga pertama.</p>
   <h4>Batas Cakupan</h4><p>Audit bug implementasi bahasa pemrograman spesifik berada di luar fokus matematika buku ini.</p>
@@ -895,7 +895,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan tabel trace (langkah, simpul aktif, sisi kandidat, status jembatan, sisi dipilih, sisa sisi) hingga selesai.</p>
   <h4>Poin bahasan</h4><p>Penggunaan graf barbel (dua segitiga dihubungkan jembatan), graf amplop, dan K_4 dengan satu sisi ganda; verifikasi 0 sisi tersisa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Baris trace mendokumentasikan alasan mengapa suatu sisi dihindari atau diizinkan pada iterasi tersebut. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Baris trace mendokumentasikan alasan mengapa suatu sisi dihindari atau diizinkan pada iterasi tersebut. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada setiap langkah t, periksa derajat aktif deg_{H(t)}(u): bila &gt;= 2, hanya boleh memilih sisi bukan jembatan; bila = 1, sisi tunggal itu wajib diambil.</p>
   <h4>Contoh &amp; latihan</h4><p>Graf barbel: segitiga (1,2,3) terhubung ke segitiga (4,5,6) melalui sisi jembatan e = 3-4 (deg: 1=2, 2=2, 3=3, 4=3, 5=2, 6=2 -&gt; semi-Eulerian mulai dari 3). Langkah 1 di 3: kandidat 3-1, 3-2 (aman), 3-4 (JEMBATAN -&gt; tunda!). Ambil 3-1, lalu 1-2, lalu 2-3. Kini di 3 hanya tersisa 3-4 (deg_H(3)=1) -&gt; wajib ambil 3-4, lalu 4-5-6-4. Hasil: (3,1,2,3,4,5,6,4), 7 sisi lengkap. Latihan: trace Fleury pada K_5 minus 1 sisi.</p>
   <h4>Batas Cakupan</h4><p>Tidak dianjurkan untuk graf dengan |E| &gt; 15 secara manual tanpa perangkat lunak.</p>
@@ -907,7 +907,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membangun sirkuit awal, menemukan simpul cabang bersisa sisi, menyambung siklus baru, dan memverifikasi panjang total.</p>
   <h4>Poin bahasan</h4><p>Trace graf oktahedron (6 simpul, 12 sisi), graf K_5 (5 simpul, 10 sisi), dan K_{2,4} (6 simpul, 8 sisi).</p>
-  <h4>Definisi &amp; notasi</h4><p>Operasi penyambungan (splice) mengganti kemunculan simpul w di sirkuit lama C dengan seluruh urutan sirkuit baru D yang berawal dan berakhir di w. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi penyambungan (splice) mengganti kemunculan simpul w di sirkuit lama C dengan seluruh urutan sirkuit baru D yang berawal dan berakhir di w. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika panjang C adalah l_1 dan panjang D adalah l_2, maka panjang C' = C oplus_w D tepat l_1 + l_2. Ulangi hingga sum l_i = |E|.</p>
   <h4>Contoh &amp; latihan</h4><p>Graf K_{2,4} dengan partisi {a,b} dan {1,2,3,4} (8 sisi). Siklus awal C_1 = (a,1,b,2,a) (4 sisi). Sisa sisi di a: {a3, a4}. Ambil siklus baru D = (a,3,b,4,a) (4 sisi). Sambungkan di simpul a paling depan: (a,3,b,4,a,1,b,2,a) — 8 sisi terpakai semua. Latihan: jalankan penyambungan Hierholzer pada graf oktahedron dengan memilih segitiga sebagai siklus awal.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada metode visual splice sebelum menggunakan stack formal pada Subbab C.</p>
@@ -919,7 +919,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat mencatat evolusi isi stack S dan list L baris demi baris tanpa melewatkan urutan pembalikan akhir.</p>
   <h4>Poin bahasan</h4><p>Simulasi manual pada digraf 4 simpul dan 6–8 busur; penerapan pada graf de Bruijn B(2,3); cek konsistensi arah tiap busur pada hasil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Aturan tumpukan LIFO: simpul yang terakhir masuk diproses terlebih dahulu; output dicatat hanya ketika simpul tidak lagi punya busur keluar. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan tumpukan LIFO: simpul yang terakhir masuk diproses terlebih dahulu; output dicatat hanya ketika simpul tidak lagi punya busur keluar. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap busur keluar (u -&gt; v) menghasilkan satu operasi push(v) dan nantinya satu operasi pop(v). Total operasi pop tepat |A| + 1 (termasuk simpul awal).</p>
   <h4>Contoh &amp; latihan</h4><p>Digraf A = {(1,2),(2,3),(3,1),(1,3),(3,2),(2,1)} (digraf simetris K_3 berarah, 6 busur). Mulai 1: S=[1]-&gt;[1,2]-&gt;[1,2,3]-&gt;[1,2,3,1]-&gt;[1,2,3,1,3]-&gt;[1,2,3,1,3,2]-&gt;[1,2,3,1,3,2,1]. Semua busur habis -&gt; pop satu per satu ke L, lalu balik: [1,2,3,1,3,2,1]. Latihan: ulangi simulasi dengan aturan selalu memilih busur ke tetangga bernomor terkecil.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penulisan kode C++/Python sintaksis penuh (ranah Ilmu Komputer).</p>
@@ -931,7 +931,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menghasilkan daftar urutan simpul-sisi unik pada multigraf dengan 2–3 sisi paralel dan beberapa loop.</p>
   <h4>Poin bahasan</h4><p>Penandaan ID sisi e_1..e_m; penyisipan segmen loop (v, l, v); verifikasi bahwa setiap ID sisi muncul tepat sekali.</p>
-  <h4>Definisi &amp; notasi</h4><p>Representasi pasangan (v, e) mutlak diperlukan pada multigraf karena notasi simpul (a, b, a) ambigu jika ada lebih dari satu sisi antara a dan b. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi pasangan (v, e) mutlak diperlukan pada multigraf karena notasi simpul (a, b, a) ambigu jika ada lebih dari satu sisi antara a dan b. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Himpunan ID sisi yang muncul dalam keluaran {e_{i_1}, ..., e_{i_m}} wajib sama dengan himpunan {e_1, ..., e_m} dengan kardinalitas tepat m.</p>
   <h4>Contoh &amp; latihan</h4><p>Multigraf {a,b,c} dengan e_1=ab, e_2=ab, e_3=bc, e_4=ca, l_1=bb (loop di b). Derajat: a(e_1,e_2,e_4)=3; b(e_1,e_2,e_3,l_1=+2)=5; c(e_3,e_4)=2 (jumlah 10 = 2 × 5 sisi). Semi-Eulerian dari a ke b! Satu solusi: (a, e_1, b, l_1, b, e_2, a, e_4, c, e_3, b). Verifikasi: semua 5 sisi terpakai tepat sekali. Latihan: tambahkan loop l_2 di c dan susun ulang rute sah.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas multigraf berbobot.</p>
@@ -943,7 +943,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenumerasi seluruh sirkuit atau jejak Euler unik pada graf berorde kecil (|E| &lt;= 7) tanpa duplikasi.</p>
   <h4>Poin bahasan</h4><p>Pohon pelacakan kecil (decision tree) di simpul bercabang; eliminasi rute hasil rotasi/pembalikan; penghitungan manual.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua sirkuit Euler tak terarah dianggap identik jika yang satu dapat diperoleh dari yang lain lewat rotasi siklis dan/atau pembalikan arah. (Rujukan: Fleury (1883), Hierholzer (1873)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua sirkuit Euler tak terarah dianggap identik jika yang satu dapat diperoleh dari yang lain lewat rotasi siklis dan/atau pembalikan arah. (Rujukan: Fleury (1883); Hierholzer (1873); Bondy &amp; Murty (2008); Diestel (2017)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Faktor simetri graf membantu membatasi jumlah: misal pada graf kupu-kupu (2 segitiga di pusat 1), dimulai dari pusat 1 kita dapat memilih segitiga kiri atau kanan lebih dulu dan arah orientasi masing-masing (searah atau berlawanan). Setelah mengidentifikasi rotasi siklis dan pembalikan arah, diperoleh tepat 2 sirkuit Euler tak terarah berbeda: kedua segitiga searah sama, atau keduanya berlawanan arah.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada graf diamond (sisi ab,ac,bc,bd,cd; ujung b,c), mulai di b dan akhiri di c: langkah pertama bisa ke a (wajib ke c-d-b-c), ke d (wajib ke c-a-b-c), atau langsung ke c (lalu a-b-d-c atau d-b-a-c) -&gt; tepat 4 jejak terarah dari b ke c. Latihan: hitung seluruh sirkuit Euler tak terarah berbeda pada graf K_5? (Terlalu besar untuk manual — gunakan graf theta berderajat 4 dengan 2 simpul dan 4 sisi paralel).</p>
   <h4>Batas Cakupan</h4><p>Untuk graf besar, enumerasi menyeluruh eksponensial dan bukan tujuan algoritma praktis.</p>
