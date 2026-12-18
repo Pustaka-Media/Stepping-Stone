@@ -94,7 +94,7 @@ Kunci jawaban: 3.641</p>
 <p>Menggunakan pemahaman nilai tempat dan menjadi bekal untuk membaca bilangan ribuan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena membaca 5.741 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Contoh subbab ini menunjukkan cara yang benar: bacalah bilangan 5.741, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.741 dibaca lima ribu tujuh ratus empat puluh satu.</p>
+<p>Kesalahan yang sering terjadi adalah melupakan angka 0 pada nilai tempat yang kosong, sehingga uraian 5.000 + 200 + 8 keliru ditulis 528 alih-alih 5.208.</p>
 </details>
 <details>
 <summary><h3>E. Membaca bilangan ribuan</h3></summary>
@@ -369,7 +369,7 @@ Kunci jawaban: lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh.</
 <p>Melanjutkan pemahaman membaca kelompok bilangan besar dengan keterampilan menuliskannya sebagai angka.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah membaca 8.270.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bacalah bilangan 8.270.250, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.270.250 dibaca delapan juta dua ratus tujuh puluh ribu dua ratus lima puluh.</p>
+<p>Kesalahan yang sering terjadi adalah melupakan kelompok 000 pada posisi juta yang kosong, sehingga “delapan miliar tiga ratus delapan puluh satu ribu dua ratus lima puluh” keliru ditulis 8.381.250 alih-alih 8.000.381.250.</p>
 </details>
 <details>
 <summary><h3>D. Mengenal nol berderet</h3></summary>
@@ -432,10 +432,10 @@ Kunci jawaban: lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh.</
 3. Baca setiap kelompok dari kiri ke kanan dan sebutkan nama kelompoknya; lewati kelompok bernilai nol.
 4. Tuliskan bacaan bilangan untuk menjawab pertanyaan, lalu cocokkan kembali dengan konteks.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Catatan perjalanan sebuah aplikasi menunjukkan 2.034.015 tiket terjual. Berapa tiket yang terjual jika jumlah itu ditulis dengan kata-kata?
-example_solution: Kelompoknya 2 | 034 | 015. Bilangan itu dibaca dua juta tiga puluh empat ribu lima belas tiket.
-exercise: Sebuah gudang mencatat 6.208.040 paket telah dikirim. Nyatakan jumlah paket tersebut dengan kata-kata.
-answer: Kelompoknya 6 | 208 | 040. Bilangan itu dibaca enam juta dua ratus delapan ribu empat puluh paket.</p>
+<p>Contoh: Catatan perjalanan sebuah aplikasi menunjukkan 2.034.015 tiket terjual. Berapa tiket yang terjual jika jumlah itu ditulis dengan kata-kata?
+Penyelesaian: Kelompoknya 2 | 034 | 015. Bilangan itu dibaca dua juta tiga puluh empat ribu lima belas tiket.
+Latihan: Sebuah gudang mencatat 6.208.040 paket telah dikirim. Nyatakan jumlah paket tersebut dengan kata-kata.
+Kunci jawaban: Kelompoknya 6 | 208 | 040. Bilangan itu dibaca enam juta dua ratus delapan ribu empat puluh paket.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas penerapan pengelompokan dan pembacaan bilangan bulat dalam konteks sehari-hari, sampai kelompok miliar. Tidak membahas operasi hitung, pembulatan, atau bilangan desimal.</p>
 <h4>Keterkaitan</h4>
@@ -459,10 +459,10 @@ answer: Kelompoknya 6 | 208 | 040. Bilangan itu dibaca enam juta dua ratus delap
 3. Cocokkan bacaan siswa dengan nilai kelompok satuan, ribuan, jutaan, dan miliar.
 4. Tandai kesalahan, tulis perbaikannya, dan jelaskan kelompok yang menyebabkan kesalahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Bilangan 6.041.208 dibaca seorang siswa sebagai “enam juta empat ratus satu ribu dua ratus delapan”. Periksa dan perbaiki bacaan itu.
-example_solution: Kelompoknya 6 | 041 | 208. Kelompok 041 bernilai empat puluh satu, bukan empat ratus satu. Bacaan yang benar adalah enam juta empat puluh satu ribu dua ratus delapan.
-exercise: Seorang siswa mengelompokkan 8.305.070 sebagai 8 | 35 | 070 dan membacanya “delapan juta tiga puluh lima ribu tujuh puluh”. Temukan dan perbaiki kesalahannya.
-answer: Pengelompokan yang benar adalah 8 | 305 | 070; kelompok ribuan harus ditulis tiga digit. Nilai kelompok itu tiga ratus lima ribu, bukan tiga puluh lima ribu. Bacaan yang benar adalah delapan juta tiga ratus lima ribu tujuh puluh.</p>
+<p>Contoh: Bilangan 6.041.208 dibaca seorang siswa sebagai “enam juta empat ratus satu ribu dua ratus delapan”. Periksa dan perbaiki bacaan itu.
+Penyelesaian: Kelompoknya 6 | 041 | 208. Kelompok 041 bernilai empat puluh satu, bukan empat ratus satu. Bacaan yang benar adalah enam juta empat puluh satu ribu dua ratus delapan.
+Latihan: Seorang siswa mengelompokkan 8.305.070 sebagai 8 | 35 | 070 dan membacanya “delapan juta tiga puluh lima ribu tujuh puluh”. Temukan dan perbaiki kesalahannya.
+Kunci jawaban: Pengelompokan yang benar adalah 8 | 305 | 070; kelompok ribuan harus ditulis tiga digit. Nilai kelompok itu tiga ratus lima ribu, bukan tiga puluh lima ribu. Bacaan yang benar adalah delapan juta tiga ratus lima ribu tujuh puluh.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pemeriksaan dan perbaikan pengelompokan serta pembacaan bilangan bulat sampai kelompok miliar. Tidak membahas operasi hitung, pembulatan, atau bilangan desimal.</p>
 <h4>Keterkaitan</h4>
@@ -547,10 +547,10 @@ Kunci jawaban: empat miliar tiga juta seratus delapan belas ribu tujuh puluh lim
 3. Baca kelompok dari kiri ke kanan; lewati kelompok yang seluruhnya nol.
 4. Gabungkan bacaan tiap kelompok dengan nama kelompoknya dan periksa kembali urutannya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Bacalah bilangan 7.004.119.075.
-example_solution: Kelompoknya 7 | 004 | 119 | 075. Bilangan itu dibaca tujuh miliar empat juta seratus sembilan belas ribu tujuh puluh lima.
-exercise: Bacalah bilangan 12.030.406.008.
-answer: Kelompoknya 12 | 030 | 406 | 008. Bilangan itu dibaca dua belas miliar tiga puluh juta empat ratus enam ribu delapan.</p>
+<p>Contoh: Bacalah bilangan 7.004.119.075.
+Penyelesaian: Kelompoknya 7 | 004 | 119 | 075. Bilangan itu dibaca tujuh miliar empat juta seratus sembilan belas ribu tujuh puluh lima.
+Latihan: Bacalah bilangan 12.030.406.008.
+Kunci jawaban: Kelompoknya 12 | 030 | 406 | 008. Bilangan itu dibaca dua belas miliar tiga puluh juta empat ratus enam ribu delapan.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pengelompokan dan pembacaan bilangan bulat dengan kelompok satuan, ribuan, jutaan, dan miliar. Tidak membahas operasi hitung, bilangan desimal, atau pemeriksaan pekerjaan yang salah.</p>
 <h4>Keterkaitan</h4>
@@ -772,7 +772,7 @@ Kunci jawaban: 2.007.080 kali.</p>
 <p>Subbab ini menerapkan penulisan bilangan dari ucapan dalam konteks sehari-hari dan menjadi bekal untuk membandingkan bilangan besar.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah menghilangkan nol pada posisi yang tidak disebut dalam ucapan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu dua puluh', tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020. Pada subbab Menerapkan Mendengar lalu menulis pada soal sehari-hari (Bab 5F, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” hingga memperoleh 802.900, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Mengenal latihan bertingkat” dan mendahului “bab berikutnya”, sehingga latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900 menjadi penanda khasnya.</p>
+<p>Kesalahan khas subbab ini adalah menghilangkan nol pada posisi yang tidak disebut dalam ucapan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu dua puluh', tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020. Pada subbab Menerapkan Mendengar lalu menulis pada soal sehari-hari (Bab 5F, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” hingga memperoleh 802.900, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Mengenal latihan bertingkat” dan mendahului bab berikutnya, sehingga latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900 menjadi penanda khasnya.</p>
 </details>
 </details>
 <details>
@@ -802,7 +802,7 @@ Kunci jawaban: 8.500 memiliki empat digit dan 12.000 memiliki lima digit, jadi 8
 <p>Subbab ini memperkenalkan perbandingan berdasarkan jumlah digit sebelum pembaca membandingkan digit dari kiri ke kanan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah membandingkan angka paling kanan lebih dulu pada bilangan besar. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bandingkan 707.250 dan 701.750, banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 701.750 lebih kecil dari 707.250.</p>
+<p>Kesalahan khas subbab ini adalah membandingkan digit paling kiri sebelum menghitung banyak digit, sehingga menganggap 90.000 &gt; 100.000 karena 9 &gt; 1, padahal 100.000 memiliki enam digit dan 90.000 hanya lima digit.</p>
 </details>
 <details>
 <summary><h3>B. Membandingkan angka paling kiri</h3></summary>
@@ -855,7 +855,7 @@ Kunci jawaban: 735.240 &gt; 735.204</p>
 <p>Subbab ini menggunakan hasil membandingkan bilangan; berikutnya, hubungan tersebut dapat digunakan untuk mengurutkan tiga bilangan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena membandingkan angka paling kanan lebih dulu pada bilangan besar. Contoh subbab ini menunjukkan cara yang benar: bandingkan 509.250 dan 502.750, banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 502.750 lebih kecil dari 509.250.</p>
+<p>Kesalahan khas subbab ini adalah terbalik meletakkan tanda &lt; dan &gt;. Ingat bahwa ujung runcing tanda selalu menunjuk ke bilangan yang lebih kecil.</p>
 </details>
 <details>
 <summary><h3>D. Mengurutkan tiga bilangan</h3></summary>
@@ -881,7 +881,7 @@ kunci: 621.030, 612.300, 612.030.</p>
 <p>Menerapkan perbandingan bilangan untuk menyusun urutan; keterampilan ini juga menjadi bekal untuk memeriksa ketepatan hasil perbandingan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah membandingkan angka paling kanan lebih dulu pada bilangan besar. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bandingkan 801.250 dan 802.750, banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 801.250 lebih kecil dari 802.750.</p>
+<p>Kesalahan khas subbab ini adalah hanya melihat digit terakhir atau tidak membandingkan ketiga bilangan sekaligus dari kiri ke kanan, sehingga urutan naik dan turun tertukar.</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa hasil menghitung banyak angka dulu</h3></summary>
@@ -975,10 +975,10 @@ kunci: 2.105.000, 2.015.500, 2.015.000.</p>
 3. Susun bilangan sesuai urutan yang diminta, dari terkecil atau dari terbesar.
 4. Periksa kembali urutan setiap pasangan bilangan yang berdekatan dan pastikan kelimanya tercantum.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Urutkan 602.450, 600.800, 605.020, 601.300, dan 604.090 dari terkecil.
-example_solution: 600.800, 601.300, 602.450, 604.090, 605.020.
-exercise: Urutkan 715.200, 710.950, 718.010, 712.500, dan 716.300 dari terbesar.
-answer: 718.010, 716.300, 715.200, 712.500, 710.950.</p>
+<p>Contoh: Urutkan 602.450, 600.800, 605.020, 601.300, dan 604.090 dari terkecil.
+Penyelesaian: 600.800, 601.300, 602.450, 604.090, 605.020.
+Latihan: Urutkan 715.200, 710.950, 718.010, 712.500, dan 716.300 dari terbesar.
+Kunci jawaban: 718.010, 716.300, 715.200, 712.500, 710.950.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengurutan tepat lima bilangan cacah besar secara naik atau turun. Tidak mencakup penentuan bilangan di antara dua bilangan.</p>
 <h4>Keterkaitan</h4>
@@ -1001,10 +1001,10 @@ answer: 718.010, 716.300, 715.200, 712.500, 710.950.</p>
 2. Pilih bilangan yang nilainya lebih besar dari batas bawah dan lebih kecil dari batas atas.
 3. Periksa pilihan dengan menuliskan batas bawah &lt; bilangan pilihan &lt; batas atas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Tentukan satu bilangan cacah yang berada di antara 624.000 dan 631.000.
-example_solution: 628.000; 624.000 &lt; 628.000 &lt; 631.000.
-exercise: Tentukan satu bilangan cacah yang berada di antara 472.500 dan 480.000.
-answer: 476.000; 472.500 &lt; 476.000 &lt; 480.000.</p>
+<p>Contoh: Tentukan satu bilangan cacah yang berada di antara 624.000 dan 631.000.
+Penyelesaian: 628.000; 624.000 &lt; 628.000 &lt; 631.000.
+Latihan: Tentukan satu bilangan cacah yang berada di antara 472.500 dan 480.000.
+Kunci jawaban: 476.000; 472.500 &lt; 476.000 &lt; 480.000.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup penentuan dan pemeriksaan bilangan cacah yang nilainya berada di antara dua batas. Tidak mencakup pengurutan kumpulan bilangan atau pembahasan konteks data penduduk.</p>
 <h4>Keterkaitan</h4>
@@ -1026,10 +1026,10 @@ answer: 476.000; 472.500 &lt; 476.000 &lt; 480.000.</p>
 3. Susun jumlah dari terkecil atau terbesar dan pertahankan pasangan dengan nama wilayah.
 4. Periksa kembali bahwa urutan jumlah dan nama wilayah sudah sesuai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Data latihan jumlah penduduk: Wilayah P 241.600 jiwa, Wilayah Q 238.450 jiwa, dan Wilayah R 245.100 jiwa. Urutkan dari yang terkecil.
-example_solution: Wilayah Q (238.450 jiwa), Wilayah P (241.600 jiwa), Wilayah R (245.100 jiwa).
-exercise: Data latihan jumlah penduduk: Kecamatan K 215.600 jiwa, Kecamatan L 218.050 jiwa, dan Kecamatan M 213.900 jiwa. Urutkan dari yang terbesar.
-answer: Kecamatan L (218.050 jiwa), Kecamatan K (215.600 jiwa), Kecamatan M (213.900 jiwa).</p>
+<p>Contoh: Data latihan jumlah penduduk: Wilayah P 241.600 jiwa, Wilayah Q 238.450 jiwa, dan Wilayah R 245.100 jiwa. Urutkan dari yang terkecil.
+Penyelesaian: Wilayah Q (238.450 jiwa), Wilayah P (241.600 jiwa), Wilayah R (245.100 jiwa).
+Latihan: Data latihan jumlah penduduk: Kecamatan K 215.600 jiwa, Kecamatan L 218.050 jiwa, dan Kecamatan M 213.900 jiwa. Urutkan dari yang terbesar.
+Kunci jawaban: Kecamatan L (218.050 jiwa), Kecamatan K (215.600 jiwa), Kecamatan M (213.900 jiwa).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup membaca dan mengurutkan jumlah penduduk pada data sederhana serta menjaga kecocokan jumlah dengan wilayah. Tidak mencakup perubahan jumlah penduduk dari waktu ke waktu atau analisis penyebabnya.</p>
 <h4>Keterkaitan</h4>
@@ -1417,7 +1417,7 @@ Kunci jawaban: 18.460 dibulatkan menjadi 18.000 dan 11.720 menjadi 12.000. Taksi
 <p>Menerapkan pembulatan sebelum pengurangan; taksiran yang diperoleh dapat diperiksa kewajarannya terhadap hasil tepat.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Jebakan utama subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara yang benar diperlihatkan contoh subbab ini: taksir jumlah 7.096 + 7.534 dengan membulatkan ke ribuan terdekat, 7.096 dibulatkan menjadi 7.000 dan 7.534 menjadi 8.000; taksiran jumlahnya 15.000, dekat dengan hasil sebenarnya 14.630.</p>
+<p>Kesalahan yang sering terjadi adalah menghitung selisih persis (15.620 − 8.270) tanpa membulatkan kedua bilangan terlebih dulu, atau membulatkan pengurang ke arah yang salah sebelum mengurangkan.</p>
 </details>
 <details>
 <summary><h3>C. Menilai kewajaran</h3></summary>
@@ -1538,7 +1538,7 @@ Kunci jawaban: Pernyataan benar. Setiap 3.490 dibulatkan menjadi 3.000, sehingga
 <p>Menggunakan konteks penaksiran sehari-hari dari subbab sebelumnya untuk memeriksa langkah dan hasil taksiran, sekaligus menutup rangkaian materi pada bab ini.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Contoh subbab ini menunjukkan cara yang benar: periksa pengerjaan siswa berikut tentang pokok subbab ini: taksir jumlah 5.548 + 1.445 dengan membulatkan ke ribuan terdekat, 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993. Berbeda dari subbab tetangganya, subbab Memeriksa hasil pekerjaan tentang Menaksir jumlah (Bab 10G, bab “Taksiran dengan pembulatan”) menutup pembahasan lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” yang berakhir pada 11.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Menerapkan Menaksir jumlah pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
+<p>Pembaca kerap tergelincir pada subbab ini karena menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Contoh subbab ini menunjukkan cara yang benar: periksa pengerjaan siswa berikut tentang pokok subbab ini: taksir jumlah 5.548 + 1.445 dengan membulatkan ke ribuan terdekat, 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993. Berbeda dari subbab tetangganya, subbab Memeriksa hasil pekerjaan tentang Menaksir jumlah (Bab 10G, bab “Taksiran dengan pembulatan”) menutup pembahasan lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” yang berakhir pada 11.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Menerapkan Menaksir jumlah pada soal sehari-hari” dan mendahului bab berikutnya, sehingga latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
 </details>
 </details>
 <details>
@@ -1559,10 +1559,10 @@ Kunci jawaban: Pernyataan benar. Setiap 3.490 dibulatkan menjadi 3.000, sehingga
 3. Tambahkan n angka nol setelah angka 1.
 4. Kelompokkan angka dengan tanda titik ribuan dan periksa kembali jumlah nolnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Tuliskan 10^4 sebagai bilangan biasa.
-example_solution: 10^4 = 10.000 karena angka 1 diikuti 4 angka nol.
-exercise: Tuliskan 10^7 sebagai bilangan biasa.
-answer: 10^7 = 10.000.000.</p>
+<p>Contoh: Tuliskan 10^4 sebagai bilangan biasa.
+Penyelesaian: 10^4 = 10.000 karena angka 1 diikuti 4 angka nol.
+Latihan: Tuliskan 10^7 sebagai bilangan biasa.
+Kunci jawaban: 10^7 = 10.000.000.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pangkat 10 dengan eksponen bulat positif sampai 9 dan penulisannya sebagai bilangan biasa. Belum mencakup eksponen nol atau negatif maupun notasi ilmiah untuk bilangan selain pangkat 10.</p>
 <h4>Keterkaitan</h4>
@@ -1756,20 +1756,20 @@ Kunci jawaban: 5.100 kg</p>
 <p>Membedakan angka nol yang dilaporkan dengan data yang tidak tersedia.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sel bernilai 0 dan tanda “, ” tidak menyatakan informasi yang sama.</li>
-<li>Mengerjakan latihan “tabel berlegenda sama memuat April , , Mei 0, Juni 1.350; bulan mana yang diketahui tidak berproduksi”</li>
+<li>Sel bernilai 0 dan tanda “-” tidak menyatakan informasi yang sama.</li>
+<li>Mengerjakan latihan “tabel berlegenda sama memuat April -, Mei 0, Juni 1.350; bulan mana yang diketahui tidak berproduksi”</li>
 <li>Pastikan kesimpulan hanya dibuat dari sel bernilai angka, bukan dari sel kosong.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam tabel yang memberi legenda “,  = belum ada data”, angka nol berarti nilai terukur nol, sedangkan garis berarti nilainya belum diketahui.</p>
+<p>Dalam tabel yang memberi legenda “- = belum ada data”, angka nol berarti nilai terukur nol, sedangkan garis berarti nilainya belum diketahui.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Baca legenda tabel untuk mengetahui arti tanda seperti garis atau sel kosong.
-2. Pisahkan sel yang berisi angka 0 dari sel bertanda “, ”; pada legenda soal ini, “, ” berarti data belum tersedia.
+2. Pisahkan sel yang berisi angka 0 dari sel bertanda “-”; pada legenda soal ini, “-” berarti data belum tersedia.
 3. Simpulkan tidak berproduksi hanya untuk bulan yang nilainya tercatat 0 unit.
 4. Periksa bahwa kesimpulan tidak dibuat dari tanda yang berarti data belum diketahui.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Tabel produksi (unit) berlegenda “,  = belum ada data” mencatat Januari 7.500, Februari 0, dan Maret , . Februari diketahui tidak berproduksi karena nilainya 0 unit. Produksi Maret tidak dapat ditentukan dari tabel karena datanya belum tersedia.
-Latihan: Dengan legenda yang sama, tabel mencatat April , , Mei 0, dan Juni 1.350. Bulan mana yang diketahui tidak berproduksi?
+<p>Contoh dan penyelesaian: Tabel produksi (unit) berlegenda “- = belum ada data” mencatat Januari 7.500, Februari 0, dan Maret -. Februari diketahui tidak berproduksi karena nilainya 0 unit. Produksi Maret tidak dapat ditentukan dari tabel karena datanya belum tersedia.
+Latihan: Dengan legenda yang sama, tabel mencatat April -, Mei 0, dan Juni 1.350. Bulan mana yang diketahui tidak berproduksi?
 Kunci jawaban: Mei, 0 unit</p>
 <h4>Batas Cakupan</h4>
 <p>Arti tanda kosong ditentukan legenda yang disediakan, bukan kebiasaan pembaca.</p>
@@ -1882,10 +1882,10 @@ Kunci jawaban: 2.825 kg</p>
 3. Pertahankan urutan digit dan semua nol.
 4. Salin kelompok dengan pemisah yang sama, lalu cocokkan dengan nomor asal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Baca nomor identitas 518-10518-185 per kelompok.
-example_solution: Kelompoknya adalah 518, 10518, dan 185.
-exercise: Salin nomor identitas 704-02016-083 dengan mempertahankan kelompok dan semua digit.
-answer: 704-02016-083; kelompoknya adalah 704, 02016, dan 083.</p>
+<p>Contoh: Baca nomor identitas 518-10518-185 per kelompok.
+Penyelesaian: Kelompoknya adalah 518, 10518, dan 185.
+Latihan: Salin nomor identitas 704-02016-083 dengan mempertahankan kelompok dan semua digit.
+Kunci jawaban: 704-02016-083; kelompoknya adalah 704, 02016, dan 083.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup membaca dan menyalin nomor identitas yang ditampilkan sebagai kode berkelompok. Tidak membahas penafsiran digit sebagai kuantitas atau pemeriksaan keabsahan nomor.</p>
 <h4>Keterkaitan</h4>
@@ -1907,10 +1907,10 @@ answer: 704-02016-083; kelompoknya adalah 704, 02016, dan 083.</p>
 3. Salin rangkaian digit tanpa menambah, menghapus, atau menukar digit.
 4. Bandingkan salinan dengan kode yang diberikan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>example: Baca dan salin kode pos 40123.
-example_solution: Kode dibaca sebagai rangkaian digit 4, 0, 1, 2, 3 dan disalin sebagai 40123.
-exercise: Salin kode pos 67890 tanpa mengubah urutan digitnya.
-answer: 67890.</p>
+<p>Contoh: Baca dan salin kode pos 40123.
+Penyelesaian: Kode dibaca sebagai rangkaian digit 4, 0, 1, 2, 3 dan disalin sebagai 40123.
+Latihan: Salin kode pos 67890 tanpa mengubah urutan digitnya.
+Kunci jawaban: 67890.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup membaca dan menyalin kode pos. Tidak mencakup mencari wilayah berdasarkan kode atau membahas nomor rekening.</p>
 <h4>Keterkaitan</h4>
@@ -2259,7 +2259,7 @@ Kunci jawaban: 5,28 + 2,1 = 7,38 m; dibulatkan menjadi satu tempat desimal, yait
 <p>Subbab ini menggunakan pengenalan angka penting dan ketelitian pengukuran. Setelah aturan penjumlahan, pembaca menilai kewajaran serta ketelitian hasil yang dilaporkan.</p>
 <p><strong>Sumber: </strong>Flowers et al. (2019), Chemistry 2e, §1.5; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan hasil pengukuran 4.246 gram ke ribuan terdekat dan nilai kewajarannya, angka ratusan menentukan pembulatan ke ribuan: hasilnya 4.000 gram; nilai itu wajar karena dekat dengan 4.246 gram.</p>
+<p>Kesalahan yang sering terjadi adalah menuliskan hasil penjumlahan pengukuran dengan terlalu banyak tempat desimal, misalnya membiarkan 12,4 + 3,27 = 15,67 cm tanpa membulatkannya ke satu tempat desimal menjadi 15,7 cm.</p>
 </details>
 <details>
 <summary><h3>D. Menilai kewajaran</h3></summary>
@@ -2333,7 +2333,7 @@ Kunci jawaban: Dua digit pertama 6 dan 6; digit berikutnya 3, sehingga hasilnya 
 <p>Subbab ini menerapkan konsep angka penting serta aturan pembulatan hasil pengukuran. Bagian berikutnya mengulas kesalahan penulisan bilangan besar yang dapat mengubah makna nilai.</p>
 <p><strong>Sumber: </strong>Flowers et al. (2019), Chemistry 2e, §1.5; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Contoh subbab ini menunjukkan cara yang benar: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bulatkan hasil pengukuran 5.483 gram ke ribuan terdekat dan nilai kewajarannya, angka ratusan menentukan pembulatan ke ribuan: hasilnya 5.000 gram; nilai itu wajar karena dekat dengan 5.483 gram. Khusus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), penekanannya terletak pada latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang kunci akhirnya 7.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
+<p>Kesalahan yang sering terjadi adalah salah menentukan digit pembulatan saat diminta dua angka penting (misalnya menulis 5,483 kg menjadi 5,4 kg atau 5,48 kg alih-alih 5,5 kg, serta menulis 6,637 kg menjadi 6,64 kg alih-alih 6,6 kg).</p>
 </details>
 </details>
 <details>
@@ -2553,7 +2553,7 @@ Kunci jawaban: 152.600 dibulatkan menjadi 150.000 dan 238.300 menjadi 240.000. T
 <p>Melengkapi penyelesaian soal cerita dengan perkiraan jumlah; taksiran juga dapat membantu memeriksa kewajaran total.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Badan Pengembangan dan Pembinaan Bahasa (2022), EYD V, bagian G.5.</p>
 <h4>Kesalahan umum</h4>
-<p>Jebakan utama subbab ini ialah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Cara yang benar diperlihatkan contoh subbab ini: penduduk kota pertama 217.500 jiwa dan kota kedua 803.500 jiwa; berapa selisih penduduknya, pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 803.500 − 217.500 = 586.000 jiwa.</p>
+<p>Kesalahan yang sering terjadi adalah menghitung jumlah eksak tanpa pembulatan atau membulatkan ke ribuan padahal soal meminta taksiran ke puluhan ribu terdekat (286.400 → 290.000 dan 417.800 → 420.000).</p>
 </details>
 <details>
 <summary><h3>D. Memeriksa hasil memilih data yang dipakai</h3></summary>
@@ -2570,9 +2570,9 @@ Kunci jawaban: 152.600 dibulatkan menjadi 150.000 dan 238.300 menjadi 240.000. T
 3. Periksa kesesuaian operasi dengan hubungan yang ditanyakan.
 4. Hitung ulang, lalu nyatakan apakah klaim benar atau tuliskan koreksinya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Selesaikan contoh berikut. Kedua data diperlukan dan penjumlahan sesuai dengan pertanyaan tentang jumlah seluruh buku. Namun, hitung ulang: 245.600 + 178.450 = 424.050. Jadi, klaim salah pada hasil penjumlahan; jumlah yang benar adalah 424.050 buku.
-Latihan: Kerjakan latihan berikut.
-Kunci jawaban: Kedua data relevan, tetapi untuk mencari sisa harus digunakan pengurangan, bukan penjumlahan. 506.300 − 128.750 = 377.550. Klaim tidak menjawab pertanyaan; sisa beras adalah 377.550 kg.</p>
+<p>Contoh dan penyelesaian: Perpustakaan memiliki 245.600 buku fiksi, 178.450 buku nonfiksi, dan 9.200 pengunjung bulan ini. Seorang siswa mengklaim jumlah seluruh buku adalah 424.150 buku. Kedua data jumlah buku diperlukan (9.200 pengunjung diabaikan) dan penjumlahan sesuai dengan pertanyaan tentang jumlah seluruh buku. Namun, hitung ulang: 245.600 + 178.450 = 424.050. Jadi, klaim salah pada hasil penjumlahan; jumlah yang benar adalah 424.050 buku.
+Latihan: Gudang menyimpan 506.300 kg beras, mengirim 128.750 kg ke toko, dan memiliki 42 pegawai. Seorang siswa mengklaim sisa beras di gudang adalah 635.050 kg karena ia menjumlahkan 506.300 + 128.750. Periksalah klaim tersebut.
+Kunci jawaban: Kedua data berat beras relevan (42 pegawai diabaikan), tetapi untuk mencari sisa harus digunakan pengurangan, bukan penjumlahan. 506.300 − 128.750 = 377.550. Klaim tidak menjawab pertanyaan; sisa beras adalah 377.550 kg.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pemeriksaan pemilihan data, operasi, dan ketepatan hasil pada soal cerita bilangan besar. Tidak membahas penulisan kesimpulan akhir secara terperinci.</p>
 <h4>Keterkaitan</h4>
@@ -2594,16 +2594,16 @@ Kunci jawaban: Kedua data relevan, tetapi untuk mencari sisa harus digunakan pen
 3. Susun kalimat lengkap yang memuat hasil dan satuannya.
 4. Periksa kembali apakah kalimat itu menjawab pertanyaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Selesaikan contoh berikut. 
-Latihan: Kerjakan latihan berikut.
-Kunci jawaban: Penduduk Kecamatan Utara lebih banyak 6.550 jiwa daripada penduduk Kecamatan Selatan.</p>
+<p>Contoh dan penyelesaian: Data kota mencatat luas wilayah 124 km², jumlah penduduk Desa Barat 48.200 jiwa, dan Desa Timur 53.700 jiwa. Berapa selisih penduduk kedua desa? Data yang dipakai adalah 53.700 − 48.200 = 5.500 (luas wilayah diabaikan). Kesimpulan lengkap: Penduduk Desa Timur lebih banyak 5.500 jiwa daripada penduduk Desa Barat.
+Latihan: Kecamatan Utara berpenduduk 142.800 jiwa, Kecamatan Selatan berpenduduk 136.250 jiwa, dan terdapat 18 sekolah dasar. Hitung selisih penduduknya lalu tuliskan satu kalimat kesimpulan lengkap.
+Kunci jawaban: 142.800 − 136.250 = 6.550. Kesimpulan: Penduduk Kecamatan Utara lebih banyak 6.550 jiwa daripada penduduk Kecamatan Selatan.</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada penyusunan kalimat kesimpulan dari hasil yang sudah tersedia. Pemilihan data dan perhitungan tidak diulang dalam subbab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Mengubah hasil yang telah diperiksa menjadi jawaban bermakna dalam konteks soal.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Badan Pengembangan dan Pembinaan Bahasa (2022), EYD V, bagian G.5.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: penduduk kota pertama 822.500 jiwa dan kota kedua 914.000 jiwa; berapa selisih penduduknya, pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 914.000 − 822.500 = 91.500 jiwa. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
+<p>Kesalahan yang sering terjadi ialah menulis angka akhir saja tanpa menyebut pihak yang dibandingkan dan satuannya (misalnya hanya menulis “6.550” alih-alih “Penduduk Kecamatan Utara lebih banyak 6.550 jiwa daripada penduduk Kecamatan Selatan”).</p>
 </details>
 <details>
 <summary><h3>F. Menerapkan Memilih data yang dipakai pada soal sehari-hari</h3></summary>
@@ -2651,8 +2651,8 @@ Kunci jawaban: Rp1.450.000 + Rp650.000 = Rp2.100.000. Total harga lemari dan kur
 3. Lewati kelompok yang seluruh digitnya nol.
 4. Baca kelompok terakhir sesuai nilai tempat dan periksa kembali kesesuaian bacaan dengan bilangan tertulis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Selesaikan contoh berikut. Kelompoknya 5 | 020 | 006. Bilangan itu dibaca: lima juta dua puluh ribu enam.
-Latihan: Kerjakan latihan berikut.
+<p>Contoh dan penyelesaian: Bacalah bilangan 5.020.006 dalam kata-kata. Kelompoknya 5 | 020 | 006. Bilangan itu dibaca: lima juta dua puluh ribu enam.
+Latihan: Bacalah bilangan 7.304.050 dalam kata-kata.
 Kunci jawaban: Kelompoknya 7 | 304 | 050. Bilangan itu dibaca: tujuh juta tiga ratus empat ribu lima puluh.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pembacaan bilangan cacah dari 1.000.000 sampai 9.999.999, khususnya yang memiliki nol dalam kelompok ribuan atau satuan. Tidak mencakup pecahan, bilangan desimal, atau kode dan nomor identitas.</p>
