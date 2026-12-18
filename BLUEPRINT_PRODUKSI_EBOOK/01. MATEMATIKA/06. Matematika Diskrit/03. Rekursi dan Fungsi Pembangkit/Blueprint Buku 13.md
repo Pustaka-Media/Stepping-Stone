@@ -1020,7 +1020,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun baris $n = 0..5$, hitung $\Delta a_n$, lalu bila belum konstan hitung $\Delta^2 a_n$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $a_n = 2, 5, 10, 17, 26$. $\Delta a_n = 3, 5, 7, 9$. $\Delta^2 a_n = 2, 2, 2$ (konstan $\implies$ kuadrat, yaitu $a_n = n^2 + 2$!). Latihan: Gunakan tabel selisih untuk mengenali derajat rumus $1, 4, 10, 20, 35$!</p>
+  <p>Contoh: $a_n = 2, 5, 10, 17, 26$. $\Delta a_n = 3, 5, 7, 9$. $\Delta^2 a_n = 2, 2, 2$ (konstan $\implies$ kuadrat, yaitu $a_n = n^2 + 2n + 2$!). Latihan: Gunakan tabel selisih untuk mengenali derajat rumus $1, 4, 10, 20, 35$!</p>
   <h4>Batas Cakupan</h4>
   <p>Metode beda hingga umum di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -1101,7 +1101,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulai dari struktur paling sederhana; tambahkan konstanta penyesuai bila hasil masih bergeser.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Barisan $a_0 = 0, a_1 = 1, a_2 = 3, a_3 = 7, a_4 = 15$ tampak tepat $1$ di bawah $2^{n+1}$ ($1, 2, 4, 8, 16$): tebakan $a_n = 2^n - 1$? Cek $n=0: 0$, $n=1: 1$, $n=2: 3$, $n=3: 7$, $n=4: 15$ (cocok!). Latihan: Rumuskan tebakan untuk $2, 6, 14, 30, 62$!</p>
+  <p>Contoh: Barisan $a_0 = 0, a_1 = 1, a_2 = 3, a_3 = 7, a_4 = 15$ tampak tepat $1$ di bawah $2^n$ ($1, 2, 4, 8, 16$): tebakan $a_n = 2^n - 1$? Cek $n=0: 0$, $n=1: 1$, $n=2: 3$, $n=3: 7$, $n=4: 15$ (cocok!). Latihan: Rumuskan tebakan untuk $2, 6, 14, 30, 62$!</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan bukti formal.</p>
   <h4>Keterkaitan</h4>
