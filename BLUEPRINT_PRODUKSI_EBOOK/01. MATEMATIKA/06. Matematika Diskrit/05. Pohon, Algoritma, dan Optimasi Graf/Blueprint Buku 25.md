@@ -1114,7 +1114,7 @@
   <p>Pilih sisi $e$ berderajat tinggi atau yang paling cepat memecah siklus. Pada $G-e$, hapus $e$. Pada $G/e$, satukan kedua ujung $e$, buang gelung, namun **simpan semua sisi sejajar** yang muncul karena masing-masing memberi pohon berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $K_4-e$ (5 sisi), pilih sisi diagonal $d$: $(K_4-e)-d = C_4$ ($\tau=4$), sedangkan $(K_4-e)/d$ adalah segitiga dengan dua sisi ganda ($\tau=4$). Total $\tau(K_4-e)=4+4=8$.</p>
+  <p>Pada $K_4-e$ ($5$ sisi), pilih sisi diagonal $d$ yang menghubungkan dua simpul berderajat $3$: $(K_4-e)-d = C_4$ ($\tau=4$), sedangkan $(K_4-e)/d$ adalah lintasan $3$ simpul ($P_3$) dengan dua pasang sisi paralel di kedua ruasnya ($\tau=2\times 2=4$). Total $\tau(K_4-e)=4+4=8$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berbeda dari polinom kromatik di Buku 23 yang membuang sisi paralel, pencacahan pohon perentang wajib mempertahankan multiplisitas sisi paralel.</p>
