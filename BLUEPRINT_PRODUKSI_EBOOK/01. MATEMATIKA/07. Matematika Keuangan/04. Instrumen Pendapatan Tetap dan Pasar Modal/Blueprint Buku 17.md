@@ -43,7 +43,7 @@
   <ul>
     <li>Hak pemegang saham biasa: Saham biasa = klaim residual setelah utang &amp; preferen.</li>
     <li>Mengenali hak suara, klaim residual atas laba, dan keterbatasan tanggung jawab pemilik saham.</li>
-    <li>Patokan hitung: Emiten berutang 600 dan beraset 1.</li>
+    <li>Contoh acuan: Emiten berutang 600 dan beraset 1.000 menyisakan ekuitas residual 400 bagi seluruh pemegang saham biasa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -84,7 +84,7 @@
   <ul>
     <li>Dua sumber return saham: dividen dan capital gain: r = (D_1 / P_0) + [(P_1 - P_0) / P_0].</li>
     <li>Memecah return total pemegang saham menjadi yield dividen dan pertumbuhan harga.</li>
-    <li>Patokan hitung: Beli 2.</li>
+    <li>Contoh acuan: Beli 2.000, terima dividen 100, harga akhir 2.160 menghasilkan 5% dividen + 8% capital gain = 13%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -125,7 +125,7 @@
   <ul>
     <li>Nilai nominal, nilai buku, pasar, dan intrinsik: BV = Ekuitas / Lembar;  V_0 = PV(arus kas masa depan).</li>
     <li>Membedakan empat definisi nilai saham agar tidak keliru menafsirkan murah/mahalnya saham.</li>
-    <li>Patokan hitung: Saham dengan BV 1.</li>
+    <li>Contoh acuan: Saham dengan BV 1.200, harga pasar 1.900, dan nilai intrinsik 2.100 tergolong undervalued 200.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -166,7 +166,7 @@
   <ul>
     <li>Hubungan risiko dan required return (k): k = r_f + β · (r_m - r_f).</li>
     <li>Mengaitkan risiko bisnis/pasar saham dengan tingkat imbal hasil disyaratkan investor.</li>
-    <li>Patokan hitung: Pada r_f=6%, β=1,2, ERP=5%, tingkat diskonto disyaratkan adalah k = 6% + 6% = 12%.</li>
+    <li>Contoh acuan: Pada r_f=6%, β=1,2, ERP=5%, tingkat diskonto disyaratkan adalah k = 6% + 6% = 12%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -207,7 +207,7 @@
   <ul>
     <li>Peta pendekatan valuasi ekuitas: DDM (arus dividen) vs Relatif (P/E, P/BV).</li>
     <li>Memetakan model DDM, kelipatan P/E, serta batasan saham tanpa dividen.</li>
-    <li>Patokan hitung: Bank matang cocok memakai DDM/PBV, sedangkan startup teknologi lebih tepat memakai proyeksi arus kas bebas.</li>
+    <li>Contoh acuan: Bank matang cocok memakai DDM/PBV, sedangkan startup teknologi lebih tepat memakai proyeksi arus kas bebas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -255,7 +255,7 @@
   <ul>
     <li>DDM satu periode pemilikan: P_0 = (D_1 + P_1) / (1 + k).</li>
     <li>Menghitung nilai sekarang dividen tahun depan dan harga jual estimasi P_1.</li>
-    <li>Patokan hitung: Dengan D_1=105, P_1=2.</li>
+    <li>Contoh acuan: Dengan D_1=105, P_1=2.205, dan k=10%, nilai wajar adalah P_0 = 2.310 / 1,10 = 2.100,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -296,7 +296,7 @@
   <ul>
     <li>DDM multiperiode H tahun: P_0 = Σ_{t=1}^H D_t/(1+k)^t + P_H/(1+k)^H.</li>
     <li>Menilai saham yang disimpan selama H tahun sebelum dilepas di harga P_H.</li>
-    <li>Patokan hitung: Saham dengan D_1=100, D_2=110, P_2=2.</li>
+    <li>Contoh acuan: Saham dengan D_1=100, D_2=110, P_2=2.200 pada k=10% bernilai P_0 = 90,91 + 90,91 + 1.818,18 = 2.000,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -337,7 +337,7 @@
   <ul>
     <li>Invariansi horizon investasi: P_0 = Σ_{t=1}^∞ D_t / (1 + k)^t.</li>
     <li>Menunjukkan bahwa horizon H tidak mengubah nilai intrinsik bila P_H mengikuti ekspektasi dividen lanjutan.</li>
-    <li>Patokan hitung: Menjual di tahun ke-1 atau tahun ke-10 pada harga wajar tetap menghasilkan PV yang sama persis di t=0.</li>
+    <li>Contoh acuan: Menjual di tahun ke-1 atau tahun ke-10 pada harga wajar tetap menghasilkan PV yang sama persis di t=0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -378,7 +378,7 @@
   <ul>
     <li>DDM pertumbuhan nol (zero growth): P_0 = D / k.</li>
     <li>Menilai saham dengan dividen tetap sepanjang waktu seperti perpetuitas.</li>
-    <li>Patokan hitung: Dividen tetap 120/tahun pada k=8% menghasilkan nilai saham P_0 = 120 / 0,08 = 1.</li>
+    <li>Contoh acuan: Dividen tetap 120/tahun pada k=8% menghasilkan nilai saham P_0 = 120 / 0,08 = 1.500,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -419,7 +419,7 @@
   <ul>
     <li>Keterbatasan DDM bagi saham growth: D_t = 0 ⇒ perlu FCFE/DCF alternatif.</li>
     <li>Mencatat batas model saat perusahaan menahan seluruh laba untuk ekspansi.</li>
-    <li>Patokan hitung: Perusahaan bertumbuh cepat dengan payout 0% tidak bisa dinilai nol rupiah oleh DDM polos.</li>
+    <li>Contoh acuan: Perusahaan bertumbuh cepat dengan payout 0% tidak bisa dinilai nol rupiah oleh DDM polos.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -467,7 +467,7 @@
   <ul>
     <li>Rumus Gordon Growth Model: P_0 = D_0(1 + g) / (k - g) = D_1 / (k - g).</li>
     <li>Menurunkan rumus tertutup P_0 = D_1 / (k - g) dari deret geometri tak hingga.</li>
-    <li>Patokan hitung: Dengan D_0=100, g=5%, k=10%: D_1=105,00, sehingga P_0 = 105,00 / 0,05 = 2.</li>
+    <li>Contoh acuan: Dengan D_0=100, g=5%, k=10%: D_1=105,00, sehingga P_0 = 105,00 / 0,05 = 2.100,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -508,7 +508,7 @@
   <ul>
     <li>Syarat mutlak k &gt; g: Konvergensi deret menuntut k di atas  g.</li>
     <li>Menjelaskan mengapa rumus Gordon runtuh menghasilkan nilai negatif atau tak hingga bila g ≥ k.</li>
-    <li>Patokan hitung: Jika g=12% dan k=10%, rumus polos memberi nilai negatif yang tidak bermakna secara ekonomi.</li>
+    <li>Contoh acuan: Jika g=12% dan k=10%, rumus polos memberi nilai negatif yang tidak bermakna secara ekonomi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -549,7 +549,7 @@
   <ul>
     <li>Mengukur pertumbuhan g berkelanjutan: g = ROE × b = ROE × (1 - DPR).</li>
     <li>Menaksir g dari perkalian Return on Equity (ROE) dan rasio laba ditahan (b).</li>
-    <li>Patokan hitung: Perusahaan ber-ROE 12,5% yang menahan 40% laba (payout 60%) memiliki g = 12,5% × 40% = 5,0%.</li>
+    <li>Contoh acuan: Perusahaan ber-ROE 12,5% yang menahan 40% laba (payout 60%) memiliki g = 12,5% × 40% = 5,0%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -590,7 +590,7 @@
   <ul>
     <li>Menurunkan implied expected return: k = (D_1 / P_0) + g.</li>
     <li>Membalik rumus Gordon guna mencari imbal hasil tersirat dari harga pasar saat ini.</li>
-    <li>Patokan hitung: Harga pasar 2.</li>
+    <li>Contoh acuan: Harga pasar 2.100 dengan D_1=105 dan g=5% menyiratkan k = 5% + 5% = 10,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -631,7 +631,7 @@
   <ul>
     <li>Sensitivitas tinggi terhadap selisih (k - g): ΔP/P sensitif terhadap perubahan ±1% pada g.</li>
     <li>Mengukur lonjakan drastis nilai intrinsik ketika spread (k - g) menyempit tipis.</li>
-    <li>Patokan hitung: Saat k=10% dan D_1=105, menggeser g dari 5% ke 6% mengangkat P_0 dari 2.</li>
+    <li>Contoh acuan: Saat k=10% dan D_1=105, menggeser g dari 5% ke 6% mengangkat P_0 dari 2.100 ke 2.625 (+25%!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -679,7 +679,7 @@
   <ul>
     <li>Arsitektur arus kas dua tahap: Tahap 1: t=1..T (g_1);  Tahap 2: tdi atas T (g_2).</li>
     <li>Memisahkan fase pertumbuhan tinggi g_1 selama T tahun dari fase dewasa g_2 selamanya.</li>
-    <li>Patokan hitung: Perusahaan tumbuh 15% selama 3 tahun pertama lalu melambat stabil di 5% mulai tahun ke-4.</li>
+    <li>Contoh acuan: Perusahaan tumbuh 15% selama 3 tahun pertama lalu melambat stabil di 5% mulai tahun ke-4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -720,7 +720,7 @@
   <ul>
     <li>Menghitung terminal value (P_T): P_T = D_{T+1} / (k - g_2) = D_T(1 + g_2) / (k - g_2).</li>
     <li>Menerapkan rumus Gordon tepat di titik transisi menggunakan dividen D_{T+1}.</li>
-    <li>Patokan hitung: Dengan D_0=100, g_1=15% (3 thn): D_3=152,09, D_4=159,69, dan terminal value P_3=3.</li>
+    <li>Contoh acuan: Dengan D_0=100, g_1=15% (3 thn): D_3=152,09, D_4=159,69, dan terminal value P_3=3.193,84.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -761,7 +761,7 @@
   <ul>
     <li>Mendiskontokan dividen dan terminal value: P_0 = Σ_{t=1}^T D_t/(1+k)^t + P_T/(1+k)^T.</li>
     <li>Menjumlahkan PV seluruh dividen Tahap 1 serta PV dari P_T ke hari ini (t=0).</li>
-    <li>Patokan hitung: Pada contoh 4B (k=10%): PV dividen 1.</li>
+    <li>Contoh acuan: Pada contoh 4B (k=10%): PV dividen 1..3 = 328,11 + PV(P_3) = 2.399,58 → P_0 = 2.727,69.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -802,7 +802,7 @@
   <ul>
     <li>Model H transisi linier singkat: P_0 ≈ D_0(1+g_2)/(k-g_2) + D_0·H·(g_1-g_2)/(k-g_2).</li>
     <li>Menjelaskan peralihan bertahap dari g_1 ke g_2 guna menghindari patahan tajam.</li>
-    <li>Patokan hitung: Transisi linier 6 tahun (H=3) meredam lonjakan nilai terminal dibanding patahan mendadak.</li>
+    <li>Contoh acuan: Transisi linier 6 tahun (H=3) meredam lonjakan nilai terminal dibanding patahan mendadak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -843,7 +843,7 @@
   <ul>
     <li>Validasi bobot terminal value: Bobot_TV = [P_T/(1+k)^T] / P_0.</li>
     <li>Mengevaluasi risiko ketergantungan valuasi bila PV(P_T) melampaui 75% total harga.</li>
-    <li>Patokan hitung: Pada contoh 4C, bobot PV(P_3) mencapai 87,97% dari harga wajar saham.</li>
+    <li>Contoh acuan: Pada contoh 4C, bobot PV(P_3) mencapai 87,97% dari harga wajar saham.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -891,7 +891,7 @@
   <ul>
     <li>Trailing P/E versus forward P/E: Trailing = P_0 / EPS_0 ;  Forward = P_0 / EPS_1.</li>
     <li>Membedakan P/E berbasis laba historis 12 bulan lalu terhadap estimasi laba 12 bulan depan.</li>
-    <li>Patokan hitung: Harga 2.</li>
+    <li>Contoh acuan: Harga 2.100 dengan EPS_0=140 memberi trailing P/E 15×; bila EPS_1=150, forward P/E menjadi 14×.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -932,7 +932,7 @@
   <ul>
     <li>Menghubungkan P/E dengan model Gordon: P_0 / EPS_1 = DPR / (k - g) = (1 - b) / (k - g).</li>
     <li>Menurunkan rumus P/E teoritis (justified forward P/E) langsung dari GGM.</li>
-    <li>Patokan hitung: Dengan DPR=70%, k=10%, dan g=5%, justified forward P/E = 0,70 / 0,05 = 14,0×.</li>
+    <li>Contoh acuan: Dengan DPR=70%, k=10%, dan g=5%, justified forward P/E = 0,70 / 0,05 = 14,0×.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -973,7 +973,7 @@
   <ul>
     <li>Rasio PEG untuk menyetarakan pertumbuhan: PEG = (P/E) / (g dalam %).</li>
     <li>Membagi P/E dengan laju pertumbuhan laba g dalam persentase.</li>
-    <li>Patokan hitung: Saham ber-P/E 15× dengan pertumbuhan laba 15%/tahun memiliki PEG = 1,0.</li>
+    <li>Contoh acuan: Saham ber-P/E 15× dengan pertumbuhan laba 15%/tahun memiliki PEG = 1,0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1014,7 +1014,7 @@
   <ul>
     <li>Menaksir harga wajar dengan P/E industri: V_0 = EPS_1 × (P/E)_industri.</li>
     <li>Mengalikan EPS proyeksi emiten dengan median P/E kelompok pembanding sejenis.</li>
-    <li>Patokan hitung: EPS_1=150 dan median P/E industri 14× menghasilkan estimasi nilai wajar 2.</li>
+    <li>Contoh acuan: EPS_1=150 dan median P/E industri 14× menghasilkan estimasi nilai wajar 2.100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1055,7 +1055,7 @@
   <ul>
     <li>Jebakan P/E murah (value trap): Cek tren pendapatan, utang, dan arus kas operasi.</li>
     <li>Mendeteksi saham ber-P/E rendah akibat laba puncak sementara atau penurunan struktural.</li>
-    <li>Patokan hitung: Emiten komoditas di puncak siklus sering tampak ber-P/E 4× tepat sebelum labanya anjlok separuh.</li>
+    <li>Contoh acuan: Emiten komoditas di puncak siklus sering tampak ber-P/E 4× tepat sebelum labanya anjlok separuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1103,7 +1103,7 @@
   <ul>
     <li>Tanggal cum-dividend dan ex-dividend: P_ex ≈ P_cum - Dividen_per_lembar.</li>
     <li>Memahami penyesuaian harga teoritis saham tepat saat hak dividen terlepas.</li>
-    <li>Patokan hitung: Saham berharga 2.</li>
+    <li>Contoh acuan: Saham berharga 2.100 pada cum-date dengan dividen 100 diperkirakan membuka di sekitar 2.000 pada ex-date.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1144,7 +1144,7 @@
   <ul>
     <li>Rasio payout (DPR) vs retention ratio (b): DPR = DPS / EPS ;  b = 1 - DPR.</li>
     <li>Memecah laba bersih menjadi bagian yang dibagikan dan bagian yang diinvestasikan ulang.</li>
-    <li>Patokan hitung: Dari EPS 150 dan dividen 105, diperoleh DPR = 70% dan laba ditahan b = 30%.</li>
+    <li>Contoh acuan: Dari EPS 150 dan dividen 105, diperoleh DPR = 70% dan laba ditahan b = 30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1185,7 +1185,7 @@
   <ul>
     <li>Pengganti dividen: buyback saham: Buyback mengurangi lembar beredar → menaikkan EPS.</li>
     <li>Membandingkan pembelian kembali saham terhadap pembagian dividen tunai.</li>
-    <li>Patokan hitung: Buyback 5% lembar saham menaikkan EPS per lembar sekitar 5,26% bila laba bersih tetap.</li>
+    <li>Contoh acuan: Buyback 5% lembar saham menaikkan EPS per lembar sekitar 5,26% bila laba bersih tetap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1226,7 +1226,7 @@
   <ul>
     <li>Dividend signaling dan kestabilan pembayaran: Pemangkasan dividen memberi sinyal negatif ke pasar.</li>
     <li>Mengapa manajemen enggan memotong dividen reguler kecuali dalam krisis kas.</li>
-    <li>Patokan hitung: Perusahaan blue-chip sering memakai rasio payout moderat agar dividen tetap aman saat laba melambat.</li>
+    <li>Contoh acuan: Perusahaan blue-chip sering memakai rasio payout moderat agar dividen tetap aman saat laba melambat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1267,7 +1267,7 @@
   <ul>
     <li>Dividen saham dan stock split: Split 1:5 ⇒ lembar ×5, harga ÷5.</li>
     <li>Menjelaskan mengapa pemecahan saham menambah jumlah lembar tanpa mengubah total nilai ekuitas.</li>
-    <li>Patokan hitung: Stock split 1:2 pada saham 4.</li>
+    <li>Contoh acuan: Stock split 1:2 pada saham 4.000 menciptakan 2 lembar seharga 2.000 dengan kapitalisasi identik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1315,7 +1315,7 @@
   <ul>
     <li>Expected return dari skenario ekonomi: E(r) = Σ p_s · r_s.</li>
     <li>Menghitung rata-rata tertimbang return berdasarkan probabilitas kondisi pasar.</li>
-    <li>Patokan hitung: Bull (30%, +25%), Normal (50%, +10%), Bear (20%, -15%) memberi E(r) = 7,5% + 5% - 3% = 9,5%.</li>
+    <li>Contoh acuan: Bull (30%, +25%), Normal (50%, +10%), Bear (20%, -15%) memberi E(r) = 7,5% + 5% - 3% = 9,5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1356,7 +1356,7 @@
   <ul>
     <li>Mengukur risiko total (varians &amp; SD): σ = √[Σ p_s · (r_s - E(r))^2].</li>
     <li>Mengkuantifikasi sebaran penyimpangan return skenario di sekitar rata-ratanya.</li>
-    <li>Patokan hitung: Untuk skenario 7A di atas, deviasi standar return tahunan berada di sekitar 14,5%.</li>
+    <li>Contoh acuan: Untuk skenario 7A di atas, deviasi standar return tahunan berada di sekitar 14,5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1397,7 +1397,7 @@
   <ul>
     <li>Risiko sistematis beta (β): β_i = Cov(r_i, r_m) / Var(r_m).</li>
     <li>Mengukur kepekaan gerak harga saham terhadap fluktuasi indeks pasar keseluruhan.</li>
-    <li>Patokan hitung: Saham ber-β=1,3 cenderung naik 13% saat indeks naik 10%, dan turun 13% saat pasar turun 10%.</li>
+    <li>Contoh acuan: Saham ber-β=1,3 cenderung naik 13% saat indeks naik 10%, dan turun 13% saat pasar turun 10%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1438,7 +1438,7 @@
   <ul>
     <li>Security Market Line (CAPM): E(r_i) = r_f + β_i · [E(r_m) - r_f].</li>
     <li>Menetapkan batas return wajar minimum berdasarkan premi risiko sistematis.</li>
-    <li>Patokan hitung: Dengan r_f=6%, ERP=5%, β=0,8, return wajar saham adalah 6% + 4% = 10,0%.</li>
+    <li>Contoh acuan: Dengan r_f=6%, ERP=5%, β=0,8, return wajar saham adalah 6% + 4% = 10,0%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1479,7 +1479,7 @@
   <ul>
     <li>Rekonsiliasi alpha positif dan keputusan beli: α = E(r_proyeksi) - k_CAPM.</li>
     <li>Mengubah selisih return proyeksi vs CAPM menjadi sinyal undervalued atau overvalued.</li>
-    <li>Patokan hitung: Alpha +1,5% menandakan harga pasar saat ini sedikit di bawah nilai intrinsik teoritisnya.</li>
+    <li>Contoh acuan: Alpha +1,5% menandakan harga pasar saat ini sedikit di bawah nilai intrinsik teoritisnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1527,7 +1527,7 @@
   <ul>
     <li>Sifat hibrida ekuitas dan obligasi: Dividen tetap, tanpa jatuh tempo, prioritas di atas biasa.</li>
     <li>Memahami posisi tengah saham preferen antara klaim kreditur dan saham biasa.</li>
-    <li>Patokan hitung: Saham preferen nominal 1.</li>
+    <li>Contoh acuan: Saham preferen nominal 1.000 dengan dividen 8% membayar 80/tahun sebelum saham biasa menerima apa pun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1568,7 +1568,7 @@
   <ul>
     <li>Penilaian saham preferen perpetuitas: P_0 = D_p / k_p.</li>
     <li>Menghitung harga wajar dengan rumus perpetuitas sederhana.</li>
-    <li>Patokan hitung: Dividen preferen tetap 120 pada k_p=8% memberi nilai wajar P_0 = 1.</li>
+    <li>Contoh acuan: Dividen preferen tetap 120 pada k_p=8% memberi nilai wajar P_0 = 1.500,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1609,7 +1609,7 @@
   <ul>
     <li>Mencari imbal hasil tersirat (k_p): k_p = D_p / P_0.</li>
     <li>Membalik rumus guna menghitung yield yang ditawarkan harga pasar saham preferen.</li>
-    <li>Patokan hitung: Harga pasar 1.</li>
+    <li>Contoh acuan: Harga pasar 1.600 dengan dividen tetap 120 memberi imbal hasil tersirat k_p = 7,50%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1650,7 +1650,7 @@
   <ul>
     <li>Saham preferen kumulatif &amp; convertible: Kumulatif menyimpan tunggakan; Convertible bisa ditukar.</li>
     <li>Menilai proteksi tambahan tunggakan dividen dan opsi konversi menjadi saham biasa.</li>
-    <li>Patokan hitung: Bila rasio konversi 1:2 dan saham biasa 900, nilai konversi saham preferen adalah 1.</li>
+    <li>Contoh acuan: Bila rasio konversi 1:2 dan saham biasa 900, nilai konversi saham preferen adalah 1.800.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1691,7 +1691,7 @@
   <ul>
     <li>Sensitivitas harga terhadap suku bunga: D_mod ≈ 1 / k_p.</li>
     <li>Membuktikan saham preferen tanpa jatuh tempo sangat peka terhadap perubahan yield pasar.</li>
-    <li>Patokan hitung: Pada k_p=8%, kenaikan yield pasar ke 9% (+100 bps) menekan harga saham preferen turun 11,1%.</li>
+    <li>Contoh acuan: Pada k_p=8%, kenaikan yield pasar ke 9% (+100 bps) menekan harga saham preferen turun 11,1%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1739,7 +1739,7 @@
   <ul>
     <li>Matriks lima model valuasi saham: Pilih model berdasar stabilitas dividen dan tahap siklus hidup.</li>
     <li>Membandingkan Zero-Growth, GGM, Dua Tahap, P/E Relatif, dan Preferen.</li>
-    <li>Patokan hitung: Perusahaan utilitas mapan cocok dengan GGM, sedangkan emiten baru berkembang memakai dua tahap.</li>
+    <li>Contoh acuan: Perusahaan utilitas mapan cocok dengan GGM, sedangkan emiten baru berkembang memakai dua tahap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1780,7 +1780,7 @@
   <ul>
     <li>Input kritis dan sumber datanya: Gunakan data tersaji konsisten dalam satu mata uang.</li>
     <li>Mendaftarkan D_0, EPS, ROE, DPR, β, dan r_f dari laporan keuangan serta data pasar.</li>
-    <li>Patokan hitung: Rasio payout historis 5 tahun membantu meredam distorsi laba luar biasa satu tahun.</li>
+    <li>Contoh acuan: Rasio payout historis 5 tahun membantu meredam distorsi laba luar biasa satu tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1821,7 +1821,7 @@
   <ul>
     <li>Uji silang nilai intrinsik lintas metode: Rentang wajar = [min(DDM, P/E), max(DDM, P/E)].</li>
     <li>Menggabungkan hasil DDM dan P/E untuk menghasilkan rentang harga wajar.</li>
-    <li>Patokan hitung: Jika GGM memberi 2.</li>
+    <li>Contoh acuan: Jika GGM memberi 2.100,00 dan P/E industri memberi 2.100, konvergensi kedua metode menguatkan estimasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1862,7 +1862,7 @@
   <ul>
     <li>Konsep margin of safety: Batas beli = V_0 × (1 - MoS).</li>
     <li>Menetapkan diskon beli minimum di bawah nilai intrinsik untuk melindungi kesalahan estimasi.</li>
-    <li>Patokan hitung: Nilai intrinsik 2.</li>
+    <li>Contoh acuan: Nilai intrinsik 2.100 dengan MoS 20% menetapkan harga masuk konservatif di 1.680.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1903,7 +1903,7 @@
   <ul>
     <li>Daftar periksa pemilihan model: Bayar dividen? → g stabil? → laba siklis?.</li>
     <li>Menyediakan alur keputusan tiga pertanyaan sebelum membangun valuasi.</li>
-    <li>Patokan hitung: Emiten tanpa dividen langsung diarahkan ke arus kas bebas atau rasio penjualan/aset.</li>
+    <li>Contoh acuan: Emiten tanpa dividen langsung diarahkan ke arus kas bebas atau rasio penjualan/aset.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1951,7 +1951,7 @@
   <ul>
     <li>Konsep PVGO dalam harga saham: P_0 = (E_1 / k) + PVGO.</li>
     <li>Memisahkan nilai perusahaan tanpa pertumbuhan dari premi peluang ekspansi masa depan.</li>
-    <li>Patokan hitung: Dengan E_1=150, k=10%, nilai no-growth = 1.</li>
+    <li>Contoh acuan: Dengan E_1=150, k=10%, nilai no-growth = 1.500; pada harga 2.100, PVGO bernilai 600 (28,6%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1992,7 +1992,7 @@
   <ul>
     <li>Syarat pertumbuhan menciptakan nilai: ROE di atas  k ⇒ PVGO di atas  0 ;  ROE = k ⇒ PVGO = 0.</li>
     <li>Membuktikan ekspansi hanya menaikkan harga saham jika ROE melampaui biaya modal k.</li>
-    <li>Patokan hitung: Perusahaan yang menahan laba untuk proyek ber-ROE 7% saat k=10% justru menghancurkan nilai ekuitas.</li>
+    <li>Contoh acuan: Perusahaan yang menahan laba untuk proyek ber-ROE 7% saat k=10% justru menghancurkan nilai ekuitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2033,7 +2033,7 @@
   <ul>
     <li>Dampak menggeser rasio laba ditahan b: g = ROE × b.</li>
     <li>Menunjukkan bahwa menaikkan b pada ROE &gt; k menaikkan P/E dan nilai saham.</li>
-    <li>Patokan hitung: Saat ROE=15% dan k=10%, menahan 40% laba menghasilkan g=6% dan menaikkan harga wajar tajam.</li>
+    <li>Contoh acuan: Saat ROE=15% dan k=10%, menahan 40% laba menghasilkan g=6% dan menaikkan harga wajar tajam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2074,7 +2074,7 @@
   <ul>
     <li>Batas atas g jangka panjang: g_terminal ≤ laju pertumbuhan PDB nominal.</li>
     <li>Menghindari asumsi pertumbuhan abadi melampaui pertumbuhan PDB nominal.</li>
-    <li>Patokan hitung: Mengasumsikan satu perusahaan tumbuh 10% selamanya secara matematis melampaui ukuran ekonomi dunia.</li>
+    <li>Contoh acuan: Mengasumsikan satu perusahaan tumbuh 10% selamanya secara matematis melampaui ukuran ekonomi dunia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2115,7 +2115,7 @@
   <ul>
     <li>Matriks sensitivitas (k, g): Uji k ± 1% dan g ± 1%.</li>
     <li>Membangun tabel 3×3 untuk menguji ketahanan estimasi nilai wajar terhadap kesalahan parameter.</li>
-    <li>Patokan hitung: Mengubah k dari 9% ke 11% dan g dari 4% ke 6% menggerakkan rentang harga saham secara substansial.</li>
+    <li>Contoh acuan: Mengubah k dari 9% ke 11% dan g dari 4% ke 6% menggerakkan rentang harga saham secara substansial.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2163,7 +2163,7 @@
   <ul>
     <li>Memakai D_0 alih-alih D_1 di rumus Gordon: Benar: D_0(1+g)/(k-g); Salah: D_0/(k-g).</li>
     <li>Mengoreksi kelalaian tidak mengalikan dividen lalu dengan faktor (1 + g).</li>
-    <li>Patokan hitung: Pada D_0=100, g=5%, k=10%: memakai D_0 memberi 2.</li>
+    <li>Contoh acuan: Pada D_0=100, g=5%, k=10%: memakai D_0 memberi 2.000, sedangkan nilai benar adalah 2.100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2204,7 +2204,7 @@
   <ul>
     <li>Menetapkan g ≥ k dalam model Gordon: Wajib gunakan DDM multi-tahap jika g_1 ≥ k.</li>
     <li>Mencegah hasil negatif atau pembagian nol akibat memakai pertumbuhan tinggi selamanya.</li>
-    <li>Patokan hitung: Saham bertumbuh 20% saat k=12% menghasilkan angka negatif tak masuk akal bila dipaksa ke rumus Gordon.</li>
+    <li>Contoh acuan: Saham bertumbuh 20% saat k=12% menghasilkan angka negatif tak masuk akal bila dipaksa ke rumus Gordon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2245,7 +2245,7 @@
   <ul>
     <li>Salah pangkat diskonto terminal value: Benar: P_T / (1 + k)^T.</li>
     <li>Menghindari penggunaan pangkat (T+1) saat mendiskontokan P_T ke hari ini.</li>
-    <li>Patokan hitung: Pada T=3, P_3 wajib dibagi (1,10)^3 bukan (1,10)^4 (kesalahan memangkas nilai hampir 10%).</li>
+    <li>Contoh acuan: Pada T=3, P_3 wajib dibagi (1,10)^3 bukan (1,10)^4 (kesalahan memangkas nilai hampir 10%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2286,7 +2286,7 @@
   <ul>
     <li>Mencampur D_t nominal dan k riil: Nominal ↔ Nominal;  Riil ↔ Riil.</li>
     <li>Menjaga keselarasan basis inflasi antara arus kas pembilang dan diskonto penyebut.</li>
-    <li>Patokan hitung: Mendiskontokan proyeksi dividen nominal 5% dengan suku bunga riil menggelembungkan nilai wajar.</li>
+    <li>Contoh acuan: Mendiskontokan proyeksi dividen nominal 5% dengan suku bunga riil menggelembungkan nilai wajar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2327,7 +2327,7 @@
   <ul>
     <li>Membandingkan P/E lintas sektor berbeda: Bandingkan hanya dalam industri serupa (peers).</li>
     <li>Menghindari kesimpulan salah saat menyandingkan P/E perbankan dengan teknologi.</li>
-    <li>Patokan hitung: P/E 12× mungkin mahal untuk emiten komoditas siklus puncak tetapi murah untuk sektor kesehatan stabil.</li>
+    <li>Contoh acuan: P/E 12× mungkin mahal untuk emiten komoditas siklus puncak tetapi murah untuk sektor kesehatan stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2368,7 +2368,7 @@
   <ul>
     <li>Melupakan faktor margin of safety: Beli hanya saat P_pasar di bawah batas MoS.</li>
     <li>Menyadari bahwa harga wajar hasil rumus adalah estimasi rentan galat, bukan kepastian.</li>
-    <li>Patokan hitung: Membeli tepat di nilai intrinsik tanpa diskon membuat investor kehilangan bantalan bila laba meleset 5%.</li>
+    <li>Contoh acuan: Membeli tepat di nilai intrinsik tanpa diskon membuat investor kehilangan bantalan bila laba meleset 5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2416,7 +2416,7 @@
   <ul>
     <li>Latihan GGM dasar D_0 ke P_0: D_1 = 105; P_0 = 105 / 0,05.</li>
     <li>Menghitung P_0 ketika D_0=100, g=5%, dan k=10%.</li>
-    <li>Patokan hitung: Diperoleh P_0 tepat 2.</li>
+    <li>Contoh acuan: Diperoleh P_0 tepat 2.100,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2457,7 +2457,7 @@
   <ul>
     <li>Latihan mencari implied return k: k = (105 / 2.100) + 0,05.</li>
     <li>Menghitung ekspektasi pasar dari harga 2.100, D_1=105, g=5%.</li>
-    <li>Patokan hitung: Hasil eksak: k = 10,00%.</li>
+    <li>Contoh acuan: Hasil eksak: k = 10,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2498,7 +2498,7 @@
   <ul>
     <li>Latihan menaksir g dari ROE dan DPR: g = 0,16 × (1 - 0,60).</li>
     <li>Menghitung g jika ROE=16% dan payout ratio DPR=60%.</li>
-    <li>Patokan hitung: Hasil: b = 40% sehingga g = 6,4% per tahun.</li>
+    <li>Contoh acuan: Hasil: b = 40% sehingga g = 6,4% per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2539,7 +2539,7 @@
   <ul>
     <li>Latihan harga proyeksi 3 tahun lagi: P_3 = P_0 · (1 + g)^3.</li>
     <li>Menghitung ekspektasi P_3 berdasarkan pertumbuhan konstan harga seiring g.</li>
-    <li>Patokan hitung: P_3 = 2.</li>
+    <li>Contoh acuan: P_3 = 2.100,00 × (1,05)^3 = 2.431,01.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2580,7 +2580,7 @@
   <ul>
     <li>Audit silang Bab 12: D_1/P_0 + g = k (uji balik).</li>
     <li>Memverifikasi konsistensi seluruh angka A–D terhadap rumus dasar.</li>
-    <li>Patokan hitung: Seluruh jawaban latihan Bab 12 lolos uji konsistensi internal.</li>
+    <li>Contoh acuan: Seluruh jawaban latihan Bab 12 lolos uji konsistensi internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2628,7 +2628,7 @@
   <ul>
     <li>Proyeksi dividen tahap tinggi t=1..3: D_t = D_0 · (1,15)^t.</li>
     <li>Menghitung D_1, D_2, D_3 dari D_0=100 dengan g_1=15%.</li>
-    <li>Patokan hitung: D_1=115,00, D_2=132,25, D_3=152,09.</li>
+    <li>Contoh acuan: D_1=115,00, D_2=132,25, D_3=152,09.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2669,7 +2669,7 @@
   <ul>
     <li>Menghitung terminal value P_3: P_3 = D_4 / (0,10 - 0,05).</li>
     <li>Mengaplikasikan Gordon di t=3 menggunakan D_4 dan g_2=5% pada k=10%.</li>
-    <li>Patokan hitung: D_4=159,69 menghasilkan P_3 = 3.</li>
+    <li>Contoh acuan: D_4=159,69 menghasilkan P_3 = 3.193,84.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2710,7 +2710,7 @@
   <ul>
     <li>Diskonto seluruh arus kas ke t=0: P_0 = PV(D_1..D_3) + PV(P_3).</li>
     <li>Menjumlahkan PV dividen 1..3 dan PV terminal value P_3 pada k=10%.</li>
-    <li>Patokan hitung: Total nilai intrinsik eksak: P_0 = 2.</li>
+    <li>Contoh acuan: Total nilai intrinsik eksak: P_0 = 2.727,69.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2751,7 +2751,7 @@
   <ul>
     <li>Perbandingan bila g_1 hanya 2 tahun: Ubah T dari 3 menjadi 2 tahun.</li>
     <li>Melihat turunnya nilai intrinsik ketika fase supernormal berakhir lebih cepat.</li>
-    <li>Patokan hitung: Memangkas fase supernormal satu tahun menurunkan nilai wajar saham secara signifikan.</li>
+    <li>Contoh acuan: Memangkas fase supernormal satu tahun menurunkan nilai wajar saham secara signifikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2792,7 +2792,7 @@
   <ul>
     <li>Audit kunci Bab 13: Pastikan g_2 di bawah  k dan pangkat P_T tepat T.</li>
     <li>Memeriksa urutan eksponen dan ketepatan g_1 vs g_2 pada seluruh hitungan.</li>
-    <li>Patokan hitung: Audit Bab 13 tuntas: D_3=152,09, P_3=3.</li>
+    <li>Contoh acuan: Audit Bab 13 tuntas: D_3=152,09, P_3=3.193,84, dan P_0=2.727,69.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2840,7 +2840,7 @@
   <ul>
     <li>Memilih saham bank dividen tinggi vs pertumbuhan: Bandingkan V_0 / P_0 (upside potensial).</li>
     <li>Menyandingkan return DDM dua emiten dengan profil risiko setara.</li>
-    <li>Patokan hitung: Saham A (upside +22%) unggul atas Saham B (+5%) jika beta dan kualitas laba keduanya setara.</li>
+    <li>Contoh acuan: Saham A (upside +22%) unggul atas Saham B (+5%) jika beta dan kualitas laba keduanya setara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2881,7 +2881,7 @@
   <ul>
     <li>Menilai IPO dengan fase ekspansi cepat: Bandingkan harga IPO dengan rentang sensitivitas V_0.</li>
     <li>Menguji kewajaran harga penawaran perdana memakai pertumbuhan dua tahap.</li>
-    <li>Patokan hitung: Harga IPO 3.</li>
+    <li>Contoh acuan: Harga IPO 3.500 terasa mahal apabila model konservatif hanya membenarkan nilai 2.600.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2922,7 +2922,7 @@
   <ul>
     <li>Saham biasa defensif vs preferen: k_p tetap vs dividend yield + g.</li>
     <li>Membandingkan arus dividen tetap preferen terhadap potensi pertumbuhan saham biasa.</li>
-    <li>Patokan hitung: Preferen yield 8,00% tanpa pertumbuhan bersaing ketat dengan saham biasa ber-yield 5% + g=5%.</li>
+    <li>Contoh acuan: Preferen yield 8,00% tanpa pertumbuhan bersaing ketat dengan saham biasa ber-yield 5% + g=5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2963,7 +2963,7 @@
   <ul>
     <li>Keputusan saat pasar terkoreksi -20%: Harga ↓ dengan D tetap ⇒ implied k ↑.</li>
     <li>Memanfaatkan penurunan harga sementara ketika fundamental dividen tidak berubah.</li>
-    <li>Patokan hitung: Koreksi harga 2.</li>
+    <li>Contoh acuan: Koreksi harga 2.100 ke 1.680 saat D_1 tetap 105 dan g=5% menaikkan implied return dari 10% ke 11,25%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3004,7 +3004,7 @@
   <ul>
     <li>Daftar periksa sebelum order beli: ROE · g realistis · MoS · Bobot portofolio.</li>
     <li>Menguji empat syarat akhir: kualitas ROE, kewajaran g, valuasi MoS, dan diversifikasi.</li>
-    <li>Patokan hitung: Disiplin daftar periksa mencegah pembelian emosional saat harga euforia.</li>
+    <li>Contoh acuan: Disiplin daftar periksa mencegah pembelian emosional saat harga euforia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3052,7 +3052,7 @@
   <ul>
     <li>Reverse-engineering pertumbuhan g dari harga: g_tersirat = k - (D_1 / P_0).</li>
     <li>Mencari berapa g yang sedang diperkirakan pasar pada harga P_0 saat ini.</li>
-    <li>Patokan hitung: Pada k=10%, D_1=100, harga 4.</li>
+    <li>Contoh acuan: Pada k=10%, D_1=100, harga 4.000 menyiratkan g=7,5%/tahun selamanya — sangat agresif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3093,7 +3093,7 @@
   <ul>
     <li>Aturan cepat nilai no-growth: Lantai ≈ EPS / k.</li>
     <li>Menggunakan E_1/k sebagai lantai kasar valuasi saham tanpa ekspansi.</li>
-    <li>Patokan hitung: Jika k=10%, P/E tanpa pertumbuhan adalah 10×; P/E 20× berarti separuh harga berasal dari harapan tumbuh.</li>
+    <li>Contoh acuan: Jika k=10%, P/E tanpa pertumbuhan adalah 10×; P/E 20× berarti separuh harga berasal dari harapan tumbuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3134,7 +3134,7 @@
   <ul>
     <li>Uji kewajaran target harga analis: Justified P/E = DPR / (k - g).</li>
     <li>Memeriksa apakah target P/E analis konsisten dengan DPR, ROE, dan suku bunga.</li>
-    <li>Patokan hitung: Klaim target P/E 30× pada perusahaan dewasa ber-DPR 50% dan g=4% sulit dipertanggungjawabkan.</li>
+    <li>Contoh acuan: Klaim target P/E 30× pada perusahaan dewasa ber-DPR 50% dan g=4% sulit dipertanggungjawabkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3175,7 +3175,7 @@
   <ul>
     <li>Menaksir rentang nilai wajar pesimis-optimis: Kasus Bawah · Dasar · Atas.</li>
     <li>Menyajikan valuasi dalam tiga skenario: pesimis, dasar, dan optimis.</li>
-    <li>Patokan hitung: Rentang wajar 1.</li>
+    <li>Contoh acuan: Rentang wajar 1.750–2.450 (dasar 2.100) lebih jujur secara ilmiah daripada angka tunggal kaku.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3216,7 +3216,7 @@
   <ul>
     <li>Sinyal berhenti bila data terlalu kabur: Disiplin menolak menilai di luar kompetensi.</li>
     <li>Mengetahui kapan emiten harus dimasukkan ke 'too hard pile' karena ketidakpastian ekstrem.</li>
-    <li>Patokan hitung: Menunda keputusan pada saham spekulatif melindungi modal dari galat model besar.</li>
+    <li>Contoh acuan: Menunda keputusan pada saham spekulatif melindungi modal dari galat model besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3264,7 +3264,7 @@
   <ul>
     <li>Pengaruh kenaikan suku bunga r_f: r_f ↑ ⇒ k ↑ ⇒ P_0 ↓.</li>
     <li>Menunjukkan bagaimana kenaikan r_f mengangkat k dan menekan harga wajar saham.</li>
-    <li>Patokan hitung: Pada D_1=105, g=5%: kenaikan k dari 10% ke 11% memangkas nilai wajar dari 2.</li>
+    <li>Contoh acuan: Pada D_1=105, g=5%: kenaikan k dari 10% ke 11% memangkas nilai wajar dari 2.100 ke 1.750 (-16,7%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3305,7 +3305,7 @@
   <ul>
     <li>Beta siklikal vs defensif: β_siklikal di atas  1 di atas  β_defensif.</li>
     <li>Membandingkan kepekaan laba sektor komoditas/properti terhadap utilitas/pangan.</li>
-    <li>Patokan hitung: Saham pangan (β=0,6) menuntut k=9%, jauh di bawah saham tambang (β=1,5, k=13,5%).</li>
+    <li>Contoh acuan: Saham pangan (β=0,6) menuntut k=9%, jauh di bawah saham tambang (β=1,5, k=13,5%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3346,7 +3346,7 @@
   <ul>
     <li>Risiko pemotongan dividen: D_1 ↓ dan k ↑ memicu koreksi tajam.</li>
     <li>Mengukur guncangan harga ganda bila dividen turun bersamaan dengan naiknya k.</li>
-    <li>Patokan hitung: Jika dividen dipotong 20% dan k naik 1%, harga wajar dapat anjlok lebih dari 30%.</li>
+    <li>Contoh acuan: Jika dividen dipotong 20% dan k naik 1%, harga wajar dapat anjlok lebih dari 30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3387,7 +3387,7 @@
   <ul>
     <li>Manfaat diversifikasi portofolio: σ_portofolio di bawah  Σ w_i · σ_i bila ρ di bawah  1.</li>
     <li>Menjelaskan penurunan risiko total ketika saham kurang berkorelasi digabungkan.</li>
-    <li>Patokan hitung: Memadukan saham teknologi dan barang konsumsi menurunkan volatilitas gabungan secara nyata.</li>
+    <li>Contoh acuan: Memadukan saham teknologi dan barang konsumsi menurunkan volatilitas gabungan secara nyata.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3428,7 +3428,7 @@
   <ul>
     <li>Ringkasan manajemen risiko ekuitas: Risiko tinggi ⇒ Bobot lebih kecil &amp; MoS lebih besar.</li>
     <li>Merangkum disiplin penentuan ukuran posisi berdasarkan volatilitas saham.</li>
-    <li>Patokan hitung: Saham beta tinggi diberi batas alokasi maksimum agar penurunan tajam tidak mengganggu target dana.</li>
+    <li>Contoh acuan: Saham beta tinggi diberi batas alokasi maksimum agar penurunan tajam tidak mengganggu target dana.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3476,7 +3476,7 @@
   <ul>
     <li>Integrasi CAPM → Gordon → MoS: CAPM(k) → GGM(V_0) → V_0(1-MoS).</li>
     <li>Menyusun alur utuh dari penetapan k via CAPM hingga harga beli konservatif.</li>
-    <li>Patokan hitung: Dari CAPM k=10%, GGM memberi 2.</li>
+    <li>Contoh acuan: Dari CAPM k=10%, GGM memberi 2.100,00; dengan MoS 20%, batas beli menjadi 1.680.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3517,7 +3517,7 @@
   <ul>
     <li>Menyandingkan DDM dua tahap dengan P/E terminal: TV_1 = D_4/(k-g_2) vs TV_2 = EPS_3 × P/E_keluar.</li>
     <li>Menggunakan kelipatan P/E akhir sebagai pembanding terminal value Gordon.</li>
-    <li>Patokan hitung: Konvergensi antara terminal GGM dan P/E keluar memperkuat keyakinan atas valuasi saham.</li>
+    <li>Contoh acuan: Konvergensi antara terminal GGM dan P/E keluar memperkuat keyakinan atas valuasi saham.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3558,7 +3558,7 @@
   <ul>
     <li>Valuasi portofolio campuran saham &amp; preferen: E(r_p) = w_b · E(r_b) + w_p · k_p.</li>
     <li>Menggabungkan expected return tertimbang dari ekuitas biasa dan saham preferen.</li>
-    <li>Patokan hitung: Portofolio 70% saham biasa (11%) + 30% preferen (7,5%) menghasilkan target return 9,95%.</li>
+    <li>Contoh acuan: Portofolio 70% saham biasa (11%) + 30% preferen (7,5%) menghasilkan target return 9,95%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3599,7 +3599,7 @@
   <ul>
     <li>Menaksir yield total setelah biaya broker: r_bersih = [D(1-τ_d) + ΔP - biaya] / P_beli.</li>
     <li>Memasukkan komisi beli-jual dan pajak dividen ke return investasi saham.</li>
-    <li>Patokan hitung: Frekuensi trading tinggi menggerus return bersih akibat akumulasi biaya transaksi dan pajak.</li>
+    <li>Contoh acuan: Frekuensi trading tinggi menggerus return bersih akibat akumulasi biaya transaksi dan pajak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3640,7 +3640,7 @@
   <ul>
     <li>Peralihan ke margin dan valuta asing: Buku 17 (Ekuitas murni) → Buku 18 (Margin &amp; FX).</li>
     <li>Menyiapkan pembaca menghadapi efek ungkitan (leverage) utang margin dan risiko kurs.</li>
-    <li>Patokan hitung: Membeli saham di bursa asing atau memakai fasilitas margin menambahkan dimensi risiko baru.</li>
+    <li>Contoh acuan: Membeli saham di bursa asing atau memakai fasilitas margin menambahkan dimensi risiko baru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3688,7 +3688,7 @@
   <ul>
     <li>Ekstraksi data kunci laporan tahunan: Hitung ROE, DPR, dan b rata-rata 5 tahun.</li>
     <li>Mengambil EPS, DPS, ekuitas, ROE, dan pertumbuhan historis 5 tahun terakhir.</li>
-    <li>Patokan hitung: Emiten kasus mencatat EPS_0=140, DPS_0=100, ROE=12,5%, DPR≈71%, dan beta pasar 0,8.</li>
+    <li>Contoh acuan: Emiten kasus mencatat EPS_0=140, DPS_0=100, ROE=12,5%, DPR≈71%, dan beta pasar 0,8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3729,7 +3729,7 @@
   <ul>
     <li>Menetapkan k, g, dan membangun valuasi dasar: k=10% (CAPM), g=5% → P_0=2.100.</li>
     <li>Menghitung nilai intrinsik memakai GGM dan menguji silang dengan P/E industri.</li>
-    <li>Patokan hitung: Kedua metode bertemu di sekitar 2.</li>
+    <li>Contoh acuan: Kedua metode bertemu di sekitar 2.100,00 per lembar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3770,7 +3770,7 @@
   <ul>
     <li>Uji tekanan asumsi (k + 1%, g - 1%): P_stress = D_1 / (0,11 - 0,04).</li>
     <li>Menguji ketahanan nilai saham apabila suku bunga naik dan ekspansi melambat.</li>
-    <li>Patokan hitung: Pada k=11% dan g=4%, nilai wajar turun ke 105 / 0,07 = 1.</li>
+    <li>Contoh acuan: Pada k=11% dan g=4%, nilai wajar turun ke 105 / 0,07 = 1.500,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3811,7 +3811,7 @@
   <ul>
     <li>Evaluasi kesehatan neraca dan arus kas: FCF di atas  Total Dividen Tunai.</li>
     <li>Memastikan pembagian dividen ditopang kas operasi nyata, bukan tambahan utang.</li>
-    <li>Patokan hitung: Rasio FCF / Dividen sebesar 1,4× mengonfirmasi keamanan kelanjutan dividen di tahun mendatang.</li>
+    <li>Contoh acuan: Rasio FCF / Dividen sebesar 1,4× mengonfirmasi keamanan kelanjutan dividen di tahun mendatang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3852,7 +3852,7 @@
   <ul>
     <li>Rekomendasi akhir dan penutup Buku 17: Sintesis: Nilai Wajar · Uji Tekanan · FCF.</li>
     <li>Merangkum kesimpulan beli/tahan/jual lengkap beserta batas harga MoS.</li>
-    <li>Patokan hitung: Rekomendasi disiplin mensyaratkan harga masuk di bawah batas MoS 20% dan kesehatan kas terjaga.</li>
+    <li>Contoh acuan: Rekomendasi disiplin mensyaratkan harga masuk di bawah batas MoS 20% dan kesehatan kas terjaga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
