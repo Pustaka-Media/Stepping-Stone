@@ -18,7 +18,7 @@
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada barisan $3, 7, 11, 15, \dots$, selisih tetap $d=4$, sehingga dua suku berikutnya adalah $19$ dan $23$. <strong>Latihan:</strong> Tentukan dua suku berikutnya dari barisan $2, 6, 18, 54, \dots$ dan sebutkan polanya. <strong>Kunci:</strong> $162$ dan $486$ (pola perkalian tetap/rasio $r=3$).</p>
   <h4>Batas Cakupan</h4><p>Khusus untuk barisan berpola hingga $n$ suku; konvergensi limit barisan dibahas di Calculus Buku 29. <strong>Sumber:</strong> Rosen (2019), <em>Discrete Mathematics and Its Applications</em> (ed. ke-8), Bab 2 §2.4.</p>
   <h4>Keterkaitan</h4><p>Membuka seluruh topik penjumlahan terbatas Buku 34.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap barisan $\{1,2,2,3\}$ sama dengan himpunan $\{1,2,3\}$ sehingga urutan atau pengulangan hilang.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap barisan $(1, 2, 2, 3)$ sama dengan himpunan $\{1,2,3\}$ sehingga urutan atau pengulangan hilang.</p>
   </details>
   <details>
   <summary><h3>B. Menuliskan suku ke n</h3></summary>
@@ -1032,7 +1032,7 @@
   <p><strong>Catatan:</strong> Menetapkan aturan cek cepat untuk memastikan hasil jumlah kuadrat dan kubik tidak melenceng jauh akibat salah faktor atau salah pangkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggunakan batas bawah/atas sederhana dan uji kasus <em>n</em> kecil untuk memvalidasi hasil perhitungan pangkat.</p>
-  <h4>Poin bahasan</h4><p>Ketaksamaan <em>n</em> &middot; <em>m</em><sup>2</sup> &le; &sum;<sub><em>k</em>=<em>m</em></sub><sup><em>n</em></sup> <em>k</em><sup>2</sup> &le; <em>n</em> &middot; <em>n</em><sup>2</sup>; uji orde besar sekitar <em>n</em><sup>3</sup>/3 untuk kuadrat dan <em>n</em><sup>4</sup>/4 untuk kubik; uji keterbagian dan digit satuan.</p>
+  <h4>Poin bahasan</h4><p>Ketaksamaan (<em>n</em> &minus; <em>m</em> + 1) &middot; <em>m</em><sup>2</sup> &le; &sum;<sub><em>k</em>=<em>m</em></sub><sup><em>n</em></sup> <em>k</em><sup>2</sup> &le; (<em>n</em> &minus; <em>m</em> + 1) &middot; <em>n</em><sup>2</sup>; uji orde besar sekitar <em>n</em><sup>3</sup>/3 untuk kuadrat dan <em>n</em><sup>4</sup>/4 untuk kubik; uji keterbagian dan digit satuan.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk <em>n</em> &ge; 1, berlaku <em>n</em><sup>3</sup>/3 &lt; &sum;<sub><em>k</em>=1</sub><sup><em>n</em></sup> <em>k</em><sup>2</sup> &lt; (<em>n</em>+1)<sup>3</sup>/3, dan <em>n</em><sup>4</sup>/4 &lt; &sum;<sub><em>k</em>=1</sub><sup><em>n</em></sup> <em>k</em><sup>3</sup> &lt; (<em>n</em>+1)<sup>4</sup>/4.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek cepat 3 tahap: (1) Bandingkan hasil dengan taksiran kasar <em>n</em><sup>3</sup>/3 (kuadrat) atau <em>n</em><sup>4</sup>/4 (kubik); (2) Pastikan digit satuan cocok; (3) Pastikan hasil bilangan bulat positif bila semua suku positif.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk &sum;<sub><em>k</em>=1</sub><sup>10</sup> <em>k</em><sup>2</sup> = 385: taksiran 10<sup>3</sup>/3 &approx; 333 dan 11<sup>3</sup>/3 &approx; 444. Nilai 385 berada tepat di antara 333 dan 444. <strong>Latihan:</strong> Periksa klaim &sum;<sub><em>k</em>=1</sub><sup>10</sup> <em>k</em><sup>3</sup> = 2500 menggunakan batas bawah <em>n</em><sup>4</sup>/4. <strong>Kunci:</strong> Batas bawah adalah 10<sup>4</sup>/4 = 2500. Karena jumlah harus strictly lebih besar dari <em>n</em><sup>4</sup>/4 untuk <em>n</em> &ge; 1, jawaban 2500 pasti terlalu kecil; nilai tepat adalah 55<sup>2</sup> = 3025.</p>
