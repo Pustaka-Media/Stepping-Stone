@@ -448,7 +448,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk transformasi dari resistansi rendah ke tinggi, $Q=\sqrt{R_{\mathrm{high}}/R_{\mathrm{low}}-1}$, $|X_s|=Q R_{\mathrm{low}}$, dan $|B_p|=Q/R_{\mathrm{high}}$. Pilih tanda reaktansi untuk menentukan realisasi induktif atau kapasitif, lalu hitung $L=X_L/(2\pi f)$ atau $C=1/(2\pi f|X_C|)$ untuk elemen seri; untuk elemen paralel gunakan $C=B/(2\pi f)$ atau $L=1/(2\pi f|B|)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk transformasi 50 ohm ke 100 ohm pada 1 GHz, $Q=1$. Pilihan low-pass memakai induktor seri dengan $X_s=50$ ohm dan kapasitor paralel pada sisi 50 ohm dengan $B_p=0{,}01$ S. Hasilnya $L=7{,}96$ nH dan $C=1{,}59$ pF. Latihan: hitung komponen jaringan high-pass untuk transformasi yang sama pada 2 GHz.</p>
+<p>Untuk transformasi 50 ohm ke 100 ohm pada 1 GHz, $Q=1$. Pilihan low-pass memakai induktor seri dengan $X_s=50$ ohm dan kapasitor paralel pada sisi 100 ohm dengan $B_p=0{,}01$ S. Hasilnya $L=7{,}96$ nH dan $C=1{,}59$ pF. Latihan: hitung komponen jaringan high-pass untuk transformasi yang sama pada 2 GHz.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pencocokan resistansi riil menggunakan elemen lumped dan kaitannya dengan port 50 ohm. Perancangan bias LNA, optimasi kestabilan, serta pencocokan noise terperinci dibahas di luar subbab ini; antena tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -498,7 +498,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih $R_v$ agar dua transformasi dapat dihitung: $Q_1=\sqrt{R_v/R_s-1}$ untuk $R_v \gt R_s$ dan $Q_2=\sqrt{R_L/R_v-1}$ untuk $R_L \gt R_v$. Gunakan $|X_s|=Q R_{\mathrm{low}}$ dan $|B_p|=Q/R_{\mathrm{high}}$ pada tiap transformasi. Susun tanda reaktansi sehingga kedua elemen seri dan elemen shunt membentuk topologi T yang dituju, kemudian hitung komponen pada $f_0$ dan cek impedansi masuk.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk $R_s=50$ ohm, $R_L=200$ ohm, dan $R_v=100$ ohm, diperoleh $Q_1=1$ dan $Q_2=1$. Dengan demikian tiap transformasi memiliki reaktansi seri bermagnitudo 50 ohm pada sisi resistansi rendah. Latihan: tentukan $Q_1$ dan $Q_2$ jika $R_v=125$ ohm, lalu nyatakan bagian transformasi yang memiliki $Q$ lebih tinggi.</p>
+<p>Untuk $R_s=50$ ohm, $R_L=200$ ohm, dan $R_v=100$ ohm, diperoleh $Q_1=1$ dan $Q_2=1$. Dengan demikian transformasi pertama ($R_s=50$ ohm ke $R_v=100$ ohm) memiliki reaktansi seri bermagnitudo 50 ohm pada sisi $R_s$ dan suseptansi paralel 0,01 S di sisi $R_v$, sedangkan transformasi kedua ($R_v=100$ ohm ke $R_L=200$ ohm) memiliki suseptansi paralel 0,01 S di sisi $R_L$ serta reaktansi seri bermagnitudo 100 ohm pada sisi $R_v$ (kedua elemen shunt pada simpul antara digabungkan sesuai topologi). Latihan: tentukan $Q_1$ dan $Q_2$ jika $R_v=125$ ohm, lalu nyatakan bagian transformasi yang memiliki $Q$ lebih tinggi.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menguraikan sintesis awal T untuk impedansi resistif pada frekuensi sasaran. Penentuan nilai akhir dengan model perangkat aktif, parasitik layout, dan kestabilan LNA berada di luar cakupan; antena tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -651,7 +651,7 @@
 <li>Perbandingan hasil mu dengan kriteria Rollett tanpa mencampur definisi keduanya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>$\mu$ dan $\mu'$ adalah parameter kestabilan tanpa dimensi untuk pemeriksaan dari sisi masukan dan keluaran. Nilai keduanya yang lebih besar dari satu biểu hiện memenuhi syarat stabilitas tanpa syarat dalam definisi ini; margin dapat dinyatakan sebagai jarak nilai terhadap satu. $S_{11}^*$ dan $S_{22}^*$ adalah konjugat kompleks. Sumber: Gonzalez (1997), Bab 3; Pozar (2011), Bab 12.</p>
+<p>$\mu$ dan $\mu'$ adalah parameter kestabilan tanpa dimensi untuk pemeriksaan dari sisi masukan dan keluaran. Nilai keduanya yang lebih besar dari satu memenuhi syarat stabilitas tanpa syarat dalam definisi ini; margin dapat dinyatakan sebagai jarak nilai terhadap satu. $S_{11}^*$ dan $S_{22}^*$ adalah konjugat kompleks. Sumber: Gonzalez (1997), Bab 3; Pozar (2011), Bab 12.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $\mu=\frac{1-|S_{11}|^2}{|S_{22}-\Delta S_{11}^*|+|S_{12}S_{21}|}$ dan $\mu'=\frac{1-|S_{22}|^2}{|S_{11}-\Delta S_{22}^*|+|S_{12}S_{21}|}$. Evaluasi kedua nilai dari parameter S pada frekuensi yang sama, lalu pastikan $\mu\gt 1$ dan $\mu'\gt 1$. Nilai yang mendekati satu menunjukkan margin kestabilan yang lebih kecil.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -680,7 +680,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk lingkaran kestabilan beban, pusatnya ialah $C_L=\frac{(S_{22}-\Delta S_{11}^*)^*}{|S_{22}|^2-|\Delta|^2}$ dan jari-jarinya $r_L=\frac{|S_{12}S_{21}|}{\left||S_{22}|^2-|\Delta|^2\right|}$. Untuk lingkaran sumber, $C_S=\frac{(S_{11}-\Delta S_{22}^*)^*}{|S_{11}|^2-|\Delta|^2}$ dan $r_S=\frac{|S_{12}S_{21}|}{\left||S_{11}|^2-|\Delta|^2\right|}$. Gambar lingkaran pada bidang kompleks, uji titik $\Gamma=0$ melalui impedansi masuk atau keluar, kemudian tandai sisi stabil. Bila penyebut pusat nol, gunakan bentuk batas yang sesuai dan jangan menerapkan rumus pusat secara langsung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk data pada 5B, pusat lingkaran beban adalah $C_L=(0{,}40-0{,}025)/(|0{,}40|^2-|0{,}05|^2)=2{,}403$ dan jari-jarinya $r_L=0{,}15/(0{,}16-0{,}0025)=0{,}952$. Titik $\Gamma_L=0$ berada di dalam lingkaran; verifikasi sisi stabil tetap dilakukan dengan menghitung kondisi jaringan pada titik uji, bukan hanya membaca posisi geometris. Latihan: hitung $C_S$ dan $r_S$ untuk parameter yang sama, lalu tentukan sisi stabil dengan menguji $\Gamma_S=0$.</p>
+<p>Untuk data pada 5B, pusat lingkaran beban adalah $C_L=(0{,}40-0{,}025)/(|0{,}40|^2-|0{,}05|^2)=2{,}381$ dan jari-jarinya $r_L=0{,}15/(0{,}16-0{,}0025)=0{,}952$. Karena jarak pusat ke titik asal adalah $2{,}381 \gt r_L$, titik $\Gamma_L=0$ berada di luar lingkaran; verifikasi sisi stabil tetap dilakukan dengan menghitung kondisi jaringan pada titik uji, bukan hanya membaca posisi geometris. Latihan: hitung $C_S$ dan $r_S$ untuk parameter yang sama, lalu tentukan sisi stabil dengan menguji $\Gamma_S=0$.</p>
 <h4>Batas Cakupan</h4>
 <p>Lingkaran diterapkan pada impedansi terminasi yang direpresentasikan oleh koefisien refleksi pada bidang referensi. Rancangan antena, pola radiasi, dan pencocokan feed antena tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -810,9 +810,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Lingkaran gain konstan adalah lokus nilai kompleks $\Gamma_L$ atau $\Gamma_S$ yang menghasilkan nilai penguatan tertentu. Untuk pendekatan unilateral, diasumsikan $S_{12}\approx0$; lingkaran gain daya beban memakai $G_{P,u}=|S_{21}|^2(1-|\Gamma_L|^2)/|1-S_{22}\Gamma_L|^2$. Subskrip $u$ menandai pendekatan unilateral. Sumber: Gonzalez (1997), Bab 3; Pozar (2011), Bab 12.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tetapkan $g=G_{P,u}/|S_{21}|^2$ dan $s=|S_{22}|$. Untuk $s\ne0$, persamaan lingkarannya ialah $|\Gamma_L-C_L|=r_L$, dengan pusat $C_L=\frac{S_{22}^{*}}{1+s^2g}$ dan jari-jari $r_L=\frac{\sqrt{1-(1-s^2)g}}{1+s^2g}$. Langkah kerja: normalisasikan target gain untuk memperoleh $g$, hitung pusat dan jari-jari, lalu pilih titik $\Gamma_L$ di dalam batas pasif $|\Gamma_L|\lt1$. Jika $S_{12}$ tidak dapat diabaikan, gunakan persamaan gain dua-port lengkap dan buat lokus dengan menyelesaikan persamaan untuk berbagai nilai fase $\Gamma_L$; jangan gunakan lingkaran unilateral sebagai hasil eksak.</p>
+<p>Tetapkan $g=G_{P,u}/|S_{21}|^2$ dan $s=|S_{22}|$. Untuk $s\ne0$, persamaan lingkarannya ialah $|\Gamma_L-C_L|=r_L$, dengan pusat $C_L=\frac{g S_{22}^{*}}{1+s^2g}$ dan jari-jari $r_L=\frac{\sqrt{1-(1-s^2)g}}{1+s^2g}$. Langkah kerja: normalisasikan target gain untuk memperoleh $g$, hitung pusat dan jari-jari, lalu pilih titik $\Gamma_L$ di dalam batas pasif $|\Gamma_L|\lt1$. Jika $S_{12}$ tidak dapat diabaikan, gunakan persamaan gain dua-port lengkap dan buat lokus dengan menyelesaikan persamaan untuk berbagai nilai fase $\Gamma_L$; jangan gunakan lingkaran unilateral sebagai hasil eksak.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan $|S_{21}|^2=100$, $S_{22}=0{,}2$, dan target $G_{P,u}=50$, sehingga $g=0{,}5$. Diperoleh $C_L=0{,}2/(1+0{,}04\times0{,}5)\approx0{,}196$ dan $r_L=\sqrt{1-0{,}96\times0{,}5}/1{,}02\approx0{,}703$. Latihan: hitung $C_L$ dan $r_L$ untuk $S_{22}=0{,}3$, $|S_{21}|^2=64$, dan target $G_{P,u}=32$.</p>
+<p>Misalkan $|S_{21}|^2=100$, $S_{22}=0{,}2$, dan target $G_{P,u}=50$, sehingga $g=0{,}5$. Diperoleh $C_L=(0{,}5\times0{,}2)/(1+0{,}04\times0{,}5)\approx0{,}098$ dan $r_L=\sqrt{1-0{,}96\times0{,}5}/1{,}02\approx0{,}707$. Latihan: hitung $C_L$ dan $r_L$ untuk $S_{22}=0{,}3$, $|S_{21}|^2=64$, dan target $G_{P,u}=32$.</p>
 <h4>Batas Cakupan</h4>
 <p>Lingkaran eksplisit pada subbab ini memakai pendekatan unilateral untuk gain daya beban. Lingkaran eksak pada jaringan bilateral, optimasi noise, serta pemetaan antena tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -919,7 +919,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk batas F yang lebih besar dari F<sub>min</sub>, hitung $N=\frac{(F-F_{min})|1+\Gamma_{opt}|^2}{4R_n/Z_0}$. Kemudian $C_F=\frac{\Gamma_{opt}}{1+N}$ dan $\rho_F=\frac{\sqrt{N(N+1-|\Gamma_{opt}|^2)}}{1+N}$. Plot kontur dengan $|\Gamma_s-C_F|=\rho_F$; daerah di dalamnya memenuhi batas derau tersebut, dengan syarat pasifitas sumber $|\Gamma_s|\lt 1$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Γ<sub>opt</sub> = 0,30∠0°, R<sub>n</sub>/Z<sub>0</sub> = 0,10, F<sub>min</sub> = 1, batas F = 1,10, diperoleh N = 0,325, C<sub>F</sub> ≈ 0,226, dan ρ<sub>F</sub> ≈ 0,431. Latihan: ulangi perhitungan untuk batas NF = 0,5 dB dengan parameter perangkat yang sama.</p>
+<p>Untuk Γ<sub>opt</sub> = 0,30∠0°, R<sub>n</sub>/Z<sub>0</sub> = 0,10, F<sub>min</sub> = 1, batas F = 1,10, diperoleh N = 0,4225, C<sub>F</sub> ≈ 0,211, dan ρ<sub>F</sub> ≈ 0,528. Latihan: ulangi perhitungan untuk batas NF = 0,5 dB dengan parameter perangkat yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas interpretasi dan perhitungan kontur derau; optimasi kestabilan, penguatan, dan realisasi jaringan pencocok dibatasi pada kaitannya dengan pemilihan Γ<sub>s</sub>.</p>
 <h4>Keterkaitan</h4>
@@ -1472,7 +1472,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Berikan dua nada berjarak frekuensi kecil, ukur daya fundamental keluaran $P_{\mathrm{fund,out}}$ dan daya IM3 $P_{\mathrm{IM3,out}}$ per produk, lalu hitung $\Delta=P_{\mathrm{fund,out}}-P_{\mathrm{IM3,out}}$. Untuk nada input sama kuat, $OIP3=P_{\mathrm{fund,out}}+\Delta/2$ dan $IIP3=P_{\mathrm{in,tone}}+\Delta/2$. Jika gain kecil-sinyal $G$ diketahui, pemeriksaan silang adalah $IIP3=OIP3-G$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Setiap nada input −30 dBm menghasilkan fundamental −10 dBm dan IM3 −50 dBm. Maka $\Delta=40$ dB, $IIP3=-30+20=-10$ dBm, dan $OIP3=-10+25=15$ dBm bila gain kecil-sinyal 25 dB. Latihan: jika selisih fundamental–IM3 adalah 30 dB dan tiap nada input −25 dBm, hitung IIP3.</p>
+<p>Setiap nada input −30 dBm pada penguat bergain kecil-sinyal 25 dB menghasilkan fundamental −5 dBm dan IM3 −45 dBm. Maka $\Delta=40$ dB, $IIP3=-30+20=-10$ dBm, dan $OIP3=-5+20=+15$ dBm. Latihan: jika selisih fundamental–IM3 adalah 30 dB dan tiap nada input −25 dBm, hitung IIP3.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas uji dua nada dan ekstrapolasi IM3 pada jalur LNA atau mixer. Efek produk orde lebih tinggi, pemodelan transistor nonlinier lengkap, dan interferensi dari sistem eksternal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -1629,7 +1629,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk syarat $RL\geq10$ dB, harus dipenuhi $|\Gamma|\leq10^{-10/20}=0{,}316$. Normalisasikan impedansi terhadap 50 ohm, tentukan transformasi reaktif yang diperlukan, lalu verifikasi impedansi dan return loss pada frekuensi kerja. Masukkan rugi sisipan jaringan ke perhitungan gain dan derau.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika $Z_L=75\ \Omega$ pada sistem 50 ohm, maka $\Gamma=25/125=0{,}20$ dan $RL=-20\log_{10}(0{,}20)=13{,}98$ dB. Latihan: hitung return loss untuk $Z_L=40+j10\ \Omega$ pada $Z_0=50\ \Omega$, lalu tentukan apakah memenuhi batas 10 dB.</p>
+<p>Jika beban kompleks $Z_L=65+j20\ \Omega$ dihubungkan ke sistem 50 ohm, maka $|\Gamma|=|15+j20|/|115+j20|\approx0{,}214$ dan $RL=-20\log_{10}(0{,}214)=13{,}38$ dB. Latihan: hitung return loss untuk $Z_L=40+j10\ \Omega$ pada $Z_0=50\ \Omega$, lalu tentukan apakah memenuhi batas 10 dB.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan mencakup pencocokan port RF pada LNA dan jaringan pasif 50 ohm. Pencocokan antena serta analisis radiasi tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -2030,7 +2030,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Daya derau termal tersedia pada resistor dapat diperkirakan dengan $P_n=kTB$. Untuk mixer pasif yang dimodelkan sebagai jaringan pasif pada suhu acuan dan dengan definisi bidang acuan konsisten, rugi konversi menambah degradasi rasio signal-to-noise; evaluasi aktual tetap memerlukan konfigurasi port dan pengukuran yang tepat. Untuk uji dua nada, pendekatan ekstrapolasi orde ketiga memberi $\mathrm{IIP3}=P_{\mathrm{tone}}+\Delta/2$, dengan $\Delta$ selisih daya fundamental dan produk IM3 dalam dB pada keluaran. Ukur fundamental dan IM3 pada rentang kecil-sinyal sebelum ekstrapolasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada $T=290$ K dan $B=1$ MHz, $P_n=kTB\approx4{,}00\times10^{-15}$ W, setara kira-kira $-114$ dBm. Dalam uji dua nada, jika tiap nada masukan bernilai $-30$ dBm dan produk IM3 40 dB di bawah fundamental, maka $\mathrm{IIP3}=-30+40/2=-10$ dBm. Soal latihan: hitung IIP3 jika selisih fundamental terhadap IM3 adalah 30 dB dan tiap nada masukan $-25$ dBm.</p>
+<p>Pada $T=290$ K dan $B=1$ MHz, $P_n=kTB\approx4{,}00\times10^{-15}$ W, setara kira-kira $-114$ dBm. Dalam uji dua nada pada mixer pasif, jika tiap nada masukan bernilai $-25$ dBm dan produk IM3 36 dB di bawah fundamental, maka $\mathrm{IIP3}=-25+36/2=-7$ dBm. Soal latihan: hitung IIP3 jika selisih fundamental terhadap IM3 adalah 30 dB dan tiap nada masukan $-25$ dBm.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas derau, intermodulasi, dan kebocoran antarpelabuhan mixer. Syarat NF kurang dari 1 dB berlaku sebagai sasaran LNA dalam cakupan buku, bukan spesifikasi otomatis bagi mixer pasif atau keseluruhan penerima. Pengukuran NF rinci dibatasi pada prinsip bidang acuan dan ketidakpastian.</p>
 <h4>Keterkaitan</h4>
@@ -2476,7 +2476,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk dua tahap kaskade, gunakan bentuk faktor derau Friis $F_{\mathrm{tot}}=F_1+(F_2-1)/G_1$, dengan $F$ sebagai faktor derau linear dan $G_1$ sebagai penguatan daya linear. Ubah besaran dB memakai $F=10^{\mathrm{NF}/10}$ dan $G=10^{G_{\mathrm{dB}}/10}$. Evaluasi kontribusi mixer setelah LNA, lalu bandingkan kebutuhan fase, jumlah konversi, dan penolakan citra kedua arsitektur.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk LNA dengan penguatan 25 dB dan NF 0,8 dB, diikuti mixer dengan NF 10 dB, $G_1\approx316{,}2$, $F_1\approx1{,}202$, dan $F_2=10$. Maka $F_{\mathrm{tot}}\approx1{,}230$, setara NF sekitar 0,90 dB. Latihan: ulangi perhitungan dengan penguatan LNA 20 dB dan jelaskan perubahan kontribusi mixer terhadap NF total.</p>
+<p>Untuk LNA dengan penguatan 22 dB dan NF 0,75 dB, diikuti mixer dengan NF 12 dB, $G_1\approx158{,}5$, $F_1\approx1{,}189$, dan $F_2\approx15{,}85$. Maka $F_{\mathrm{tot}}\approx1{,}282$, setara NF sekitar 1,08 dB. Latihan: ulangi perhitungan dengan penguatan LNA 20 dB dan jelaskan perubahan kontribusi mixer terhadap NF total.</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan dibatasi pada arsitektur mixer, derau kaskade, penguatan, dan impedansi nominal 50 ohm. Anggaran kanal lengkap, penguat daya, serta jaringan antena tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -2583,7 +2583,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk daya yang tersedia pada beban resistif 50 ohm, gunakan $V_{\mathrm{rms}}=\sqrt{P_{\mathrm{LO}}R_0}$ dan $V_{\mathrm{pk}}=\sqrt{2}V_{\mathrm{rms}}$. Konversi dBm ke watt dengan $P_{\mathrm{LO}}=10^{(P_{\mathrm{dBm}}-30)/10}\,\mathrm{W}$. Verifikasi bahwa spesifikasi level LO mixer merujuk pada daya yang benar-benar sampai di port mixer, bukan hanya keluaran nominal sumber.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk $P_{\mathrm{LO}}=+7\,\mathrm{dBm}$, daya setara dengan sekitar $0{,}501\,\mathrm{mW}$. Pada 50 ohm, $V_{\mathrm{rms}}\approx0{,}158\,\mathrm{V}$, $V_{\mathrm{pk}}\approx0{,}224\,\mathrm{V}$, dan tegangan puncak-ke-puncak sinusoidal sekitar $0{,}447\,\mathrm{V}$. Latihan: hitung $V_{\mathrm{rms}}$ pada 50 ohm untuk level LO $+10\,\mathrm{dBm}$.</p>
+<p>Untuk $P_{\mathrm{LO}}=+7\,\mathrm{dBm}$, daya setara dengan sekitar $5{,}01\,\mathrm{mW}$. Pada 50 ohm, $V_{\mathrm{rms}}\approx0{,}501\,\mathrm{V}$, $V_{\mathrm{pk}}\approx0{,}708\,\mathrm{V}$, dan tegangan puncak-ke-puncak sinusoidal sekitar $1{,}416\,\mathrm{V}$. Latihan: hitung $V_{\mathrm{rms}}$ pada 50 ohm untuk level LO $+10\,\mathrm{dBm}$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas level listrik LO di port mixer dan konversi daya-tegangan. Detail rangkaian osilator dan sintesis frekuensi berada di luar cakupan bab ini.</p>
 <h4>Keterkaitan</h4>
