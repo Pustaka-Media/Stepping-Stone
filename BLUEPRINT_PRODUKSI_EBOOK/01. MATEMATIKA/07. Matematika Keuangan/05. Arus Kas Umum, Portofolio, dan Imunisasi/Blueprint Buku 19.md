@@ -9,7 +9,7 @@
 <p><strong>Rujukan Utama:</strong></p>
 <ul>
   <li><strong>[S1]</strong> Broverman, S. A. (2017). <em>Mathematics of Investment and Credit</em> (7th ed.). ACTEX Learning. ISBN 978-1-63588-221-6. Ch. 5 (§5.1.1 <em>IRR</em>, §5.1.2 <em>Uniqueness of IRR</em>, §5.1.3 <em>Project Evaluation Using NPV</em>).</li>
-  <li><strong>[S2]</strong> Brealey, R. A., Myers, S. C., &amp; Allen, F. (2017). <em>Principles of Corporate Finance</em>. McGraw-Hill. (<em>NPV Rule, IRR, Payback, Profitability Index, Capital Rationing</em>).</li>
+  <li><strong>[S2]</strong> Brealey, R. A., Myers, S. C., &amp; Allen, F. (2017). <em>Principles of Corporate Finance</em> (12th ed., Ch. 5–6). McGraw-Hill. (<em>NPV Rule, IRR, Payback, Profitability Index, Capital Rationing</em>).</li>
   <li><strong>[S3]</strong> Kellison, S. G. (2009). <em>The Theory of Interest</em> (3rd ed.). McGraw-Hill. Ch. 5 (<em>Yield Rates &amp; Reinvestment</em>).</li>
 </ul>
 
@@ -44,15 +44,15 @@
   <p><strong>Catatan:</strong> Memilah arus kas yang benar-benar berubah akibat keputusan proyek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memasukkan biaya peluang dan mengabaikan biaya tertanam (*sunk cost*).</p>
+  <p>Pembaca mampu memasukkan biaya peluang dan mengabaikan biaya tertanam (<em>sunk cost</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Arus inkremental (*with vs without*); perlakuan *sunk cost*, kanibalisasi produk, dan modal kerja bersih. Sumber: [S1] Broverman (2017) §5.1.3; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Arus inkremental (<em>with vs without</em>); perlakuan <em>sunk cost</em>, kanibalisasi produk, dan modal kerja bersih. Sumber: [S1] Broverman (2017) §5.1.3; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$CF_t^{\text{proyek}} = CF_t^{\text{dengan proyek}} - CF_t^{\text{tanpa proyek}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tanyakan apakah suatu arus kas tetap terjadi bila proyek ditolak; bila ya, keluarkan dari perhitungan NPV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Riset pasar Rp50.000.000 yang sudah dibayar bulan lalu adalah *sunk cost* dan tidak dimasukkan ke $CF_0$. Latihan: Tentukan apakah sewa gudang milik sendiri yang bisa disewakan ke pihak lain termasuk biaya peluang.</p>
+  <p>Contoh: Riset pasar Rp50.000.000 yang sudah dibayar bulan lalu adalah <em>sunk cost</em> dan tidak dimasukkan ke $CF_0$. Latihan: Tentukan apakah sewa gudang milik sendiri yang bisa disewakan ke pihak lain termasuk biaya peluang.</p>
   <h4>Batas Cakupan</h4>
   <p>Rincian pajak korporasi lanjutan berada di luar cakupan pengantar ini.</p>
   <h4>Keterkaitan</h4>
@@ -182,7 +182,7 @@
   <p><strong>Catatan:</strong> Memasukkan pemulihan aset tetap dan modal kerja pada akhir umur ekonomis proyek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menambahkan nilai sisa bersih (*salvage value*) tepat pada tahun terminasi $t=n$.</p>
+  <p>Pembaca mampu menambahkan nilai sisa bersih (<em>salvage value</em>) tepat pada tahun terminasi $t=n$.</p>
   <h4>Poin bahasan</h4>
   <p>Pemisahan arus operasi vs arus terminasi; dampak nilai sisa terhadap NPV proyek beraset mahal. Sumber: [S1] Broverman (2017) §5.1.3; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
@@ -214,7 +214,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Investasi -Rp60jt ($t=0$) dan -Rp44jt ($t=1$) pada $r=10\%$ setara PV biaya Rp100jt. Latihan: Hitung NPV bila arus masuknya Rp60jt ($t=2$) dan Rp80jt ($t=3$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas opsi nyata (*real options*) untuk membatalkan tahap kedua.</p>
+  <p>Tidak membahas opsi nyata (<em>real options</em>) untuk membatalkan tahap kedua.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan arus campuran ke kerangka NPV; divalidasi di Subbab 2.E.</p>
   <h4>Kesalahan umum</h4>
@@ -223,7 +223,7 @@
 
   <details>
   <summary><h3>E. Verifikasi aritmetika NPV</h3></summary>
-  <p><strong>Catatan:</strong> Mengecek ulang perhitungan NPV dengan metode saldo berjalan (*roll-forward*).</p>
+  <p><strong>Catatan:</strong> Mengecek ulang perhitungan NPV dengan metode saldo berjalan (<em>roll-forward</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memastikan $FV_n = NPV \times (1+r)^n$ cocok dengan akumulasi langsung seluruh arus.</p>
@@ -247,7 +247,7 @@
 
 <details>
 <summary><h2>Bab 3: Kriteria keputusan nilai sekarang bersih</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerjemahkan nilai NPV positif, nol, atau negatif ke aturan terima/tolak serta pemilihan proyek saling meniadakan (*mutually exclusive*).</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan nilai NPV positif, nol, atau negatif ke aturan terima/tolak serta pemilihan proyek saling meniadakan (<em>mutually exclusive</em>).</p>
 
   <details>
   <summary><h3>A. Aturan terima atau tolak proyek independen</h3></summary>
@@ -278,11 +278,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih alternatif dengan NPV absolut tertinggi bila modal tidak dibatasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *mutually exclusive*; perbandingan NPV absolut dan arus kas selisih (*incremental*). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
+  <p>Konsep <em>mutually exclusive</em>; perbandingan NPV absolut dan arus kas selisih (<em>incremental</em>). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pilih proyek $j^* = \arg\max_j NPV_j$ selama $NPV_{j^*} \gt 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan kedua alternatif dibandingkan pada umur sama atau gunakan pendekatan rantai ulang (*replacement chain*).</p>
+  <p>Pastikan kedua alternatif dibandingkan pada umur sama atau gunakan pendekatan rantai ulang (<em>replacement chain</em>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Proyek Kecil (Rp3.636.364) vs Proyek Besar (Rp13.636.364) pada $r=10\%$: pilih Proyek Besar karena menambah nilai Rp10.000.000 lebih banyak. Latihan: Kapan Proyek Kecil tetap tidak boleh dipilih meskipun persentase labanya lebih tinggi?</p>
   <h4>Batas Cakupan</h4>
@@ -295,12 +295,12 @@
 
   <details>
   <summary><h3>C. Proyek berumur tidak sama (EAA)</h3></summary>
-  <p><strong>Catatan:</strong> Menyetarakan dua mesin dengan masa pakai berbeda memakai *Equivalent Annual Annuity*.</p>
+  <p><strong>Catatan:</strong> Menyetarakan dua mesin dengan masa pakai berbeda memakai <em>Equivalent Annual Annuity</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung EAA untuk memilih mesin berumur 3 tahun versus 5 tahun secara adil.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus $EAA = NPV / a_{\overline{n}|r}$; asumsi proyek dapat diperbarui (*repeatable*). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
+  <p>Rumus $EAA = NPV / a_{\overline{n}|r}$; asumsi proyek dapat diperbarui (<em>repeatable</em>). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$EAA = \dfrac{NPV \cdot r}{1 - (1+r)^{-n}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -322,7 +322,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung persentase penurunan maksimum arus masuk agar proyek tetap impas.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *margin of safety* pada PV arus masuk; rasio $NPV / PV_{\text{masuk}}$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
+  <p>Konsep <em>margin of safety</em> pada PV arus masuk; rasio $NPV / PV_{\text{masuk}}$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas penurunan arus masuk seragam $= \dfrac{NPV}{PV_{\text{masuk}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -380,7 +380,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada Proyek A, $NPV(r) = 0$ tepat tercapai di $r = 15.9753\%$, sehingga $IRR = 15.98\%$. Latihan: Tulis persamaan IRR untuk proyek $(-50, +30, +30)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perbedaan *time-weighted* dan *money-weighted* return portofolio (milik Buku 20).</p>
+  <p>Tidak membahas perbedaan <em>time-weighted</em> dan <em>money-weighted</em> return portofolio (milik Buku 20).</p>
   <h4>Keterkaitan</h4>
   <p>Memanfaatkan profil NPV Bab 2.B; dihitung numerik di Bab 5.</p>
   <h4>Kesalahan umum</h4>
@@ -389,7 +389,7 @@
 
   <details>
   <summary><h3>B. Aturan keputusan IRR</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan IRR proyek terhadap biaya peluang modal (*hurdle rate*) $r$.</p>
+  <p><strong>Catatan:</strong> Membandingkan IRR proyek terhadap biaya peluang modal (<em>hurdle rate</em>) $r$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan aturan `IRR > r` untuk proyek investasi konvensional.</p>
@@ -466,7 +466,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan IRR sebagai angka pendamping komunikasi, bukan satu-satunya dasar keputusan proyek saling meniadakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Direksi lebih cepat memahami 'proyek memberi imbal hasil 15,8%/thn vs modal 10%' daripada angka mentah NPV. Latihan: Sebutkan dua kondisi saat IRR wajib didampingi NPV.</p>
+  <p>Contoh: Direksi lebih cepat memahami 'proyek memberi imbal hasil 15,98%/thn vs modal 10%' daripada angka mentah NPV. Latihan: Sebutkan dua kondisi saat IRR wajib didampingi NPV.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar pelaporan kinerja reksa dana (milik Buku 20).</p>
   <h4>Keterkaitan</h4>
@@ -510,7 +510,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih $r_1, r_2$ dengan $NPV(r_1) \gt 0 \gt NPV(r_2)$ dan menerapkan interpolasi linear.</p>
   <h4>Poin bahasan</h4>
-  <p>Prinsip *bracketing*; galat kelengkungan bila selang $[r_1, r_2]$ terlalu lebar. Sumber: [S1] Broverman (2017) §5.1.1–§5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Prinsip <em>bracketing</em>; galat kelengkungan bila selang $[r_1, r_2]$ terlalu lebar. Sumber: [S1] Broverman (2017) §5.1.1–§5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$IRR \approx r_1 + (r_2 - r_1)\dfrac{NPV(r_1)}{NPV(r_1) - NPV(r_2)}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -602,7 +602,7 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa proyek kecil ber-IRR tinggi bisa kalah nilai dari proyek besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan konflik skala dengan menghitung `NPV` proyek selisih (*incremental*).</p>
+  <p>Pembaca mampu menyelesaikan konflik skala dengan menghitung `NPV` proyek selisih (<em>incremental</em>).</p>
   <h4>Poin bahasan</h4>
   <p>Perbandingan proyek Kecil (-10, +15) vs Besar (-100, +125) pada $r=10\%$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S1] Broverman (2017) §5.1.2.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -624,9 +624,9 @@
   <p><strong>Catatan:</strong> Menemukan tingkat bunga di mana peringkat NPV dua proyek saling berbalik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung *crossover rate* $r^*$ sebagai IRR dari arus kas selisih dua proyek.</p>
+  <p>Pembaca mampu menghitung <em>crossover rate</em> $r^*$ sebagai IRR dari arus kas selisih dua proyek.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengertian *crossover rate*; wilayah $r \lt r^*$ vs $r \gt r^*$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S1] Broverman (2017) §5.1.2.</p>
+  <p>Pengertian <em>crossover rate</em>; wilayah $r \lt r^*$ vs $r \gt r^*$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S1] Broverman (2017) §5.1.2.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$NPV_A(r^*) = NPV_B(r^*) \iff NPV_{A-B}(r^*) = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -674,11 +674,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan hierarki: bila tidak ada penjatahan modal, ikuti urutan $NPV$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan NPV sebagai pemutus akhir dan cantumkan *crossover rate* sebagai catatan kehati-hatian.</p>
+  <p>Sajikan NPV sebagai pemutus akhir dan cantumkan <em>crossover rate</em> sebagai catatan kehati-hatian.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ketika $r=10\%$ berada jauh di bawah $r^* = 22{,}22\%$, Proyek Besar aman dipilih dengan keunggulan NPV Rp10.000.000. Latihan: Susun alasan tertulis 3 kalimat mengapa NPV mengungguli IRR pada kasus konflik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Dalam situasi *capital rationing* ketat, NPV perlu dikombinasikan dengan optimasi anggaran (Bab 10).</p>
+  <p>Dalam situasi <em>capital rationing</em> ketat, NPV perlu dikombinasikan dengan optimasi anggaran (Bab 10).</p>
   <h4>Keterkaitan</h4>
   <p>Menyimpulkan Bab 6; diperkuat dengan contoh alternatif di Subbab 6.E.</p>
   <h4>Kesalahan umum</h4>
@@ -808,9 +808,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memakai PB/DPB sebagai informasi pelengkap pada usaha kecil dengan keterbatasan kas.</p>
   <h4>Poin bahasan</h4>
-  <p>Indikator *cash recovery*; risiko perubahan teknologi cepat dan ketidakpastian negara. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Indikator <em>cash recovery</em>; risiko perubahan teknologi cepat dan ketidakpastian negara. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat pelengkap: proyek lolos jika $NPV \gt 0$ **dan** $DPB \le T_{\max}$.</p>
+  <p>Syarat pelengkap: proyek lolos jika $NPV \gt 0$ <strong>dan</strong> $DPB \le T_{\max}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Laporkan PB/DPB di samping NPV dan IRR, bukan menggantikannya.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -932,7 +932,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika $CF_0 = -60$ dan $CF_1 = -44$ ($r=10\%$), $PV_{\text{keluar}} = 100$. Latihan: Hitung PI jika $PV_{\text{masuk}} = 120$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perbedaan konvensi *benefit-cost ratio* sektor publik.</p>
+  <p>Tidak membahas perbedaan konvensi <em>benefit-cost ratio</em> sektor publik.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan keterbacaan tabel Bab 9; ditutup latihan Subbab 8.E.</p>
   <h4>Kesalahan umum</h4>
@@ -986,7 +986,7 @@
   <h4>Keterkaitan</h4>
   <p>Meneruskan kebiasaan tabel Buku 09 ke proyek modal; diisi lengkap di Subbab 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis angka suku bunga secara *hard-coded* di tiap sel rumus.</p>
+  <p>Menulis angka suku bunga secara <em>hard-coded</em> di tiap sel rumus.</p>
   </details>
 
   <details>
@@ -1016,7 +1016,7 @@
   <p><strong>Catatan:</strong> Mencatat penambahan modal kerja di awal dan pelepasannya kembali di akhir umur proyek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melacak perubahan *Net Working Capital* ($\Delta NWC$) secara tepat di baris tabel.</p>
+  <p>Pembaca mampu melacak perubahan <em>Net Working Capital</em> ($\Delta NWC$) secara tepat di baris tabel.</p>
   <h4>Poin bahasan</h4>
   <p>Kenaikan NWC = arus keluar; penurunan/pemulihan NWC di $t=n$ = arus masuk. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1048,7 +1048,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika nilai sisa ditambahkan di $t=3$, `PV` dan `PV Kumulatif` sama-sama naik sebesar nilai sisa $\times v^3$. Latihan: Temukan baris yang keliru bila kedua total berselisih Rp10jt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *audit trail* perangkat lunak ERP.</p>
+  <p>Tidak membahas <em>audit trail</em> perangkat lunak ERP.</p>
   <h4>Keterkaitan</h4>
   <p>Menjamin mutu angka Bab 9; dipakai kembali pada kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1103,7 +1103,7 @@
 
 <details>
 <summary><h2>Bab 10: Anggaran modal terbatas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyelesaikan masalah penjatahan modal (*capital rationing*) ketika tersedia banyak proyek ber-NPV positif tetapi total biayanya melebihi plafon anggaran $B$.</p>
+<p><strong>Catatan:</strong> Bab ini menyelesaikan masalah penjatahan modal (<em>capital rationing</em>) ketika tersedia banyak proyek ber-NPV positif tetapi total biayanya melebihi plafon anggaran $B$.</p>
 
   <details>
   <summary><h3>A. Pengertian penjatahan modal (soft vs hard)</h3></summary>
@@ -1112,7 +1112,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengidentifikasi kapan seluruh proyek ber-NPV positif tidak dapat didanai sekaligus.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *soft rationing* (plafon manajemen) vs *hard rationing* (kendala pasar modal). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Definisi <em>soft rationing</em> (plafon manajemen) vs <em>hard rationing</em> (kendala pasar modal). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kendala anggaran: $\sum_{j \in S} CF_{0,j} \le B$, tujuan: $\max \sum_{j \in S} NPV_j$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1129,12 +1129,12 @@
 
   <details>
   <summary><h3>B. Seleksi proyek terbagi dengan PI</h3></summary>
-  <p><strong>Catatan:</strong> Mengurutkan proyek menurut PI menurun ketika proyek boleh diambil sebagian (*divisible*).</p>
+  <p><strong>Catatan:</strong> Mengurutkan proyek menurut PI menurun ketika proyek boleh diambil sebagian (<em>divisible</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengisi plafon anggaran $B$ dari PI tertinggi hingga habis.</p>
   <h4>Poin bahasan</h4>
-  <p>Solusi *greedy* optimal untuk proyek *divisible* (*fractional knapsack*). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Solusi <em>greedy</em> optimal untuk proyek <em>divisible</em> (<em>fractional knapsack</em>). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pilih proyek berurutan dari $PI$ tertinggi; proyek terakhir yang melewati plafon diambil sebesar fraksi $\alpha = B_{\text{sisa}} / CF_{0,k}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1154,9 +1154,9 @@
   <p><strong>Catatan:</strong> Membandingkan kombinasi bulat yang layak agar total NPV benar-benar maksimal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendaftar seluruh kombinasi layak (*feasible bundles*) untuk 3–5 proyek diskret.</p>
+  <p>Pembaca mampu mendaftar seluruh kombinasi layak (<em>feasible bundles</em>) untuk 3–5 proyek diskret.</p>
   <h4>Poin bahasan</h4>
-  <p>Kelemahan *greedy PI* pada proyek utuh (*0-1 knapsack*); uji kombinasi langsung. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Kelemahan <em>greedy PI</em> pada proyek utuh (<em>0-1 knapsack</em>); uji kombinasi langsung. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pilih himpunan bagian $S \subseteq \{1,\dots,m\}$ dengan $\sum_{j\in S} CF_{0,j} \le B$ yang memaksimalkan $\sum_{j\in S} NPV_j$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1178,7 +1178,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung selisih NPV maksimum tanpa batas versus NPV maksimum dengan batas $B$.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *shadow price* sederhana atas anggaran terbatas; keputusan menambah plafon. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Definisi <em>shadow price</em> sederhana atas anggaran terbatas; keputusan menambah plafon. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya penjatahan $= \sum_{NPV_j \gt 0} NPV_j - NPV^*(B)$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1206,7 +1206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat tabel 4 kolom: `Bundel`, `Total Biaya`, `Total NPV`, `Status`.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari 4 proyek, tandai kombinasi yang $\le B$ dan patuh syarat eksklusif, lalu sorot NPV tertinggi. Latihan: Tentukan pilihan terbaik saat anggaran Rp200jt dan P1–P2 saling meniadakan.</p>
+  <p>Contoh: Anggaran $B=$ Rp150jt dengan Q1 (50jt, NPV 18jt), Q2 (70jt, NPV 22jt), Q3 (80jt, NPV 25jt), Q4 (60jt, NPV 19jt) serta Q2 dan Q3 saling meniadakan: bundel Q1+Q3 (130jt, NPV 43jt) mengalahkan Q1+Q4+lain yang melebihi $B$, sehingga Q1+Q3 dipilih. Latihan: Tentukan pilihan terbaik saat anggaran Rp200jt dan P1–P2 saling meniadakan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup penjatahan multi-periode (2 tahun anggaran berturut-turut).</p>
   <h4>Keterkaitan</h4>
@@ -1234,7 +1234,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Coret seluruh pengeluaran yang telah terjadi sebelum tanggal keputusan $t=0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Proyek bernilai NPV +Rp10jt bila dihitung benar akan tampak -Rp15jt bila salah memasukkan biaya riset lampau Rp25jt. Latihan: Pilah 4 biaya dalam kasus pabrik baru menjadi relevan vs *sunk*.</p>
+  <p>Contoh: Proyek bernilai NPV +Rp10jt bila dihitung benar akan tampak -Rp15jt bila salah memasukkan biaya riset lampau Rp25jt. Latihan: Pilah 4 biaya dalam kasus pabrik baru menjadi relevan vs <em>sunk</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Catatan historis tetap penting bagi akuntansi, hanya dikeluarkan dari keputusan investasi baru.</p>
   <h4>Keterkaitan</h4>
@@ -1250,7 +1250,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung arus kas bersih setelah dikurangi penjualan produk lama yang berpindah.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *side effects*: kanibalisasi negatif dan sinergi positif. Sumber: [S1] Broverman (2017) §5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Definisi <em>side effects</em>: kanibalisasi negatif dan sinergi positif. Sumber: [S1] Broverman (2017) §5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$CF_{\text{bersih}} = CF_{\text{baru}} - CF_{\text{terkanibal}} + CF_{\text{sinergi}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1316,7 +1316,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengaudit satu lembar evaluasi proyek secara tuntas dalam dua menit.</p>
   <h4>Poin bahasan</h4>
-  <p>Lima poin audit: (1) tanpa *sunk cost*, (2) ada biaya peluang, (3) inflasi konsisten, (4) nilai sisa & NWC masuk, (5) konflik NPV–IRR terjelaskan. Sumber: [S1] Broverman (2017) §5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Lima poin audit: (1) tanpa <em>sunk cost</em>, (2) ada biaya peluang, (3) inflasi konsisten, (4) nilai sisa & NWC masuk, (5) konflik NPV–IRR terjelaskan. Sumber: [S1] Broverman (2017) §5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Skor kepatuhan = jumlah poin lolos dari 5.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1488,7 +1488,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung NPV di $r=10\%$ dan $15\%$ terlebih dahulu, persempit, baru interpolasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $(-100, +30, +40, +50)$ di $r=8\%$: NPV = Rp1,89jt; di $r=9\%$: NPV = -Rp0,24jt $\implies IRR \approx 8{,}89\%$. Latihan: Persempit ke selang $[8{,}8\%, 8{,}9\%]$.</p>
+  <p>Contoh: Pada $(-100, +30, +40, +50)$ di $r=8\%$: NPV = Rp1,76jt; di $r=9\%$: NPV = -Rp0,20jt $\implies IRR \approx 8{,}89\%$. Latihan: Persempit ke selang $[8{,}8\%, 8{,}9\%]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan solver otomatis.</p>
   <h4>Keterkaitan</h4>
@@ -1576,13 +1576,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun daftar arus kas inkremental yang bersih dari informasi pengecoh.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemisahan biaya relevan vs *sunk cost*; pengenalan biaya modal acuan. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Pemisahan biaya relevan vs <em>sunk cost</em>; pengenalan biaya modal acuan. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan pola `CF_0, CF_1, ..., CF_n` beserta catatan asumsi `r`.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Garis bawahi semua angka waktu dan nilai rupiah, lalu pisahkan yang historis dari yang akan datang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Membuka cabang kopi butuh renovasi Rp120jt, modal kerja Rp20jt, hasil bersih Rp55jt/thn selama 4 tahun, dan survei lama Rp10jt (*sunk cost*). Latihan: Susun daftar arus kas bersih cabang kopi tersebut.</p>
+  <p>Contoh: Membuka cabang kopi butuh renovasi Rp120jt, modal kerja Rp20jt, hasil bersih Rp55jt/thn selama 4 tahun, dan survei lama Rp10jt (<em>sunk cost</em>). Latihan: Susun daftar arus kas bersih cabang kopi tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aspek perizinan atau kontrak sewa hukum.</p>
   <h4>Keterkaitan</h4>
@@ -1692,7 +1692,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung $CF_{\min}$ menggunakan faktor anuitas $a_{\overline{n}|r}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *financial break-even* (bukan sekadar impas akuntansi). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Konsep <em>financial break-even</em> (bukan sekadar impas akuntansi). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$CF_{\min} = \dfrac{CF_0}{a_{\overline{n}|r}} = \dfrac{CF_0 \cdot r}{1 - (1+r)^{-n}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1736,7 +1736,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali variabel mana yang paling menentukan keberhasilan proyek.</p>
   <h4>Poin bahasan</h4>
-  <p>Perubahan satu-per-satu (*ceteris paribus*): $CF_0$, $CF_t$, dan $r$. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Perubahan satu-per-satu (<em>ceteris paribus</em>): $CF_0$, $CF_t$, dan $r$. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\Delta NPV = \Delta CF_t \cdot v^t$ untuk perubahan satu arus; evaluasi ulang untuk perubahan $r$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1780,7 +1780,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memakai taksiran kasar PV dan $CF_{\min}$ untuk menyaring tawaran awal.</p>
   <h4>Poin bahasan</h4>
-  <p>Penyaringan cepat (*back-of-the-envelope check*). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Penyaringan cepat (<em>back-of-the-envelope check</em>). Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan tawaran arus tahunan terhadap patokan $CF_{\min}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1876,7 +1876,7 @@
   <h4>Poin bahasan</h4>
   <p>Kepraktisan jalur nominal untuk kontrak sewa, cicilan bunga, dan penyusutan pajak. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika sebagian arus bernilai nominal tetap, selalu kerjakan di jalur **nominal**.</p>
+  <p>Jika sebagian arus bernilai nominal tetap, selalu kerjakan di jalur <strong>nominal</strong>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi seluruh pos ke rupiah tahun berjalan lalu diskontokan dengan $r_{\text{nom}}$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1902,7 +1902,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa kedua NPV tepat sama hingga pembulatan rupiah terdekat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Investasi Rp100jt, arus riil Rp45jt/thn selama 3 tahun, inflasi 5%, $r_{\text{riil}} = 8\% \implies r_{\text{nom}} = 13{,}4\%$. Latihan: Hitung NPV lewat kedua jalur dan cocokkan.</p>
+  <p>Contoh: Investasi Rp100jt, arus riil Rp45jt/thn selama 3 tahun, inflasi 5%, $r_{\text{riil}} = 8\% \implies r_{\text{nom}} = 13{,}4\%$. Hasil kedua jalur sama persis, yaitu $NPV = +$Rp15.969.364. Latihan: Ulangi jika inflasi naik menjadi 6% ($r_{	ext{nom}} = 14{,}48\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup inflasi mata uang asing/kurs.</p>
   <h4>Keterkaitan</h4>
@@ -1932,7 +1932,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Hanya NPV yang lolos empat sifat teoretis sekaligus untuk proyek saling meniadakan tanpa batas dana. Latihan: Tandai sifat mana yang dipenuhi DPB dibanding PB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kriteria *real options* tingkat pascasarjana.</p>
+  <p>Tidak mencakup kriteria <em>real options</em> tingkat pascasarjana.</p>
   <h4>Keterkaitan</h4>
   <p>Menyintesiskan Bab 2–10; diperkuat pengantar MIRR di Subbab 17.B.</p>
   <h4>Kesalahan umum</h4>
@@ -1952,7 +1952,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Akumulasi seluruh arus masuk ke $t=n$, diskonto seluruh arus keluar ke $t=0$, ambil akar ke-$n$, kurangkan $1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Proyek A ($r=10\%$): $FV_{\text{masuk}} = 40(1{,}1)^2 + 45(1{,}1) + 50 = $ Rp147,9jt; $MIRR = (147{,}9/100)^{1/3} - 1 = 13{,}93\%$ (lebih realistis dari IRR 15,8%!). Latihan: Hitung MIRR proyek multi-IRR $(-100, +230, -132)$ pada $r=10\%$.</p>
+  <p>Contoh: Pada Proyek A ($r=10\%$): $FV_{\text{masuk}} = 40(1{,}1)^2 + 45(1{,}1) + 50 = $ Rp147,9jt; $MIRR = (147{,}9/100)^{1/3} - 1 = 13{,}93\%$ (lebih realistis dari IRR 15,98%!). Latihan: Hitung MIRR proyek multi-IRR $(-100, +230, -132)$ pada $r=10\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas variasi MIRR dengan dua laju bunga berbeda secara luas.</p>
   <h4>Keterkaitan</h4>
@@ -1985,18 +1985,18 @@
 
   <details>
   <summary><h3>D. Latihan kartu skor evaluasi proyek</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun satu lembar *scorecard* terpadu untuk membandingkan tiga proyek kandidat.</p>
+  <p><strong>Catatan:</strong> Menyusun satu lembar <em>scorecard</em> terpadu untuk membandingkan tiga proyek kandidat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung dan menampilkan NPV, IRR, MIRR, PB, DPB, dan PI dalam satu tabel.</p>
   <h4>Poin bahasan</h4>
-  <p>Format *scorecard* eksekutif 6 metrik untuk pengambilan keputusan cepat. Sumber: [S1] Broverman (2017) §5.1; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Format <em>scorecard</em> eksekutif 6 metrik untuk pengambilan keputusan cepat. Sumber: [S1] Broverman (2017) §5.1; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Seluruh metrik dievaluasi pada satu biaya modal $r$ yang konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Isi tiap baris proyek secara urut, beri catatan apabila muncul konflik skala.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kartu skor Proyek A ($r=10\%$): NPV Rp11,12jt, IRR 15,8%, MIRR 13,93%, PB 2,30 thn, DPB 2,70 thn, PI 1,11. Latihan: Lengkapi kartu skor untuk Proyek B.</p>
+  <p>Contoh: Kartu skor Proyek A ($r=10\%$): NPV Rp11,12jt, IRR 15,98%, MIRR 13,93%, PB 2,30 thn, DPB 2,70 thn, PI 1,11. Latihan: Lengkapi kartu skor untuk Proyek B.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup bobot skor kualitatif ESG.</p>
   <h4>Keterkaitan</h4>
@@ -2016,9 +2016,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika satu saja arah bertentangan (misal `NPV > 0` tapi `PI < 1`), pasti terjadi salah hitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kelima tanda secara berurutan pada baris akhir *scorecard*.</p>
+  <p>Periksa kelima tanda secara berurutan pada baris akhir <em>scorecard</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Proyek A semua searah positif (NPV > 0, IRR 15,8% > 10%, MIRR 13,93% > 10%, PI 1,11 > 1, DPB 2,70 < 3). Latihan: Identifikasi metrik mana yang salah hitung bila NPV = +Rp5jt tapi PI = 0,95.</p>
+  <p>Contoh: Pada Proyek A semua searah positif (NPV > 0, IRR 15,98% > 10%, MIRR 13,93% > 10%, PI 1,11 > 1, DPB 2,70 < 3). Latihan: Identifikasi metrik mana yang salah hitung bila NPV = +Rp5jt tapi PI = 0,95.</p>
   <h4>Batas Cakupan</h4>
   <p>Aturan arah IRR tidak berlaku untuk proyek non-konvensional.</p>
   <h4>Keterkaitan</h4>
@@ -2040,7 +2040,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun daftar seluruh arus kas relevan dari dokumen rencana ekspansi.</p>
   <h4>Poin bahasan</h4>
-  <p>Data investasi mesin, NWC, pendapatan bertumbuh, inflasi, nilai sisa, dan biaya survei historis (*sunk cost*). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
+  <p>Data investasi mesin, NWC, pendapatan bertumbuh, inflasi, nilai sisa, dan biaya survei historis (<em>sunk cost</em>). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Horizon $n=5$ tahun, biaya modal nominal $r_{\text{nom}} = 12\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2068,7 +2068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Isi setiap tahun berurutan dan periksa integritas sudut kanan bawah tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan $CF = (-340, 100, 110, 120, 130, 130+70)$ pada $r=12\%$, hitung PV tiap baris dan total NPV bersih. Latihan: Lakukan uji cek silang dengan menghitung $FV_5$ lalu membagi $1{,}12^5$.</p>
+  <p>Contoh: Dengan $CF = (-340, 100, 110, 120, 130, 130+70)$ pada $r=12\%$, diperoleh $PV_{	ext{masuk}} =$ Rp458,49jt dan $NPV = +$Rp118,49jt. Latihan: Lakukan uji cek silang dengan menghitung $FV_5$ lalu membagi $1{,}12^5$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pajak penghasilan dimodelkan sederhana sebagai arus bersih sesudah pajak.</p>
   <h4>Keterkaitan</h4>
@@ -2079,7 +2079,7 @@
 
   <details>
   <summary><h3>C. Menghitung IRR, MIRR, PB, DPB, dan PI ekspansi</h3></summary>
-  <p><strong>Catatan:</strong> Melengkapi seluruh *scorecard* evaluasi untuk komite investasi.</p>
+  <p><strong>Catatan:</strong> Melengkapi seluruh <em>scorecard</em> evaluasi untuk komite investasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu melengkapi 6 indikator sekaligus dan memeriksa kesesuaian lima arahnya.</p>
@@ -2108,11 +2108,11 @@
   <h4>Poin bahasan</h4>
   <p>Tiga skenario: dasar ($r=12\%$), bunga naik ($r=15\%$), dan omzet turun (-15%). Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi ulang $NPV$ untuk setiap skenario secara terpisah (*ceteris paribus*).</p>
+  <p>Evaluasi ulang $NPV$ untuk setiap skenario secara terpisah (<em>ceteris paribus</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Sajikan tabel skenario 3 baris berisi `Skenario`, `NPV`, dan `Putusan`.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menunjukkan pada skenario mana NPV tetap aman di atas nol dan kapan proyek harus ditunda. Latihan: Cari berapa persen maksimum omzet boleh turun sebelum NPV tepat nol.</p>
+  <p>Contoh: Pada bunga naik $r=15\%$, $NPV = +$Rp82,80jt; pada omzet turun $-15\%$, $NPV = +$Rp55,68jt — proyek tetap tangguh di atas nol pada kedua uji tekan. Latihan: Cari berapa persen maksimum omzet boleh turun sebelum NPV tepat nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas simulasi acak Monte Carlo.</p>
   <h4>Keterkaitan</h4>
@@ -2134,7 +2134,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan setiap angka dalam memo tepat sama dengan hasil tabel Subbab 18.B–D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menyatakan rekomendasi ekspansi disertai syarat pengamanan modal kerja dan pemantauan arus kas tahun ke-1. Latihan: Tulis memo rekomendasi tandingan jika ternyata plafon modal hanya Rp250jt.</p>
+  <p>Contoh: Memo akhir: 'Rekomendasikan ekspansi ($NPV = +$Rp118,49jt, $IRR = 23{,}79\%$, $MIRR = 18{,}90\%$, $PI = 1{,}35$, $PB = 3{,}08$ thn, $DPB = 3{,}94$ thn pada $r=12\%$); tetap layak pada $r=15\%$ (Rp82,80jt) dan penurunan omzet 15% (Rp55,68jt).' Latihan: Tulis memo rekomendasi tandingan jika ternyata plafon modal hanya Rp250jt.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup cakupan Buku 19; pengukuran return portofolio diserahkan ke Buku 20.</p>
   <h4>Keterkaitan</h4>
