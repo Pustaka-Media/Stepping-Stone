@@ -1,7 +1,7 @@
 <h1>Prinsip Sarang Merpati</h1>
 
 <h2>Daftar Bab Buku 06</h2>
-<p><strong>Batas Cakupan:</strong> prinsip sarang merpati dasar, generalisasi ceil(N/k), strategi pemilihan wadah, serta pembuktian eksistensi pada bilangan, tanggal, graf, dan barisan. Perhitungan banyak susunan berada di Buku 03-05.</p>
+<p><strong>Batas Cakupan:</strong> bentuk dasar prinsip sarang merpati (N &gt; k), generalisasi ceil(N/k) dan N = k(m - 1) + 1, pemilihan sarang yang tepat, penerapan pada bilangan (sisa bagi modulo), tanggal dan kalender, graf sederhana, barisan (jumlah parsial dan Erdős-Szekeres), dua syarat sekaligus (k = k_1 x k_2), kebalikan sarang merpati (N &lt; k dan floor(N/k)), kesalahan umum, latihan bertahap, soal cerita kepastian, pembuktian formal, taksiran minimal, gabungan sarang dan hitung, serta kajian kasus lemari arsip. Permutasi dan kombinasi dasar dibahas di Buku 03 hingga Buku 05.</p>
 <ol>
 <li>Bab 1: Gagasan sarang merpati</li>
 <li>Bab 2: Bentuk dasar</li>
@@ -25,1247 +25,1348 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan sarang merpati</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan intuisi kepastian saat objek melebihi kapasitas wadah.</p>
+<p><strong>Catatan:</strong> Bab 1 membangun intuisi kepastian bahwa ketika jumlah objek melebihi jumlah wadah (sarang), minimal ada satu wadah yang harus memuat lebih dari satu objek.</p>
 <details>
 <summary><h3>A. Objek lebih banyak dari sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis objek lebih banyak dari sarang pada laci kaus kaki.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai objek lebih banyak dari sarang untuk kaus kaki/warna di laci kaus kaki (M1).</p>
-<h4>Poin bahasan</h4><p>Fokus M1: definisi warna, kuantitas kaus kaki, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M1: ceil(N/k), wadah k=3 (warna), objek N=7 (kaus kaki di laci kaus kaki).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M1: tetapkan warna k=3, petakan kaus kaki, hitung ceil(7/3)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di laci kaus kaki, 3 warna menampung 4 kaus kaki: pasti ada &gt;=2 kaus kaki sama. Uji 7 warna: minimum objek = 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|laci kaus|M0]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di laci kaus kaki.</p>
-<h4>Keterkaitan</h4><p>Buku 05 -&gt; Bab 1B (M1). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M1: memakai floor bukannya ceil atau menukar kaus kaki dengan warna (laci kaus kaki).</p>
+<p><strong>Catatan:</strong> Memahami syarat utama berlakunya prinsip sarang merpati: jumlah objek N secara tegas lebih besar dari jumlah sarang k (N &gt; k).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan N dan k pada suatu situasi nyata lalu menyatakan apakah jaminan tumbukan pasti berlaku.</p>
+<h4>Poin bahasan</h4><p>Identifikasi objek N; identifikasi wadah/sarang k; uji ketidaksamaan N &gt; k.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika N objek ditempatkan ke dalam k sarang dengan N &gt; k, maka pasti terdapat minimal satu sarang yang memuat sekurang-kurangnya 2 objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung total objek N; (2) hitung total sarang k; (3) periksa apakah N &gt; k; jika ya, simpulkan pasti ada sarang berisi &gt;= 2 objek.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebanyak 8 surat dimasukkan ke dalam 7 kotak surat (N = 8, k = 7). Karena 8 &gt; 7, pasti terdapat minimal satu kotak surat yang berisi sekurang-kurangnya 2 surat. Latihan: Jika 5 siswa memilih 1 dari 6 klub olahraga berbeda, apakah pasti ada klub yang memuat minimal 2 siswa? Kunci: Tidak pasti, karena N = 5 tidak lebih besar dari k = 6.</p>
+<h4>Batas Cakupan</h4><p>Hanya menyimpulkan eksistensi ('minimal satu'), tidak menentukan sarang mana yang berisi lebih dari satu.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 1 menuju contoh terkecil dua sarang di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menganggap N &gt;= k sudah cukup menjamin tumbukan, padahal untuk N = k setiap sarang bisa tepat berisi 1 objek.</p>
 </details>
 <details>
 <summary><h3>B. Contoh dua sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh dua sarang pada barisan koin.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh dua sarang untuk koin/sisi di barisan koin (M2).</p>
-<h4>Poin bahasan</h4><p>Fokus M2: definisi sisi, kuantitas koin, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M2: ceil(N/k), wadah k=4 (sisi), objek N=14 (koin di barisan koin).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M2: tetapkan sisi k=4, petakan koin, hitung ceil(14/4)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di barisan koin, 4 sisi menampung 5 koin: pasti ada &gt;=2 koin sama. Uji 8 sisi: minimum objek = 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|barisan k|M1]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di barisan koin.</p>
-<h4>Keterkaitan</h4><p>Bab 1A -&gt; Bab 1C (M2). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M2: memakai floor bukannya ceil atau menukar koin dengan sisi (barisan koin).</p>
+<p><strong>Catatan:</strong> Menguji prinsip sarang merpati pada kasus paling sederhana k = 2 sarang dan N = 3 objek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan seluruh partisi penempatan 3 objek ke dalam 2 sarang untuk membuktikan kebenaran prinsip.</p>
+<h4>Poin bahasan</h4><p>Enumerasi (3, 0), (2, 1), (1, 2), (0, 3); setiap kasus memuat nilai &gt;= 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk k = 2 dan N = 3, tidak ada pasangan bilangan bulat tak negatif (a, b) dengan a + b = 3 yang keduanya &lt;= 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan semua kemungkinan isi (sarang 1, sarang 2) lalu lingkari nilai terbesar pada tiap pasangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Menempatkan 3 koin ke dalam 2 saku (N = 3, k = 2) hanya memiliki pembagian (3, 0), (2, 1), (1, 2), atau (0, 3); semuanya memuat minimal 2 koin dalam satu saku. Latihan: Bagaimana pembagian 4 pena ke 2 kotak? Kunci: (4,0), (3,1), (2,2), (1,3), (0,4); setiap pembagian selalu memuat minimal 2 pena di satu kotak.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada k = 2 sarang.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan bukti langsung bagi kesimpulan pasti di Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira satu sarang selalu pasti berisi tepat 2 objek (bisa juga berisi 3 dan sarang lain 0).</p>
 </details>
 <details>
 <summary><h3>C. Kesimpulan yang pasti</h3></summary>
-<p><strong>Catatan:</strong> Analisis kesimpulan yang pasti pada bioskop.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai kesimpulan yang pasti untuk penonton/studio di bioskop (M3).</p>
-<h4>Poin bahasan</h4><p>Fokus M3: definisi studio, kuantitas penonton, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M3: ceil(N/k), wadah k=5 (studio), objek N=23 (penonton di bioskop).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M3: tetapkan studio k=5, petakan penonton, hitung ceil(23/5)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di bioskop, 5 studio menampung 6 penonton: pasti ada &gt;=2 penonton sama. Uji 9 studio: minimum objek = 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|bioskop|M2]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di bioskop.</p>
-<h4>Keterkaitan</h4><p>Bab 1B -&gt; Bab 1D (M3). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M3: memakai floor bukannya ceil atau menukar penonton dengan studio (bioskop).</p>
+<p><strong>Catatan:</strong> Menegaskan perbedaan pernyataan 'pasti ada' (eksistensi logis) dari pernyataan 'rata-rata' atau 'mungkin terjadi'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan kalimat kesimpulan prinsip sarang merpati secara presisi tanpa melebih-lebihkan klaim.</p>
+<h4>Poin bahasan</h4><p>Penggunaan kata 'minimal satu sarang' dan 'sekurang-kurangnya 2 objek'.</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti dengan kontradiksi: andaikan setiap sarang berisi paling banyak 1 objek; maka total objek &lt;= k x 1 = k &lt; N (kontradiksi).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun kalimat kesimpulan: 'Karena N &gt; k, pasti terdapat minimal satu [sarang] yang memuat minimal dua [objek].'</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 13 peserta lomba yang lahir dalam 12 bulan (N = 13, k = 12), pasti ada minimal satu bulan yang memuat minimal 2 peserta. Latihan: Bolehkah disimpulkan bahwa 'semua bulan pasti ada peserta'? Kunci: Tidak; seluruh 13 peserta bisa saja lahir pada bulan Januari saja.</p>
+<h4>Batas Cakupan</h4><p>Berfokus pada ketepatan kalimat kesimpulan matematis.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab B sebelum menilai kegunaan prinsip di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan 'tepat satu sarang berisi 2' atau 'setiap sarang minimal berisi 1'.</p>
 </details>
 <details>
 <summary><h3>D. Menilai kegunaan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menilai kegunaan pada pabrik kaca.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menilai kegunaan untuk gelas/palet di pabrik kaca (M4).</p>
-<h4>Poin bahasan</h4><p>Fokus M4: definisi palet, kuantitas gelas, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M4: ceil(N/k), wadah k=6 (palet), objek N=31 (gelas di pabrik kaca).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M4: tetapkan palet k=6, petakan gelas, hitung ceil(31/6)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di pabrik kaca, 6 palet menampung 7 gelas: pasti ada &gt;=2 gelas sama. Uji 10 palet: minimum objek = 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|pabrik ka|M3]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di pabrik kaca.</p>
-<h4>Keterkaitan</h4><p>Bab 1C -&gt; Bab 1E (M4). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M4: memakai floor bukannya ceil atau menukar gelas dengan palet (pabrik kaca).</p>
+<p><strong>Catatan:</strong> Memahami bahwa prinsip sarang merpati sangat ampuh justru ketika tidak mungkin memeriksa seluruh kemungkinan satu per satu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa argumen eksistensi tanpa enumerasi sangat berguna pada himpunan besar.</p>
+<h4>Poin bahasan</h4><p>Sifat non-konstruktif; aplikasi cepat pada jutaan penduduk atau paket data.</p>
+<h4>Definisi &amp; notasi</h4><p>Argumen non-konstruktif membuktikan keberadaan objek tanpa menunjuk identitas spesifik objek tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan waktu memeriksa seluruh data secara langsung dengan memeriksa cukup dua angka: N dan k.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika suatu kota berpenduduk 1.000.000 orang dan batas maksimum helai rambut kepala adalah 500.000, tanpa menghitung satu per satu pasti ada minimal 2 penduduk berjumlah rambut tepat sama (N = 1.000.000 &gt; k = 500.001). Latihan: Sebutkan satu kelemahan argumen non-konstruktif ini. Kunci: Prinsip tidak memberitahu siapa dua penduduk tersebut atau berapa jumlah rambut mereka.</p>
+<h4>Batas Cakupan</h4><p>Menjelaskan cakupan dan keterbatasan metode non-konstruktif.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan identifikasi sarang Subbab E. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Berharap prinsip sarang merpati dapat menemukan nama atau lokasi objek yang sama.</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada gudang kain.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk gulung/motif di gudang kain (M5).</p>
-<h4>Poin bahasan</h4><p>Fokus M5: definisi motif, kuantitas gulung, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M5: ceil(N/k), wadah k=7 (motif), objek N=16 (gulung di gudang kain).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M5: tetapkan motif k=7, petakan gulung, hitung ceil(16/7)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di gudang kain, 7 motif menampung 8 gulung: pasti ada &gt;=2 gulung sama. Uji 11 motif: minimum objek = 12.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|gudang ka|M4]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang kain.</p>
-<h4>Keterkaitan</h4><p>Bab 1D -&gt; Bab 1F (M5). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M5: memakai floor bukannya ceil atau menukar gulung dengan motif (gudang kain).</p>
+<p><strong>Catatan:</strong> Melatih pembaca memisahkan mana yang berperan sebagai objek N dan mana yang berperan sebagai sarang k dalam teks soal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melabeli N dan k dengan benar pada 4 situasi berbeda tanpa tertukar.</p>
+<h4>Poin bahasan</h4><p>Wadah/kategori = sarang (k); benda/individu yang dimasukkan = objek (N).</p>
+<h4>Definisi &amp; notasi</h4><p>Aturan cepat: setiap objek masuk ke tepat satu sarang (fungsi f: Objek -&gt; Sarang).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cari kata benda yang berjumlah lebih banyak dan masuk ke dalam kategori berjumlah lebih sedikit.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam soal '8 pengunjung memilih 1 dari 5 meja kafe', objeknya pengunjung (N = 8) dan sarangnya meja kafe (k = 5); karena 8 &gt; 5, pasti ada meja berisi minimal 2 pengunjung. Latihan: Tentukan N dan k pada '10 novel diletakkan di 4 rak buku'. Kunci: Objek = 10 novel (N = 10), sarang = 4 rak (k = 4).</p>
+<h4>Batas Cakupan</h4><p>Khusus pemetaan satu objek ke tepat satu sarang.</p>
+<h4>Keterkaitan</h4><p>Memantapkan keterampilan inti Bab 1 sebelum verifikasi Subbab F. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menukar objek dengan sarang sehingga keliru melihat N &lt; k.</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada jaringan server.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk paket/node di jaringan server (M6).</p>
-<h4>Poin bahasan</h4><p>Fokus M6: definisi node, kuantitas paket, eksistensi minimal (gagasan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M6: ceil(N/k), wadah k=8 (node), objek N=27 (paket di jaringan server).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M6: tetapkan node k=8, petakan paket, hitung ceil(27/8)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di jaringan server, 8 node menampung 9 paket: pasti ada &gt;=2 paket sama. Uji 12 node: minimum objek = 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gagasan sarang m|jaringan |M5]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di jaringan server.</p>
-<h4>Keterkaitan</h4><p>Bab 1E -&gt; Bab 2 (M6). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M6: memakai floor bukannya ceil atau menukar paket dengan node (jaringan server).</p>
+<p><strong>Catatan:</strong> Memastikan jumlah objek N dan jumlah kategori k dihitung eksak termasuk kategori bernilai nol bila ada.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa kasus batas seperti 'memiliki 0 helai rambut' atau 'sisa bagi 0'.</p>
+<h4>Poin bahasan</h4><p>Hitung kardinalitas k termasuk elemen nol; cek N &gt; k sebelum menyimpulkan.</p>
+<h4>Definisi &amp; notasi</h4><p>Banyak sisa pembagian modulo m adalah m (yaitu {0, 1, ..., m - 1}), bukan m - 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan elemen terkecil dan terbesar dari kategori sarang, lalu hitung (maks - min + 1).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk sisa bagi dengan 5, sarangnya {0, 1, 2, 3, 4} (k = 5, bukan 4). Jadi dibutuhkan N = 6 bilangan agar pasti ada dua bersisa sama. Latihan: Berapa banyak sarang untuk digit terakhir bilangan bulat positif? Kunci: {0, 1, ..., 9}, yaitu k = 10 sarang.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 1 sebelum perumusan bentuk dasar n + 1 di Bab 2.</p>
+<h4>Keterkaitan</h4><p>Mengantar langsung ke rumus bentuk dasar Bab 2. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Lupa memasukkan nilai 0 ke dalam jumlah sarang.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Bentuk dasar</h2></summary>
-<p><strong>Catatan:</strong> Merumuskan bentuk dasar prinsip sarang merpati: n+1 objek dalam n wadah.</p>
+<p><strong>Catatan:</strong> Bab 2 membakukan bentuk klasik prinsip sarang merpati: menempatkan n + 1 objek ke dalam n sarang pasti menghasilkan minimal satu sarang berisi sekurang-kurangnya 2 objek.</p>
 <details>
 <summary><h3>A. N tambah satu objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis n tambah satu objek pada gudang paket.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai n tambah satu objek untuk kardus/zona di gudang paket (M7).</p>
-<h4>Poin bahasan</h4><p>Inti M7: definisi zona, kuantitas kardus, eksistensi minimal (bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M7: ceil(N/k), wadah k=3 (zona), objek N=16 (kardus di gudang paket).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M7: tetapkan zona k=3, petakan kardus, hitung ceil(16/3)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di gudang paket, 3 zona menampung 4 kardus: pasti ada &gt;=2 kardus sama. Uji 7 zona: minimum objek = 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Bentuk dasar|gudang pa|M6]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang paket.</p>
-<h4>Keterkaitan</h4><p>Bab 1 -&gt; Bab 2B (M7). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M7: memakai floor bukannya ceil atau menukar kardus dengan zona (gudang paket).</p>
+<p><strong>Catatan:</strong> Menentukan nilai minimum objek N_min = k + 1 untuk menjamin adanya minimal satu pasangan dalam satu sarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung batas ambang minimal k + 1 pada kasus terburuk (worst-case).</p>
+<h4>Poin bahasan</h4><p>Strategi kasus terburuk: isi semua k sarang masing-masing 1 objek, lalu objek ke-(k+1) memaksa tumbukan.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk menjamin minimal 2 objek sejenis dari k kategori, diperlukan paling sedikit N_min = k + 1 objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung k kategori berbeda, bayangkan Anda mengambil 1 objek dari tiap kategori tanpa pengulangan, lalu tambahkan 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Terdapat 4 jenis kartu remi (sekop, hati, wajik, keriting). Pada kasus terburuk, 4 kartu pertama berbeda jenis; kartu ke-5 pasti kembar jenis. Jadi N_min = 4 + 1 = 5 kartu. Latihan: Berapa minimal orang yang harus dikumpulkan agar pasti ada 2 orang lahir di hari yang sama dalam seminggu? Kunci: k = 7 hari -&gt; N_min = 7 + 1 = 8 orang.</p>
+<h4>Batas Cakupan</h4><p>Khusus menjamin minimal 2 objek sama (bentuk dasar).</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 2 menuju contoh klasik kaus kaki di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengambil nilai acak yang jauh lebih besar dari k + 1 saat soal meminta jumlah 'minimum'.</p>
 </details>
 <details>
 <summary><h3>B. Contoh pasangan kaus kaki</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh pasangan kaus kaki pada rak majalah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh pasangan kaus kaki untuk edisi/tahun di rak majalah (M8).</p>
-<h4>Poin bahasan</h4><p>Inti M8: definisi tahun, kuantitas edisi, eksistensi minimal (bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M8: ceil(N/k), wadah k=4 (tahun), objek N=10 (edisi di rak majalah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M8: tetapkan tahun k=4, petakan edisi, hitung ceil(10/4)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di rak majalah, 4 tahun menampung 5 edisi: pasti ada &gt;=2 edisi sama. Uji 8 tahun: minimum objek = 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Bentuk dasar|rak majal|M7]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak majalah.</p>
-<h4>Keterkaitan</h4><p>Bab 2A -&gt; Bab 2C (M8). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M8: memakai floor bukannya ceil atau menukar edisi dengan tahun (rak majalah).</p>
+<p><strong>Catatan:</strong> Menyelesaikan masalah klasik mengambil kaus kaki dalam gelap agar pasti memperoleh sepasang warna sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan N_min = k + 1 untuk berbagai banyak warna kaus kaki maupun sarung tangan.</p>
+<h4>Poin bahasan</h4><p>k warna kaus kaki -&gt; k + 1 pengambilan menjamin 1 pasang warna sama.</p>
+<h4>Definisi &amp; notasi</h4><p>Kaus kaki tidak membedakan kaki kiri dan kanan, sehingga sarangnya hanya warna (k sarang).</p>
+<h4>Rumus &amp; prosedur</h4><p>Abaikan jumlah kaus kaki per warna (selama tiap warna &gt;= 2), lalu ambil k + 1 helai.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam laci gelap terdapat 10 kaus kaki hitam, 12 putih, dan 8 biru (k = 3 warna). Pengambilan terburuk 3 helai menghasilkan 1 hitam, 1 putih, 1 biru; helai ke-4 pasti berpasangan. Jadi cukup mengambil 4 helai! Latihan: Jika ada 5 warna kaus kaki di laci (tiap warna 10 helai), berapa minimal helai diambil agar pasti dapat 1 pasang sewarna? Kunci: 5 + 1 = 6 helai.</p>
+<h4>Batas Cakupan</h4><p>Khusus kaus kaki tanpa beda kiri-kanan; sarung tangan kiri/kanan perlu perhatian lebih.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Subbab A pada soal paling terkenal sebelum cek Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan jumlah warna dengan jumlah kaus kaki lalu membagi 2.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada jadwal kuliah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk kelas/slot di jadwal kuliah (M9).</p>
-<h4>Poin bahasan</h4><p>Inti M9: definisi slot, kuantitas kelas, eksistensi minimal (bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M9: ceil(N/k), wadah k=5 (slot), objek N=18 (kelas di jadwal kuliah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M9: tetapkan slot k=5, petakan kelas, hitung ceil(18/5)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di jadwal kuliah, 5 slot menampung 6 kelas: pasti ada &gt;=2 kelas sama. Uji 9 slot: minimum objek = 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Bentuk dasar|jadwal ku|M8]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di jadwal kuliah.</p>
-<h4>Keterkaitan</h4><p>Bab 2B -&gt; Bab 2D (M9). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M9: memakai floor bukannya ceil atau menukar kelas dengan slot (jadwal kuliah).</p>
+<p><strong>Catatan:</strong> Memverifikasi keoptimalan N_min = k + 1 dengan menunjukkan bahwa N = k masih bisa gagal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun contoh tandingan (counterexample) untuk N = k yang bebas tumbukan.</p>
+<h4>Poin bahasan</h4><p>Bukti dua arah: (1) N = k + 1 selalu berhasil; (2) N = k ada skenario gagal.</p>
+<h4>Definisi &amp; notasi</h4><p>Sebuah nilai N_min dinyatakan benar-benar minimal bila N_min - 1 memiliki contoh tandingan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Distribusikan N = k objek dengan tepat 1 objek di tiap sarang untuk membuktikan tumbukan belum terjamin.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada k = 4 jenis kartu, klaim 'N = 4 sudah cukup' gugur karena kita bisa menarik {As Sekop, As Hati, As Wajik, As Keriting} tanpa satu pun jenis kembar. Jadi N_min = 5 benar minimal. Latihan: Berikan contoh tandingan yang menggugurkan klaim '7 orang cukup agar pasti ada 2 orang lahir di hari yang sama'. Kunci: 7 orang tersebut lahir masing-masing pada Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, dan Minggu.</p>
+<h4>Batas Cakupan</h4><p>Berfokus pada pembuktian batas minimal yang tajam.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab B sebelum simpulan Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya membuktikan N_min berhasil tanpa menunjukkan bahwa N_min - 1 bisa gagal.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada ruang ujian.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk peserta/baris di ruang ujian (M10).</p>
-<h4>Poin bahasan</h4><p>Inti M10: definisi baris, kuantitas peserta, eksistensi minimal (bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M10: ceil(N/k), wadah k=6 (baris), objek N=25 (peserta di ruang ujian).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M10: tetapkan baris k=6, petakan peserta, hitung ceil(25/6)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di ruang ujian, 6 baris menampung 7 peserta: pasti ada &gt;=2 peserta sama. Uji 10 baris: minimum objek = 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Bentuk dasar|ruang uji|M9]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di ruang ujian.</p>
-<h4>Keterkaitan</h4><p>Bab 2C -&gt; Bab 2E (M10). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M10: memakai floor bukannya ceil atau menukar peserta dengan baris (ruang ujian).</p>
+<p><strong>Catatan:</strong> Merangkum bahwa soal 'jumlah minimal agar pasti' selalu diselesaikan lewat analisis kasus terburuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan argumen dua bagian: syarat cukup (N = k + 1) dan syarat perlu (N = k gagal).</p>
+<h4>Poin bahasan</h4><p>Prinsip worst-case; pola 'isi rata 1 dulu, baru tambah 1'.</p>
+<h4>Definisi &amp; notasi</h4><p>N_min = k + 1 berlaku universal untuk sembarang banyak sarang k &gt;= 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh sarang dapat terisi minimal 1 objek (cek ketersediaan stok tiap jenis).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika suatu laci berisi 5 warna kaus kaki, minimal 6 helai menjamin 1 pasang sewarna. Latihan: Bagaimana jika warna ke-5 hanya tersedia 1 helai (tidak bisa membentuk pasang), tetap saja berapa minimal diambil agar pasti ada 1 pasang sewarna? Kunci: Kasus terburuk ambil 1 dari tiap 5 warna (termasuk yang tunggal), lalu helai ke-6 pasti cocok dengan salah satu dari 4 warna lain -&gt; tetap 6 helai!</p>
+<h4>Batas Cakupan</h4><p>Menekankan ketepatan analisis kasus terburuk.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan verifikasi jumlah objek Subbab E. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengurangi k karena salah satu jenis hanya berjumlah 1, padahal warna tunggal tetap dapat terambil di kasus terburuk.</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada kotak surat.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk surat/alamat di kotak surat (M11).</p>
-<h4>Poin bahasan</h4><p>Inti M11: definisi alamat, kuantitas surat, eksistensi minimal (bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M11: ceil(N/k), wadah k=7 (alamat), objek N=37 (surat di kotak surat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M11: tetapkan alamat k=7, petakan surat, hitung ceil(37/7)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di kotak surat, 7 alamat menampung 8 surat: pasti ada &gt;=2 surat sama. Uji 11 alamat: minimum objek = 12.</p>
-<h4>Batas Cakupan</h4><p>Batas [Bentuk dasar|kotak sur|M10]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kotak surat.</p>
-<h4>Keterkaitan</h4><p>Bab 2D -&gt; Bab 3 (M11). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M11: memakai floor bukannya ceil atau menukar surat dengan alamat (kotak surat).</p>
+<p><strong>Catatan:</strong> Melatih pengecekan cepat antara N_min = k + 1 dan total stok tersedia pada wadah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendeteksi soal yang mustahil (tidak cukup objek untuk memaksa tumbukan).</p>
+<h4>Poin bahasan</h4><p>Uji kecukupan stok total N_total &gt;= k + 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila total seluruh objek yang ada di dunia soal &lt;= k, tidak ada jaminan tumbukan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jumlahkan stok semua warna/kategori dan bandingkan dengan k + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Kotak memuat 3 pensil berbeda warna (merah, biru, hijau; k = 3, stok total = 3). Mustahil menjamin 2 pensil sewarna. Latihan: Sebuah keranjang berisi 3 apel dan 3 jeruk (k = 2). Berapa minimal buah diambil agar pasti ada 2 buah sejenis? Kunci: 2 + 1 = 3 buah (stok 6 &gt;= 3, memungkinkan).</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 2 sebelum generalisasi ceil(N/k) di Bab 3.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan bentuk dasar (Bab 2) ke generalisasi (Bab 3). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menjawab k + 1 tanpa memeriksa apakah stok total cukup.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Generalisasi sarang merpati</h2></summary>
-<p><strong>Catatan:</strong> Menaikkan argumen menjadi bentuk umum dengan fungsi langit-langit ceil(N/k).</p>
+<p><strong>Catatan:</strong> Bab 3 memperluas bentuk dasar ke bentuk umum: menempatkan N objek ke k sarang pasti menghasilkan minimal satu sarang berisi sekurang-kurangnya ceil(N/k) objek.</p>
 <details>
 <summary><h3>A. Batas atas tiap sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis batas atas tiap sarang pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai batas atas tiap sarang untuk ikan/keramba di kolam ikan (M13).</p>
-<h4>Poin bahasan</h4><p>Sorotan M13: definisi keramba, kuantitas ikan, eksistensi minimal (generalisasi sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M13: ceil(N/k), wadah k=3 (keramba), objek N=13 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M13: tetapkan keramba k=3, petakan ikan, hitung ceil(13/3)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi kolam ikan: 13 ikan pada 3 keramba menjamin ceil(13/3)=5. Soal r=4, k=3: N_min=3(3)+1=10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Generalisasi sar|kolam ika|M12]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 2 -&gt; Bab 3B (M13). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M13: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Memahami bahwa jika setiap sarang dibatasi paling banyak (r - 1) objek, total objek tidak dapat melampaui k(r - 1).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan rumus fungsi langit-langit ceil(N/k) dari bukti kontradiksi.</p>
+<h4>Poin bahasan</h4><p>Fungsi langit-langit (ceiling) ceil(x); batas atas tanpa tumbukan r: k(r - 1).</p>
+<h4>Definisi &amp; notasi</h4><p>Bila N objek ditempatkan dalam k sarang, minimal satu sarang berisi sekurang-kurangnya ceil(N/k) objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi N dengan k. Jika ada sisa (bukan bilangan bulat), bulatkan ke atas ke bilangan bulat berikutnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebanyak 25 buku disusun ke dalam 6 rak (N = 25, k = 6). Karena 25 / 6 = 4,167, maka ceil(25 / 6) = 5; pasti ada minimal 1 rak yang memuat minimal 5 buku. Latihan: Hitung jaminan isi minimal untuk 30 siswa di 4 ruang kelas. Kunci: ceil(30 / 4) = ceil(7,5) = 8 siswa.</p>
+<h4>Batas Cakupan</h4><p>Khusus pembulatan ke atas ceil(N/k) untuk N, k bilangan asli.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 3 menuju contoh penentuan N_min pada Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan pembulatan biasa (25/6 = 4,16 -&gt; 4) bukan langit-langit ceil(25/6) = 5.</p>
 </details>
 <details>
 <summary><h3>B. Contoh k objek per sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh k objek per sarang pada laci kaus kaki.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh k objek per sarang untuk kaus kaki/warna di laci kaus kaki (M14).</p>
-<h4>Poin bahasan</h4><p>Sorotan M14: definisi warna, kuantitas kaus kaki, eksistensi minimal (generalisasi sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M14: ceil(N/k), wadah k=4 (warna), objek N=22 (kaus kaki di laci kaus kaki).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M14: tetapkan warna k=4, petakan kaus kaki, hitung ceil(22/4)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi laci kaus kaki: 22 kaus kaki pada 4 warna menjamin ceil(22/4)=6. Soal r=5, k=4: N_min=4(4)+1=17.</p>
-<h4>Batas Cakupan</h4><p>Batas [Generalisasi sar|laci kaus|M13]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di laci kaus kaki.</p>
-<h4>Keterkaitan</h4><p>Bab 3A -&gt; Bab 3C (M14). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M14: memakai floor bukannya ceil atau menukar kaus kaki dengan warna (laci kaus kaki).</p>
+<p><strong>Catatan:</strong> Menghitung jumlah objek minimum N_min = k(r - 1) + 1 agar pasti ada satu sarang berisi minimal r objek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membalik rumus ceil(N/k) &gt;= r menjadi N_min = k(r - 1) + 1.</p>
+<h4>Poin bahasan</h4><p>Kasus terburuk: tiap sarang diisi tepat r - 1 objek lalu ditambah 1 objek terakhir.</p>
+<h4>Definisi &amp; notasi</h4><p>N_min untuk menjamin minimal r objek dalam satu sarang dari k sarang adalah k(r - 1) + 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kurangkan 1 dari target r, kalikan dengan jumlah sarang k, lalu tambahkan 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Agar pasti ada minimal 4 orang lahir di bulan yang sama (r = 4, k = 12 bulan): pada kasus terburuk tiap bulan berisi 3 orang (12 x 3 = 36), sehingga orang ke-37 memaksa ada bulan berisi 4 orang. Jadi N_min = 37 orang. Latihan: Berapa minimal kartu ditarik dari 4 jenis kartu agar pasti ada 3 kartu sejenis? Kunci: 4(3 - 1) + 1 = 9 kartu.</p>
+<h4>Batas Cakupan</h4><p>Semua sarang diasumsikan berkapasitas cukup untuk menerima r - 1 objek.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Subbab A dalam arah balik sebelum verifikasi Subbab C. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menghitung N_min = kr + 1 alih-alih k(r - 1) + 1.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada barisan koin.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk koin/sisi di barisan koin (M15).</p>
-<h4>Poin bahasan</h4><p>Sorotan M15: definisi sisi, kuantitas koin, eksistensi minimal (generalisasi sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M15: ceil(N/k), wadah k=5 (sisi), objek N=13 (koin di barisan koin).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M15: tetapkan sisi k=5, petakan koin, hitung ceil(13/5)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi barisan koin: 13 koin pada 5 sisi menjamin ceil(13/5)=3. Soal r=2, k=5: N_min=5(1)+1=6.</p>
-<h4>Batas Cakupan</h4><p>Batas [Generalisasi sar|barisan k|M14]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di barisan koin.</p>
-<h4>Keterkaitan</h4><p>Bab 3B -&gt; Bab 3D (M15). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M15: memakai floor bukannya ceil atau menukar koin dengan sisi (barisan koin).</p>
+<p><strong>Catatan:</strong> Memvalidasi hasil N_min = k(r - 1) + 1 dengan mengecek ceil(N_min / k) = r sekaligus ceil((N_min - 1) / k) = r - 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan ketajaman batas N_min lewat substitusi langsung ke fungsi ceil.</p>
+<h4>Poin bahasan</h4><p>Uji ganda: ceil(N_min / k) = r dan ceil((N_min - 1) / k) = r - 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada N = k(r - 1), pembagian habis memberi tepat r - 1 tanpa sisa; menambah 1 memaksa pembulatan naik ke r.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi N_min dan N_min - 1 ke ceil(N/k) untuk memastikan transisi tepat terjadi di N_min.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk k = 12, r = 4: N_min = 37 -&gt; ceil(37/12) = 4, sedangkan ceil(36/12) = 3 (terbukti tajam!). Latihan: Verifikasi k = 5, r = 3 dengan N_min = 11. Kunci: ceil(11/5) = 3 dan ceil(10/5) = 2 (tepat!).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada validasi dua arah rumus generalisasi.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab B sebelum simpulan Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Melewatkan cek N_min - 1 sehingga tidak sadar nilai yang didapat terlalu besar.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada bioskop.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk penonton/studio di bioskop (M16).</p>
-<h4>Poin bahasan</h4><p>Sorotan M16: definisi studio, kuantitas penonton, eksistensi minimal (generalisasi sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M16: ceil(N/k), wadah k=6 (studio), objek N=19 (penonton di bioskop).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M16: tetapkan studio k=6, petakan penonton, hitung ceil(19/6)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi bioskop: 19 penonton pada 6 studio menjamin ceil(19/6)=4. Soal r=3, k=6: N_min=6(2)+1=13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Generalisasi sar|bioskop|M15]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di bioskop.</p>
-<h4>Keterkaitan</h4><p>Bab 3C -&gt; Bab 3E (M16). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M16: memakai floor bukannya ceil atau menukar penonton dengan studio (bioskop).</p>
+<p><strong>Catatan:</strong> Merangkum kesetaraan kedua arah: 'mengetahui N dan k -&gt; cari r = ceil(N/k)' serta 'mengetahui k dan r -&gt; cari N_min = k(r-1)+1'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih arah rumus yang tepat sesuai besaran yang ditanyakan soal.</p>
+<h4>Poin bahasan</h4><p>Dua mode soal PHP umum: mode-r (cari jaminan isi) dan mode-N (cari jumlah minimal).</p>
+<h4>Definisi &amp; notasi</h4><p>Bila soal menyebut 'pasti ada minimal ... objek dalam satu wadah', gunakan mode-r; bila 'berapa paling sedikit ... harus diambil', gunakan mode-N.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar dua angka yang diketahui (N, k atau k, r), lalu jalankan rumus untuk besaran ketiga.</p>
+<h4>Contoh &amp; latihan</h4><p>Mode-r: 100 orang, 12 bulan -&gt; ceil(100/12) = 9 orang. Mode-N: 12 bulan, target 9 orang -&gt; 12(8)+1 = 97 orang (jadi 100 orang memang cukup!). Latihan: Untuk 7 hari dan target 5 orang, hitung N_min. Kunci: 7(5 - 1) + 1 = 29 orang.</p>
+<h4>Batas Cakupan</h4><p>Menyatukan kedua bentuk soal generalisasi.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan penulisan simpulan formal Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Memakai N = kr saat N habis dibagi k sehingga meleset 1 ke atas.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada pabrik kaca.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk gelas/palet di pabrik kaca (M17).</p>
-<h4>Poin bahasan</h4><p>Sorotan M17: definisi palet, kuantitas gelas, eksistensi minimal (generalisasi sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M17: ceil(N/k), wadah k=7 (palet), objek N=30 (gelas di pabrik kaca).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M17: tetapkan palet k=7, petakan gelas, hitung ceil(30/7)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi pabrik kaca: 30 gelas pada 7 palet menjamin ceil(30/7)=5. Soal r=4, k=7: N_min=7(3)+1=22.</p>
-<h4>Batas Cakupan</h4><p>Batas [Generalisasi sar|pabrik ka|M16]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di pabrik kaca.</p>
-<h4>Keterkaitan</h4><p>Bab 3D -&gt; Bab 4 (M17). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M17: memakai floor bukannya ceil atau menukar gelas dengan palet (pabrik kaca).</p>
+<p><strong>Catatan:</strong> Menyusun kalimat kesimpulan baku untuk bentuk generalisasi beserta syarat domainnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan bukti pendek 3 kalimat untuk setiap soal generalisasi PHP.</p>
+<h4>Poin bahasan</h4><p>Template bukti: (1) Definisikan N objek dan k sarang; (2) Hitung ceil(N/k) atau k(r-1)+1; (3) Nyatakan jaminan eksistensi.</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti lengkap harus selalu menjelaskan alasan kontradiksinya bila diminta.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis: 'Andaikan tiap sarang memuat &lt;= r-1 objek, maka total &lt;= k(r-1) &lt; N, kontradiksi.'</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tertulis: 'Dari 29 siswa (objek) yang tersebar di 7 hari lahir (sarang), karena ceil(29/7) = 5, pasti terdapat minimal satu hari lahir yang memuat sekurang-kurangnya 5 siswa.' Latihan: Tulis kalimat simpulan untuk 50 merpati di 8 sarang. Kunci: Karena ceil(50/8) = 7, pasti ada minimal satu sarang yang memuat minimal 7 merpati.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 3 sebelum strategi memilih sarang di Bab 4.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori generalisasi (Bab 3) ke pemodelan kreatif (Bab 4). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis kata 'pasti' pada nilai pembulatan ke bawah floor(N/k) saat soal menanyakan jaminan minimal maksimum.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Memilih sarang yang tepat</h2></summary>
-<p><strong>Catatan:</strong> Melatih ketepatan memilih objek dan sarang agar argumen langsung bekerja.</p>
+<p><strong>Catatan:</strong> Bab 4 melatih kreativitas merancang pengelompokan (sarang) ketika wadahnya tidak tertulis secara eksplisit dalam kalimat soal.</p>
 <details>
 <summary><h3>A. Menentukan pengelompokan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menentukan pengelompokan pada kebun apel.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai menentukan pengelompokan untuk apel/peti di kebun apel (M19).</p>
-<h4>Poin bahasan</h4><p>Materi M19: definisi peti, kuantitas apel, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M19: ceil(N/k), wadah k=3 (peti), objek N=10 (apel di kebun apel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M19: tetapkan peti k=3, petakan apel, hitung ceil(10/3)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kebun apel: N=10, k=3 peti -&gt; ceil=4. Tentukan batas minimal bagi 3 apel/sarang: kunci 7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|kebun ape|M18]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kebun apel.</p>
-<h4>Keterkaitan</h4><p>Bab 3 -&gt; Bab 4B (M19). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M19: memakai floor bukannya ceil atau menukar apel dengan peti (kebun apel).</p>
+<p><strong>Catatan:</strong> Mempelajari prinsip bahwa dua objek harus masuk sarang yang sama tepat ketika keduanya memenuhi sifat yang ingin dibuktikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang definisi sarang yang langsung memicu sifat target soal.</p>
+<h4>Poin bahasan</h4><p>Pemetaan sifat target -&gt; label sarang; kelengkapan dan ketidaktumpangtindihan sarang.</p>
+<h4>Definisi &amp; notasi</h4><p>Sarang yang baik membentuk partisi dari semesta objek: setiap objek masuk tepat satu sarang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca kesimpulan yang harus dibuktikan ('dua bilangan berjumlah 10', 'dua orang sebulan'), lalu buat sarang yang merepresentasikan sifat itu.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk membuktikan dari 6 angka pada {1..10} ada dua yang berjumlah 11, buat k = 5 pasangan sarang: {1,10}, {2,9}, {3,8}, {4,7}, {5,6}. Latihan: Rancang sarang agar dari 5 bilangan dalam {1..8} ada dua yang berjumlah 9. Kunci: k = 4 sarang: {1,8}, {2,7}, {3,6}, {4,5}.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada perancangan sarang yang saling lepas dan menyeluruh.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 4 menuju contoh bulan lahir di Subbab B. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Membuat sarang yang tumpang tindih sehingga satu objek tidak jelas harus masuk sarang mana.</p>
 </details>
 <details>
 <summary><h3>B. Contoh bulan lahir</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh bulan lahir pada gudang paket.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh bulan lahir untuk kardus/zona di gudang paket (M20).</p>
-<h4>Poin bahasan</h4><p>Materi M20: definisi zona, kuantitas kardus, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M20: ceil(N/k), wadah k=4 (zona), objek N=18 (kardus di gudang paket).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M20: tetapkan zona k=4, petakan kardus, hitung ceil(18/4)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus gudang paket: N=18, k=4 zona -&gt; ceil=5. Tentukan batas minimal bagi 4 kardus/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|gudang pa|M19]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang paket.</p>
-<h4>Keterkaitan</h4><p>Bab 4A -&gt; Bab 4C (M20). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M20: memakai floor bukannya ceil atau menukar kardus dengan zona (gudang paket).</p>
+<p><strong>Catatan:</strong> Menganalisis kasus bulan lahir (k = 12) termasuk penyesuaian bila dibatasi pada satu semester (k = 6) atau kuartal (k = 4).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyesuaikan jumlah sarang k sesuai rentang waktu yang diberikan soal.</p>
+<h4>Poin bahasan</h4><p>12 bulan kalender; 6 bulan semester; 4 kuartal; 2 paruh tahun.</p>
+<h4>Definisi &amp; notasi</h4><p>Perubahan definisi pengelompokan langsung mengubah nilai k dan ambang N_min.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan secara tepat apakah pengelompokan menggunakan bulan, musim/kuartal, atau paruh tahun.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika 15 siswa dikelompokkan berdasarkan bulan lahir (k = 12), pasti ada minimal 2 siswa sebulan (ceil(15/12) = 2). Jika dikelompokkan berdasarkan kuartal lahir (k = 4), pasti ada minimal ceil(15/4) = 4 siswa satu kuartal! Latihan: Berapa minimal siswa agar pasti ada 3 siswa lahir pada semester yang sama (k = 2)? Kunci: 2(3 - 1) + 1 = 5 siswa.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada pengelompokan waktu kalender dasar.</p>
+<h4>Keterkaitan</h4><p>Mempraktikkan Subbab A sebelum verifikasi Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Tetap memakai k = 12 saat soal menanyakan 'kuartal lahir yang sama'.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada rak majalah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk edisi/tahun di rak majalah (M21).</p>
-<h4>Poin bahasan</h4><p>Materi M21: definisi tahun, kuantitas edisi, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M21: ceil(N/k), wadah k=5 (tahun), objek N=28 (edisi di rak majalah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M21: tetapkan tahun k=5, petakan edisi, hitung ceil(28/5)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus rak majalah: N=28, k=5 tahun -&gt; ceil=6. Tentukan batas minimal bagi 5 edisi/sarang: kunci 21.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|rak majal|M20]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak majalah.</p>
-<h4>Keterkaitan</h4><p>Bab 4B -&gt; Bab 4D (M21). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M21: memakai floor bukannya ceil atau menukar edisi dengan tahun (rak majalah).</p>
+<p><strong>Catatan:</strong> Menguji apakah pengelompokan yang dirancang benar-benar mencakup seluruh objek tanpa satu pun tertinggal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek syarat partisi: gabungan seluruh sarang sama dengan himpunan objek yang mungkin.</p>
+<h4>Poin bahasan</h4><p>Uji kelengkapan sarang; uji ketidakadaan irisan antar-sarang.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika ada satu kemungkinan objek yang tidak memiliki sarang, maka k kurang 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jumlahkan ukuran seluruh pasangan sarang; pastikan sama dengan ukuran himpunan semesta.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada {1..9}, pasangan berjumlah 10 adalah {1,9},{2,8},{3,7},{4,6} ditambah sarang tunggal {5} (total k = 5 sarang, 2+2+2+2+1 = 9!). Latihan: Jika seseorang hanya membuat 4 pasangan untuk {1..9} dan melupakan {5}, mengapa buktinya cacat? Kunci: Angka 5 tidak memiliki sarang sehingga bisa saja muncul tanpa pasangan.</p>
+<h4>Batas Cakupan</h4><p>Khusus verifikasi desain sarang pasangan angka.</p>
+<h4>Keterkaitan</h4><p>Menjaga akurasi Subbab A sebelum simpulan Subbab D. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Melupakan elemen tengah (seperti 5 pada {1..9}) saat membuat pasangan berjumlah genap.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada jadwal kuliah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk kelas/slot di jadwal kuliah (M22).</p>
-<h4>Poin bahasan</h4><p>Materi M22: definisi slot, kuantitas kelas, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M22: ceil(N/k), wadah k=6 (slot), objek N=13 (kelas di jadwal kuliah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M22: tetapkan slot k=6, petakan kelas, hitung ceil(13/6)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus jadwal kuliah: N=13, k=6 slot -&gt; ceil=3. Tentukan batas minimal bagi 2 kelas/sarang: kunci 7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|jadwal ku|M21]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di jadwal kuliah.</p>
-<h4>Keterkaitan</h4><p>Bab 4C -&gt; Bab 4E (M22). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M22: memakai floor bukannya ceil atau menukar kelas dengan slot (jadwal kuliah).</p>
+<p><strong>Catatan:</strong> Menegaskan bahwa keberhasilan bukti PHP bergantung 80% pada kecerdasan memilih sarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merumuskan kriteria tiga syarat sarang ideal: saling lepas, lengkap, dan jumlahnya &lt; N.</p>
+<h4>Poin bahasan</h4><p>Syarat sukses: |Sarang| = k &lt; N dan dua objek di sarang sama wajib memenuhi sifat yang diminta.</p>
+<h4>Definisi &amp; notasi</h4><p>Tidak ada satu cara tunggal; pilih definisi sarang dengan k sekecil mungkin yang masih cukup.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji: 'Jika dua objek jatuh di sarang ini, apakah kesimpulan soal langsung terbukti?'.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk membuktikan 2 dari 6 titik di segitiga sama sisi sisi 2 berjarak &lt;= 1, bagi segitiga menjadi 4 segitiga kecil sama sisi sisi 1 (k = 4 &lt; 6). Latihan: Mengapa membagi menjadi 4 segitiga kecil lebih bagus daripada 9 segitiga? Kunci: Karena dengan 6 titik kita membutuhkan k &lt;= 5 agar pasti ada tumbukan.</p>
+<h4>Batas Cakupan</h4><p>Konseptual pemilihan sarang geometris dan kombinatoris.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Memilih pembagian terlalu halus sehingga k &gt;= N dan prinsip gagal bekerja.</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada ruang ujian.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk peserta/baris di ruang ujian (M23).</p>
-<h4>Poin bahasan</h4><p>Materi M23: definisi baris, kuantitas peserta, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M23: ceil(N/k), wadah k=7 (baris), objek N=23 (peserta di ruang ujian).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M23: tetapkan baris k=7, petakan peserta, hitung ceil(23/7)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus ruang ujian: N=23, k=7 baris -&gt; ceil=4. Tentukan batas minimal bagi 3 peserta/sarang: kunci 15.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|ruang uji|M22]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di ruang ujian.</p>
-<h4>Keterkaitan</h4><p>Bab 4D -&gt; Bab 4F (M23). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M23: memakai floor bukannya ceil atau menukar peserta dengan baris (ruang ujian).</p>
+<p><strong>Catatan:</strong> Melatih perancangan sarang pada 4 tipe masalah berbeda: pasangan jumlah, selisih, inisial nama, dan pembagian area.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan definisi sarang yang sah untuk tiap tipe masalah.</p>
+<h4>Poin bahasan</h4><p>26 huruf inisial; pasangan berjumlah tetap; pembagian persegi; digit terakhir.</p>
+<h4>Definisi &amp; notasi</h4><p>Semakin kecil k yang sah, semakin kuat batas yang dihasilkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis jawaban berformat: 'Sarang = ..., banyak sarang k = ..., objek = ..., N = ...'.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal inisial: 'Berapa minimal siswa agar pasti ada 2 siswa berhuruf depan nama sama?' Sarang = 26 huruf alfabet (k = 26); N_min = 27 siswa. Latihan: Tentukan sarang untuk membuktikan dari 5 titik dalam persegi bersisi 2 pasti ada 2 titik berjarak &lt;= akar(2). Kunci: Bagi persegi menjadi 4 persegi kecil bersisi 1 (diagonal akar(2)); k = 4, N = 5 &gt; 4.</p>
+<h4>Batas Cakupan</h4><p>Dibatasi pada latihan perancangan sarang elementer.</p>
+<h4>Keterkaitan</h4><p>Menguji penerapan Bab 4 sebelum pengecekan Subbab F. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira diagonal persegi bersisi 1 adalah 1 (seharusnya akar(2)).</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada kotak surat.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk surat/alamat di kotak surat (M24).</p>
-<h4>Poin bahasan</h4><p>Materi M24: definisi alamat, kuantitas surat, eksistensi minimal (memilih sarang yang tepat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M24: ceil(N/k), wadah k=8 (alamat), objek N=35 (surat di kotak surat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M24: tetapkan alamat k=8, petakan surat, hitung ceil(35/8)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kotak surat: N=35, k=8 alamat -&gt; ceil=5. Tentukan batas minimal bagi 4 surat/sarang: kunci 25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Memilih sarang y|kotak sur|M23]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kotak surat.</p>
-<h4>Keterkaitan</h4><p>Bab 4E -&gt; Bab 5 (M24). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M24: memakai floor bukannya ceil atau menukar surat dengan alamat (kotak surat).</p>
+<p><strong>Catatan:</strong> Memastikan jumlah objek N selalu lebih besar daripada banyak sarang k yang baru dirancang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu segera menyadari bila desain sarang terlalu banyak sehingga N &lt;= k.</p>
+<h4>Poin bahasan</h4><p>Uji cepat k &lt; N; koreksi desain sarang bila gagal.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila setelah dirancang ternyata k &gt;= N, perkecil k dengan menggabungkan kategori yang relevan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan k dan N sebelum menulis kesimpulan akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 10 titik pada persegi sisi 2, membagi jadi 16 persegi kecil gagal (10 &lt; 16); ubah menjadi 9 persegi kecil (k = 9 &lt; 10 -&gt; berhasil!). Latihan: Jika ada 8 bilangan bulat dan Anda ingin membuktikan 2 memiliki selisih habis dibagi 7, cek kecukupan N terhadap k. Kunci: Sarang sisa mod 7 berjumlah k = 7; karena N = 8 &gt; 7, terbukti!</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 4 sebelum masuk ke aplikasi bilangan bulat di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Membuka langsung Bab 5 (Sarang merpati pada bilangan). Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Tetap menulis kesimpulan tumbukan ketika N masih &lt;= k.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Sarang merpati pada bilangan</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan modulo dan kelas residu bilangan bulat sebagai sarang.</p>
+<p><strong>Catatan:</strong> Bab 5 menerapkan prinsip sarang merpati pada teori bilangan dasar menggunakan kelas residu modulo m, selisih kelipatan m, dan pasangan berjumlah tetap.</p>
 <details>
 <summary><h3>A. Membagi menurut sisa</h3></summary>
-<p><strong>Catatan:</strong> Analisis membagi menurut sisa pada kalender lahir.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai membagi menurut sisa untuk orang/bulan di kalender lahir (M25).</p>
-<h4>Poin bahasan</h4><p>Uraian M25: definisi bulan, kuantitas orang, eksistensi minimal (sarang merpati pada bilangan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M25: ceil(N/k), wadah k=3 (bulan), objek N=7 (orang di kalender lahir).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M25: tetapkan bulan k=3, petakan orang, hitung ceil(7/3)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Modulo 3 di kalender lahir: ambil 4 orang, pasti dua punya sisa sama (selisih kelipatan 3). Uji mod 5: kunci 6.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kalender |M24]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kalender lahir.</p>
-<h4>Keterkaitan</h4><p>Bab 4 -&gt; Bab 5B (M25). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M25: memakai floor bukannya ceil atau menukar orang dengan bulan (kalender lahir).</p>
+<p><strong>Catatan:</strong> Memahami penggunaan sisa pembagian bilangan bulat oleh m (kelas residu modulo m) sebagai sarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa dari m + 1 bilangan bulat sembarang, pasti ada dua yang selisihnya habis dibagi m.</p>
+<h4>Poin bahasan</h4><p>Himpunan sisa modulo m: {0, 1, ..., m - 1} (k = m sarang); sifat a ≡ b (mod m) =&gt; m | (a - b).</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap bilangan bulat a menghasilkan tepat satu sisa r = a mod m dalam {0, 1, ..., m - 1}.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan tiap bilangan ke sisanya saat dibagi m. Karena ada m sisa dan m + 1 bilangan, dua bilangan berbagi sisa r yang sama sehingga selisihnya kelipatan m.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil 6 bilangan bulat sembarang (m = 5, N = 6). Sisa pembagian oleh 5 berada di {0, 1, 2, 3, 4} (k = 5 sarang). Karena 6 &gt; 5, pasti ada dua bilangan bersisa sama, sehingga selisihnya habis dibagi 5. Latihan: Berapa minimal bilangan bulat harus dipilih agar pasti ada dua yang selisihnya habis dibagi 10? Kunci: k = 10 sisa -&gt; N_min = 11 bilangan.</p>
+<h4>Batas Cakupan</h4><p>Khusus bilangan bulat dan pembagi bilangan asli m &gt;= 1.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 5 menuju contoh bilangan bulat di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira sisa pembagian hanya {1, ..., m - 1} sehingga menulis k = m - 1.</p>
 </details>
 <details>
 <summary><h3>B. Contoh bilangan bulat</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh bilangan bulat pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh bilangan bulat untuk ikan/keramba di kolam ikan (M26).</p>
-<h4>Poin bahasan</h4><p>Uraian M26: definisi keramba, kuantitas ikan, eksistensi minimal (sarang merpati pada bilangan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M26: ceil(N/k), wadah k=4 (keramba), objek N=14 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M26: tetapkan keramba k=4, petakan ikan, hitung ceil(14/4)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Modulo 4 di kolam ikan: ambil 5 ikan, pasti dua punya sisa sama (selisih kelipatan 4). Uji mod 6: kunci 7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kolam ika|M25]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 5A -&gt; Bab 5C (M26). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M26: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Menyelesaikan kasus konkret himpunan bagian bilangan bulat untuk selisih kelipatan dan pasangan berjumlah tetap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat kelipatan atau jumlah tetap pada himpunan {1, 2, ..., 2n}.</p>
+<h4>Poin bahasan</h4><p>Contoh {1..10}: 6 angka dipilih -&gt; pasti ada 2 yang berjumlah 11, atau 2 yang saling berurutan (selisih 1).</p>
+<h4>Definisi &amp; notasi</h4><p>Pasangan berurutan {1,2}, {3,4}, ..., {2n-1, 2n} membentuk n sarang yang menjamin selisih 1 bila n + 1 bilangan diambil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji dua skema sarang berbeda: skema pasangan berjumlah 2n+1 dan skema pasangan berurutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari {1, 2, ..., 10}, pilih 6 bilangan: buat 5 sarang berurutan {1,2}, {3,4}, {5,6}, {7,8}, {9,10}. Karena 6 &gt; 5, pasti ada satu pasangan berurutan yang keduanya terpilih (selisih tepat 1). Latihan: Gunakan sarang mod 4 untuk membuktikan dari 5 bilangan bulat ada 2 yang selisihnya habis dibagi 4. Kunci: Sarang {0, 1, 2, 3} (k = 4); karena 5 &gt; 4, dua bersisa sama -&gt; selisih habis dibagi 4.</p>
+<h4>Batas Cakupan</h4><p>Dibatasi pada sifat modulo, jumlah tetap, dan pasangan berurutan.</p>
+<h4>Keterkaitan</h4><p>Memperluas Subbab A sebelum verifikasi Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Lupa memperhitungkan bilangan negatif saat mengambil sisa mod m (misalnya -1 mod 5 = 4, bukan -1).</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada laci kaus kaki.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk kaus kaki/warna di laci kaus kaki (M27).</p>
-<h4>Poin bahasan</h4><p>Uraian M27: definisi warna, kuantitas kaus kaki, eksistensi minimal (sarang merpati pada bilangan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M27: ceil(N/k), wadah k=5 (warna), objek N=23 (kaus kaki di laci kaus kaki).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M27: tetapkan warna k=5, petakan kaus kaki, hitung ceil(23/5)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Modulo 5 di laci kaus kaki: ambil 6 kaus kaki, pasti dua punya sisa sama (selisih kelipatan 5). Uji mod 7: kunci 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|laci kaus|M26]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di laci kaus kaki.</p>
-<h4>Keterkaitan</h4><p>Bab 5B -&gt; Bab 5D (M27). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M27: memakai floor bukannya ceil atau menukar kaus kaki dengan warna (laci kaus kaki).</p>
+<p><strong>Catatan:</strong> Memverifikasi bukti modulo dengan menunjukkan contoh tandingan dari tepat m bilangan yang seluruh sisanya berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun contoh gagal ketika jumlah bilangan dikurangi 1.</p>
+<h4>Poin bahasan</h4><p>Contoh tandingan {0, 1, ..., m - 1} memiliki semua sisa berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila N = m, tidak ada dua bilangan dalam {0, 1, ..., m - 1} yang selisihnya habis dibagi m.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil persis himpunan m sisa lengkap sebagai contoh tandingan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk m = 7, himpunan {1, 2, 3, 4, 5, 6, 7} (7 bilangan) tidak memiliki dua bilangan yang selisihnya kelipatan 7. Jadi N_min = 8 benar tajam. Latihan: Berikan contoh tandingan berisi 4 bilangan yang tak memiliki pasangan berjumlah 9 dari {1..8}. Kunci: {1, 2, 3, 4} (satu dari tiap pasangan {1,8},{2,7},{3,6},{4,5}).</p>
+<h4>Batas Cakupan</h4><p>Khusus validasi ketajaman batas pada sifat bilangan.</p>
+<h4>Keterkaitan</h4><p>Menguji hasil Subbab B sebelum simpulan Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Memilih contoh tandingan yang kebetulan mengandung angka 0 dan 7 untuk m = 7.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada barisan koin.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk koin/sisi di barisan koin (M28).</p>
-<h4>Poin bahasan</h4><p>Uraian M28: definisi sisi, kuantitas koin, eksistensi minimal (sarang merpati pada bilangan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M28: ceil(N/k), wadah k=6 (sisi), objek N=31 (koin di barisan koin).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M28: tetapkan sisi k=6, petakan koin, hitung ceil(31/6)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Modulo 6 di barisan koin: ambil 7 koin, pasti dua punya sisa sama (selisih kelipatan 6). Uji mod 8: kunci 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|barisan k|M27]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di barisan koin.</p>
-<h4>Keterkaitan</h4><p>Bab 5C -&gt; Bab 5E (M28). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M28: memakai floor bukannya ceil atau menukar koin dengan sisi (barisan koin).</p>
+<p><strong>Catatan:</strong> Merumuskan variasi penting: selisih dua bilangan dengan syarat ganjil-genap (mod 2) atau jumlah parsial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa dari 3 bilangan bulat pasti ada dua yang jumlahnya genap.</p>
+<h4>Poin bahasan</h4><p>Paritas (mod 2): 2 sarang {genap, ganjil}. Dua bilangan se-paritas selalu berjumlah genap!</p>
+<h4>Definisi &amp; notasi</h4><p>a + b genap jika dan hanya jika a ≡ b (mod 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan tiap bilangan ke paritasnya (genap/ganjil); gunakan k = 2 sarang.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil 3 bilangan bulat apa pun: karena hanya ada 2 paritas (genap, ganjil), pasti ada 2 yang sama paritasnya, dan jumlah kedua bilangan itu selalu genap! Latihan: Berapa minimal pasangan koordinat bulat (x, y) di bidang agar pasti ada 2 titik yang titik tengahnya juga berkoordinat bulat? Kunci: Paritas (x mod 2, y mod 2) punya 2 x 2 = 4 sarang -&gt; N_min = 5 titik.</p>
+<h4>Batas Cakupan</h4><p>Pengantar dua syarat paritas (diperdalam di Bab 9).</p>
+<h4>Keterkaitan</h4><p>Menutup inti Bab 5 sebelum cek jumlah objek Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik tengah dua titik bulat selalu bulat (hanya jika keduanya sama paritas pada x dan y).</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada bioskop.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk penonton/studio di bioskop (M29).</p>
-<h4>Poin bahasan</h4><p>Uraian M29: definisi studio, kuantitas penonton, eksistensi minimal (sarang merpati pada bilangan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M29: ceil(N/k), wadah k=7 (studio), objek N=16 (penonton di bioskop).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M29: tetapkan studio k=7, petakan penonton, hitung ceil(16/7)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Modulo 7 di bioskop: ambil 8 penonton, pasti dua punya sisa sama (selisih kelipatan 7). Uji mod 9: kunci 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|bioskop|M28]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di bioskop.</p>
-<h4>Keterkaitan</h4><p>Bab 5D -&gt; Bab 6 (M29). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M29: memakai floor bukannya ceil atau menukar penonton dengan studio (bioskop).</p>
+<p><strong>Catatan:</strong> Memastikan tidak ada kekeliruan saat menghitung ukuran sarang pada bilangan ganjil vs genap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek apakah jumlah pasangan simetris dari {1..M} tepat ceil(M/2).</p>
+<h4>Poin bahasan</h4><p>Untuk {1..M}: bila M genap ada M/2 pasangan; bila M ganjil ada (M-1)/2 pasangan + 1 tunggal.</p>
+<h4>Definisi &amp; notasi</h4><p>Jumlah sarang pasangan pada {1..M} adalah ceil(M/2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu uji M = 4 (k = 2) dan M = 5 (k = 3) agar tidak salah rumus.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada {1..11}, pasangan berjumlah 12 adalah {1,11},{2,10},{3,9},{4,8},{5,7}, ditambah {6} -&gt; k = 6 = ceil(11/2). Latihan: Berapa sarang pasangan berjumlah 14 pada {1..13}? Kunci: ceil(13/2) = 7 sarang.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 5 sebelum aplikasi kalender dan tanggal di Bab 6.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 6 (Sarang merpati pada tanggal). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan ke bawah floor(11/2) = 5 sehingga menghilangkan elemen tengah 6.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Sarang merpati pada tanggal</h2></summary>
-<p><strong>Catatan:</strong> Menggunakan bulan, hari dalam pekan, dan tanggal sebagai wadah waktu.</p>
+<p><strong>Catatan:</strong> Bab 6 menerapkan prinsip sarang merpati pada wadah waktu nyata: hari dalam sepekan (k = 7), bulan (k = 12), tanggal (k = 31), dan hari dalam setahun (k = 365/366).</p>
 <details>
 <summary><h3>A. Contoh hari dalam satu tahun</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh hari dalam satu tahun pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai contoh hari dalam satu tahun untuk pegawai/lantai di lift gedung (M31).</p>
-<h4>Poin bahasan</h4><p>Fokus M31: definisi lantai, kuantitas pegawai, eksistensi minimal (sarang merpati pada tanggal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M31: ceil(N/k), wadah k=3 (lantai), objek N=16 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M31: tetapkan lantai k=3, petakan pegawai, hitung ceil(16/3)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Wadah waktu lift gedung: 13 pegawai dalam 12 bulan menjamin &gt;=2 sebulan. Uji 5 pegawai sebulan: min 12(4)+1=49.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|lift gedu|M30]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 5 -&gt; Bab 6B (M31). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M31: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Menerapkan jumlah hari dalam setahun (k = 365 biasa, k = 366 kabisat) untuk menjamin kesamaan tanggal lahir.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih k = 366 ketika tahun kabisat (29 Februari) tidak dikecualikan.</p>
+<h4>Poin bahasan</h4><p>k = 366 hari (aman termasuk tahun kabisat); N_min = 367 orang untuk 2 orang setanggal.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika soal tidak membatasi 'bukan tahun kabisat', selalu gunakan k = 366 agar jaminan berlaku mutlak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 366(r - 1) + 1 untuk menjamin minimal r orang memiliki tanggal lahir sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Berapa minimal orang dalam satu gedung agar pasti ada 2 orang berulang tahun di tanggal yang sama (termasuk 29 Februari)? Dengan k = 366, N_min = 366 + 1 = 367 orang. Latihan: Jika 733 orang berkumpul, berapa minimal orang yang pasti berulang tahun di tanggal yang sama? Kunci: ceil(733 / 366) = ceil(2,0027) = 3 orang.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kepastian 100% (bukan peluang paradoks ulang tahun 50% pada 23 orang).</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 6 menuju verifikasi Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Tertukar dengan paradoks ulang tahun probabilitas (23 orang) yang hanya berpeluang ~50%, bukan pasti 100%.</p>
 </details>
 <details>
 <summary><h3>B. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada kebun apel.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai memeriksa hasil untuk apel/peti di kebun apel (M32).</p>
-<h4>Poin bahasan</h4><p>Fokus M32: definisi peti, kuantitas apel, eksistensi minimal (sarang merpati pada tanggal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M32: ceil(N/k), wadah k=4 (peti), objek N=10 (apel di kebun apel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M32: tetapkan peti k=4, petakan apel, hitung ceil(10/4)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Wadah waktu kebun apel: 13 apel dalam 12 bulan menjamin &gt;=2 sebulan. Uji 2 apel sebulan: min 12(1)+1=13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kebun ape|M31]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kebun apel.</p>
-<h4>Keterkaitan</h4><p>Bab 6A -&gt; Bab 6C (M32). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M32: memakai floor bukannya ceil atau menukar apel dengan peti (kebun apel).</p>
+<p><strong>Catatan:</strong> Memverifikasi ambang jumlah orang pada wadah hari sepekan (k = 7), bulan (k = 12), dan tanggal sebulan (k = 31).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung N_min secara akurat untuk berbagai satuan kalender.</p>
+<h4>Poin bahasan</h4><p>k = 7 hari; k = 12 bulan; k = 31 tanggal dalam sebulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk target r orang: N_min(hari)=7(r-1)+1, N_min(bulan)=12(r-1)+1, N_min(tanggal)=31(r-1)+1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi satuan waktu di soal (hari, tanggal, bulan, atau hari-setahun) lalu terapkan rumus generalisasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Agar pasti ada 3 orang lahir pada bulan yang sama: N_min = 12(3 - 1) + 1 = 25 orang. Cek balik: ceil(25/12) = 3 dan ceil(24/12) = 2 (tepat!). Latihan: Berapa minimal pengunjung agar pasti ada 4 orang datang pada hari yang sama dalam seminggu (k = 7)? Kunci: 7(4 - 1) + 1 = 22 pengunjung.</p>
+<h4>Batas Cakupan</h4><p>Hanya membandingkan satu atribut waktu per soal.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab A sebelum simpulan Subbab C. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan k = 30 tanggal padahal ada bulan dengan 31 hari (seperti Januari dan Agustus).</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada gudang paket.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai menyimpulkan untuk kardus/zona di gudang paket (M33).</p>
-<h4>Poin bahasan</h4><p>Fokus M33: definisi zona, kuantitas kardus, eksistensi minimal (sarang merpati pada tanggal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M33: ceil(N/k), wadah k=5 (zona), objek N=18 (kardus di gudang paket).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M33: tetapkan zona k=5, petakan kardus, hitung ceil(18/5)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Wadah waktu gudang paket: 13 kardus dalam 12 bulan menjamin &gt;=2 sebulan. Uji 3 kardus sebulan: min 12(2)+1=25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|gudang pa|M32]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang paket.</p>
-<h4>Keterkaitan</h4><p>Bab 6B -&gt; Bab 6D (M33). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M33: memakai floor bukannya ceil atau menukar kardus dengan zona (gudang paket).</p>
+<p><strong>Catatan:</strong> Membedakan pertanyaan 'jumlah orang minimum untuk kepastian' dari 'kemungkinan rata-rata'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa 365 orang belum cukup untuk menjamin kesamaan tanggal lahir.</p>
+<h4>Poin bahasan</h4><p>Uji kasus gagal: 365 orang lahir di 365 hari berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Meskipun 29 Februari jarang terjadi, secara logis ia tetap merupakan 1 sarang yang sah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu cantumkan asumsi tahun kabisat (366 hari) vs non-kabisat (365 hari) pada kesimpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila soal menyatakan 'semua lahir pada tahun 2023 (bukan kabisat)', maka k = 365 dan N_min = 366. Jika tahun lahir bebas, gunakan k = 366 dan N_min = 367. Latihan: Untuk 366 orang dengan tahun lahir bebas, apakah pasti ada 2 yang berulang tahun sama? Kunci: Belum pasti; bisa saja masing-masing menempati 366 tanggal berbeda (termasuk 29 Februari).</p>
+<h4>Batas Cakupan</h4><p>Menekankan ketepatan asumsi kalender.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan penulisan rapi Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan 29 Februari tanpa menulis asumsi 'bukan tahun kabisat'.</p>
 </details>
 <details>
 <summary><h3>D. Menuliskan rapi</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan rapi pada rak majalah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menuliskan rapi untuk edisi/tahun di rak majalah (M34).</p>
-<h4>Poin bahasan</h4><p>Fokus M34: definisi tahun, kuantitas edisi, eksistensi minimal (sarang merpati pada tanggal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M34: ceil(N/k), wadah k=6 (tahun), objek N=25 (edisi di rak majalah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M34: tetapkan tahun k=6, petakan edisi, hitung ceil(25/6)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Wadah waktu rak majalah: 13 edisi dalam 12 bulan menjamin &gt;=2 sebulan. Uji 4 edisi sebulan: min 12(3)+1=37.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|rak majal|M33]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak majalah.</p>
-<h4>Keterkaitan</h4><p>Bab 6C -&gt; Bab 6E (M34). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M34: memakai floor bukannya ceil atau menukar edisi dengan tahun (rak majalah).</p>
+<p><strong>Catatan:</strong> Menyusun tabel ringkas acuan kalender PHP untuk r = 2, 3, 4 orang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan pembuktian tanggal lahir dalam format terstruktur (Objek, Sarang, Perhitungan, Kesimpulan).</p>
+<h4>Poin bahasan</h4><p>Format 4 baris pembuktian kalender.</p>
+<h4>Definisi &amp; notasi</h4><p>Tabel r = 2: k=7 -&gt; 8; k=12 -&gt; 13; k=31 -&gt; 32; k=366 -&gt; 367.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lengkapi baris r = 3 dan r = 4 dengan rumus k(r - 1) + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris r = 3: k=7 -&gt; 15; k=12 -&gt; 25; k=31 -&gt; 63; k=366 -&gt; 733. Latihan: Lengkapi nilai N_min untuk r = 4 pada k = 7 dan k = 12. Kunci: k=7 -&gt; 22; k=12 -&gt; 37.</p>
+<h4>Batas Cakupan</h4><p>Menekankan kerapian tabel dan bukti tertulis.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab C menuju penutup Bab 6 di Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis N_min = 366 x 2 = 732 alih-alih 733 untuk r = 3.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada jadwal kuliah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk kelas/slot di jadwal kuliah (M35).</p>
-<h4>Poin bahasan</h4><p>Fokus M35: definisi slot, kuantitas kelas, eksistensi minimal (sarang merpati pada tanggal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M35: ceil(N/k), wadah k=7 (slot), objek N=37 (kelas di jadwal kuliah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M35: tetapkan slot k=7, petakan kelas, hitung ceil(37/7)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Wadah waktu jadwal kuliah: 13 kelas dalam 12 bulan menjamin &gt;=2 sebulan. Uji 5 kelas sebulan: min 12(4)+1=49.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|jadwal ku|M34]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di jadwal kuliah.</p>
-<h4>Keterkaitan</h4><p>Bab 6D -&gt; Bab 7 (M35). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M35: memakai floor bukannya ceil atau menukar kelas dengan slot (jadwal kuliah).</p>
+<p><strong>Catatan:</strong> Merangkum bahwa wadah waktu kalender bekerja persis sama seperti wadah abstrak lainnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan pengelompokan tanggal ke soal penjadwalan (misalnya tanggal jatuh tempo atau hari piket).</p>
+<h4>Poin bahasan</h4><p>Transisi dari tanggal lahir ke jadwal acara/kerja berulang.</p>
+<h4>Definisi &amp; notasi</h4><p>Sebanyak N tugas dalam 7 hari kerja selalu membebani minimal satu hari dengan ceil(N/7) tugas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Definisikan objek sebagai tugas dan sarang sebagai hari kalender yang tersedia.</p>
+<h4>Contoh &amp; latihan</h4><p>Seorang siswa memiliki 18 tugas dalam 5 hari sekolah (Senin-Jumat): pasti ada minimal 1 hari dengan ceil(18/5) = 4 tugas. Latihan: Jika ada 50 jadwal rapat dalam 12 bulan, berapa minimal rapat pada bulan terpadat? Kunci: ceil(50/12) = 5 rapat.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 6 sebelum aplikasi teori graf di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 7 (Sarang merpati pada graf). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa mengurangi akhir pekan ketika soal hanya menyebut 'hari kerja Senin-Jumat' (k = 5).</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Sarang merpati pada graf</h2></summary>
-<p><strong>Catatan:</strong> Membuktikan adanya simpul berderajat sama dalam graf sederhana.</p>
+<p><strong>Catatan:</strong> Bab 7 membuktikan teorema klasik teori graf: setiap graf sederhana dengan n &gt;= 2 simpul pasti memiliki minimal dua simpul yang berderajat sama.</p>
 <details>
 <summary><h3>A. Derajat simpul sebagai sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis derajat simpul sebagai sarang pada meja kafe.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai derajat simpul sebagai sarang untuk gelas/nampan di meja kafe (M37).</p>
-<h4>Poin bahasan</h4><p>Inti M37: definisi nampan, kuantitas gelas, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M37: ceil(N/k), wadah k=3 (nampan), objek N=13 (gelas di meja kafe).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M37: tetapkan nampan k=3, petakan gelas, hitung ceil(13/3)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 5 simpul (meja kafe): derajat 0..4 tak bisa memuat 0 dan 4 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|meja kafe|M36]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di meja kafe.</p>
-<h4>Keterkaitan</h4><p>Bab 6 -&gt; Bab 7B (M37). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M37: memakai floor bukannya ceil atau menukar gelas dengan nampan (meja kafe).</p>
+<p><strong>Catatan:</strong> Memahami definisi graf sederhana G = (V, E) dan derajat simpul deg(v) sebagai label sarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa kemungkinan derajat pada graf berorder n berada di himpunan {0, 1, ..., n - 1}.</p>
+<h4>Poin bahasan</h4><p>Graf sederhana (tanpa loop dan tanpa sisi ganda); derajat 0 (terisolasi) sampai n - 1 (terhubung ke semua simpul lain).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada graf sederhana G = (V, E) dengan |V| = n &gt;= 2, setiap simpul v memiliki derajat deg(v) in {0, 1, ..., n - 1}.</p>
+<h4>Rumus &amp; prosedur</h4><p>Amati bahwa simpul berderajat 0 (tak berteman dengan siapa pun) dan simpul berderajat n - 1 (berteman dengan semua) tidak mungkin ada bersama-sama!</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pesta 6 orang (n = 6), seseorang tidak mungkin tidak kenal siapa pun (derajat 0) sekaligus ada orang lain yang mengenal semua 5 orang lainnya (derajat 5). Jadi sarang efektifnya hanya {0..4} atau {1..5}, yaitu k = 5 sarang. Latihan: Jika ada 10 simpul pada graf sederhana, berapa maksimum jumlah sarang derajat yang mungkin terisi sekaligus? Kunci: n - 1 = 9 sarang.</p>
+<h4>Batas Cakupan</h4><p>Hanya berlaku untuk graf sederhana tanpa sisi ganda atau loop.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 7 menuju contoh graf kecil di Subbab B. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menghitung k = n sarang karena tidak menyadari derajat 0 dan n - 1 saling meniadakan.</p>
 </details>
 <details>
 <summary><h3>B. Contoh graf kecil</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh graf kecil pada kalender lahir.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh graf kecil untuk orang/bulan di kalender lahir (M38).</p>
-<h4>Poin bahasan</h4><p>Inti M38: definisi bulan, kuantitas orang, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M38: ceil(N/k), wadah k=4 (bulan), objek N=22 (orang di kalender lahir).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M38: tetapkan bulan k=4, petakan orang, hitung ceil(22/4)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 6 simpul (kalender lahir): derajat 0..5 tak bisa memuat 0 dan 5 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kalender |M37]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kalender lahir.</p>
-<h4>Keterkaitan</h4><p>Bab 7A -&gt; Bab 7C (M38). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M38: memakai floor bukannya ceil atau menukar orang dengan bulan (kalender lahir).</p>
+<p><strong>Catatan:</strong> Menguji teorema derajat sama pada graf sederhana berukuran kecil n = 2, 3, dan 4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar semua derajat simpul pada graf n = 3 dan n = 4 untuk membuktikan selalu ada pasangan kembar.</p>
+<h4>Poin bahasan</h4><p>n = 2: (0,0) atau (1,1). n = 3: (0,0,0), (0,1,1), (1,1,2), (2,2,2).</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap n &gt;= 2, jumlah simpul N = n selalu lebih besar dari jumlah sarang derajat efektif k = n - 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gambar graf sederhana dengan n simpul, catat derajat tiap simpul, lalu tunjukkan minimal ada satu nilai derajat muncul &gt;= 2 kali.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada n = 4: coba buat graf dengan semua derajat berbeda {0, 1, 2, 3}. Mustahil! Simpul berderajat 3 harus terhubung ke simpul berderajat 0, kontradiksi. Contoh nyata (jalur P4): derajatnya (1, 2, 2, 1) -&gt; dua simpul berderajat 1 dan dua berderajat 2! Latihan: Tentukan barisan derajat graf bintang K_{1, 3} (4 simpul) dan tunjukkan pasangan yang sama. Kunci: Derajatnya (3, 1, 1, 1); tiga simpul berderajat 1.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada graf kecil n &lt;= 5 untuk enumerasi visual.</p>
+<h4>Keterkaitan</h4><p>Mempraktikkan Subbab A sebelum verifikasi Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menambahkan loop pada satu simpul untuk memaksakan semua derajat berbeda (melanggar syarat graf sederhana).</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk ikan/keramba di kolam ikan (M39).</p>
-<h4>Poin bahasan</h4><p>Inti M39: definisi keramba, kuantitas ikan, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M39: ceil(N/k), wadah k=5 (keramba), objek N=13 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M39: tetapkan keramba k=5, petakan ikan, hitung ceil(13/5)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 7 simpul (kolam ikan): derajat 0..6 tak bisa memuat 0 dan 6 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kolam ika|M38]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 7B -&gt; Bab 7D (M39). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M39: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Memeriksa kasus mengapa teorema ini gagal pada n = 1 dan pada multigraf (mengizinkan sisi ganda).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi contoh tandingan multigraf dengan 3 simpul yang seluruh derajatnya berbeda.</p>
+<h4>Poin bahasan</h4><p>Multigraf n = 3: derajat {0, 1, 2}? Tetap tak mungkin tanpa loop, tetapi {1, 2, 3} mungkin dengan sisi ganda!</p>
+<h4>Definisi &amp; notasi</h4><p>Pada graf berorder n = 1 hanya ada 1 simpul sehingga tidak mungkin ada 'dua simpul berderajat sama'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji dua syarat wajib teorema: (1) graf sederhana, dan (2) n &gt;= 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tandingan multigraf 3 simpul: hubungkan A-B dengan 2 sisi dan B-C dengan 1 sisi; derajatnya deg(A)=2, deg(B)=3, deg(C)=1 (semuanya berbeda!). Latihan: Mengapa contoh A-B (2 sisi) dan B-C (1 sisi) bukan graf sederhana? Kunci: Karena terdapat sisi ganda antara simpul A dan B.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada batas berlakunya teorema derajat sama.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab B sebelum simpulan Subbab D. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menganggap teorema derajat sama tetap berlaku untuk multigraf.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada laci kaus kaki.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk kaus kaki/warna di laci kaus kaki (M40).</p>
-<h4>Poin bahasan</h4><p>Inti M40: definisi warna, kuantitas kaus kaki, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M40: ceil(N/k), wadah k=6 (warna), objek N=19 (kaus kaki di laci kaus kaki).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M40: tetapkan warna k=6, petakan kaus kaki, hitung ceil(19/6)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 8 simpul (laci kaus kaki): derajat 0..7 tak bisa memuat 0 dan 7 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|laci kaus|M39]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di laci kaus kaki.</p>
-<h4>Keterkaitan</h4><p>Bab 7C -&gt; Bab 7E (M40). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M40: memakai floor bukannya ceil atau menukar kaus kaki dengan warna (laci kaus kaki).</p>
+<p><strong>Catatan:</strong> Menyusun bukti formal 4 kalimat teorema derajat sama (juga dikenal sebagai masalah jabat tangan pesta).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan bukti lengkap berbasis dua kasus saling lepas (ada simpul derajat 0 vs tidak ada).</p>
+<h4>Poin bahasan</h4><p>Kasus 1: tidak ada simpul berderajat 0 -&gt; sarang {1..n-1} (k = n-1). Kasus 2: ada simpul berderajat 0 -&gt; sarang {0..n-2} (k = n-1).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada kedua kasus, N = n objek dimasukkan ke k = n - 1 sarang, sehingga pasti ada 2 simpul berderajat sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis pemisahan kasus secara eksplisit sebelum menerapkan prinsip sarang merpati.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam sebuah pesta dengan n &gt;= 2 tamu, pasti ada minimal dua tamu yang memiliki jumlah kenalan sama di pesta itu (asumsi hubungan saling mengenal bersifat simetris). Latihan: Mengapa hubungan 'saling mengenal' wajib simetris agar model graf tak berarah berlaku? Kunci: Karena jika A mengenal B tetapi B tidak mengenal A, diperlukan graf berarah (di mana derajat masuk/keluar bisa berbeda).</p>
+<h4>Batas Cakupan</h4><p>Khusus graf tak berarah sederhana.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan Subbab E. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Langsung berkata 'ada n-1 sarang' tanpa membuktikan Kasus 1 dan Kasus 2.</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada barisan koin.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk koin/sisi di barisan koin (M41).</p>
-<h4>Poin bahasan</h4><p>Inti M41: definisi sisi, kuantitas koin, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M41: ceil(N/k), wadah k=7 (sisi), objek N=30 (koin di barisan koin).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M41: tetapkan sisi k=7, petakan koin, hitung ceil(30/7)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 4 simpul (barisan koin): derajat 0..3 tak bisa memuat 0 dan 3 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|barisan k|M40]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di barisan koin.</p>
-<h4>Keterkaitan</h4><p>Bab 7D -&gt; Bab 7F (M41). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M41: memakai floor bukannya ceil atau menukar koin dengan sisi (barisan koin).</p>
+<p><strong>Catatan:</strong> Melatih variasi aplikasi PHP pada graf: pewarnaan sisi segitiga (K6 Ramsey dasar) dan pencocokan graf.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan sarang merpati pada simpul K6 yang sisinya diwarnai 2 warna.</p>
+<h4>Poin bahasan</h4><p>Simpul v pada K6 punya 5 sisi insiden; 2 warna -&gt; ceil(5/2) = 3 sisi sewarna!</p>
+<h4>Definisi &amp; notasi</h4><p>Pada setiap pesta 6 orang, pasti ada 3 orang saling kenal ATAU 3 orang saling tidak kenal (R(3,3) = 6).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih 1 simpul v, jadikan 5 sisi keluar dari v sebagai objek (N = 5) dan 2 warna sebagai sarang (k = 2).</p>
+<h4>Contoh &amp; latihan</h4><p>Tiga sisi sewarna (katakan merah) dari v menuju A, B, C. Bila salah satu sisi segitiga ABC merah -&gt; terbentuk segitiga merah dengan v. Bila ketiga sisi ABC biru -&gt; segitiga ABC biru! Latihan: Mengapa N = 5 simpul (K5) belum cukup menjamin segitiga sewarna? Kunci: Pada K5 tiap simpul punya 4 sisi, sehingga bisa dibagi rata 2 merah dan 2 biru (contoh tandingan: segilima merah dan bintang dalam biru).</p>
+<h4>Batas Cakupan</h4><p>Pengantar singkat R(3,3) = 6 tanpa teori Ramsey umum.</p>
+<h4>Keterkaitan</h4><p>Memperkaya aplikasi graf Bab 7 sebelum pengecekan Subbab F. Sumber: Brualdi (2010), §3.3.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan N = 6 simpul dengan N = 5 sisi yang keluar dari satu simpul.</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada bioskop.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk penonton/studio di bioskop (M42).</p>
-<h4>Poin bahasan</h4><p>Inti M42: definisi studio, kuantitas penonton, eksistensi minimal (sarang merpati pada graf).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M42: ceil(N/k), wadah k=8 (studio), objek N=43 (penonton di bioskop).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M42: tetapkan studio k=8, petakan penonton, hitung ceil(43/8)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Graf 5 simpul (bioskop): derajat 0..4 tak bisa memuat 0 dan 4 bareng, jadi ada &gt;=2 simpul berderajat sama.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|bioskop|M41]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di bioskop.</p>
-<h4>Keterkaitan</h4><p>Bab 7E -&gt; Bab 8 (M42). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M42: memakai floor bukannya ceil atau menukar penonton dengan studio (bioskop).</p>
+<p><strong>Catatan:</strong> Memastikan perbedaan jumlah simpul n, jumlah sisi C(n, 2), dan derajat simpul n - 1 pada graf lengkap K_n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa kecocokan antara N dan k dalam argumen graf.</p>
+<h4>Poin bahasan</h4><p>Di K_n: banyak simpul = n, derajat tiap simpul = n - 1, banyak sisi = n(n - 1)/2.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangan mencampur N = n simpul dengan N = n - 1 sisi keluar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan tegas: 'Objek = ... (N = ...); Sarang = ... (k = ...)'.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada argumen K6 (Subbab E), objeknya adalah 5 sisi keluar dari satu simpul (N = 5, bukan 6 atau 15!). Latihan: Jika K_n sisinya diwarnai 3 warna, berapa minimal n agar dari satu simpul pasti keluar minimal 3 sisi sewarna? Kunci: Butuh derajat n - 1 &gt;= 3(3 - 1) + 1 = 7 -&gt; n &gt;= 8.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 7 sebelum aplikasi barisan bilangan di Bab 8.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 8 (Sarang merpati pada barisan). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan n = 7 pada K_n 3 warna (derajatnya baru 6 sehingga bisa 2-2-2 tiap warna).</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Sarang merpati pada barisan</h2></summary>
-<p><strong>Catatan:</strong> Menemukan sifat keteraturan dalam barisan bilangan dan subbarisan.</p>
+<p><strong>Catatan:</strong> Bab 8 menerapkan sarang merpati pada barisan bilangan a_1, a_2, ..., a_n melalui jumlah parsial modulo n serta teorema subbarisan monoton (Erdős-Szekeres).</p>
 <details>
 <summary><h3>A. Dua suku berbagi sifat</h3></summary>
-<p><strong>Catatan:</strong> Analisis dua suku berbagi sifat pada apotek.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai dua suku berbagi sifat untuk resep/loket di apotek (M43).</p>
-<h4>Poin bahasan</h4><p>Sorotan M43: definisi loket, kuantitas resep, eksistensi minimal (sarang merpati pada barisan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M43: ceil(N/k), wadah k=3 (loket), objek N=10 (resep di apotek).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M43: tetapkan loket k=3, petakan resep, hitung ceil(10/3)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus apotek: N=10, k=3 loket -&gt; ceil=4. Tentukan batas minimal bagi 3 resep/sarang: kunci 7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|apotek|M42]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di apotek.</p>
-<h4>Keterkaitan</h4><p>Bab 7 -&gt; Bab 8B (M43). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M43: memakai floor bukannya ceil atau menukar resep dengan loket (apotek).</p>
+<p><strong>Catatan:</strong> Memahami penggunaan jumlah parsial S_k = a_1 + ... + a_k (modulo n) untuk menemukan subbarisan berurutan yang habis dibagi n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa dari n bilangan bulat sembarang, pasti ada subbarisan berurutan tidak kosong yang jumlahnya kelipatan n.</p>
+<h4>Poin bahasan</h4><p>Jumlah parsial S_1, S_2, ..., S_n; sisa modulo n; selisih S_j - S_i = a_{i+1} + ... + a_j.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika ada S_k ≡ 0 (mod n), selesai. Jika tidak ada, n jumlah parsial jatuh ke (n - 1) sarang sisa {1..n-1}, sehingga ada S_i ≡ S_j (mod n) dengan i &lt; j.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun S_1..S_n, periksa apakah ada yang habis dibagi n; jika tidak, cari dua S_i, S_j bersisa sama dan kurangkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Barisan n = 5: (2, 7, 1, 4, 3). Jumlah parsial: S_1=2, S_2=9, S_3=10 (habis dibagi 5!). Selesai: subbarisan (2, 7, 1) berjumlah 10 kelipatan 5. Latihan: Cari subbarisan berurutan habis dibagi 4 pada barisan (3, 3, 2, 1). Kunci: S_1=3, S_2=6, S_3=8 (habis dibagi 4!); subbarisan (3, 3, 2) berjumlah 8.</p>
+<h4>Batas Cakupan</h4><p>Khusus barisan n bilangan bulat dengan target habis dibagi n.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 8 menuju contoh barisan monoton di Subbab B. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa kasus khusus ketika salah satu jumlah parsial S_k sudah langsung bersisa 0 mod n.</p>
 </details>
 <details>
 <summary><h3>B. Contoh barisan</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh barisan pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh barisan untuk pegawai/lantai di lift gedung (M44).</p>
-<h4>Poin bahasan</h4><p>Sorotan M44: definisi lantai, kuantitas pegawai, eksistensi minimal (sarang merpati pada barisan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M44: ceil(N/k), wadah k=4 (lantai), objek N=18 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M44: tetapkan lantai k=4, petakan pegawai, hitung ceil(18/4)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus lift gedung: N=18, k=4 lantai -&gt; ceil=5. Tentukan batas minimal bagi 4 pegawai/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|lift gedu|M43]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 8A -&gt; Bab 8C (M44). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M44: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Memperkenalkan teorema Erdős-Szekeres: setiap barisan berisi mn + 1 bilangan real berbeda memuat subbarisan naik panjang m + 1 atau turun panjang n + 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi label (u_k, d_k) panjang subbarisan naik dan turun terpanjang yang berakhir di suku a_k.</p>
+<h4>Poin bahasan</h4><p>Pasangan label (u_k, d_k) sebagai sarang; nilai berbeda untuk setiap k.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika tidak ada subbarisan naik panjang m + 1 maupun turun panjang n + 1, maka 1 &lt;= u_k &lt;= m dan 1 &lt;= d_k &lt;= n (hanya mn sarang!).</p>
+<h4>Rumus &amp; prosedur</h4><p>Karena ada mn + 1 suku dan hanya mn pasangan (u_k, d_k), pasti ada i &lt; j dengan (u_i, d_i) = (u_j, d_j); namun hal itu mustahil!</p>
+<h4>Contoh &amp; latihan</h4><p>Pada barisan m = 2, n = 2 (panjang 2x2+1 = 5): (3, 1, 4, 2, 5) memuat subbarisan naik panjang 3, yaitu (1, 2, 5) atau (1, 4, 5). Latihan: Berapa panjang minimum barisan bilangan berbeda untuk menjamin subbarisan naik panjang 4 atau turun panjang 4? Kunci: m = 3, n = 3 -&gt; 3 x 3 + 1 = 10 suku.</p>
+<h4>Batas Cakupan</h4><p>Khusus barisan bilangan real yang seluruhnya berbeda (distinct).</p>
+<h4>Keterkaitan</h4><p>Memperluas Subbab A menuju verifikasi Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira panjang mn + 1 untuk menjamin panjang m atau n (seharusnya (m - 1)(n - 1) + 1).</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada kebun apel.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk apel/peti di kebun apel (M45).</p>
-<h4>Poin bahasan</h4><p>Sorotan M45: definisi peti, kuantitas apel, eksistensi minimal (sarang merpati pada barisan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M45: ceil(N/k), wadah k=5 (peti), objek N=28 (apel di kebun apel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M45: tetapkan peti k=5, petakan apel, hitung ceil(28/5)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kebun apel: N=28, k=5 peti -&gt; ceil=6. Tentukan batas minimal bagi 5 apel/sarang: kunci 21.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|kebun ape|M44]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kebun apel.</p>
-<h4>Keterkaitan</h4><p>Bab 8B -&gt; Bab 8D (M45). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M45: memakai floor bukannya ceil atau menukar apel dengan peti (kebun apel).</p>
+<p><strong>Catatan:</strong> Memverifikasi teorema Erdős-Szekeres dengan menyusun contoh tandingan panjang mn yang gagal memiliki subbarisan naik m+1 maupun turun n+1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membangun barisan contoh tandingan dari blok-blok turun.</p>
+<h4>Poin bahasan</h4><p>Untuk m = 2, n = 2 (panjang 4): barisan (2, 1, 4, 3) tidak punya naik panjang 3 maupun turun panjang 3.</p>
+<h4>Definisi &amp; notasi</h4><p>Susun m blok yang masing-masing terdiri dari n angka menurun secara berurutan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan nilai maksimum tiap blok naik antar-blok sehingga panjang subbarisan naik maks = m dan turun maks = n.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk m = 3, n = 2 (panjang 6): susun (2, 1, 4, 3, 6, 5). Naik terpanjang hanya 3 (mis. 1, 3, 5); turun terpanjang hanya 2 (mis. 2, 1). Jadi panjang 6 + 1 = 7 benar minimal! Latihan: Susun contoh tandingan panjang 4 untuk m = 2, n = 2. Kunci: (2, 1, 4, 3) (naik maks 2, turun maks 2).</p>
+<h4>Batas Cakupan</h4><p>Khusus uji ketajaman batas Erdős-Szekeres.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab B sebelum simpulan Subbab D. Sumber: Brualdi (2010), §3.3.</p>
+<h4>Kesalahan umum</h4><p>Menulis contoh tandingan yang justru menyembunyikan subbarisan naik panjang m + 1.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada gudang paket.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk kardus/zona di gudang paket (M46).</p>
-<h4>Poin bahasan</h4><p>Sorotan M46: definisi zona, kuantitas kardus, eksistensi minimal (sarang merpati pada barisan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M46: ceil(N/k), wadah k=6 (zona), objek N=13 (kardus di gudang paket).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M46: tetapkan zona k=6, petakan kardus, hitung ceil(13/6)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus gudang paket: N=13, k=6 zona -&gt; ceil=3. Tentukan batas minimal bagi 2 kardus/sarang: kunci 7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|gudang pa|M45]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang paket.</p>
-<h4>Keterkaitan</h4><p>Bab 8C -&gt; Bab 8E (M46). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M46: memakai floor bukannya ceil atau menukar kardus dengan zona (gudang paket).</p>
+<p><strong>Catatan:</strong> Menegaskan mengapa tidak mungkin dua indeks i &lt; j memiliki pasangan label (u_i, d_i) = (u_j, d_j) pada barisan berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan bukti kontradiksi dua kasus (a_i &lt; a_j vs a_i &gt; a_j).</p>
+<h4>Poin bahasan</h4><p>Kasus a_i &lt; a_j =&gt; u_j &gt;= u_i + 1. Kasus a_i &gt; a_j =&gt; d_j &gt;= d_i + 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada kedua kasus, label di posisi j tidak mungkin sama persis dengan label di posisi i.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sertakan kalimat 'karena semua suku berbeda, pasti berlaku a_i &lt; a_j atau a_i &gt; a_j'.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk i &lt; j dengan (u_i, d_i) = (2, 1): bila a_i &lt; a_j, sambungkan a_j ke akhir naik terbaik di i sehingga u_j &gt;= 3 (kontradiksi!). Latihan: Apa yang terjadi bila a_i &gt; a_j? Kunci: Sambungkan a_j ke akhir turun terbaik di i sehingga d_j &gt;= 2 (kontradiksi!).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada ketajaman logika bukti barisan.</p>
+<h4>Keterkaitan</h4><p>Menutup inti Bab 8 sebelum cek jumlah suku Subbab E. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa menyebut syarat bahwa semua suku barisan harus berbeda (distinct).</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada rak majalah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk edisi/tahun di rak majalah (M47).</p>
-<h4>Poin bahasan</h4><p>Sorotan M47: definisi tahun, kuantitas edisi, eksistensi minimal (sarang merpati pada barisan).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M47: ceil(N/k), wadah k=7 (tahun), objek N=23 (edisi di rak majalah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M47: tetapkan tahun k=7, petakan edisi, hitung ceil(23/7)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus rak majalah: N=23, k=7 tahun -&gt; ceil=4. Tentukan batas minimal bagi 3 edisi/sarang: kunci 15.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati p|rak majal|M46]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak majalah.</p>
-<h4>Keterkaitan</h4><p>Bab 8D -&gt; Bab 9 (M47). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M47: memakai floor bukannya ceil atau menukar edisi dengan tahun (rak majalah).</p>
+<p><strong>Catatan:</strong> Memastikan perbedaan indeks antara 'panjang subbarisan target L' dan parameter m = L - 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu langsung menghitung panjang minimum barisan dari target naik A dan target turun B: (A - 1)(B - 1) + 1.</p>
+<h4>Poin bahasan</h4><p>Target naik panjang A dan turun panjang B -&gt; N_min = (A - 1)(B - 1) + 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Bentuk paling sering dipakai di soal kompetisi: A = B = k -&gt; N_min = (k - 1)^2 + 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kurangkan 1 dari masing-masing target panjang sebelum mengalikan, lalu tambah 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk menjamin naik panjang 5 atau turun panjang 5: (5 - 1)(5 - 1) + 1 = 16 + 1 = 17 suku. Latihan: Berapa panjang minimum untuk menjamin naik panjang 3 atau turun panjang 6? Kunci: (3 - 1)(6 - 1) + 1 = 2 x 5 + 1 = 11 suku.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 8 sebelum penggabungan dua syarat di Bab 9.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 9 (Sarang merpati dengan dua syarat). Sumber: Brualdi (2010), §3.3.</p>
+<h4>Kesalahan umum</h4><p>Menghitung 5 x 5 + 1 = 26 alih-alih 4 x 4 + 1 = 17 untuk target panjang 5.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Sarang merpati dengan dua syarat</h2></summary>
-<p><strong>Catatan:</strong> Memadukan dua atribut sekaligus dengan hasil kali wadah sebagai sarang.</p>
+<p><strong>Catatan:</strong> Bab 9 menggabungkan dua atribut independen secara serentak menggunakan kaidah perkalian sehingga jumlah sarang total menjadi k = k_1 x k_2.</p>
 <details>
 <summary><h3>A. Gabungan dua pengelompokan</h3></summary>
-<p><strong>Catatan:</strong> Analisis gabungan dua pengelompokan pada papan catur.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai gabungan dua pengelompokan untuk bidak/petak di papan catur (M49).</p>
-<h4>Poin bahasan</h4><p>Materi M49: definisi petak, kuantitas bidak, eksistensi minimal (sarang merpati dengan dua syarat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M49: ceil(N/k), wadah k=3 (petak), objek N=7 (bidak di papan catur).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M49: tetapkan petak k=3, petakan bidak, hitung ceil(7/3)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus papan catur: N=7, k=3 petak -&gt; ceil=3. Tentukan batas minimal bagi 2 bidak/sarang: kunci 4.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|papan cat|M48]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di papan catur.</p>
-<h4>Keterkaitan</h4><p>Bab 8 -&gt; Bab 9B (M49). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M49: memakai floor bukannya ceil atau menukar bidak dengan petak (papan catur).</p>
+<p><strong>Catatan:</strong> Memahami bahwa bila objek diklasifikasi oleh atribut 1 (k_1 pilihan) sekaligus atribut 2 (k_2 pilihan), maka sarang total adalah pasangan (s_1, s_2) sebanyak k_1 x k_2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah sarang gabungan k = k_1 x k_2 dan ambang N_min = k_1 k_2 + 1.</p>
+<h4>Poin bahasan</h4><p>Hasil kali Kartesius S1 x S2; |S1 x S2| = k_1 x k_2.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua objek masuk sarang yang sama jika dan hanya jika keduanya memiliki kesamaan pada atribut 1 DAN atribut 2 sekaligus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung k_1, hitung k_2, kalikan untuk memperoleh k, lalu terapkan N_min = k(r - 1) + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Siswa dikelompokkan berdasarkan hari lahir (k_1 = 7) dan jenis kelamin (k_2 = 2). Total sarang = 7 x 2 = 14. Agar pasti ada 2 siswa dengan hari lahir dan jenis kelamin sama, diperlukan N_min = 14 + 1 = 15 siswa. Latihan: Berapa total sarang dan N_min untuk atribut bulan lahir (12) dan golongan darah (4)? Kunci: k = 12 x 4 = 48 sarang; N_min = 49 orang.</p>
+<h4>Batas Cakupan</h4><p>Khusus penggabungan dua atribut yang saling bebas.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 9 menuju contoh dua sifat di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan k_1 + k_2 alih-alih mengalikannya (misal 7 + 2 = 9 bukan 14).</p>
 </details>
 <details>
 <summary><h3>B. Contoh dua sifat</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh dua sifat pada meja kafe.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh dua sifat untuk gelas/nampan di meja kafe (M50).</p>
-<h4>Poin bahasan</h4><p>Materi M50: definisi nampan, kuantitas gelas, eksistensi minimal (sarang merpati dengan dua syarat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M50: ceil(N/k), wadah k=4 (nampan), objek N=14 (gelas di meja kafe).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M50: tetapkan nampan k=4, petakan gelas, hitung ceil(14/4)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus meja kafe: N=14, k=4 nampan -&gt; ceil=4. Tentukan batas minimal bagi 3 gelas/sarang: kunci 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|meja kafe|M49]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di meja kafe.</p>
-<h4>Keterkaitan</h4><p>Bab 9A -&gt; Bab 9C (M50). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M50: memakai floor bukannya ceil atau menukar gelas dengan nampan (meja kafe).</p>
+<p><strong>Catatan:</strong> Menyelesaikan kasus konkret dua sifat pada kartu (4 jenis x 13 nilai = 52) dan titik kisi bulat (x mod 2, y mod 2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membangun sarang pasangan (atribut A, atribut B) pada masalah geometri maupun kombinatorika.</p>
+<h4>Poin bahasan</h4><p>Contoh titik tengah bilangan bulat: k = 2 x 2 = 4 sarang paritas -&gt; N_min = 5 titik.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua titik (x1, y1) dan (x2, y2) memiliki titik tengah bulat tepat ketika x1 ≡ x2 (mod 2) DAN y1 ≡ y2 (mod 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar semua 4 kombinasi paritas: (genap, genap), (genap, ganjil), (ganjil, genap), (ganjil, ganjil).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 5 titik berkoordinat bulat (x, y) di bidang Kartesius, karena hanya ada 4 kombinasi paritas (k_1 = 2, k_2 = 2 -&gt; k = 4), pasti ada 2 titik yang se-paritas sehingga titik tengahnya berkoordinat bulat! Latihan: Jika ada titik di ruang 3D (x, y, z) dengan koordinat bulat, berapa minimal titik agar pasti ada 2 titik bertitik tengah bulat? Kunci: k = 2 x 2 x 2 = 8 sarang -&gt; N_min = 9 titik.</p>
+<h4>Batas Cakupan</h4><p>Penggabungan 2 atribut (plus 1 ekstensi 3D di latihan).</p>
+<h4>Keterkaitan</h4><p>Mempraktikkan Subbab A sebelum verifikasi Subbab C. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya mengecek paritas x saja dan melupakan paritas y.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada kalender lahir.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk orang/bulan di kalender lahir (M51).</p>
-<h4>Poin bahasan</h4><p>Materi M51: definisi bulan, kuantitas orang, eksistensi minimal (sarang merpati dengan dua syarat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M51: ceil(N/k), wadah k=5 (bulan), objek N=23 (orang di kalender lahir).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M51: tetapkan bulan k=5, petakan orang, hitung ceil(23/5)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kalender lahir: N=23, k=5 bulan -&gt; ceil=5. Tentukan batas minimal bagi 4 orang/sarang: kunci 16.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|kalender |M50]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kalender lahir.</p>
-<h4>Keterkaitan</h4><p>Bab 9B -&gt; Bab 9D (M51). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M51: memakai floor bukannya ceil atau menukar orang dengan bulan (kalender lahir).</p>
+<p><strong>Catatan:</strong> Memverifikasi ambang N_min = k_1 k_2 + 1 dengan membuat contoh tandingan yang mengisi seluruh k_1 x k_2 pasangan sekali saja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa N = k_1 k_2 belum menjamin kesamaan pada kedua atribut sekaligus.</p>
+<h4>Poin bahasan</h4><p>Contoh tandingan matriks k_1 baris x k_2 kolom (masing-masing terisi 1 objek).</p>
+<h4>Definisi &amp; notasi</h4><p>Sebanyak k_1 k_2 objek dapat terdistribusi unik ke setiap sel tabel tanpa ada satu pun tumbukan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun contoh tandingan dalam bentuk tabel 2 dimensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kasus titik kisi 2D, 4 titik {(0,0), (0,1), (1,0), (1,1)} tidak memiliki satu pun pasangan dengan titik tengah bulat (semuanya bernilai setengah). Jadi N_min = 5 benar tajam! Latihan: Berapa banyak sel tabel untuk atribut ukuran baju (S,M,L) dan warna (hitam, putih, biru, merah)? Kunci: 3 x 4 = 12 sel (12 orang bisa memakai kombinasi unik semua).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada pembuktian ketajaman batas dua syarat.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab B sebelum simpulan Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Memeriksa hanya satu baris tabel sehingga tidak menyadari k_1 x k_2 berbeda dari k_1 + k_2.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk ikan/keramba di kolam ikan (M52).</p>
-<h4>Poin bahasan</h4><p>Materi M52: definisi keramba, kuantitas ikan, eksistensi minimal (sarang merpati dengan dua syarat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M52: ceil(N/k), wadah k=6 (keramba), objek N=31 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M52: tetapkan keramba k=6, petakan ikan, hitung ceil(31/6)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kolam ikan: N=31, k=6 keramba -&gt; ceil=6. Tentukan batas minimal bagi 5 ikan/sarang: kunci 25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|kolam ika|M51]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 9C -&gt; Bab 9E (M52). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M52: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Merangkum bahwa untuk target r objek sama pada dua atribut, rumusnya menjadi N_min = (k_1 x k_2)(r - 1) + 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung generalisasi dua syarat untuk sembarang nilai r &gt;= 2.</p>
+<h4>Poin bahasan</h4><p>Rumus terpadu: k = k_1 x k_2; r = ceil(N / k); N_min = k(r - 1) + 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Semakin banyak atribut yang digabungkan, jumlah sarang tumbuh secara perkalian sehingga N_min melonjak cepat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung k gabungan dulu sampai selesai, baru masukkan ke rumus generalisasi Bab 3.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 2 atribut: k_1 = 4 (fakultas) dan k_2 = 2 (jalur masuk) -&gt; k = 8 sarang. Agar pasti ada 3 mahasiswa sama fakultas DAN jalur masuk, N_min = 8(3 - 1) + 1 = 17 mahasiswa. Latihan: Hitung untuk 12 bulan x 2 shift kerja dengan target 4 pegawai sama. Kunci: k = 24 -&gt; 24(3) + 1 = 73 pegawai.</p>
+<h4>Batas Cakupan</h4><p>Khusus penggabungan atribut independen.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan simpulan formal Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan (r - 1) terhadap masing-masing k_1 dan k_2 sehingga mendapat k_1 k_2 (r - 1)^2 + 1.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada laci kaus kaki.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk kaus kaki/warna di laci kaus kaki (M53).</p>
-<h4>Poin bahasan</h4><p>Materi M53: definisi warna, kuantitas kaus kaki, eksistensi minimal (sarang merpati dengan dua syarat).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M53: ceil(N/k), wadah k=7 (warna), objek N=16 (kaus kaki di laci kaus kaki).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M53: tetapkan warna k=7, petakan kaus kaki, hitung ceil(16/7)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus laci kaus kaki: N=16, k=7 warna -&gt; ceil=3. Tentukan batas minimal bagi 2 kaus kaki/sarang: kunci 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|laci kaus|M52]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di laci kaus kaki.</p>
-<h4>Keterkaitan</h4><p>Bab 9D -&gt; Bab 10 (M53). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M53: memakai floor bukannya ceil atau menukar kaus kaki dengan warna (laci kaus kaki).</p>
+<p><strong>Catatan:</strong> Menyajikan format bukti tertulis standar untuk persoalan sarang merpati dua syarat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun argumen yang menyebutkan definisi kedua atribut, hasil kali k, serta jaminan kesamaan ganda.</p>
+<h4>Poin bahasan</h4><p>Struktur: (1) Atribut 1 (k_1) &amp; Atribut 2 (k_2); (2) Total sarang k = k_1 k_2; (3) Kesimpulan ceil(N/k).</p>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan harus memuat kata penghubung 'DAN' (keduanya sama sekaligus), bukan 'ATAU'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa ulang kata 'dan' pada kalimat kesimpulan akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Simpulan: 'Dari 25 siswa (k = 12 bulan x 2 gender = 24), karena 25 &gt; 24, pasti terdapat minimal 2 siswa yang lahir di bulan sama DAN berjenis kelamin sama.' Latihan: Tulis simpulan untuk 100 kartu dari 4 jenis x 13 nilai (52 sarang). Kunci: Karena ceil(100/52) = 2, pasti ada minimal 2 kartu yang identik jenis DAN nilainya.</p>
+<h4>Batas Cakupan</h4><p>Menutup Bab 9 sebelum beralih ke kebalikan sarang merpati di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 10 (Kebalikan sarang merpati). Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengubah kata 'DAN' menjadi 'ATAU' pada kesimpulan dua syarat.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Kebalikan sarang merpati</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis kasus batas dan kebalikan untuk membuktikan jumlah minimal.</p>
+<p><strong>Catatan:</strong> Bab 10 membahas arah sebaliknya dari prinsip sarang merpati: menjamin keberadaan sarang kosong atau sarang berisi sedikit objek melalui syarat N &lt; k dan batas bawah floor(N/k).</p>
 <details>
 <summary><h3>A. Menjamin ada sarang kosong</h3></summary>
-<p><strong>Catatan:</strong> Analisis menjamin ada sarang kosong pada peta kota.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai menjamin ada sarang kosong untuk titik/wilayah di peta kota (M55).</p>
-<h4>Poin bahasan</h4><p>Uraian M55: definisi wilayah, kuantitas titik, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M55: ceil(N/k), wadah k=3 (wilayah), objek N=16 (titik di peta kota).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M55: tetapkan wilayah k=3, petakan titik, hitung ceil(16/3)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus peta kota: N=16, k=3 wilayah -&gt; ceil=6. Tentukan batas minimal bagi 5 titik/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|peta kota|M54]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di peta kota.</p>
-<h4>Keterkaitan</h4><p>Bab 9 -&gt; Bab 10B (M55). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M55: memakai floor bukannya ceil atau menukar titik dengan wilayah (peta kota).</p>
+<p><strong>Catatan:</strong> Memahami syarat tegas N &lt; k agar sekurang-kurangnya satu sarang (bahkan minimal k - N sarang) pasti tidak terisi objek sama sekali.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah minimum sarang kosong dari pasangan (N, k) ketika N &lt; k.</p>
+<h4>Poin bahasan</h4><p>Ketidaksamaan N &lt; k; jaminan minimal k - N sarang kosong; floor(N/k) = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika N objek ditempatkan ke dalam k sarang dengan N &lt; k, maka pasti terdapat minimal k - N sarang kosong. Lebih umum, pasti ada minimal satu sarang yang memuat paling banyak floor(N/k) objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan N &lt; k; (2) hitung selisih k - N; (3) simpulkan minimal k - N sarang kosong. Bila N &gt;= k, hitung floor(N/k) untuk batas atas minimum isi satu sarang.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebanyak 5 berkas proyek disimpan pada 8 map berbeda (N = 5, k = 8). Karena 5 &lt; 8, pasti terdapat minimal 8 - 5 = 3 map kosong. Latihan: Jika 9 sepeda diparkir di 12 rak, berapa minimal rak yang pasti kosong? Kunci: 12 - 9 = 3 rak kosong.</p>
+<h4>Batas Cakupan</h4><p>Tidak menuntut sarang mana saja yang kosong; semua objek bisa menumpuk di satu sarang.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 10 sebagai kebalikan langsung Bab 1-3 menuju contoh pembanding di Subbab B. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan syarat N &gt; k atau ceil(N/k) untuk menjamin sarang kosong, padahal syarat sarang kosong adalah N &lt; k.</p>
 </details>
 <details>
 <summary><h3>B. Contoh pembanding</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh pembanding pada apotek.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh pembanding untuk resep/loket di apotek (M56).</p>
-<h4>Poin bahasan</h4><p>Uraian M56: definisi loket, kuantitas resep, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M56: ceil(N/k), wadah k=4 (loket), objek N=10 (resep di apotek).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M56: tetapkan loket k=4, petakan resep, hitung ceil(10/4)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus apotek: N=10, k=4 loket -&gt; ceil=3. Tentukan batas minimal bagi 2 resep/sarang: kunci 5.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|apotek|M55]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di apotek.</p>
-<h4>Keterkaitan</h4><p>Bab 10A -&gt; Bab 10C (M56). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M56: memakai floor bukannya ceil atau menukar resep dengan loket (apotek).</p>
+<p><strong>Catatan:</strong> Membandingkan kasus N &lt; k (sarang kosong pasti ada) dengan kasus N = k dan N &gt; k (sarang kosong tidak lagi dijamin).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuat contoh tandingan saat N &gt;= k yang meniadakan sarang kosong.</p>
+<h4>Poin bahasan</h4><p>Distribusi merata satu-satu saat N = k; kasus batas N = k - 1 vs N = k.</p>
+<h4>Definisi &amp; notasi</h4><p>Apabila N &gt;= k, selalu mungkin mengisi setiap sarang minimal 1 objek (contoh: 1 objek di tiap k - 1 sarang pertama dan sisanya N - (k - 1) di sarang terakhir).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji dua skenario: (a) N = k - 1 wajib menyisakan minimal 1 kosong; (b) N = k bisa diisi 1-1-1-...-1 sehingga 0 kosong.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan 7 hari dalam seminggu (k = 7): jika ada 6 piket (N = 6 &lt; 7), minimal 1 hari pasti kosong. Jika ada 7 piket (N = 7), bisa tepat 1 piket per hari sehingga tak ada hari kosong. Latihan: Buat contoh yang membuat 10 bola di 5 kotak tidak memiliki kotak kosong. Kunci: Letakkan 2 bola di setiap kotak (total 10, 0 kosong).</p>
+<h4>Batas Cakupan</h4><p>Menekankan peran contoh pembanding pada kasus batas N = k.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan batas bawah rata-rata di Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menganggap selama N tidak terlalu besar pasti masih tersisa minimal satu wadah kosong.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk pegawai/lantai di lift gedung (M57).</p>
-<h4>Poin bahasan</h4><p>Uraian M57: definisi lantai, kuantitas pegawai, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M57: ceil(N/k), wadah k=5 (lantai), objek N=18 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M57: tetapkan lantai k=5, petakan pegawai, hitung ceil(18/5)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus lift gedung: N=18, k=5 lantai -&gt; ceil=4. Tentukan batas minimal bagi 3 pegawai/sarang: kunci 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|lift gedu|M56]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 10B -&gt; Bab 10D (M57). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M57: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Memverifikasi jaminan sarang sedikit dengan pembulatan ke bawah floor(N/k) agar klaim tetap benar secara matematis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan eksistensi sarang berisi &lt;= floor(N/k) menggunakan kontradiksi.</p>
+<h4>Poin bahasan</h4><p>Rata-rata N/k; pembulatan bawah floor(N/k) vs pembulatan atas ceil(N/k).</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti kontradiksi: andaikan setiap sarang berisi &gt;= floor(N/k) + 1 objek. Maka total objek &gt;= k * (floor(N/k) + 1) &gt; k * (N/k) = N, kontradiksi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung q = floor(N/k), lalu simpulkan: 'Pasti ada minimal satu sarang berisi paling banyak q objek, dan minimal satu sarang berisi paling sedikit ceil(N/k) objek.'</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 25 siswa di 4 kelompok diskusi (N = 25, k = 4): floor(25/4) = 6 dan ceil(25/4) = 7. Pasti ada minimal 1 kelompok berisi &lt;= 6 siswa dan minimal 1 kelompok berisi &gt;= 7 siswa. Latihan: Tentukan kedua batas untuk N = 19 dan k = 5. Kunci: Paling banyak floor(19/5) = 3 dan paling sedikit ceil(19/5) = 4.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk seluruh bilangan bulat tak negatif N dan k &gt;= 1.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan pandangan atas-bawah sebelum penarikan simpulan Subbab D. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menukar floor dan ceil sehingga keliru menulis 'pasti ada sarang berisi &lt;= ceil(N/k)' sebagai batas ketat.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada kebun apel.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk apel/peti di kebun apel (M58).</p>
-<h4>Poin bahasan</h4><p>Uraian M58: definisi peti, kuantitas apel, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M58: ceil(N/k), wadah k=6 (peti), objek N=25 (apel di kebun apel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M58: tetapkan peti k=6, petakan apel, hitung ceil(25/6)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kebun apel: N=25, k=6 peti -&gt; ceil=5. Tentukan batas minimal bagi 4 apel/sarang: kunci 19.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|kebun ape|M57]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kebun apel.</p>
-<h4>Keterkaitan</h4><p>Bab 10C -&gt; Bab 10E (M58). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M58: memakai floor bukannya ceil atau menukar apel dengan peti (kebun apel).</p>
+<p><strong>Catatan:</strong> Menyusun kalimat kesimpulan kebalikan sarang merpati yang memisahkan jaminan kosong (N &lt; k) dan jaminan minimum isi (N &gt;= k).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih frasa 'paling banyak' untuk floor(N/k) dan 'minimal k - N kosong' untuk N &lt; k.</p>
+<h4>Poin bahasan</h4><p>Kalimat eksistensi batas atas isi sarang.</p>
+<h4>Definisi &amp; notasi</h4><p>Bentuk ganda prinsip: min(isi) &lt;= floor(N/k) &lt;= N/k &lt;= ceil(N/k) &lt;= max(isi).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis nilai N, k, bandingkan keduanya, lalu tuliskan ketidaksamaan nilai minimum atau jumlah sarang kosong.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika 14 pertanyaan dibagi ke 18 kartu kuis (N = 14 &lt; 18), maka min(isi) &lt;= floor(14/18) = 0 dan minimal 18 - 14 = 4 kartu tidak memuat pertanyaan. Latihan: Tulis simpulan untuk 14 pertanyaan di 6 kartu. Kunci: Karena floor(14/6) = 2, pasti ada minimal 1 kartu berisi paling banyak 2 pertanyaan (dan minimal 1 kartu berisi paling sedikit ceil(14/6) = 3).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada perumusan kalimat logis yang bebas ambiguitas.</p>
+<h4>Keterkaitan</h4><p>Menjembatani teori ke latihan identifikasi sarang Subbab E. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis 'pasti ada tepat k - N sarang kosong' padahal jumlah kosong bisa lebih banyak (hingga k - 1).</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada gudang paket.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk kardus/zona di gudang paket (M59).</p>
-<h4>Poin bahasan</h4><p>Uraian M59: definisi zona, kuantitas kardus, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M59: ceil(N/k), wadah k=7 (zona), objek N=37 (kardus di gudang paket).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M59: tetapkan zona k=7, petakan kardus, hitung ceil(37/7)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus gudang paket: N=37, k=7 zona -&gt; ceil=6. Tentukan batas minimal bagi 5 kardus/sarang: kunci 29.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|gudang pa|M58]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di gudang paket.</p>
-<h4>Keterkaitan</h4><p>Bab 10D -&gt; Bab 10F (M59). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M59: memakai floor bukannya ceil atau menukar kardus dengan zona (gudang paket).</p>
+<p><strong>Catatan:</strong> Melatih pembaca menentukan objek N dan sarang k pada soal yang menanyakan slot kosong atau jumlah paling sedikit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan objek yang diisi dari slot yang bisa dibiarkan kosong.</p>
+<h4>Poin bahasan</h4><p>Slot/ruang/jadwal = sarang k; item/peserta/tugas = objek N.</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat utama: setiap objek hanya boleh masuk tepat satu sarang; sarang kosong berarti tidak menerima objek sama sekali.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa: bila soal bertanya 'berapa minimal X kosong', maka X adalah sarang (k).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada soal '11 buku diletakkan di 15 laci; buktikan minimal 4 laci kosong', objeknya buku (N = 11) dan sarangnya laci (k = 15), sehingga kosong &gt;= 15 - 11 = 4. Latihan: Tentukan N, k, dan batas sarang kosong untuk '20 tugas dibagikan ke 25 relawan'. Kunci: N = 20, k = 25, minimal 5 relawan tidak mendapat tugas.</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup kasus satu objek boleh digandakan ke beberapa sarang.</p>
+<h4>Keterkaitan</h4><p>Memperkuat akurasi sebelum pemeriksaan batas di Subbab F. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menghitung objek sebagai sarang sehingga memperoleh selisih negatif.</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada rak majalah.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk edisi/tahun di rak majalah (M60).</p>
-<h4>Poin bahasan</h4><p>Uraian M60: definisi tahun, kuantitas edisi, eksistensi minimal (kebalikan sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M60: ceil(N/k), wadah k=8 (tahun), objek N=19 (edisi di rak majalah).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M60: tetapkan tahun k=8, petakan edisi, hitung ceil(19/8)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus rak majalah: N=19, k=8 tahun -&gt; ceil=3. Tentukan batas minimal bagi 2 edisi/sarang: kunci 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kebalikan sarang|rak majal|M59]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak majalah.</p>
-<h4>Keterkaitan</h4><p>Bab 10E -&gt; Bab 11 (M60). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M60: memakai floor bukannya ceil atau menukar edisi dengan tahun (rak majalah).</p>
+<p><strong>Catatan:</strong> Meninjau ulang apakah terdapat objek yang wajib mengisi lebih dari satu sarang atau sarang yang sudah terisi sebelumnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyesuaikan N efektif bila sebagian sarang sudah pasti terisi atau ada syarat minimal 1 objek per sarang.</p>
+<h4>Poin bahasan</h4><p>N sisa vs k sisa; pengurangan kapasitas awal.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika s sarang sudah diisi sebelumnya oleh masing-masing 1 objek dari total N, sisa pemeriksaan sarang kosong memakai N' = N - s dan k' = k - s (tetap N' - k' = N - k).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kurangi dulu objek dan sarang yang terikat kontrak tetap, lalu uji ketidaksamaan pada sisanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 10 ruangan (k = 10), 2 ruangan dipakai khusus staf (s = 2). Tersisa 8 ruangan bagi 5 rapat (N' = 5 &lt; k' = 8), maka minimal 3 ruangan pasti kosong. Latihan: Bila dari 12 loker, 3 sudah terkunci dan ada 10 tas baru, apakah masih pasti ada loker kosong? Kunci: Tidak, karena N' = 10 &gt; k' = 9; justru pasti ada minimal 1 loker berisi &gt;= 2 tas.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 10 mengenai validasi jumlah objek dan sarang pada kebalikan prinsip.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 10 sebelum katalog kesalahan umum di Bab 11. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Melupakan sarang yang sudah dipesan atau tidak boleh digunakan dalam perhitungan k.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan umum sarang merpati</h2></summary>
-<p><strong>Catatan:</strong> Mengenali kesalahan salah tukar objek-sarang atau salah pembulatan.</p>
+<p><strong>Catatan:</strong> Bab 11 membedah kesalahan yang paling sering terjadi saat menerapkan prinsip sarang merpati: salah menghitung objek, salah menghitung sarang, melebihi batas simpulan, dan cara memperbaikinya.</p>
 <details>
 <summary><h3>A. Salah menghitung objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis salah menghitung objek pada studio musik.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai salah menghitung objek untuk gitar/rak di studio musik (M61).</p>
-<h4>Poin bahasan</h4><p>Fokus M61: definisi rak, kuantitas gitar, eksistensi minimal (kesalahan umum sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M61: ceil(N/k), wadah k=3 (rak), objek N=13 (gitar di studio musik).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M61: tetapkan rak k=3, petakan gitar, hitung ceil(13/3)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus studio musik: N=13, k=3 rak -&gt; ceil=5. Tentukan batas minimal bagi 4 gitar/sarang: kunci 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kesalahan umum s|studio mu|M60]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di studio musik.</p>
-<h4>Keterkaitan</h4><p>Bab 10 -&gt; Bab 11B (M61). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M61: memakai floor bukannya ceil atau menukar gitar dengan rak (studio musik).</p>
+<p><strong>Catatan:</strong> Mendeteksi kesalahan akibat memasukkan objek di luar himpunan sasaran atau gagal menghitung kasus ganda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan kelebihan atau kekurangan 1-2 unit dalam penentuan N.</p>
+<h4>Poin bahasan</h4><p>Cacah total elemen; syarat 'paling sedikit satu pasang' vs 'tepat k objek'.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan paling sering pada soal pengambilan buta: berhenti pada N = k padahal jaminan baru berlaku mulai N = k + 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan angka N hasil bacaan dengan jumlah kategori k: uji skenario terburuk saat semua objek tersebar merata.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam laci berisi 4 pasang kaus kaki (2 putih, 2 hitam, 2 biru, 2 merah; k = 4 warna), mengambil 4 kaus kaki belum menjamin sepasang warna sama (bisa 1 putih, 1 hitam, 1 biru, 1 merah). Jumlah minimum yang benar adalah N = 5. Latihan: Berapa banyak kartu minimal dari dek 52 kartu (4 jenis) agar pasti ada 2 kartu sejenis? Kunci: N = 4 + 1 = 5 kartu.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada kesalahan penentuan nilai N.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 11 menuju kesalahan penentuan k di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira total semua benda di wadah (misalnya 8 kaus kaki) adalah nilai N yang dibutuhkan.</p>
 </details>
 <details>
 <summary><h3>B. Salah menghitung sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis salah menghitung sarang pada papan catur.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai salah menghitung sarang untuk bidak/petak di papan catur (M62).</p>
-<h4>Poin bahasan</h4><p>Fokus M62: definisi petak, kuantitas bidak, eksistensi minimal (kesalahan umum sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M62: ceil(N/k), wadah k=4 (petak), objek N=22 (bidak di papan catur).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M62: tetapkan petak k=4, petakan bidak, hitung ceil(22/4)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus papan catur: N=22, k=4 petak -&gt; ceil=6. Tentukan batas minimal bagi 5 bidak/sarang: kunci 17.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kesalahan umum s|papan cat|M61]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di papan catur.</p>
-<h4>Keterkaitan</h4><p>Bab 11A -&gt; Bab 11C (M62). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M62: memakai floor bukannya ceil atau menukar bidak dengan petak (papan catur).</p>
+<p><strong>Catatan:</strong> Mencegah kesalahan akibat melupakan kategori nol, kategori gabungan, atau tanggal kabisat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendaftar lengkap seluruh nilai mungkin pemetaan agar k tidak meleset.</p>
+<h4>Poin bahasan</h4><p>Batas 0 hingga m-1; tahun biasa (365) vs kabisat (366); angka 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai k adalah kardinalitas kodomain yang benar-benar mungkin dicapai oleh fungsi f: Objek -&gt; Sarang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan nilai terkecil dan nilai terbesar yang mungkin bagi label sarang, lalu hitung (maks - min) + 1 (kecuali ada nilai mustahil).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada soal sisa pembagian dengan 7, siswa sering menulis k = 6 karena lupa sisa 0; nilai yang benar adalah k = 7 ({0, 1, 2, 3, 4, 5, 6}). Pada graf sederhana n simpul, walau rentang derajat 0 hingga n - 1 berjumlah n, derajat 0 dan n - 1 tak mungkin ada bersamaan sehingga k efektif = n - 1. Latihan: Berapa k untuk jumlah digit satuan suatu bilangan bulat? Kunci: k = 10 ({0, 1, ..., 9}).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada ketelitian enumerasi kodomain k.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju bahaya melebihi batas klaim di Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menghitung (maks - min) tanpa menambahkan 1, atau mengabaikan label 0.</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan melebihi batas</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan melebihi batas pada meja kafe.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai menyimpulkan melebihi batas untuk gelas/nampan di meja kafe (M63).</p>
-<h4>Poin bahasan</h4><p>Fokus M63: definisi nampan, kuantitas gelas, eksistensi minimal (kesalahan umum sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M63: ceil(N/k), wadah k=5 (nampan), objek N=13 (gelas di meja kafe).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M63: tetapkan nampan k=5, petakan gelas, hitung ceil(13/5)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus meja kafe: N=13, k=5 nampan -&gt; ceil=3. Tentukan batas minimal bagi 2 gelas/sarang: kunci 6.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kesalahan umum s|meja kafe|M62]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di meja kafe.</p>
-<h4>Keterkaitan</h4><p>Bab 11B -&gt; Bab 11D (M63). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M63: memakai floor bukannya ceil atau menukar gelas dengan nampan (meja kafe).</p>
+<p><strong>Catatan:</strong> Menghindari klaim berlebih seperti menentukan identitas sarang, menyimpulkan pemerataan, atau mengganti 'minimal' menjadi 'tepat'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merevisi kalimat simpulan yang melampaui jaminan prinsip sarang merpati.</p>
+<h4>Poin bahasan</h4><p>Eksistensi vs konstruksi; 'minimal satu' vs 'semua'; 'sekurang-kurangnya' vs 'tepat'.</p>
+<h4>Definisi &amp; notasi</h4><p>Prinsip hanya menjamin max(isi) &gt;= ceil(N/k) dan min(isi) &lt;= floor(N/k), tidak lebih ketat dari itu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ganti setiap klaim spesifik dengan frasa logis 'terdapat minimal satu sarang yang memuat sekurang-kurangnya ...'.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan 10 siswa di 3 kelas (ceil(10/3) = 4), pernyataan salah adalah 'setiap kelas berisi 4 siswa' atau 'ada tepat satu kelas berisi 4 siswa'. Pernyataan benar: 'minimal ada satu kelas berisi sekurang-kurangnya 4 siswa'. Latihan: Perbaiki klaim 'dari 367 orang pasti ada dua yang lahir 1 Januari'. Kunci: 'Pasti ada minimal dua orang yang lahir pada tanggal dan bulan yang sama (tidak harus 1 Januari).'</p>
+<h4>Batas Cakupan</h4><p>Evaluasi ketepatan semantik kalimat bukti.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan langkah perbaikan sistematis di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan sarang tertentu pasti berisi lebih dari satu objek tanpa bukti tambahan.</p>
 </details>
 <details>
 <summary><h3>D. Cara memperbaiki</h3></summary>
-<p><strong>Catatan:</strong> Analisis cara memperbaiki pada kalender lahir.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai cara memperbaiki untuk orang/bulan di kalender lahir (M64).</p>
-<h4>Poin bahasan</h4><p>Fokus M64: definisi bulan, kuantitas orang, eksistensi minimal (kesalahan umum sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M64: ceil(N/k), wadah k=6 (bulan), objek N=19 (orang di kalender lahir).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M64: tetapkan bulan k=6, petakan orang, hitung ceil(19/6)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kalender lahir: N=19, k=6 bulan -&gt; ceil=4. Tentukan batas minimal bagi 3 orang/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kesalahan umum s|kalender |M63]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kalender lahir.</p>
-<h4>Keterkaitan</h4><p>Bab 11C -&gt; Bab 11E (M64). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M64: memakai floor bukannya ceil atau menukar orang dengan bulan (kalender lahir).</p>
+<p><strong>Catatan:</strong> Menerapkan daftar periksa 4 langkah untuk mendiagnosis dan memperbaiki argumen sarang merpati yang keliru.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memperbaiki solusi salah secara terstruktur dari definisi N hingga kalimat akhir.</p>
+<h4>Poin bahasan</h4><p>Audit N, audit k, audit sifat terpetakan, audit frasa simpulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Skenario terburuk (worst-case adversary): bayangkan lawan yang berusaha menyebar objek semerata mungkin; prinsip tetap berlaku hanya jika lawan tetap gagal.</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Definisikan objek N. 2. Definisikan sarang k (cek 0 dan kasus mustahil). 3. Hitung ceil(N/k) atau floor(N/k). 4. Tulis kalimat dengan kata 'minimal'.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim awal: 'Ambil 6 kaus kaki dari 3 warna pasti dapat 3 warna sama.' Audit: k = 3, untuk 3 sama perlu ceil(N/3) &gt;= 3, yakni N &gt;= 2(3) + 1 = 7. Dengan N = 6 lawan bisa memberi (2, 2, 2). Perbaikan: butuh minimal 7 kaus kaki. Latihan: Gunakan audit adversary untuk memperbaiki '5 siswa pasti menghasilkan 3 siswa sejenis kelamin'. Kunci: k = 2, ceil(5/2) = 3; klaim ini justru benar!</p>
+<h4>Batas Cakupan</h4><p>Metode perbaikan umum untuk soal dasar dan generalisasi.</p>
+<h4>Keterkaitan</h4><p>Menguatkan kehandalan sebelum cek akhir jumlah objek di Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Langsung mengganti rumus tanpa memeriksa apakah pemetaan N -&gt; k sudah benar.</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk ikan/keramba di kolam ikan (M65).</p>
-<h4>Poin bahasan</h4><p>Fokus M65: definisi keramba, kuantitas ikan, eksistensi minimal (kesalahan umum sarang merpati).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M65: ceil(N/k), wadah k=7 (keramba), objek N=30 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M65: tetapkan keramba k=7, petakan ikan, hitung ceil(30/7)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus kolam ikan: N=30, k=7 keramba -&gt; ceil=5. Tentukan batas minimal bagi 4 ikan/sarang: kunci 22.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kesalahan umum s|kolam ika|M64]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 11D -&gt; Bab 12 (M65). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M65: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Menutup Bab 11 dengan verifikasi apakah ada objek ganda yang terhitung dua kali atau objek kosong yang ikut masuk N.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan setiap item N adalah entitas berbeda yang masing-masing masuk ke tepat satu sarang.</p>
+<h4>Poin bahasan</h4><p>Unikitas objek; larangan menghitung satu objek ke dua sarang berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Jumlah objek di semua sarang harus memenuhi Sigma |S_i| = N tanpa irisan ganda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji total penjumlahan skenario terburuk: apakah jumlah maksimum di bawah target memang sama dengan k(m - 1)?</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk memastikan 4 bola berwarna sama dari k = 5 warna, skenario terburuk adalah 3 bola per warna = 5 x 3 = 15 bola. Menambah 1 bola menjadi N = 16 wajib mematahkan skenario terburuk. Latihan: Jika satu warna hanya punya 2 bola di dalam kotak, apakah N tetap 16? Kunci: Tidak; kapasitas warna itu hanya 2, sehingga skenario terburuk menjadi 2 + 4(3) = 14, dan cukup N = 15 bola.</p>
+<h4>Batas Cakupan</h4><p>Menangani kasus batas kapasitas terbatas per sarang.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 sebagai bekal memasuki latihan bentuk dasar di Bab 12. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan batas stok maksimal pada salah satu warna/sarang saat menghitung N - 1.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Latihan bentuk dasar</h2></summary>
-<p><strong>Catatan:</strong> Menyediakan latihan bentuk dasar n+1 ke n pada berbagai skenario.</p>
+<p><strong>Catatan:</strong> Bab 12 menyediakan paket latihan bertahap untuk bentuk dasar prinsip sarang merpati (N &gt; k), mulai dari soal sederhana, dua syarat, campuran, pembahasan lengkap, hingga penulisan simpulan.</p>
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal sederhana pada rak sepatu.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai soal sederhana untuk sepatu/ukuran di rak sepatu (M67).</p>
-<h4>Poin bahasan</h4><p>Inti M67: definisi ukuran, kuantitas sepatu, eksistensi minimal (latihan bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M67: ceil(N/k), wadah k=3 (ukuran), objek N=10 (sepatu di rak sepatu).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M67: tetapkan ukuran k=3, petakan sepatu, hitung ceil(10/3)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di rak sepatu, 3 ukuran menampung 4 sepatu: pasti ada &gt;=2 sepatu sama. Uji 7 ukuran: minimum objek = 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan bentuk d|rak sepat|M66]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak sepatu.</p>
-<h4>Keterkaitan</h4><p>Bab 11 -&gt; Bab 12B (M67). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M67: memakai floor bukannya ceil atau menukar sepatu dengan ukuran (rak sepatu).</p>
+<p><strong>Catatan:</strong> Melatih identifikasi cepat N, k, dan N &gt; k pada soal kontekstual satu syarat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan minimal 3 soal bentuk dasar tanpa bimbingan.</p>
+<h4>Poin bahasan</h4><p>Konteks benda, warna, hari, dan sisa bagi sederhana.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap kali N &gt;= k + 1, jaminan minimal 2 objek berbagi satu sarang berlaku otomatis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan satu baris: N = ..., k = ..., karena N &gt; k maka pasti ada minimal 2 [objek] di satu [sarang].</p>
+<h4>Contoh &amp; latihan</h4><p>Soal 1: 15 penumpang naik 14 kursi; apakah pasti ada 1 kursi dipakai &gt;= 2 penumpang? (Ya, 15 &gt; 14). Soal 2: Berapa minimal kelereng diambil dari 6 warna berbeda agar pasti ada 2 sewarna? (6 + 1 = 7). Latihan: 9 burung bertengger di 8 dahan, apa kesimpulan pastinya? Kunci: Minimal ada satu dahan yang dihinggapi sekurang-kurangnya 2 burung.</p>
+<h4>Batas Cakupan</h4><p>Khusus kasus batas 2 objek per sarang.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 12 menuju soal dua syarat di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira soal sederhana membutuhkan kombinasi atau permutasi.</p>
 </details>
 <details>
 <summary><h3>B. Soal dua syarat</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal dua syarat pada peta kota.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai soal dua syarat untuk titik/wilayah di peta kota (M68).</p>
-<h4>Poin bahasan</h4><p>Inti M68: definisi wilayah, kuantitas titik, eksistensi minimal (latihan bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M68: ceil(N/k), wadah k=4 (wilayah), objek N=18 (titik di peta kota).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M68: tetapkan wilayah k=4, petakan titik, hitung ceil(18/4)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di peta kota, 4 wilayah menampung 5 titik: pasti ada &gt;=2 titik sama. Uji 8 wilayah: minimum objek = 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan bentuk d|peta kota|M67]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di peta kota.</p>
-<h4>Keterkaitan</h4><p>Bab 12A -&gt; Bab 12C (M68). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M68: memakai floor bukannya ceil atau menukar titik dengan wilayah (peta kota).</p>
+<p><strong>Catatan:</strong> Melatih pemecahan soal yang menggabungkan dua atribut independen sebagai satu sarang pasangan terurut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung k = k_1 x k_2 lalu menerapkan N &gt;= k + 1.</p>
+<h4>Poin bahasan</h4><p>Pasangan kategori (A, B); total sarang perkalian.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk dua atribut berukuran k_1 dan k_2 yang seluruh kombinasinya mungkin, jumlah sarang adalah k = k_1 * k_2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar ukuran atribut pertama, atribut kedua, kalikan untuk k, lalu tambah 1 bila mencari N minimum.</p>
+<h4>Contoh &amp; latihan</h4><p>Kartu identitas memakai 2 pilihan shift (pagi/malam) dan 3 pilihan warna tali (merah/biru/hijau), sehingga k = 2 x 3 = 6. Minimal ada 7 peserta agar pasti ada 2 peserta bershift dan bertali sama. Latihan: Bila ada 4 jurusan dan 2 jenjang (D3/S1), berapa minimal mahasiswa agar ada 2 berjurusan dan berjenjang sama? Kunci: k = 4 x 2 = 8, maka N = 9 mahasiswa.</p>
+<h4>Batas Cakupan</h4><p>Atribut gabungan yang keduanya mungkin terjadi.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan k_1 + k_2 alih-alih mengalikannya.</p>
 </details>
 <details>
 <summary><h3>C. Soal campuran</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal campuran pada apotek.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai soal campuran untuk resep/loket di apotek (M69).</p>
-<h4>Poin bahasan</h4><p>Inti M69: definisi loket, kuantitas resep, eksistensi minimal (latihan bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M69: ceil(N/k), wadah k=5 (loket), objek N=28 (resep di apotek).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M69: tetapkan loket k=5, petakan resep, hitung ceil(28/5)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di apotek, 5 loket menampung 6 resep: pasti ada &gt;=2 resep sama. Uji 9 loket: minimum objek = 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan bentuk d|apotek|M68]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di apotek.</p>
-<h4>Keterkaitan</h4><p>Bab 12B -&gt; Bab 12D (M69). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M69: memakai floor bukannya ceil atau menukar resep dengan loket (apotek).</p>
+<p><strong>Catatan:</strong> Menguji kemampuan memilih strategi (sisa bagi, tanggal, dua syarat, atau kebalikan sarang kosong) dalam satu paket soal acak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan mana soal yang memakai N &gt; k dan mana yang memakai N &lt; k.</p>
+<h4>Poin bahasan</h4><p>Identifikasi tipe masalah dari kata kunci 'minimal 2 sama' vs 'minimal ada kosong'.</p>
+<h4>Definisi &amp; notasi</h4><p>Pemilihan model berdasarkan pertanyaan: tumbukan (N &gt; k) atau kekosongan (N &lt; k).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai kata kunci terlebih dahulu sebelum menulis angka N dan k.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal A: Dari 8 bilangan bulat sembarang, tunjukkan ada 2 berselisih kelipatan 7 (k = 7 sisa bagi, N = 8 &gt; 7). Soal B: 6 tugas diberikan ke 9 siswa; buktikan minimal 3 siswa bebas tugas (N = 6 &lt; 9, 9 - 6 = 3). Latihan: 13 peserta memiliki bulan lahir berbeda? Kunci: Mustahil, karena k = 12 dan N = 13 &gt; 12.</p>
+<h4>Batas Cakupan</h4><p>Latihan diskriminasi model dasar.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan pembahasan penuh di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Langsung menerapkan N &gt; k tanpa membaca apakah soal meminta bukti sarang kosong.</p>
 </details>
 <details>
 <summary><h3>D. Pembahasan</h3></summary>
-<p><strong>Catatan:</strong> Analisis pembahasan pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai pembahasan untuk pegawai/lantai di lift gedung (M70).</p>
-<h4>Poin bahasan</h4><p>Inti M70: definisi lantai, kuantitas pegawai, eksistensi minimal (latihan bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M70: ceil(N/k), wadah k=6 (lantai), objek N=13 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M70: tetapkan lantai k=6, petakan pegawai, hitung ceil(13/6)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di lift gedung, 6 lantai menampung 7 pegawai: pasti ada &gt;=2 pegawai sama. Uji 10 lantai: minimum objek = 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan bentuk d|lift gedu|M69]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 12C -&gt; Bab 12E (M70). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M70: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Menyajikan kunci langkah demi langkah yang menampakkan pemetaan fungsi f: Objek -&gt; Sarang secara eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa pekerjaannya sendiri terhadap standar ketepatan definisi N, k, dan ketidaksamaan.</p>
+<h4>Poin bahasan</h4><p>Format jawaban: Objek, Sarang, Ketidaksamaan, Kesimpulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Jawaban dianggap lengkap bila menyertakan keempat komponen: pendefinisian N, pendefinisian k, uji N &gt; k (atau N &lt; k), dan simpulan eksistensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap komponen jawaban sendiri dengan kunci pembahasan dan tandai bagian yang belum tertulis.</p>
+<h4>Contoh &amp; latihan</h4><p>Pembahasan Soal A (8 bilangan, kelipatan 7): Objek = 8 bilangan (N = 8); Sarang = sisa bagi oleh 7 yaitu {0,1,2,3,4,5,6} (k = 7); Uji: 8 &gt; 7; Simpulan: pasti ada minimal 2 bilangan bersisa sama, sehingga selisihnya habis dibagi 7. Latihan: Apa yang kurang bila siswa hanya menulis '8 &gt; 7 jadi selesai'? Kunci: Belum mendefinisikan sarang sisa bagi dan belum menghubungkan sisa sama ke selisih habis dibagi 7.</p>
+<h4>Batas Cakupan</h4><p>Standar koreksi mandiri bentuk dasar.</p>
+<h4>Keterkaitan</h4><p>Mengarah ke perapian simpulan tertulis di Subbab E. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Melompati penjelasan hubungan antara 'berada di sarang yang sama' dan sifat yang ditanyakan soal.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada kebun apel.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk apel/peti di kebun apel (M71).</p>
-<h4>Poin bahasan</h4><p>Inti M71: definisi peti, kuantitas apel, eksistensi minimal (latihan bentuk dasar).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M71: ceil(N/k), wadah k=7 (peti), objek N=23 (apel di kebun apel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M71: tetapkan peti k=7, petakan apel, hitung ceil(23/7)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Di kebun apel, 7 peti menampung 8 apel: pasti ada &gt;=2 apel sama. Uji 11 peti: minimum objek = 12.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan bentuk d|kebun ape|M70]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kebun apel.</p>
-<h4>Keterkaitan</h4><p>Bab 12D -&gt; Bab 13 (M71). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M71: memakai floor bukannya ceil atau menukar apel dengan peti (kebun apel).</p>
+<p><strong>Catatan:</strong> Melatih penyusunan satu kalimat penutup yang ringkas, tepat, dan bebas klaim berlebih.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merangkum bukti bentuk dasar dalam satu kalimat baku Bahasa Indonesia.</p>
+<h4>Poin bahasan</h4><p>Penggunaan kata 'terdapat minimal satu', 'sekurang-kurangnya dua'.</p>
+<h4>Definisi &amp; notasi</h4><p>Kaidah kalimat: [Alasan N &gt; k] =&gt; [terdapat minimal satu sarang] =&gt; [memuat minimal dua objek dengan sifat sama].</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca ulang kalimat simpulan: apakah masih mengandung kata ambigu seperti 'semua', 'tepat', atau 'pasti di sarang X'?</p>
+<h4>Contoh &amp; latihan</h4><p>Simpulan rapi: 'Karena terdapat 9 mahasiswa dan hanya 8 kombinasi jurusan-jenjang (9 &gt; 8), pasti terdapat minimal dua mahasiswa yang memiliki jurusan dan jenjang yang sama.' Latihan: Tulis simpulan rapi untuk 5 bola masuk ke 4 keranjang. Kunci: 'Karena 5 &gt; 4, pasti terdapat minimal satu keranjang yang memuat sekurang-kurangnya dua bola.'</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 12 untuk disiplin penulisan matematis.</p>
+<h4>Keterkaitan</h4><p>Mengantar pembaca dari bentuk dasar menuju latihan generalisasi di Bab 13. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menutup bukti dengan bahasa terlalu umum seperti 'terbukti sesuai rumus'.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan generalisasi</h2></summary>
-<p><strong>Catatan:</strong> Melatih generalisasi ceil(N/k) serta penentuan N minimum = k(r-1)+1.</p>
+<p><strong>Catatan:</strong> Bab 13 melatih penerapan prinsip sarang merpati yang diperumum: mencari ceil(N/k), menentukan batas minimal N = k(m - 1) + 1, serta soal pengelompokan majemuk.</p>
 <details>
 <summary><h3>A. Soal batas k per sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal batas k per sarang pada stasiun bus.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai soal batas k per sarang untuk bus/peron di stasiun bus (M73).</p>
-<h4>Poin bahasan</h4><p>Sorotan M73: definisi peron, kuantitas bus, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M73: ceil(N/k), wadah k=3 (peron), objek N=7 (bus di stasiun bus).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M73: tetapkan peron k=3, petakan bus, hitung ceil(7/3)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi stasiun bus: 7 bus pada 3 peron menjamin ceil(7/3)=3. Soal r=2, k=3: N_min=3(1)+1=4.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|stasiun b|M72]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di stasiun bus.</p>
-<h4>Keterkaitan</h4><p>Bab 12 -&gt; Bab 13B (M73). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M73: memakai floor bukannya ceil atau menukar bus dengan peron (stasiun bus).</p>
+<p><strong>Catatan:</strong> Melatih pencarian jumlah minimum objek agar minimal satu sarang pasti memuat m objek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai rumus N_min = k(m - 1) + 1 pada berbagai konteks.</p>
+<h4>Poin bahasan</h4><p>Batas target m per sarang; jumlah wadah k.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk menjamin minimal satu sarang memuat &gt;= m objek, diperlukan minimal N = k(m - 1) + 1 objek (ekivalen ceil(N/k) &gt;= m).</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tentukan banyak wadah k; (2) tentukan target m; (3) hitung skenario terburuk k(m - 1); (4) tambahkan 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah kotak berisi kelereng 4 warna (k = 4). Untuk memastikan minimal 5 kelereng sewarna (m = 5), perlu N = 4(5 - 1) + 1 = 17 kelereng. Latihan: Berapa minimal kartu dari 4 jenis kartu remi agar pasti ada 3 kartu sejenis? Kunci: N = 4(3 - 1) + 1 = 9 kartu.</p>
+<h4>Batas Cakupan</h4><p>Diasumsikan setiap warna memiliki persediaan minimal m butir.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 13 menuju soal pengelompokan di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menghitung k x m + 1 alih-alih k(m - 1) + 1.</p>
 </details>
 <details>
 <summary><h3>B. Soal pengelompokan</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal pengelompokan pada studio musik.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai soal pengelompokan untuk gitar/rak di studio musik (M74).</p>
-<h4>Poin bahasan</h4><p>Sorotan M74: definisi rak, kuantitas gitar, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M74: ceil(N/k), wadah k=4 (rak), objek N=14 (gitar di studio musik).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M74: tetapkan rak k=4, petakan gitar, hitung ceil(14/4)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi studio musik: 14 gitar pada 4 rak menjamin ceil(14/4)=4. Soal r=3, k=4: N_min=4(2)+1=9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|studio mu|M73]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di studio musik.</p>
-<h4>Keterkaitan</h4><p>Bab 13A -&gt; Bab 13C (M74). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M74: memakai floor bukannya ceil atau menukar gitar dengan rak (studio musik).</p>
+<p><strong>Catatan:</strong> Melatih penghitungan ceil(N/k) ketika N dan k diketahui dan yang ditanyakan adalah jaminan isi terbanyak minimal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi ceil(N/k) dengan benar baik saat habis dibagi maupun bersisa.</p>
+<h4>Poin bahasan</h4><p>Fungsi atap ceil(N/k); kasus pembagian bersisa.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika N objek dibagi ke k kelompok, minimal satu kelompok memuat &gt;= ceil(N/k) objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi N dengan k. Jika sisa = 0, hasilnya tepat N/k. Jika sisa &gt; 0, bulatkan ke atas (hasil bagi bulat + 1).</p>
+<h4>Contoh &amp; latihan</h4><p>Sebanyak 100 peserta ditempatkan pada 12 ruang seminar (N = 100, k = 12). Karena 100 / 12 = 8 sisa 4, maka ceil(100/12) = 9; pasti ada ruang memuat minimal 9 peserta. Latihan: 84 dokumen disimpan di 12 map. Berapa minimal dokumen di satu map? Kunci: 84 / 12 = 7 sisa 0, sehingga ceil(84/12) = 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada ketepatan pembulatan ke atas saat sisa = 0 vs sisa &gt; 0.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menambahkan 1 pada hasil bagi bulat meskipun sisa pembagian sama dengan nol.</p>
 </details>
 <details>
 <summary><h3>C. Soal campuran</h3></summary>
-<p><strong>Catatan:</strong> Analisis soal campuran pada papan catur.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai soal campuran untuk bidak/petak di papan catur (M75).</p>
-<h4>Poin bahasan</h4><p>Sorotan M75: definisi petak, kuantitas bidak, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M75: ceil(N/k), wadah k=5 (petak), objek N=23 (bidak di papan catur).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M75: tetapkan petak k=5, petakan bidak, hitung ceil(23/5)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi papan catur: 23 bidak pada 5 petak menjamin ceil(23/5)=5. Soal r=4, k=5: N_min=5(3)+1=16.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|papan cat|M74]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di papan catur.</p>
-<h4>Keterkaitan</h4><p>Bab 13B -&gt; Bab 13D (M75). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M75: memakai floor bukannya ceil atau menukar bidak dengan petak (papan catur).</p>
+<p><strong>Catatan:</strong> Menggabungkan pencarian N_min dan ceil(N/k) bersama kasus bulan lahir, hari, serta warna terbatas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan apakah N atau m yang tidak diketahui serta menyesuaikan stok terbatas.</p>
+<h4>Poin bahasan</h4><p>Masalah invers (cari N) vs masalah langsung (cari m); kapasitas terbatas.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika sebagian sarang memiliki kapasitas c_i &lt; m - 1, kontribusi sarang tersebut pada skenario terburuk adalah c_i, bukan m - 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah tiap sarang sanggup menampung m - 1 objek sebelum mengalikan dengan k.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam tas ada 2 kaus kaki merah, 6 biru, dan 6 hitam. Berapa minimal diambil agar pasti ada 4 kaus kaki sewarna (m = 4)? Skenario terburuk: merah hanya bisa 2 (&lt; 3), biru 3, hitam 3 =&gt; total 8. Maka N_min = 8 + 1 = 9. Latihan: Jika ada 50 orang lahir dalam 12 bulan, berapa minimal orang lahir pada satu bulan yang sama? Kunci: ceil(50/12) = 5 orang.</p>
+<h4>Batas Cakupan</h4><p>Menguji fleksibilitas terhadap batasan dunia nyata.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan kunci pembahasan lengkap di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Tetap menulis 3 x 3 + 1 = 10 padahal stok warna merah hanya 2.</p>
 </details>
 <details>
 <summary><h3>D. Pembahasan</h3></summary>
-<p><strong>Catatan:</strong> Analisis pembahasan pada meja kafe.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai pembahasan untuk gelas/nampan di meja kafe (M76).</p>
-<h4>Poin bahasan</h4><p>Sorotan M76: definisi nampan, kuantitas gelas, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M76: ceil(N/k), wadah k=6 (nampan), objek N=31 (gelas di meja kafe).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M76: tetapkan nampan k=6, petakan gelas, hitung ceil(31/6)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi meja kafe: 31 gelas pada 6 nampan menjamin ceil(31/6)=6. Soal r=5, k=6: N_min=6(4)+1=25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|meja kafe|M75]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di meja kafe.</p>
-<h4>Keterkaitan</h4><p>Bab 13C -&gt; Bab 13E (M76). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M76: memakai floor bukannya ceil atau menukar gelas dengan nampan (meja kafe).</p>
+<p><strong>Catatan:</strong> Menjelaskan strategi pemecahan untuk soal langsung, invers, dan stok terbatas dengan argumen terburuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi jawaban melalui skenario maksimum tanpa target.</p>
+<h4>Poin bahasan</h4><p>Bukti keoptimalan: tunjukkan N_min memenuhi syarat dan N_min - 1 gagal.</p>
+<h4>Definisi &amp; notasi</h4><p>Jawaban optimal N_min harus didukung dua hal: (1) dengan N_min pasti berhasil; (2) dengan N_min - 1 masih ada contoh gagal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memverifikasi N_min = 9 pada kasus tas kaus kaki tadi, tunjukkan pengambilan 8 buah (2M, 3B, 3H) memang belum memuat 4 sewarna.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada soal 50 orang di 12 bulan: 4 x 12 = 48 &lt; 50 sehingga ceil(50/12) = 5. Contoh gagal untuk 4 orang tidak berlaku, namun untuk 6 orang gagal karena 48 orang bisa dibagi 4-4-...-4 dan 2 orang tersisa membuat dua bulan berisi 5. Latihan: Tunjukkan contoh gagal bagi N = 16 untuk 4 warna target 5. Kunci: Ambil tepat 4 kelereng dari tiap warna (4 + 4 + 4 + 4 = 16).</p>
+<h4>Batas Cakupan</h4><p>Pembuktian minimalitas yang ketat.</p>
+<h4>Keterkaitan</h4><p>Mengarahkan ke latihan penentuan sarang pada masalah generalisasi di Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Membuktikan N_min cukup tanpa menunjukkan bahwa N_min - 1 tidak cukup.</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada kalender lahir.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk orang/bulan di kalender lahir (M77).</p>
-<h4>Poin bahasan</h4><p>Sorotan M77: definisi bulan, kuantitas orang, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M77: ceil(N/k), wadah k=7 (bulan), objek N=16 (orang di kalender lahir).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M77: tetapkan bulan k=7, petakan orang, hitung ceil(16/7)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi kalender lahir: 16 orang pada 7 bulan menjamin ceil(16/7)=3. Soal r=2, k=7: N_min=7(1)+1=8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|kalender |M76]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kalender lahir.</p>
-<h4>Keterkaitan</h4><p>Bab 13D -&gt; Bab 13F (M77). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M77: memakai floor bukannya ceil atau menukar orang dengan bulan (kalender lahir).</p>
+<p><strong>Catatan:</strong> Melatih perumusan sarang yang tidak langsung terlihat pada soal generalisasi (misal hari dalam minggu atau selisih).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengekstrak k implisit dari konteks kalender, angka, atau distribusi beban.</p>
+<h4>Poin bahasan</h4><p>Sarang tersirat: hari (7), bulan (12), kuartal (4), sisa modulo m.</p>
+<h4>Definisi &amp; notasi</h4><p>Pemilihan sarang tepat membuat target m segera terbaca sebagai ceil(N/k).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tanyakan: 'Sifat apa yang ingin dijamin sama di antara m objek tersebut?' Sifat itulah label sarangnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: 'Minimal berapa kali melempar dadu bersisi 6 agar satu angka pasti muncul minimal 4 kali?' Sifat yang sama = angka mata dadu (k = 6), target m = 4, maka N = 6(4 - 1) + 1 = 19 lemparan. Latihan: Berapa minimal pengunjung toko dalam seminggu agar pasti ada satu hari dengan &gt;= 10 pengunjung? Kunci: k = 7 hari, m = 10, maka N = 7(9) + 1 = 64 pengunjung.</p>
+<h4>Batas Cakupan</h4><p>Berfokus pada penerjemahan bahasa sehari-hari ke k.</p>
+<h4>Keterkaitan</h4><p>Menguatkan kesiapan sebelum audit akhir di Subbab F. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Memakai jumlah lemparan atau hari sebagai target m, bukan sebagai N atau k.</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada kolam ikan.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk ikan/keramba di kolam ikan (M78).</p>
-<h4>Poin bahasan</h4><p>Sorotan M78: definisi keramba, kuantitas ikan, eksistensi minimal (latihan generalisasi).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M78: ceil(N/k), wadah k=8 (keramba), objek N=27 (ikan di kolam ikan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M78: tetapkan keramba k=8, petakan ikan, hitung ceil(27/8)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi kolam ikan: 27 ikan pada 8 keramba menjamin ceil(27/8)=4. Soal r=3, k=8: N_min=8(2)+1=17.</p>
-<h4>Batas Cakupan</h4><p>Batas [Latihan generali|kolam ika|M77]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di kolam ikan.</p>
-<h4>Keterkaitan</h4><p>Bab 13E -&gt; Bab 14 (M78). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M78: memakai floor bukannya ceil atau menukar ikan dengan keramba (kolam ikan).</p>
+<p><strong>Catatan:</strong> Memeriksa konsistensi antara total objek N, kapasitas setiap sarang, dan hasil ceil(N/k).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi ulang perhitungan N_min maupun ceil(N/k) dengan cepat.</p>
+<h4>Poin bahasan</h4><p>Uji balik: pastikan k * (m - 1) &lt; N &lt;= k * m.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk memastikan ceil(N/k) = m, harus berlaku dua ketidaksamaan sekaligus: (m - 1)k &lt; N dan N &lt;= mk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan nilai m hasil hitungan kembali ke rentang ((m - 1)k, mk].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada N = 100, k = 12, hasil m = 9. Uji: 8 x 12 = 96 &lt; 100 &lt;= 108 = 9 x 12 (Benar). Latihan: Uji apakah m = 6 benar untuk N = 72 dan k = 12. Kunci: 6 x 12 = 72 &lt;= 72 dan 5 x 12 = 60 &lt; 72 (Benar, karena tepat di batas atas).</p>
+<h4>Batas Cakupan</h4><p>Alat verifikasi cepat penutup Bab 13.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 13 menuju soal cerita kepastian di Bab 14. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Melupakan pengujian batas bawah (m - 1)k &lt; N sehingga m terlalu besar.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Soal cerita kepastian</h2></summary>
-<p><strong>Catatan:</strong> Menerjemahkan soal cerita kepastian ke kerangka sarang merpati.</p>
+<p><strong>Catatan:</strong> Bab 14 berfokus menerjemahkan soal cerita panjang ke dalam argumen kepastian prinsip sarang merpati secara bertahap: membaca data, memilih sarang, menyimpulkan, dan memeriksa.</p>
 <details>
 <summary><h3>A. Membaca data</h3></summary>
-<p><strong>Catatan:</strong> Analisis membaca data pada tas dokumen.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai membaca data untuk map/warna di tas dokumen (M79).</p>
-<h4>Poin bahasan</h4><p>Materi M79: definisi warna, kuantitas map, eksistensi minimal (soal cerita kepastian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M79: ceil(N/k), wadah k=3 (warna), objek N=16 (map di tas dokumen).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M79: tetapkan warna k=3, petakan map, hitung ceil(16/3)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus tas dokumen: N=16, k=3 warna -&gt; ceil=6. Tentukan batas minimal bagi 5 map/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Soal cerita kepa|tas dokum|M78]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di tas dokumen.</p>
-<h4>Keterkaitan</h4><p>Bab 13 -&gt; Bab 14B (M79). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M79: memakai floor bukannya ceil atau menukar map dengan warna (tas dokumen).</p>
+<p><strong>Catatan:</strong> Menyaring informasi relevan dari paragraf cerita yang memuat angka pengecoh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memisahkan angka kunci (N dan k) dari keterangan konteks yang tidak mempengaruhi tumbukan.</p>
+<h4>Poin bahasan</h4><p>Seleksi angka penting vs angka distraktor (tanggal pembuatan, luas ruang, harga).</p>
+<h4>Definisi &amp; notasi</h4><p>Hanya kardinalitas himpunan objek N dan kardinalitas himpunan kategori k yang masuk ke rumus PHP.</p>
+<h4>Rumus &amp; prosedur</h4><p>Coret satuan atau atribut yang tidak sedang diuji kesamaannya, lalu daftar nilai kandidat N dan k.</p>
+<h4>Contoh &amp; latihan</h4><p>Cerita: 'Sebuah gedung 5 lantai dibuka pukul 08.00 dan menampung 260 tamu yang masing-masing memilih 1 dari 8 pilihan menu makan siang.' Untuk membuktikan menu sama, lantai (5) dan jam (08.00) adalah pengecoh; data inti ialah N = 260 tamu dan k = 8 menu. Latihan: Dari cerita tersebut, berapa minimal tamu memilih satu menu yang sama? Kunci: ceil(260/8) = 33 tamu.</p>
+<h4>Batas Cakupan</h4><p>Menjaga fokus pada informasi matematis relevan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 14 menuju pemilihan sarang tepat di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Ikut memasukkan angka pengecoh seperti '5 lantai' ke perkalian sarang k.</p>
 </details>
 <details>
 <summary><h3>B. Memilih sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis memilih sarang pada rak sepatu.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai memilih sarang untuk sepatu/ukuran di rak sepatu (M80).</p>
-<h4>Poin bahasan</h4><p>Materi M80: definisi ukuran, kuantitas sepatu, eksistensi minimal (soal cerita kepastian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M80: ceil(N/k), wadah k=4 (ukuran), objek N=10 (sepatu di rak sepatu).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M80: tetapkan ukuran k=4, petakan sepatu, hitung ceil(10/4)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus rak sepatu: N=10, k=4 ukuran -&gt; ceil=3. Tentukan batas minimal bagi 2 sepatu/sarang: kunci 5.</p>
-<h4>Batas Cakupan</h4><p>Batas [Soal cerita kepa|rak sepat|M79]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak sepatu.</p>
-<h4>Keterkaitan</h4><p>Bab 14A -&gt; Bab 14C (M80). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M80: memakai floor bukannya ceil atau menukar sepatu dengan ukuran (rak sepatu).</p>
+<p><strong>Catatan:</strong> Menentukan definisi sarang yang langsung memaksa sifat yang diminta soal terjadi bila dua objek berbagi sarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang label sarang pada soal cerita yang belum menyebut kategori secara gamblang.</p>
+<h4>Poin bahasan</h4><p>Atribut implisit: lokasi meja, kombinasi pilihan, pasangan jam, atau kelompok umur.</p>
+<h4>Definisi &amp; notasi</h4><p>Pemetaan baik menjamin: f(x) = f(y) =&gt; x dan y memenuhi sifat yang ingin dibuktikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kecocokan: misalkan x dan y masuk sarang yang sama; apakah pernyataan yang diminta soal langsung terbukti?</p>
+<h4>Contoh &amp; latihan</h4><p>Soal cerita: 'Tiga belas paket diantar ke alamat pada 4 blok jalan berbeda.' Jika diminta minimal 4 paket di blok sama, pilih sarang = 4 blok jalan (k = 4). Maka ceil(13/4) = 4 paket di minimal satu blok. Latihan: Jika ada 5 kurir dan 13 paket, berapa minimal paket yang diantar satu kurir? Kunci: Sarang = 5 kurir (k = 5), sehingga ceil(13/5) = 3 paket.</p>
+<h4>Batas Cakupan</h4><p>Kesesuaian pemetaan dengan pertanyaan cerita.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju penyimpulan di Subbab C. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Memilih sarang yang terlalu luas (misal alamat rumah) sehingga k &gt;= N dan tak ada jaminan.</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada peta kota.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai menyimpulkan untuk titik/wilayah di peta kota (M81).</p>
-<h4>Poin bahasan</h4><p>Materi M81: definisi wilayah, kuantitas titik, eksistensi minimal (soal cerita kepastian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M81: ceil(N/k), wadah k=5 (wilayah), objek N=18 (titik di peta kota).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M81: tetapkan wilayah k=5, petakan titik, hitung ceil(18/5)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus peta kota: N=18, k=5 wilayah -&gt; ceil=4. Tentukan batas minimal bagi 3 titik/sarang: kunci 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Soal cerita kepa|peta kota|M80]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di peta kota.</p>
-<h4>Keterkaitan</h4><p>Bab 14B -&gt; Bab 14D (M81). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M81: memakai floor bukannya ceil atau menukar titik dengan wilayah (peta kota).</p>
+<p><strong>Catatan:</strong> Mengubah angka ceil(N/k) atau floor(N/k) kembali ke bahasa cerita asli yang bermakna.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan jawaban akhir memakai nama benda dan satuan dari cerita.</p>
+<h4>Poin bahasan</h4><p>Interpretasi kontekstual hasil hitung.</p>
+<h4>Definisi &amp; notasi</h4><p>Angka hasil prinsip harus diikat kembali pada subjek kalimat cerita (tamu, paket, hari, atau berkas).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun kalimat: 'Jadi, pasti terdapat minimal satu [nama sarang] yang memiliki minimal [hasil] [nama objek].'</p>
+<h4>Contoh &amp; latihan</h4><p>Pada cerita gedung tadi: 'Jadi, pasti terdapat minimal satu pilihan menu makan siang yang dipilih oleh sekurang-kurangnya 33 tamu.' Latihan: Ubah hasil ceil(13/5) = 3 menjadi simpulan konteks kurir. Kunci: 'Jadi, pasti terdapat minimal satu kurir yang mengantar sekurang-kurangnya 3 paket.'</p>
+<h4>Batas Cakupan</h4><p>Keterbacaan simpulan dalam konteks dunia nyata.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan langkah pemeriksaan kebenaran di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya menuliskan angka '33' tanpa menjelaskan artinya dalam cerita.</p>
 </details>
 <details>
 <summary><h3>D. Memeriksa</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa pada apotek.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai memeriksa untuk resep/loket di apotek (M82).</p>
-<h4>Poin bahasan</h4><p>Materi M82: definisi loket, kuantitas resep, eksistensi minimal (soal cerita kepastian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M82: ceil(N/k), wadah k=6 (loket), objek N=25 (resep di apotek).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M82: tetapkan loket k=6, petakan resep, hitung ceil(25/6)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus apotek: N=25, k=6 loket -&gt; ceil=5. Tentukan batas minimal bagi 4 resep/sarang: kunci 19.</p>
-<h4>Batas Cakupan</h4><p>Batas [Soal cerita kepa|apotek|M81]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di apotek.</p>
-<h4>Keterkaitan</h4><p>Bab 14C -&gt; Bab 14E (M82). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M82: memakai floor bukannya ceil atau menukar resep dengan loket (apotek).</p>
+<p><strong>Catatan:</strong> Melakukan cek kewajaran cerita dengan membangun contoh terburuk yang paling merata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan tidak ada asumsi tersembunyi (seperti 'tidak boleh lebih dari satu') yang dilanggar.</p>
+<h4>Poin bahasan</h4><p>Validasi asumsi cerita; uji rata-rata merata.</p>
+<h4>Definisi &amp; notasi</h4><p>Asumsi wajib: setiap objek terhubung ke tepat satu sarang; bila satu tamu boleh memilih 2 menu, N efektif menjadi jumlah pilihan (2 x 260).</p>
+<h4>Rumus &amp; prosedur</h4><p>Coba bagi N semerata mungkin ke k sarang dan pastikan masih ada sisa yang mendorong satu sarang melewati batas bawah.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 260 tamu dan 8 menu: 32 x 8 = 256 tamu, tersisa 4 tamu yang wajib menaikkan minimal 1 menu menjadi 33. Latihan: Bila tiap tamu justru memilih tepat 2 menu berbeda, berapa jumlah pilihan N efektif? Kunci: 2 x 260 = 520 pilihan (tetapi 1 menu maksimal dipilih 260 kali, jadi rata-rata 520/8 = 65 tamu per menu).</p>
+<h4>Batas Cakupan</h4><p>Pengecekan batas fisik soal cerita.</p>
+<h4>Keterkaitan</h4><p>Berlanjut ke pemeriksaan jumlah objek penutup Bab 14 di Subbab E. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Melupakan kasus satu individu boleh menyumbang lebih dari satu objek (pilihan ganda).</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk pegawai/lantai di lift gedung (M83).</p>
-<h4>Poin bahasan</h4><p>Materi M83: definisi lantai, kuantitas pegawai, eksistensi minimal (soal cerita kepastian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M83: ceil(N/k), wadah k=7 (lantai), objek N=37 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M83: tetapkan lantai k=7, petakan pegawai, hitung ceil(37/7)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus lift gedung: N=37, k=7 lantai -&gt; ceil=6. Tentukan batas minimal bagi 5 pegawai/sarang: kunci 29.</p>
-<h4>Batas Cakupan</h4><p>Batas [Soal cerita kepa|lift gedu|M82]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 14D -&gt; Bab 15 (M83). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M83: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Memverifikasi ulang bahwa total N mencakup seluruh entitas yang benar-benar masuk distribusi dan tak ada yang dikecualikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendeteksi syarat pengecualian dalam kalimat cerita (misalnya 'selain panitia').</p>
+<h4>Poin bahasan</h4><p>N total vs N peserta aktif.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika p objek dari total T dibebaskan dari penugasan, maka objek yang dipetakan adalah N = T - p.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca ulang klausa syarat seperti 'kecuali', 'selain', atau 'tidak termasuk' untuk memastikan N tidak menggelembung.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dari 260 tamu terdapat 12 tamu VIP yang tidak mengambil menu umum, maka objek untuk 8 menu umum adalah N = 260 - 12 = 248 tamu, sehingga ceil(248/8) = 31 tamu. Latihan: Dari 40 siswa, 3 tidak masuk sekolah dan sisanya dibagi ke 6 tim. Berapa minimal ukuran tim terbesar? Kunci: N = 37, k = 6, ceil(37/6) = 7 siswa.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 14 mengenai ketelitian membaca batas populasi.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 14 menuju teknik pembuktian formal di Bab 15. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Tetap memasukkan peserta yang absen atau dikecualikan ke dalam pembilang N.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Sarang merpati dan pembuktian</h2></summary>
-<p><strong>Catatan:</strong> Menyusun bukti matematis eksistensi yang rapi dengan merpati.</p>
+<p><strong>Catatan:</strong> Bab 15 mengangkat prinsip sarang merpati ke tingkat pembuktian matematika formal menggunakan struktur kalimat definisi, asumsi kontradiksi, dan penutup QED.</p>
 <details>
 <summary><h3>A. Menuliskan argumen</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan argumen pada dermaga.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai menuliskan argumen untuk perahu/tambat di dermaga (M85).</p>
-<h4>Poin bahasan</h4><p>Uraian M85: definisi tambat, kuantitas perahu, eksistensi minimal (sarang merpati dan pembuktian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M85: ceil(N/k), wadah k=3 (tambat), objek N=13 (perahu di dermaga).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M85: tetapkan tambat k=3, petakan perahu, hitung ceil(13/3)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus dermaga: N=13, k=3 tambat -&gt; ceil=5. Tentukan batas minimal bagi 4 perahu/sarang: kunci 10.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|dermaga|M84]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di dermaga.</p>
-<h4>Keterkaitan</h4><p>Bab 14 -&gt; Bab 15B (M85). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M85: memakai floor bukannya ceil atau menukar perahu dengan tambat (dermaga).</p>
+<p><strong>Catatan:</strong> Menyusun kerangka bukti formal dengan 4 blok wajib: definisi objek, definisi sarang, ketidaksamaan, dan rujukan prinsip.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengubah penalaran lisan menjadi paragraf bukti matematis yang utuh.</p>
+<h4>Poin bahasan</h4><p>Struktur bukti langsung dan bukti dengan kontradiksi.</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti formal: 'Definisikan himpunan objek X (|X| = N) dan himpunan sarang Y (|Y| = k), beserta fungsi f: X -&gt; Y. Karena N &gt; k, menurut prinsip sarang merpati terdapat x_1 != x_2 di X sehingga f(x_1) = f(x_2).'</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun bukti dalam urutan: (1) Misalkan..., (2) Definisikan sarang..., (3) Bandingkan |X| dan |Y|, (4) Tarik kesimpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kerangka untuk 5 titik pada persegi 2x2: misalkan X = 5 titik (N = 5); bagi persegi menjadi 4 persegi kecil 1x1 sebagai sarang Y (k = 4). Karena 5 &gt; 4, ada minimal 2 titik di satu persegi kecil 1x1, yang jarak terjauhnya akar(2). Latihan: Sebutkan 3 elemen yang wajib muncul pada awal bukti tersebut. Kunci: Himpunan 5 titik, partisi menjadi 4 persegi 1x1, dan aturan penempatan titik ke persegi.</p>
+<h4>Batas Cakupan</h4><p>Menekankan kerapian sintaks bukti eksistensi.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 15 menuju contoh bukti tertulis lengkap di Subbab B. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Menulis bukti hanya dengan angka tanpa mendefinisikan fungsi pemetaan atau pembagian sarang.</p>
 </details>
 <details>
 <summary><h3>B. Contoh tertulis</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh tertulis pada stasiun bus.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh tertulis untuk bus/peron di stasiun bus (M86).</p>
-<h4>Poin bahasan</h4><p>Uraian M86: definisi peron, kuantitas bus, eksistensi minimal (sarang merpati dan pembuktian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M86: ceil(N/k), wadah k=4 (peron), objek N=22 (bus di stasiun bus).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M86: tetapkan peron k=4, petakan bus, hitung ceil(22/4)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus stasiun bus: N=22, k=4 peron -&gt; ceil=6. Tentukan batas minimal bagi 5 bus/sarang: kunci 17.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|stasiun b|M85]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di stasiun bus.</p>
-<h4>Keterkaitan</h4><p>Bab 15A -&gt; Bab 15C (M86). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M86: memakai floor bukannya ceil atau menukar bus dengan peron (stasiun bus).</p>
+<p><strong>Catatan:</strong> Menyajikan dua contoh bukti tertulis utuh: bukti kontradiksi untuk generalisasi dan bukti eksistensi dua bilangan berselisih kelipatan m.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu meniru gaya penulisan bukti formal yang ringkas dan sah.</p>
+<h4>Poin bahasan</h4><p>Bukti kontradiksi; pernyataan 'Andaikan tidak...'.</p>
+<h4>Definisi &amp; notasi</h4><p>Teorema contoh: Dari setiap n + 1 bilangan bulat, terdapat dua bilangan yang selisihnya habis dibagi n.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca bukti dari kalimat pertama hingga akhir dan identifikasi letak munculnya kontradiksi matematis.</p>
+<h4>Contoh &amp; latihan</h4><p>Bukti: Ambil n + 1 bilangan bulat a_1, ..., a_{n+1}. Untuk tiap i, definisikan r_i = a_i mod n pada {0, 1, ..., n-1} (k = n sarang). Karena n + 1 &gt; n, pasti ada i != j dengan r_i = r_j. Maka a_i - a_j = n(q_i - q_j), habis dibagi n. Terbukti. Latihan: Mengapa bagian 'selisih habis dibagi n' harus dibuktikan di akhir? Kunci: Karena kesamaan sisa (r_i = r_j) baru menghasilkan sifat yang diminta setelah dikurangkan.</p>
+<h4>Batas Cakupan</h4><p>Model bukti klasik untuk tugas dan ujian matematika diskrit.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan celah logika di Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Berhenti di 'dua bilangan punya sisa sama' tanpa menuliskan pengurangan a_i - a_j.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada studio musik.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk gitar/rak di studio musik (M87).</p>
-<h4>Poin bahasan</h4><p>Uraian M87: definisi rak, kuantitas gitar, eksistensi minimal (sarang merpati dan pembuktian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M87: ceil(N/k), wadah k=5 (rak), objek N=13 (gitar di studio musik).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M87: tetapkan rak k=5, petakan gitar, hitung ceil(13/5)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus studio musik: N=13, k=5 rak -&gt; ceil=3. Tentukan batas minimal bagi 2 gitar/sarang: kunci 6.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|studio mu|M86]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di studio musik.</p>
-<h4>Keterkaitan</h4><p>Bab 15B -&gt; Bab 15D (M87). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M87: memakai floor bukannya ceil atau menukar gitar dengan rak (studio musik).</p>
+<p><strong>Catatan:</strong> Mengaudit bukti tertulis untuk mendeteksi celah batas (misalnya titik yang jatuh tepat di garis batas partisi).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menutup kasus batas sehingga setiap objek terjamin masuk ke tepat satu sarang.</p>
+<h4>Poin bahasan</h4><p>Batas tertutup/terbuka pada partisi geometri; pemetaan terdefinisi baik (well-defined).</p>
+<h4>Definisi &amp; notasi</h4><p>Aturan konsisten: untuk titik tepat pada garis pembatas antarpersegi kecil, tetapkan konvensi (misalnya masuk ke persegi kiri/bawah).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tanyakan: 'Apakah ada objek yang tidak punya sarang? Apakah ada objek yang punya dua sarang?'</p>
+<h4>Contoh &amp; latihan</h4><p>Pada persegi 2x2 yang dibagi 4 bagian 1x1, titik di pusat (1, 1) beririsan dengan keempat kotak. Agar fungsi f well-defined, cukup tetapkan titik batas masuk ke kotak tertentu (atau cukup 'pilih satu kotak yang memuat titik itu', karena setiap kotak tetap berdiameter akar(2)). Latihan: Apakah syarat f tidak melompati objek masih terpenuhi jika kita memilih satu kotak untuk titik batas? Kunci: Ya, setiap titik tetap terpetakan ke tepat satu kotak.</p>
+<h4>Batas Cakupan</h4><p>Ketelitian definisi pemetaan pada kasus batas.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan perumusan simpulan formal di Subbab D. Sumber: Brualdi (2010), §3.3.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan titik di garis batas pada bukti geometri sehingga fungsi tidak tegas.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada papan catur.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk bidak/petak di papan catur (M88).</p>
-<h4>Poin bahasan</h4><p>Uraian M88: definisi petak, kuantitas bidak, eksistensi minimal (sarang merpati dan pembuktian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M88: ceil(N/k), wadah k=6 (petak), objek N=19 (bidak di papan catur).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M88: tetapkan petak k=6, petakan bidak, hitung ceil(19/6)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus papan catur: N=19, k=6 petak -&gt; ceil=4. Tentukan batas minimal bagi 3 bidak/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|papan cat|M87]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di papan catur.</p>
-<h4>Keterkaitan</h4><p>Bab 15C -&gt; Bab 15E (M88). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M88: memakai floor bukannya ceil atau menukar bidak dengan petak (papan catur).</p>
+<p><strong>Catatan:</strong> Menuliskan akhir bukti yang mengaitkan kembali objek x_1, x_2 ke klaim teorema secara eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyimpulkan bukti kontradiksi dengan menyatakan pertentangan yang dicapai.</p>
+<h4>Poin bahasan</h4><p>Kalimat 'hal ini bertentangan dengan asumsi'; penanda selesai.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam bukti kontradiksi, jika pengandaian ~P menurunkan kontradiksi, maka P terbukti benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tutup dengan kalimat yang merujuk persis ke pernyataan teorema semula.</p>
+<h4>Contoh &amp; latihan</h4><p>Akhir bukti kontradiksi untuk generalisasi: 'Andaikan setiap sarang berisi &lt;= m - 1 objek. Total objek paling banyak k(m - 1) &lt; k(m - 1) + 1 = N, bertentangan dengan jumlah objek sebenarnya. Jadi, minimal satu sarang berisi &gt;= m objek.' Latihan: Apa yang menjadi kontradiksi pada bukti tersebut? Kunci: Total maksimum k(m - 1) lebih kecil dari total sesungguhnya N.</p>
+<h4>Batas Cakupan</h4><p>Kejelasan penutup logika bukti.</p>
+<h4>Keterkaitan</h4><p>Berlanjut ke perapian akhir simpulan Subbab E. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan 'jadi kontradiksi' tanpa menyebut dua fakta yang saling bertentangan.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada meja kafe.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk gelas/nampan di meja kafe (M89).</p>
-<h4>Poin bahasan</h4><p>Uraian M89: definisi nampan, kuantitas gelas, eksistensi minimal (sarang merpati dan pembuktian).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M89: ceil(N/k), wadah k=7 (nampan), objek N=30 (gelas di meja kafe).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M89: tetapkan nampan k=7, petakan gelas, hitung ceil(30/7)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus meja kafe: N=30, k=7 nampan -&gt; ceil=5. Tentukan batas minimal bagi 4 gelas/sarang: kunci 22.</p>
-<h4>Batas Cakupan</h4><p>Batas [Sarang merpati d|meja kafe|M88]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di meja kafe.</p>
-<h4>Keterkaitan</h4><p>Bab 15D -&gt; Bab 16 (M89). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M89: memakai floor bukannya ceil atau menukar gelas dengan nampan (meja kafe).</p>
+<p><strong>Catatan:</strong> Menjaga kerapian notasi dan menghindari simbol tak terdefinisi di kalimat penutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan penyuntingan akhir sehingga seluruh variabel konsisten dari awal hingga akhir.</p>
+<h4>Poin bahasan</h4><p>Konsistensi variabel (N, k, m, i, j); penanda akhir bukti.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap simbol di kalimat simpulan harus pernah diperkenalkan di bagian sebelumnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek silang: apakah huruf yang dipakai untuk sarang (k vs n) berubah di tengah paragraf?</p>
+<h4>Contoh &amp; latihan</h4><p>Jika di awal didefinisikan k = 4 persegi dan N = 5 titik, jangan di akhir tiba-tiba menulis 'karena n &gt; m'. Konsisten menulis 'karena N = 5 &gt; k = 4, terdapat dua titik pada satu persegi kecil berjarak &lt;= akar(2)'. Latihan: Apa perbaikan terbaik bila sebuah bukti memakai huruf k untuk dua arti berbeda? Kunci: Ganti salah satu variabel (misalnya k untuk sarang, m untuk target per sarang).</p>
+<h4>Batas Cakupan</h4><p>Standar editorial pembuktian Bab 15.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 15 menuju taksiran jumlah minimal di Bab 16. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Memakai satu huruf yang sama untuk menyatakan jumlah sarang sekaligus batas isi per sarang.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir jumlah minimal</h2></summary>
-<p><strong>Catatan:</strong> Menaksir jumlah minimum sampel agar target keterulangan terjamin.</p>
+<p><strong>Catatan:</strong> Bab 16 memanfaatkan rata-rata N/k sebagai alat taksir cepat bagi batas bawah (floor) dan batas atas minimal (ceil) tanpa membangun konfigurasi rinci.</p>
 <details>
 <summary><h3>A. Menghitung rata-rata</h3></summary>
-<p><strong>Catatan:</strong> Analisis menghitung rata-rata pada lemari arsip.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai menghitung rata-rata untuk berkas/map di lemari arsip (M91).</p>
-<h4>Poin bahasan</h4><p>Fokus M91: definisi map, kuantitas berkas, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M91: ceil(N/k), wadah k=3 (map), objek N=10 (berkas di lemari arsip).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M91: tetapkan map k=3, petakan berkas, hitung ceil(10/3)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi lemari arsip: 10 berkas pada 3 map menjamin ceil(10/3)=4. Soal r=3, k=3: N_min=3(2)+1=7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |lemari ar|M90]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lemari arsip.</p>
-<h4>Keterkaitan</h4><p>Bab 15 -&gt; Bab 16B (M91). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M91: memakai floor bukannya ceil atau menukar berkas dengan map (lemari arsip).</p>
+<p><strong>Catatan:</strong> Menghitung nilai rata-rata mu = N/k dan memahaminya sebagai titik jangkar antara isi minimum dan maksimum.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung N/k lalu menempatkannya di antara floor(N/k) dan ceil(N/k).</p>
+<h4>Poin bahasan</h4><p>Rata-rata aritmetika mu = N/k; hubungan min &lt;= mu &lt;= max.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sebarang himpunan angka x_1, ..., x_k dengan jumlah N, selalu berlaku min(x_i) &lt;= N/k &lt;= max(x_i).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi N dengan k dalam desimal satu angka di belakang koma, lalu ambil bilangan bulat tepat di bawah dan tepat di atasnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari 530 suara untuk 6 kandidat (N = 530, k = 6), rata-rata mu = 530/6 ≈ 88,3. Karena suara adalah bilangan bulat, pemenang teratas pasti meraih minimal ceil(88,3) = 89 suara, dan posisi terbawah paling banyak floor(88,3) = 88 suara. Latihan: Hitung kedua batas untuk N = 150 dan k = 4. Kunci: mu = 37,5; minimum &lt;= 37 dan maksimum &gt;= 38.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk seluruh distribusi bilangan bulat tak negatif.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 16 menuju contoh pembanding rata-rata di Subbab B. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira semua kandidat harus mendekati rata-rata 88, padahal satu kandidat bisa meraih 530 dan sisanya 0.</p>
 </details>
 <details>
 <summary><h3>B. Contoh pembanding</h3></summary>
-<p><strong>Catatan:</strong> Analisis contoh pembanding pada tas dokumen.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai contoh pembanding untuk map/warna di tas dokumen (M92).</p>
-<h4>Poin bahasan</h4><p>Fokus M92: definisi warna, kuantitas map, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M92: ceil(N/k), wadah k=4 (warna), objek N=18 (map di tas dokumen).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M92: tetapkan warna k=4, petakan map, hitung ceil(18/4)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi tas dokumen: 18 map pada 4 warna menjamin ceil(18/4)=5. Soal r=4, k=4: N_min=4(3)+1=13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |tas dokum|M91]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di tas dokumen.</p>
-<h4>Keterkaitan</h4><p>Bab 16A -&gt; Bab 16C (M92). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M92: memakai floor bukannya ceil atau menukar map dengan warna (tas dokumen).</p>
+<p><strong>Catatan:</strong> Membandingkan distribusi sangat timpang dengan distribusi paling merata yang keduanya memiliki rata-rata mu yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menunjukkan bahwa dua konfigurasi berata-rata sama bisa memiliki max dan min yang sangat berbeda.</p>
+<h4>Poin bahasan</h4><p>Distribusi merata (spread &lt;= 1) vs distribusi ekstrem (N, 0, ..., 0).</p>
+<h4>Definisi &amp; notasi</h4><p>Batas ceil(N/k) adalah batas terbaik (ketat) karena tercapai oleh distribusi paling merata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bentuk dua contoh dengan N = 10, k = 4: (3, 3, 2, 2) dan (10, 0, 0, 0), lalu bandingkan min dan max masing-masing.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N = 10, k = 4 (mu = 2,5): pada (3, 3, 2, 2), max = 3 dan min = 2 (tepat batas ketat). Pada (10, 0, 0, 0), max = 10 &gt;= 3 dan min = 0 &lt;= 2 (tetap memenuhi prinsip). Latihan: Buat satu konfigurasi untuk N = 11, k = 3 yang tepat mencapai batas min dan max sekaligus. Kunci: (4, 4, 3), dengan min = floor(11/3) = 3 dan max = ceil(11/3) = 4.</p>
+<h4>Batas Cakupan</h4><p>Visualisasi ketajaman batas rata-rata.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil taksiran di Subbab C. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menganggap distribusi merata selalu terjadi secara nyata.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa hasil pada rak sepatu.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memeriksa hasil untuk sepatu/ukuran di rak sepatu (M93).</p>
-<h4>Poin bahasan</h4><p>Fokus M93: definisi ukuran, kuantitas sepatu, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M93: ceil(N/k), wadah k=5 (ukuran), objek N=28 (sepatu di rak sepatu).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M93: tetapkan ukuran k=5, petakan sepatu, hitung ceil(28/5)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi rak sepatu: 28 sepatu pada 5 ukuran menjamin ceil(28/5)=6. Soal r=5, k=5: N_min=5(4)+1=21.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |rak sepat|M92]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak sepatu.</p>
-<h4>Keterkaitan</h4><p>Bab 16B -&gt; Bab 16D (M93). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M93: memakai floor bukannya ceil atau menukar sepatu dengan ukuran (rak sepatu).</p>
+<p><strong>Catatan:</strong> Menguji apakah batas bawah atau atas sudah dibulatkan ke arah yang sah untuk bilangan bulat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghindari pembulatan biasa (nearest integer) ketika yang dibutuhkan adalah ceil atau floor.</p>
+<h4>Poin bahasan</h4><p>Pembulatan biasa vs pembulatan ke atas (ceil) dan ke bawah (floor).</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk batas maksimum minimal gunakan ceil (selalu ke atas untuk pecahan apa pun, walau 88,01 -&gt; 89). Untuk batas minimum maksimal gunakan floor (walau 88,99 -&gt; 88).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan pernah memakai aturan pembulatan 0,5; selalu gunakan arah ceil untuk jaminan minimal terbesar.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika mu = 101/5 = 20,2, pembulatan biasa memberi 20 yang SALAH sebagai jaminan maksimum (karena 20 x 5 = 100 &lt; 101). Nilai benar: ceil(20,2) = 21. Latihan: Untuk mu = 79/4 = 19,75, berapakah batas maksimum untuk sarang terkecil (floor)? Kunci: floor(19,75) = 19 (bukan 20).</p>
+<h4>Batas Cakupan</h4><p>Pencegahan kekeliruan pembulatan paling umum.</p>
+<h4>Keterkaitan</h4><p>Menuju penulisan simpulan taksiran di Subbab D. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan 20,2 menjadi 20 atau 19,75 menjadi 20.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada peta kota.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk titik/wilayah di peta kota (M94).</p>
-<h4>Poin bahasan</h4><p>Fokus M94: definisi wilayah, kuantitas titik, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M94: ceil(N/k), wadah k=6 (wilayah), objek N=13 (titik di peta kota).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M94: tetapkan wilayah k=6, petakan titik, hitung ceil(13/6)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi peta kota: 13 titik pada 6 wilayah menjamin ceil(13/6)=3. Soal r=2, k=6: N_min=6(1)+1=7.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |peta kota|M93]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di peta kota.</p>
-<h4>Keterkaitan</h4><p>Bab 16C -&gt; Bab 16E (M94). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M94: memakai floor bukannya ceil atau menukar titik dengan wilayah (peta kota).</p>
+<p><strong>Catatan:</strong> Merangkum hasil taksiran minimal dan maksimal dalam kalimat yang tegas dan dapat diaudit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan klaim 'paling sedikit' (ceil) dan 'paling banyak' (floor) pada pelaporan data.</p>
+<h4>Poin bahasan</h4><p>Pola laporan dua arah (batas bawah &amp; batas atas).</p>
+<h4>Definisi &amp; notasi</h4><p>Pernyataan rangkap: sarang terisi terbanyak &gt;= ceil(N/k), sedangkan sarang terisi tersedikit &lt;= floor(N/k).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis mu, lalu sebutkan kedua batas secara terpisah dengan satuan objek.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 530 suara di 6 kandidat: rata-rata 88,3 suara. 'Pasti ada kandidat dengan minimal 89 suara, dan pasti ada kandidat dengan maksimal 88 suara.' Latihan: Tulis simpulan rangkap untuk 42 peserta di 5 tim. Kunci: 'Rata-rata 8,4; pasti ada tim berisi minimal 9 peserta dan pasti ada tim berisi paling banyak 8 peserta.'</p>
+<h4>Batas Cakupan</h4><p>Format komunikasi kuantitatif yang ringkas.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan identifikasi sarang taksiran di Subbab E. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menggabungkan kedua klaim menjadi satu kalimat membingungkan tanpa membedakan sarang terbanyak dan tersedikit.</p>
 </details>
 <details>
 <summary><h3>E. Latihan menentukan sarang</h3></summary>
-<p><strong>Catatan:</strong> Analisis latihan menentukan sarang pada apotek.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai latihan menentukan sarang untuk resep/loket di apotek (M95).</p>
-<h4>Poin bahasan</h4><p>Fokus M95: definisi loket, kuantitas resep, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M95: ceil(N/k), wadah k=7 (loket), objek N=23 (resep di apotek).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M95: tetapkan loket k=7, petakan resep, hitung ceil(23/7)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi apotek: 23 resep pada 7 loket menjamin ceil(23/7)=4. Soal r=3, k=7: N_min=7(2)+1=15.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |apotek|M94]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di apotek.</p>
-<h4>Keterkaitan</h4><p>Bab 16D -&gt; Bab 16F (M95). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M95: memakai floor bukannya ceil atau menukar resep dengan loket (apotek).</p>
+<p><strong>Catatan:</strong> Melatih pemilihan k untuk menaksir kepadatan terendah atau tertinggi pada data tabel dan survei.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan pembagi k dari dimensi pengelompokan yang relevan.</p>
+<h4>Poin bahasan</h4><p>Dimensi waktu (jam/hari/bulan), wilayah (provinsi/kecamatan), atau divisi.</p>
+<h4>Definisi &amp; notasi</h4><p>Taksiran terketat muncul ketika k sesuai jumlah kelompok partisi yang saling lepas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa: apakah seluruh N objek terbagi habis tanpa tumpang tindih ke dalam k kelompok tersebut?</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah klinik melayani 215 pasien dalam 5 hari kerja (Senin-Jumat). Maka k = 5 hari dan minimal ada 1 hari dengan ceil(215/5) = 43 pasien. Latihan: Jika ada 8 jam layanan per hari, berapakah taksiran minimal jumlah pasien pada jam tersibuk di hari tersibuk itu? Kunci: N = 43 (pada hari tersibuk), k = 8 jam =&gt; ceil(43/8) = 6 pasien dalam satu jam.</p>
+<h4>Batas Cakupan</h4><p>Pengaplikasian berjenjang (hari lalu jam).</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan akhir jumlah objek di Subbab F. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Membagi langsung 215 dengan 8 alih-alih 5 x 8 = 40.</p>
 </details>
 <details>
 <summary><h3>F. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada lift gedung.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai memeriksa jumlah objek untuk pegawai/lantai di lift gedung (M96).</p>
-<h4>Poin bahasan</h4><p>Fokus M96: definisi lantai, kuantitas pegawai, eksistensi minimal (menaksir jumlah minimal).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M96: ceil(N/k), wadah k=8 (lantai), objek N=35 (pegawai di lift gedung).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M96: tetapkan lantai k=8, petakan pegawai, hitung ceil(35/8)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Generalisasi lift gedung: 35 pegawai pada 8 lantai menjamin ceil(35/8)=5. Soal r=4, k=8: N_min=8(3)+1=25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Menaksir jumlah |lift gedu|M95]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lift gedung.</p>
-<h4>Keterkaitan</h4><p>Bab 16E -&gt; Bab 17 (M96). Sumber: Rosen (2019) §6.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M96: memakai floor bukannya ceil atau menukar pegawai dengan lantai (lift gedung).</p>
+<p><strong>Catatan:</strong> Menguji konsistensi taksiran berjenjang: ceil(ceil(N/k_1)/k_2) = ceil(N/(k_1 * k_2)).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa bahwa taksiran dua tahap setara dengan satu tahap perkalian.</p>
+<h4>Poin bahasan</h4><p>Sifat bersarang fungsi ceil untuk bilangan bulat positif.</p>
+<h4>Definisi &amp; notasi</h4><p>Identitas: untuk N, k_1, k_2 bulat positif, ceil(ceil(N/k_1)/k_2) = ceil(N/(k_1 * k_2)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung kedua sisi pada kasus klinik (N = 215, k_1 = 5, k_2 = 8) dan cocokkan hasilnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua tahap: ceil(215/5) = 43, lalu ceil(43/8) = 6. Satu tahap: k = 5 x 8 = 40 slot jam, ceil(215/40) = ceil(5,375) = 6. Hasil identik! Latihan: Uji apakah dua tahap dan satu tahap sama untuk N = 100, k_1 = 3, k_2 = 4. Kunci: ceil(ceil(100/3)/4) = ceil(34/4) = 9; ceil(100/12) = 9 (identik).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 16 tentang konsistensi taksiran bersarang.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 16 menuju gabungan sarang dan hitung di Bab 17. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan pembulatan desimal antara (misal 215/5 ≈ 43 lalu mengira ceil tidak perlu lagi).</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Gabungan sarang dan hitung</h2></summary>
-<p><strong>Catatan:</strong> Menggabungkan pencacahan kombinasi dengan batas kapasitas sarang.</p>
+<p><strong>Catatan:</strong> Bab 17 memadukan prinsip sarang merpati (Buku 06) dengan teknik pencacahan sebelumnya (aturan perkalian, permutasi, dan kombinasi dari Buku 01-05) untuk menghitung N atau k terlebih dahulu.</p>
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
-<p><strong>Catatan:</strong> Analisis membaca soal pada graf sosial.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai membaca soal untuk simpul/derajat di graf sosial (M97).</p>
-<h4>Poin bahasan</h4><p>Inti M97: definisi derajat, kuantitas simpul, eksistensi minimal (gabungan sarang dan hitung).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M97: ceil(N/k), wadah k=3 (derajat), objek N=7 (simpul di graf sosial).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M97: tetapkan derajat k=3, petakan simpul, hitung ceil(7/3)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus graf sosial: N=7, k=3 derajat -&gt; ceil=3. Tentukan batas minimal bagi 2 simpul/sarang: kunci 4.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gabungan sarang |graf sosi|M96]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di graf sosial.</p>
-<h4>Keterkaitan</h4><p>Bab 16 -&gt; Bab 17B (M97). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M97: memakai floor bukannya ceil atau menukar simpul dengan derajat (graf sosial).</p>
+<p><strong>Catatan:</strong> Mengenali ciri soal gabungan yang membutuhkan perhitungan N atau k secara tidak langsung lewat kombinatorika.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan kapan k langsung diberikan dan kapan k harus dihitung dulu dengan C(n,r) atau pangkat.</p>
+<h4>Poin bahasan</h4><p>Nilai k berupa jumlah subhimpunan, jumlah pasangan, atau jumlah kode.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada soal gabungan, objek N dan/atau sarang k berupa hasil pencacahan dari Buku 01-05.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garis bawahi dua frasa: (1) 'berapa banyak kemungkinan label/kelompok', (2) 'berapa minimal agar pasti sama'.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: 'Setiap siswa memilih tepat 2 dari 5 klub olahraga. Minimal berapa siswa agar pasti ada 2 siswa dengan pilihan klub yang identik?' Di sini jumlah sarang tidak disebut langsung, melainkan harus dihitung dulu sebagai C(5, 2). Latihan: Sebutkan teknik pencacahan untuk menghitung sarang bila seorang siswa memilih 3 huruf berbeda berurutan dari 4 huruf. Kunci: Permutasi P(4, 3) = 24 sarang.</p>
+<h4>Batas Cakupan</h4><p>Pengenalan soal lintas-bab Buku 01-06.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 17 menuju langkah perhitungan awal di Subbab B. Sumber: Rosen (2019), §6.2-6.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira k = 5 pada contoh pilihan 2 klub dari 5 klub.</p>
 </details>
 <details>
 <summary><h3>B. Menghitung dulu</h3></summary>
-<p><strong>Catatan:</strong> Analisis menghitung dulu pada dermaga.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai menghitung dulu untuk perahu/tambat di dermaga (M98).</p>
-<h4>Poin bahasan</h4><p>Inti M98: definisi tambat, kuantitas perahu, eksistensi minimal (gabungan sarang dan hitung).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M98: ceil(N/k), wadah k=4 (tambat), objek N=14 (perahu di dermaga).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M98: tetapkan tambat k=4, petakan perahu, hitung ceil(14/4)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus dermaga: N=14, k=4 tambat -&gt; ceil=4. Tentukan batas minimal bagi 3 perahu/sarang: kunci 9.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gabungan sarang |dermaga|M97]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di dermaga.</p>
-<h4>Keterkaitan</h4><p>Bab 17A -&gt; Bab 17C (M98). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M98: memakai floor bukannya ceil atau menukar perahu dengan tambat (dermaga).</p>
+<p><strong>Catatan:</strong> Menerapkan aturan perkalian, C(n, r), P(n, r), atau 2^n untuk memperoleh nilai eksak k (atau N).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah sarang gabungan tanpa menggelembungkan atau menguranginya.</p>
+<h4>Poin bahasan</h4><p>C(n, r) untuk pilihan tak terurut; n^r untuk kode berulang; 2^n - 1 untuk subhimpunan tak kosong.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketepatan tahap hitung menentukan kebenaran tahap prinsip sarang merpati berikutnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan cek urutan dan pengulangan sebelum memilih rumus: apakah {A, B} = {B, A}? Apakah pengulangan diizinkan?</p>
+<h4>Contoh &amp; latihan</h4><p>Pada soal 2 dari 5 klub: urutan tak penting dan tanpa ulang =&gt; k = C(5, 2) = 10 pasangan klub. Untuk kode PIN 2 digit angka (0-9) dengan ulang diizinkan =&gt; k = 10^2 = 100 kode. Latihan: Hitung jumlah sarang jika tiap orang memilih tepat 1 hingga 3 buku dari 3 buku (minimal 1 buku dipilih). Kunci: 2^3 - 1 = 7 pilihan tak kosong.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada keakuratan angka sebelum PHP.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju penerapan prinsip di Subbab C. Sumber: Brualdi (2010), §2.4 &amp; §3.1.</p>
+<h4>Kesalahan umum</h4><p>Memakai P(5, 2) = 20 padahal pilihan klub tidak memperhatikan urutan.</p>
 </details>
 <details>
 <summary><h3>C. Memakai prinsip</h3></summary>
-<p><strong>Catatan:</strong> Analisis memakai prinsip pada stasiun bus.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai memakai prinsip untuk bus/peron di stasiun bus (M99).</p>
-<h4>Poin bahasan</h4><p>Inti M99: definisi peron, kuantitas bus, eksistensi minimal (gabungan sarang dan hitung).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M99: ceil(N/k), wadah k=5 (peron), objek N=23 (bus di stasiun bus).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M99: tetapkan peron k=5, petakan bus, hitung ceil(23/5)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus stasiun bus: N=23, k=5 peron -&gt; ceil=5. Tentukan batas minimal bagi 4 bus/sarang: kunci 16.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gabungan sarang |stasiun b|M98]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di stasiun bus.</p>
-<h4>Keterkaitan</h4><p>Bab 17B -&gt; Bab 17D (M99). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M99: memakai floor bukannya ceil atau menukar bus dengan peron (stasiun bus).</p>
+<p><strong>Catatan:</strong> Memasukkan nilai k (dan/atau N) hasil perhitungan ke rumus dasar N &gt;= k + 1 atau generalisasi N &gt;= k(m - 1) + 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuntaskan soal gabungan hingga memperoleh angka minimal akhir.</p>
+<h4>Poin bahasan</h4><p>Integrasi k hasil kombinatorika ke rumus PHP.</p>
+<h4>Definisi &amp; notasi</h4><p>Setelah k eksak ditemukan: (a) jaminan 2 objek sama butuh N = k + 1; (b) jaminan m objek sama butuh N = k(m - 1) + 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis nilai k secara eksplisit, nyatakan target m, lalu hitung k(m - 1) + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Melanjutkan soal 2 dari 5 klub (k = 10): untuk menjamin 2 siswa memilih pasangan klub identik, perlu N = 10 + 1 = 11 siswa. Untuk menjamin 3 siswa memilih pasangan klub identik, perlu N = 10(3 - 1) + 1 = 21 siswa. Latihan: Jika ada k = 100 kode PIN 2 digit, berapa minimal pengguna agar pasti ada 4 pengguna ber-PIN sama? Kunci: N = 100(4 - 1) + 1 = 301 pengguna.</p>
+<h4>Batas Cakupan</h4><p>Mencakup target m = 2 maupun m &gt;= 3.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan perumusan kalimat simpulan di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa menambahkan 1 pada langkah akhir sehingga hanya mendapat skenario terburuk.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada studio musik.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyimpulkan untuk gitar/rak di studio musik (M100).</p>
-<h4>Poin bahasan</h4><p>Inti M100: definisi rak, kuantitas gitar, eksistensi minimal (gabungan sarang dan hitung).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M100: ceil(N/k), wadah k=6 (rak), objek N=31 (gitar di studio musik).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M100: tetapkan rak k=6, petakan gitar, hitung ceil(31/6)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus studio musik: N=31, k=6 rak -&gt; ceil=6. Tentukan batas minimal bagi 5 gitar/sarang: kunci 25.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gabungan sarang |studio mu|M99]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di studio musik.</p>
-<h4>Keterkaitan</h4><p>Bab 17C -&gt; Bab 17E (M100). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M100: memakai floor bukannya ceil atau menukar gitar dengan rak (studio musik).</p>
+<p><strong>Catatan:</strong> Menyatukan hasil pencacahan dan kesimpulan kepastian dalam satu alur kalimat utuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan bukti dua tahap secara jernih agar pembaca tahu asal angka k.</p>
+<h4>Poin bahasan</h4><p>Alur kalimat: hitung k -&gt; terapkan PHP -&gt; kesimpulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti lengkap dua tahap tidak boleh menyembunyikan rumus pencacahan yang melahirkan nilai k.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis dua kalimat berurutan: kalimat 1 menyatakan nilai k beserta rumusnya; kalimat 2 menyatakan kesimpulan kepastian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh rapi: 'Banyaknya kemungkinan pilihan 2 klub dari 5 klub adalah C(5, 2) = 10. Karena terdapat 21 siswa (lebih dari 10 x 2 = 20), pasti terdapat minimal 3 siswa yang memilih pasangan klub yang sama.' Latihan: Tulis simpulan dua tahap untuk 10 kode warna (2 warna dari 5, boleh sama? tidak, C(5,2)=10) dengan 11 benda. Kunci: 'Banyaknya pasangan warna berbeda C(5, 2) = 10; dengan 11 benda (11 &gt; 10), pasti ada minimal 2 benda berpasangan warna sama.'</p>
+<h4>Batas Cakupan</h4><p>Standar komunikasi soal gabungan.</p>
+<h4>Keterkaitan</h4><p>Berlanjut ke pemeriksaan jumlah objek di Subbab E. Sumber: Levin (2019), §1.3.</p>
+<h4>Kesalahan umum</h4><p>Hanya menulis '11 siswa' tanpa menuliskan nilai k = C(5, 2) = 10.</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa jumlah objek</h3></summary>
-<p><strong>Catatan:</strong> Analisis memeriksa jumlah objek pada papan catur.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai memeriksa jumlah objek untuk bidak/petak di papan catur (M101).</p>
-<h4>Poin bahasan</h4><p>Inti M101: definisi petak, kuantitas bidak, eksistensi minimal (gabungan sarang dan hitung).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M101: ceil(N/k), wadah k=7 (petak), objek N=16 (bidak di papan catur).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M101: tetapkan petak k=7, petakan bidak, hitung ceil(16/7)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus papan catur: N=16, k=7 petak -&gt; ceil=3. Tentukan batas minimal bagi 2 bidak/sarang: kunci 8.</p>
-<h4>Batas Cakupan</h4><p>Batas [Gabungan sarang |papan cat|M100]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di papan catur.</p>
-<h4>Keterkaitan</h4><p>Bab 17D -&gt; Bab 18 (M101). Sumber: Brualdi (2010) §3.1-3.2.</p>
-<h4>Kesalahan umum</h4><p>Ralat M101: memakai floor bukannya ceil atau menukar bidak dengan petak (papan catur).</p>
+<p><strong>Catatan:</strong> Memverifikasi apakah semua kombinasi pada hasil hitung benar-benar sah dan tidak melanggar aturan tambahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa kasus terlarang (misal 'dua klub yang jadwalnya bentrok') sebelum menghitung k.</p>
+<h4>Poin bahasan</h4><p>Penyesuaian k efektif akibat larangan (Buku 05).</p>
+<h4>Definisi &amp; notasi</h4><p>Jika terdapat b kombinasi terlarang dari total C(n, r), maka sarang efektif menjadi k = C(n, r) - b.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kurangi dulu pasangan terlarang dari k sebelum mengalikan k(m - 1) + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila klub A dan B bentrok jadwal sehingga tak boleh dipilih bersama, maka k turun dari 10 menjadi 10 - 1 = 9 pilihan sah. Minimal siswa untuk jaminan 2 pilihan identik ikut turun dari 11 menjadi 9 + 1 = 10 siswa. Latihan: Jika ada 2 pasangan klub bentrok dari 10 pasangan, berapa minimal siswa agar ada 3 siswa berpilihan sama? Kunci: k = 10 - 2 = 8, sehingga N = 8(2) + 1 = 17 siswa.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 17 yang menyatukan prinsip komplemen dan sarang merpati.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 17 menuju kajian kasus terpadu lemari arsip di Bab 18. Sumber: Brualdi (2010), §3.1.</p>
+<h4>Kesalahan umum</h4><p>Melupakan pengurangan pasangan terlarang sehingga menghasilkan taksiran N_min terlalu besar.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus lemari arsip</h2></summary>
-<p><strong>Catatan:</strong> Merangkum seluruh teknik pada kajian kasus penataan lemari arsip.</p>
+<p><strong>Catatan:</strong> Bab 18 menerapkan seluruh konsep Buku 06 pada satu studi kasus terpadu lemari arsip kantor: 4 kategori dokumen dikali 3 tingkat prioritas membentuk 12 map (sarang).</p>
 <details>
 <summary><h3>A. Membaca data berkas</h3></summary>
-<p><strong>Catatan:</strong> Analisis membaca data berkas pada loket bank.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca menguasai membaca data berkas untuk antrean/teller di loket bank (M103).</p>
-<h4>Poin bahasan</h4><p>Sorotan M103: definisi teller, kuantitas antrean, eksistensi minimal (kajian kasus lemari arsip).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M103: ceil(N/k), wadah k=3 (teller), objek N=16 (antrean di loket bank).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M103: tetapkan teller k=3, petakan antrean, hitung ceil(16/3)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus loket bank: N=16, k=3 teller -&gt; ceil=6. Tentukan batas minimal bagi 5 antrean/sarang: kunci 13.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kajian kasus lem|loket ban|M102]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di loket bank.</p>
-<h4>Keterkaitan</h4><p>Bab 17 -&gt; Bab 18B (M103). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M103: memakai floor bukannya ceil atau menukar antrean dengan teller (loket bank).</p>
+<p><strong>Catatan:</strong> Mengidentifikasi parameter kasus lemari arsip: 4 kategori dokumen (Keuangan, SDM, Operasional, Legal) dan 3 tingkat prioritas (Tinggi, Sedang, Rendah).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan berkas sebagai objek N dan kombinasi (kategori, prioritas) sebagai sarang k.</p>
+<h4>Poin bahasan</h4><p>4 kategori x 3 prioritas = 12 map (sarang); total berkas yang diarsipkan N.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap berkas diberi tepat satu kategori dan tepat satu tingkat prioritas, sehingga pemetaan f: Berkas -&gt; Map bersifat total dan tunggal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat matriks 4 x 3 berisi 12 sel map sebagai wadah penyimpanan seluruh berkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam satu bulan masuk N = 65 berkas ke lemari arsip berisi 4 kategori x 3 prioritas = 12 map. Latihan: Jika kantor menambah 1 kategori baru (TI) tanpa mengubah tingkat prioritas, berapa total map (sarang) sekarang? Kunci: 5 x 3 = 15 map.</p>
+<h4>Batas Cakupan</h4><p>Satu studi kasus konsisten sepanjang Bab 18.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 18 menuju pengelompokan berkas di Subbab B. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan 4 + 3 = 7 map alih-alih mengalikan 4 x 3 = 12 map.</p>
 </details>
 <details>
 <summary><h3>B. Mengelompokkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis mengelompokkan pada lemari arsip.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pelajar menguasai mengelompokkan untuk berkas/map di lemari arsip (M104).</p>
-<h4>Poin bahasan</h4><p>Sorotan M104: definisi map, kuantitas berkas, eksistensi minimal (kajian kasus lemari arsip).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M104: ceil(N/k), wadah k=4 (map), objek N=10 (berkas di lemari arsip).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M104: tetapkan map k=4, petakan berkas, hitung ceil(10/4)=3 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus lemari arsip: N=10, k=4 map -&gt; ceil=3. Tentukan batas minimal bagi 2 berkas/sarang: kunci 5.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kajian kasus lem|lemari ar|M103]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di lemari arsip.</p>
-<h4>Keterkaitan</h4><p>Bab 18A -&gt; Bab 18C (M104). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M104: memakai floor bukannya ceil atau menukar berkas dengan map (lemari arsip).</p>
+<p><strong>Catatan:</strong> Menghitung kapasitas rata-rata, batas minimal isi map terpadat, dan batas maksimal isi map tersepi untuk N = 65 dan k = 12.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan ceil(65/12), floor(65/12), serta menghitung ambang peringatan kapasitas map.</p>
+<h4>Poin bahasan</h4><p>N = 65, k = 12; ceil(65/12) = 6; floor(65/12) = 5.</p>
+<h4>Definisi &amp; notasi</h4><p>Dengan N = 65 dan k = 12: mu = 65/12 ≈ 5,42; sehingga ceil(65/12) = 6 dan floor(65/12) = 5.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi 65 dengan 12 (hasil 5 sisa 5). Cek skenario terburuk sebelum map ke-6: 5 x 12 = 60 berkas; 5 berkas tersisa memaksa minimal satu map mencapai &gt;= 6 berkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N = 65 berkas di 12 map: pasti ada minimal satu map memuat sekurang-kurangnya 6 berkas (karena 65 &gt; 60), dan pasti ada minimal satu map memuat paling banyak 5 berkas. Jika sebuah map maksimal menampung 8 berkas, berapa berkas masuk agar pasti ada minimal satu map penuh (8 berkas)? N = 12(8 - 1) + 1 = 85 berkas. Latihan: Bila hanya ada N = 10 berkas masuk (10 &lt; 12), berapa minimal map yang pasti kosong? Kunci: 12 - 10 = 2 map kosong.</p>
+<h4>Batas Cakupan</h4><p>Analisis langsung, invers, dan kebalikan sarang kosong pada kasus yang sama.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju penarikan simpulan operasional di Subbab C. Sumber: Brualdi (2010), §3.2.</p>
+<h4>Kesalahan umum</h4><p>Menghitung ambang penuh 8 berkas sebagai 12 x 8 + 1 = 97 alih-alih 12 x 7 + 1 = 85.</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyimpulkan pada tas dokumen.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa menguasai menyimpulkan untuk map/warna di tas dokumen (M105).</p>
-<h4>Poin bahasan</h4><p>Sorotan M105: definisi warna, kuantitas map, eksistensi minimal (kajian kasus lemari arsip).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M105: ceil(N/k), wadah k=5 (warna), objek N=18 (map di tas dokumen).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M105: tetapkan warna k=5, petakan map, hitung ceil(18/5)=4 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus tas dokumen: N=18, k=5 warna -&gt; ceil=4. Tentukan batas minimal bagi 3 map/sarang: kunci 11.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kajian kasus lem|tas dokum|M104]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di tas dokumen.</p>
-<h4>Keterkaitan</h4><p>Bab 18B -&gt; Bab 18D (M105). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M105: memakai floor bukannya ceil atau menukar map dengan warna (tas dokumen).</p>
+<p><strong>Catatan:</strong> Menerjemahkan temuan numerik N = 65, k = 12 ke pernyataan keputusan manajemen arsip yang sah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan apa yang dijamin pasti oleh data dan apa yang tidak dapat disimpulkan tanpa audit manual.</p>
+<h4>Poin bahasan</h4><p>Jaminan eksistensi vs ketidakpastian identitas map.</p>
+<h4>Definisi &amp; notasi</h4><p>Dari N = 65 dan k = 12, kita pasti tahu ada map berisi &gt;= 6 berkas, tetapi kita tidak tahu apakah map itu Keuangan-Tinggi atau SDM-Rendah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis dua poin: (1) kepastian numerik untuk perencanaan ruang; (2) keterbatasan non-konstruktif yang memerlukan pelabelan fisik.</p>
+<h4>Contoh &amp; latihan</h4><p>Kesimpulan manajerial: 'Dengan 65 berkas dan 12 map, pasti terdapat minimal satu map berisi minimal 6 berkas, tetapi audit fisik tetap diperlukan untuk mengetahui map mana yang paling penuh.' Untuk mencegah map meluap (batas 8 berkas), alarm pemantauan wajib aktif sebelum total mencapai 85 berkas. Latihan: Bolehkah manajer menyimpulkan bahwa semua 12 map sudah pasti terisi minimal 5 berkas? Kunci: Tidak boleh; seluruh 65 berkas bisa saja berada di 1 map Keuangan-Tinggi dan 11 map lain kosong.</p>
+<h4>Batas Cakupan</h4><p>Menghubungkan teori eksistensi ke tata kelola dokumen.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan format pelaporan ringkas di Subbab D. Sumber: Rosen (2019), §6.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan seluruh 12 map terisi merata 5 atau 6 berkas.</p>
 </details>
 <details>
 <summary><h3>D. Menyusun laporan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menyusun laporan pada rak sepatu.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Penelaah menguasai menyusun laporan untuk sepatu/ukuran di rak sepatu (M106).</p>
-<h4>Poin bahasan</h4><p>Sorotan M106: definisi ukuran, kuantitas sepatu, eksistensi minimal (kajian kasus lemari arsip).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M106: ceil(N/k), wadah k=6 (ukuran), objek N=25 (sepatu di rak sepatu).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M106: tetapkan ukuran k=6, petakan sepatu, hitung ceil(25/6)=5 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus rak sepatu: N=25, k=6 ukuran -&gt; ceil=5. Tentukan batas minimal bagi 4 sepatu/sarang: kunci 19.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kajian kasus lem|rak sepat|M105]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di rak sepatu.</p>
-<h4>Keterkaitan</h4><p>Bab 18C -&gt; Bab 18E (M106). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M106: memakai floor bukannya ceil atau menukar sepatu dengan ukuran (rak sepatu).</p>
+<p><strong>Catatan:</strong> Merancang ringkasan laporan satu paragraf berisi parameter k, N, ceil(N/k), floor(N/k), dan ambang kapasitas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan angka utama kasus secara transparan dan mudah diperiksa ulang.</p>
+<h4>Poin bahasan</h4><p>Struktur laporan: Ruang lingkup, Parameter, Temuan Pasti, Rekomendasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Keterlacakan angka: setiap rekomendasi ambang kapasitas diturunkan dari rumus k(m - 1) + 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun 4 baris metrik ringkas: Map (k = 12), Berkas (N = 65), Minimal Map Terpadat (6), Ambang Map Penuh 8 (85).</p>
+<h4>Contoh &amp; latihan</h4><p>Laporan ringkas: 'Lemari arsip memiliki 12 map (4 kategori x 3 prioritas). Dari 65 berkas aktif, rata-rata 5,42 berkas/map; dijamin minimal satu map memuat &gt;= 6 berkas dan minimal satu map memuat &lt;= 5 berkas. Ambang kepastian tercapainya kapasitas 8 berkas/map adalah 85 berkas.' Latihan: Jika kapasitas map dinaikkan ke 10 berkas, berapakah ambang kepastian barunya? Kunci: 12(10 - 1) + 1 = 109 berkas.</p>
+<h4>Batas Cakupan</h4><p>Format pelaporan praktis kasus puncak.</p>
+<h4>Keterkaitan</h4><p>Menutup analisis kasus sebelum rangkuman seluruh buku di Subbab E. Sumber: Brualdi (2010), §3.1-3.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis ambang kapasitas baru tanpa menyertakan rumus k(m - 1) + 1.</p>
 </details>
 <details>
 <summary><h3>E. Menuliskan simpulan</h3></summary>
-<p><strong>Catatan:</strong> Analisis menuliskan simpulan pada peta kota.</p><p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta menguasai menuliskan simpulan untuk titik/wilayah di peta kota (M107).</p>
-<h4>Poin bahasan</h4><p>Sorotan M107: definisi wilayah, kuantitas titik, eksistensi minimal (kajian kasus lemari arsip).</p>
-<h4>Definisi &amp; notasi</h4><p>PHP M107: ceil(N/k), wadah k=7 (wilayah), objek N=37 (titik di peta kota).</p>
-<h4>Rumus &amp; prosedur</h4><p>Skema M107: tetapkan wilayah k=7, petakan titik, hitung ceil(37/7)=6 atau k(r-1)+1.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus peta kota: N=37, k=7 wilayah -&gt; ceil=6. Tentukan batas minimal bagi 5 titik/sarang: kunci 29.</p>
-<h4>Batas Cakupan</h4><p>Batas [Kajian kasus lem|peta kota|M106]: jaminan eksistensi, tidak merinci siapa atau berapa permutasi di peta kota.</p>
-<h4>Keterkaitan</h4><p>Bab 18D -&gt; Buku 07 (M107). Sumber: Rosen (2019) §6.1.</p>
-<h4>Kesalahan umum</h4><p>Ralat M107: memakai floor bukannya ceil atau menukar titik dengan wilayah (peta kota).</p>
+<p><strong>Catatan:</strong> Merangkum keseluruhan peta konsep Buku 06 (bentuk dasar, generalisasi, kebalikan, aplikasi bilangan/tanggal/graf/barisan, dan gabungan hitung).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih varian prinsip sarang merpati yang paling tepat untuk masalah baru di buku lanjutan.</p>
+<h4>Poin bahasan</h4><p>Sintesis seluruh Bab 1-18 Buku 06.</p>
+<h4>Definisi &amp; notasi</h4><p>Empat pilar Buku 06: (1) N &gt; k =&gt; &gt;= 2 sama; (2) ceil(N/k) dan k(m - 1) + 1; (3) N &lt; k =&gt; &gt;= k - N kosong dan floor(N/k); (4) pemilihan sarang cerdas dan gabungan pencacahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun satu lembar contekan berisi 4 pilar tersebut lengkap dengan syarat berlakunya masing-masing.</p>
+<h4>Contoh &amp; latihan</h4><p>Rangkuman akhir: Gunakan N &gt; k untuk tumbukan sederhana, ceil(N/k) untuk minimal maksimum, floor(N/k) atau N &lt; k untuk batas minimum dan sarang kosong, serta hitung k lebih dulu dengan teknik Buku 01-05 pada soal gabungan. Latihan: Jika Anda ingin menjamin minimal satu dari 12 map arsip berisi &gt;= 6 berkas, berapa berkas minimal? Kunci: 12(6 - 1) + 1 = 61 berkas.</p>
+<h4>Batas Cakupan</h4><p>Penutup seluruh rangkaian Bab 1 hingga Bab 18 Buku 06.</p>
+<h4>Keterkaitan</h4><p>Menutup Buku 06 dan menyelesaikan Rumpun 01. Prinsip dan Pemilihan Dasar. Sumber: Rosen (2019), §6.2; Brualdi (2010), §3.1-3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengakhiri pembelajaran tanpa membedakan arah ceil (minimal maksimum) dan floor (maksimal minimum).</p>
 </details>
 </details>
 
-<details><summary><h2>Daftar Pustaka Utama</h2></summary><p><strong>Catatan:</strong> Rujukan resmi prinsip sarang merpati untuk Bab 1 hingga Bab 18 Buku 06.</p><ul>
-<li>Brualdi, R. A. (2010). <em>Introductory Combinatorics</em> (5th ed., Ch. 3 The Pigeonhole Principle). Pearson Education.</li>
-<li>Levin, O. (2019). <em>Discrete Mathematics: An Open Introduction</em> (§1.1 Additive and Multiplicative Principles). University of Northern Colorado. <a href="https://discrete.openmathbooks.org/dmoi2/">https://discrete.openmathbooks.org/dmoi2/</a></li>
-<li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed., §6.2 The Pigeonhole Principle). McGraw-Hill Education.</li></ul></details>
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan buku teks kombinatorika dan matematika diskrit resmi yang dipetakan sesuai topik pada Bab 1 hingga Bab 18.</p>
+<ul>
+<li>Brualdi, R. A. (2010). <em>Introductory Combinatorics</em> (5th ed., §2.4 Combinations of Sets &amp; Ch. 3 / §3.1-3.3 The Pigeonhole Principle). Pearson Education.</li>
+<li>Levin, O. (2019). <em>Discrete Mathematics: An Open Introduction</em> (§1.2 Binomial Coefficients &amp; §1.3 Combinations and Permutations). University of Northern Colorado. <a href="https://discrete.openmathbooks.org/dmoi2/">https://discrete.openmathbooks.org/dmoi2/</a></li>
+<li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed., §6.2 The Pigeonhole Principle &amp; §6.3 Permutations and Combinations). McGraw-Hill Education.</li>
+</ul>
+</details>
