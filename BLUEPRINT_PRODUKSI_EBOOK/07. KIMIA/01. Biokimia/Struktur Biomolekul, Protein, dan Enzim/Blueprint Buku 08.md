@@ -1849,7 +1849,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas fisik model Hill: mengasumsikan pengikatan serempak sempurna yang jarang eksak secara mekanistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Landasan perbandingan terhadap model fisik MWC dan KNF di 17C–17D.</p>
+  <p>Landasan perbandingan terhadap model fisik MWC dan KNF di 17C–17D. (Sumber: Nelson &amp; Cox, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 6; Berg et al., Biochemistry ed. 9 (2019), Bab 8; Hill (1910), J. Physiol. 40:iv–vii.)</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan nilai n_H secara harfiah dengan jumlah total subunit oligomer enzim.</p>
   </details>
