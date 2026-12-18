@@ -100,7 +100,7 @@
 <h4>Poin bahasan</h4><ul><li>Tentukan tanda tegangan dan sumbu koordinat sebelum menghitung nilai utama.</li><li>Bandingkan hasil tarik serta tekan secara terpisah dengan kapasitas terkait.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tegangan utama adalah tegangan normal pada bidang yang tidak mengalami tegangan geser. Untuk kondisi tegangan bidang, dua nilai utama diperoleh dari komponen normal dan geser; tegangan ketiga biasanya nol.</p>
 <h4>Rumus &amp; prosedur</h4><p>σ1, σ3 = (σx + σy)/2 ± √[((σx − σy)/2)² + τxy²]. Lalu periksa σ1 ≤ Sut serta σ3 ≥ −Suc.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan σx = 58 MPa, σy = 14 MPa, τxy = 24 MPa, diperoleh σ1 = 70 MPa dan σ3 = 2 MPa. Jika Sut = 140 MPa, faktor tariknya 2,00. Latihan: σx = 45 MPa, σy = 9 MPa, τxy = 20 MPa; hitung σ1 (kunci: 56 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan σx = 60 MPa, σy = 20 MPa, τxy = 15 MPa, diperoleh σ_rata = 40 MPa, R = 25 MPa, sehingga σ1 = 65 MPa dan σ3 = 15 MPa. Jika Sut = 140 MPa, faktor tariknya 2,00. Latihan: σx = 52 MPa, σy = 20 MPa, τxy = 12 MPa; hitung σ1 (kunci: 56 MPa).</p>
 <h4>Batas Cakupan</h4><p>Pastikan semua komponen berasal dari lokasi dan kombinasi beban yang sama. Ketelitian hasil bergantung pada tanda, satuan, serta representasi kondisi tegangan.</p>
 <h4>Keterkaitan</h4><p>Pada balok, gabungkan tegangan lentur dan geser setempat; pada poros, evaluasi titik kritis akibat torsi dan lentur sebelum memilih teori yang sesuai.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, 10th ed.; Gere & Goodno, Mechanics of Materials, 9th ed.</p>
@@ -503,7 +503,7 @@
 <h4>Poin bahasan</h4><ul><li>Tresca umumnya lebih konservatif untuk logam ulet.</li><li>Von Mises mewakili energi distorsi dan lazim digunakan untuk material ulet isotropik.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Peta aman adalah himpunan pasangan tegangan utama yang memenuhi batas luluh menurut kriteria terpilih.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tresca: σ1 − σ3 ≤ Sy. Von Mises: σ' = √(σ1² − σ1σ2 + σ2²) ≤ Sy untuk tegangan bidang dengan σ3 = 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 280 MPa, σ1 = 140 MPa, σ2 = 20 MPa, σ3 = 0: Tresca memberi n = 280/140 = 2,00; von Mises memberi σ' = √17200 = 131,15 MPa dan n = 2,14. Latihan: Sy = 330 MPa, σ1 = 165 MPa, σ2 = 45 MPa, σ3 = 0; tentukan n Tresca (kunci: 1,83).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 280 MPa, σ1 = 140 MPa, σ2 = 20 MPa, σ3 = 0: Tresca memberi n = 280/140 = 2,00; von Mises memberi σ' = √17200 = 131,15 MPa dan n = 2,14. Latihan: Sy = 330 MPa, σ1 = 165 MPa, σ2 = 45 MPa, σ3 = 0; tentukan n Tresca (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Pilih nilai desain berdasarkan material, ketidakpastian, konsekuensi kegagalan, dan aturan proyek; jangan menganggap selisih prediksi sebagai faktor keselamatan tambahan.</p>
 <h4>Keterkaitan</h4><p>Keputusan ini menjadi dasar pemeriksaan poros, balok, dan sambungan pada bab penerapan komponen.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, edisi ke-11, Bab 5; ASTM A36/E8.</p>
@@ -1342,7 +1342,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan nilai Sy, kondisi perlakuan, dan satuan cocok dengan produk.</li><li>Beban katalog bukan otomatis tegangan izin untuk semua keadaan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemilihan komponen katalog ialah pencocokan kapasitas terbitan pabrikan dengan beban, geometri, material, dan kondisi pemasangan yang diperkirakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan von Mises, n = Sy/σ'; untuk Tresca, Sys = 0,50·Sy. Faktor keamanan harus memenuhi ketentuan desain yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Silinder hidrolik katalog dengan Sy = 355 MPa bekerja pada tegangan radial σr = -40 MPa, tangensial σθ = 160 MPa, dan aksial σz = 60 MPa. Tegangan von Mises 3D σ' = √[0,5×((160-60)² + (60+40)² + (-40-160)²)] = √[0,5×(10000+10000+40000)] = 173,2 MPa, sehingga n = 355/173,2 = 2,05. Latihan: hitung τmaks Tresca untuk σ1 = 160 MPa dan σ3 = -40 MPa (kunci: 100,0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Data katalog tidak membuktikan kapasitas sambungan, mutu aktual, atau kesesuaian lingkungan kerja.</p>
 <h4>Keterkaitan</h4><p>Periksa lembar data, toleransi, sertifikasi, dan syarat pemasangan sebelum menetapkan nomor komponen.</p>
 <p><strong>Sumber:</strong> ASME BPVC Section VIII; AISC 360; ASTM A36; ASTM E8.</p>
@@ -1353,7 +1353,7 @@
 <h4>Poin bahasan</h4><ul><li>Bandingkan tegangan ekuivalen dengan batas luluh yang sesuai.</li><li>Periksa tanda, urutan tegangan utama, dan konsistensi satuan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah penghitungan ulang dengan pendekatan berbeda untuk mendeteksi kesalahan pemodelan, aritmetika, atau interpretasi hasil.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada geser bidang: σ' = √(σx² + 3τxy²). Tresca memakai selisih tegangan utama; Sys = 0,50·Sy.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Elemen ruang menerima σ1 = 180 MPa, σ2 = 90 MPa, dan σ3 = 30 MPa. Hitungan tangan von Mises 3D menghasilkan σ' = √[0,5×((180-90)² + (90-30)² + (30-180)²)] = √[0,5×(8100+3600+22500)] = 130,8 MPa; sedangkan Tresca memberi σ1 - σ3 = 150,0 MPa (14,7% lebih konservatif). Latihan: hitung σ' bila σ1 = 120, σ2 = 120, σ3 = 20 MPa (kunci: 100,0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Rumus keadaan tegangan bidang tidak boleh dipakai tanpa memeriksa apakah σy dan tegangan keluar bidang memang nol.</p>
 <h4>Keterkaitan</h4><p>Bandingkan hitungan tangan dengan keluaran perangkat lunak pada titik kritis yang sama.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, edisi ke-10; Shigley, edisi ke-11, bab 5.</p>
@@ -1364,7 +1364,7 @@
 <h4>Poin bahasan</h4><ul><li>Jangan menyamakan tegangan geser maksimum dengan tegangan ekuivalen von Mises.</li><li>Tandai arah sumbu, lokasi ukur, dan nilai beban secara jelas.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan terjadi ketika asumsi analisis tidak sesuai dengan geometri, bahan, atau cara komponen dipasang dan dibebani.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rankine memeriksa σ1 ≤ Sut dan σ3 ≥ −Suc; untuk luluh material liat, evaluasi Tresca atau von Mises sesuai dasar desain.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Blok baja pada kedalaman laut menerima tegangan tekan hidrostatik murni σ1 = σ2 = σ3 = -150 MPa. Teknisi sering mengira material akan luluh, padahal tegangan von Mises σ' = √[0,5×(0²+0²+0²)] = 0 MPa dan τmaks Tresca = 0 MPa (tidak terjadi luluh distorsi). Latihan: berapa σ' bila σ1 = σ2 = σ3 = -220 MPa? (kunci: 0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan statik ini tidak menilai cacat las, keausan, atau beban berulang.</p>
 <h4>Keterkaitan</h4><p>Verifikasi pemasangan dan kondisi aktual sebelum menerima hasil hitungan sebagai dasar kerja.</p>
 <p><strong>Sumber:</strong> AWS D1.1; ASTM E8; AISC 360.</p>
@@ -1375,7 +1375,7 @@
 <h4>Poin bahasan</h4><ul><li>Untuk logam liat, pilih Tresca atau von Mises sesuai ketentuan proyek.</li><li>Gunakan Rankine atau Coulomb-Mohr terutama saat material rapuh.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir mendokumentasikan kriteria yang dipilih, hasil pemeriksaan, asumsi, dan alasan teknis penerimaannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk σ1 > 0 dan σ3 < 0, Coulomb-Mohr: σ1/Sut − σ3/Suc = 1/n; kriteria tersebut ditujukan bagi material rapuh.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Blok hidrolik baja (Sy = 400 MPa) memiliki σ1 = 220 MPa, σ2 = 100 MPa, σ3 = -20 MPa. Kriteria von Mises memberi σ' = √[0,5×(120²+120²+240²)] = 207,8 MPa (n = 1,92), sedangkan Tresca memberi σ1 - σ3 = 240 MPa (n = 1,67); desainer memilih von Mises untuk efisiensi bobot atau Tresca untuk margin ekstra. Latihan: hitung n Tresca jika Sy = 360 MPa dan σ1 - σ3 = 240 MPa (kunci: 1,50).</p>
 <h4>Batas Cakupan</h4><p>Penerimaan tetap tunduk pada kode, faktor keamanan, dan persyaratan mutu proyek.</p>
 <h4>Keterkaitan</h4><p>Catat dasar pemilihan, lalu pastikan komponen poros, balok, atau sambungan memenuhi kondisi beban nyata.</p>
 <p><strong>Sumber:</strong> Shigley, edisi ke-11, bab 5; ASME BPVC Section VIII; AWS D1.1.</p>
@@ -1422,7 +1422,7 @@
 <h4>Poin bahasan</h4><ul><li>Coulomb-Mohr menggabungkan kekuatan tarik dan tekan bagi material rapuh.</li><li>Tresca dan energi distorsi lazim dipakai untuk penilaian luluh material ulet.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Persamaan kerja menghubungkan tegangan utama pada titik evaluasi dengan batas kegagalan yang dipilih.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk σ1 > 0 dan σ3 < 0, Coulomb-Mohr: σ1/Sut − σ3/Suc = 1/n. Tresca mensyaratkan (σ1 − σ3)/2 ≤ Sy/2.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan σ1 = 50 MPa, σ3 = −70 MPa, Sut = 200 MPa, Suc = 140 MPa, 1/n = 0,25 + 0,50 = 0,75, sehingga n = 1,33. Latihan: σ1 = 40 MPa, σ3 = −60 MPa, Sut = 160 MPa, Suc = 120 MPa (kunci: n = 1,20).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan σ1 = 50 MPa, σ3 = −70 MPa, Sut = 200 MPa, Suc = 140 MPa, 1/n = 0,25 + 0,50 = 0,75, sehingga n = 1,33. Latihan: σ1 = 40 MPa, σ3 = −60 MPa, Sut = 160 MPa, Suc = 120 MPa (kunci: n = 1,33).</p>
 <h4>Batas Cakupan</h4><p>Persamaan campuran tersebut digunakan hanya ketika tegangan utama bertanda berlawanan; keadaan lain memerlukan cabang kriteria yang sesuai.</p>
 <h4>Keterkaitan</h4><p>Asumsi elastis linier dan sifat material perlu selaras dengan data uji sebelum persamaan dipakai untuk menentukan dimensi.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, edisi ke-10; Beer dan Johnston, Mechanics of Materials, edisi ke-8.</p>
