@@ -2,4480 +2,3764 @@
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> pinjaman — pokok, bunga, dan skedul angsuran: bagian bunga-pokok tiap pembayaran, saldo tertunggak dengan metode prospektif serta retrospektif, dan pelunasan akhir drop/balloon; anuitas dasar menjadi milik Buku 06, perbandingan metode pelunasan menjadi milik Buku 11, dana pelunasan serta penyusutan menjadi milik Buku 12, skedul amortisasi obligasi yang berbeda objek menjadi milik Buku 15.</p>
+<p><strong>Batas Cakupan:</strong> pinjaman — pokok, bunga, dan skedul angsuran: angsuran tetap, bagian bunga-pokok tiap pembayaran, saldo tertunggak dengan metode prospektif serta retrospektif, uang muka, masa tenggang, pembayaran ekstra, provisi, pelunasan akhir drop/balloon, refinancing, serta kajian kasus pinjaman usaha; anuitas level murni menjadi milik Buku 06 dan valuasi obligasi berada di rumpun 04.</p>
+
+<p><strong>Pustaka Rujukan Utama:</strong> <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017), <em>Mathematics of Investment and Credit</em> (7th ed.)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler, Harper, &amp; Daniel (2019), <em>Mathematical Interest Theory</em> (3rd ed.)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022), <em>Principles of Managerial Finance</em> (16th ed.)</a>.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan pinjaman</h2></summary>
+<summary><h2>Bab 1: Gagasan Pinjaman dan Amortisasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui pokok yang dipinjam; Bunga sebagai biaya; Contoh pinjaman kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pinjaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka mengenalkan anatomi pinjaman—pokok awal L, tingkat bunga efektif i, tenor n, serta pemisahan porsi bunga dan pokok dalam tiap pembayaran. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Pokok yang dipinjam</h3></summary>
+  <summary><h3>A. Komponen utama pinjaman: pokok, bunga, tenor, angsuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pokok yang dipinjam secara tepat dalam rangkaian gagasan pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pokok yang dipinjam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi keempat parameter dasar setiap kontrak pinjaman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pokok yang dipinjam dalam gagasan pinjaman</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>L: pokok pinjaman awal di t = 0.</li>
+    <li>i: bunga efektif per periode pembayaran.</li>
+    <li>n: banyak periode angsuran; R: besar angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pokok yang dipinjam sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — pokok yang dipinjam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Amortisasi adalah proses pelunasan pokok dan bunga pinjaman secara bertahap lewat rangkaian pembayaran periodik (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pokok yang dipinjam diringkas oleh pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Catat L, i, n, dan frekuensi pembayaran di baris pertama lembar kerja.</p>
   <ul>
-    <li>Berangkat dari definisi pokok yang dipinjam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan i sudah disesuaikan dengan frekuensi angsuran.</li>
+    <li>Bedakan pokok diterima L dari total uang yang dikembalikan n·R.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pokok yang dipinjam dari awal sampai akhir: rumusan soal, penerapan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask pada pokok yang dipinjam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pinjaman L = 100.000, i = 8%/thn, n = 5 thn menghasilkan angsuran tetap R = 25.045,65/thn (total bayar = 125.228,23).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pokok yang dipinjam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pokok yang dipinjam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung total beban bunga (total bayar - L = 25.228,23).</li>
+    <li>Identifikasi satuan periode bila angsuran bulanan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bunga sebagai biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar anatomi pinjaman; teori anuitas level murni berada di Buku 06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pokok yang dipinjam meletakkan bekal bagi seluruh rangkaian gagasan pinjaman. Ke depan, hasilnya diteruskan ke "Bunga sebagai biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pokok yang dipinjam sebagai bahan mentahnya.</p>
+  <p>Fondasi seluruh skedul angsuran Bab 2–18.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bunga sebagai biaya</h3></summary>
+  <summary><h3>B. Beda bunga efektif, nominal (APR), dan bunga flat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bunga sebagai biaya secara tepat dalam rangkaian gagasan pinjaman. Pada akhir subbab, pembaca sanggup membedakan bunga sebagai biaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pinjaman.</p>
+  <p>Membedakan perhitungan bunga atas sisa saldo (efektif/anuitas) dari bunga flat atas pokok awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bunga sebagai biaya dalam gagasan pinjaman</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bunga efektif dihitung dari sisa saldo berjalan B_{t-1}.</li>
+    <li>Bunga flat dihitung tetap dari pokok awal L sehingga tarif efektif sebenarnya jauh lebih tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bunga sebagai biaya dipahami mengikuti pakem cabang Matematika Keuangan — suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Pembaca dikenalkan pada kosakata pokoknya — bunga sebagai biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tarif bunga flat r_flat selama n bulan mendekati hampir dua kali tarif efektif tahunan yang setara (Zutter &amp; Smart, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bunga sebagai biaya bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Selalu konversi penawaran bunga flat ke bunga efektif sebelum membandingkan dua bank.</p>
   <ul>
-    <li>Tulis ulang soal bunga sebagai biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung total pembayaran opsi flat.</li>
+    <li>Hitung tingkat bunga efektif dari persamaan nilai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pinjaman diambil kasus yang memuat bunga sebagai biaya, lalu bunga sebagai biaya dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pinjaman 12.000 selama 12 bln dengan bunga flat 1%/bln menagih bunga 120/bln (cicilan 1.120/bln). Bunga efektif riilnya ≈ 1,80%/bln (~23,9%/thn!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bunga sebagai biaya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bunga sebagai biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung total bunga opsi flat (1.440).</li>
+    <li>Jelaskan mengapa pokok terus berkurang namun bunga flat tidak ikut turun.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pinjaman. Ruang subbab sebelumnya ("Pokok yang dipinjam") dan subbab berikutnya ("Contoh pinjaman kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengenalkan kontras dasar flat vs efektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pokok yang dipinjam" sebagai bekal masuk; tanpa bekal itu, bunga sebagai biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pinjaman kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan gagasan pinjaman dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melindungi pembaca dari salah banding penawaran kredit.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada bunga sebagai biaya, kekeliruan khas pembaca adalah tertukar antara bunga sebagai biaya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jangan pernah membandingkan langsung angka 1% flat dengan 1% efektif; keduanya adalah ukuran yang sama sekali berbeda.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pinjaman kecil</h3></summary>
+  <summary><h3>C. Prinsip nilai sekarang: L = PV seluruh angsuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pinjaman kecil secara tepat dalam rangkaian gagasan pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pinjaman kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan pinjaman langsung dengan persamaan nilai Buku 09 di tanggal fokus t = 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pinjaman kecil dalam gagasan pinjaman</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sisi kiri: pokok L diterima hari ini.</li>
+    <li>Sisi kanan: jumlah PV seluruh angsuran masa depan.</li>
+    <li>Jika saldo akhir t = n tepat nol, persamaan nilai terpenuhi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pinjaman kecil, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — contoh pinjaman kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada kontrak pinjaman standar tanpa biaya lain, berlaku L = Σ_{t=1}^n R_t (1 + i)^{-t} (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pinjaman kecil.</p>
+  <p>Gunakan persamaan nilai ini sebagai jangkar saat memodifikasi jadwal angsuran.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pinjaman kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis L di sisi kiri.</li>
+    <li>Pastikan seluruh angsuran didiskontokan ke t = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pinjaman yang memuat contoh pinjaman kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada contoh pinjaman kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada contoh L = 100.000, i = 8%, n = 5: 25.045,65 × a_{5,8%} = 25.045,65 × 3.992710 = 100.000,00.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pinjaman kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pinjaman kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji perubahan i ke 10% (R naik ke 26.379,75).</li>
+    <li>Hubungkan rumus ini kembali ke Buku 06.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bunga sebagai biaya") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip dasar pinjaman berlevel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bunga sebagai biaya" sebagai bekal masuk; tanpa bekal itu, contoh pinjaman kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pinjaman kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dasar bagi rumus angsuran tetap Bab 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Jenis pola pelunasan: amortisasi, pokok tetap, sinking fund</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pinjaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenal tiga pola utama pelunasan pinjaman dalam praktik perbankan dan korporasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pinjaman</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Amortisasi angsuran tetap: R konstan, porsi bunga turun, pokok naik.</li>
+    <li>Pelunasan pokok tetap: pokok L/n konstan, total angsuran turun.</li>
+    <li>Sinking fund: hanya bayar bunga periodik, pokok dikumpulkan di dana terpisah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketiga skema memiliki total PV tepat sama dengan L pada tingkat bunga i yang sama (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pilih skema sesuai profil kemampuan kas debitur.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika butuh cicilan seragam → amortisasi.</li>
+    <li>Jika sanggup bayar besar di awal → pokok tetap.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada L = 100.000, i = 8%, n = 5: amortisasi menagih total bunga 25.228,23, sedangkan pokok tetap (20.000/thn) hanya menagih total bunga 24.000,00!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung bunga tahun ke-1 untuk kedua skema (sama-sama 8.000,00!).</li>
+    <li>Jelaskan mengapa total bunga pokok tetap lebih murah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pinjaman kecil") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan ringkas tiga pola; sinking fund dibahas dalam bab khusus seri ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pinjaman kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pinjaman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengarah pada skedul amortisasi penuh di Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Batas cakupan terhadap anuitas dan valuasi obligasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian gagasan pinjaman. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun skedul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pinjaman.</p>
+  <p>Menegaskan posisi Buku 10 di antara Buku 06–09 (anuitas &amp; persamaan nilai) dan Buku 14 (obligasi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam gagasan pinjaman</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus anuitas dasar milik Buku 06.</li>
+    <li>Skedul pinjaman, saldo prospektif/retrospektif, dan balloon milik Buku 10.</li>
+    <li>Harga dan amortisasi premi/diskonto obligasi milik rumpun 04.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun skedul dipahami mengikuti pakem cabang Matematika Keuangan — cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Unsur istilah yang menyusunnya (latihan menyusun skedul) diurai lebih dulu, sebab kekeliruan pada gagasan pinjaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas cakupan menjaga fokus Buku 10 sepenuhnya pada pelunasan kredit dan audit saldo utang (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun skedul bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan rujukan silang saat berjumpa rumus faktor a_n.</p>
   <ul>
-    <li>Tulis ulang soal latihan menyusun skedul dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Fokus pada jadwal pokok-bunga.</li>
+    <li>Rujuk Buku 14 bila ada kupon dan nilai nominal terpisah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pinjaman diambil kasus yang memuat latihan menyusun skedul, lalu latihan menyusun skedul dikerjakan mengikuti pakem durasi Macaulay dan convexity, imunisasi Redington sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pinjaman rumah (KPR) dan kredit kendaraan adalah ranah inti Buku 10.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun skedul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun skedul harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bedakan pinjaman amortisasi dari obligasi kupon tetap.</li>
+    <li>Lanjut ke Bab 2 (Angsuran Tetap).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan gagasan pinjaman dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun skedul, kekeliruan khas pembaca adalah tertukar antara latihan menyusun skedul dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian gagasan pinjaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa saldo pokok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam gagasan pinjaman</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa saldo pokok sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa saldo pokok diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa saldo pokok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa saldo pokok dari awal sampai akhir: rumusan soal, penerapan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i pada memeriksa saldo pokok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa saldo pokok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa saldo pokok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pinjaman untuk dipakai pada bab berikutnya, "Angsuran tetap". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa saldo pokok sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa saldo pokok rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pinjaman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Keterkaitan rumpun 02 ke rumpun 03.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Angsuran tetap</h2></summary>
+<summary><h2>Bab 2: Angsuran Tetap (Level Payment Amortization)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui besar angsuran dari pokok; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angsuran tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan rumus angsuran tetap R = L / a_n, konversi frekuensi bulanan, penentuan tenor n, dan dampak perubahan suku bunga terhadap cicilan. Rujukan utama bab: <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Besar angsuran dari pokok</h3></summary>
+  <summary><h3>A. Rumus angsuran tetap R = L / a_{n,i}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besar angsuran dari pokok secara tepat dalam rangkaian angsuran tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai besar angsuran dari pokok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan rumus pembayaran periodik tetap dari L = R · a_{n,i}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besar angsuran dari pokok dalam angsuran tetap</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>a_{n,i} = [1 - (1+i)^{-n}] / i.</li>
+    <li>R = L · i / [1 - (1+i)^{-n}].</li>
+    <li>Sama dengan fungsi PMT pada kalkulator finansial.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besar angsuran dari pokok, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (besar angsuran dari pokok) diurai lebih dulu, sebab kekeliruan pada angsuran tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Angsuran tetap R memenuhi R = L / a_{n,i} sehingga setiap periode melunasi bunga berjalan sekaligus mencicil sebagian pokok (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks besar angsuran dari pokok.</p>
+  <p>Hitung faktor a_{n,i} dengan 6 angka desimal sebelum membagi L.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada besar angsuran dari pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung v^n = (1+i)^{-n}.</li>
+    <li>Bagi (1 - v^n) dengan i untuk a_n, lalu hitung L / a_n.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran tetap yang memuat besar angsuran dari pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem durasi Macaulay dan convexity, imunisasi Redington diterapkan pada besar angsuran dari pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>L = 100.000, i = 8%, n = 5 → a_{5,8%} = 3,992710 → R = 100.000 / 3,992710 = 25.045,65.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada besar angsuran dari pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada besar angsuran dari pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung R untuk L = 50.000, i = 10%, n = 4 (15.773,54).</li>
+    <li>Cek batas saat i mendekati 0 (R → L/n).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam angsuran tetap. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pinjaman akhir periode (ordinary).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besar angsuran dari pokok meletakkan bekal bagi seluruh rangkaian angsuran tetap. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Input utama untuk skedul angsuran Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Konversi angsuran bulanan dari bunga tahunan nominal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian angsuran tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyesuaikan L, i_m, dan total bulan N untuk kredit bulanan seperti KPR dan kredit kendaraan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam angsuran tetap</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>i_m = j^{(12)} / 12.</li>
+    <li>N = 12 × jumlah tahun.</li>
+    <li>Rumus sama: R_bln = L / a_{N, i_m}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Seluruh perhitungan cicilan bulanan wajib memakai suku bunga efektif per bulan dan total banyaknya bulan (Zutter &amp; Smart, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Bagi bunga tahunan nominal dengan 12 dan kalikan tenor tahun dengan 12.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jangan mencampur tahun dengan bunga bulanan.</li>
+    <li>Gunakan minimal 6 desimal untuk i_m bila hasilnya pecahan berulang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran tetap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pinjaman L = 120.000, bunga 12%/thn nominal bulanan (i_m = 1%/bln), tenor 12 bln → R = 10.661,85/bln (total bayar = 127.942,26).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung total bunga 12 bulan (7.942,26).</li>
+    <li>Bandingkan bunga bulan pertama (1.200) vs total rata-rata.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam angsuran tetap. Ruang subbab sebelumnya ("Besar angsuran dari pokok") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konversi bulanan baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besar angsuran dari pokok" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai pada hampir seluruh kredit konsumen.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mencari plafon pinjaman maksimum dari kemampuan cicilan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian angsuran tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membalik rumus menjadi L_max = R_mampu · a_{n,i} untuk menentukan batas utang sehat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam angsuran tetap</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ukur cicilan maksimum yang aman dari pendapatan.</li>
+    <li>Hitung L_max = R_mampu × a_{n,i}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam angsuran tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Membalik persamaan angsuran langsung memberi tahu besar pokok maksimum yang dapat didukung oleh anggaran bulanan R_mampu (Zutter &amp; Smart, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung faktor a_{n,i} terlebih dahulu lalu kalikan dengan cicilan maksimum.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>R_mampu = 5.000/bln, i_m = 1%, N = 12.</li>
+    <li>a_{12,1%} = 11.255077.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>L_max = 5.000 × 11.2551 = 56.275,39.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung L_max jika tenor diperpanjang ke 24 bln (106.216,94).</li>
+    <li>Jelaskan risiko total bunga membengkak saat tenor diperpanjang.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam angsuran tetap. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis kelayakan plafon dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Aplikasi perencanaan keuangan pribadi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Mencari lama tenor n dari angsuran tetap R</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian angsuran tetap. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam angsuran tetap.</p>
+  <p>Menyelesaikan n memakai logaritma ketika L, i, dan R diketahui.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam angsuran tetap</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat wajib: R &gt; i · L (cicilan harus melebihi bunga periode pertama!).</li>
+    <li>n = -ln(1 - i·L/R) / ln(1+i).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bila R ≤ i·L, pembayaran tidak pernah menutup bunga berjalan sehingga pinjaman tidak akan pernah lunas (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa dulu apakah R &gt; i·L sebelum menghitung logaritma.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung bunga pertama I_1 = i·L.</li>
+    <li>Jika R &gt; I_1, hitung n lalu bulatkan ke atas untuk pelunasan akhir lebih kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>L = 100.000, i = 8% (bunga awal 8.000), R = 30.000/thn → n = -ln(1 - 8/30)/ln(1,08) = 4,03 tahun (4 cicilan penuh + 1 drop payment kecil).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cek apa yang terjadi jika R = 8.000 (hanya bayar bunga selamanya).</li>
+    <li>Jelaskan arti nilai n pecahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam angsuran tetap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terkait langsung dengan pembayaran akhir drop payment Bab 10–12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam angsuran tetap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghindari jebakan utang tak lunas.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Dampak kenaikan suku bunga 1% pada cicilan jangka panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian angsuran tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa saldo pokok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan lonjakan cicilan pada tenor pendek (5 thn) vs tenor panjang (20 thn).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam angsuran tetap</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tenor pendek: cicilan naik moderat.</li>
+    <li>Tenor panjang: cicilan melonjak tajam akibat akumulasi bunga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sensitivitas angsuran terhadap kenaikan bunga makin curam pada tenor kredit panjang seperti KPR (Zutter &amp; Smart, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung R pada i dasar dan i + 1% untuk dua tenor berbeda.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>L = 100.000, tenor 5 thn: 8%→9%.</li>
+    <li>L = 100.000, tenor 20 thn: 8%→9%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi angsuran tetap diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tenor 5 thn: R naik dari 25.045,65 ke 25.709,25 (+2,65%). Tenor 20 thn: naik dari 10.185,22 ke 10.954,65 (+7,80%!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung kenaikan total bunga 20 tahun akibat +1% suku bunga.</li>
+    <li>Tarik implikasi bagi kredit bunga mengambang.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam angsuran tetap. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal angsuran tetap untuk dipakai pada bab berikutnya, "Skedul angsuran". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan angsuran tetap dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi pengantar langsung skedul angsuran Bab 3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Skedul angsuran</h2></summary>
+<summary><h2>Bab 3: Skedul Angsuran (Amortization Schedule)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui kolom bunga pokok dan saldo; Contoh pengisian; Memeriksa jumlah saldo akhir; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skedul angsuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun tabel amortisasi penuh lima kolom dari t = 0 sampai t = n dan memverifikasi empat identitas penjumlahan wajib. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom bunga pokok dan saldo</h3></summary>
+  <summary><h3>A. Anatomi lima kolom tabel amortisasi baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bunga pokok dan saldo secara tepat dalam rangkaian skedul angsuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom bunga pokok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan struktur standar: Periode, Angsuran R, Bunga I_t, Pokok P_t, dan Saldo Akhir B_t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bunga pokok dalam skedul angsuran</li>
-    <li>Pokok saldo pada subbab ini</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>I_t = i × B_{t-1}.</li>
+    <li>P_t = R − I_t.</li>
+    <li>B_t = B_{t-1} − P_t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom bunga pokok dan saldo dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — kolom bunga pokok; saldo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skedul angsuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap baris skedul amortisasi menyeimbangkan identitas R = I_t + P_t dan B_t = B_{t-1} − P_t (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom bunga pokok dan saldo bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Siapkan baris t = 0 berisi saldo awal B_0 = L sebelum mengisi t = 1..n.</p>
   <ul>
-    <li>Tulis ulang soal kolom bunga pokok dan saldo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung bunga selalu dari saldo akhir baris sebelumnya.</li>
+    <li>Kurangkan bunga dari R untuk memperoleh porsi pokok P_t.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skedul angsuran diambil kasus yang memuat kolom bunga pokok, lalu kolom bunga pokok dan saldo dikerjakan mengikuti pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh baris 1 (L=100.000, i=8%, R=25.045,65): I_1 = 8.000,00; P_1 = 17.045,65; B_1 = 82.954,35.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom bunga pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom bunga pokok dan saldo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung baris 2 (I_2 = 6.636,35, P_2 = 18.409,30, B_2 = 64.545,06).</li>
+    <li>Cek apakah R = I_2 + P_2 tepat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini skedul angsuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format standar manual maupun spreadsheet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bunga pokok dan saldo meletakkan bekal bagi seluruh rangkaian skedul angsuran. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan skedul angsuran dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom bunga pokok dan saldo, kekeliruan khas pembaca adalah tertukar antara kolom bunga pokok dan saldo, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Dipakai di seluruh bab sisa Buku 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pengisian</h3></summary>
+  <summary><h3>B. Menyelesaikan tabel 5 tahun lengkap (t = 0..5)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian skedul angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun seluruh lima baris contoh L = 100.000, i = 8%, n = 5 hingga saldo tepat 0,00.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam skedul angsuran</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>t=1: I=8.000,00, P=17.045,65, B=82.954,35</li>
+    <li>t=2: I=6.636,35, P=18.409,30, B=64.545,06</li>
+    <li>t=3: I=5.163,60, P=19.882,04, B=44.663,02</li>
+    <li>t=4: I=3.573,04, P=21.472,60, B=23.190,41</li>
+    <li>t=5: I=1.855,23, P=23.190,41, B=0,00</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada skedul angsuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jumlah seluruh porsi pokok Σ P_t wajib tepat sama dengan pokok pinjaman awal L = 100.000,00 (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Salin tiap saldo akhir menjadi basis perhitungan bunga baris berikutnya.</p>
   <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cek tren kolom Bunga (selalu turun).</li>
+    <li>Cek tren kolom Pokok (selalu naik).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Seluruh lima baris membawa saldo dari 100.000,00 turun mulus menjadi 0,00 di akhir tahun ke-5.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung rasio P_2 / P_1 (harus tepat = 1,08!).</li>
+    <li>Hitung total kolom Bunga (25.228,23).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skedul angsuran. Ruang subbab sebelumnya ("Kolom bunga pokok dan saldo") dan subbab berikutnya ("Memeriksa jumlah saldo akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh acuan utama seluruh Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bunga pokok dan saldo" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jumlah saldo akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam skedul angsuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dirujuk kembali pada Bab 4 dan Bab 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa jumlah saldo akhir</h3></summary>
+  <summary><h3>C. Empat identitas audit jumlah kolom tabel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jumlah saldo akhir secara tepat dalam rangkaian skedul angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jumlah saldo akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memakai cek penjumlahan cepat untuk mengaudit seluruh tabel amortisasi dalam 15 detik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jumlah saldo akhir dalam skedul angsuran</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Σ P_t = L.</li>
+    <li>Σ R_t = Σ I_t + Σ P_t.</li>
+    <li>Σ I_t = n·R − L.</li>
+    <li>B_n = 0,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jumlah saldo akhir sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (memeriksa jumlah saldo akhir) diurai lebih dulu, sebab kekeliruan pada skedul angsuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keempat identitas kekekalan menjamin tidak ada satu pun sel bunga atau pokok yang keliru (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jumlah saldo akhir diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jumlahkan kolom Pokok dan kolom Bunga di baris Total paling bawah.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa jumlah saldo akhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan Σ P_t terhadap L.</li>
+    <li>Bandingkan Σ I_t terhadap n·R - L.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jumlah saldo akhir dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada memeriksa jumlah saldo akhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada contoh 3B: Σ P_t = 100.000,00 = L; Σ I_t = 25.228,23 = 5×25.045,65 - 100.000,00; B_5 = 0,00.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jumlah saldo akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jumlah saldo akhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Temukan salah sel bila Σ P_t hanya 98.500 (kurang 1.500).</li>
+    <li>Catat toleransi pembulatan baris terakhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini skedul angsuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit wajib skedul angsuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa jumlah saldo akhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jumlah saldo akhir sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jumlah saldo akhir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam skedul angsuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diterapkan ulang pada Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Penyesuaian selisih pembulatan pada baris terakhir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian skedul angsuran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam skedul angsuran.</p>
+  <p>Menangani sisa ±0,02 akibat pembulatan dua desimal angsuran tetap R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam skedul angsuran</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jangan mengubah saldo akhir dari 0,00.</li>
+    <li>Sesuaikan pembayaran terakhir R_n sebesar sisa B_{n-1} + I_n.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada skedul angsuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dalam praktik perbankan, angsuran terakhir selalu disesuaikan beberapa sen agar saldo penutup tepat nol (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Biarkan baris 1..n-1 apa adanya, lalu tetapkan R_n = B_{n-1} + I_n pada baris n.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung I_n = i × B_{n-1}.</li>
+    <li>Set P_n = B_{n-1} dan R_n = P_n + I_n.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skedul angsuran diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh 3B bila R dibulatkan jadi 25.045,65 (bukan 25.045,6455), pembayaran terakhir disesuaikan turun 0,03 menjadi 25.045,62 agar B_5 = 0,00.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung berapa selisih total bila R dibulatkan ke rupiah penuh.</li>
+    <li>Jelaskan mengapa bank melakukan penyesuaian di akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skedul angsuran. Ruang subbab sebelumnya ("Memeriksa jumlah saldo akhir") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Praktik operasional tabel amortisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jumlah saldo akhir" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan skedul angsuran dengan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjaga konsistensi laporan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Skedul angsuran pokok tetap (equal principal) sebagai pembanding</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian skedul angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat angsuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan tabel amortisasi angsuran tetap terhadap tabel pokok tetap (L/n = 20.000/thn).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam skedul angsuran</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok P_t konstan = 20.000 tiap tahun.</li>
+    <li>Bunga I_t turun linear: 8.000, 6.400, 4.800, 3.200, 1.600.</li>
+    <li>Total bunga hanya 24.000 (hemat 1.228,23!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat angsuran dipahami mengikuti pakem cabang Matematika Keuangan — Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — mencatat angsuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skedul angsuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Skema pokok tetap melunasi utang lebih cepat di awal sehingga menghemat total bunga dibanding angsuran tetap (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat angsuran bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung baris 1–5 skema pokok tetap lalu bandingkan total bunganya.</p>
   <ul>
-    <li>Tulis ulang soal mencatat angsuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>t=1 bayar 28.000; t=5 bayar 21.600.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skedul angsuran diambil kasus yang memuat mencatat angsuran, lalu mencatat angsuran dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Total pembayaran pokok tetap = 124.000,00 vs amortisasi tetap = 125.228,23 (selisih hemat Rp1.228,23).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat angsuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat angsuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan kelemahan skema pokok tetap bagi debitur muda (cicilan awal lebih berat).</li>
+    <li>Lanjut ke Bab 4 (Saldo Pinjaman).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skedul angsuran. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal skedul angsuran untuk dipakai pada bab berikutnya, "Saldo pinjaman setelah pembayaran". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan skedul angsuran dengan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat angsuran, kekeliruan khas pembaca adalah tertukar antara mencatat angsuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memperjelas pilihan struktur kredit.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Saldo pinjaman setelah pembayaran</h2></summary>
+<summary><h2>Bab 4: Saldo Pinjaman Setelah Pembayaran (Prospektif vs Retrospektif)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan saldo pinjaman setelah pembayaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan dua rumus cepat untuk mengetahui sisa saldo utang B_k tepat setelah pembayaran ke-k tanpa perlu menyusun seluruh tabel dari baris pertama. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Metode prospektif: PV seluruh sisa cicilan masa depan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam saldo pinjaman setelah pembayaran.</p>
+  <p>Menghitung saldo B_k dengan mendiskontokan n − k angsuran yang belum dibayar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>B_k^pros = R · a_{n-k, i}.</li>
+    <li>Berfokus melihat ke depan (masa sisa tenor).</li>
+    <li>Paling cepat digunakan saat sisa tenor pendek atau saat pembayaran akhir tidak berubah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di saldo pinjaman setelah pembayaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Metode prospektif menetapkan saldo tertunggak tepat setelah pembayaran ke-k sebagai nilai sekarang dari seluruh pembayaran tersisa (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung sisa periode (n - k) lalu kalikan R × a_{n-k, i}.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Contoh Bab 3B setelah k = 3: sisa n - k = 2.</li>
+    <li>B_3 = R × a_{2, 8%}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan R = 25.045,65 dan a_{2,8%} = 1.783265, diperoleh B_3 = 44.663,02 (cocok tepat dengan tabel Bab 3B: 44.663,02!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung B_4 dengan metode prospektif (23.190,41).</li>
+    <li>Cek kecocokan terhadap B_4 tabel.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini saldo pinjaman setelah pembayaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku tepat sesaat setelah pembayaran ke-k.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian saldo pinjaman setelah pembayaran. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam saldo pinjaman setelah pembayaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diuji silang dengan metode retrospektif pada Subbab 4B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Metode retrospektif: akumulasi pokok dikurangi FV cicilan lalu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam saldo pinjaman setelah pembayaran.</p>
+  <p>Menghitung saldo B_k dengan memandang ke belakang: utang awal tumbuh hingga t=k dikurangi akumulasi k pembayaran yang sudah masuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>B_k^retro = L(1+i)^k − R · s_{k, i}.</li>
+    <li>Paling tepat saat pembayaran masa depan belum diketahui atau berubah-ubah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam saldo pinjaman setelah pembayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada kontrak bunga tetap, metode retrospektif selalu memberikan angka identik dengan metode prospektif: B_k^retro = B_k^pros (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Gunakan k untuk menghitung s_{k,i} = ((1+i)^k - 1)/i.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung L×1,08^3.</li>
+    <li>Kurangkan R×s_{3,8%}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang saldo pinjaman setelah pembayaran yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada k = 3: 100.000×1,259712 - 25.045,65×3,2464 = 125.971,20 - 81.308,18 = 44.663,02 (identik sempurna!).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung B_2 secara retrospektif dan cek terhadap tabel Bab 3B.</li>
+    <li>Sebutkan kapan retrospektif lebih unggul.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam saldo pinjaman setelah pembayaran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku bahkan ketika jadwal masa depan akan diubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi fondasi refinancing Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kapan memilih prospektif dibanding retrospektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan metode terpendek menurut posisi k atau ada-tidaknya modifikasi jadwal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jika pembayaran masa depan level penuh → prospektif lebih singkat.</li>
+    <li>Jika ada pembayaran ekstra masa lalu → retrospektif lebih fleksibel.</li>
+    <li>Jika k dekat 0 → retrospektif cepat; jika k dekat n → prospektif cepat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada saldo pinjaman setelah pembayaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kedua rumus sahih secara matematis; pilihan ditentukan oleh kelengkapan data masa lalu vs masa depan (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Pilih satu berdasarkan apakah n - k atau k yang lebih kecil/sederhana.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jika pembayaran akhir berupa drop payment → selalu pakai retrospektif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang saldo pinjaman setelah pembayaran yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk pinjaman 30 tahun pada pembayaran ke-350 (sisa 10 bln), prospektif hanya memakai n - k = 10.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan metode terbaik pada pinjaman 20 tahun tepat setelah cicilan ke-1 (retrospektif).</li>
+    <li>Tentukan metode terbaik bila ada pembayaran ekstra di bulan ke-5 (retrospektif).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini saldo pinjaman setelah pembayaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pedoman efisiensi hitung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dipakai ulang pada kasus refinancing.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung saldo di antara dua tanggal pembayaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam saldo pinjaman setelah pembayaran.</p>
+  <p>Menentukan jumlah pelunasan dipercepat bila debitur membayar di tengah periode (mis. k + f).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>B_{k+f} = B_k · (1 + i)^f (majemuk eksak).</li>
+    <li>Atau B_k · (1 + i·f) (praktik bunga harian sederhana).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di saldo pinjaman setelah pembayaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pelunasan di tengah periode wajib menambahkan bunga berjalan selama pecahan waktu f sejak pembayaran terakhir (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Hitung saldo tepat di k terlebih dahulu lalu bawa maju sejauh f.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>B_3 = 44.663,02, f = 0,5 tahun, i = 8%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang saldo pinjaman setelah pembayaran yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Majemuk eksak: B_{3,5} = 46.415,17. Bunga sederhana harian: 46.449,54.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung selisih kedua konvensi.</li>
+    <li>Catat mana yang lebih lazim di perbankan harian (bunga sederhana harian).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam saldo pinjaman setelah pembayaran. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan konseptual pelunasan tengah bulan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Aplikasi nyata KPR/kredit kendaraan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Rekonsiliasi saldo dengan total porsi pokok tersisa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun skedul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam saldo pinjaman setelah pembayaran.</p>
+  <p>Membuktikan bahwa B_k tepat sama dengan penjumlahan seluruh porsi pokok masa depan P_{k+1} + ... + P_n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>B_k = Σ_{t=k+1}^n P_t.</li>
+    <li>Pengecekan tiga arah: tabel = prospektif = retrospektif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun skedul, dibaca persis dalam pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — latihan menyusun skedul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam saldo pinjaman setelah pembayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penyatuan ketiga sudut pandang saldo membuktikan konsistensi menyeluruh dari model amortisasi (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun skedul.</p>
+  <p>Jumlahkan P_4 + P_5 dari tabel Bab 3B lalu cocokkan dengan B_3.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun skedul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>P_4 = 21.472,60</li>
+    <li>P_5 = 23.190,41</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang saldo pinjaman setelah pembayaran yang memuat latihan menyusun skedul: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada latihan menyusun skedul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>P_4 + P_5 = 44.663,02 = tepat B_3 (44.663,02)!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun skedul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun skedul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi bahwa P_1+P_2+P_3 = L - B_3.</li>
+    <li>Lanjut ke Bab 5 (Bunga dan Pokok).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini saldo pinjaman setelah pembayaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun skedul ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian saldo pinjaman setelah pembayaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa saldo pokok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam saldo pinjaman setelah pembayaran</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — memeriksa saldo pokok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam saldo pinjaman setelah pembayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi saldo pinjaman setelah pembayaran diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem durasi Macaulay dan convexity, imunisasi Redington sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini saldo pinjaman setelah pembayaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal saldo pinjaman setelah pembayaran untuk dipakai pada bab berikutnya, "Bagian bunga dan bagian pokok". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan saldo pinjaman setelah pembayaran dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Integrasi penuh skedul dan rumus cepat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Bagian bunga dan bagian pokok</h2></summary>
+<summary><h2>Bab 5: Bagian Bunga dan Bagian Pokok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui pola berubah tiap periode; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bagian bunga dan bagian pokok sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengisolasi rumus cepat untuk menghitung berapa besar bunga I_t dan pokok P_t pada periode ke-t tertentu tanpa membuat seluruh tabel amortisasi. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Pola berubah tiap periode</h3></summary>
+  <summary><h3>A. Rumus cepat porsi pokok P_t = R · v^{n-t+1}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola berubah tiap periode secara tepat dalam rangkaian bagian bunga dan bagian pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pola berubah tiap periode tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa porsi pokok membentuk barisan geometri naik dengan rasio (1 + i).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola berubah tiap periode dalam bagian bunga dan bagian pokok</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>P_1 = R · v^n.</li>
+    <li>P_t = P_1 · (1 + i)^{t-1} = R · v^{n - t + 1}.</li>
+    <li>Makin dekat ke akhir tenor, makin besar porsi pokok.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pola berubah tiap periode, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (pola berubah tiap periode) diurai lebih dulu, sebab kekeliruan pada bagian bunga dan bagian pokok umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Porsi pokok dalam angsuran level tumbuh secara eksponensial pada laju i per periode: P_t = (1 + i) P_{t-1} (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pola berubah tiap periode.</p>
+  <p>Hitung P_1 atau P_t langsung dengan eksponen (n - t + 1).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pola berubah tiap periode, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Contoh Bab 3B, t = 4: n - t + 1 = 5 - 4 + 1 = 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bagian bunga dan bagian pokok yang memuat pola berubah tiap periode: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada pola berubah tiap periode baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>P_4 = 25.045,65 / 1,08^2 = 21.472,60 (cocok persis dengan tabel Bab 3B!).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pola berubah tiap periode diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pola berubah tiap periode, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung P_5 memakai P_4 × 1,08 (23.190,41).</li>
+    <li>Cek P_5 = R / 1,08.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bagian bunga dan bagian pokok. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus langsung tanpa tabel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pola berubah tiap periode meletakkan bekal bagi seluruh rangkaian bagian bunga dan bagian pokok. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pola berubah tiap periode ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung dimanfaatkan di Subbab 5B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Rumus cepat porsi bunga I_t = R · (1 - v^{n-t+1})</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bagian bunga dan bagian pokok. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan porsi bunga langsung dari selisih I_t = R − P_t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam bagian bunga dan bagian pokok</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>I_t = i · B_{t-1} = R · (1 - v^{n-t+1}).</li>
+    <li>Porsi bunga selalu turun tajam di akhir tenor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bagian bunga dan bagian pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena R = I_t + P_t tetap dan P_t = R·v^{n-t+1}, maka I_t = R(1 - v^{n-t+1}) (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan hasil P_t lalu kurangkan dari R.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek t = 1: I_1 = R(1 - v^n) = i·L = 8.000,00.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bagian bunga dan bagian pokok diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh Bab 3B t = 4: I_4 = 25.045,65 - 21.472,60 = 3.573,04.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung rasio I_4 / R (porsi bunga tahun ke-4).</li>
+    <li>Bandingkan terhadap I_1 / R.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bagian bunga dan bagian pokok. Ruang subbab sebelumnya ("Pola berubah tiap periode") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus langsung porsi bunga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola berubah tiap periode" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan bagian bunga dan bagian pokok dengan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berguna untuk pelaporan pajak bunga tahunan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Total bunga yang dibayar antara periode a hingga b</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bagian bunga dan bagian pokok. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung kumulatif bunga selama satu tahun pajak atau satu blok tenor tanpa menjumlahkan 12 baris satu per satu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam bagian bunga dan bagian pokok</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Total bunga = (b - a + 1)·R − (B_{a-1} − B_b).</li>
+    <li>Pokok terbayar = B_{a-1} − B_b.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bagian bunga dan bagian pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selisih saldo awal dan akhir blok tepat sama dengan pokok yang lunas sehingga sisanya pasti seluruh bunga yang dibayarkan (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Hitung dua saldo saja: B_{a-1} dan B_b.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk tahun 2–4 (a=2, b=4): selisih B_1 - B_4.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bagian bunga dan bagian pokok yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pokok lunas tahun 2–4 = 59.763,94. Total cicilan = 3×25.045,65 = 75.136,94. Total bunga = 15.372,99.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek dengan menjumlahkan I_2 + I_3 + I_4 dari tabel Bab 3B.</li>
+    <li>Konfirmasi hasilnya identik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bagian bunga dan bagian pokok. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik cepat untuk analisis laporan tahunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Sangat praktis pada kredit bulanan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Titik balik saat porsi pokok melampaui porsi bunga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bagian bunga dan bagian pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan periode ke-t pertama di mana P_t &gt; I_t (yaitu P_t &gt; R/2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam bagian bunga dan bagian pokok</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Syarat P_t &gt; I_t ⇔ v^{n-t+1} &gt; 0,5.</li>
+    <li>Pada bunga tinggi dan tenor panjang, titik balik baru tercapai sangat lambat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bagian bunga dan bagian pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena P_t naik monoton dan I_t turun monoton, terdapat tepat satu periode peralihan di mana porsi pokok mengambil alih mayoritas cicilan (Vaaler dkk., 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bandingkan P_t terhadap 0,5·R.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Setengah angsuran contoh 3B = 12.522,82.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bagian bunga dan bagian pokok yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada contoh 3B, P_1 = 17.045,65 sudah melampaui separuh angsuran sejak tahun ke-1 karena tenornya pendek (5 thn)!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cari titik balik untuk KPR 20 thn (240 bln) pada i = 1%/bln (sekitar bulan ke-171!).</li>
+    <li>Jelaskan dampak psikologis bagi debitur.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bagian bunga dan bagian pokok dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis struktur beban cicilan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Relevan untuk keputusan refinancing.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Ringkasan perbandingan porsi bunga kredit pendek vs panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian bagian bunga dan bagian pokok. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa saldo pokok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bagaimana memperpanjang tenor menaikkan total bunga drastis meski cicilan bulanan turun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam bagian bunga dan bagian pokok</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>L = 100.000, i = 8%.</li>
+    <li>Tenor 5 thn: total bunga 25.228,23.</li>
+    <li>Tenor 20 thn: total bunga 103.704,42.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bagian bunga dan bagian pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total bunga pada pinjaman 20 tahun dapat melampaui pokok pinjamannya sendiri pada tingkat bunga 8% (Zutter &amp; Smart, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung n·R - L untuk dua pilihan tenor sebelum menandatangani kredit.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan penghematan cicilan per tahun vs tambahan total bunga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bagian bunga dan bagian pokok diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memperpanjang tenor dari 5 ke 20 tahun menurunkan cicilan tahunan lebih dari separuh, tetapi melipatempatkan total bunga dari 25.228,23 menjadi lebih dari 103.700!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung rasio total bunga / pokok untuk tenor 20 tahun (&gt; 103%).</li>
+    <li>Lanjut ke Bab 6 (Uang Muka).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bagian bunga dan bagian pokok. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bagian bunga dan bagian pokok untuk dipakai pada bab berikutnya, "Pinjaman dengan uang muka". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan bagian bunga dan bagian pokok dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membangun literasi biaya utang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Pinjaman dengan uang muka</h2></summary>
+<summary><h2>Bab 6: Pinjaman dengan Uang Muka</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui pokok berkurang; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pinjaman dengan uang muka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pengaruh uang muka (down payment) terhadap pokok pinjaman efektif, rasio loan-to-value (LTV), dan penghematan total bunga. Rujukan utama bab: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Pokok berkurang</h3></summary>
+  <summary><h3>A. Menghitung pokok efektif setelah dikurangi uang muka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pokok berkurang secara tepat dalam rangkaian pinjaman dengan uang muka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pokok berkurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>L = Harga aset − Uang muka (DP).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pokok berkurang dalam pinjaman dengan uang muka</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>L = Harga aset − Uang muka (DP).</li>
+    <li>Uang muka dibayar di t = 0 sehingga tidak pernah menghasilkan bunga pinjaman.</li>
+    <li>Fokus 6A: menghitung pokok efektif setelah dikurangi uang muka dalam kerangka pinjaman dengan uang muka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pokok berkurang dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — pokok berkurang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pinjaman dengan uang muka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 6.A (Menghitung pokok efektif setelah dikurangi uang muka): L = Harga aset − Uang muka (DP). Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pokok berkurang bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa parameter pada menghitung pokok efektif setelah dikurangi uang muka, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal pokok berkurang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 6A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung pokok efektif setelah dikurangi uang muka konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan uang muka diambil kasus yang memuat pokok berkurang, lalu pokok berkurang dikerjakan mengikuti pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Harga 200.000 dengan DP 20% (40.000) memberi pokok pinjaman L = 160.000.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pokok berkurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pokok berkurang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 6A-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 6A-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pinjaman dengan uang muka dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6A khusus pinjaman dengan uang muka; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pokok berkurang meletakkan bekal bagi seluruh rangkaian pinjaman dengan uang muka. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan uang muka dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pokok berkurang, kekeliruan khas pembaca adalah tertukar antara pokok berkurang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 6A (Menghitung pokok efektif setelah dikurangi uang muka) menjembatani pinjaman dengan uang muka ke bagian studi kasus. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Rasio Loan-to-Value (LTV) dan dampaknya pada risiko</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pinjaman dengan uang muka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>LTV = L / Harga aset.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pinjaman dengan uang muka</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>LTV = L / Harga aset.</li>
+    <li>Makin rendah LTV (makin besar DP), makin kecil risiko kredit bagi bank.</li>
+    <li>Fokus 6B: rasio loan-to-value (ltv) dan dampaknya pada risiko dalam kerangka pinjaman dengan uang muka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Keuangan — durasi Macaulay dan convexity, imunisasi Redington. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pinjaman dengan uang muka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 6.B (Rasio Loan-to-Value (LTV) dan dampaknya pada risiko): LTV = L / Harga aset. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan parameter pada rasio loan-to-value (ltv) dan dampaknya pada risiko, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 6B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil rasio loan-to-value (ltv) dan dampaknya pada risiko konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan uang muka diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh 6A, LTV = 160.000/200.000 = 80%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 6B-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 6B-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan uang muka. Ruang subbab sebelumnya ("Pokok berkurang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6B khusus pinjaman dengan uang muka; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pokok berkurang" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan uang muka dengan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 6B (Rasio Loan-to-Value (LTV) dan dampaknya pada risiko) menjembatani pinjaman dengan uang muka ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Penghematan total bunga akibat menaikkan DP</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pinjaman dengan uang muka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Kenaikan DP ΔDP menghemat bunga sebesar ΔDP × (n/a_n - 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pinjaman dengan uang muka</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kenaikan DP ΔDP menghemat bunga sebesar ΔDP × (n/a_n - 1).</li>
+    <li>Setiap 1 rupiah tambahan DP langsung memangkas angsuran dan bunga majemuk.</li>
+    <li>Fokus 6C: penghematan total bunga akibat menaikkan dp dalam kerangka pinjaman dengan uang muka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pinjaman dengan uang muka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 6.C (Penghematan total bunga akibat menaikkan DP): Kenaikan DP ΔDP menghemat bunga sebesar ΔDP × (n/a_n - 1). Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Evaluasi parameter pada penghematan total bunga akibat menaikkan dp, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 6C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil penghematan total bunga akibat menaikkan dp konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan uang muka diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada i = 8%, n = 5, menaikkan DP sebesar 20.000 menurunkan cicilan tahunan sebesar 5.009,13 dan menghemat total bunga 5.045,65.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 6C-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 6C-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan uang muka. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6C khusus pinjaman dengan uang muka; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan uang muka dengan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 6C (Penghematan total bunga akibat menaikkan DP) menjembatani pinjaman dengan uang muka ke penutup buku. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perbandingan opsi DP tinggi vs simpanan darurat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pinjaman dengan uang muka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menimbang penghematan bunga pinjaman terhadap imbal hasil dana cadangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pinjaman dengan uang muka</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menimbang penghematan bunga pinjaman terhadap imbal hasil dana cadangan.</li>
+    <li>Uang muka berlebih mengunci likuiditas di dalam aset.</li>
+    <li>Fokus 6D: perbandingan opsi dp tinggi vs simpanan darurat dalam kerangka pinjaman dengan uang muka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pinjaman dengan uang muka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 6.D (Perbandingan opsi DP tinggi vs simpanan darurat): Menimbang penghematan bunga pinjaman terhadap imbal hasil dana cadangan. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Susun parameter pada perbandingan opsi dp tinggi vs simpanan darurat, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 6D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil perbandingan opsi dp tinggi vs simpanan darurat konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pinjaman dengan uang muka yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bandingkan bunga pinjaman 10% vs imbal hasil deposito bersih 4% (net keuntungan 6%/thn atas dana DP ekstra).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 6D-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 6D-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan uang muka. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6D khusus pinjaman dengan uang muka; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 6D (Perbandingan opsi DP tinggi vs simpanan darurat) menjembatani pinjaman dengan uang muka ke bab lanjutan. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Verifikasi total biaya kepemilikan (DP + n·R)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian pinjaman dengan uang muka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat angsuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Total kas keluar = DP + Σ R_t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam pinjaman dengan uang muka</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Total kas keluar = DP + Σ R_t.</li>
+    <li>Menghindari bias menganggap opsi DP besar 'lebih murah' karena hanya melihat cicilan bulanan.</li>
+    <li>Fokus 6E: verifikasi total biaya kepemilikan (dp + n·r) dalam kerangka pinjaman dengan uang muka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat angsuran dipahami mengikuti pakem cabang Matematika Keuangan — Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — mencatat angsuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pinjaman dengan uang muka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 6.E (Verifikasi total biaya kepemilikan (DP + n·R)): Total kas keluar = DP + Σ R_t. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat angsuran bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tetapkan parameter pada verifikasi total biaya kepemilikan (dp + n·r), lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal mencatat angsuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 6E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil verifikasi total biaya kepemilikan (dp + n·r) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan uang muka diambil kasus yang memuat mencatat angsuran, lalu mencatat angsuran dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada harga 200.000 (DP 40.000, L 160.000, i=8%, n=5), total kas keluar = 40.000 + 200.365,16 = 240.365,16.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat angsuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat angsuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 6E-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 6E-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pinjaman dengan uang muka. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6E khusus pinjaman dengan uang muka; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pinjaman dengan uang muka untuk dipakai pada bab berikutnya, "Pinjaman dengan masa tenggang". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan uang muka dengan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 6E (Verifikasi total biaya kepemilikan (DP + n·R)) menjembatani pinjaman dengan uang muka ke modul berikutnya. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Pinjaman dengan masa tenggang</h2></summary>
+<summary><h2>Bab 7: Pinjaman dengan Masa Tenggang (Grace Period)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui bunga tetap berjalan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pinjaman dengan masa tenggang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menangani dua jenis masa tenggang kredit: masa tenggang pokok (bayar bunga saja) dan masa tenggang penuh (bunga terkapitalisasi ke saldo pokok). Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Bunga tetap berjalan</h3></summary>
+  <summary><h3>A. Masa tenggang pokok (interest-only grace period)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bunga tetap berjalan secara tepat dalam rangkaian pinjaman dengan masa tenggang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bunga tetap berjalan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Selama m periode awal debitur hanya membayar I = i·L; saldo tetap L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bunga tetap berjalan dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Selama m periode awal debitur hanya membayar I = i·L; saldo tetap L.</li>
+    <li>Tidak terjadi kapitalisasi bunga sehingga beban pokok tidak membesar.</li>
+    <li>Fokus 7A: masa tenggang pokok (interest-only grace period) dalam kerangka pinjaman dengan masa tenggang (grace period).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bunga tetap berjalan dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Istilah penyusunnya — bunga tetap berjalan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pinjaman dengan masa tenggang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 7.A (Masa tenggang pokok (interest-only grace period)): Selama m periode awal debitur hanya membayar I = i·L; saldo tetap L. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bunga tetap berjalan bertumpu pada pakem cabang ini: amortisasi efektif bunga menurun lawan sliding pokok tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ringkas parameter pada masa tenggang pokok (interest-only grace period), lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal bunga tetap berjalan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 7A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil masa tenggang pokok (interest-only grace period) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan masa tenggang diambil kasus yang memuat bunga tetap berjalan, lalu bunga tetap berjalan dikerjakan mengikuti pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>L = 100.000, i = 8%, grace 2 thn lalu amortisasi 3 thn: bayar 8.000 (t=1,2), lalu cicilan tetap R = 38.803,35 (t=3..5).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bunga tetap berjalan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bunga tetap berjalan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 7A-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 7A-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pinjaman dengan masa tenggang. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7A khusus pinjaman dengan masa tenggang (grace period); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bunga tetap berjalan meletakkan bekal bagi seluruh rangkaian pinjaman dengan masa tenggang. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan masa tenggang dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 7A (Masa tenggang pokok (interest-only grace period)) menjembatani pinjaman dengan masa tenggang (grace period) ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Masa tenggang penuh dengan kapitalisasi bunga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pinjaman dengan masa tenggang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Selama m periode debitur tidak membayar sama sekali; saldo membengkak menjadi L·(1+i)^m.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Selama m periode debitur tidak membayar sama sekali; saldo membengkak menjadi L·(1+i)^m.</li>
+    <li>Bunga berbunga (interest on interest) menaikkan pokok baru drastis.</li>
+    <li>Fokus 7B: masa tenggang penuh dengan kapitalisasi bunga dalam kerangka pinjaman dengan masa tenggang (grace period).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada pinjaman dengan masa tenggang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 7.B (Masa tenggang penuh dengan kapitalisasi bunga): Selama m periode debitur tidak membayar sama sekali; saldo membengkak menjadi L·(1+i)^m. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Uraikan parameter pada masa tenggang penuh dengan kapitalisasi bunga, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 7B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil masa tenggang penuh dengan kapitalisasi bunga konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pinjaman dengan masa tenggang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada L = 100.000, i = 8%, m = 2: saldo baru di t = 2 adalah 116.640,00; cicilan 3 thn berikutnya naik menjadi 45.260,23/thn.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 7B-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 7B-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pinjaman dengan masa tenggang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bunga tetap berjalan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7B khusus pinjaman dengan masa tenggang (grace period); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bunga tetap berjalan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 7B (Masa tenggang penuh dengan kapitalisasi bunga) menjembatani pinjaman dengan masa tenggang (grace period) ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Membandingkan total bunga kedua jenis masa tenggang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pinjaman dengan masa tenggang. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pinjaman dengan masa tenggang.</p>
+  <p>Selisih biaya antara bayar bunga jalan vs kapitalisasi penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Selisih biaya antara bayar bunga jalan vs kapitalisasi penuh.</li>
+    <li>Kapitalisasi selalu jauh lebih mahal bagi debitur.</li>
+    <li>Fokus 7C: membandingkan total bunga kedua jenis masa tenggang dalam kerangka pinjaman dengan masa tenggang (grace period).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pinjaman dengan masa tenggang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 7.C (Membandingkan total bunga kedua jenis masa tenggang): Selisih biaya antara bayar bunga jalan vs kapitalisasi penuh. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: amortisasi efektif bunga menurun lawan sliding pokok tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung parameter pada membandingkan total bunga kedua jenis masa tenggang, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 7C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil membandingkan total bunga kedua jenis masa tenggang konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan masa tenggang diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh 7A vs 7B, kapitalisasi 2 tahun menambah total beban bunga hampir Rp2.800 lebih besar daripada grace pokok saja.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 7C-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 7C-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan masa tenggang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7C khusus pinjaman dengan masa tenggang (grace period); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan masa tenggang dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 7C (Membandingkan total bunga kedua jenis masa tenggang) menjembatani pinjaman dengan masa tenggang (grace period) ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyesuaikan tabel amortisasi dengan segmen masa tenggang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pinjaman dengan masa tenggang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Tandai baris 1..m sebagai segmen tenggang sebelum baris amortisasi normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tandai baris 1..m sebagai segmen tenggang sebelum baris amortisasi normal.</li>
+    <li>Saldo akhir t = m menjadi saldo awal bagi segmen amortisasi.</li>
+    <li>Fokus 7D: menyesuaikan tabel amortisasi dengan segmen masa tenggang dalam kerangka pinjaman dengan masa tenggang (grace period).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pinjaman dengan masa tenggang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 7.D (Menyesuaikan tabel amortisasi dengan segmen masa tenggang): Tandai baris 1..m sebagai segmen tenggang sebelum baris amortisasi normal. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Periksa parameter pada menyesuaikan tabel amortisasi dengan segmen masa tenggang, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 7D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menyesuaikan tabel amortisasi dengan segmen masa tenggang konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pinjaman dengan masa tenggang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Verifikasi bahwa setelah n = m + k periode penuh, saldo penutup tetap tepat 0,00.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 7D-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 7D-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan masa tenggang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7D khusus pinjaman dengan masa tenggang (grace period); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 7D (Menyesuaikan tabel amortisasi dengan segmen masa tenggang) menjembatani pinjaman dengan masa tenggang (grace period) ke bagian studi kasus. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Masa tenggang parsial (pembayaran di bawah bunga berjalan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian pinjaman dengan masa tenggang. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun skedul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pinjaman dengan masa tenggang.</p>
+  <p>Kasus ketika pembayaran sementara lebih kecil dari i·L sehingga terjadi amortisasi negatif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kasus ketika pembayaran sementara lebih kecil dari i·L sehingga terjadi amortisasi negatif.</li>
+    <li>Selisih kekurangan bunga ditambahkan langsung ke saldo pokok.</li>
+    <li>Fokus 7E: masa tenggang parsial (pembayaran di bawah bunga berjalan) dalam kerangka pinjaman dengan masa tenggang (grace period).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun skedul, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun skedul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pinjaman dengan masa tenggang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 7.E (Masa tenggang parsial (pembayaran di bawah bunga berjalan)): Kasus ketika pembayaran sementara lebih kecil dari i·L sehingga terjadi amortisasi negatif. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun skedul.</p>
+  <p>Bandingkan parameter pada masa tenggang parsial (pembayaran di bawah bunga berjalan), lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun skedul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 7E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil masa tenggang parsial (pembayaran di bawah bunga berjalan) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pinjaman dengan masa tenggang yang memuat latihan menyusun skedul: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada latihan menyusun skedul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bila L=100.000, i=8% (bunga 8.000), bayar 5.000 → kekurangan 3.000 menambah saldo menjadi 103.000.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun skedul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun skedul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 7E-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 7E-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan masa tenggang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7E khusus pinjaman dengan masa tenggang (grace period); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun skedul ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian pinjaman dengan masa tenggang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa saldo pokok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam pinjaman dengan masa tenggang</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (memeriksa saldo pokok) diurai lebih dulu, sebab kekeliruan pada pinjaman dengan masa tenggang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: amortisasi efektif bunga menurun lawan sliding pokok tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pinjaman dengan masa tenggang diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pinjaman dengan masa tenggang. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pinjaman dengan masa tenggang untuk dipakai pada bab berikutnya, "Pembayaran tambahan". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pinjaman dengan masa tenggang dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 7E (Masa tenggang parsial (pembayaran di bawah bunga berjalan)) menjembatani pinjaman dengan masa tenggang (grace period) ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pembayaran tambahan</h2></summary>
+<summary><h2>Bab 8: Pembayaran Tambahan (Extra Principal Payment)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui mempercepat pelunasan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembayaran tambahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi penghematan bunga dan pemendekan tenor akibat setoran pokok ekstra baik sekaligus (lump-sum) maupun rutin tiap periode. Rujukan utama bab: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Mempercepat pelunasan</h3></summary>
+  <summary><h3>A. Efek setoran pokok ekstra tunggal E di t = k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mempercepat pelunasan secara tepat dalam rangkaian pembayaran tambahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mempercepat pelunasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Seluruh setoran ekstra langsung memotong saldo pokok B_k tanpa terkena bunga baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mempercepat pelunasan dalam pembayaran tambahan</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Seluruh setoran ekstra langsung memotong saldo pokok B_k tanpa terkena bunga baru.</li>
+    <li>Saldo baru B_k' = B_k − E.</li>
+    <li>Fokus 8A: efek setoran pokok ekstra tunggal e di t = k dalam kerangka pembayaran tambahan (extra principal payment).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mempercepat pelunasan dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — mempercepat pelunasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembayaran tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 8.A (Efek setoran pokok ekstra tunggal E di t = k): Seluruh setoran ekstra langsung memotong saldo pokok B_k tanpa terkena bunga baru. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mempercepat pelunasan bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tetapkan parameter pada efek setoran pokok ekstra tunggal e di t = k, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal mempercepat pelunasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 8A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil efek setoran pokok ekstra tunggal e di t = k konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembayaran tambahan diambil kasus yang memuat mempercepat pelunasan, lalu mempercepat pelunasan dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh Bab 3B setelah k = 2 (B_2 = 64.545,06), setor ekstra E = 20.000 → saldo baru 44.545,06.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mempercepat pelunasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mempercepat pelunasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 8A-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 8A-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembayaran tambahan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8A khusus pembayaran tambahan (extra principal payment); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mempercepat pelunasan meletakkan bekal bagi seluruh rangkaian pembayaran tambahan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan pembayaran tambahan dengan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mempercepat pelunasan, kekeliruan khas pembaca adalah tertukar antara mempercepat pelunasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 8A (Efek setoran pokok ekstra tunggal E di t = k) menjembatani pembayaran tambahan (extra principal payment) ke modul berikutnya. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Opsi 1: cicilan tetap, tenor memendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pembayaran tambahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mempertahankan R lama mempercepat pelunasan sehingga menghemat banyak periode bunga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pembayaran tambahan</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mempertahankan R lama mempercepat pelunasan sehingga menghemat banyak periode bunga.</li>
+    <li>Hitung ulang n_baru = -ln(1 - i·B_k'/R)/ln(1+i).</li>
+    <li>Fokus 8B: opsi 1: cicilan tetap, tenor memendek dalam kerangka pembayaran tambahan (extra principal payment).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembayaran tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 8.B (Opsi 1: cicilan tetap, tenor memendek): Mempertahankan R lama mempercepat pelunasan sehingga menghemat banyak periode bunga. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Validasi parameter pada opsi 1: cicilan tetap, tenor memendek, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 8B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil opsi 1: cicilan tetap, tenor memendek konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dari saldo 44.545,06 dengan R tetap 25.045,65, sisa waktu turun dari 3 tahun menjadi kurang dari 2,1 tahun!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 8B-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 8B-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembayaran tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mempercepat pelunasan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8B khusus pembayaran tambahan (extra principal payment); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mempercepat pelunasan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pembayaran tambahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 8B (Opsi 1: cicilan tetap, tenor memendek) menjembatani pembayaran tambahan (extra principal payment) ke bagian studi kasus. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Opsi 2: tenor tetap, cicilan mengecil (recasting)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pembayaran tambahan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembayaran tambahan.</p>
+  <p>Membagi ulang saldo baru B_k' ke sisa tenor (n - k) menurunkan beban tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pembayaran tambahan</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Membagi ulang saldo baru B_k' ke sisa tenor (n - k) menurunkan beban tahunan.</li>
+    <li>R_baru = B_k' / a_{n-k, i}.</li>
+    <li>Fokus 8C: opsi 2: tenor tetap, cicilan mengecil (recasting) dalam kerangka pembayaran tambahan (extra principal payment).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembayaran tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 8.C (Opsi 2: tenor tetap, cicilan mengecil (recasting)): Membagi ulang saldo baru B_k' ke sisa tenor (n - k) menurunkan beban tahunan. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Tafsirkan parameter pada opsi 2: tenor tetap, cicilan mengecil (recasting), lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 8C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil opsi 2: tenor tetap, cicilan mengecil (recasting) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembayaran tambahan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada sisa 3 tahun di i = 8%, R_baru turun dari 25.045,65 menjadi 17.284,98/thn.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 8C-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 8C-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembayaran tambahan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8C khusus pembayaran tambahan (extra principal payment); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 8C (Opsi 2: tenor tetap, cicilan mengecil (recasting)) menjembatani pembayaran tambahan (extra principal payment) ke tahap sintesis. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menambah setoran ekstra rutin ΔR setiap bulan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pembayaran tambahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menambahkan sedikit rupiah tetap ke tiap cicilan memotong bertahun-tahun di ujung kredit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pembayaran tambahan</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menambahkan sedikit rupiah tetap ke tiap cicilan memotong bertahun-tahun di ujung kredit.</li>
+    <li>Pengaruh terbesar terjadi pada kredit ber-tenor panjang (15–30 thn).</li>
+    <li>Fokus 8D: menambah setoran ekstra rutin δr setiap bulan dalam kerangka pembayaran tambahan (extra principal payment).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pembayaran tambahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 8.D (Menambah setoran ekstra rutin ΔR setiap bulan): Menambahkan sedikit rupiah tetap ke tiap cicilan memotong bertahun-tahun di ujung kredit. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Ringkas parameter pada menambah setoran ekstra rutin δr setiap bulan, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 8D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menambah setoran ekstra rutin δr setiap bulan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembayaran tambahan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada pinjaman 100.000 (20 thn, i=8%, R=10.185,22), menambah +1.000/thn memangkas hampir 3,5 tahun masa utang!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 8D-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 8D-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembayaran tambahan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8D khusus pembayaran tambahan (extra principal payment); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 8D (Menambah setoran ekstra rutin ΔR setiap bulan) menjembatani pembayaran tambahan (extra principal payment) ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Membandingkan setoran ekstra di awal vs akhir tenor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian pembayaran tambahan. Pada akhir subbab, pembaca sanggup membedakan memeriksa saldo pokok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembayaran tambahan.</p>
+  <p>Makin awal E disetor, makin besar penghematan bunga majemuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam pembayaran tambahan</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Makin awal E disetor, makin besar penghematan bunga majemuk.</li>
+    <li>Setoran di tahun terakhir hampir tidak memberi penghematan berarti.</li>
+    <li>Fokus 8E: membandingkan setoran ekstra di awal vs akhir tenor dalam kerangka pembayaran tambahan (extra principal payment).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa saldo pokok, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (memeriksa saldo pokok) diurai lebih dulu, sebab kekeliruan pada pembayaran tambahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 8.E (Membandingkan setoran ekstra di awal vs akhir tenor): Makin awal E disetor, makin besar penghematan bunga majemuk. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa saldo pokok.</p>
+  <p>Uraikan parameter pada membandingkan setoran ekstra di awal vs akhir tenor, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa saldo pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 8E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil membandingkan setoran ekstra di awal vs akhir tenor konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembayaran tambahan yang memuat memeriksa saldo pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada memeriksa saldo pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Uji beda setoran E = 10.000 pada t = 1 dibanding t = 4 untuk pinjaman 5 tahun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa saldo pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa saldo pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 8E-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 8E-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembayaran tambahan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8E khusus pembayaran tambahan (extra principal payment); instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembayaran tambahan untuk dipakai pada bab berikutnya, "Biaya provisi dan administrasi". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa saldo pokok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 8E (Membandingkan setoran ekstra di awal vs akhir tenor) menjembatani pembayaran tambahan (extra principal payment) ke bab lanjutan. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Biaya provisi dan administrasi</h2></summary>
+<summary><h2>Bab 9: Biaya Provisi dan Administrasi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan biaya provisi dan administrasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghitung dampak biaya tetap di muka (provisi, admin, notaris) terhadap tingkat bunga efektif sebenarnya (APR riil) yang ditanggung debitur. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Dana bersih diterima (net proceeds) vs pokok kontrak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian biaya provisi dan administrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Bila provisi dipotong di muka, debitur menerima L_bersih = L − F tetapi tetap membayar cicilan dari L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam biaya provisi dan administrasi</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bila provisi dipotong di muka, debitur menerima L_bersih = L − F tetapi tetap membayar cicilan dari L.</li>
+    <li>Perbedaan ini selalu menaikkan bunga efektif riil di atas bunga kontrak.</li>
+    <li>Fokus 9A: dana bersih diterima (net proceeds) vs pokok kontrak dalam kerangka biaya provisi dan administrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya provisi dan administrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 9.A (Dana bersih diterima (net proceeds) vs pokok kontrak): Bila provisi dipotong di muka, debitur menerima L_bersih = L − F tetapi tetap membayar cicilan dari L. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan parameter pada dana bersih diterima (net proceeds) vs pokok kontrak, lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 9A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil dana bersih diterima (net proceeds) vs pokok kontrak konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pinjaman 100.000 dengan provisi 2% (2.000) memberi kas bersih 98.000 di t = 0 namun cicilan tetap dihitung dari 100.000.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 9A-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 9A-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini biaya provisi dan administrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9A khusus biaya provisi dan administrasi; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian biaya provisi dan administrasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Bagian 9A (Dana bersih diterima (net proceeds) vs pokok kontrak) menjembatani biaya provisi dan administrasi ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung bunga efektif riil termasuk provisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian biaya provisi dan administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Cari i_riil sehingga PV angsuran kontrak sama dengan L_bersih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam biaya provisi dan administrasi</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Cari i_riil sehingga PV angsuran kontrak sama dengan L_bersih.</li>
+    <li>Gunakan interpolasi linear Bab 8 Buku 09.</li>
+    <li>Fokus 9B: menghitung bunga efektif riil termasuk provisi dalam kerangka biaya provisi dan administrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada biaya provisi dan administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 9.B (Menghitung bunga efektif riil termasuk provisi): Cari i_riil sehingga PV angsuran kontrak sama dengan L_bersih. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Evaluasi parameter pada menghitung bunga efektif riil termasuk provisi, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 9B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung bunga efektif riil termasuk provisi konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada contoh 9A (i kontrak 8%, n = 5, R = 25.045,65), nilai L_bersih 98.000 menghasilkan bunga efektif riil ≈ 8,77%/thn!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 9B-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 9B-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya provisi dan administrasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9B khusus biaya provisi dan administrasi; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biaya provisi dan administrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 9B (Menghitung bunga efektif riil termasuk provisi) menjembatani biaya provisi dan administrasi ke penutup buku. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Dampak provisi lebih berat pada pinjaman tenor pendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian biaya provisi dan administrasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya provisi dan administrasi.</p>
+  <p>Biaya tetap 2% yang tersebar di 1 tahun menambah bunga hampir +2%, sedangkan di 10 tahun jauh lebih kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam biaya provisi dan administrasi</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Biaya tetap 2% yang tersebar di 1 tahun menambah bunga hampir +2%, sedangkan di 10 tahun jauh lebih kecil.</li>
+    <li>Bandingkan kenaikan Δi pada n = 1 dibanding n = 5.</li>
+    <li>Fokus 9C: dampak provisi lebih berat pada pinjaman tenor pendek dalam kerangka biaya provisi dan administrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada biaya provisi dan administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 9.C (Dampak provisi lebih berat pada pinjaman tenor pendek): Biaya tetap 2% yang tersebar di 1 tahun menambah bunga hampir +2%, sedangkan di 10 tahun jauh lebih kecil. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Susun parameter pada dampak provisi lebih berat pada pinjaman tenor pendek, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 9C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil dampak provisi lebih berat pada pinjaman tenor pendek konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya provisi dan administrasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Provisi 2% pada pinjaman 1 tahun menambah bunga riil lebih dari +2,2 poin persen.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 9C-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 9C-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya provisi dan administrasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9C khusus biaya provisi dan administrasi; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 9C (Dampak provisi lebih berat pada pinjaman tenor pendek) menjembatani biaya provisi dan administrasi ke bab lanjutan. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian biaya provisi dan administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Bank A (bunga rendah + provisi tinggi) vs Bank B (bunga sedang + bebas provisi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam biaya provisi dan administrasi</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bank A (bunga rendah + provisi tinggi) vs Bank B (bunga sedang + bebas provisi).</li>
+    <li>Bandingkan lewat persamaan nilai berbasis kas bersih yang benar-benar diterima.</li>
+    <li>Fokus 9D: membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda dalam kerangka biaya provisi dan administrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya provisi dan administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 9.D (Membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda): Bank A (bunga rendah + provisi tinggi) vs Bank B (bunga sedang + bebas provisi). Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tetapkan parameter pada membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 9D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Uji kedua tawaran memakai satu i_riil tunggal untuk menentukan pemenang mutlak.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 9D-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 9D-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini biaya provisi dan administrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9D khusus biaya provisi dan administrasi; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biaya provisi dan administrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 9D (Membandingkan dua bank dengan kombinasi bunga &amp; provisi berbeda) menjembatani biaya provisi dan administrasi ke modul berikutnya. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Memasukkan biaya asuransi atau admin berkala tiap cicilan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian biaya provisi dan administrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat angsuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Tambahkan biaya berkala c ke setiap angsuran menjadi R_total = R + c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam biaya provisi dan administrasi</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tambahkan biaya berkala c ke setiap angsuran menjadi R_total = R + c.</li>
+    <li>Gunakan R_total dalam penghitungan i_riil.</li>
+    <li>Fokus 9E: memasukkan biaya asuransi atau admin berkala tiap cicilan dalam kerangka biaya provisi dan administrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat angsuran, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (mencatat angsuran) diurai lebih dulu, sebab kekeliruan pada biaya provisi dan administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 9.E (Memasukkan biaya asuransi atau admin berkala tiap cicilan): Tambahkan biaya berkala c ke setiap angsuran menjadi R_total = R + c. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat angsuran.</p>
+  <p>Validasi parameter pada memasukkan biaya asuransi atau admin berkala tiap cicilan, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat angsuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 9E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil memasukkan biaya asuransi atau admin berkala tiap cicilan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya provisi dan administrasi yang memuat mencatat angsuran: diketahui dan ditanyakan ditulis lebih dulu, pakem durasi Macaulay dan convexity, imunisasi Redington diterapkan pada mencatat angsuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Biaya admin tetap 100 per angsuran tampak kecil namun menggeser tarif efektif secara nyata pada pinjaman nominal kecil.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat angsuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat angsuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 9E-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 9E-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya provisi dan administrasi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9E khusus biaya provisi dan administrasi; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal biaya provisi dan administrasi untuk dipakai pada bab berikutnya, "Tabel skedul pinjaman". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat angsuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 9E (Memasukkan biaya asuransi atau admin berkala tiap cicilan) menjembatani biaya provisi dan administrasi ke bagian studi kasus. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel skedul pinjaman</h2></summary>
+<summary><h2>Bab 10: Pelunasan Akhir Drop dan Balloon Payment</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui kolom periode; Kolom komponen angsuran; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel skedul pinjaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas skenario di mana pembayaran terakhir berbeda dari angsuran reguler R—baik lebih kecil (drop payment) maupun jauh lebih besar (balloon payment). Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom periode</h3></summary>
+  <summary><h3>A. Pengertian drop payment (pembayaran penutup lebih kecil)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom periode secara tepat dalam rangkaian tabel skedul pinjaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom periode tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Muncul saat debitur membayar cicilan bulat R sedikit di atas minimum sehingga sisa terakhir &lt; R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom periode dalam tabel skedul pinjaman</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Muncul saat debitur membayar cicilan bulat R sedikit di atas minimum sehingga sisa terakhir &lt; R.</li>
+    <li>Selalu terjadi pada t = n + 1 (setelah k pembayaran penuh).</li>
+    <li>Fokus 10A: pengertian drop payment (pembayaran penutup lebih kecil) dalam kerangka pelunasan akhir drop dan balloon payment.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom periode dipahami mengikuti pakem cabang Matematika Keuangan — anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Unsur istilah yang menyusunnya (kolom periode) diurai lebih dulu, sebab kekeliruan pada tabel skedul pinjaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 10.A (Pengertian drop payment (pembayaran penutup lebih kecil)): Muncul saat debitur membayar cicilan bulat R sedikit di atas minimum sehingga sisa terakhir &lt; R. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom periode bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uraikan parameter pada pengertian drop payment (pembayaran penutup lebih kecil), lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal kolom periode dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 10A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil pengertian drop payment (pembayaran penutup lebih kecil) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel skedul pinjaman diambil kasus yang memuat kolom periode, lalu kolom periode dikerjakan mengikuti pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hitung sisa saldo tepat sesudah pembayaran penuh ke-k lalu majemukkan 1 periode: Drop = B_k(1+i).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom periode dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom periode harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 10A-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 10A-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel skedul pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom komponen angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10A khusus pelunasan akhir drop dan balloon payment; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom periode meletakkan bekal bagi seluruh rangkaian tabel skedul pinjaman. Ke depan, hasilnya diteruskan ke "Kolom komponen angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel skedul pinjaman dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom periode, kekeliruan khas pembaca adalah tertukar antara kolom periode dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 10A (Pengertian drop payment (pembayaran penutup lebih kecil)) menjembatani pelunasan akhir drop dan balloon payment ke bab lanjutan. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom komponen angsuran</h3></summary>
+  <summary><h3>B. Pengertian balloon payment (pembayaran penutup lebih besar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom komponen angsuran secara tepat dalam rangkaian tabel skedul pinjaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom komponen angsuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Sisa kecil yang digabung ke cicilan terakhir (R + sisa) atau skema sengaja bernilai besar di akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom komponen angsuran dalam tabel skedul pinjaman</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sisa kecil yang digabung ke cicilan terakhir (R + sisa) atau skema sengaja bernilai besar di akhir.</li>
+    <li>Menekan cicilan reguler namun menciptakan risiko pembiayaan ulang di akhir.</li>
+    <li>Fokus 10B: pengertian balloon payment (pembayaran penutup lebih besar) dalam kerangka pelunasan akhir drop dan balloon payment.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom komponen angsuran, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — kolom komponen angsuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel skedul pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 10.B (Pengertian balloon payment (pembayaran penutup lebih besar)): Sisa kecil yang digabung ke cicilan terakhir (R + sisa) atau skema sengaja bernilai besar di akhir. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom komponen angsuran.</p>
+  <p>Hitung parameter pada pengertian balloon payment (pembayaran penutup lebih besar), lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom komponen angsuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 10B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil pengertian balloon payment (pembayaran penutup lebih besar) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel skedul pinjaman yang memuat kolom komponen angsuran: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada kolom komponen angsuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada pinjaman 100.000 (i=8%, 4 cicilan 15.000 lalu balloon di t=4): B_3 = 100.000×1,08^3 - 15.000×3,2464 = 77.275,20 → balloon t=4 = 77.275,20×1,08 - 0 = 83.457,22.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom komponen angsuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom komponen angsuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 10B-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 10B-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel skedul pinjaman. Ruang subbab sebelumnya ("Kolom periode") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10B khusus pelunasan akhir drop dan balloon payment; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom periode" sebagai bekal masuk; tanpa bekal itu, kolom komponen angsuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom komponen angsuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 10B (Pengertian balloon payment (pembayaran penutup lebih besar)) menjembatani pelunasan akhir drop dan balloon payment ke modul berikutnya. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Menentukan nilai R bila balloon B sudah ditetapkan di kontrak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel skedul pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Persamaan nilai: L = R·a_{n,i} + B·v^n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel skedul pinjaman</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Persamaan nilai: L = R·a_{n,i} + B·v^n.</li>
+    <li>Isolasi R = (L - B·v^n) / a_{n,i}.</li>
+    <li>Fokus 10C: menentukan nilai r bila balloon b sudah ditetapkan di kontrak dalam kerangka pelunasan akhir drop dan balloon payment.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Keuangan — obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel skedul pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 10.C (Menentukan nilai R bila balloon B sudah ditetapkan di kontrak): Persamaan nilai: L = R·a_{n,i} + B·v^n. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa parameter pada menentukan nilai r bila balloon b sudah ditetapkan di kontrak, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 10C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menentukan nilai r bila balloon b sudah ditetapkan di kontrak konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel skedul pinjaman diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pinjaman 100.000, i=8%, n=4 dengan target balloon B = 50.000 di t=4 memberi R = (100.000 - 36.751,49) / 3,312127 = 19.096,04/thn.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 10C-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 10C-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel skedul pinjaman. Ruang subbab sebelumnya ("Kolom komponen angsuran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10C khusus pelunasan akhir drop dan balloon payment; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom komponen angsuran" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel skedul pinjaman dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 10C (Menentukan nilai R bila balloon B sudah ditetapkan di kontrak) menjembatani pelunasan akhir drop dan balloon payment ke bagian studi kasus. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menghitung selisih total bunga skema balloon vs amortisasi penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel skedul pinjaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Karena pokok ditahan lama, skema balloon selalu membebankan total bunga jauh lebih tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel skedul pinjaman</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Karena pokok ditahan lama, skema balloon selalu membebankan total bunga jauh lebih tinggi.</li>
+    <li>Bandingkan total bayar n·R + B terhadap amortisasi normal.</li>
+    <li>Fokus 10D: menghitung selisih total bunga skema balloon vs amortisasi penuh dalam kerangka pelunasan akhir drop dan balloon payment.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel skedul pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 10.D (Menghitung selisih total bunga skema balloon vs amortisasi penuh): Karena pokok ditahan lama, skema balloon selalu membebankan total bunga jauh lebih tinggi. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan parameter pada menghitung selisih total bunga skema balloon vs amortisasi penuh, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 10D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung selisih total bunga skema balloon vs amortisasi penuh konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel skedul pinjaman diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh 10C, total pembayaran 4R + B = 126.384,16, lebih mahal daripada amortisasi 4 tahun penuh.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 10D-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 10D-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel skedul pinjaman. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10D khusus pelunasan akhir drop dan balloon payment; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel skedul pinjaman dengan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 10D (Menghitung selisih total bunga skema balloon vs amortisasi penuh) menjembatani pelunasan akhir drop dan balloon payment ke tahap sintesis. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Strategi menyiapkan dana pelunasan balloon payment</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian tabel skedul pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun skedul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan tabungan sinking fund terpisah agar debitur siap membayar B saat jatuh tempo.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam tabel skedul pinjaman</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menggabungkan tabungan sinking fund terpisah agar debitur siap membayar B saat jatuh tempo.</li>
+    <li>Hitung setoran tabungan tahunan = B / s_{n, i_tab}.</li>
+    <li>Fokus 10E: strategi menyiapkan dana pelunasan balloon payment dalam kerangka pelunasan akhir drop dan balloon payment.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun skedul sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun skedul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel skedul pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 10.E (Strategi menyiapkan dana pelunasan balloon payment): Menggabungkan tabungan sinking fund terpisah agar debitur siap membayar B saat jatuh tempo. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun skedul diringkas oleh pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Evaluasi parameter pada strategi menyiapkan dana pelunasan balloon payment, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menyusun skedul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 10E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil strategi menyiapkan dana pelunasan balloon payment konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun skedul dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada latihan menyusun skedul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila i_tab = 5%, untuk menyiapkan balloon 50.000 di t = 4 diperlukan tabungan 11.600,59/thn.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun skedul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun skedul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 10E-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 10E-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel skedul pinjaman. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10E khusus pelunasan akhir drop dan balloon payment; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun skedul sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun skedul rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel skedul pinjaman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian tabel skedul pinjaman. Pada akhir subbab, pembaca sanggup membedakan memeriksa saldo pokok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel skedul pinjaman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam tabel skedul pinjaman</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel skedul pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel skedul pinjaman diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel skedul pinjaman. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel skedul pinjaman untuk dipakai pada bab berikutnya, "Kesalahan umum pinjaman". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel skedul pinjaman dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 10E (Strategi menyiapkan dana pelunasan balloon payment) menjembatani pelunasan akhir drop dan balloon payment ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum pinjaman</h2></summary>
+<summary><h2>Bab 11: Refinancing dan Peralihan Pinjaman</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui salah menghitung jumlah periode; Lupa uang muka; Salah tingkat per periode; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum pinjaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas analisis keputusan memindahkan sisa pinjaman lama ke bank baru berbunga lebih rendah dengan memperhitungkan biaya penalti dan admin. Rujukan utama bab: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Salah menghitung jumlah periode</h3></summary>
+  <summary><h3>A. Menghitung sisa saldo pelunasan pinjaman lama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung jumlah periode secara tepat dalam rangkaian kesalahan umum pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menghitung jumlah periode dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Gunakan metode prospektif/retrospektif untuk memperoleh B_k.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menghitung jumlah periode dalam kesalahan umum pinjaman</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gunakan metode prospektif/retrospektif untuk memperoleh B_k.</li>
+    <li>Tambahkan penalti pelunasan dini (bila ada) sebagai biaya pindah.</li>
+    <li>Fokus 11A: menghitung sisa saldo pelunasan pinjaman lama dalam kerangka refinancing dan peralihan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menghitung jumlah periode, dibaca persis dalam pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Istilah penyusunnya — salah menghitung jumlah periode — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 11.A (Menghitung sisa saldo pelunasan pinjaman lama): Gunakan metode prospektif/retrospektif untuk memperoleh B_k. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menghitung jumlah periode.</p>
+  <p>Validasi parameter pada menghitung sisa saldo pelunasan pinjaman lama, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menghitung jumlah periode, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 11A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung sisa saldo pelunasan pinjaman lama konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pinjaman yang memuat salah menghitung jumlah periode: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada salah menghitung jumlah periode baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika B_k = 60.000 dan penalti 2% (1.200), total pokok baru = 61.200.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menghitung jumlah periode diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menghitung jumlah periode, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 11A-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 11A-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pinjaman. Ruang subbab berikutnya ("Lupa uang muka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11A khusus refinancing dan peralihan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menghitung jumlah periode meletakkan bekal bagi seluruh rangkaian kesalahan umum pinjaman. Ke depan, hasilnya diteruskan ke "Lupa uang muka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menghitung jumlah periode ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 11A (Menghitung sisa saldo pelunasan pinjaman lama) menjembatani refinancing dan peralihan pinjaman ke bagian studi kasus. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa uang muka</h3></summary>
+  <summary><h3>B. Menghitung cicilan baru dan penghematan per periode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa uang muka secara tepat dalam rangkaian kesalahan umum pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa uang muka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>R_baru = L_baru / a_{n-k, i_baru}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa uang muka dalam kesalahan umum pinjaman</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>R_baru = L_baru / a_{n-k, i_baru}.</li>
+    <li>Penghematan per periode = R_lama − R_baru.</li>
+    <li>Fokus 11B: menghitung cicilan baru dan penghematan per periode dalam kerangka refinancing dan peralihan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa uang muka, dibaca persis dalam pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Pembaca dikenalkan pada kosakata pokoknya — lupa uang muka — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 11.B (Menghitung cicilan baru dan penghematan per periode): R_baru = L_baru / a_{n-k, i_baru}. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa uang muka.</p>
+  <p>Tafsirkan parameter pada menghitung cicilan baru dan penghematan per periode, lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa uang muka, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 11B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung cicilan baru dan penghematan per periode konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pinjaman yang memuat lupa uang muka: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada lupa uang muka baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bandingkan selisih cicilan terhadap bunga lama dan bunga baru pada sisa tenor yang sama.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa uang muka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa uang muka, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 11B-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 11B-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pinjaman. Ruang subbab sebelumnya ("Salah menghitung jumlah periode") dan subbab berikutnya ("Salah tingkat per periode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11B khusus refinancing dan peralihan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung jumlah periode" sebagai bekal masuk; tanpa bekal itu, lupa uang muka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tingkat per periode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lupa uang muka ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 11B (Menghitung cicilan baru dan penghematan per periode) menjembatani refinancing dan peralihan pinjaman ke tahap sintesis. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tingkat per periode</h3></summary>
+  <summary><h3>C. Titik impas biaya refinancing (break-even period)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tingkat per periode secara tepat dalam rangkaian kesalahan umum pinjaman. Pada akhir subbab, pembaca sanggup membedakan salah tingkat per periode dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pinjaman.</p>
+  <p>Hitung berapa periode penghematan cicilan menutup biaya pindah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tingkat per periode dalam kesalahan umum pinjaman</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hitung berapa periode penghematan cicilan menutup biaya pindah.</li>
+    <li>T_impas = Biaya pindah / Penghematan bulanan.</li>
+    <li>Fokus 11C: titik impas biaya refinancing (break-even period) dalam kerangka refinancing dan peralihan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tingkat per periode, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Unsur istilah yang menyusunnya (salah tingkat per periode) diurai lebih dulu, sebab kekeliruan pada kesalahan umum pinjaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 11.C (Titik impas biaya refinancing (break-even period)): Hitung berapa periode penghematan cicilan menutup biaya pindah. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah tingkat per periode.</p>
+  <p>Ringkas parameter pada titik impas biaya refinancing (break-even period), lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah tingkat per periode, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 11C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil titik impas biaya refinancing (break-even period) konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pinjaman yang memuat salah tingkat per periode: diketahui dan ditanyakan ditulis lebih dulu, pakem durasi Macaulay dan convexity, imunisasi Redington diterapkan pada salah tingkat per periode baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika biaya pindah 2.000 dan hemat 200/bln, titik impas nominal tercapai di 10 bulan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah tingkat per periode diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah tingkat per periode, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 11C-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 11C-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa uang muka") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11C khusus refinancing dan peralihan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa uang muka" sebagai bekal masuk; tanpa bekal itu, salah tingkat per periode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah tingkat per periode ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 11C (Titik impas biaya refinancing (break-even period)) menjembatani refinancing dan peralihan pinjaman ke penutup buku. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Perbandingan PV seluruh sisa kewajiban lama vs baru</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Keputusan objektif: refinancing layak bila PV_baru + Biaya &lt; PV_lama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum pinjaman</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Keputusan objektif: refinancing layak bila PV_baru + Biaya &lt; PV_lama.</li>
+    <li>Evaluasi keduanya pada suku bunga pasar baru i_baru.</li>
+    <li>Fokus 11D: perbandingan pv seluruh sisa kewajiban lama vs baru dalam kerangka refinancing dan peralihan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Keuangan — Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pinjaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 11.D (Perbandingan PV seluruh sisa kewajiban lama vs baru): Keputusan objektif: refinancing layak bila PV_baru + Biaya &lt; PV_lama. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uraikan parameter pada perbandingan pv seluruh sisa kewajiban lama vs baru, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 11D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil perbandingan pv seluruh sisa kewajiban lama vs baru konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum pinjaman diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hindari jebakan memperpanjang tenor ulang yang tampak murah bulanan tapi membengkakkan total bunga.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 11D-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 11D-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pinjaman. Ruang subbab sebelumnya ("Salah tingkat per periode") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11D khusus refinancing dan peralihan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tingkat per periode" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kesalahan umum pinjaman dengan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 11D (Perbandingan PV seluruh sisa kewajiban lama vs baru) menjembatani refinancing dan peralihan pinjaman ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Daftar periksa sebelum menandatangani refinancing</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian kesalahan umum pinjaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa saldo pokok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Cek penalti lama, biaya provisi baru, sisa tenor, dan perubahan tipe bunga (tetap vs mengambang).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam kesalahan umum pinjaman</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cek penalti lama, biaya provisi baru, sisa tenor, dan perubahan tipe bunga (tetap vs mengambang).</li>
+    <li>Pastikan tidak ada biaya tersembunyi.</li>
+    <li>Fokus 11E: daftar periksa sebelum menandatangani refinancing dalam kerangka refinancing dan peralihan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pinjaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 11.E (Daftar periksa sebelum menandatangani refinancing): Cek penalti lama, biaya provisi baru, sisa tenor, dan perubahan tipe bunga (tetap vs mengambang). Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung parameter pada daftar periksa sebelum menandatangani refinancing, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 11E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil daftar periksa sebelum menandatangani refinancing konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum pinjaman diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Gunakan tabel perbandingan berdampingan dua kolom.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 11E-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 11E-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pinjaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11E khusus refinancing dan peralihan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum pinjaman untuk dipakai pada bab berikutnya, "Latihan besar angsuran". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kesalahan umum pinjaman dengan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 11E (Daftar periksa sebelum menandatangani refinancing) menjembatani refinancing dan peralihan pinjaman ke modul berikutnya. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan besar angsuran</h2></summary>
+<summary><h2>Bab 12: Kesalahan Umum Perhitungan Pinjaman</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui soal langsung; Soal dengan uang muka; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan besar angsuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengidentifikasi lima kesalahan fatal dalam penyusunan skedul angsuran beserta koreksinya agar hasil selalu seimbang. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal langsung</h3></summary>
+  <summary><h3>A. Menghitung bunga dari pokok awal L alih-alih sisa saldo B_{t-1}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal langsung secara tepat dalam rangkaian latihan besar angsuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal langsung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Bunga efektif selalu menyusut mengikuti sisa saldo.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal langsung dalam latihan besar angsuran</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bunga efektif selalu menyusut mengikuti sisa saldo.</li>
+    <li>Menghitung dari L mencampur definisi bunga flat ke dalam amortisasi.</li>
+    <li>Fokus 12A: menghitung bunga dari pokok awal l alih-alih sisa saldo b_{t-1} dalam kerangka kesalahan umum perhitungan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal langsung, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — soal langsung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan besar angsuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 12.A (Menghitung bunga dari pokok awal L alih-alih sisa saldo B_{t-1}): Bunga efektif selalu menyusut mengikuti sisa saldo. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal langsung.</p>
+  <p>Evaluasi parameter pada menghitung bunga dari pokok awal l alih-alih sisa saldo b_{t-1}, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal langsung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 12A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menghitung bunga dari pokok awal l alih-alih sisa saldo b_{t-1} konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan besar angsuran yang memuat soal langsung: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada soal langsung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada contoh 3B, bunga tahun ke-2 adalah 8% × 82.954,35 = 6.636,35, bukan 8.000 lagi.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal langsung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal langsung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 12A-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 12A-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan besar angsuran. Ruang subbab berikutnya ("Soal dengan uang muka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12A khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal langsung meletakkan bekal bagi seluruh rangkaian latihan besar angsuran. Ke depan, hasilnya diteruskan ke "Soal dengan uang muka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 12A (Menghitung bunga dari pokok awal L alih-alih sisa saldo B_{t-1}) menjembatani kesalahan umum perhitungan pinjaman ke penutup buku. Sumber: Broverman (2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Bunga efektif selalu dihitung dari sisa saldo B_{t-1}, bukan dikalikan terus terhadap pokok awal L.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal dengan uang muka</h3></summary>
+  <summary><h3>B. Salah memakai pangkat n vs (n - k) pada saldo prospektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dengan uang muka secara tepat dalam rangkaian latihan besar angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal dengan uang muka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Saldo B_k hanya memuat sisa (n - k) cicilan, bukan seluruh n cicilan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dengan uang muka dalam latihan besar angsuran</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Saldo B_k hanya memuat sisa (n - k) cicilan, bukan seluruh n cicilan.</li>
+    <li>Cek bahwa sisa periode selalu berkurang 1 di tiap pembayaran.</li>
+    <li>Fokus 12B: salah memakai pangkat n vs (n - k) pada saldo prospektif dalam kerangka kesalahan umum perhitungan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dengan uang muka, dibaca persis dalam pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Unsur istilah yang menyusunnya (soal dengan uang muka) diurai lebih dulu, sebab kekeliruan pada latihan besar angsuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 12.B (Salah memakai pangkat n vs (n - k) pada saldo prospektif): Saldo B_k hanya memuat sisa (n - k) cicilan, bukan seluruh n cicilan. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dengan uang muka.</p>
+  <p>Susun parameter pada salah memakai pangkat n vs (n - k) pada saldo prospektif, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dengan uang muka, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 12B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil salah memakai pangkat n vs (n - k) pada saldo prospektif konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan besar angsuran yang memuat soal dengan uang muka: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada soal dengan uang muka baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada n = 5 dan k = 3, sisa tenor = 2 (gunakan a_2, bukan a_3!).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dengan uang muka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dengan uang muka, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 12B-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 12B-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan besar angsuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal langsung") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12B khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal langsung" sebagai bekal masuk; tanpa bekal itu, soal dengan uang muka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal dengan uang muka ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 12B (Salah memakai pangkat n vs (n - k) pada saldo prospektif) menjembatani kesalahan umum perhitungan pinjaman ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Lupa mengonversi bunga tahunan ke bulanan pada KPR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan besar angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencampur i tahunan dengan N dalam bulan menghasilkan cicilan selangit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan besar angsuran</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mencampur i tahunan dengan N dalam bulan menghasilkan cicilan selangit.</li>
+    <li>Bagi APR dengan 12 sebelum menghitung a_{N, i_m}.</li>
+    <li>Fokus 12C: lupa mengonversi bunga tahunan ke bulanan pada kpr dalam kerangka kesalahan umum perhitungan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Keuangan — NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan besar angsuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 12.C (Lupa mengonversi bunga tahunan ke bulanan pada KPR): Mencampur i tahunan dengan N dalam bulan menghasilkan cicilan selangit. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tetapkan parameter pada lupa mengonversi bunga tahunan ke bulanan pada kpr, lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 12C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil lupa mengonversi bunga tahunan ke bulanan pada kpr konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan besar angsuran diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pinjaman 120.000 (12%/thn, 12 bln) memakai 1%/bln → 10.661,85, bukan 12% → 19.372!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 12C-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 12C-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan besar angsuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal dengan uang muka") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12C khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dengan uang muka" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan besar angsuran dengan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 12C (Lupa mengonversi bunga tahunan ke bulanan pada KPR) menjembatani kesalahan umum perhitungan pinjaman ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Mengabaikan biaya provisi dalam perbandingan tawaran bank</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan besar angsuran. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan besar angsuran.</p>
+  <p>Hanya melirik bunga terendah tanpa menghitung i_riil menyesatkan keputusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan besar angsuran</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hanya melirik bunga terendah tanpa menghitung i_riil menyesatkan keputusan.</li>
+    <li>Selalu uji dengan kas bersih yang diterima debitur.</li>
+    <li>Fokus 12D: mengabaikan biaya provisi dalam perbandingan tawaran bank dalam kerangka kesalahan umum perhitungan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan besar angsuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 12.D (Mengabaikan biaya provisi dalam perbandingan tawaran bank): Hanya melirik bunga terendah tanpa menghitung i_riil menyesatkan keputusan. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Validasi parameter pada mengabaikan biaya provisi dalam perbandingan tawaran bank, lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 12D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil mengabaikan biaya provisi dalam perbandingan tawaran bank konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bunga 7% + provisi 4% pada tenor 2 thn jauh lebih mahal dari 8% bebas provisi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 12D-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 12D-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan besar angsuran. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12D khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan besar angsuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 12D (Mengabaikan biaya provisi dalam perbandingan tawaran bank) menjembatani kesalahan umum perhitungan pinjaman ke bagian studi kasus. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Tidak menyesuaikan baris terakhir sehingga B_n ≠ 0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian latihan besar angsuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat angsuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Selalu sesuaikan R_n sebesar selisih pembulatan agar saldo akhir nol mutlak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam latihan besar angsuran</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Selalu sesuaikan R_n sebesar selisih pembulatan agar saldo akhir nol mutlak.</li>
+    <li>Biarkan sisa ±0,02 diserap pembayaran terakhir.</li>
+    <li>Fokus 12E: tidak menyesuaikan baris terakhir sehingga b_n ≠ 0 dalam kerangka kesalahan umum perhitungan pinjaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat angsuran, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — mencatat angsuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan besar angsuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 12.E (Tidak menyesuaikan baris terakhir sehingga B_n ≠ 0): Selalu sesuaikan R_n sebesar selisih pembulatan agar saldo akhir nol mutlak. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat angsuran.</p>
+  <p>Tafsirkan parameter pada tidak menyesuaikan baris terakhir sehingga b_n ≠ 0, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat angsuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 12E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil tidak menyesuaikan baris terakhir sehingga b_n ≠ 0 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan besar angsuran yang memuat mencatat angsuran: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada mencatat angsuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Laporkan penyesuaian tersebut dalam catatan kaki tabel.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat angsuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat angsuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 12E-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 12E-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan besar angsuran. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12E khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan besar angsuran untuk dipakai pada bab berikutnya, "Latihan skedul". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 12E (Tidak menyesuaikan baris terakhir sehingga B_n ≠ 0) menjembatani kesalahan umum perhitungan pinjaman ke tahap sintesis. Sumber: Broverman (2017).</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat angsuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Menganggap total bunga sebanding linear dengan tenor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperpanjang tenor 2× lipat menaikkan total bunga jauh lebih dari 2× lipat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memperpanjang tenor 2× lipat menaikkan total bunga jauh lebih dari 2× lipat.</li>
+    <li>Selalu hitung n·R - L eksplisit untuk tiap pilihan tenor.</li>
+    <li>Fokus 12F: menganggap total bunga sebanding linear dengan tenor dalam kerangka kesalahan umum perhitungan pinjaman.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 12.F (Menganggap total bunga sebanding linear dengan tenor): Memperpanjang tenor 2× lipat menaikkan total bunga jauh lebih dari 2× lipat. Rujukan: Vaaler dkk. (2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ringkas parameter pada menganggap total bunga sebanding linear dengan tenor, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
+  <ul>
+    <li>Tandai angka input 12F secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menganggap total bunga sebanding linear dengan tenor konsisten terhadap saldo berjalan.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cek kembali perbandingan tenor 5 vs 20 tahun di Bab 5E.</p>
+  <ul>
+    <li>Uji 12F-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 12F-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup 12F khusus kesalahan umum perhitungan pinjaman; instrumen pasar modal dan pajak dikecualikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bagian 12F (Menganggap total bunga sebanding linear dengan tenor) menjembatani kesalahan umum perhitungan pinjaman ke penutup buku. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan skedul</h2></summary>
+<summary><h2>Bab 13: Latihan Angsuran Tetap dan Skedul</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui soal dua periode; Soal lima periode; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan skedul sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan paket latihan terstruktur untuk menghitung angsuran R, menyusun tabel amortisasi penuh, serta memeriksa identitas jumlah kolom. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal dua periode</h3></summary>
+  <summary><h3>A. Latihan angsuran tetap tahunan 4 tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua periode secara tepat dalam rangkaian latihan skedul. Pada akhir subbab, pembaca sanggup membedakan soal dua periode dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan skedul.</p>
+  <p>L = 50.000, i = 10%, n = 4.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua periode dalam latihan skedul</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>L = 50.000, i = 10%, n = 4.</li>
+    <li>Hitung a_{4,10%}, R, dan total bunga.</li>
+    <li>Fokus 13A: latihan angsuran tetap tahunan 4 tahun dalam kerangka latihan angsuran tetap dan skedul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua periode dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — soal dua periode — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan skedul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 13.A (Latihan angsuran tetap tahunan 4 tahun): L = 50.000, i = 10%, n = 4. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua periode bertumpu pada pakem cabang ini: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung parameter pada latihan angsuran tetap tahunan 4 tahun, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal soal dua periode dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 13A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan angsuran tetap tahunan 4 tahun konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan skedul diambil kasus yang memuat soal dua periode, lalu soal dua periode dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: a = 3,169865; R = 15.773,54; total bunga = 13.094,16.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua periode dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua periode harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 13A-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 13A-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan skedul. Ruang subbab berikutnya ("Soal lima periode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13A khusus latihan angsuran tetap dan skedul; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua periode meletakkan bekal bagi seluruh rangkaian latihan skedul. Ke depan, hasilnya diteruskan ke "Soal lima periode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan skedul dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal dua periode, kekeliruan khas pembaca adalah tertukar antara soal dua periode dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 13A (Latihan angsuran tetap tahunan 4 tahun) menjembatani latihan angsuran tetap dan skedul ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal lima periode</h3></summary>
+  <summary><h3>B. Latihan tabel amortisasi lengkap 4 baris</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lima periode secara tepat dalam rangkaian latihan skedul. Pada akhir subbab, pembaca sanggup membedakan soal lima periode dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan skedul.</p>
+  <p>Lanjutkan soal 13A hingga saldo tepat 0,00.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal lima periode dalam latihan skedul</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Lanjutkan soal 13A hingga saldo tepat 0,00.</li>
+    <li>Hitung I_t, P_t, B_t tiap baris.</li>
+    <li>Fokus 13B: latihan tabel amortisasi lengkap 4 baris dalam kerangka latihan angsuran tetap dan skedul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal lima periode sebagaimana dirumuskan pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — soal lima periode — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan skedul. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 13.B (Latihan tabel amortisasi lengkap 4 baris): Lanjutkan soal 13A hingga saldo tepat 0,00. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal lima periode diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa parameter pada latihan tabel amortisasi lengkap 4 baris, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi soal lima periode pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 13B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan tabel amortisasi lengkap 4 baris konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal lima periode dari awal sampai akhir: rumusan soal, penerapan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik pada soal lima periode, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Cek Σ P = 50.000,00 dan B_4 = 0,00.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal lima periode yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal lima periode dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 13B-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 13B-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan skedul. Ruang subbab sebelumnya ("Soal dua periode") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13B khusus latihan angsuran tetap dan skedul; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua periode" sebagai bekal masuk; tanpa bekal itu, soal lima periode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal lima periode sebagai bahan mentahnya.</p>
+  <p>Bagian 13B (Latihan tabel amortisasi lengkap 4 baris) menjembatani latihan angsuran tetap dan skedul ke bagian studi kasus. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan angsuran bulanan 24 bulan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan skedul. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>L = 60.000, APR = 12% nominal bulanan, N = 24.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan skedul</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>L = 60.000, APR = 12% nominal bulanan, N = 24.</li>
+    <li>Gunakan i_m = 1%/bln.</li>
+    <li>Fokus 13C: latihan angsuran bulanan 24 bulan dalam kerangka latihan angsuran tetap dan skedul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Keuangan — NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan skedul. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 13.C (Latihan angsuran bulanan 24 bulan): L = 60.000, APR = 12% nominal bulanan, N = 24. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan parameter pada latihan angsuran bulanan 24 bulan, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 13C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan angsuran bulanan 24 bulan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan skedul diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: R = 2.824,41/bln.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 13C-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 13C-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan skedul dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lima periode") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13C khusus latihan angsuran tetap dan skedul; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lima periode" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan skedul dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 13C (Latihan angsuran bulanan 24 bulan) menjembatani latihan angsuran tetap dan skedul ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan membandingkan pokok tetap vs amortisasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan skedul. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan skedul.</p>
+  <p>Gunakan data soal 13A dengan pokok tetap 12.500/thn.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan skedul</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gunakan data soal 13A dengan pokok tetap 12.500/thn.</li>
+    <li>Bandingkan total bunganya.</li>
+    <li>Fokus 13D: latihan membandingkan pokok tetap vs amortisasi dalam kerangka latihan angsuran tetap dan skedul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan skedul. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 13.D (Latihan membandingkan pokok tetap vs amortisasi): Gunakan data soal 13A dengan pokok tetap 12.500/thn. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Evaluasi parameter pada latihan membandingkan pokok tetap vs amortisasi, lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 13D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan membandingkan pokok tetap vs amortisasi konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan skedul diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: bunga pokok tetap = 12.500,00 (hemat 594,16!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 13D-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 13D-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan skedul. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13D khusus latihan angsuran tetap dan skedul; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan skedul dengan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 13D (Latihan membandingkan pokok tetap vs amortisasi) menjembatani latihan angsuran tetap dan skedul ke penutup buku. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Audit kunci seluruh latihan Bab 13</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian latihan skedul. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun skedul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Verifikasi empat identitas tabel pada seluruh jawaban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam latihan skedul</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Verifikasi empat identitas tabel pada seluruh jawaban.</li>
+    <li>Pastikan seluruh selisih pembulatan &lt; 0,05.</li>
+    <li>Fokus 13E: audit kunci seluruh latihan bab 13 dalam kerangka latihan angsuran tetap dan skedul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun skedul, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun skedul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan skedul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 13.E (Audit kunci seluruh latihan Bab 13): Verifikasi empat identitas tabel pada seluruh jawaban. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun skedul.</p>
+  <p>Susun parameter pada audit kunci seluruh latihan bab 13, lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun skedul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 13E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil audit kunci seluruh latihan bab 13 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan skedul yang memuat latihan menyusun skedul: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i diterapkan pada latihan menyusun skedul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh kunci 13A–D terverifikasi akurat.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun skedul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun skedul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 13E-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 13E-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan skedul dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13E khusus latihan angsuran tetap dan skedul; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun skedul ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (durasi Macaulay dan convexity, imunisasi Redington); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian latihan skedul. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa saldo pokok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam latihan skedul</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa saldo pokok dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan skedul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa saldo pokok bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa saldo pokok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan skedul diambil kasus yang memuat memeriksa saldo pokok, lalu memeriksa saldo pokok dikerjakan mengikuti pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa saldo pokok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa saldo pokok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan skedul. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan skedul untuk dipakai pada bab berikutnya, "Soal cerita kredit kendaraan". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan skedul dengan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa saldo pokok, kekeliruan khas pembaca adalah tertukar antara memeriksa saldo pokok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 13E (Audit kunci seluruh latihan Bab 13) menjembatani latihan angsuran tetap dan skedul ke bab lanjutan. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita kredit kendaraan</h2></summary>
+<summary><h2>Bab 14: Latihan Saldo, Pokok, Bunga, dan Balloon</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui membaca brosur kredit; Menghitung; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita kredit kendaraan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pencarian cepat saldo prospektif/retrospektif, pemisahan bunga-pokok baris tertentu, serta perhitungan skema balloon. Rujukan utama bab: <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca brosur kredit</h3></summary>
+  <summary><h3>A. Latihan saldo prospektif &amp; retrospektif di k = 5</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca brosur kredit secara tepat dalam rangkaian soal cerita kredit kendaraan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca brosur kredit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>L = 100.000, i = 8%, n = 10.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca brosur kredit dalam soal cerita kredit kendaraan</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>L = 100.000, i = 8%, n = 10.</li>
+    <li>Hitung B_5 lewat kedua metode.</li>
+    <li>Fokus 14A: latihan saldo prospektif &amp; retrospektif di k = 5 dalam kerangka latihan saldo, pokok, bunga, dan balloon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca brosur kredit sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — membaca brosur kredit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kredit kendaraan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 14.A (Latihan saldo prospektif &amp; retrospektif di k = 5): L = 100.000, i = 8%, n = 10. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca brosur kredit diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tafsirkan parameter pada latihan saldo prospektif &amp; retrospektif di k = 5, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi membaca brosur kredit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 14A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan saldo prospektif &amp; retrospektif di k = 5 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca brosur kredit dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada membaca brosur kredit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kunci: R = 14.902,95; B_5 = 59.503,15 (identik kedua cara!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca brosur kredit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca brosur kredit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 14A-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 14A-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kredit kendaraan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14A khusus latihan saldo, pokok, bunga, dan balloon; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca brosur kredit meletakkan bekal bagi seluruh rangkaian soal cerita kredit kendaraan. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca brosur kredit sebagai bahan mentahnya.</p>
+  <p>Bagian 14A (Latihan saldo prospektif &amp; retrospektif di k = 5) menjembatani latihan saldo, pokok, bunga, dan balloon ke tahap sintesis. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Latihan isolasi bunga dan pokok periode ke-6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita kredit kendaraan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Gunakan data 14A untuk menghitung I_6 dan P_6 tanpa tabel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita kredit kendaraan</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gunakan data 14A untuk menghitung I_6 dan P_6 tanpa tabel.</li>
+    <li>Gunakan B_5×i atau rumus cepat P_t.</li>
+    <li>Fokus 14B: latihan isolasi bunga dan pokok periode ke-6 dalam kerangka latihan saldo, pokok, bunga, dan balloon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Keuangan — suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita kredit kendaraan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 14.B (Latihan isolasi bunga dan pokok periode ke-6): Gunakan data 14A untuk menghitung I_6 dan P_6 tanpa tabel. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ringkas parameter pada latihan isolasi bunga dan pokok periode ke-6, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 14B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan isolasi bunga dan pokok periode ke-6 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita kredit kendaraan diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kunci: I_6 = 4.760,25.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 14B-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 14B-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kredit kendaraan. Ruang subbab sebelumnya ("Membaca brosur kredit") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14B khusus latihan saldo, pokok, bunga, dan balloon; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca brosur kredit" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan soal cerita kredit kendaraan dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 14B (Latihan isolasi bunga dan pokok periode ke-6) menjembatani latihan saldo, pokok, bunga, dan balloon ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Latihan total bunga tahun 6 sampai 10</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita kredit kendaraan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Gunakan rumus blok Bab 5C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita kredit kendaraan</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gunakan rumus blok Bab 5C.</li>
+    <li>5R − B_5.</li>
+    <li>Fokus 14C: latihan total bunga tahun 6 sampai 10 dalam kerangka latihan saldo, pokok, bunga, dan balloon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita kredit kendaraan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 14.C (Latihan total bunga tahun 6 sampai 10): Gunakan rumus blok Bab 5C. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uraikan parameter pada latihan total bunga tahun 6 sampai 10, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 14C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan total bunga tahun 6 sampai 10 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kunci: 15.011,59.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 14C-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 14C-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kredit kendaraan. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14C khusus latihan saldo, pokok, bunga, dan balloon; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita kredit kendaraan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 14C (Latihan total bunga tahun 6 sampai 10) menjembatani latihan saldo, pokok, bunga, dan balloon ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Latihan balloon payment B = 40.000 di t = 5</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita kredit kendaraan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>L = 100.000, i = 8%, n = 5, balloon 40.000.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita kredit kendaraan</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>L = 100.000, i = 8%, n = 5, balloon 40.000.</li>
+    <li>Cari R tahunan.</li>
+    <li>Fokus 14D: latihan balloon payment b = 40.000 di t = 5 dalam kerangka latihan saldo, pokok, bunga, dan balloon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita kredit kendaraan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 14.D (Latihan balloon payment B = 40.000 di t = 5): L = 100.000, i = 8%, n = 5, balloon 40.000. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
+  <p>Hitung parameter pada latihan balloon payment b = 40.000 di t = 5, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 14D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil latihan balloon payment b = 40.000 di t = 5 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kredit kendaraan yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kunci: R = 18.227,39.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 14D-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 14D-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kredit kendaraan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14D khusus latihan saldo, pokok, bunga, dan balloon; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 14D (Latihan balloon payment B = 40.000 di t = 5) menjembatani latihan saldo, pokok, bunga, dan balloon ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Rekapitulasi audit dan kunci Bab 14</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian soal cerita kredit kendaraan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa saldo pokok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Uji kembali saldo penutup seluruh soal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam soal cerita kredit kendaraan</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji kembali saldo penutup seluruh soal.</li>
+    <li>Pastikan nol mutlak di akhir tenor.</li>
+    <li>Fokus 14E: rekapitulasi audit dan kunci bab 14 dalam kerangka latihan saldo, pokok, bunga, dan balloon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa saldo pokok, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (memeriksa saldo pokok) diurai lebih dulu, sebab kekeliruan pada soal cerita kredit kendaraan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 14.E (Rekapitulasi audit dan kunci Bab 14): Uji kembali saldo penutup seluruh soal. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa saldo pokok.</p>
+  <p>Periksa parameter pada rekapitulasi audit dan kunci bab 14, lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa saldo pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 14E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil rekapitulasi audit dan kunci bab 14 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kredit kendaraan yang memuat memeriksa saldo pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada memeriksa saldo pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh kunci 14A–D lolos audit silang.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa saldo pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa saldo pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 14E-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 14E-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kredit kendaraan. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14E khusus latihan saldo, pokok, bunga, dan balloon; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita kredit kendaraan untuk dipakai pada bab berikutnya, "Menaksir total bunga". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa saldo pokok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 14E (Rekapitulasi audit dan kunci Bab 14) menjembatani latihan saldo, pokok, bunga, dan balloon ke bagian studi kasus. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir total bunga</h2></summary>
+<summary><h2>Bab 15: Soal Cerita Kredit Rumah, Kendaraan, dan Modal Kerja</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir total bunga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan skenario kredit nyata sehari-hari menjadi model amortisasi lengkap beserta interpretasi keputusan finansial. Rujukan utama bab: <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Simulasi KPR dengan DP 20% dan bunga tetap 5 tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir total bunga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Harga rumah 500 juta, DP 100 juta, L = 400 juta, bunga 9%/thn efektif bulanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir total bunga</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Harga rumah 500 juta, DP 100 juta, L = 400 juta, bunga 9%/thn efektif bulanan.</li>
+    <li>Hitung cicilan tahunan setara dan saldo akhir tahun ke-5.</li>
+    <li>Fokus 15A: simulasi kpr dengan dp 20% dan bunga tetap 5 tahun dalam kerangka soal cerita kredit rumah, kendaraan, dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir total bunga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 15.A (Simulasi KPR dengan DP 20% dan bunga tetap 5 tahun): Harga rumah 500 juta, DP 100 juta, L = 400 juta, bunga 9%/thn efektif bulanan. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
+  <p>Susun parameter pada simulasi kpr dengan dp 20% dan bunga tetap 5 tahun, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 15A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil simulasi kpr dengan dp 20% dan bunga tetap 5 tahun konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir total bunga yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Memahami besar pokok yang sebenarnya baru sedikit berkurang di 5 tahun awal KPR.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 15A-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 15A-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir total bunga. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15A khusus soal cerita kredit rumah, kendaraan, dan modal kerja; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir total bunga. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 15A (Simulasi KPR dengan DP 20% dan bunga tetap 5 tahun) menjembatani soal cerita kredit rumah, kendaraan, dan modal kerja ke bab lanjutan. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Kredit kendaraan 3 tahun bunga flat vs efektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir total bunga. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir total bunga.</p>
+  <p>Bandingkan penawaran dealer 6%/thn flat terhadap kredit bank 11%/thn efektif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir total bunga</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bandingkan penawaran dealer 6%/thn flat terhadap kredit bank 11%/thn efektif.</li>
+    <li>Konversi keduanya ke total pembayaran dan i_riil.</li>
+    <li>Fokus 15B: kredit kendaraan 3 tahun bunga flat vs efektif dalam kerangka soal cerita kredit rumah, kendaraan, dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir total bunga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 15.B (Kredit kendaraan 3 tahun bunga flat vs efektif): Bandingkan penawaran dealer 6%/thn flat terhadap kredit bank 11%/thn efektif. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
+  <p>Tetapkan parameter pada kredit kendaraan 3 tahun bunga flat vs efektif, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 15B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil kredit kendaraan 3 tahun bunga flat vs efektif konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir total bunga yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dealer flat 6% setara lebih dari 11% efektif — periksa angka total sebelum memilih.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 15B-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 15B-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir total bunga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15B khusus soal cerita kredit rumah, kendaraan, dan modal kerja; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 15B (Kredit kendaraan 3 tahun bunga flat vs efektif) menjembatani soal cerita kredit rumah, kendaraan, dan modal kerja ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kredit modal kerja musiman dengan grace period</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir total bunga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Usaha membutuhkan 3 bulan masa tenggang pokok lalu cicilan tetap 9 bulan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir total bunga</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Usaha membutuhkan 3 bulan masa tenggang pokok lalu cicilan tetap 9 bulan.</li>
+    <li>Hitung arus kas bulanan total.</li>
+    <li>Fokus 15C: kredit modal kerja musiman dengan grace period dalam kerangka soal cerita kredit rumah, kendaraan, dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir total bunga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 15.C (Kredit modal kerja musiman dengan grace period): Usaha membutuhkan 3 bulan masa tenggang pokok lalu cicilan tetap 9 bulan. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Validasi parameter pada kredit modal kerja musiman dengan grace period, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 15C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil kredit modal kerja musiman dengan grace period konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menjaga likuiditas awal masa produksi tanpa kapitalisasi bunga berlebihan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 15C-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 15C-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir total bunga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15C khusus soal cerita kredit rumah, kendaraan, dan modal kerja; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir total bunga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 15C (Kredit modal kerja musiman dengan grace period) menjembatani soal cerita kredit rumah, kendaraan, dan modal kerja ke bagian studi kasus. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Keputusan pelunasan dini memakai bonus tahunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir total bunga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menilai penghematan bunga jika bonus dipakai melunasi sebagian pokok KPR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir total bunga</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menilai penghematan bunga jika bonus dipakai melunasi sebagian pokok KPR.</li>
+    <li>Bandingkan bunga kredit vs bunga deposito bersih setelah pajak.</li>
+    <li>Fokus 15D: keputusan pelunasan dini memakai bonus tahunan dalam kerangka soal cerita kredit rumah, kendaraan, dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir total bunga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 15.D (Keputusan pelunasan dini memakai bonus tahunan): Menilai penghematan bunga jika bonus dipakai melunasi sebagian pokok KPR. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tafsirkan parameter pada keputusan pelunasan dini memakai bonus tahunan, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 15D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil keputusan pelunasan dini memakai bonus tahunan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika bunga KPR 9% dan deposito bersih 4%, menyetor bonus ke pokok menghemat 5%/thn pasti.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 15D-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 15D-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir total bunga. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15D khusus soal cerita kredit rumah, kendaraan, dan modal kerja; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir total bunga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 15D (Keputusan pelunasan dini memakai bonus tahunan) menjembatani soal cerita kredit rumah, kendaraan, dan modal kerja ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Evaluasi batas asumsi risiko suku bunga mengambang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian menaksir total bunga. Pada akhir subbab, pembaca sanggup membedakan mencatat angsuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir total bunga.</p>
+  <p>Uji dampak kenaikan bunga floating +2% di tahun ke-6 KPR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam menaksir total bunga</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Uji dampak kenaikan bunga floating +2% di tahun ke-6 KPR.</li>
+    <li>Laporkan skenario dasar dan skenario tekanan.</li>
+    <li>Fokus 15E: evaluasi batas asumsi risiko suku bunga mengambang dalam kerangka soal cerita kredit rumah, kendaraan, dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat angsuran dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — mencatat angsuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir total bunga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 15.E (Evaluasi batas asumsi risiko suku bunga mengambang): Uji dampak kenaikan bunga floating +2% di tahun ke-6 KPR. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat angsuran bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ringkas parameter pada evaluasi batas asumsi risiko suku bunga mengambang, lalu selesaikan komponen pelunasan sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal mencatat angsuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 15E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil evaluasi batas asumsi risiko suku bunga mengambang konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir total bunga diambil kasus yang memuat mencatat angsuran, lalu mencatat angsuran dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menyiapkan dana cadangan cicilan melindungi arus kas keluarga.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat angsuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat angsuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 15E-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 15E-b: amati apakah pelunasan melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir total bunga. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15E khusus soal cerita kredit rumah, kendaraan, dan modal kerja; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir total bunga untuk dipakai pada bab berikutnya, "Angsuran dan kemampuan bayar". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan menaksir total bunga dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat angsuran, kekeliruan khas pembaca adalah tertukar antara mencatat angsuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 15E (Evaluasi batas asumsi risiko suku bunga mengambang) menjembatani soal cerita kredit rumah, kendaraan, dan modal kerja ke penutup buku. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Angsuran dan kemampuan bayar</h2></summary>
+<summary><h2>Bab 16: Memeriksa Kebenaran Skedul Angsuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angsuran dan kemampuan bayar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meresmikan empat uji audit cepat agar setiap tabel amortisasi yang disusun dijamin akurat 100%. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Uji jumlah pokok Σ P_t sama dengan L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian angsuran dan kemampuan bayar. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam angsuran dan kemampuan bayar.</p>
+  <p>Jika meleset &gt; 0,05 berarti ada kesalahan aritmatika pokok.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Jika meleset &gt; 0,05 berarti ada kesalahan aritmatika pokok.</li>
+    <li>Verifikasi kembali tiap baris P_t = R - I_t.</li>
+    <li>Fokus 16A: uji jumlah pokok σ p_t sama dengan l dalam kerangka memeriksa kebenaran skedul angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam angsuran dan kemampuan bayar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 16.A (Uji jumlah pokok Σ P_t sama dengan L): Jika meleset &gt; 0,05 berarti ada kesalahan aritmatika pokok. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Periksa parameter pada uji jumlah pokok σ p_t sama dengan l, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 16A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil uji jumlah pokok σ p_t sama dengan l konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran dan kemampuan bayar yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Audit primer seluruh tabel.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 16A-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 16A-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini angsuran dan kemampuan bayar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16A khusus memeriksa kebenaran skedul angsuran; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian angsuran dan kemampuan bayar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 16A (Uji jumlah pokok Σ P_t sama dengan L) menjembatani memeriksa kebenaran skedul angsuran ke bagian studi kasus. Sumber: Broverman (2017).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Saldo penutup B_n = 0 belum membuktikan ketiadaan kesalahan bila ada dua galat tengah yang saling menghapus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Uji rasio pertumbuhan pokok P_t / P_{t-1} = 1 + i</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian angsuran dan kemampuan bayar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam angsuran dan kemampuan bayar.</p>
+  <p>Sifat geometrik ini langsung menangkap satu baris bunga yang salah hitung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Sifat geometrik ini langsung menangkap satu baris bunga yang salah hitung.</li>
+    <li>Cek minimal dua pasangan baris berurutan.</li>
+    <li>Fokus 16B: uji rasio pertumbuhan pokok p_t / p_{t-1} = 1 + i dalam kerangka memeriksa kebenaran skedul angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada angsuran dan kemampuan bayar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 16.B (Uji rasio pertumbuhan pokok P_t / P_{t-1} = 1 + i): Sifat geometrik ini langsung menangkap satu baris bunga yang salah hitung. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Bandingkan parameter pada uji rasio pertumbuhan pokok p_t / p_{t-1} = 1 + i, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 16B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil uji rasio pertumbuhan pokok p_t / p_{t-1} = 1 + i konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran dan kemampuan bayar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem durasi Macaulay dan convexity, imunisasi Redington diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada contoh 3B, P_3/P_2 = 1,0800 tepat.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 16B-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 16B-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam angsuran dan kemampuan bayar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16B khusus memeriksa kebenaran skedul angsuran; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 16B (Uji rasio pertumbuhan pokok P_t / P_{t-1} = 1 + i) menjembatani memeriksa kebenaran skedul angsuran ke tahap sintesis. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Uji silang saldo B_k terhadap rumus prospektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian angsuran dan kemampuan bayar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Ambil satu baris acak di tengah tabel dan cocokkan terhadap R·a_{n-k}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ambil satu baris acak di tengah tabel dan cocokkan terhadap R·a_{n-k}.</li>
+    <li>Menjamin ketiadaan galat kumulatif tersembunyi.</li>
+    <li>Fokus 16C: uji silang saldo b_k terhadap rumus prospektif dalam kerangka memeriksa kebenaran skedul angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran dan kemampuan bayar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 16.C (Uji silang saldo B_k terhadap rumus prospektif): Ambil satu baris acak di tengah tabel dan cocokkan terhadap R·a_{n-k}. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Evaluasi parameter pada uji silang saldo b_k terhadap rumus prospektif, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 16C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil uji silang saldo b_k terhadap rumus prospektif konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran dan kemampuan bayar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika B_3 tabel = B_3 prospektif, separuh atas dan bawah tabel keduanya sehat.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 16C-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 16C-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam angsuran dan kemampuan bayar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16C khusus memeriksa kebenaran skedul angsuran; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 16C (Uji silang saldo B_k terhadap rumus prospektif) menjembatani memeriksa kebenaran skedul angsuran ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Uji penutup B_n = 0,00 dan catatan pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian angsuran dan kemampuan bayar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pastikan saldo akhir tepat nol setelah penyesuaian beberapa sen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pastikan saldo akhir tepat nol setelah penyesuaian beberapa sen.</li>
+    <li>Tandai jelas nilai R_n akhir yang disesuaikan.</li>
+    <li>Fokus 16D: uji penutup b_n = 0,00 dan catatan pembulatan dalam kerangka memeriksa kebenaran skedul angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran dan kemampuan bayar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 16.D (Uji penutup B_n = 0,00 dan catatan pembulatan): Pastikan saldo akhir tepat nol setelah penyesuaian beberapa sen. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Susun parameter pada uji penutup b_n = 0,00 dan catatan pembulatan, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 16D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil uji penutup b_n = 0,00 dan catatan pembulatan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menjamin kesiapan pakai di pembukuan akuntansi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 16D-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 16D-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam angsuran dan kemampuan bayar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16D khusus memeriksa kebenaran skedul angsuran; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun skedul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Bagian 16D (Uji penutup B_n = 0,00 dan catatan pembulatan) menjembatani memeriksa kebenaran skedul angsuran ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun skedul</h3></summary>
+  <summary><h3>E. Checklist audit akhir empat langkah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun skedul secara tepat dalam rangkaian angsuran dan kemampuan bayar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun skedul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Rangkuman empat gerbang mutu tabel amortisasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun skedul dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rangkuman empat gerbang mutu tabel amortisasi.</li>
+    <li>Centang satu per satu sebelum menyelesaikan kasus.</li>
+    <li>Fokus 16E: checklist audit akhir empat langkah dalam kerangka memeriksa kebenaran skedul angsuran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun skedul sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun skedul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran dan kemampuan bayar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 16.E (Checklist audit akhir empat langkah): Rangkuman empat gerbang mutu tabel amortisasi. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun skedul diringkas oleh pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tetapkan parameter pada checklist audit akhir empat langkah, lalu selesaikan komponen skedul sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menyusun skedul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 16E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil checklist audit akhir empat langkah konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun skedul dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada latihan menyusun skedul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dipakai di akhir kajian kasus Bab 18.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun skedul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun skedul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 16E-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 16E-b: amati apakah skedul melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini angsuran dan kemampuan bayar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16E khusus memeriksa kebenaran skedul angsuran; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun skedul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun skedul sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun skedul rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam angsuran dan kemampuan bayar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem durasi Macaulay dan convexity, imunisasi Redington, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa saldo pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian angsuran dan kemampuan bayar. Pada akhir subbab, pembaca sanggup membedakan memeriksa saldo pokok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam angsuran dan kemampuan bayar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa saldo pokok dalam angsuran dan kemampuan bayar</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa saldo pokok, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di angsuran dan kemampuan bayar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa saldo pokok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa saldo pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang angsuran dan kemampuan bayar yang memuat memeriksa saldo pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada memeriksa saldo pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa saldo pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa saldo pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam angsuran dan kemampuan bayar. Ruang subbab sebelumnya ("Latihan menyusun skedul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun skedul" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal angsuran dan kemampuan bayar untuk dipakai pada bab berikutnya, "Gabungan skedul dan saldo". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa saldo pokok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 16E (Checklist audit akhir empat langkah) menjembatani memeriksa kebenaran skedul angsuran ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan skedul dan saldo</h2></summary>
+<summary><h2>Bab 17: Gabungan Amortisasi dan Pelunasan Alternatif</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui membaca soal; Menyusun; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan skedul dan saldo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memadukan amortisasi biasa dengan perubahan bunga di tengah tenor, pembayaran ekstra, dan dana pelunasan terpisah (sinking fund). Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://jzhong-csula.github.io/math4050/">Vaaler dkk. (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
+  <summary><h3>A. Amortisasi dengan reset suku bunga di tahun ke-k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan skedul dan saldo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hitung B_k dengan bunga lama i_1, lalu hitung ulang R_baru dengan i_2 pada sisa (n - k).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan skedul dan saldo</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hitung B_k dengan bunga lama i_1, lalu hitung ulang R_baru dengan i_2 pada sisa (n - k).</li>
+    <li>Pinjaman tetap lunas tepat di t = n.</li>
+    <li>Fokus 17A: amortisasi dengan reset suku bunga di tahun ke-k dalam kerangka gabungan amortisasi dan pelunasan alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — membaca soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan skedul dan saldo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 17.A (Amortisasi dengan reset suku bunga di tahun ke-k): Hitung B_k dengan bunga lama i_1, lalu hitung ulang R_baru dengan i_2 pada sisa (n - k). Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ringkas parameter pada amortisasi dengan reset suku bunga di tahun ke-k, lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 17A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil amortisasi dengan reset suku bunga di tahun ke-k konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan skedul dan saldo diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>L=100.000, i_1=8% (thn 1–2), i_2=10% (thn 3–5): B_2 = 64.545,06 → R_baru = 25.954,52/thn.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 17A-a: ganti suku bunga menjadi 11% lalu catat perubahan cicilan.</li>
+    <li>Uji 17A-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan skedul dan saldo. Ruang subbab berikutnya ("Menyusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17A khusus gabungan amortisasi dan pelunasan alternatif; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan skedul dan saldo. Ke depan, hasilnya diteruskan ke "Menyusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan gabungan skedul dan saldo dengan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca soal, kekeliruan khas pembaca adalah tertukar antara membaca soal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 17A (Amortisasi dengan reset suku bunga di tahun ke-k) menjembatani gabungan amortisasi dan pelunasan alternatif ke penutup buku. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun</h3></summary>
+  <summary><h3>B. Perbandingan biaya amortisasi vs sinking fund</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun secara tepat dalam rangkaian gabungan skedul dan saldo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Saat bunga pinjaman i sama dengan bunga sinking fund j, kedua skema memiliki biaya total setara.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun dalam gabungan skedul dan saldo</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Saat bunga pinjaman i sama dengan bunga sinking fund j, kedua skema memiliki biaya total setara.</li>
+    <li>Bila j &lt; i, sinking fund lebih mahal.</li>
+    <li>Fokus 17B: perbandingan biaya amortisasi vs sinking fund dalam kerangka gabungan amortisasi dan pelunasan alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — menyusun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan skedul dan saldo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 17.B (Perbandingan biaya amortisasi vs sinking fund): Saat bunga pinjaman i sama dengan bunga sinking fund j, kedua skema memiliki biaya total setara. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uraikan parameter pada perbandingan biaya amortisasi vs sinking fund, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 17B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil perbandingan biaya amortisasi vs sinking fund konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada menyusun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tunjukkan pada L = 100.000, n = 5, i = j = 8% (total bayar tahunan identik 25.045,65!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 17B-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 17B-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan skedul dan saldo. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17B khusus gabungan amortisasi dan pelunasan alternatif; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menyusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan skedul dan saldo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 17B (Perbandingan biaya amortisasi vs sinking fund) menjembatani gabungan amortisasi dan pelunasan alternatif ke bab lanjutan. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
+  <summary><h3>C. Menggabungkan grace period dengan pembayaran ekstra</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan skedul dan saldo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hitung dampak melunasi saldo kapitalisasi lebih cepat dari jadwal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan skedul dan saldo</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hitung dampak melunasi saldo kapitalisasi lebih cepat dari jadwal.</li>
+    <li>Gunakan metode retrospektif pada tanggal setoran ekstra.</li>
+    <li>Fokus 17C: menggabungkan grace period dengan pembayaran ekstra dalam kerangka gabungan amortisasi dan pelunasan alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan skedul dan saldo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 17.C (Menggabungkan grace period dengan pembayaran ekstra): Hitung dampak melunasi saldo kapitalisasi lebih cepat dari jadwal. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung parameter pada menggabungkan grace period dengan pembayaran ekstra, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 17C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menggabungkan grace period dengan pembayaran ekstra konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menurunkan beban bunga atas bunga secara nyata.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 17C-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 17C-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan skedul dan saldo. Ruang subbab sebelumnya ("Menyusun") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17C khusus gabungan amortisasi dan pelunasan alternatif; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan skedul dan saldo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 17C (Menggabungkan grace period dengan pembayaran ekstra) menjembatani gabungan amortisasi dan pelunasan alternatif ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Menggabungkan dua pinjaman berbeda bunga menjadi satu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan skedul dan saldo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Tentukan total pokok gabungan dan bunga rata-rata tertimbang awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan skedul dan saldo</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tentukan total pokok gabungan dan bunga rata-rata tertimbang awal.</li>
+    <li>Bandingkan total cicilan baru terhadap jumlah kedua cicilan lama.</li>
+    <li>Fokus 17D: menggabungkan dua pinjaman berbeda bunga menjadi satu dalam kerangka gabungan amortisasi dan pelunasan alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan skedul dan saldo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 17.D (Menggabungkan dua pinjaman berbeda bunga menjadi satu): Tentukan total pokok gabungan dan bunga rata-rata tertimbang awal. Rujukan: Vaaler dkk. (2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
+  <p>Periksa parameter pada menggabungkan dua pinjaman berbeda bunga menjadi satu, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 17D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil menggabungkan dua pinjaman berbeda bunga menjadi satu konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan skedul dan saldo yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Persiapan praktis bagi konsolidasi utang usaha.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 17D-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 17D-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan skedul dan saldo. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa saldo pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17D khusus gabungan amortisasi dan pelunasan alternatif; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 17D (Menggabungkan dua pinjaman berbeda bunga menjadi satu) menjembatani gabungan amortisasi dan pelunasan alternatif ke bagian studi kasus. Sumber: Vaaler dkk. (2019).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa saldo pokok</h3></summary>
+  <summary><h3>E. Batas peralihan ke valuasi obligasi dan penyusutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo pokok secara tepat dalam rangkaian gabungan skedul dan saldo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa saldo pokok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan jembatan dari Buku 10 menuju metode penyusutan aset dan obligasi (rumpun 04).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo pokok dalam gabungan skedul dan saldo</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menegaskan jembatan dari Buku 10 menuju metode penyusutan aset dan obligasi (rumpun 04).</li>
+    <li>Skedul pinjaman selesai di Buku 10.</li>
+    <li>Fokus 17E: batas peralihan ke valuasi obligasi dan penyusutan dalam kerangka gabungan amortisasi dan pelunasan alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa saldo pokok, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan skedul dan saldo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Notasi 17.E (Batas peralihan ke valuasi obligasi dan penyusutan): Menegaskan jembatan dari Buku 10 menuju metode penyusutan aset dan obligasi (rumpun 04). Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa saldo pokok.</p>
+  <p>Bandingkan parameter pada batas peralihan ke valuasi obligasi dan penyusutan, lalu selesaikan komponen kontrak sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa saldo pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 17E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil batas peralihan ke valuasi obligasi dan penyusutan konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan skedul dan saldo yang memuat memeriksa saldo pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap diterapkan pada memeriksa saldo pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menutup Bab 17 sebelum kajian kasus utama Bab 18.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa saldo pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa saldo pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 17E-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 17E-b: amati apakah kontrak melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan skedul dan saldo. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17E khusus gabungan amortisasi dan pelunasan alternatif; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo pokok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan skedul dan saldo untuk dipakai pada bab berikutnya, "Kajian kasus kredit rumah". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 17E (Batas peralihan ke valuasi obligasi dan penyusutan) menjembatani gabungan amortisasi dan pelunasan alternatif ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus kredit rumah</h2></summary>
+<summary><h2>Bab 18: Kajian Kasus Pinjaman Usaha Lima Tahun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pinjaman dan Skedul Angsuran" (Bidang Matematika, cabang Matematika Keuangan, kelompok 03. Pinjaman, Amortisasi, dan Penyusutan). Isi bab bergerak melalui membaca penawaran; Menghitung; Membandingkan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus kredit rumah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup menjalankan satu kajian kasus menyeluruh: merancang, mengaudit, dan membandingkan skema pinjaman modal kerja usaha sebesar Rp100.000 (i = 8%, n = 5) dengan opsi setoran ekstra dan reset bunga. Rujukan utama bab: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://api.pageplace.de/preview/DT0400.9781292400549_A41609095/preview-9781292400549_A41609095.pdf">Zutter &amp; Smart (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca penawaran</h3></summary>
+  <summary><h3>A. Spesifikasi kredit modal kerja dan pilihan skema</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca penawaran secara tepat dalam rangkaian kajian kasus kredit rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca penawaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pokok L = 100.000, bunga efektif 8%/thn, tenor 5 tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca penawaran dalam kajian kasus kredit rumah</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok L = 100.000, bunga efektif 8%/thn, tenor 5 tahun.</li>
+    <li>Bandingkan skema standar amortisasi tetap vs pokok tetap.</li>
+    <li>Fokus 18A: spesifikasi kredit modal kerja dan pilihan skema dalam kerangka kajian kasus pinjaman usaha lima tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca penawaran sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — membaca penawaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus kredit rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 18.A (Spesifikasi kredit modal kerja dan pilihan skema): Pokok L = 100.000, bunga efektif 8%/thn, tenor 5 tahun. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca penawaran diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tetapkan parameter pada spesifikasi kredit modal kerja dan pilihan skema, lalu selesaikan komponen kewajiban sesuai ketentuan.</p>
   <ul>
-    <li>Berangkat dari definisi membaca penawaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai angka input 18A secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil spesifikasi kredit modal kerja dan pilihan skema konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca penawaran dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada membaca penawaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Seluruh parameter didefinisikan jelas tanpa biaya tersembunyi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca penawaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca penawaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji 18A-a: ganti suku bunga menjadi 6% lalu catat perubahan cicilan.</li>
+    <li>Uji 18A-b: amati apakah kewajiban melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus kredit rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18A khusus kajian kasus pinjaman usaha lima tahun; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca penawaran meletakkan bekal bagi seluruh rangkaian kajian kasus kredit rumah. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca penawaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca penawaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus kredit rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 18A (Spesifikasi kredit modal kerja dan pilihan skema) menjembatani kajian kasus pinjaman usaha lima tahun ke modul berikutnya. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Penyusunan skedul amortisasi penuh dan audit 4 identitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus kredit rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Angsuran R = 25.045,65/thn, total bunga = 25.228,23.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus kredit rumah</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Angsuran R = 25.045,65/thn, total bunga = 25.228,23.</li>
+    <li>Gunakan kembali seluruh baris terverifikasi Bab 3B.</li>
+    <li>Fokus 18B: penyusunan skedul amortisasi penuh dan audit 4 identitas dalam kerangka kajian kasus pinjaman usaha lima tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada kajian kasus kredit rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Notasi 18.B (Penyusunan skedul amortisasi penuh dan audit 4 identitas): Angsuran R = 25.045,65/thn, total bunga = 25.228,23. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Validasi parameter pada penyusunan skedul amortisasi penuh dan audit 4 identitas, lalu selesaikan komponen amortisasi sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 18B secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil penyusunan skedul amortisasi penuh dan audit 4 identitas konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus kredit rumah diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Σ P = 100.000,00; Σ I = 25.228,23; B_5 = 0,00.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 18B-a: ganti suku bunga menjadi 7% lalu catat perubahan cicilan.</li>
+    <li>Uji 18B-b: amati apakah amortisasi melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus kredit rumah. Ruang subbab sebelumnya ("Membaca penawaran") dan subbab berikutnya ("Membandingkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18B khusus kajian kasus pinjaman usaha lima tahun; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca penawaran" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kajian kasus kredit rumah dengan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 18B (Penyusunan skedul amortisasi penuh dan audit 4 identitas) menjembatani kajian kasus pinjaman usaha lima tahun ke bagian studi kasus. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan</h3></summary>
+  <summary><h3>C. Skenario intervensi: setoran ekstra Rp20.000 di akhir tahun ke-2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan secara tepat dalam rangkaian kajian kasus kredit rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Saldo turun dari 64.545,06 menjadi 44.545,06.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dalam kajian kasus kredit rumah</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Saldo turun dari 64.545,06 menjadi 44.545,06.</li>
+    <li>Hitung cicilan recasting baru (17.284,98/thn).</li>
+    <li>Fokus 18C: skenario intervensi: setoran ekstra rp20.000 di akhir tahun ke-2 dalam kerangka kajian kasus pinjaman usaha lima tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — membandingkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus kredit rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 18.C (Skenario intervensi: setoran ekstra Rp20.000 di akhir tahun ke-2): Saldo turun dari 64.545,06 menjadi 44.545,06. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan bertumpu pada pakem cabang ini: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tafsirkan parameter pada skenario intervensi: setoran ekstra rp20.000 di akhir tahun ke-2, lalu selesaikan komponen kredit sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal membandingkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 18C secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil skenario intervensi: setoran ekstra rp20.000 di akhir tahun ke-2 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus kredit rumah diambil kasus yang memuat membandingkan, lalu membandingkan dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menghemat total bunga signifikan dibanding jadwal dasar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 18C-a: ganti suku bunga menjadi 8% lalu catat perubahan cicilan.</li>
+    <li>Uji 18C-b: amati apakah kredit melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus kredit rumah. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18C khusus kajian kasus pinjaman usaha lima tahun; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, membandingkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kajian kasus kredit rumah dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan, kekeliruan khas pembaca adalah tertukar antara membandingkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 18C (Skenario intervensi: setoran ekstra Rp20.000 di akhir tahun ke-2) menjembatani kajian kasus pinjaman usaha lima tahun ke tahap sintesis. Sumber: Broverman (2017).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus kredit rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Tanpa setoran ekstra, cicilan tahun 3–5 naik menjadi 25.954,52/thn.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus kredit rumah</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tanpa setoran ekstra, cicilan tahun 3–5 naik menjadi 25.954,52/thn.</li>
+    <li>Bandingkan ketahanan arus kas dengan skenario dasar.</li>
+    <li>Fokus 18D: skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3 dalam kerangka kajian kasus pinjaman usaha lima tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Keuangan — anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus kredit rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 18.D (Skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3): Tanpa setoran ekstra, cicilan tahun 3–5 naik menjadi 25.954,52/thn. Rujukan: Zutter &amp; Smart (2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ringkas parameter pada skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3, lalu selesaikan komponen pinjaman sesuai ketentuan.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tandai angka input 18D secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus kredit rumah diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menggambarkan pentingnya cadangan kas menghadapi kenaikan bunga.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji 18D-a: ganti suku bunga menjadi 9% lalu catat perubahan cicilan.</li>
+    <li>Uji 18D-b: amati apakah pinjaman melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus kredit rumah. Ruang subbab sebelumnya ("Membandingkan") dan subbab berikutnya ("Mencatat angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18D khusus kajian kasus pinjaman usaha lima tahun; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kajian kasus kredit rumah dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 18D (Skenario tekanan: suku bunga naik menjadi 10% mulai tahun ke-3) menjembatani kajian kasus pinjaman usaha lima tahun ke penutup buku. Sumber: Zutter &amp; Smart (2022).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat angsuran</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 10</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat angsuran secara tepat dalam rangkaian kajian kasus kredit rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat angsuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Rangkuman perbandingan ketiga skenario beserta batas asumsi model.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat angsuran dalam kajian kasus kredit rumah</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rangkuman perbandingan ketiga skenario beserta batas asumsi model.</li>
+    <li>Semua angka lulus audit saldo nol.</li>
+    <li>Fokus 18E: rekomendasi akhir dan penutup buku 10 dalam kerangka kajian kasus pinjaman usaha lima tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat angsuran, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Istilah penyusunnya — mencatat angsuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus kredit rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi 18.E (Rekomendasi akhir dan penutup Buku 10): Rangkuman perbandingan ketiga skenario beserta batas asumsi model. Rujukan: Broverman (2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat angsuran.</p>
+  <p>Uraikan parameter pada rekomendasi akhir dan penutup buku 10, lalu selesaikan komponen angsuran sesuai ketentuan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat angsuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tandai angka input 18E secara terpisah sebelum kalkulasi.</li>
+    <li>Pastikan hasil rekomendasi akhir dan penutup buku 10 konsisten terhadap saldo berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus kredit rumah yang memuat mencatat angsuran: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada mencatat angsuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Buku 10 tuntas; siap melangkah ke buku penyusutan dan amortisasi lanjutan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat angsuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat angsuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji 18E-a: ganti suku bunga menjadi 10% lalu catat perubahan cicilan.</li>
+    <li>Uji 18E-b: amati apakah angsuran melunasi pokok lebih cepat saat tenor dipersingkat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus kredit rumah. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18E khusus kajian kasus pinjaman usaha lima tahun; instrumen pasar modal dan pajak dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat angsuran kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Pinjaman, Amortisasi, dan Penyusutan. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 18E (Rekomendasi akhir dan penutup Buku 10) menjembatani kajian kasus pinjaman usaha lima tahun ke bab lanjutan. Sumber: Broverman (2017).</p>
 
   </details>
 
